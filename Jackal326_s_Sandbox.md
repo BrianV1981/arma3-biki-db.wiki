@@ -1,4 +1,4 @@
-< [Jackal326](offline_stub "User:Jackal326")(Redirected from [Jackal326's Sandbox](index "Jackal326's Sandbox"))  
+< [Jackal326](offline_stub "User:Jackal326")(Redirected from [Jackal326's Sandbox](offline_stub "Jackal326's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

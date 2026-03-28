@@ -1,6 +1,6 @@
 Categories: [Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")[ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")
 
-[![Armed Assault](_wikidata_images_thumb_e_ef_Logo_A1_black.png_48px-Logo_A1_black.png)](offline_stub "Armed Assault")
+[![Armed Assault](offline_stub)](offline_stub "Armed Assault")
 
 This article is about Armed Assault. For Arma 3, see [Arma 3: Server Config File - Mission Rotation](Arma_3__Server_Config_File#mission-rotation-arma-3-server-config-file).
 

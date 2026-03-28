@@ -1,4 +1,4 @@
-(Redirected from [XSparky's Sandbox](index "XSparky's Sandbox"))  
+(Redirected from [XSparky's Sandbox](offline_stub "XSparky's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

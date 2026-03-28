@@ -1,4 +1,4 @@
-(Redirected from [Operation Flashpoint Elite: DDE](index "Operation Flashpoint Elite: DDE"))  
+(Redirected from [Operation Flashpoint Elite: DDE](offline_stub "Operation Flashpoint Elite: DDE"))  
 
 Category: [Operation Flashpoint: Elite: Troubleshooting](offline_stub "Category:Operation Flashpoint: Elite: Troubleshooting")
 

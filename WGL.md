@@ -1,10 +1,10 @@
-(Redirected from [WGL](index "WGL"))  
+(Redirected from [WGL](offline_stub "WGL"))  
 
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
 # WarGames MOD v.5
 
-[![CSLA](_wikidata_images_c_cd_Wargames5_logo.jpg)](offline_stub "CSLA")
+[![CSLA](offline_stub)](offline_stub "CSLA")
 
 WGL 5 provides the most realistic, comprehensive, and tactical first-person military simulation
 available for the civilian PC market. WGL 5 is the premier tactical military simulation

@@ -1,8 +1,8 @@
 Categories: [Introduced with Arma 3 version 1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 jets logo.png](_wikidata_images_4_45_arma3_jets_logo.png)](offline_stub)
+[![arma3 jets logo.png](offline_stub)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")  
+Introduced with: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")  
 Released: May 16, 2017
 
 ### Introduction
@@ -28,10 +28,10 @@ Fight in the sky with brand new air-superiority jets and use advanced targeting 
 
 ### Gallery
 
-* [![a3 jets 1.jpg](_wikidata_images_thumb_3_3f_a3_jets_1.jpg_214px-a3_jets_1.jpg)](offline_stub)
-* [![a3 jets 2.jpg](_wikidata_images_thumb_f_ff_a3_jets_2.jpg_214px-a3_jets_2.jpg)](offline_stub)
-* [![a3 jets 3.jpg](_wikidata_images_thumb_7_7b_a3_jets_3.jpg_214px-a3_jets_3.jpg)](offline_stub)
-* [![a3 jets 4.jpg](_wikidata_images_thumb_f_f7_a3_jets_4.jpg_214px-a3_jets_4.jpg)](offline_stub)
+* [![a3 jets 1.jpg](offline_stub)](offline_stub)
+* [![a3 jets 2.jpg](offline_stub)](offline_stub)
+* [![a3 jets 3.jpg](offline_stub)](offline_stub)
+* [![a3 jets 4.jpg](offline_stub)](offline_stub)
 
 Trailer
 

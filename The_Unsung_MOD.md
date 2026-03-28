@@ -1,10 +1,10 @@
-[![The Unsung Vietnam War Mod](_wikidata_images_7_7e_ArmA_OFP_Unsung.JPG)](offline_stub "The Unsung Vietnam War Mod")
+[![The Unsung Vietnam War Mod](offline_stub)](offline_stub "The Unsung Vietnam War Mod")
 
 ## **THE UNSUNG VIET NAM WAR MOD**
 
 ## Introduction
 
-[![Main unsung banner sized down.jpg](_wikidata_images_thumb_2_27_Main_unsung_banner_sized_down.jpg_500px-Main_unsung_banner_sized_down.jpg)](offline_stub)
+[![Main unsung banner sized down.jpg](offline_stub)](offline_stub)
 
 [The Unsung Website](http://armanam.eu/)
 

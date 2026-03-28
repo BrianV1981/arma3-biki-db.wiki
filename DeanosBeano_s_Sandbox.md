@@ -1,4 +1,4 @@
-< [DeanosBeano](offline_stub "User:DeanosBeano")(Redirected from [DeanosBeano's Sandbox](index "DeanosBeano's Sandbox"))  
+< [DeanosBeano](offline_stub "User:DeanosBeano")(Redirected from [DeanosBeano's Sandbox](offline_stub "DeanosBeano's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

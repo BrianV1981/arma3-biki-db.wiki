@@ -1,4 +1,4 @@
-(Redirected from [simple expression](index "simple expression"))  
+(Redirected from [simple expression](offline_stub "simple expression"))  
 
 Categories: [ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 

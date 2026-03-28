@@ -29,7 +29,7 @@ Look for servers that have good pings for you.
 
 An experienced pilot should take a minute, before take off to examine the LZ in the Map; looking for possible obstructions such as Electricity Pylons, also consider slope of the LZ and warn your crew and passengers if you think it will be a hover landing.
 
-Plan both Ingress and Egress routes. Choose routes that avoid exposure to enemy fire; such as valleys and the backs of hills. At lower difficulty you can place a 3D visible Waypoint at the point you wish to go to with Default Buttons `Ctrl` + ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") in the Map Screen.
+Plan both Ingress and Egress routes. Choose routes that avoid exposure to enemy fire; such as valleys and the backs of hills. At lower difficulty you can place a 3D visible Waypoint at the point you wish to go to with Default Buttons `Ctrl` + ![Left Mouse Button](offline_stub "Left Mouse Button") in the Map Screen.
 
 #### Mark your Route
 

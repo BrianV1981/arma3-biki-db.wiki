@@ -1,6 +1,6 @@
-(Redirected from [LMS](index "LMS"))
+(Redirected from [LMS](offline_stub "LMS"))
 
-[![](_wikidata_images_8_8c_LMS_Photo.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Photo made in 2005
 

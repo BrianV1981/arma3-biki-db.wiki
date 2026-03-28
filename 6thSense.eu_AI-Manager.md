@@ -1,4 +1,4 @@
-Category: [ArmA: Armed Assault: Addons](Category_ArmA__Armed_Assault__Addons "Category:ArmA: Armed Assault: Addons")
+Category: [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")
 
 by [6thSense.eu](6thSense.eu "6thSense.eu")
 
@@ -431,6 +431,6 @@ For instance: "TRACK" call (SIX_Aim_F getVariable "fChkDbg") would only enable t
 
 Retrieved from "<https://community.bistudio.com/wiki?title=6thSense.eu/AI-Manager&oldid=339220>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ArmA: Armed Assault: Addons](Category_ArmA__Armed_Assault__Addons "Category:ArmA: Armed Assault: Addons")
+* [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")

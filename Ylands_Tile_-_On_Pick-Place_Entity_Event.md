@@ -1,4 +1,4 @@
-(Redirected from [Ylands Tile - On Pick-Place Entity Event](index "Ylands Tile - On Pick-Place Entity Event"))
+(Redirected from [Ylands Tile - On Pick-Place Entity Event](offline_stub "Ylands Tile - On Pick-Place Entity Event"))
 
 -Obsolete-
 

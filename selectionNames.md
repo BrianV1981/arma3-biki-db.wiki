@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 Hover & click on the images for description
 
@@ -27,7 +27,7 @@ Parameters:
 Return Value:
 :   [Array](Array "Array") of [Strings](String "String") - selection names
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 ### Alternative Syntax
 
@@ -44,7 +44,7 @@ Parameters:
       + "FireGeometry"
       + "LandContact"
       + "HitPoints"
-      + [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") "ViewGeometry"
+      + [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") "ViewGeometry"
     * [Number](Number "Number") - LOD resolution; command searches for a LOD with the similar [resolution](LOD_resolutions "LOD resolutions")
 
 Return Value:

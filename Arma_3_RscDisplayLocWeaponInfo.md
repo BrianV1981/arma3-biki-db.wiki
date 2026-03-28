@@ -1,8 +1,8 @@
-(Redirected from [Arma 3 RscDisplayLocWeaponInfo](index "Arma 3 RscDisplayLocWeaponInfo"))  
+(Redirected from [Arma 3 RscDisplayLocWeaponInfo](offline_stub "Arma 3 RscDisplayLocWeaponInfo"))  
 
 Category: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")
 
-[![A3 RscDisplayLocWeaponInfo.jpg](_wikidata_images_thumb_7_71_A3_RscDisplayLocWeaponInfo.jpg_800px-A3_RscDisplayLocWeaponInfo.jpg)](offline_stub)
+[![A3 RscDisplayLocWeaponInfo.jpg](offline_stub)](offline_stub)
 
 A debug config dialog to explore all weapon and magazine classes and check if their localized name is too long.
 

@@ -2,17 +2,17 @@ Category: [Eden Editor: Asset Types](offline_stub "Category:Eden Editor: Asset T
 
 A trigger is a virtual entity which executes an action once a specific condition is met.
 
-[![3den triggerArea3D.jpg](_wikidata_images_9_97_3den_triggerArea3D.jpg)](offline_stub)
+[![3den triggerArea3D.jpg](offline_stub)](offline_stub)
 
 ## Trigger Area
 
 A trigger has an area. It can be scaled in all axes and it can be rotated around Z (up) axis. Some areas have unlimited height by default, but that can be changed by manually adjusting their vertical scale. Setting it to negative value will make them unlimited vertically again.
 
-[![3den triggerAreaZ.gif](_wikidata_images_1_1b_3den_triggerAreaZ.gif)](offline_stub)
+[![3den triggerAreaZ.gif](offline_stub)](offline_stub)
 
 You can see it visualised both in the scene and in the map, but by default you cannot interact with it. However, when the trigger is selected, you can drag it by its area in the map.
 
-[![3den triggerMove2D.gif](_wikidata_images_3_32_3den_triggerMove2D.gif)](offline_stub)
+[![3den triggerMove2D.gif](offline_stub)](offline_stub)
 
 ## Activation Condition
 
@@ -26,7 +26,7 @@ Animals are part of the civillian side. That means they can activate triggers wh
 
 Use the **Set Trigger Owner** connection to assign the trigger to a specific group. It will change the available activation options from the general ones (e.g. any BLUFOR character) to the group specific ones (e.g. any member of the group).
 
-[![3den connectTriggerOwner.gif](_wikidata_images_3_3d_3den_connectTriggerOwner.gif)](offline_stub)
+[![3den connectTriggerOwner.gif](offline_stub)](offline_stub)
 
 ## Timer
 

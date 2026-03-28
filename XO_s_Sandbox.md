@@ -1,4 +1,4 @@
-< [XO](offline_stub "User:XO")(Redirected from [XO's Sandbox](index "XO's Sandbox"))  
+< [XO](offline_stub "User:XO")(Redirected from [XO's Sandbox](offline_stub "XO's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

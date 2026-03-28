@@ -37,13 +37,13 @@ Below you'll find a step-by-step guide to creating sample mission 2. Or you can 
    * To do this, we use a script command
    * Double click on the Player and, in the 'initialization' field, type [this](Magic_Variables#this-2) <moveInDriver> HSim_Heli;
 
-* [![Unlink the helicopter](_wikidata_images_thumb_8_8a_Tkoh_s2_FIG_unlink.jpg_120px-Tkoh_s2_FIG_unlink.jpg)](offline_stub "Unlink the helicopter")
+* [![Unlink the helicopter](offline_stub)](offline_stub "Unlink the helicopter")
 
   Unlink the helicopter
-* [![Rename the Helicopter](_wikidata_images_thumb_b_b2_Tkoh_s2_FIG_rename.jpg_120px-Tkoh_s2_FIG_rename.jpg)](offline_stub "Rename the Helicopter")
+* [![Rename the Helicopter](offline_stub)](offline_stub "Rename the Helicopter")
 
   Rename the Helicopter
-* [![Move the player into the pilot seat](_wikidata_images_thumb_4_4e_Tkoh_s2_FIG_moveIn.jpg_120px-Tkoh_s2_FIG_moveIn.jpg)](offline_stub "Move the player into the pilot seat")
+* [![Move the player into the pilot seat](offline_stub)](offline_stub "Move the player into the pilot seat")
 
   Move the player into the pilot seat
 

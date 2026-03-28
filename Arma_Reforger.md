@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Arma Reforger](index "Arma Reforger"))
+(Redirected from [Arma Reforger](offline_stub "Arma Reforger"))
 
-[![armareforger-logo black.png](_wikidata_images_thumb_6_63_armareforger-logo_black.png_350px-armareforger-logo_black.png)](offline_stub)
+[![armareforger-logo black.png](offline_stub)](offline_stub)
 
 Early Access: May 17, 2022  
 Released:
@@ -23,9 +23,9 @@ platform for the future, offering a glimpse of things to come.
 
 ### Features
 
-* **[Everon](Arma_Reforger_Everon "Arma Reforger:Everon")** - Return to Everon, a 51 km2 mid-Atlantic island in the Malden archipelago. Revisit familiar locales from Arma: Cold War Assault and revel in the natural beauty of a massive open-world; a stunning landscape of pine and broadleaf forests, flowing rivers, ponds, idyllic towns, and austere mountains, surrounded by pebble beaches and rocky coastlines.
-* **[Arland](Arma_Reforger_Arland "Arma Reforger:Arland")** - A small overseas territory, Arland officially belongs to the microstate of Everon. Although remote and sparsely populated, this link in the Malden Islands chain is tempered by the presence of a major Soviet airbase — putting it at the forefront of Cold War tensions. Beyond the razor wire fences, close-knit communities can also be found. Arleville and Beauregard. Here, Czech-speaking locals carry on as they have for hundreds of years. Toiling the sea and working the land, attentive to the natural beauty that surrounds them.
-* **[Kolguyev](Arma_Reforger_Kolguyev "Arma Reforger:Kolguyev")** - Kolguyev is a small landmass around 300 km north of the Malden archipelago, its dominant feature being a dormant volcanic mountain peak. A territory of the Soviet Union, Kolguyev has suffered decades of severe environmental degradation from mining operations and is now virtually deserted, its settlements long abandoned. All that remains is a strong Soviet military garrison due to the strategic value of the island on the geopolitical stage.
+* **[Everon](offline_stub "Arma Reforger:Everon")** - Return to Everon, a 51 km2 mid-Atlantic island in the Malden archipelago. Revisit familiar locales from Arma: Cold War Assault and revel in the natural beauty of a massive open-world; a stunning landscape of pine and broadleaf forests, flowing rivers, ponds, idyllic towns, and austere mountains, surrounded by pebble beaches and rocky coastlines.
+* **[Arland](offline_stub "Arma Reforger:Arland")** - A small overseas territory, Arland officially belongs to the microstate of Everon. Although remote and sparsely populated, this link in the Malden Islands chain is tempered by the presence of a major Soviet airbase — putting it at the forefront of Cold War tensions. Beyond the razor wire fences, close-knit communities can also be found. Arleville and Beauregard. Here, Czech-speaking locals carry on as they have for hundreds of years. Toiling the sea and working the land, attentive to the natural beauty that surrounds them.
+* **[Kolguyev](offline_stub "Arma Reforger:Kolguyev")** - Kolguyev is a small landmass around 300 km north of the Malden archipelago, its dominant feature being a dormant volcanic mountain peak. A territory of the Soviet Union, Kolguyev has suffered decades of severe environmental degradation from mining operations and is now virtually deserted, its settlements long abandoned. All that remains is a strong Soviet military garrison due to the strategic value of the island on the geopolitical stage.
 * **Conflict** - Join players online and experience realistic Cold War combat as a US or Soviet Army soldier. Capture strategic positions, dominate the battlefield, and work with others to secure objectives in a dynamic, unforgiving environment. With a selection of period-authentic weapons and vehicles, recreated in meticulous detail, Arma Reforger's multiplayer game mode returns you to war.
 * **Combat Ops** - Experience co-operative gameplay and dynamic objectives with Combat Ops; a new scenario focusing on small team tactics. Infiltrate Arland or Everon, strike hard, strike fast, and reach the extraction point.
 * **Game Master** - Control events, create unique missions, and guide players towards victory in Game Master - or submit yourself to the challenges devised by all-powerful creators and fight your way through a responsive andbox where anything can happen.
@@ -36,16 +36,16 @@ platform for the future, offering a glimpse of things to come.
 
 ### Gallery
 
-* [![armareforger-screenshot 1.jpg](_wikidata_images_thumb_e_e5_armareforger-screenshot_1.jpg_214px-armareforger-screenshot_1.jpg)](offline_stub)
-* [![armareforger-screenshot 2.jpg](_wikidata_images_thumb_9_97_armareforger-screenshot_2.jpg_214px-armareforger-screenshot_2.jpg)](offline_stub)
-* [![armareforger-screenshot 3.jpg](_wikidata_images_thumb_c_c5_armareforger-screenshot_3.jpg_214px-armareforger-screenshot_3.jpg)](offline_stub)
-* [![armareforger-screenshot 4.jpg](_wikidata_images_thumb_e_ea_armareforger-screenshot_4.jpg_214px-armareforger-screenshot_4.jpg)](offline_stub)
+* [![armareforger-screenshot 1.jpg](offline_stub)](offline_stub)
+* [![armareforger-screenshot 2.jpg](offline_stub)](offline_stub)
+* [![armareforger-screenshot 3.jpg](offline_stub)](offline_stub)
+* [![armareforger-screenshot 4.jpg](offline_stub)](offline_stub)
 
 Trailer
 
 ### Getting Started
 
-* [Getting Started](Arma_Reforger_Getting_Started "Arma Reforger:Getting Started")
+* [Getting Started](offline_stub "Arma Reforger:Getting Started")
 * [Arma Reforger Modding](offline_stub "Category:Arma Reforger/Modding")
 * [Official Website](https://reforger.armaplatform.com/) - [Buy](https://reforger.armaplatform.com/buygame)
 * [FAQ](https://reforger.armaplatform.com/faq)
@@ -74,8 +74,8 @@ The following 3 pages are in this category, out of 3 total.
 
 ### 
 
-* [Arma Reforger:Experimental Branch](Arma_Reforger_Experimental_Branch "Arma Reforger:Experimental Branch")
-* [Arma Reforger:Getting Started](Arma_Reforger_Getting_Started "Arma Reforger:Getting Started")
+* [Arma Reforger:Experimental Branch](offline_stub "Arma Reforger:Experimental Branch")
+* [Arma Reforger:Getting Started](offline_stub "Arma Reforger:Getting Started")
 * [Steam](Steam "Steam")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Category:Arma_Reforger&oldid=376905>"

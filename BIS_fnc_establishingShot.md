@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -9,7 +9,7 @@ Hover & click on the images for description
 Description:
 :   Plays a fake UAV observational sequence which serves as an establishing shot.  
 
-    [![BIS fnc establishingShot.gif](_wikidata_images_thumb_2_2c_BIS_fnc_establishingShot.gif_400px-BIS_fnc_establishingShot.gif)](offline_stub)
+    [![BIS fnc establishingShot.gif](offline_stub)](offline_stub)
 
 Execution:
 :   **[spawn](spawn "spawn")**
@@ -50,7 +50,7 @@ Parameters:
     * 1: world scenes (i.e. for main menu background, doesn't display text and does not end)
 :   fadeIn: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) fade in after completion
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82")
 :   waitTime: [Number](Number "Number") - (Optional, default 2) wait time in seconds after the shot has been completed
 
 Return Value:

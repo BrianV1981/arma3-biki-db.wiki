@@ -5,7 +5,7 @@ Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 * Entries for the **Context Menu** are defined in the class **Display3DEN**.
 * The menu has multiple levels, the first level for example contains options like "Go Here" or folders like "Log". Those folders on the other hand can have another level, level 2.
 
-[![A3 3DEN contextMenu.jpg](_wikidata_images_thumb_4_4d_A3_3DEN_contextMenu.jpg_500px-A3_3DEN_contextMenu.jpg)](offline_stub)
+[![A3 3DEN contextMenu.jpg](offline_stub)](offline_stub)
 
 ### Adding a Level 1 Entry
 

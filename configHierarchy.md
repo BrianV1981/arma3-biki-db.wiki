@@ -1,11 +1,11 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns hierarchy of the given config class. Just like with [inheritsFrom](inheritsFrom "inheritsFrom"), only complete config classes are supported (before [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")). Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22"), an alt syntax is added, which allows to return parents identical to [BIS_fnc_returnParents](BIS_fnc_returnParents "BIS fnc returnParents") (see Example 2)
+:   Returns hierarchy of the given config class. Just like with [inheritsFrom](inheritsFrom "inheritsFrom"), only complete config classes are supported (before [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")). Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22"), an alt syntax is added, which allows to return parents identical to [BIS_fnc_returnParents](BIS_fnc_returnParents "BIS fnc returnParents") (see Example 2)
 
 Groups:
 :   [Config](offline_stub "Category:Command Group: Config")
@@ -21,7 +21,7 @@ Parameters:
 Return Value:
 :   [Array](Array "Array") of [Configs](Config "Config") - ordered from parent to child
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ### Alternative Syntax
 

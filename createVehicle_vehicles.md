@@ -1,4 +1,4 @@
-(Redirected from [createVehicle/vehicles](index "createVehicle/vehicles"))  
+(Redirected from [createVehicle/vehicles](offline_stub "createVehicle/vehicles"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 

@@ -24,7 +24,7 @@ Filesize: 120MB
 
 [Kellys-Heroes.eu](http://www.kellys-heroes.eu/files/arma2/patches/ARMA2Patch_1_02.zip)
 
-[ArmA-Fr.net (France)](ftp___arma-fr.net_patchs_ARMA2Patch_1_02.zip)
+[ArmA-Fr.net (France)](offline_stub)
 
 [ArmedAssault.info](http://www.armedassault.info/download.php?cat=patches&id=16)
 

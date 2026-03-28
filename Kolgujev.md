@@ -8,13 +8,13 @@ Kolgujev looks like a mountain peak coming out from the sea. It is littered with
 
 A noticeable thing about Kolgujev is that the towns on the map have no names at all. The towns to the east are all destroyed. There are no large towns on Kolgujev, but the island has many military bases. Most bases look identical, being only different in size.
 
-[![](_wikidata_images_thumb_0_08_kolgujev_1.jpg_200px-kolgujev_1.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 A destroyed village
 
 On the most eastern part of Kolgujev, protected by towers and 2 layers of fencing there is [Guba's](Operation_Flashpoint__Main_Characters#general-guba-operation-flashpoint-main-characters) residence.
 
-[![](_wikidata_images_thumb_5_5e_kolgujev_2.jpg_200px-kolgujev_2.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Guba's Residence
 

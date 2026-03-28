@@ -6,7 +6,7 @@ For runtime errors such as "Unable to Locate IFC22.DLL" it may be better to thin
 
 Here is an example of a shortcut that incorporates a beta-patch addon, along with common oversights that create errors:
 
-[![betashortcutexample.gif](_wikidata_images_2_2d_betashortcutexample.gif)](offline_stub)
+[![betashortcutexample.gif](offline_stub)](offline_stub)
 
 **1.** Ensure that the actual executable being used is in the \beta subfolder.
 

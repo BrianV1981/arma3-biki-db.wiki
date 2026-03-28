@@ -1,6 +1,6 @@
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![gm module photocamera.jpg](_wikidata_images_thumb_5_5d_gm_module_photocamera.jpg_300px-gm_module_photocamera.jpg)](offline_stub)
+[![gm module photocamera.jpg](offline_stub)](offline_stub)
 
 ## Overview
 

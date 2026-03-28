@@ -1,4 +1,4 @@
-(Redirected from [Arma 3: Sound: EnvironmentVariables](index "Arma 3: Sound: EnvironmentVariables"))  
+(Redirected from [Arma 3: Sound: EnvironmentVariables](offline_stub "Arma 3: Sound: EnvironmentVariables"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

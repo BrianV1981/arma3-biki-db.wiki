@@ -50,9 +50,9 @@ For each shape (areal) do :
 
 ### Sample
 
-[![TerrainProcessor LinearClusterSettings.png](_wikidata_images_c_c5_TerrainProcessor_LinearClusterSettings.png)](offline_stub)
+[![TerrainProcessor LinearClusterSettings.png](offline_stub)](offline_stub)
 
-[![TerrainProcessor LinearCluster.png](_wikidata_images_7_7b_TerrainProcessor_LinearCluster.png)](offline_stub)
+[![TerrainProcessor LinearCluster.png](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Terrain_Processor:_Area:_Low-density_Cluster_(strip)&oldid=349819>"
 

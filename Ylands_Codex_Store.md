@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Store](index "Ylands Codex Store"))
+(Redirected from [Ylands Codex Store](offline_stub "Ylands Codex Store"))
 
 wip
 

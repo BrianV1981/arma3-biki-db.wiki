@@ -1,4 +1,4 @@
-< [GBee](offline_stub "User:GBee")(Redirected from [GBee's Sandbox](index "GBee's Sandbox"))  
+< [GBee](offline_stub "User:GBee")(Redirected from [GBee's Sandbox](offline_stub "GBee's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

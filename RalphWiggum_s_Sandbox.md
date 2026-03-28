@@ -1,4 +1,4 @@
-< [RalphWiggum](offline_stub "User:RalphWiggum")(Redirected from [RalphWiggum's Sandbox](index "RalphWiggum's Sandbox"))  
+< [RalphWiggum](offline_stub "User:RalphWiggum")(Redirected from [RalphWiggum's Sandbox](offline_stub "RalphWiggum's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

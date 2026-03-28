@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [CfgIdentities](index "CfgIdentities"))
+(Redirected from [CfgIdentities](offline_stub "CfgIdentities"))
 
 ## Pages in category "CfgIdentities"
 

@@ -4,29 +4,29 @@ Nogova is located not far from the [Malden](Malden "Malden") islands, due west. 
 
 #### Towns & Villages
 
-[![](_wikidata_images_thumb_e_e7_nogova_8.jpg_200px-nogova_8.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Castle and village below
 
 Small towns, villages, farms, and some ruins are scattered over the island. Like [Everon](Everon "Everon"), Nogova also has a castle ruin on a mountain above the mountain village of Trosky. There are many large towns, including Modrava (the main port), Petrovice (industrial center) and Lipany (the capital), all with very different layouts. Vidlákov, to the south, is a smaller port. In the north-west and north-east of the island are Mokrá Varta and Kvilda, respectively. These towns are more or less cut off from the rest of the island, relying on subsistence fishing. Nogova has a bridge which connects the island over the river running from the south up the center. There are many beautiful locations with breathtaking views, including from the town of Varta in the mid-east of the island, along with the ruins of a church and castle there. A well-preserved manor house lies just outside of Mírov (notably, it appears prominently in the Resistance campaign).
 
-[![](_wikidata_images_thumb_f_f3_nogova_1.jpg_200px-nogova_1.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Modrava
 
 The capital of Nogova (below). Covered in cobblestone streets, it is a gorgeous town full of life and culture. Its centre square includes the large building of the town hall (with a clock and 3 floors, the roof can also be accessed). A radio mast is just outside Lipany, allowing a view directly inside the building with the clock (used a couple of times in sniper missions).
 
-[![](_wikidata_images_thumb_2_24_nogova_6.jpg_200px-nogova_6.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Lipany
 
-[![](_wikidata_images_thumb_c_c6_Lipanygirl_sunset.jpg_200px-Lipanygirl_sunset.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Lipany locals are proud of their town
 
 Apart from towns, Nogova also has 2 airfields, one in the desert and one on a separate island to the north. Small restaurants, shops, gas stations, factories, concrete blocks of flats, warehouses, but also small architecture (e.g. bus stops, fountains and benches) can be found all around the island as well. The only settlements without direct road access from the rest of the island are the isolated villages of Mokrá Vrata and Kvilda, which lie on the northern shores of Nogova, near the foothills of the steep North Mountains.
 
-[![](_wikidata_images_thumb_d_dd_nogova_12.jpg_200px-nogova_12.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Place to rest
 
@@ -34,13 +34,13 @@ A resting place in the hills of Nogova, near the main road between Mokropsy and 
 
 #### Terrain & Foliage
 
-[![](_wikidata_images_thumb_a_aa_nogova_7.jpg_200px-nogova_7.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 North Mountains
 
 Nogova might not feature as many different tree types as Everon, but it is certainly not a boring island for just wandering around to look at the nice scenery. In the south-west, there are dry/dead trees and shrubs as well as many rocks and even a dig-site that reveals a ruin. The desert has some large hills, and the rest is a bit hilly and bumpy. Away from the desert, it becomes greener. The south is pretty much flat with some long stretching hills, and farther north it gets more mountainous. The 2 highest hill peaks are covered in snow caps and there are many rocks and outcroppings in this area.
 
-[![](_wikidata_images_thumb_a_af_nogova_9.jpg_200px-nogova_9.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The lake
 

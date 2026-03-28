@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -25,7 +25,7 @@ Parameters:
 :   hitPartIndex: [Number](Number "Number") - hit part index of the Hit Point
 
 Return Value:
-:   [Number](Number "Number") - before [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94"), [Nothing](Nothing "Nothing") was returned when an invalid *selection* was provided (now returns 0)
+:   [Number](Number "Number") - before [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94"), [Nothing](Nothing "Nothing") was returned when an invalid *selection* was provided (now returns 0)
 
 ### Examples
 

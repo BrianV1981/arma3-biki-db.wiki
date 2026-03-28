@@ -1,12 +1,12 @@
 Category: [SPEX - Spearhead Extended](offline_stub "Category:SPEX - Spearhead Extended")
 
-[![spex camera photographer.jpg](_wikidata_images_thumb_e_e8_spex_camera_photographer.jpg_250px-spex_camera_photographer.jpg)](offline_stub)
+[![spex camera photographer.jpg](offline_stub)](offline_stub)
 
 The Commonwealth update added a new feature that allows players to take photographs.
 
 ## Usage
 
-[![](_wikidata_images_thumb_b_bd_spex_camera_seeker.jpg_250px-spex_camera_seeker.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The view through the seeker
 
@@ -16,11 +16,11 @@ The view through the seeker
 
 3. In game, press `B` to bring up the camera.
 
-4. Look through the seeker by pressing ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") and press ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") to take a photograph.
+4. Look through the seeker by pressing ![Right Mouse Button](offline_stub "Right Mouse Button") and press ![Left Mouse Button](offline_stub "Left Mouse Button") to take a photograph.
 
 ⓘ
 
-Color correction can be applied by pressing `Left CTRL` + ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button")
+Color correction can be applied by pressing `Left CTRL` + ![Right Mouse Button](offline_stub "Right Mouse Button")
 
 ## Enable Screenshot Creation
 

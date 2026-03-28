@@ -1,4 +1,4 @@
-(Redirected from [Any](index "Any"))  
+(Redirected from [Any](offline_stub "Any"))  
 
 Category: [Magic Types](offline_stub "Category:Magic Types")
 

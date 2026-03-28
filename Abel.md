@@ -1,4 +1,4 @@
-(Redirected from [Abel](index "Abel"))  
+(Redirected from [Abel](offline_stub "Abel"))  
 
 Category: [Operation Flashpoint: Terrains](offline_stub "Category:Operation Flashpoint: Terrains")
 
@@ -11,7 +11,7 @@ Today most of the inhabitants are either descended from French Farm Settlers, Ru
 
 Malden is a dry, rocky island and the foliage is mostly comprised of short trees and shrubs. No tall pines can be found on Malden. This aside, Malden is still a most picturesque island worth of many sightseeing tours.
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 Arma 3 patch 1.72 introduced [Malden 2035](Malden_2035 "Malden 2035") to the game, a new take on the original island.
 
@@ -39,7 +39,7 @@ The airfield on Malden is more protected than those on any other island. Secured
 
 ### Terrain & Foliage
 
-[![](_wikidata_images_thumb_d_db_malden_4.jpg_200px-malden_4.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Cliff
 

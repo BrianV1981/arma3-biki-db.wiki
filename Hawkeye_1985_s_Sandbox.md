@@ -1,4 +1,4 @@
-< [Hawkeye 1985](offline_stub "User:Hawkeye 1985")(Redirected from [Hawkeye 1985's Sandbox](index "Hawkeye 1985's Sandbox"))  
+< [Hawkeye 1985](offline_stub "User:Hawkeye 1985")(Redirected from [Hawkeye 1985's Sandbox](offline_stub "Hawkeye 1985's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

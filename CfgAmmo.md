@@ -1,4 +1,4 @@
-(Redirected from [CfgAmmo](index "CfgAmmo"))  
+(Redirected from [CfgAmmo](offline_stub "CfgAmmo"))  
 
 Categories: [Clarification needed](offline_stub "Category:Clarification needed")[Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
 
@@ -72,7 +72,7 @@ class myAmmo : BulletCore
 
 ### A
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 #### affectedByWind
 

@@ -1,4 +1,4 @@
-< [EMSI](offline_stub "User:EMSI")(Redirected from [EMSI's Sandbox](index "EMSI's Sandbox"))  
+< [EMSI](offline_stub "User:EMSI")(Redirected from [EMSI's Sandbox](offline_stub "EMSI's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

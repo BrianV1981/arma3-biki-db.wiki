@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -31,9 +31,9 @@ Parameters:
 :   vehicle: [Object](Object "Object") - vehicle to populate with crew
 
 Return Value:
-:   [Group](Group "Group") - the group of the created crew (since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94"); before that returned [Nothing](Nothing "Nothing"))
+:   [Group](Group "Group") - the group of the created crew (since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94"); before that returned [Nothing](Nothing "Nothing"))
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### Syntax 2
 
@@ -47,7 +47,7 @@ Parameters:
 Return Value:
 :   [Group](Group "Group") - the group of the created crew or [grpNull](grpNull "grpNull")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### Syntax 3
 
@@ -89,7 +89,7 @@ See also:
 
 [SilentSpike](offline_stub "User:SilentSpike") - [c](offline_stub "Special:Contributions/SilentSpike")
 :   Posted on Aug 20, 2014 - 14:01 (UTC)
-:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
 
     As of Arma 3 v1.26 the command will work on non-empty vehicles. If any of the crew defined in config are missing they will be added.
 

@@ -1,4 +1,4 @@
-(Redirected from [expression](index "expression"))  
+(Redirected from [expression](offline_stub "expression"))  
 
 Category: [Syntax](offline_stub "Category:Syntax")
 

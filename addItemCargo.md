@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -22,7 +22,7 @@ Syntax:
 Parameters:
 :   box: [Object](Object "Object")
 :   item: [String](String "String")
-:   count: [Number](Number "Number") - number of items to add; [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") a negative value removes items
+:   count: [Number](Number "Number") - number of items to add; [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") a negative value removes items
 
 Return Value:
 :   [Nothing](Nothing "Nothing")

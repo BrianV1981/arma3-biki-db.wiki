@@ -1,4 +1,4 @@
-< [Game Cat](offline_stub "User:Game Cat")(Redirected from [Game Cat's Sandbox](index "Game Cat's Sandbox"))  
+< [Game Cat](offline_stub "User:Game Cat")(Redirected from [Game Cat's Sandbox](offline_stub "Game Cat's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

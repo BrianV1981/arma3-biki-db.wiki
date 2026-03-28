@@ -1,8 +1,8 @@
-(Redirected from [Multiplayer framework](index "Multiplayer framework"))  
+(Redirected from [Multiplayer framework](offline_stub "Multiplayer framework"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 This page is about Arma 2 and does not apply to Arma 3. In Arma 3, use [remoteExec](remoteExec "remoteExec") or [remoteExecCall](remoteExecCall "remoteExecCall").
 

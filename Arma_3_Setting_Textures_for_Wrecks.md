@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Setting Textures for Wrecks](index "Arma 3 Setting Textures for Wrecks"))  
+(Redirected from [Arma 3 Setting Textures for Wrecks](offline_stub "Arma 3 Setting Textures for Wrecks"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 

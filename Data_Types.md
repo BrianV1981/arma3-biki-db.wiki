@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Data Types](index "Data Types"))
+(Redirected from [Data Types](offline_stub "Data Types"))
 
 | Type | Introduced with | | | |
 | --- | --- | --- | --- | --- |

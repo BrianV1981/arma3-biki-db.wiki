@@ -1,4 +1,4 @@
-(Redirected from [Ambient Civilian Vehicles](index "Ambient Civilian Vehicles"))  
+(Redirected from [Ambient Civilian Vehicles](offline_stub "Ambient Civilian Vehicles"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 

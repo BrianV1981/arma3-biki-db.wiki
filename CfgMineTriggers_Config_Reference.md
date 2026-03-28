@@ -1,4 +1,4 @@
-(Redirected from [CfgMineTriggers Config Reference](index "CfgMineTriggers Config Reference"))  
+(Redirected from [CfgMineTriggers Config Reference](offline_stub "CfgMineTriggers Config Reference"))  
 
 Categories: [To-do](offline_stub "Category:To-do")[Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 

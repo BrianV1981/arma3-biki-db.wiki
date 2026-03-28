@@ -1,11 +1,11 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![](_wikidata_images_thumb_6_65_A3_BIS_fnc_target.jpg_300px-A3_BIS_fnc_target.jpg)](offline_stub)
+:   [![](offline_stub)](offline_stub)
 
     Target Board display
 

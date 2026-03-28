@@ -1,4 +1,4 @@
-< [Itim tuko](offline_stub "User:Itim tuko")(Redirected from [Itim tuko's Sandbox](index "Itim tuko's Sandbox"))  
+< [Itim tuko](offline_stub "User:Itim tuko")(Redirected from [Itim tuko's Sandbox](offline_stub "Itim tuko's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -147,7 +147,7 @@ replaced with Replace_Text extension*
 * 🔒 **archived** <https://www.mediawiki.org/wiki/Extension:IconLink>
 * 📦 **comes with MediaWiki 1.21+** <https://www.mediawiki.org/wiki/Extension:ImageMap>
 * 📦 **comes with MediaWiki 1.21+** <https://www.mediawiki.org/wiki/Extension:InputBox>
-* 🔓 **unmaintained and [replaced](Extension_BIKI_Helper "Extension:BIKI Helper")** <https://www.mediawiki.org/wiki/Extension:JSpoiler>
+* 🔓 **unmaintained and [replaced](offline_stub "Extension:BIKI Helper")** <https://www.mediawiki.org/wiki/Extension:JSpoiler>
 * <https://www.mediawiki.org/wiki/Extension:Labeled_Section_Transclusion>
 * 📦 **comes with MediaWiki 1.18+** <https://www.mediawiki.org/wiki/Extension:ParserFunctions> *$wgPFEnableStringFunctions is set to TRUE to provide functionality of <https://www.mediawiki.org/wiki/Extension:StringFunctions>*
 * 📦 **comes with MediaWiki 1.21+** <https://www.mediawiki.org/wiki/Extension:Poem>

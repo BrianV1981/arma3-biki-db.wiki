@@ -1,4 +1,4 @@
-(Redirected from [Guidelines](index "Guidelines"))  
+(Redirected from [Guidelines](offline_stub "Guidelines"))  
 
 Category: [Bohemia Interactive Community:Policies](offline_stub "Category:Bohemia Interactive Community:Policies")
 
@@ -6,7 +6,7 @@ As with any good public internet place, rules and guidelines help maintain order
 
 ⓘ
 
-User behaviour is regulated by general BI [Rules](Bohemia_Interactive_Community_Rules "Bohemia Interactive Community:Rules").
+User behaviour is regulated by general BI [Rules](offline_stub "Bohemia Interactive Community:Rules").
 
 ## Content Guidelines
 
@@ -82,7 +82,7 @@ When creating new categories or articles, consider the naming convention to be u
 
 The namespace must be considered:
 
-* if the game has a namespace, use it: [DayZ:Unusual Process Exit](DayZ_Unusual_Process_Exit "DayZ:Unusual Process Exit")
+* if the game has a namespace, use it: [DayZ:Unusual Process Exit](offline_stub "DayZ:Unusual Process Exit")
 * otherwise, use the game name with a space: [Arma 3: Unusual Process Exit](Arma_3__Unusual_Process_Exit "Arma 3: Unusual Process Exit")
 
 ⓘ

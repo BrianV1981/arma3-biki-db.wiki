@@ -1,4 +1,4 @@
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 Hover & click on the images for description
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Set the simulated mass of an object attached to a rope.
 
-    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
     This command is not present in Arma 3. Use [setMass](setMass "setMass") instead.
 

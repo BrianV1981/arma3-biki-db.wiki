@@ -50,7 +50,7 @@ This is the distance between elevation vertices. For Sahrani, it is **10**×**10
 **Map size**  
 Sahrani has cell size 10m and grid size **2048**×**2048** cells, the resulting map has a size of **20480**×**20480** meters. Since resolutions of texture and mask was 1**px**/1**m**, the bitmap for Sahrani was **20480'**×**20480** pixels.
 
-[![](_wikidata_images_thumb_9_92_Jnn_demo_sahrani_satellite_grid.jpg_150px-Jnn_demo_sahrani_satellite_grid.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 South Sahrani (demo)
 
@@ -174,13 +174,13 @@ Sahrani map consists of these basic surface types:
 
 In the transition of southern and northern part (Corazol), there are squares with simultaneous occurrence of both basic grass surfaces, which limited the use of further surface types. Only additional surfaces used were basic sand and urban texture; see images for further illustration of surfaces layout.
 
-* [![Corazol City mask](_wikidata_images_thumb_2_22_Jnn_corazol_mask.jpg_270px-Jnn_corazol_mask.jpg)](offline_stub "Corazol City mask")
+* [![Corazol City mask](offline_stub)](offline_stub "Corazol City mask")
 
   Corazol City mask
-* [![Corazol City texture](_wikidata_images_thumb_1_1d_Jnn_corazol_satellite.jpg_270px-Jnn_corazol_satellite.jpg)](offline_stub "Corazol City texture")
+* [![Corazol City texture](offline_stub)](offline_stub "Corazol City texture")
 
   Corazol City texture
-* [![Corazol City ingame](_wikidata_images_thumb_e_e7_Jnn_corazol_ingamemask.jpg_270px-Jnn_corazol_ingamemask.jpg)](offline_stub "Corazol City ingame")
+* [![Corazol City ingame](offline_stub)](offline_stub "Corazol City ingame")
 
   Corazol City ingame
 
@@ -206,13 +206,13 @@ It is important to watch the extent and number of surfaces in squares, especiall
 
 Images show how the texture squares overlap and where it is necessary to watch for material combinations on adjacent squares:
 
-* [![Texture overlap 1](_wikidata_images_thumb_8_8c_Jnn_texture_overlap_step1.jpg_270px-Jnn_texture_overlap_step1.jpg)](offline_stub "Texture overlap 1")
+* [![Texture overlap 1](offline_stub)](offline_stub "Texture overlap 1")
 
   Texture overlap 1
-* [![Texture overlap 2](_wikidata_images_thumb_a_a2_Jnn_texture_overlap_step2.jpg_270px-Jnn_texture_overlap_step2.jpg)](offline_stub "Texture overlap 2")
+* [![Texture overlap 2](offline_stub)](offline_stub "Texture overlap 2")
 
   Texture overlap 2
-* [![Mask overlap 3](_wikidata_images_thumb_e_ec_Jnn_texture_overlap_step3.jpg_270px-Jnn_texture_overlap_step3.jpg)](offline_stub "Mask overlap 3")
+* [![Mask overlap 3](offline_stub)](offline_stub "Mask overlap 3")
 
   Mask overlap 3
 

@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgGroups](index "Arma 3 CfgGroups"))  
+(Redirected from [Arma 3 CfgGroups](offline_stub "Arma 3 CfgGroups"))  
 
 Category: [CfgGroups](offline_stub "Category:CfgGroups")
 

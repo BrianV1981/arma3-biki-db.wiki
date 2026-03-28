@@ -1,4 +1,4 @@
-(Redirected from [Ylands MIDI track](index "Ylands MIDI track"))  
+(Redirected from [Ylands MIDI track](offline_stub "Ylands MIDI track"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")
 
@@ -42,7 +42,7 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 3. Go to Input / Codecs -> Audio Codecs -> FluidSynth
 4. Click browse next to the "SoundFont" editbox and select the MIDI bank SF2 file.
 
-* [![VLC](_wikidata_images_thumb_a_ab_Ylands-Editor-MIDI_1.png_120px-Ylands-Editor-MIDI_1.png)](offline_stub "VLC")
+* [![VLC](offline_stub)](offline_stub "VLC")
 
   VLC
 
@@ -57,14 +57,14 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * This is a notation based program so you will input notes into staves. This is recommended for those who have music theory knowledge.
 * First off, you can select a MIDI bank that the program will use. Folder that contains MIDI bank (unzipped) should be copied into C:\Users\admin\Documents\MuseScore3\SoundFonts. Or you can change folder where the program searches for MIDI bank in Edit - Preferences - General and there you will see SoundFonts row.
 
-* [![Settings](_wikidata_images_thumb_0_05_Ylands-Editor-MuseScore1.png_120px-Ylands-Editor-MuseScore1.png)](offline_stub "Settings")
+* [![Settings](offline_stub)](offline_stub "Settings")
 
   Settings
 
 * Set up your instruments via Edit - Instruments. Simply find and add the desired instrument and select a proper clef for it.
 * Next, it is important to have a mixer opened. Open it via View - Mixer or F10. It is opened on the right side and it shares a window with Inspector. Inspector is used only occasionally and contains info about a note. You can either close it or collapse its rows (if you have a note selected). I recommend doing it so that you can see name of tracks in the bottom of mixer.
 
-* [![Mixer](_wikidata_images_thumb_5_54_Ylands-Editor-MuseScore2.png_55px-Ylands-Editor-MuseScore2.png)](offline_stub "Mixer")
+* [![Mixer](offline_stub)](offline_stub "Mixer")
 
   Mixer
 
@@ -80,7 +80,7 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * It's a piano roll based program, inserted notes are "boxes". It is more friendly to those who don't know note names and don't know basic music theory.
 * Open your MIDI file and set up your instruments - click on the Channels tab on the right side.
 
-* [![Instruments](_wikidata_images_thumb_7_7c_Ylands-Editor-MidiEditor1.png_92px-Ylands-Editor-MidiEditor1.png)](offline_stub "Instruments")
+* [![Instruments](offline_stub)](offline_stub "Instruments")
 
   Instruments
 
@@ -88,27 +88,27 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * In case of this editor, percussion channel is number 9. So if you want to use percussion, you this channel and leave the default sound there.
 * Then add and edit tracks. Each track can have its custom name and a specified colour. When you select a track, you can specify its channel in the bottom right corner.
 
-* [![Events](_wikidata_images_thumb_3_33_Ylands-Editor-MidiEditor2.png_120px-Ylands-Editor-MidiEditor2.png)](offline_stub "Events")
+* [![Events](offline_stub)](offline_stub "Events")
 
   Events
 
 * Then you can start typing in notes (events). Be sure to have selected the track that you want your notes in.
 * In the top, you have the tools to either create new events (notes) or delete them. You can also turn on "Magnet". This will ensure that when you switch to "Standard tool" and you move with notes, they will snap to beats.
 
-* [![Tools](_wikidata_images_e_e8_Ylands-Editor-MidiEditor3.png)](offline_stub "Tools")
+* [![Tools](offline_stub)](offline_stub "Tools")
 
   Tools
 
 * If you want all your new notes played exactly on beats, you can do so by selecting the group of notes ("Select Events" tool) and then clicking on "Quantify selection". This will move notes to the closest half-beat border.
 * You can change note's track routing by clicking on the note and then in the right section double click on "Track".
 
-* [![Events](_wikidata_images_thumb_c_c8_Ylands-Editor-MidiEditor4.png_114px-Ylands-Editor-MidiEditor4.png)](offline_stub "Events")
+* [![Events](offline_stub)](offline_stub "Events")
 
   Events
 
 * Below your piano roll is a place for MIDI parameters. These parameters are either for the whole song or for individual notes.
 
-* [![Piano roll](_wikidata_images_thumb_1_1a_Ylands-Editor-MidiEditor5.png_120px-Ylands-Editor-MidiEditor5.png)](offline_stub "Piano roll")
+* [![Piano roll](offline_stub)](offline_stub "Piano roll")
 
   Piano roll
 
@@ -122,13 +122,13 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * Free version supports only VST1 plug-in interface, not VST2 and VST3. I will elaborate more on a very useful plug-in for you further down.
 * In Music Maker, you can have only one tempo and beat signature for your composition. It can be set up in the transport control.
 
-* [![Transport control](_wikidata_images_thumb_4_4e_Ylands-Editor-MAGIX1.png_120px-Ylands-Editor-MAGIX1.png)](offline_stub "Transport control")
+* [![Transport control](offline_stub)](offline_stub "Transport control")
 
   Transport control
 
 * Right clicking in a track will give you an option to create a new MIDI object.
 
-* [![New MIDI](_wikidata_images_thumb_7_7b_Ylands-Editor-MAGIX2.png_120px-Ylands-Editor-MAGIX2.png)](offline_stub "New MIDI")
+* [![New MIDI](offline_stub)](offline_stub "New MIDI")
 
   New MIDI
 
@@ -136,27 +136,27 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * In the top, you have the option to change grid quantization value - it will divide each bar into specified number of beats. The second button indicates how short or long notes you want to put in, if you leave it with hash tag, you will place the same length of notes as the grid.
 * The Q number means quantization - if you recorded notes that are off the beat, it will automatically move all selected notes into nearest beat border, depending on your grid quantization value. If no note is selected, then quantization will apply to whole MIDI object.
 
-* [![Quantization](_wikidata_images_thumb_b_b7_Ylands-Editor-MAGIX3.png_120px-Ylands-Editor-MAGIX3.png)](offline_stub "Quantization")
+* [![Quantization](offline_stub)](offline_stub "Quantization")
 
   Quantization
 
 * Then you have multiple tools for putting in notes.
 * Most useful are the first two - Selection and Note Pencil. With Selection you can select multiple notes and then copy or duplicate them, move, quantize, delete or transpose up or down (with keyboard arrows). Note Pencil makes notes of a specified length but if you hold down left mouse button and slide your mouse, you can prolong the note.
 
-* [![Tools](_wikidata_images_thumb_d_d4_Ylands-Editor-MAGIX4.png_120px-Ylands-Editor-MAGIX4.png)](offline_stub "Tools")
+* [![Tools](offline_stub)](offline_stub "Tools")
 
   Tools
 
 * You can also open Velocity/Controller Editor in the top. This will bring up a window, where you can specify various MIDI parameters. Under the piano roll you can switch tools for controlling MIDI parameters and also change which parameter is shown.
 * Most important are Velocity, which controls how loud is the note from the beginning and Volume. With that you can change note volume during its progress. If any parameter was altered in the selected MIDI object, a star * will be shown next to the parameter.
 
-* [![Parameters](_wikidata_images_thumb_6_65_Ylands-Editor-MAGIX5.png_120px-Ylands-Editor-MAGIX5.png)](offline_stub "Parameters")
+* [![Parameters](offline_stub)](offline_stub "Parameters")
 
   Parameters
 
 * You can work with MIDI objects in the track view freely as you want. They show a representation of MIDI notes inside of them. After selecting it, you can copy paste it, duplicate (Ctrl + D), move or delete it. You can also prolong or shorten the MIDI object by going with your mouse on the beginning or end of the object. It is also possible to open a MIDI object, select any or all (Ctrl + A) notes, copy them and then open a different MIDI object and paste these notes in.
 
-* [![MIDI object](_wikidata_images_thumb_c_c7_Ylands-Editor-MAGIX6.png_120px-Ylands-Editor-MAGIX6.png)](offline_stub "MIDI object")
+* [![MIDI object](offline_stub)](offline_stub "MIDI object")
 
   MIDI object
 
@@ -170,7 +170,7 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * Before mentioned Music Maker will see this plug-in and you will be able to use it when composing in Music Maker.
 * However it's still only a sound. In order to write in the MIDI file which instrument it should always play, it needs to be saved in the file. If your DAW cannot do it, you have to open your MIDI file in one of the above mentioned MIDI editors and assign instruments to channels. Some DAWs, like any version of MAGIX Samplitude ( <https://www.magix.com/int/music/samplitude/> ) is able to do it. In the Track editor under MIDI, you can specify MIDI program:
 
-* [![Track editor](_wikidata_images_thumb_e_e5_Ylands-Editor-Sforzando1.png_120px-Ylands-Editor-Sforzando1.png)](offline_stub "Track editor")
+* [![Track editor](offline_stub)](offline_stub "Track editor")
 
   Track editor
 
@@ -183,7 +183,7 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 | [Editor](offline_stub "Category:Editor: How To") | [Animated objects](Ylands_Animated_objects "Ylands:Animated objects"), [Custom UI](Ylands_Custom_UI_-_Edit_layout "Ylands:Custom UI - Edit layout"), [Entity welding](Ylands_Entity_welding "Ylands:Entity welding"), [Game export](Ylands_Game_export "Ylands:Game export"), [Game ID](Ylands_Change_Game_ID "Ylands:Change Game ID"), [Monetization](Ylands_Monetization_description "Ylands:Monetization description"), MIDI music, [Optimizations](Ylands_Best_practices "Ylands:Best practices"), [Common Problems](Ylands_Common_problems_FAQ "Ylands:Common problems FAQ"), [FAQ](Ylands_Editor_FAQ "Ylands:Editor FAQ") |
 | [Script](offline_stub "Category:Script: How To") | [Introduction](Ylands_Visual_scripting_introduction "Ylands:Visual scripting introduction"), [Conventions](Ylands_Script_conventions "Ylands:Script conventions"), [Client script](Ylands_Client_Script "Ylands:Client Script"), [Text scripting](Ylands_Text_scripting_introduction "Ylands:Text scripting introduction"), [Custom controls](Ylands_Game_logic_-_Custom_controls "Ylands:Game logic - Custom controls"), [Custom controller](Ylands_Game_logic_-_Controller "Ylands:Game logic - Controller"), [Storage Data](Ylands_Persistent_Storage "Ylands:Persistent Storage"), [Game set](Ylands_Game_set "Ylands:Game set"), [Leaderboards](Ylands_Leaderboards "Ylands:Leaderboards"), [Matchmaking](Ylands_Matchmaking "Ylands:Matchmaking"), [Map markers](Ylands_Map_markers "Ylands:Map markers") |
 | [Game logic](offline_stub "Category:Game Logic") | [AI Behaviour](Ylands_Game_logic_-_AI_Behavior "Ylands:Game logic - AI Behavior"), [Ask Player](Ylands_Game_logic_-_Ask_Player "Ylands:Game logic - Ask Player"), [Controller](Ylands_Game_logic_-_Controller "Ylands:Game logic - Controller"), [Custom Camera](Ylands_Game_logic_-_Custom_Camera "Ylands:Game logic - Custom Camera"), [Custom Controls](Ylands_Game_logic_-_Custom_controls "Ylands:Game logic - Custom controls"), [Custom HUD](Ylands_Game_logic_-_Custom_HUD "Ylands:Game logic - Custom HUD"), [Custom Window](Ylands_Game_logic_-_Custom_window "Ylands:Game logic - Custom window"), [Data Set](Ylands_Game_logic_-_Data_set "Ylands:Game logic - Data set"), [Dialogue](Ylands_Game_logic_-_Dialogue "Ylands:Game logic - Dialogue"), [Entity Label](Ylands_Game_logic_-_Entity_label "Ylands:Game logic - Entity label"), [Entity Storage](Ylands_Game_logic_-_Entity_storage "Ylands:Game logic - Entity storage"), [Entity Template](Ylands_Game_logic_-_Entity_template "Ylands:Game logic - Entity template"), [Environment](Ylands_Game_logic_-_Environment "Ylands:Game logic - Environment"), [Event Listener](Ylands_Game_logic_-_Event_listener "Ylands:Game logic - Event listener"), [Game Logic Label](Ylands_Game_logic_-_Logic_label "Ylands:Game logic - Logic label"), [Game Logic Storage](Ylands_Game_logic_-_Game_logic_storage "Ylands:Game logic - Game logic storage"), [Game Logic Template](Ylands_Game_logic_-_Game_logic_template "Ylands:Game logic - Game logic template"), [Global Storage](Ylands_Game_logic_-_Global_storage "Ylands:Game logic - Global storage"), [Group Template](Ylands_Game_logic_-_Group_template "Ylands:Game logic - Group template"), [Image Library](Ylands_Game_logic_-_Custom_Image_Library "Ylands:Game logic - Custom Image Library"), [Impassable Barrier](Ylands_Game_logic_-_Impassable_barrier "Ylands:Game logic - Impassable barrier"), [Light](Ylands_Game_logic_-_Light "Ylands:Game logic - Light"), [Melee Attack Effect](Ylands_Game_logic_-_Melee_attack_effect "Ylands:Game logic - Melee attack effect"), [Particle Effect](Ylands_Game_logic_-_Particle_effect "Ylands:Game logic - Particle effect"), [Particle Template](Ylands_Game_logic_-_Particle_template "Ylands:Game logic - Particle template"), [Path](Ylands_Game_logic_-_Path "Ylands:Game logic - Path"), [Play Area](Ylands_Game_logic_-_Play_area "Ylands:Game logic - Play area"), [Player Role](Ylands_Game_logic_-_Player_role "Ylands:Game logic - Player role"), [Player Team](Ylands_Game_logic_-_Player_team "Ylands:Game logic - Player team"), [Position Animator](Ylands_Game_logic_-_Animator_position "Ylands:Game logic - Animator position"), [Post Process](Ylands_Game_logic_-_Custom_Post_Process "Ylands:Game logic - Custom Post Process"), [Reference Point](Ylands_Game_logic_-_Reference_point "Ylands:Game logic - Reference point"), [Resource](Ylands_Game_logic_-_Resource "Ylands:Game logic - Resource"), [Rotation Animator](Ylands_Game_logic_-_Animator_rotation "Ylands:Game logic - Animator rotation"), [Script Module](Ylands_Game_logic_-_Script_Module "Ylands:Game logic - Script Module"), [Skill](Ylands_Game_logic_-_Skill "Ylands:Game logic - Skill"), [Sound Effect](Ylands_Game_logic_-_Sound_effect "Ylands:Game logic - Sound effect"), [Spawn Point](Ylands_Game_logic_-_Spawn_point "Ylands:Game logic - Spawn point"), [Time Trigger](Ylands_Game_logic_-_Time_trigger "Ylands:Game logic - Time trigger"), [Transaction](Ylands_Game_logic_-_Transaction "Ylands:Game logic - Transaction"), [Trigger Zone](Ylands_Game_logic_-_Trigger_zone "Ylands:Game logic - Trigger zone"), [Voice Chat Channel](Ylands_Game_logic_-_Voice_Chat_Channel "Ylands:Game logic - Voice Chat Channel"), [Water Volume](Ylands_Game_logic_-_Water_volume "Ylands:Game logic - Water volume") |
-| [Script tiles](offline_stub "Category:Instructions") | [Game](Ylands_Tile_Category_-_Game "Ylands:Tile Category - Game"), [Entities](Ylands_Tile_Category_-_Entities "Ylands:Tile Category - Entities"), [Game Logic](Ylands_Tile_Category_-_Game_Logic "Ylands:Tile Category - Game Logic"), [Logic](Ylands_Tile_Category_-_Logic "Ylands:Tile Category - Logic"), [Loops](Ylands_Tile_Category_-_Loops "Ylands:Tile Category - Loops"), [Instructions](Ylands_Tile_Category_-_Instructions "Ylands:Tile Category - Instructions"), [Number](Ylands_Tile_Category_-_Number "Ylands:Tile Category - Number"), [Vector](Ylands_Tile_Category_-_Vector "Ylands:Tile Category - Vector"), [Color](Ylands_Tile_Category_-_Color "Ylands:Tile Category - Color"), [String](Ylands_Tile_Category_-_String "Ylands:Tile Category - String"), [Array](Ylands_Tile_Category_-_Array "Ylands:Tile Category - Array") |
+| [Script tiles](offline_stub "Category:Instructions") | [Game](offline_stub "Ylands:Tile Category - Game"), [Entities](offline_stub "Ylands:Tile Category - Entities"), [Game Logic](offline_stub "Ylands:Tile Category - Game Logic"), [Logic](offline_stub "Ylands:Tile Category - Logic"), [Loops](offline_stub "Ylands:Tile Category - Loops"), [Instructions](offline_stub "Ylands:Tile Category - Instructions"), [Number](offline_stub "Ylands:Tile Category - Number"), [Vector](offline_stub "Ylands:Tile Category - Vector"), [Color](offline_stub "Ylands:Tile Category - Color"), [String](offline_stub "Ylands:Tile Category - String"), [Array](offline_stub "Ylands:Tile Category - Array") |
 | [Misc](offline_stub "Category:Ylands: How To") | [WIKI FAQ](Ylands_WIKI_FAQ "Ylands:WIKI FAQ") |
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Ylands:MIDI_track&oldid=340267>"

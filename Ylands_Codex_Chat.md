@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Chat](index "Ylands Codex Chat"))
+(Redirected from [Ylands Codex Chat](offline_stub "Ylands Codex Chat"))
 
 You can talk to the ylanders by using in-game chat. Open chat by Enter.
 

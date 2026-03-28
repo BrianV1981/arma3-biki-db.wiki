@@ -1,4 +1,4 @@
-< [Worldeater](offline_stub "User:Worldeater")(Redirected from [Worldeater's Sandbox](index "Worldeater's Sandbox"))  
+< [Worldeater](offline_stub "User:Worldeater")(Redirected from [Worldeater's Sandbox](offline_stub "Worldeater's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

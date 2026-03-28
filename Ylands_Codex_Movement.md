@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Movement](index "Ylands Codex Movement"))
+(Redirected from [Ylands Codex Movement](offline_stub "Ylands Codex Movement"))
 
 ##### Basic movement:
 

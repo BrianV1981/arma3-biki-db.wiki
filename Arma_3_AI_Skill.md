@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 AI Skill](index "Arma 3 AI Skill"))  
+(Redirected from [Arma 3 AI Skill](offline_stub "Arma 3 AI Skill"))  
 
 Category: [AI](offline_stub "Category:AI")
 
@@ -6,7 +6,7 @@ Category: [AI](offline_stub "Category:AI")
 
 Some information on this page were not confirmed by Bohemia Interactive!
 
-[![](_wikidata_images_thumb_a_a5_AI_skill_and_level.png_300px-AI_skill_and_level.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 AI skill/level/final skill
 
@@ -20,7 +20,7 @@ Additionally each sub-skill is then interpolated with the values set in CfgAISki
 
 ### Players
 
-[![](_wikidata_images_thumb_e_e8_A3_AISkill_Options.jpg_300px-A3_AISkill_Options.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Difficulty Menu
 
@@ -34,7 +34,7 @@ Changing the AI difficulty settings during a scenario will have no effect until 
 
 ### Scenario Designers
 
-[![](_wikidata_images_thumb_f_f9_A3_AISkill_EdenEditor.jpg_300px-A3_AISkill_EdenEditor.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Skill setting in [Eden Editor](offline_stub "Category:Eden Editor")
 
@@ -76,7 +76,7 @@ They can be changed by a mod for example.
 
 ### Example
 
-[![](_wikidata_images_thumb_b_b0_CfgAISkill.jpg_300px-CfgAISkill.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Interpolation with vanilla A3 CfgAISkill
 

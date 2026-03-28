@@ -1,4 +1,4 @@
-< [Burnix](offline_stub "User:Burnix")(Redirected from [Burnix's Sandbox](index "Burnix's Sandbox"))  
+< [Burnix](offline_stub "User:Burnix")(Redirected from [Burnix's Sandbox](offline_stub "Burnix's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
@@ -8,7 +8,7 @@ It is your personal place to experiment with wiki code, keep notes, and to store
 
 Feel free to change, replace, or delete whatever is in here.
 
-Please keep in mind to follow the rules you can find in the  [Guidelines](Bohemia_Interactive_Community_Guidelines "Bohemia Interactive Community:Guidelines"), especially sign your comments with --[[User:Kronzky|Kronzky]] 03:27, 16 August 2006 (CEST) and write in English only.
+Please keep in mind to follow the rules you can find in the  [Guidelines](offline_stub "Bohemia Interactive Community:Guidelines"), especially sign your comments with --[[User:Kronzky|Kronzky]] 03:27, 16 August 2006 (CEST) and write in English only.
 
 ---
 

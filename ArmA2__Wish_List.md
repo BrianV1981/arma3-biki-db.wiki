@@ -1,4 +1,4 @@
-(Redirected from [ArmA2: Wish List](index "ArmA2: Wish List"))  
+(Redirected from [ArmA2: Wish List](offline_stub "ArmA2: Wish List"))  
 
 Category: [Arma 2](offline_stub "Category:Arma 2")
 

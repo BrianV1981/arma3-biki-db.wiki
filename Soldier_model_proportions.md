@@ -1,8 +1,8 @@
-(Redirected from [Soldier model proportions](index "Soldier model proportions"))  
+(Redirected from [Soldier model proportions](offline_stub "Soldier model proportions"))  
 
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 See also [Arma 3: Environment Metrics](Arma_3__Environment_Metrics "Arma 3: Environment Metrics").
 
@@ -17,7 +17,7 @@ Think and compare:
 * railing height, altitude of door's handle, power switches and sockets
 * dwarf walls between 50 to 90 cm are crossable by step over special move
 
-[![ergonometrieVojaka.jpg](_wikidata_images_6_68_ergonometrieVojaka.jpg)](offline_stub)
+[![ergonometrieVojaka.jpg](offline_stub)](offline_stub)
 
 *max. cylinder width: 0.9m*
 

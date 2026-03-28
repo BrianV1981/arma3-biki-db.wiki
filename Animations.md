@@ -1,6 +1,6 @@
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Operation Flashpoint: Elite: Modelling](offline_stub "Category:Operation Flashpoint: Elite: Modelling")[ArmA: Armed Assault: Addon Editing](offline_stub "Category:ArmA: Armed Assault: Addon Editing")
 
-[![](_wikidata_images_thumb_4_44_AnimatedDoors.jpg_200px-AnimatedDoors.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Car with animated doors & trunk
 

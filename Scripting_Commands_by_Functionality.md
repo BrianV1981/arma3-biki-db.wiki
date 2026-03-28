@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Scripting Commands by Functionality](index "Scripting Commands by Functionality"))
+(Redirected from [Scripting Commands by Functionality](offline_stub "Scripting Commands by Functionality"))
 
 | Command Group | Description | Examples | Only for | #Commands / #Subcategories |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@
 | [GUI Control - ListBox](offline_stub "Category:Command Group: GUI Control - ListBox") | Commands to manipulate [CT_LISTBOX](CT_LISTBOX "CT LISTBOX") controls. | [lbAdd](lbAdd "lbAdd"), [lbDelete](lbDelete "lbDelete") |  | 40 |
 | [GUI Control - Map](offline_stub "Category:Command Group: GUI Control - Map") | Commands to manipulate [CT_MAP](CT_MAP "CT MAP") and [CT_MAP_MAIN](CT_MAP_MAIN "CT MAP MAIN") controls. | [drawArrow](drawArrow "drawArrow"), [ctrlMapAnimClear](ctrlMapAnimClear "ctrlMapAnimClear") |  | 23 |
 | [GUI Control - Menu](offline_stub "Category:Command Group: GUI Control - Menu") | Commands to manipulate [CT_MENU_STRIP](CT_MENU_STRIP "CT MENU STRIP"), [CT_MENU](CT_MENU "CT MENU"), [CT_CONTEXT_MENU](CT_CONTEXT_MENU "CT CONTEXT MENU") controls. | [menuAdd](menuAdd "menuAdd"), [menuAction](menuAction "menuAction") | Arma 3 | 27 |
-| [GUI Control - Object](offline_stub "Category:Command Group: GUI Control - Object") | Commands to manipulate [CT_OBJECT](CT_OBJECT "CT OBJECT"), [CT_OBJECT_ZOOM](CT_OBJECT_ZOOM "CT OBJECT ZOOM"), [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER"), [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM") controls. | [ctrlModel](ctrlModel "ctrlModel"), [ctrlSetModel](ctrlSetModel "ctrlSetModel") | Arma 3 | 9 |
+| [GUI Control - Object](offline_stub "Category:Command Group: GUI Control - Object") | Commands to manipulate [CT_OBJECT](CT_OBJECT "CT OBJECT"), [CT_OBJECT_ZOOM](offline_stub "CT OBJECT ZOOM"), [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER"), [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM") controls. | [ctrlModel](ctrlModel "ctrlModel"), [ctrlSetModel](ctrlSetModel "ctrlSetModel") | Arma 3 | 9 |
 | [GUI Control - Positioning](offline_stub "Category:Command Group: GUI Control - Positioning") | Commands to position controls. | [safeZoneH](safeZoneH "safeZoneH"), [ctrlSetPosition](ctrlSetPosition "ctrlSetPosition") |  | 28 |
 | [GUI Control - Tree View](offline_stub "Category:Command Group: GUI Control - Tree View") | Commands to manipulate [CT_TREE](CT_TREE "CT TREE") controls. | [tvAdd](tvAdd "tvAdd"), [tvCollapse](tvCollapse "tvCollapse") | Arma 3 | 37 |
 | [HashMap](offline_stub "Category:Command Group: HashMap") | Commands related to [HashMaps](HashMap "HashMap"). | [createHashMapFromArray](createHashMapFromArray "createHashMapFromArray"), [getOrDefault](getOrDefault "getOrDefault") | Arma 3 | 19 |

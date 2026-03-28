@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Flag Textures](index "Flag Textures"))
+(Redirected from [Flag Textures](offline_stub "Flag Textures"))
 
 ## Pages in category "Flag Textures"
 

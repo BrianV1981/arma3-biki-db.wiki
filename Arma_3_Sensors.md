@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sensors](index "Arma 3 Sensors"))  
+(Redirected from [Arma 3 Sensors](offline_stub "Arma 3 Sensors"))  
 
 Category: [Arma 3](offline_stub "Category:Arma 3")
 
@@ -14,7 +14,7 @@ Vehicle and ammo sensors for target detection and tracking.
 
 # User Interface
 
-[![Arma 3 Sensors Sensor Display symbology.png](_wikidata_images_thumb_5_59_Arma_3_Sensors_Sensor_Display_symbology.png_450px-Arma_3_Sensors_Sensor_Display_symbology.png)](offline_stub)
+[![Arma 3 Sensors Sensor Display symbology.png](offline_stub)](offline_stub)
 
 ## Action keybinds (default)
 

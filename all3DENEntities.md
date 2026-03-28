@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Returns an array of all currently placed [Eden Editor entities](Eden_Entity "Eden Entity").
 
-    [![Eden Editor](_wikidata_images_thumb_0_0a_edenEditor_logo.png_48px-edenEditor_logo.png)](offline_stub "Eden Editor")
+    [![Eden Editor](offline_stub)](offline_stub "Eden Editor")
 
     This information is only available in [Eden Editor](offline_stub "Category:Eden Editor"). If used during mission, it will return [[],[],[],[],[],[],[],[-999]].
 

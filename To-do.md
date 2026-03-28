@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [To-do](index "To-do"))
+(Redirected from [To-do](offline_stub "To-do"))
 
 ⓘ
 

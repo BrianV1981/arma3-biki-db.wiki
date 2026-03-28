@@ -1,4 +1,4 @@
-< [Marco-Polo-IV](offline_stub "User:Marco-Polo-IV")(Redirected from [Marco-Polo-IV's Sandbox](index "Marco-Polo-IV's Sandbox"))  
+< [Marco-Polo-IV](offline_stub "User:Marco-Polo-IV")(Redirected from [Marco-Polo-IV's Sandbox](offline_stub "Marco-Polo-IV's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

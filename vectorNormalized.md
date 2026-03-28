@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
 
 Hover & click on the images for description
 
@@ -9,9 +9,9 @@ Description:
 
     ⓘ
 
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") any count of numbers is valid
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") now supports [Vector2D](Vector2D "Vector2D") (z defaulted to 0)
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26") command introduction, only works with [Vector3D](Vector3D "Vector3D")
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") any count of numbers is valid
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") now supports [Vector2D](Vector2D "Vector2D") (z defaulted to 0)
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26") command introduction, only works with [Vector3D](Vector3D "Vector3D")
 
 Groups:
 :   [Math - Vectors](offline_stub "Category:Command Group: Math - Vectors")
@@ -46,7 +46,7 @@ See also:
 
 [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5") - [c](offline_stub "Special:Contributions/ffur2007slx2 5")
 :   Posted on Jul 19, 2014 - 15:13 (UTC)
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26") Algorithm:
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26") Algorithm:
 
     _vector [=](a___b) [x,y,z];
     _result [=](a___b) [x [/](a___b) (<sqrt> (x [^](a___b) 2 [+](_) y [^](a___b) 2 [+](_) z [^](a___b) 2)), y [/](a___b) (<sqrt> (x [^](a___b) 2 [+](_) y [^](a___b) 2 [+](_) z [^](a___b) 2)), z [/](a___b) (<sqrt> (x [^](a___b) 2 [+](_) y [^](a___b) 2 [+](_) z [^](a___b) 2))];

@@ -1,4 +1,4 @@
-(Redirected from [Strings](index "Strings"))  
+(Redirected from [Strings](offline_stub "Strings"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")
 

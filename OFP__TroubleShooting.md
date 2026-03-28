@@ -1,4 +1,4 @@
-(Redirected from [OFP: TroubleShooting](index "OFP: TroubleShooting"))  
+(Redirected from [OFP: TroubleShooting](offline_stub "OFP: TroubleShooting"))  
 
 Category: [Operation Flashpoint: Troubleshooting](offline_stub "Category:Operation Flashpoint: Troubleshooting")
 

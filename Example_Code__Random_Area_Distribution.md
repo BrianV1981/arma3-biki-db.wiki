@@ -1,6 +1,6 @@
 Category: [Example Code](offline_stub "Category:Example Code")
 
-[![](_wikidata_images_thumb_c_ce_ExampleCode_RandomDiscDistribution.png_300px-ExampleCode_RandomDiscDistribution.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 From left to right:
 
@@ -10,14 +10,14 @@ From left to right:
 
 Originally from [Commy2](offline_stub "User:Commy2")'s [sqf.ovh post](https://sqf.ovh/sqf%20math/2018/05/05/generate-a-random-position).
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 ## Arma 3
 
 ⓘ
 
-* _object <getPos> [_distance, _direction] has been introduced in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
-* Gaussian <random> [_min, _mid, _max] has been introduced in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+* _object <getPos> [_distance, _direction] has been introduced in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+* Gaussian <random> [_min, _mid, _max] has been introduced in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 <private> _center [=](a___b) <getPosATL> <player>; // disc center definition
 <private> _radius [=](a___b) 50; // radius definition
@@ -36,13 +36,13 @@ Originally from [Commy2](offline_stub "User:Commy2")'s [sqf.ovh post](https://sq
 <private> _distance [=](a___b) _radius [*](a___b) _randomGauss;
 <private> _position [=](a___b) _center <getPos> [_distance, _angleHalf];
 
-[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.03") [1.03](offline_stub "Category:Introduced with Arma 2 version 1.03")
+[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.03") [1.03](offline_stub "Category:Introduced with Arma 2 version 1.03")
 
 ## Arma 2
 
 ⓘ
 
-* [getPosATL](getPosATL "getPosATL") has been introduced in [![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.03") [1.03](offline_stub "Category:Introduced with Arma 2 version 1.03")
+* [getPosATL](getPosATL "getPosATL") has been introduced in [![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.03") [1.03](offline_stub "Category:Introduced with Arma 2 version 1.03")
 
 <private> ["_center", "_radius", "_angle", "_distance", "_offset", "_position"]; // private definitions
 _center [=](a___b) <getPosATL> <player>; // disc center definition
@@ -58,13 +58,13 @@ _distance [=](a___b) _radius [*](a___b) <sqrt> <random> 1;
 _offset [=](a___b) [<sin> _angle [*](a___b) _distance, <cos> _angle [*](a___b) _distance, 0];
 _position [=](a___b) [_center, _offset] <call> <BIS_fnc_vectorAdd>;
 
-[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00") [![ofpr version.gif](_wikidata_images_f_fe_ofpr_version.gif)](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.85")
+[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00") [![ofpr version.gif](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.85")
 
 ## Armed Assault / Operation Flashpoint: Resistance
 
 ⓘ
 
-* [getPosASL](getPosASL "getPosASL") has been introduced in [![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+* [getPosASL](getPosASL "getPosASL") has been introduced in [![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 <private> ["_center", "_radius", "_angle", "_distance", "_offset", "_position"]; // private definitions
 _center [=](a___b) <getPos> <player>; // disc center definition - getPosASL can be used in Armed Assault
@@ -80,7 +80,7 @@ _distance [=](a___b) _radius [*](a___b) <sqrt> <random> 1;
 _offset [=](a___b) [<sin> _angle [*](a___b) _distance, <cos> _angle [*](a___b) _distance, 0];
 _position [=](a___b) [(_center <select> 0) [+](_) (_offset <select> 0), (_center <select> 1) [+](_) (_offset <select> 1)];
 
-[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
 ## Operation Flashpoint
 

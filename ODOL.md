@@ -1,4 +1,4 @@
-(Redirected from [ODOL](index "ODOL"))  
+(Redirected from [ODOL](offline_stub "ODOL"))  
 Redirect page
 
 Redirect to:

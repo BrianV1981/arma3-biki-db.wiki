@@ -1,4 +1,4 @@
-< [Blackdog](offline_stub "User:Blackdog")(Redirected from [Blackdog's Sandbox](index "Blackdog's Sandbox"))  
+< [Blackdog](offline_stub "User:Blackdog")(Redirected from [Blackdog's Sandbox](offline_stub "Blackdog's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

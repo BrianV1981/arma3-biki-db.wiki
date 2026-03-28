@@ -449,7 +449,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: colored DLC key art without logos or text (these will be super-imposed) and with a darker bottom quarter
   + Recommended effects (vanilla): interlacing / vignette / dirt
 
-[![](_wikidata_images_thumb_1_1c_arma3_cl_artwork.jpg_300px-arma3_cl_artwork.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *artwork*
 
@@ -459,7 +459,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: DLC primary abstract icon as hard white shape(s) and on a transparent background (don't fill the image to the edges, leave a ~25 px margin)
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_d_d7_arma3_cl_picture_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *picture*
 
@@ -469,7 +469,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: as picture but 50% in size
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_8_8d_arma3_cl_logo_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *logo*
 
@@ -479,7 +479,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: as logo but instead of on a transparent background filled with the DLC color
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_a_ae_arma3_cl_logoOver_co.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *logoOver*
 
@@ -489,7 +489,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: as picture but 12.5% in size
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_a_a2_arma3_cl_logoSmall_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *logoSmall*
 
@@ -499,7 +499,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: DLC primary logo on a transparent background
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_thumb_d_df_arma3_cl_logoTitle_ca.png_300px-arma3_cl_logoTitle_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *logoTitle*
 
@@ -516,7 +516,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: an impressive in-game colored overview screenshot to highlight your DLC
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_thumb_4_4a_arma3_cl_overviewPicture_dlc_co.png_300px-arma3_cl_overviewPicture_dlc_co.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *overviewPicture* (DLC)
 
@@ -526,7 +526,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: an impressive in-game colored overview screenshot to highlight your DLC (can be the same as overviewPicture but 50% in size)
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_thumb_8_86_arma3_cl_contentBrowserPicture_co.png_300px-arma3_cl_contentBrowserPicture_co.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *contentBrowserPicture*
 
@@ -536,7 +536,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: an impressive in-game colored overview screenshot to highlight your DLC
   + Recommended effects (vanilla): top half cut out with a transparent background (e.g. removing the sky part of a landscape)
 
-[![](_wikidata_images_thumb_e_ea_arma3_cl_popupMsgPicture_ca.png_300px-arma3_cl_popupMsgPicture_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *popupMsgPicture*
 
@@ -546,7 +546,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: a colored cut out of a premium DLC asset on a transparent background (often captured on monochromatic Render Worlds with Bloom disabled, or in front of a User Texture 3DEN Editor object with a procedural ** color assigned instead of a texture) - don't fill the image to the edges, leave a ~15 px margin)
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_8_85_arma3_cl_infoPage_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *infoPages*
 
@@ -556,7 +556,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: a colored cut out of a premium DLC asset on a transparent background (often captured on monochromatic Render Worlds - don't fill the image to the edges, leave a ~15 px margin)
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_thumb_8_84_arma3_cl_overviewPicture_asset_ca.png_300px-arma3_cl_overviewPicture_asset_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *overviewPicture* (asset)
 
@@ -566,7 +566,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: an impressive in-game colored overview image to promote the spotlight content (fully filled)
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_thumb_7_72_arma3_cl_picture_spotlight_co.png_300px-arma3_cl_picture_spotlight_co.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *picture* (spotlight)
 
@@ -583,7 +583,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: an impressive in-game colored overview screenshot to highlight your DLC
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_thumb_1_18_arma3_cl_overview_FM_co.png_300px-arma3_cl_overview_FM_co.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *overview* (FM)
 
@@ -593,7 +593,7 @@ Check the in-game Config Viewer tool to see more examples of existing configurat
   + Recommended content: as picture but inverse (the icon is alpha, and there is a rounded white tile around it - leaving a ~10 px margin)
   + Recommended effects (vanilla): none
 
-[![](_wikidata_images_b_b1_arma3_cl_image_FM_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *image* (FM)
 

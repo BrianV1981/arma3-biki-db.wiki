@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgVehicles Animals](index "Arma 3 CfgVehicles Animals"))
+(Redirected from [Arma 3 CfgVehicles Animals](offline_stub "Arma 3 CfgVehicles Animals"))
 
 | Arma 3 Assets | |
 | --- | --- |
@@ -34,7 +34,7 @@
 |  | **Goat_random_F** | *Goat* | Civilian | Animals | Terrestrial | Protected |  | [A3_Animals_F_Beta_Goat](Arma_3_CfgPatches_CfgVehicles#a3-animals-f-beta-goat-arma-3-cfgpatches-cfgvehicles) | **Randomization:** No **Camo selections:** 1 |
 |  | **Sheep_random_F** | *Sheep* | Civilian | Animals | Terrestrial | Protected |  | [A3_Animals_F_Beta_Sheep](Arma_3_CfgPatches_CfgVehicles#a3-animals-f-beta-sheep-arma-3-cfgpatches-cfgvehicles) | **Randomization:** No **Camo selections:** 1 |
 
-Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 17:46, 8 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 17:46, 8 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

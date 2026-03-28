@@ -1,4 +1,4 @@
-(Redirected from [Float](index "Float"))
+(Redirected from [Float](offline_stub "Float"))
 
 ## Floating Point Number
 

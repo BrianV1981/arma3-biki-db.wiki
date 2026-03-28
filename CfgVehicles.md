@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [CfgVehicles](index "CfgVehicles"))
+(Redirected from [CfgVehicles](offline_stub "CfgVehicles"))
 
 Were you looking for the [CfgVehicles Config Reference](CfgVehicles_Config_Reference "CfgVehicles Config Reference")?
 

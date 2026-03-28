@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -22,12 +22,12 @@ Syntax:
 :   object addForce [force, position, setUnconscious]
 
 Parameters:
-:   object: [Object](Object "Object") - PhysX object or [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting) unit, in which case the unit must be local and will be [set unconscious](setUnconscious "setUnconscious")
+:   object: [Object](Object "Object") - PhysX object or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting) unit, in which case the unit must be local and will be [set unconscious](setUnconscious "setUnconscious")
 :   force: [Vector3D](Vector3D "Vector3D") - force vector in **world** space; force is expressed in
     [newton-seconds](https://en.wikipedia.org/wiki/Newton-second) (used by [PxForceMode::eIMPULSE](https://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/apireference/files/structPxForceMode))
 :   position: [PositionRelative](Position#positionrelative-position) - relative to object
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 :   setUnconscious: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) only applies to "CAManBase" *object*; set to [false](false "false") to keep the person conscious
 
 Return Value:

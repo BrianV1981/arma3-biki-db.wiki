@@ -213,7 +213,7 @@ This Pack contains several weapons including (Screens [1](http://screensofrp.fre
 
 [OFrP Forums](http://www.arma-fr.net/forum/index.php?showforum=23)
 
-[Contact OFrP](mailto_ofrp_ofrp.net)
+[Contact OFrP](offline_stub)
 
 |  |
 | --- |

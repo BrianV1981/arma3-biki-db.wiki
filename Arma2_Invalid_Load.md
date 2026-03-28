@@ -1,4 +1,4 @@
-(Redirected from [Arma2 Invalid Load](index "Arma2 Invalid Load"))  
+(Redirected from [Arma2 Invalid Load](offline_stub "Arma2 Invalid Load"))  
 
 Category: [Arma 2: Windows Error Reporting](offline_stub "Category:Arma 2: Windows Error Reporting")
 

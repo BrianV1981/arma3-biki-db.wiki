@@ -1,4 +1,4 @@
-< [Sanctuary](offline_stub "User:Sanctuary")(Redirected from [Sanctuary's Sandbox](index "Sanctuary's Sandbox"))  
+< [Sanctuary](offline_stub "User:Sanctuary")(Redirected from [Sanctuary's Sandbox](offline_stub "Sanctuary's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

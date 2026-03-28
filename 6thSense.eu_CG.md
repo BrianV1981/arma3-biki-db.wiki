@@ -1,8 +1,8 @@
-Category: [ArmA: Armed Assault: Addon Configuration](Category_ArmA__Armed_Assault__Addon_Configuration "Category:ArmA: Armed Assault: Addon Configuration")
+Category: [ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")
 
 by [6thSense.eu](6thSense.eu "6thSense.eu")
 
-A view on Configs, by [Sickboy](User_Sickboy "User:Sickboy")   
+A view on Configs, by [Sickboy](offline_stub "User:Sickboy")   
 **under construction**
 
 # Basics
@@ -303,6 +303,6 @@ You can find some more info in my answers here:
 
 Retrieved from "<https://community.bistudio.com/wiki?title=6thSense.eu/CG&oldid=351503>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ArmA: Armed Assault: Addon Configuration](Category_ArmA__Armed_Assault__Addon_Configuration "Category:ArmA: Armed Assault: Addon Configuration")
+* [ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")

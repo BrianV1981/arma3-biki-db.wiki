@@ -1,4 +1,4 @@
-< [Ulzog](offline_stub "User:Ulzog")(Redirected from [Ulzog's Sandbox](index "Ulzog's Sandbox"))  
+< [Ulzog](offline_stub "User:Ulzog")(Redirected from [Ulzog's Sandbox](offline_stub "Ulzog's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

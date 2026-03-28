@@ -1,4 +1,4 @@
-(Redirected from [onPlayerRespawn.sqf](index "onPlayerRespawn.sqf"))  
+(Redirected from [onPlayerRespawn.sqf](offline_stub "onPlayerRespawn.sqf"))  
 
 Categories: [Event Handlers](offline_stub "Category:Event Handlers")[Scripting Topics](offline_stub "Category:Scripting Topics")[Mission Editing](offline_stub "Category:Mission Editing")
 

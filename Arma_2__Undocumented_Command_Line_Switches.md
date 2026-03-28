@@ -1,4 +1,4 @@
-(Redirected from [Arma 2: Undocumented Command Line Switches](index "Arma 2: Undocumented Command Line Switches"))  
+(Redirected from [Arma 2: Undocumented Command Line Switches](offline_stub "Arma 2: Undocumented Command Line Switches"))  
 
 Categories: [Merge Requests](offline_stub "Category:Merge Requests")[To-do](offline_stub "Category:To-do")[Startup Parameters](offline_stub "Category:Startup Parameters")
 

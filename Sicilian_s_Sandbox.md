@@ -1,4 +1,4 @@
-< [Sicilian](offline_stub "User:Sicilian")(Redirected from [Sicilian's Sandbox](index "Sicilian's Sandbox"))  
+< [Sicilian](offline_stub "User:Sicilian")(Redirected from [Sicilian's Sandbox](offline_stub "Sicilian's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

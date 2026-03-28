@@ -1,4 +1,4 @@
-(Redirected from [In-line function](index "In-line function"))  
+(Redirected from [In-line function](offline_stub "In-line function"))  
 
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
@@ -146,7 +146,7 @@ value [=](a___b) <call> <compile> <preprocessFile> "return.sqf";
 
 ### Execution
 
-[![](_wikidata_images_4_46_Function_Execution.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Function Execution Diagram in [scheduled environment](Scheduler#scheduled-environment-scheduler)  
   

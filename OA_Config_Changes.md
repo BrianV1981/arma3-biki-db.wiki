@@ -1,4 +1,4 @@
-(Redirected from [OA:Config Changes](index "OA:Config Changes"))  
+(Redirected from [OA:Config Changes](offline_stub "OA:Config Changes"))  
 
 Category: [ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")
 

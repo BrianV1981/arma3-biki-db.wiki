@@ -1,11 +1,11 @@
 Category: [Disambiguation Pages](offline_stub "Category:Disambiguation Pages")
 
-![Disambiguation](/wikidata/images/6/69/Disambig.png "Disambiguation")
+![Disambiguation](offline_stub "Disambiguation")
 
 This [disambiguation page](offline_stub "Category:Disambiguation Pages") lists articles associated with the same title.
 
 * [CT_OBJECT](CT_OBJECT "CT OBJECT")
-* [CT_OBJECT_ZOOM](CT_OBJECT_ZOOM "CT OBJECT ZOOM")
+* [CT_OBJECT_ZOOM](offline_stub "CT OBJECT ZOOM")
 * [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER")
 * [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM")
 

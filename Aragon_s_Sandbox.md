@@ -1,4 +1,4 @@
-< [Aragon](offline_stub "User:Aragon")(Redirected from [Aragon's Sandbox](index "Aragon's Sandbox"))  
+< [Aragon](offline_stub "User:Aragon")(Redirected from [Aragon's Sandbox](offline_stub "Aragon's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

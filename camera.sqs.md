@@ -1,4 +1,4 @@
-(Redirected from [camera.sqs](index "camera.sqs"))  
+(Redirected from [camera.sqs](offline_stub "camera.sqs"))  
 
 Category: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")
 
@@ -83,7 +83,7 @@ Pressing `V` will cancel the camera view and return back to normal control.
 
 ### Using in Script
 
-Finally, once you have framed your shot, press the Fire key (`Ctrl` key in Operation Flashpoint or ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") in Arma).
+Finally, once you have framed your shot, press the Fire key (`Ctrl` key in Operation Flashpoint or ![Left Mouse Button](offline_stub "Left Mouse Button") in Arma).
 This stores the camera information in the clipboard. You can then press `Alt` + `↹ Tab` to return to the desktop, and paste the camera information into a text-editor such as Notepad using `Ctrl` + `V`.
 Text is also saved into the **clipboard.txt** file in OFP main directory.
 

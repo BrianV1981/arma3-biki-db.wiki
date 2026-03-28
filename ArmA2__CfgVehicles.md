@@ -1,4 +1,4 @@
-(Redirected from [ArmA2: CfgVehicles](index "ArmA2: CfgVehicles"))  
+(Redirected from [ArmA2: CfgVehicles](offline_stub "ArmA2: CfgVehicles"))  
 
 Category: [CfgVehicles](offline_stub "Category:CfgVehicles")
 

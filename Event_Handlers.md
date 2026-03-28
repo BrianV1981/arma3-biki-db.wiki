@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Event Handlers](index "Event Handlers"))
+(Redirected from [Event Handlers](offline_stub "Event Handlers"))
 
 Event handlers are available for various game entities such as [groups](Group "Group"), [displays](Display "Display"), [controls](Control "Control"), [objects](Object "Object") and the mission itself. See [Command Group: Event Handlers](offline_stub "Category:Command Group: Event Handlers") for all related commands.
 

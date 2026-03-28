@@ -1,4 +1,4 @@
-[![argo-logo.png](_wikidata_images_thumb_1_1e_argo-logo.png_30px-argo-logo.png)](offline_stub "Category:Introduced with Argo version 1.00") [1.00](offline_stub "Category:Introduced with Argo version 1.00")
+[![argo-logo.png](offline_stub)](offline_stub "Category:Introduced with Argo version 1.00") [1.00](offline_stub "Category:Introduced with Argo version 1.00")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 

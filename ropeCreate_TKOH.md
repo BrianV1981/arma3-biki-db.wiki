@@ -1,10 +1,10 @@
-(Redirected from [ropeCreate TKOH](index "ropeCreate TKOH"))
+(Redirected from [ropeCreate TKOH](offline_stub "ropeCreate TKOH"))
 
-![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_24px-tkoh_logo_small.png) Take On Helicopters
+![tkoh logo small.png](offline_stub) Take On Helicopters
 
-![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_24px-Arma_3_logo_black.png) Arma 3
+![Arma 3 logo black.png](offline_stub) Arma 3
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 Hover & click on the images for description
 
@@ -63,7 +63,7 @@ See also:
     **Only post proven facts here!**
     [Add Note](https://community.bistudio.com/wiki?title=ropeCreate&action=edit&section=new&preload=Template:Preload/Base&preloadparams%5B%5D=%7B%7Bsubst%3APreload%2FNote%7C1%3D%0D%0A%3C%21--%0D%0A%2A%20Write%20your%20comment%20here%20%28remove%20both%20%22arrows%22%20top%20and%20bottom%29%0D%0A%2A%20Pipe%20signs%20%22%7C%22%20MUST%20be%20written%20%7B%7B%21%7D%7D%0D%0A%2A%20New%20lines%20can%20be%20forced%20with%20%3Cbr%3E%0D%0A%2A%20Please%20-PREVIEW%20YOUR%20ADDITION%20BEFORE%20SAVING-%0D%0A%0D%0A%2A%20Video%20Tutorial%3A%20https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DNtOl1gLz3Fo%0D%0A--%3E%0D%0A%7D%7D&preloadtitle=&summary=New+note&nosummary=true)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -103,10 +103,10 @@ Parameters:
     * ropeEndType: [String](String "String") - type of the rope end (see description)
     * ropeEndDownVector: [String](String "String") or [Array](Array "Array"), either a memory point [String](String "String") or relative vector [Array](Array "Array"). If [String](String "String") is given, then ropeEndDownVector is calculated from toPoint towards ropeEndDownVector memory point
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 :   ropeType: [String](String "String") - (Optional, default "Rope") - rope type, CfgVehicles' classname
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 :   nSegments: [Number](Number "Number") - (Optional, default -1) - number of rope segments (max 63)
 
 Return Value:
@@ -130,10 +130,10 @@ Parameters:
     * ropeEndType: [String](String "String") - type of the rope end (see description)
     * ropeEndDownVector: [Array](Array "Array") - relative vector
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 :   ropeType: [String](String "String") - (Optional, default "Rope") - rope type, CfgVehicles' classname
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 :   nSegments: [Number](Number "Number") - (Optional, default -1) - number of rope segments (max 63)
 
 Return Value:
@@ -179,7 +179,7 @@ See also:
     Their wheels don't turn freely and have a LOT of friction. You'll most likely end up flipping the vehicle over if you try to tow it.  
       
     Also note that ropes can be destroyed/cut by shooting at them.  
-    **Edit:** see [setTowParent](setTowParent "setTowParent") since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")!
+    **Edit:** see [setTowParent](setTowParent "setTowParent") since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")!
 
 [Feint](offline_stub "User:Feint") - [c](offline_stub "Special:Contributions/Feint")
 :   Posted on Jan 04, 2015 - 03:24 (UTC)

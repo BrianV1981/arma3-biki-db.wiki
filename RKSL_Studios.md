@@ -1,6 +1,6 @@
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
-[![RKSL Team Logo](_wikidata_images_f_f9_RKSLbanner1.jpg)](offline_stub "RKSL Team Logo")
+[![RKSL Team Logo](offline_stub)](offline_stub "RKSL Team Logo")
 
 **RKSL Studios** (RKSL) was formed in October 2003 by Rock (aka RockofSL). Working solo until 2005 RKSL released various sets of addons both as RKSL releases and as part of several other Teams. The idea behind RKSL was to create unique addons, recreating objects and vehicles that were not being produced by the mainstream community. That idea is at the core of our new projects
 

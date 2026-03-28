@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Upgrade to Latest Version](index "ArmA: Upgrade to Latest Version"))  
+(Redirected from [ArmA: Upgrade to Latest Version](offline_stub "ArmA: Upgrade to Latest Version"))  
 
 Category: [ArmA: Armed Assault: Windows Error Reporting](offline_stub "Category:ArmA: Armed Assault: Windows Error Reporting")
 

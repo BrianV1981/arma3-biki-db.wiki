@@ -1,4 +1,4 @@
-< [SgtStoner](offline_stub "User:SgtStoner")(Redirected from [SgtStoner's Sandbox](index "SgtStoner's Sandbox"))  
+< [SgtStoner](offline_stub "User:SgtStoner")(Redirected from [SgtStoner's Sandbox](offline_stub "SgtStoner's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

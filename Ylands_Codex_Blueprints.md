@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Blueprints](index "Ylands Codex Blueprints"))
+(Redirected from [Ylands Codex Blueprints](offline_stub "Ylands Codex Blueprints"))
 
 Blueprints are premade outlines of structures. You can place these anywhere in the world, supply resources and the structure will be built automatically.
 

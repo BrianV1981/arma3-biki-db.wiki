@@ -4,7 +4,7 @@ The Splendid Animation Viewer lets you preview animations ingame. You can use so
 
 ## Interface
 
-[![](_wikidata_images_thumb_5_51_Splendid_Animation_Viewer.png_300px-Splendid_Animation_Viewer.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The interface of the Splendid Animation Viewer.
 

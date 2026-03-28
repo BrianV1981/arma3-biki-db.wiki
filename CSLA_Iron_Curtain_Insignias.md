@@ -4,7 +4,7 @@ This page contains the list of various flags, signs and insignias used in CSLA I
 
 ### EMBLEMS
 
-[![](/wikidata/images/thumb/e/e6/csla_emblem.jpg/150px-csla_emblem.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Vehicle emblem
 
@@ -45,7 +45,7 @@ Aspect ratio - 1:1
 
 ### TEXT
 
-[![](/wikidata/images/thumb/1/1e/csla_text.jpg/150px-csla_text.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Vehicle text label
 
@@ -133,7 +133,7 @@ Aspect ratio - 2:1, Arma standard, flags have to be stretched
 
 ### SLEEVE INSIGNIA
 
-[![](/wikidata/images/thumb/a/a0/csla_sleeve.jpg/150px-csla_sleeve.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Character sleeve insignia
 
@@ -158,7 +158,7 @@ Aspect ratio - 1:1
 
 ### NATIONAL
 
-[![](/wikidata/images/thumb/8/89/csla_national.jpg/150px-csla_national.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Vehicle national roundel/emblem
 
@@ -198,7 +198,7 @@ These come in three sizes. Paths are the same with name of the last folder being
 
 ### CSLA VEHICLE NUMBER COMPLEMENTARY TACTICAL SIGN
 
-[![](/wikidata/images/b/bc/csla_delta.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 CSLA vehicle tactical sign
 
@@ -210,7 +210,7 @@ Aspect ratio - 1:2
 
 ### US VEHICLE TACTICAL SIGN (lambdas)
 
-[![](/wikidata/images/thumb/0/01/csla_lambda.jpg/150px-csla_lambda.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Vehicle tactical sign
 

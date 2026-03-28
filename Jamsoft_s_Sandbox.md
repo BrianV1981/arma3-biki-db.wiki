@@ -1,4 +1,4 @@
-< [Jamsoft](offline_stub "User:Jamsoft")(Redirected from [Jamsoft's Sandbox](index "Jamsoft's Sandbox"))  
+< [Jamsoft](offline_stub "User:Jamsoft")(Redirected from [Jamsoft's Sandbox](offline_stub "Jamsoft's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

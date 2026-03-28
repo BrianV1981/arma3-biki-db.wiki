@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Addon Editing](index "ArmA: Addon Editing"))  
+(Redirected from [ArmA: Addon Editing](offline_stub "ArmA: Addon Editing"))  
 
 Category: [ArmA: Armed Assault: Addon Editing](offline_stub "Category:ArmA: Armed Assault: Addon Editing")
 

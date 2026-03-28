@@ -65,7 +65,7 @@ See also [viktorholk's Mod Manager Console](https://github.com/viktorholk/arma3-
 2. Locate the folder with mods. Default path: /Users/macuser/Library/Application Support/Steam/steamapps/workshop/content
 3. Look for folders with number IDs. Those should be the mods.
 4. Open the game folder. Default path: /Users/macuser/Library/Application Support/Steam/steamapps/common/Arma 3  
-   You can locate the game folder quickly by using Steam. Press ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") on Arma 3 → Manage → Browse local files
+   You can locate the game folder quickly by using Steam. Press ![Right Mouse Button](offline_stub "Right Mouse Button") on Arma 3 → Manage → Browse local files
 5. Copy (or [symlink](https://en.wikipedia.org/wiki/Symbolic_link)) the mod folder inside the game folder (in our example: 450814997)It is recommended to rename the copied folder to a simpler name (example: mod1)
 
    ⚠

@@ -57,7 +57,7 @@ init = " params ['_display3DEN']; systemChat 'First Eden launch this session'; "
 
 * display3DEN: [Display](Display "Display")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnBeforeMissionPreview
 
@@ -115,7 +115,7 @@ When entities are deleted.
 // no arguments
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnEditableEntityAdded
 
@@ -127,7 +127,7 @@ When an entity gets added to the scenario. When compositions are added, the even
 
 entity - [Eden Entity](Eden_Entity "Eden Entity")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnEditableEntityRemoved
 
@@ -139,7 +139,7 @@ When an entity gets removed from the scenario.
 
 entity - [Eden Entity](Eden_Entity "Eden Entity")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnEntityAttributeChanged
 
@@ -152,7 +152,7 @@ When an entity's attribute got changed. Fires for each changed attribute separat
 * entity: [Eden Entity](Eden_Entity "Eden Entity")
 * property: [String](String "String") - property name of the attribute that was changed
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnEntityDragged
 
@@ -180,7 +180,7 @@ When [Entity Context Menu](Eden_Editor__Entity_Context_Menu "Eden Editor: Entity
 * listPath: [Array](Array "Array") - UI tree path when clicked on entity in the entity list.
   + Nil when clicked in the scene (we cannot use empty array, because that's a path to root item)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnEntityParentChanged
 
@@ -255,7 +255,7 @@ Message IDs:
 
 * messageID: [Number](Number "Number")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnMissionAttributeChanged
 

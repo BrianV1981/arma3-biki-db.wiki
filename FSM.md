@@ -9,7 +9,7 @@ A [Finite-State Machine](https://en.wikipedia.org/wiki/Finite-state) (as defined
 
 By allowing an object to change states, we can give the appearance of dynamics. By allowing an object to change states conditionally, we can give the appearance of not only dynamics, but also intelligence.
 
-[![SimpleFSM.jpg](_wikidata_images_d_d0_SimpleFSM.jpg)](offline_stub)
+[![SimpleFSM.jpg](offline_stub)](offline_stub)
 
 As an object changes states, we perform actions which emit the desired behavior of that state. As in the above example, an object might start in State 1 and perform Action A. After the action is performed, the state machine looks at the next possible transitions and tries to find the transition in which a condition is satisfied. Perhaps in the above example, our object finds Condition Y is satisfied. In this case, the object would enter State 3 and perform Action C. In this crude example, the state machine would exit and our example would be complete. In more elaborate examples there might exist a transition which would take our object from State 3 to some other state such as back to State 1 - or even back to itself to perform the Action C again.
 
@@ -104,7 +104,7 @@ Example:  (side player == West)
 
 ### Example
 
-[![ExampleFSMDiagram.jpg](_wikidata_images_thumb_1_17_ExampleFSMDiagram.jpg_400px-ExampleFSMDiagram.jpg)](offline_stub)
+[![ExampleFSMDiagram.jpg](offline_stub)](offline_stub)
 
 In the above example, we can see a more complex definition of an FSM. The States represent what a unit might encounter during a fictional battle. We can see things like the Reload State and Fire Single Shot state which represent actions a unit will perform at least once. Once a state has executed once, there are Links (or transitions) which determine the next state to traverse to. In some cases, there are transitions which loop to the same state. These transitions explain behavior that is carried out repeatedly until another condition occurs. None of the above Links themselves contain any actions (none were needed for this example), but they do display their conditions and priority.
 

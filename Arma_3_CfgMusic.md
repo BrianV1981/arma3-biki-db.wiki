@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgMusic](index "Arma 3 CfgMusic"))  
+(Redirected from [Arma 3 CfgMusic](offline_stub "Arma 3 CfgMusic"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
@@ -8,7 +8,7 @@ Arma 3 soundtrack that can be played with [playMusic](playMusic "playMusic"), fo
 
 ## Arma 3 & DLCs
 
-Last updated: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+Last updated: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 | No. | Title | Class Name | Duration | DLC |
 | --- | --- | --- | --- | --- |
@@ -389,7 +389,7 @@ Last updated: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_
 
 ### [Western Sahara](Western_Sahara "Western Sahara")
 
-Last updated: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+Last updated: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 | No. | Title | Class Name | Duration |
 | --- | --- | --- | --- |

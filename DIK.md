@@ -1,4 +1,4 @@
-(Redirected from [DIK](index "DIK"))  
+(Redirected from [DIK](offline_stub "DIK"))  
 
 Category: [Reference Lists](offline_stub "Category:Reference Lists")
 

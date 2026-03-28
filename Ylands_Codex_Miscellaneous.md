@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Miscellaneous](index "Ylands Codex Miscellaneous"))
+(Redirected from [Ylands Codex Miscellaneous](offline_stub "Ylands Codex Miscellaneous"))
 
 ##### Screenshots:
 

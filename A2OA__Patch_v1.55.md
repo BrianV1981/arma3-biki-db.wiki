@@ -1,4 +1,4 @@
-Category: [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
+Category: [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")
 
 ### ARMA 2 Operation Arrowhead UPDATE 1.55
 
@@ -146,6 +146,6 @@ An original version of Arma 2: Operation Arrowhead 1.50-1.54
 
 Retrieved from "<https://community.bistudio.com/wiki?title=A2OA:_Patch_v1.55&oldid=347347>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
+* [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")

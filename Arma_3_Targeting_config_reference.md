@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Targeting config reference](index "Arma 3 Targeting config reference"))  
+(Redirected from [Arma 3 Targeting config reference](offline_stub "Arma 3 Targeting config reference"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
@@ -335,7 +335,7 @@ weaponLockSystem = "2+4"; // Lock types can be combined (in this case, IR and La
 
 #### ballisticsComputer
 
-[![](_wikidata_images_thumb_f_f7_ballisticsComputer.jpg_300px-ballisticsComputer.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Fire control and aids
 
@@ -764,7 +764,7 @@ radarTargetSize = 2.0 // maximum value, vehicle can be detected at 2x the sensor
 
 #### radarType
 
-[![](_wikidata_images_thumb_3_37_Arma3radarTargetTypes.png_150px-Arma3radarTargetTypes.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Old Radar and targets indication
 
@@ -821,7 +821,7 @@ reportOwnPosition = true;
 
 #### showAllTargets
 
-[![](_wikidata_images_thumb_c_cd_showAllTargets.png_150px-showAllTargets.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 showAllTargets indication
 
@@ -839,7 +839,7 @@ showAllTargets = 4; //LockLaser, show only targets from laser spot tracker (lase
 
 #### showCrewAim
 
-[![](_wikidata_images_thumb_3_3f_showCrewAim.jpg_300px-showCrewAim.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 showCrewAim indication
 

@@ -15,7 +15,7 @@ Download:
 
 Description:
 :   This tool provides an easy-to-use visual interface to all addon signature tools.  
-    [![arma3tools dslutils.jpg](_wikidata_images_thumb_7_7b_arma3tools_dslutils.jpg_350px-arma3tools_dslutils.jpg)](offline_stub)
+    [![arma3tools dslutils.jpg](offline_stub)](offline_stub)
 
     ⚠
 

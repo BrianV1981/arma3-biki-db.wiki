@@ -14,7 +14,7 @@ Category: [Terrain Processor Manual](offline_stub "Category:Terrain Processor Ma
 
 Algorithm creates UTM ASCII heightmap from geodetic .ASC digital elevation models.
 
-[![TerrainProcessor Heightmaps.png](_wikidata_images_9_98_TerrainProcessor_Heightmaps.png)](offline_stub)
+[![TerrainProcessor Heightmaps.png](offline_stub)](offline_stub)
 
 * **Orange**  - regular **geodetic** heightmap
 * **Blue** - new terrain **UTM** heightmap

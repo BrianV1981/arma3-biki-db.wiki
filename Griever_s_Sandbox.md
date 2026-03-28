@@ -1,4 +1,4 @@
-< [Griever](offline_stub "User:Griever")(Redirected from [Griever's Sandbox](index "Griever's Sandbox"))  
+< [Griever](offline_stub "User:Griever")(Redirected from [Griever's Sandbox](offline_stub "Griever's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

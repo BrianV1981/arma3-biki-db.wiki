@@ -1,4 +1,4 @@
-< [MX Maximus](offline_stub "User:MX Maximus")(Redirected from [MX Maximus's Sandbox](index "MX Maximus's Sandbox"))  
+< [MX Maximus](offline_stub "User:MX Maximus")(Redirected from [MX Maximus's Sandbox](offline_stub "MX Maximus's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

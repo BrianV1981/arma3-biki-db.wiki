@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
 
 Hover & click on the images for description
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Returns whether or not the given transport object is a drone (UAV, UGV), regardless of if it has a crew or if it is empty,
     corresponding to the `isUAV` transport parameter.  
-    [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") The command can be used to check if the provided unit is a UAV unit.
+    [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") The command can be used to check if the provided unit is a UAV unit.
 
 Groups:
 :   [Remote Control](offline_stub "Category:Command Group: Remote Control")
@@ -18,7 +18,7 @@ Syntax:
 :   unitIsUAV object
 
 Parameters:
-:   object: [Object](Object "Object") - vehicle or [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") unit
+:   object: [Object](Object "Object") - vehicle or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") unit
 
 Return Value:
 :   [Boolean](Boolean "Boolean") - [true](true "true") when UAV

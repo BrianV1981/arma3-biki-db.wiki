@@ -1,4 +1,4 @@
-(Redirected from [ArmA: System Requirements](index "ArmA: System Requirements"))  
+(Redirected from [ArmA: System Requirements](offline_stub "ArmA: System Requirements"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 

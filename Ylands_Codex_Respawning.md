@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Respawning](index "Ylands Codex Respawning"))
+(Redirected from [Ylands Codex Respawning](offline_stub "Ylands Codex Respawning"))
 
 What happens in case you die depends on the rules of each specific scenario.
 

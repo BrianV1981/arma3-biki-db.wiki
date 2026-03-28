@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Tweaking Tips](index "ArmA: Tweaking Tips"))  
+(Redirected from [ArmA: Tweaking Tips](offline_stub "ArmA: Tweaking Tips"))  
 
 Category: [ArmA: Armed Assault: Tips](offline_stub "Category:ArmA: Armed Assault: Tips")
 
@@ -9,7 +9,7 @@ Category: [ArmA: Armed Assault: Tips](offline_stub "Category:ArmA: Armed Assault
 * Normal - for graphics card with 256 MB physical memory
 * High
 * Very High - for graphics card with 512 MB physical memory
-* [![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_22px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08") Default - this setting is designed to fully utilise graphics card with over 512 MB and any other card with unusual size of installed memory. It sets texture quality at their maximum level and automatically estimates the available memory
+* [![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08") Default - this setting is designed to fully utilise graphics card with over 512 MB and any other card with unusual size of installed memory. It sets texture quality at their maximum level and automatically estimates the available memory
 
 ## Dedicated Server Bandwidth Settings
 

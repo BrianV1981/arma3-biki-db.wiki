@@ -29,7 +29,7 @@ While **Condition** code is evaluated on the [group owner](groupOwner "groupOwne
 
 A [waypoint's](Eden_Editor__Waypoint "Eden Editor: Waypoint") type will define what the group is to do when the [waypoint](Eden_Editor__Waypoint "Eden Editor: Waypoint") becomes active. In [Arma 3](offline_stub "Category:Arma 3"), waypoints are categorized into [default](Waypoint_types#default-waypoint-types) waypoints, most of which have existed since the start of the franchise, and [Advanced Waypoints](Waypoints#advanced-waypoints-waypoints), which are new for [Arma 3](offline_stub "Category:Arma 3").
 
-[![Waypoints](_wikidata_images_thumb_6_69_A3_placed_waypoints.jpg_400px-A3_placed_waypoints.jpg)](offline_stub "Waypoints")
+[![Waypoints](offline_stub)](offline_stub "Waypoints")
 
 ## Default
 
@@ -53,7 +53,7 @@ This waypoint type can be used to simulate casual off-duty behaviour. The group 
 
 In [Arma 3](offline_stub "Category:Arma 3"), this waypoint lets AI helicopters drop off vehicles that their helicopter has already sling loaded. The behaviour seems to be very inconsistent, and the AI pilots seem almost completely incapable of picking up the cargo or dropping it off (They have a tendency to circle around a few times before dropping the object they are carrying).
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 Only in [Arma 3](offline_stub "Category:Arma 3")
 
@@ -125,7 +125,7 @@ When this waypoint type is attached to a unit, the group will move to the positi
 
 This type is exactly the same as the *Join* waypoint type, except the group that leads the merged group will be opposite in each situation.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 ### Lift Cargo
 
@@ -180,7 +180,7 @@ The group will move to the waypoint and hold position until the group [knows](kn
 
 A group with a current waypoint of this type will move to the waypoint's position, then wait until it can provide support for another group that requests relevant support using *"Call Support"* command menu. At this time, the waiting group will proceed to the location where support was called for, disembark from any vehicles is possesses and wait for the supported group to declare *"Support Done"* before continuing to wait to respond to any further calls for support from their new location. Only groups with a medic, ambulance, fuel, ammo or repair vehicles can respond to support requests. In the case of multiple support groups, the first placed available group will always respond first, irrespective of distance. While this is a powerful waypoint type it requires diligence on the part of any human leaders, as they must announce "Support Done" to allow the AI support group to continue being able to provide support. AI leaders also tend to request that every single appropriate support group attends them. AI will not take a support group's vulnerability into consideration when requesting support.
 
-As of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") this waypoint type seems to be semi-functional. If you request support through the status menu (5 key by default) for a "medic", AI groups assigned this waypoint will move to your location. However once there it would seem there is no way to announce "Support Done". The game also replies to your request for support with "Negative" in the system chat if that type of support is not available (e.g. supply or fuel truck).
+As of [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") this waypoint type seems to be semi-functional. If you request support through the status menu (5 key by default) for a "medic", AI groups assigned this waypoint will move to your location. However once there it would seem there is no way to announce "Support Done". The game also replies to your request for support with "Negative" in the system chat if that type of support is not available (e.g. supply or fuel truck).
 
 ### Talk
 
@@ -239,7 +239,7 @@ Not available in [Eden Editor](offline_stub "Category:Eden Editor")
 
 Advanced Waypoints can be considered a [Scripted](Waypoint_types#scripted-waypoint-types) waypoint with the Script field pre-filled with the path to the appropriate script file.
 
-[![A3 scripted waypoint.jpg](_wikidata_images_thumb_7_71_A3_scripted_waypoint.jpg_400px-A3_scripted_waypoint.jpg)](offline_stub)
+[![A3 scripted waypoint.jpg](offline_stub)](offline_stub)
 
 ### Clear Mines
 

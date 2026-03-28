@@ -8,7 +8,7 @@ Open Terrain Builder and double click your project in the Mapframes panel. If yo
 
 In the Mapframe window, click the Samplers tab. Compare the size of the "Satellite / Surface (mask) source images" and make sure your images resolution matches it. For the best visual results in the game, the size should match the "Terrain Size".
 
-[![arma3-bad texel mapping.png](_wikidata_images_7_79_arma3-bad_texel_mapping.png)](offline_stub)
+[![arma3-bad texel mapping.png](offline_stub)](offline_stub)
 
 ## Error: LandGrid reference exceeded the range [1024, 1024], it is [1337, 123]
 
@@ -18,7 +18,7 @@ The Texture Layer in the Mapframe settings is incorrect. You should aim to get a
 
 For large terrains with a cell size larger than 10, it's recommended to be 4 x cell size. So if cell size is 20, you would use 80 x 80.
 
-[![arma3-texture layer.png](_wikidata_images_8_85_arma3-texture_layer.png)](offline_stub)
+[![arma3-texture layer.png](offline_stub)](offline_stub)
 
 ## Error: Too many objects in grid rectangle 64,64
 
@@ -28,7 +28,7 @@ This error happens when your roads are "outside" the mapframe (i.e your terrain)
 
 See image example of how to match L3DT to Terrain Builder Mapframe, so images are high resolution and avoiding bad texel mapping error.
 
-[![arma3-l3dt to tb mapframe.png](_wikidata_images_4_46_arma3-l3dt_to_tb_mapframe.png)](offline_stub)
+[![arma3-l3dt to tb mapframe.png](offline_stub)](offline_stub)
 
 ## Import objects from Eden to Terrain Builder
 
@@ -36,17 +36,17 @@ Eden has this feature built in BUT it's broke on certain rotations. Use the mod 
 
 Export your objects in Eden using scenario > export > export to Terrain Builder (E2TB, absolute position). It will then save the objects to your clipboard, open notepad and paste them into a new file and save as Whatever_name_you_want.txt
 
-[![arma3-e2tb.png](_wikidata_images_a_a0_arma3-e2tb.png)](offline_stub)
+[![arma3-e2tb.png](offline_stub)](offline_stub)
 
 Open your terrain in Terrain Builder, go to Layers Manager > Objects > Add New Layer. If you don't see Layer Manager, go to Toolbar > Window > Layers Manager.
 
 With the new layer selected, go to File > Import > Objects.
 
-[![arma3-tb import objects.png](_wikidata_images_1_11_arma3-tb_import_objects.png)](offline_stub)
+[![arma3-tb import objects.png](offline_stub)](offline_stub)
 
 Select your .txt file you saved. Click advanced and use relative or absolute depending on what you exported using E2TB. In this case we used absolute position.
 
-[![arma3-tb advanced object import.png](_wikidata_images_2_24_arma3-tb_advanced_object_import.png)](offline_stub)
+[![arma3-tb advanced object import.png](offline_stub)](offline_stub)
 
 ⓘ
 
@@ -64,7 +64,7 @@ To fix it, go to Layers Manager > Objects > Add New Layer. If you don't see Laye
 
 Import objects to the new layer, then right click object layer > show info.
 
-[![arma3-tb objects context menu.png](_wikidata_images_b_b5_arma3-tb_objects_context_menu.png)](offline_stub)
+[![arma3-tb objects context menu.png](offline_stub)](offline_stub)
 
 A menu will then pop up, showing the object count. For example, if there are 150 objects, open the text file you are trying to import, line 151 will be the missing object. Windows basic Notepad doesn't show lines numbers, so use Notepad++ (free) or something similar.
 
@@ -78,17 +78,17 @@ You will need Mikero's extractpbo, you should be using his tools if you are maki
 
 Make sure your P drive is mounted, then open Arma 3 Launcher. Click the mod you want to use, then the 3 dots down the bottom right corner, click "Open in Windows Explorer". Click "I Understand" when the warning pops up.
 
-[![arma3-windows explorer from launcher.png](_wikidata_images_d_d8_arma3-windows_explorer_from_launcher.png)](offline_stub)
+[![arma3-windows explorer from launcher.png](offline_stub)](offline_stub)
 
 Once the workshop mod folder opens, double click the mod you want, go into the addons folder. In the folder address bar highlight and copy the whole path.
 
-[![arma3-copy mod path.png](_wikidata_images_b_bb_arma3-copy_mod_path.png)](offline_stub)
+[![arma3-copy mod path.png](offline_stub)](offline_stub)
 
 Now there is 2 ways to do the next step, in the folder address bar, type `extractpbo "paste the path you copied" P:\` then press enter. Extractpbo window will open and start extracting all the pbo's to your P drive.
 
 Example of how it should look if done correct. It's really important to use quotation marks " " if the path has spaces in it `extractpbo "D:\SteamLibrary\steamapps\common\Arma 3\!Workshop\@CUP Terrains - Core\addons" P:\`
 
-[![arma3-extractpbo extract mod example.png](_wikidata_images_d_de_arma3-extractpbo_extract_mod_example.png)](offline_stub)
+[![arma3-extractpbo extract mod example.png](offline_stub)](offline_stub)
 
 The 2nd way is in the folder address bar type `cmd` , in the command prompt window that opens, type `extractpbo "paste the path you copied" P:\` then press enter.
 
@@ -114,7 +114,7 @@ This issue tends to be caused by corrupted template library or duplicate objects
 
 When running Terrain Builder for the first time, certain views are turned off, but you can easily turn them back on via the toolbar. The icons are not very helpful, but they do show button names when you hover the cursor over them.
 
-[![arma3-tb view layers.png](_wikidata_images_0_03_arma3-tb_view_layers.png)](offline_stub)
+[![arma3-tb view layers.png](offline_stub)](offline_stub)
 
 ## Game crashes to desktop - STATUS_STACK_BUFFER_OVERRUN
 

@@ -10,7 +10,7 @@ There are three ways to create animations:
 
 The difference between the three methods is that the config model permits simple animations (like rotations around axes), while the other methods permits more complex animations (with actions & states) described in a  [RTM](Rtm__Animation__File_Format "Rtm (Animation) File Format") file. The three methods must be declared in an adddon file.
 
-[![](_wikidata_images_e_e3_animatedoors2arma3.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Animated Sliding Doors
 

@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   [![](/wikidata/images/thumb/e/e9/arma3_object-vectors.jpg/300px-arma3_object-vectors.jpg)](offline_stub)
+:   [![](offline_stub)](offline_stub)
 
     An object with its [vectorDir](vectorDir "vectorDir"), [vectorUp](vectorUp "vectorUp") and vectorSide (vectors not to scale)
 

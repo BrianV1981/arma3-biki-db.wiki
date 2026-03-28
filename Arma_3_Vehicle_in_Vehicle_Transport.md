@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Vehicle in Vehicle Transport](index "Arma 3 Vehicle in Vehicle Transport"))  
+(Redirected from [Arma 3 Vehicle in Vehicle Transport](offline_stub "Arma 3 Vehicle in Vehicle Transport"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
@@ -44,7 +44,7 @@ class VehicleTransport
 };
 ```
 
-[![](_wikidata_images_thumb_a_a2_cargoLimits.jpg_250px-cargoLimits.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Example of defined cargo space with two exits
 
@@ -104,10 +104,10 @@ class VehicleTransport
 * VTOL example would be "center" and "front" so vehicles would be inserted in center line from front to back.
 * Ferry example would be "left" and "front" so vehicles should loaded form top left corner to back.
 
-* [![alt language](_wikidata_images_thumb_4_45_arma3_ViV_quad_example.jpg_200px-arma3_ViV_quad_example.jpg)](offline_stub "Example 1: Two vehicles, horizontally centered in cargo space")
+* [![alt language](offline_stub)](offline_stub "Example 1: Two vehicles, horizontally centered in cargo space")
 
   Example 1: Two vehicles, horizontally centered in cargo space
-* [![alt language](_wikidata_images_thumb_e_ef_arma3_ViV_ship_example.jpg_203px-arma3_ViV_ship_example.jpg)](offline_stub "Example 2: Multiple vehicles loaded, automatically sorted and aligned to top left corner of cargo space")
+* [![alt language](offline_stub)](offline_stub "Example 2: Multiple vehicles loaded, automatically sorted and aligned to top left corner of cargo space")
 
   Example 2: Multiple vehicles loaded, automatically sorted and aligned to top left corner of cargo space
 

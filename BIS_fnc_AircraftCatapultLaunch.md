@@ -1,6 +1,6 @@
-(Redirected from [BIS fnc AircraftCatapultLaunch](index "BIS fnc AircraftCatapultLaunch"))
+(Redirected from [BIS fnc AircraftCatapultLaunch](offline_stub "BIS fnc AircraftCatapultLaunch"))
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 

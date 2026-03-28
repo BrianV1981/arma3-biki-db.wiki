@@ -1,6 +1,6 @@
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![borderless](_wikidata_images_thumb_6_6c_gm_picture_ca.png_60px-gm_picture_ca.png)](Global_Mobilization "borderless")
+[![borderless](offline_stub)](Global_Mobilization "borderless")
 
 Find below an overview of the classnames for available vehicles in Arma 3 Creator DLC: Global Mobilization - Cold War Germany.
 
@@ -55,7 +55,7 @@ Available color paint suffixes and their meanings:
 | _wiw | Winter Camo Pattern (Alternative Variant) |
 | _rc | Red Diamond (Medical vehicle, suffix applied additionally to color paint) |
 
-[![borderless](_wikidata_images_thumb_6_6c_gm_picture_ca.png_60px-gm_picture_ca.png)](Global_Mobilization "borderless")
+[![borderless](offline_stub)](Global_Mobilization "borderless")
 
 ## Wheeled
 

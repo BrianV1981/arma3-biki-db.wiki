@@ -1,6 +1,6 @@
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
-[![](_wikidata_images_d_d9_SkinShader01.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Head model with skin shader
 
@@ -19,7 +19,7 @@ All 3 layers got mutual normal texture but differs by color.
 * subdermal - layer color is given by SDM texture
 
 *Skin effects within preexposure by main light - individual layers got weight set to 1 in order that they were seen nicely (shown with aid of tuning parameters of CgFX version of Skin Shader for Maya)*  
-[![SkinShader02.jpg](_wikidata_images_b_b4_SkinShader02.jpg)](offline_stub)
+[![SkinShader02.jpg](offline_stub)](offline_stub)
 
 ## Material parameters
 
@@ -31,7 +31,7 @@ All 3 layers got mutual normal texture but differs by color.
 * **hemisphericSpecLevel** - reflection intensity from hemispheric light; <0.0, 1.0>; default value 0.5
 
 *Mask display generate by "dark rim" factor (gradually from from left: dark rim factor = 0.0, 0.5 and 1.0)*  
-[![SkinShader03.jpg](_wikidata_images_e_e3_SkinShader03.jpg)](offline_stub)
+[![SkinShader03.jpg](offline_stub)](offline_stub)
 
 ## Definition of texture stages in material
 
@@ -92,7 +92,7 @@ Because it is not possible easily prepare GUI for specific Skin Shader parameter
 * **subdermal add par.** - value obtained by calculation: 1 - subdermal mul par.
 
 *RGBA components meaning of colors Forced Diffuse and Emissive for Skin Shader (default values inside brackets):*  
-[![SkinShaderTempGUI01.jpg](_wikidata_images_f_f2_SkinShaderTempGUI01.jpg)](offline_stub)
+[![SkinShaderTempGUI01.jpg](offline_stub)](offline_stub)
 
 ### Example of temporary ".rvmat" file
 
@@ -212,7 +212,7 @@ On first look it is visible that red channel is in the skin area most "blurred".
 That's just caused by larger share of light diffusion under skin.On the contrary blue channel contains most surface details.
 
 *Detail comparison in individual colored channels within segment of CO map:*  
-[![SkinShaderTextures01.jpg](_wikidata_images_1_11_SkinShaderTextures01.jpg)](offline_stub)
+[![SkinShaderTextures01.jpg](offline_stub)](offline_stub)
 
 ### Subdermal map and skin mask (SDM)
 
@@ -220,10 +220,10 @@ Subdermal texture looks like color shifted CO map to orange and more color satur
 With regard to above information about dependence of light diffusion on wave length, it is probably most suitable prepare subdermal map with help of mixing channels (Photoshop->Layer->New Adjustment Layer->Channel Mixer...).)
 
 *SDM texture (rgb - subdermal map, alpha - skin mask):*  
-[![SkinShaderTextures02.jpg](_wikidata_images_1_19_SkinShaderTextures02.jpg)](offline_stub)
+[![SkinShaderTextures02.jpg](offline_stub)](offline_stub)
 
 *Used settings of "Channel mixer" for individual RGB channels while preparing subdermal map from CO map:*  
-[![SkinShaderTextures03.jpg](_wikidata_images_4_46_SkinShaderTextures03.jpg)](offline_stub)
+[![SkinShaderTextures03.jpg](offline_stub)](offline_stub)
 
 Skin mask defines where it is used skin effect (white) and where is used material similar to Super Shader (black).
 Mask on the picture is prepared from red channel by help of curves and retouching with classic and de-inking brush.
@@ -234,13 +234,13 @@ Epidermal map prepared like subdermal with aid of tool "Channel Mixer". In setti
 Preparation of epidermal map with simple de-saturation of CO map is not recommended.
 
 *Used settings of "Channel mixer" for individual RGB channels while preparing epidermal map from CO map:*  
-[![SkinShaderTextures05.jpg](_wikidata_images_c_cc_SkinShaderTextures05.jpg)](offline_stub)
+[![SkinShaderTextures05.jpg](offline_stub)](offline_stub)
 
 With aid of skin mask insert resulting epidermal into CO map. There where is in CO map skin will be epidermal map, rest portions of CO map stays untouched.
 Within our sample cutout stay unchanged areas with hairs,beard and eyebrow.
 
 *Standalone epidermal map (left) and resulting CO map with epidermal map inserted in the skin area:*  
-[![SkinShaderTextures04.jpg](_wikidata_images_6_6b_SkinShaderTextures04.jpg)](offline_stub)
+[![SkinShaderTextures04.jpg](offline_stub)](offline_stub)
 
 ### Normal and specular map (NOHQ and SMDI)
 
@@ -252,10 +252,10 @@ Consequently new SMDI map was created by combining extracted details from normal
 It needs still lot of retouching but it is enough for showcase.
 
 *Cut from green channel (specular mask) of example SMDI map:*  
-[![SkinShaderTextures06.jpg](_wikidata_images_d_db_SkinShaderTextures06.jpg)](offline_stub)
+[![SkinShaderTextures06.jpg](offline_stub)](offline_stub)
 
 *Detail painting added by example SMDI map (right) against plain specular (left):*  
-[![SkinShaderTextures07.jpg](_wikidata_images_5_54_SkinShaderTextures07.jpg)](offline_stub)
+[![SkinShaderTextures07.jpg](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Skin_shader&oldid=378058>"
 

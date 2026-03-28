@@ -133,7 +133,7 @@ In this section we'll try to credit everyone who have contributed for the ECP.
 
 ### Videos
 
-[![Alt text](_wikidata_images_thumb_d_de_ECP_logo_vid_low_res.jpg_251px-ECP_logo_vid_low_res.jpg)](http://www.youtube.com/watch?v=wffNRzJhkbs "Youtube")
+[![Alt text](offline_stub)](http://www.youtube.com/watch?v=wffNRzJhkbs "Youtube")
 
 ### Review
 

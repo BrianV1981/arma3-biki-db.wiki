@@ -1,4 +1,4 @@
-< [Metalchris](offline_stub "User:Metalchris")(Redirected from [Metalchris's Sandbox](index "Metalchris's Sandbox"))  
+< [Metalchris](offline_stub "User:Metalchris")(Redirected from [Metalchris's Sandbox](offline_stub "Metalchris's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

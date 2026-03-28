@@ -1,4 +1,4 @@
-< [Cobra@Pulse](offline_stub "User:Cobra@Pulse")(Redirected from [Cobra@Pulse's Sandbox](index "Cobra@Pulse's Sandbox"))  
+< [Cobra@Pulse](offline_stub "User:Cobra@Pulse")(Redirected from [Cobra@Pulse's Sandbox](offline_stub "Cobra@Pulse's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

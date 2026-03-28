@@ -49,7 +49,7 @@ The **V-22 Osprey** wreck found South of [Stratis](Stratis "Stratis") airport (c
 
 [Same as in Operation Flashpoint](Operation_Flashpoint__Easter_Eggs#mysterious-stonehenge-operation-flashpoint-easter-eggs), [Malden 2035](Malden_2035 "Malden 2035") has its own [Stonehenge](https://en.wikipedia.org/wiki/Stonehenge), located in the North-West corner of **058101** coordinates.
 
-[![](/wikidata/images/thumb/3/3b/Arma_3_Bushlurker_tribute_statue.jpg/300px-Arma_3_Bushlurker_tribute_statue.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Dedicated to Paul “Bushlurker” Pelosi (1960-2017)
 

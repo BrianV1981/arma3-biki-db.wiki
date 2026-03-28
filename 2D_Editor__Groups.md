@@ -1,6 +1,6 @@
-Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
+Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](_wikidata_images_9_9a_icon_map_group.jpg)](File_icon_map_group.jpg)
+[![](offline_stub)](File_icon_map_group.jpg)
 
 Units linked together, forming a group
 
@@ -12,21 +12,21 @@ The final function of Group Mode is to place an entire group in one step. These 
 
 ## Menu
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_1_1c_OFP_editor_group.jpg_120px-OFP_editor_group.jpg)](File_OFP_editor_group.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](File_OFP_editor_group.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![Armed Assault](_wikidata_images_thumb_c_c5_ArmA_editor_group.jpg_120px-ArmA_editor_group.jpg)](File_ArmA_editor_group.jpg "Armed Assault")
+* [![Armed Assault](offline_stub)](File_ArmA_editor_group.jpg "Armed Assault")
 
-  [Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_9_98_Arma2_editor_group.jpg_120px-Arma2_editor_group.jpg)](File_Arma2_editor_group.jpg "Arma 2")
+  [Armed Assault](offline_stub "Category:ArmA: Armed Assault")
+* [![Arma 2](offline_stub)](File_Arma2_editor_group.jpg "Arma 2")
 
   [Arma 2](Arma_2 "Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_2_2c_tkoh_editor_groups.jpg_120px-tkoh_editor_groups.jpg)](File_tkoh_editor_groups.jpg "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](File_tkoh_editor_groups.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_6_6c_Arma3_editor_group.jpg_120px-Arma3_editor_group.jpg)](File_Arma3_editor_group.jpg "Arma 3")
+* [![Arma 3](offline_stub)](File_Arma3_editor_group.jpg "Arma 3")
 
-  [Arma 3](Category_Arma_3 "Category:Arma 3")
+  [Arma 3](offline_stub "Category:Arma 3")
 
 ### Side
 
@@ -46,6 +46,6 @@ Defines which direction the group will be facing. You can drag the pointer aroun
 
 Retrieved from "<https://community.bistudio.com/wiki?title=2D_Editor:_Groups&oldid=353482>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [2D Editor](Category_2D_Editor "Category:2D Editor")
+* [2D Editor](offline_stub "Category:2D Editor")

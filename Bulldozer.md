@@ -1,4 +1,4 @@
-(Redirected from [Bulldozer](index "Bulldozer"))  
+(Redirected from [Bulldozer](offline_stub "Bulldozer"))  
 
 Category: [Official Tools](offline_stub "Category:Official Tools")
 

@@ -1311,7 +1311,7 @@
 | [arma3-land galleryinterior 01 sala f.jpg](offline_stub) | **Land_GalleryInterior_01_Sala_F** | *Gallery Room (Sala)* | Civilian | Structures | Gallery | Public | AoW | [A3_Structures_F_AoW_Civilian_Gallery_01](Arma_3_CfgPatches_CfgVehicles#a3-structures-f-aow-civilian-gallery-01-arma-3-cfgpatches-cfgvehicles) | * **Randomization:** No * **Camo selections:** 0 * **Slingloadable:** No |
 | [arma3-land galleryinterior 01 west f.jpg](offline_stub) | **Land_GalleryInterior_01_West_F** | *Gallery Room (West)* | Civilian | Structures | Gallery | Public | AoW | [A3_Structures_F_AoW_Civilian_Gallery_01](Arma_3_CfgPatches_CfgVehicles#a3-structures-f-aow-civilian-gallery-01-arma-3-cfgpatches-cfgvehicles) | * **Randomization:** No * **Camo selections:** 0 * **Slingloadable:** No |
 
-Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 18:49, 8 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 18:49, 8 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

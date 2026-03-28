@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Mod Presentation](index "Arma 3 Mod Presentation"))
+(Redirected from [Arma 3 Mod Presentation](offline_stub "Arma 3 Mod Presentation"))
 
 ⓘ
 

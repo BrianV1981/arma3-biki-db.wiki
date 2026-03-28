@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Troubleshooting](index "ArmA: Troubleshooting"))  
+(Redirected from [ArmA: Troubleshooting](offline_stub "ArmA: Troubleshooting"))  
 
 Category: [ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")
 
@@ -57,8 +57,8 @@ Note: you may need to reinstall DirectX even if you already have 9.0c or Windows
 * Update [Creative XFi drivers](http://us.creative.com/support/downloads/)
 
 * Updated RealTec Drivers (April 08/2007)
-  + [Realtec XP](ftp___202.65.194.211_pc_audio_WDM_R164.zip)
-  + [Realtec Vista](ftp___202.65.194.211_pc_audio_VISTA_R164.zip)
+  + [Realtec XP](offline_stub)
+  + [Realtec Vista](offline_stub)
 
 ## Video
 
@@ -296,7 +296,7 @@ The Armed Assault demo v1.03 may not run with ATI cards in Crossfire mode. If at
 
 I have a problem in game, there's a double line of shadows that follows me everywhere.
 
-[![](_wikidata_images_thumb_9_94_ArmAGraphicIssue.jpg_150px-ArmAGraphicIssue.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Graphical Issue
 

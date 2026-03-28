@@ -1,6 +1,6 @@
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![P:UKF Logo](/wikidata/images/6/6e/Ukflogo.gif)](offline_stub "P:UKF Logo")
+[![P:UKF Logo](offline_stub)](offline_stub "P:UKF Logo")
 
 | Project UK Forces | |
 | --- | --- |
@@ -70,7 +70,7 @@ Project UK Forces have now ceased project work for Operation Flashpoint and have
 
 ### Introduction
 
-[![ukf aalogosml.jpg](/wikidata/images/4/47/ukf_aalogosml.jpg)](offline_stub)
+[![ukf aalogosml.jpg](offline_stub)](offline_stub)
   
   
 UKF is currently, making progress with content for Armed Assault. Rest assured that we've already made significant steps towards our first few planned releases, and that the team believes the graphical and scripting capabilities of the ArmA engine will allow us to create British equipment with a level of detail detail and functionality that could only be imagined in OFP.

@@ -1,4 +1,4 @@
-[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.09") [1.09](offline_stub "Category:Introduced with Armed Assault version 1.09")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.09") [1.09](offline_stub "Category:Introduced with Armed Assault version 1.09")[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   [![Vectordirandup.jpg](_wikidata_images_thumb_8_80_Vectordirandup.jpg_300px-Vectordirandup.jpg)](offline_stub)
+:   [![Vectordirandup.jpg](offline_stub)](offline_stub)
 
     Sets orientation of an object.
 
@@ -101,7 +101,7 @@ See also:
 
 [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5") - [c](offline_stub "Special:Contributions/ffur2007slx2 5")
 :   Posted on Jun 01, 2014 - 18:45 (UTC)
-:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.20") [1.20](offline_stub "Category:Introduced with Arma 3 version 1.20") [setDir](setDir "setDir") overwrites setVectorDirAndUp (P.S. setVectorDirAndUp also affects [setVelocity](setVelocity "setVelocity").), so use [setDir](setDir "setDir") before [BIS_fnc_setPitchBank](BIS_fnc_setPitchBank "BIS fnc setPitchBank"), which is an easier workaround on vector, if changing yaw, pitch and bank are needed. setVectorDirAndUp is CCW, so if we wanna to set an obj 40 degrees CW, 170 degrees pitch and 85 degrees bank:
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.20") [1.20](offline_stub "Category:Introduced with Arma 3 version 1.20") [setDir](setDir "setDir") overwrites setVectorDirAndUp (P.S. setVectorDirAndUp also affects [setVelocity](setVelocity "setVelocity").), so use [setDir](setDir "setDir") before [BIS_fnc_setPitchBank](BIS_fnc_setPitchBank "BIS fnc setPitchBank"), which is an easier workaround on vector, if changing yaw, pitch and bank are needed. setVectorDirAndUp is CCW, so if we wanna to set an obj 40 degrees CW, 170 degrees pitch and 85 degrees bank:
 
     _obj <setDir> (40 <-> 180); [_obj, 170, 85] <call> <BIS_fnc_setPitchBank>;
 

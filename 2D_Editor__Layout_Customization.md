@@ -1,14 +1,14 @@
-Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
+Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](_wikidata_images_thumb_0_00_MissionEditor_LayoutButton.jpg_300px-MissionEditor_LayoutButton.jpg)](File_MissionEditor_LayoutButton.jpg)
+[![](offline_stub)](File_MissionEditor_LayoutButton.jpg)
 
 Layout button
 
-[![](_wikidata_images_thumb_5_5f_MissionEditor_ChooseLayout.jpg_300px-MissionEditor_ChooseLayout.jpg)](File_MissionEditor_ChooseLayout.jpg)
+[![](offline_stub)](File_MissionEditor_ChooseLayout.jpg)
 
 RscDisplayChooseEditorLayout
 
-[![](_wikidata_images_thumb_f_fc_MissionEditor_LayoutMessageBox.jpg_300px-MissionEditor_LayoutMessageBox.jpg)](File_MissionEditor_LayoutMessageBox.jpg)
+[![](offline_stub)](File_MissionEditor_LayoutMessageBox.jpg)
 
 MessageBox that appears after clicking OK button in RscDisplayChooseEditorLayout.
 
@@ -55,6 +55,6 @@ class CfgEditorLayouts
 
 Retrieved from "<https://community.bistudio.com/wiki?title=2D_Editor:_Layout_Customization&oldid=364506>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [2D Editor](Category_2D_Editor "Category:2D Editor")
+* [2D Editor](offline_stub "Category:2D Editor")

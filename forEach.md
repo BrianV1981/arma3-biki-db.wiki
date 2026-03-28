@@ -1,4 +1,4 @@
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Executes the given command(s) on every item of an [Array](Array "Array") or a [HashMap](HashMap "HashMap").
 
-    [![Arma 2](/wikidata/images/thumb/9/97/Logo_A2.png/48px-Logo_A2.png)](offline_stub "Arma 2")
+    [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
     Since Arma 2, the variable [_x](Magic_Variables#x-magic-variables) is always [private](private "private") to the forEach block so it is safe to nest them (see [Example 8](#example-8)).
 
@@ -26,16 +26,16 @@ Parameters:
     | [String](String "String") support | Checked | | | Unchecked | | | |
     | [Code](Code "Code") support | Unchecked | Checked | | | | | |
 
-    code: [String](String "String") only in Operation Flashpoint until v1.85 or [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/22px-Logo_A0.png)](offline_stub "Category:Introduced with Arma: Cold War Assault version 1.85") [1.85](offline_stub "Category:Introduced with Arma: Cold War Assault version 1.85 (page does not exist)") [Code](Code "Code") - available variables:
+    code: [String](String "String") only in Operation Flashpoint until v1.85 or [![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Arma: Cold War Assault version 1.85") [1.85](offline_stub "Category:Introduced with Arma: Cold War Assault version 1.85 (page does not exist)") [Code](Code "Code") - available variables:
 
     * [_x](Magic_Variables#x-magic-variables): iterated item
-    * [![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/22px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [_forEachIndex](Magic_Variables#foreachindex-magic-variables): item's index
+    * [![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [_forEachIndex](Magic_Variables#foreachindex-magic-variables): item's index
 :   array: [Array](Array "Array") - the array to iterate over
 
 Return Value:
 :   [Anything](Anything "Anything") - will return the value of last executed statement
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 ### Alternative Syntax
 

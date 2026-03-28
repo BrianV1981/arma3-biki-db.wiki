@@ -1,4 +1,4 @@
-< [BrAinOfJ](offline_stub "User:BrAinOfJ")(Redirected from [BrAinOfJ's Sandbox](index "BrAinOfJ's Sandbox"))  
+< [BrAinOfJ](offline_stub "User:BrAinOfJ")(Redirected from [BrAinOfJ's Sandbox](offline_stub "BrAinOfJ's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

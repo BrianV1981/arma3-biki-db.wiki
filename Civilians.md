@@ -1,4 +1,4 @@
-(Redirected from [Civilians](index "Civilians"))  
+(Redirected from [Civilians](offline_stub "Civilians"))  
 
 Categories: [Arma 2](offline_stub "Category:Arma 2")[Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")[Armaverse](offline_stub "Category:Armaverse")
 
@@ -6,7 +6,7 @@ The civilians are the unarmed people of countries in conflict. Many of them can 
 
 ## Chernarus
 
-[![](/wikidata/images/thumb/8/8a/Chernarus_flag.jpg/150px-Chernarus_flag.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Chernarussian Flag
 
@@ -44,7 +44,7 @@ Chernarussian Flag
 
 ## Russia
 
-[![](/wikidata/images/thumb/8/8f/Russia_colors.gif/150px-Russia_colors.gif)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Russian Flag
 
@@ -63,7 +63,7 @@ Russian Flag
 
 ## Takistan
 
-[![Sign-takloc.png](/wikidata/images/6/61/Sign-takloc.png)](offline_stub)
+[![Sign-takloc.png](offline_stub)](offline_stub)
 
 ### Characters
 
@@ -138,22 +138,22 @@ Russian Flag
 
 ### Harvest Red
 
-* [![Valentina](/wikidata/images/thumb/4/43/Arma2_valentina.jpg/120px-Arma2_valentina.jpg)](offline_stub "Valentina")
+* [![Valentina](offline_stub)](offline_stub "Valentina")
 
   Valentina
 
 ### Operation Arrowhead, Crimson Lance
 
-* [![Joe Harris](/wikidata/images/thumb/7/73/Arma2_oa_harris.jpg/120px-Arma2_oa_harris.jpg)](offline_stub "Joe Harris")
+* [![Joe Harris](offline_stub)](offline_stub "Joe Harris")
 
   Joe Harris
-* [![Dr. Anita Baker](/wikidata/images/thumb/9/99/Arma2_oa_baker.jpg/120px-Arma2_oa_baker.jpg)](offline_stub "Dr. Anita Baker")
+* [![Dr. Anita Baker](offline_stub)](offline_stub "Dr. Anita Baker")
 
   Dr. Anita Baker
-* [![Dr. Hladik](/wikidata/images/thumb/2/25/Arma2_oa_hladlik.jpg/120px-Arma2_oa_hladlik.jpg)](offline_stub "Dr. Hladik")
+* [![Dr. Hladik](offline_stub)](offline_stub "Dr. Hladik")
 
   Dr. Hladik
-* [![Rita Ensler](/wikidata/images/thumb/4/48/Arma2_oa_ensler.jpg/120px-Arma2_oa_ensler.jpg)](offline_stub "Rita Ensler")
+* [![Rita Ensler](offline_stub)](offline_stub "Rita Ensler")
 
   Rita Ensler
 

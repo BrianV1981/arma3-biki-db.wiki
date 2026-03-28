@@ -1,18 +1,18 @@
 Categories: [2D Editor](offline_stub "Category:2D Editor")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 0.54](offline_stub "Category:Introduced with Arma 3 version 0.54")
 
-[![](_wikidata_images_thumb_8_86_A3_console_mission.jpg_300px-A3_console_mission.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Debug Console in pause menu
 
-[![](_wikidata_images_thumb_8_83_A3_console_editor.jpg_300px-A3_console_editor.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Debug Console in editor
 
-[![](_wikidata_images_thumb_e_e1_debug_console_history.jpg_300px-debug_console_history.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Debug Console History (10 slots accessible via `↟ PgUp` and `↡ PgDown`)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.54") [0.54](offline_stub "Category:Introduced with Arma 3 version 0.54")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.54") [0.54](offline_stub "Category:Introduced with Arma 3 version 0.54")
 
 The **Debug Console** is an editing tool that provides scenario designers with the ability to observe variables and to execute code on the fly.
 
@@ -49,7 +49,7 @@ If mission designer wishes to enable it elsewhere, he can achieve it in one of t
   enableDebugConsole = 2;
   ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")
 
 ### Whitelisting Multiple Users
 
@@ -65,7 +65,7 @@ Additionally, server host will also be able to use debug console, as well as any
 
 ### Mod support
 
-Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72") it is possible to configure debug console availability with a mod param enableDebugConsole.
+Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72") it is possible to configure debug console availability with a mod param enableDebugConsole.
 This param is checked if no debug console option is set in the mission.
 If a server admin would like to make debug console available for a group of trusted people, he can create a custom mod, for example with `enableDebugConsole = 2;` then sign it and distribute it amongst trusted people.
 This way anyone who has this custom mod signed with correct signature, will be able to connect to the server and use debug console.
@@ -102,7 +102,7 @@ You can clear large amounts of text from the expression field or a watch field b
 ### Expression field
 
 * The expression is saved when the debug console is closed and restored again upon return.
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.74") [1.74](offline_stub "Category:Introduced with Arma 3 version 1.74") Comments with // are supported (use `⇧ Shift` + `Return ↵` to start a new line).
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.74") [1.74](offline_stub "Category:Introduced with Arma 3 version 1.74") Comments with // are supported (use `⇧ Shift` + `Return ↵` to start a new line).
 * The expression can be executed in the [unscheduled environment](Scheduler#unscheduled-environment-scheduler) using the following buttons:
   + Local - execute on player's computer using [remoteExec](remoteExec "remoteExec") to [call](call "call") the given code.
   + Global - execute on all computers using [remoteExec](remoteExec "remoteExec") to [call](call "call") the given code. Only enabled in MP.
@@ -115,11 +115,11 @@ You can clear large amounts of text from the expression field or a watch field b
 * When the code is taking too long to evaluate (>0.003s), the background turns orange and the value is not saved.
 * Watch field execution is paused when the user edits the watch expression and resumed on change of focus or when pressing `Return ↵`.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.74") [1.74](offline_stub "Category:Introduced with Arma 3 version 1.74")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.74") [1.74](offline_stub "Category:Introduced with Arma 3 version 1.74")
 
 ### Execution result field
 
-[![](_wikidata_images_thumb_8_88_Arma3_Debug_ExecutionResult.jpg_300px-Arma3_Debug_ExecutionResult.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Execution result field
 

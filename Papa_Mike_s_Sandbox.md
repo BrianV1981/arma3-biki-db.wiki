@@ -1,4 +1,4 @@
-< [Papa Mike](offline_stub "User:Papa Mike")(Redirected from [Papa Mike's Sandbox](index "Papa Mike's Sandbox"))  
+< [Papa Mike](offline_stub "User:Papa Mike")(Redirected from [Papa Mike's Sandbox](offline_stub "Papa Mike's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

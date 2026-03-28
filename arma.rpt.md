@@ -1,4 +1,4 @@
-(Redirected from [arma.rpt](index "arma.rpt"))  
+(Redirected from [arma.rpt](offline_stub "arma.rpt"))  
 
 Categories: [Merge Requests](offline_stub "Category:Merge Requests")[ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 

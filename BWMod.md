@@ -1,8 +1,8 @@
-(Redirected from [BWMod](index "BWMod"))  
+(Redirected from [BWMod](offline_stub "BWMod"))  
 
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")[Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
-[![Bwmodlogo.png](_wikidata_images_4_4d_Bwmodlogo.png)](offline_stub)
+[![Bwmodlogo.png](offline_stub)](offline_stub)
 
 The [**Bundeswehr Mod** (BWMod)](http://bwmod.net) is dedicated to creating accurate addons of the German armed forces ([Bundeswehr](http://www.bundeswehr.de)) for use within [Operation Flashpoint: Resistance](Operation_Flashpoint__Resistance "Operation Flashpoint: Resistance"), [Armed Assault](offline_stub "Category:ArmA: Armed Assault") and [Arma 2](offline_stub "Category:Arma 2").
 

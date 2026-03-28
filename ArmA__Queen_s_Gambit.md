@@ -1,8 +1,8 @@
 Categories: [Introduced with Armed Assault version 1.08](offline_stub "Category:Introduced with Armed Assault version 1.08")[ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
-[![Arma qg box183.jpg](_wikidata_images_5_5d_Arma_qg_box183.jpg)](offline_stub)
+[![Arma qg box183.jpg](offline_stub)](offline_stub)
 
-Introduced with: [![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08")
+Introduced with: [![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08")
 
 ### Introduction
 
@@ -17,11 +17,11 @@ Introduced with: [![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black
 
 ### Gallery
 
-* [![Qg logo.jpg](_wikidata_images_thumb_2_2c_Qg_logo.jpg_350px-Qg_logo.jpg)](offline_stub)
-* [![QG 1.jpg](_wikidata_images_thumb_0_0a_QG_1.jpg_192px-QG_1.jpg)](offline_stub)
-* [![QG 2.jpg](_wikidata_images_thumb_6_64_QG_2.jpg_192px-QG_2.jpg)](offline_stub)
-* [![QG 3.jpg](_wikidata_images_thumb_d_dc_QG_3.jpg_192px-QG_3.jpg)](offline_stub)
-* [![QG 4.jpg](_wikidata_images_thumb_8_84_QG_4.jpg_192px-QG_4.jpg)](offline_stub)
+* [![Qg logo.jpg](offline_stub)](offline_stub)
+* [![QG 1.jpg](offline_stub)](offline_stub)
+* [![QG 2.jpg](offline_stub)](offline_stub)
+* [![QG 3.jpg](offline_stub)](offline_stub)
+* [![QG 4.jpg](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=ArmA:_Queen%27s_Gambit&oldid=249299>"
 

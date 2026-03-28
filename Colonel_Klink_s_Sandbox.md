@@ -1,4 +1,4 @@
-< [Colonel Klink](offline_stub "User:Colonel Klink")(Redirected from [Colonel Klink's Sandbox](index "Colonel Klink's Sandbox"))  
+< [Colonel Klink](offline_stub "User:Colonel Klink")(Redirected from [Colonel Klink's Sandbox](offline_stub "Colonel Klink's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

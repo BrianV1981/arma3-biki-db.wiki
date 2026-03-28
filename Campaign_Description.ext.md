@@ -117,19 +117,19 @@ class myMission1 // name can be customised too
 
 Mission directories that are not declared anywhere in description.ext (such as mission or cutscene) are simply ignored.
 
-[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
 #### cutscene
 
 Define a cutscene mission directory that will be played before the mission. The cutscene won't appear in missions list in the campaign screen.
 
-[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
 #### end1-6, lost
 
 These *end%* and *lost* parameters are used to define which mission is next. An empty ending (`end1 = ;`) will end the current chapter.
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 *end1-6* and *lost* are **optional** in Arma 3.
 
@@ -137,7 +137,7 @@ Since custom ending names can be used in Arma 3 now ("myCustomEnd" <call> <BIS_f
 
 you can use your own custom name here (e.g `myCustomEnd = nextMission;`).
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### endDefault
 
@@ -147,7 +147,7 @@ Fallback value in case an undefined ending is used, avoiding the game to crash.
 endDefault = ; // valid
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### repeat
 
@@ -157,7 +157,7 @@ endDefault = ; // valid
 repeat = 1; // 0: disabled - 1: enabled. Default: 0
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### isHub
 
@@ -263,7 +263,7 @@ repeat = 1;
 
 Additional root parameters must be placed **outside** the [Campaign class](#campaign) to be effective!
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### directory
 
@@ -273,7 +273,7 @@ Define the campaign directory, used when campaign is part of an addon.
 directory = "A3\Missions_F_EPA\Campaign";
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### filterGroup
 
@@ -283,7 +283,7 @@ directory = "A3\Missions_F_EPA\Campaign";
 filterGroup = 3;
 ```
 
-[![ofpr version.gif](_wikidata_images_f_fe_ofpr_version.gif)](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.75") [1.75](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.75")
+[![ofpr version.gif](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.75") [1.75](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.75")
 
 #### weaponPool
 

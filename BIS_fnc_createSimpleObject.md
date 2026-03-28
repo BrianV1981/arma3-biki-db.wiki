@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 Hover & click on the images for description
 
@@ -40,7 +40,7 @@ Parameters:
 :   followTerrain: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) [true](true "true") to follow terrain inclination, [false](false "false") to be horizontally aligned
 :   forceSuperSimpleObject: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to create a **Super Simple Object** from p3d path (that **must** be provided)
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
 :   local: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to create [local](local "local") instance of the object
 
 Return Value:

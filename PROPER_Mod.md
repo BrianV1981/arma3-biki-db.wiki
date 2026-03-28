@@ -137,7 +137,7 @@ Don't forget about the [PROPER Effects Damage And Sea Texture Replacement Sakura
 ### PROPER UI Audio Options Dialog Redesign
 
 * *(click to download)* (dead link)
-  + Redesign of the old audio options dialog. Design goal is to make it look clean, well structured: *new audio options dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Redesign of the old audio options dialog. Design goal is to make it look clean, well structured: *new audio options dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI B Side Fix
 
@@ -147,27 +147,27 @@ Don't forget about the [PROPER Effects Damage And Sea Texture Replacement Sakura
 ### PROPER UI Campaigns Dialog Redesign
 
 * *(click to download)* (dead link)
-  + Redesign of the old campaigns dialog. Design goal is to make it look clean, well structured: *new campaigns dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Redesign of the old campaigns dialog. Design goal is to make it look clean, well structured: *new campaigns dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI Compass Size Expanded
 
 * *(click to download)* (dead link)
-  + Rescaled the *compass object* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) to make it far *better readable* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Rescaled the *compass object* (dead link) [![Image icon.png](offline_stub)](offline_stub) to make it far *better readable* (dead link) [![Image icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI Difficulty Options Dialog Redesign
 
 * *(click to download)* (dead link)
-  + Redesign of the old difficulty dialog. Design goal is to make it look clean, well structured: *new difficulty dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Redesign of the old difficulty dialog. Design goal is to make it look clean, well structured: *new difficulty dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI Gear Dialog Redesign
 
 * *(click to download)* (dead link)
-  + Complete redesign of the old gear dialog. Design goal is to make it convenient to use and not block the the players view as much as possible: *new gear dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Complete redesign of the old gear dialog. Design goal is to make it convenient to use and not block the the players view as much as possible: *new gear dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI GPS Watch Compass Radio Model Reworked
 
 * *(click to download)* (dead link)
-  + Redesign of the GPS, compass and clock model. Design goal is to make it convenient to use and not block the the players view as much as possible: *better readable* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Redesign of the GPS, compass and clock model. Design goal is to make it convenient to use and not block the the players view as much as possible: *better readable* (dead link) [![Image icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI GroupDir Size Reduced
 
@@ -177,87 +177,87 @@ Don't forget about the [PROPER Effects Damage And Sea Texture Replacement Sakura
 ### PROPER UI InGameUI Cursor Color Changed
 
 * *(click to download)* (dead link)
-  + Changed the *selection and leader cursor color* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) to yellow and expanded the cursors size to make it *easier to perceive* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) it.
+  + Changed the *selection and leader cursor color* (dead link) [![Image icon.png](offline_stub)](offline_stub) to yellow and expanded the cursors size to make it *easier to perceive* (dead link) [![Image icon.png](offline_stub)](offline_stub) it.
   + Credits to the unkown initial addon maker of this idea!
 
 ### PROPER UI Instant Map Object Zoom
 
 * *(click to download)* (dead link)
-  + Changed *zoom duration* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) of map objects to *instant* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub).
+  + Changed *zoom duration* (dead link) [![Video icon.png](offline_stub)](offline_stub) of map objects to *instant* (dead link) [![Video icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI Key Configuration Dialog Redesign
 
 * *(click to download)* (dead link)
-  + Redesign of the old key configuration dialog. Design goal is to make it look clean, well structured: *new key configuration dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Redesign of the old key configuration dialog. Design goal is to make it look clean, well structured: *new key configuration dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI Main Menu Dialog Redesign
 
 * *(click to download)* (dead link)
-  + Complete redesign of the *old main menu dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
-  + Design goal is to make it look clean, well structured and to be able to access all sub menus instantly and directly (without an animation): *new main menu dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Complete redesign of the *old main menu dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
+  + Design goal is to make it look clean, well structured and to be able to access all sub menus instantly and directly (without an animation): *new main menu dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI Menu Click Sound
 
 * *(click to download)* (dead link)
-  + Removed sound of clicking buttons and entering menus ([MOUSE2.wav](http://ofpc.de/wargames/files/arma/proper/ui/sounds/PROPER_UI_Menu_Click_Sound_MOUSE2.wav) [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub) and [MOUSE3.wav](http://ofpc.de/wargames/files/arma/proper/ui/sounds/PROPER_UI_Menu_Click_Sound_MOUSE3.wav) [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub)).
-  + Instead you will only hear this [NEW1.wav](http://ofpc.de/wargames/files/arma/proper/ui/sounds/PROPER_UI_Menu_Click_Sound_NEW1.wav) [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub) sound.
+  + Removed sound of clicking buttons and entering menus ([MOUSE2.wav](http://ofpc.de/wargames/files/arma/proper/ui/sounds/PROPER_UI_Menu_Click_Sound_MOUSE2.wav) [![Sound icon.png](offline_stub)](offline_stub) and [MOUSE3.wav](http://ofpc.de/wargames/files/arma/proper/ui/sounds/PROPER_UI_Menu_Click_Sound_MOUSE3.wav) [![Sound icon.png](offline_stub)](offline_stub)).
+  + Instead you will only hear this [NEW1.wav](http://ofpc.de/wargames/files/arma/proper/ui/sounds/PROPER_UI_Menu_Click_Sound_NEW1.wav) [![Sound icon.png](offline_stub)](offline_stub) sound.
 
 ### PROPER UI Missions Dialog Redesign
 
 * *(click to download)* (dead link)
-  + Redesign of the old missions dialog. Design goal is to make it look clean, well structured: *new missions dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Redesign of the old missions dialog. Design goal is to make it look clean, well structured: *new missions dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI MP Lobby Dialog Redesign
 
 * *(click to download)* (dead link)
-  + Complete redesign of the *old MP lobby dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
-  + Design goal is to make it look clean and well structured. In addition the dialog should display as much information as possible and still remain tidy (broader colums; more colums; selected server view at the very end (server name; selected mission and island; difficulty setting; server version and country) : *new MP lobby dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Complete redesign of the *old MP lobby dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
+  + Design goal is to make it look clean and well structured. In addition the dialog should display as much information as possible and still remain tidy (broader colums; more colums; selected server view at the very end (server name; selected mission and island; difficulty setting; server version and country) : *new MP lobby dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
   + **Todo / Bug**: As you can see the player listing on the right side doesn't work as desired yet. Any advice is appreciated a lot!
 
 ### PROPER UI MPTable Redesign
 
 * *(click to download)* (dead link)
-  + Design goal is the complete removal of the *MPTable / scores screen* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) to make people concentrate more on playing rather than statistics.
-  + **Todo / Bug**: As you can see on this *screenshot* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) the is still a small piece left of the dialog. Any advice how to get rid of it completely is appreciated a lot!
+  + Design goal is the complete removal of the *MPTable / scores screen* (dead link) [![Image icon.png](offline_stub)](offline_stub) to make people concentrate more on playing rather than statistics.
+  + **Todo / Bug**: As you can see on this *screenshot* (dead link) [![Image icon.png](offline_stub)](offline_stub) the is still a small piece left of the dialog. Any advice how to get rid of it completely is appreciated a lot!
 
 ### PROPER UI No ActionIcons
 
 * *(click to download)* (dead link)
-  + Design goal is the complete removal of the *console like action markers* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) and *tank marker* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub). The action menu in the lower right corner should do the trick even better.
-  + In addition the *action menu priorities* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) have been reworked for better playability (more useful sequence). Check the two action menu priorities tables at the very end of this page:
+  + Design goal is the complete removal of the *console like action markers* (dead link) [![Image icon.png](offline_stub)](offline_stub) and *tank marker* (dead link) [![Image icon.png](offline_stub)](offline_stub). The action menu in the lower right corner should do the trick even better.
+  + In addition the *action menu priorities* (dead link) [![Image icon.png](offline_stub)](offline_stub) have been reworked for better playability (more useful sequence). Check the two action menu priorities tables at the very end of this page:
     - [PROPER UI Action Menu Priority Infantry](PROPER_Mod#proper-ui-action-menu-priority-infantry-propermod)
     - [PROPER UI Action Menu Priority Vehicles](PROPER_Mod#proper-ui-action-menu-priority-vehicles-propermod)
 
 ### PROPER UI No Loading Anim
 
 * *(click to download)* (dead link)
-  + Design goal is the removal of the *loading animation (radar)* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub). We found it annoying and without real use.
+  + Design goal is the removal of the *loading animation (radar)* (dead link) [![Image icon.png](offline_stub)](offline_stub). We found it annoying and without real use.
 
 ### PROPER UI No LoadingPic
 
 * *(click to download)* (dead link)
-  + Design goal is the complete removal of the *loading pictures (like this)* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub). We found it annoying after a while and without real use. Black screen all the way.
+  + Design goal is the complete removal of the *loading pictures (like this)* (dead link) [![Image icon.png](offline_stub)](offline_stub). We found it annoying after a while and without real use. Black screen all the way.
 
 ### PROPER UI No PeripheralVision
 
 * *(click to download)* (dead link)
-  + Design goal is the removal of the *enemy / friendly / neutral peripheral vision indicator* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) at the edge of the screen. It might be an experiment to simulate peripheral vision. However to us it seems more like a console feature. People should learn to get a proper awareness of the game world without artificial tools for themselves.
-  + In addition the console like *blood splash* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) at the center of the screen was removed as well. Awareness should come from natural visuals and sounds, **not** from artificial tools.
+  + Design goal is the removal of the *enemy / friendly / neutral peripheral vision indicator* (dead link) [![Image icon.png](offline_stub)](offline_stub) at the edge of the screen. It might be an experiment to simulate peripheral vision. However to us it seems more like a console feature. People should learn to get a proper awareness of the game world without artificial tools for themselves.
+  + In addition the console like *blood splash* (dead link) [![Image icon.png](offline_stub)](offline_stub) at the center of the screen was removed as well. Awareness should come from natural visuals and sounds, **not** from artificial tools.
 
 ### PROPER UI No Progress Bar
 
 * *(click to download)* (dead link)
-  + Removes the *progress bar animation* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) for all dialogs apart from the map download progress bar (*no progress bar demo video* (dead link)) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub).
+  + Removes the *progress bar animation* (dead link) [![Video icon.png](offline_stub)](offline_stub) for all dialogs apart from the map download progress bar (*no progress bar demo video* (dead link)) [![Video icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI SelectIslands Dialog Redesign
 
 * *(click to download)* (dead link)
-  + Redesign of the old select islands dialog. Design goal is to make it look clean, well structured: *new select islands dialog* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Redesign of the old select islands dialog. Design goal is to make it look clean, well structured: *new select islands dialog* (dead link) [![Image icon.png](offline_stub)](offline_stub).
 
 ### PROPER UI Solid Black Ingame Menus Background CSL
 
 * *(click to download)* (dead link)
-  + Replaced the *ingame menu background* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) with *solid black* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub). This makes the menus and dialogs a lot more convenient to read.
+  + Replaced the *ingame menu background* (dead link) [![Image icon.png](offline_stub)](offline_stub) with *solid black* (dead link) [![Image icon.png](offline_stub)](offline_stub). This makes the menus and dialogs a lot more convenient to read.
   + Full credit to ColonelSandersLite for this great replacement! Thanks dude :-)
 
 ### PROPER UI Speedup Gear
@@ -273,15 +273,15 @@ Don't forget about the [PROPER Effects Damage And Sea Texture Replacement Sakura
 ### PROPER UI Transparent Ingame Menus Background CSL
 
 * *(click to download)* (dead link)
-  + Replaced the *ingame menu background* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) with a transparent one. This makes the menus and dialogs a lot less distracting. Similar to the PROPER UI Solid Black Ingame Menus Background CSL addon. You can only use one of the at a time.
+  + Replaced the *ingame menu background* (dead link) [![Image icon.png](offline_stub)](offline_stub) with a transparent one. This makes the menus and dialogs a lot less distracting. Similar to the PROPER UI Solid Black Ingame Menus Background CSL addon. You can only use one of the at a time.
   + Full credit to ColonelSandersLite for this great replacement! Thanks dude :-)
 
 ### PROPER UI Video Options Redesign
 
 * *(click to download)* (dead link)
-  + Complete redesign of the [old video options dialog](http://ofpc.de/wargames/files/arma/proper/ui/pictures/PROPER_UI_Video_Options_Redesign_video_options_old.jpg) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + Complete redesign of the [old video options dialog](http://ofpc.de/wargames/files/arma/proper/ui/pictures/PROPER_UI_Video_Options_Redesign_video_options_old.jpg) [![Image icon.png](offline_stub)](offline_stub).
   + Design goal is to be able to actually see the changes while changing your settings.   
-    You can now instantly (without an animation) switch between [basic settings](http://ofpc.de/wargames/files/arma/proper/ui/pictures/PROPER_UI_Video_Options_Redesign_video_options_new01.jpg) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) or [advanced settings](http://ofpc.de/wargames/files/arma/proper/ui/pictures/PROPER_UI_Video_Options_Redesign_video_options_new02.jpg) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) or hide the dialog altogether (not new).
+    You can now instantly (without an animation) switch between [basic settings](http://ofpc.de/wargames/files/arma/proper/ui/pictures/PROPER_UI_Video_Options_Redesign_video_options_new01.jpg) [![Image icon.png](offline_stub)](offline_stub) or [advanced settings](http://ofpc.de/wargames/files/arma/proper/ui/pictures/PROPER_UI_Video_Options_Redesign_video_options_new02.jpg) [![Image icon.png](offline_stub)](offline_stub) or hide the dialog altogether (not new).
 
 ## PROPER Gameplay
 
@@ -293,7 +293,7 @@ Don't forget about the [PROPER Effects Damage And Sea Texture Replacement Sakura
 ### PROPER Gameplay Object SupplyRadius Expanded
 
 * *(click to download)* (dead link)
-  + Tripled supplyRadius for all objects to make it more convenient (*expanded supplyRadius demo video* (dead link)). [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub)
+  + Tripled supplyRadius for all objects to make it more convenient (*expanded supplyRadius demo video* (dead link)). [![Video icon.png](offline_stub)](offline_stub)
 
 ### PROPER Gameplay RadioProtocol Fixed
 
@@ -303,7 +303,7 @@ Don't forget about the [PROPER Effects Damage And Sea Texture Replacement Sakura
 ### PROPER Gameplay Sound Mine Explosion Sound Effect Added
 
 * *(click to download)* (dead link)
-  + Added the good old timebomb explosion sound for a mine detonation in ArmA. :-) (*timebomb.wav* (dead link)). [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub)  
+  + Added the good old timebomb explosion sound for a mine detonation in ArmA. :-) (*timebomb.wav* (dead link)). [![Sound icon.png](offline_stub)](offline_stub)  
     Credits: Goeth of Finnish Defence Forces Mod for the config structure.
 
 ### PROPER Gameplay Sound SoundFly Reworked
@@ -311,33 +311,33 @@ Don't forget about the [PROPER Effects Damage And Sea Texture Replacement Sakura
 * *(click to download)* (dead link)
   + Sound levels of all weapons and ammo types reworked. Assigned a few different sounds from the weapons.pbo for soundFlys.  
      Credits: Values are based on Jinef's research back in the times of WGLZ, thanks mate!
-    - *AT7 Rocket Missile* (dead link). [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub)
-    - *Bullet noise* (dead link). [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub)
-    - *Fly missile* (dead link). [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub)
-    - *Reworked Noise* (dead link). [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub)
-    - *Rocket fly* (dead link). [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub)
-    - *Rocketflying* (dead link). [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub)
+    - *AT7 Rocket Missile* (dead link). [![Sound icon.png](offline_stub)](offline_stub)
+    - *Bullet noise* (dead link). [![Sound icon.png](offline_stub)](offline_stub)
+    - *Fly missile* (dead link). [![Sound icon.png](offline_stub)](offline_stub)
+    - *Reworked Noise* (dead link). [![Sound icon.png](offline_stub)](offline_stub)
+    - *Rocket fly* (dead link). [![Sound icon.png](offline_stub)](offline_stub)
+    - *Rocketflying* (dead link). [![Sound icon.png](offline_stub)](offline_stub)
 
 ### PROPER Gameplay Sound SupersonicCrack Effect Removed
 
 * *(click to download)* (dead link)
-  + All supersonic sounds removed. They are annoying in our view and make it almost impossible to locate the source of the projectile / reduce the sound awareness as infantry significantly. We prefer gameplay over 'realism' here (*supersonic crack wav* (dead link)). [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub).
+  + All supersonic sounds removed. They are annoying in our view and make it almost impossible to locate the source of the projectile / reduce the sound awareness as infantry significantly. We prefer gameplay over 'realism' here (*supersonic crack wav* (dead link)). [![Sound icon.png](offline_stub)](offline_stub).
 
 ### PROPER Gameplay Sound TreeHit Added
 
 * *(click to download)* (dead link)
-  + Added the missing treeHit sound. Used the former OFP sound hit: *treehit wav* (dead link). [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub).
+  + Added the missing treeHit sound. Used the former OFP sound hit: *treehit wav* (dead link). [![Sound icon.png](offline_stub)](offline_stub).
   + Possibly NON functional. Feedback needed!
 
 ### PROPER Gameplay Vehicle All White Radar Signature PvP
 
 * *(click to download)* (dead link)
-  + **PvP only**: Makes all vehicles have a *white radar signature* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) *(Screenshot)* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub). Therefore this disables radar / tab locking completely. *Direct click* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) and auomated AA launcher locking still works though. Former green / red radar targets: *video* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub), *screenshot* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub)
+  + **PvP only**: Makes all vehicles have a *white radar signature* (dead link) [![Video icon.png](offline_stub)](offline_stub) *(Screenshot)* (dead link) [![Image icon.png](offline_stub)](offline_stub). Therefore this disables radar / tab locking completely. *Direct click* (dead link) [![Video icon.png](offline_stub)](offline_stub) and auomated AA launcher locking still works though. Former green / red radar targets: *video* (dead link) [![Video icon.png](offline_stub)](offline_stub), *screenshot* (dead link) [![Image icon.png](offline_stub)](offline_stub)
 
 ### PROPER Gameplay Vehicle GetInRadius Expanded
 
 * *(click to download)* (dead link)
-  + Doubled getInRadius for all vehicles to make it more convenient (*expanded getInRadius demo video* (dead link)). [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub)
+  + Doubled getInRadius for all vehicles to make it more convenient (*expanded getInRadius demo video* (dead link)). [![Video icon.png](offline_stub)](offline_stub)
 
 ### PROPER Gameplay Vehicle InsideSoundCoef
 
@@ -360,7 +360,7 @@ addon... it is more like the sound is very pleasantly dampened.
 ### PROPER Gameplay Vehicle Lock AI
 
 * *(click to download)* (dead link)
-  + **AI only**: To make vehicle combat vs AI more enjoyable again, the tab/radar locking is re'enabled for all vehicle weapons as a workaround *(example video for DShKM)* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub).
+  + **AI only**: To make vehicle combat vs AI more enjoyable again, the tab/radar locking is re'enabled for all vehicle weapons as a workaround *(example video for DShKM)* (dead link) [![Video icon.png](offline_stub)](offline_stub).
 
 ```
 However you need to be the _weapon commanding guy_ in the vehicle.  
@@ -375,24 +375,24 @@ besides M1Abrams, T72 and BMP2).
 ### PROPER Gameplay Vehicle No Lock PvP
 
 * *(click to download)* (dead link)
-  + **PvP only**: To make vehicle combat in PvP less based on clicking and knowledge but rather more based on skill and make it more enjoyable locking is disabled for all vehicle weapons. *Guided missiles* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) like Strela, AA can still lock vehicles of course.
+  + **PvP only**: To make vehicle combat in PvP less based on clicking and knowledge but rather more based on skill and make it more enjoyable locking is disabled for all vehicle weapons. *Guided missiles* (dead link) [![Video icon.png](offline_stub)](offline_stub) like Strela, AA can still lock vehicles of course.
 
 ### PROPER Gameplay Vehicle No Alarm Sound
 
 * *(click to download)* (dead link)
-  + Disables the annoying *alarm sound* (dead link) [![Sound icon.png](/wikidata/images/thumb/c/c6/Sound_icon.png/20px-Sound_icon.png)](offline_stub) when being hit as a vehicle.
+  + Disables the annoying *alarm sound* (dead link) [![Sound icon.png](offline_stub)](offline_stub) when being hit as a vehicle.
   + **Todo**: Add example video.
 
 ### PROPER Gameplay Vehicle No Eject Action
 
 * *(click to download)* (dead link)
-  + Removes the *Eject action* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) *menu entry* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) and the shortcut key.
+  + Removes the *Eject action* (dead link) [![Image icon.png](offline_stub)](offline_stub) *menu entry* (dead link) [![Image icon.png](offline_stub)](offline_stub) and the shortcut key.
   + This is a gameplay change. You can now only getOut of vehicles. This means you need to wait until the vehicle has halted. No more quick eject from driving vehicles possible.
 
 ### PROPER Gameplay Vehicle No Switch Seat Action
 
 * *(click to download)* (dead link)
-  + Removes the *switchToXXX action* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) *menu entry* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) and the shortcut key.
+  + Removes the *switchToXXX action* (dead link) [![Image icon.png](offline_stub)](offline_stub) *menu entry* (dead link) [![Image icon.png](offline_stub)](offline_stub) and the shortcut key.
   + This is a gameplay change. This should promote the use of 2/3 manned vehicles as a single guy has to getout and board the vehicle to switch to a different position now.
 
 ### PROPER Gameplay Vehicle OccludeAndObstructSounds
@@ -434,28 +434,28 @@ This is a good day for you! With this addon, you shall become happy again!
 ### PROPER Gameplay Weapon Disperion Disabled
 
 * *(click to download)* (dead link)
-  + Reduced and unified the infantry weapon dispersion for all weapons. It is now again: *"where you aim, there you hit"* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) principle. Very satisfying comparted to the *high disperion* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) ArmA weapons like AK74PSO.
+  + Reduced and unified the infantry weapon dispersion for all weapons. It is now again: *"where you aim, there you hit"* (dead link) [![Video icon.png](offline_stub)](offline_stub) principle. Very satisfying comparted to the *high disperion* (dead link) [![Video icon.png](offline_stub)](offline_stub) ArmA weapons like AK74PSO.
   + Meant to be used in combination with [PROPER Gameplay Weapon Sway Reworked](PROPER_Mod#proper-gameplay-weapon-sway-reworked-propermod).
 
 ### PROPER Gameplay Weapon Dot Crosshair hedcrusha
 
 * *(click to download)* (dead link)
-  + Replaces the *weapon cursor* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) for rifles, pistols and machine guns with a *dot* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub).
+  + Replaces the *weapon cursor* (dead link) [![Video icon.png](offline_stub)](offline_stub) for rifles, pistols and machine guns with a *dot* (dead link) [![Video icon.png](offline_stub)](offline_stub).
   + Full credit to hedcrusha for this great replacement! Thanks dude :-)
 
 ### PROPER Gameplay Weapon HandGrenadeTimed Explosion OnImpact
 
 * *(click to download)* (dead link)
-  + Disabled timed effect of the grenade and made in non bouncing (*expanded getInRadius demo video* (dead link)). [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub)
+  + Disabled timed effect of the grenade and made in non bouncing (*expanded getInRadius demo video* (dead link)). [![Video icon.png](offline_stub)](offline_stub)
 
 ### PROPER Gameplay Weapon No Dexterity
 
 * *(click to download)* (dead link)
   + Reduces vertical weapon sway for all infantry weapons besides launcher type weapons. Horizontal weapon sway does hardly exist (or not at all) for non launcher type weapons. So the delay is mainly / solely related to ones mouse sensitivity settings. Gives the player a lot more direct mouse control over the weapon.
-    - *Old y-axis weapon delay / sluggishness* (dead link). [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub)
-    - *More precise weapon control demo video* (dead link). [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub)
-    - *More precise weapon control demo video2* (dead link). [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub)
-    - *Launcher weapons are still hard to handle* (dead link). [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub)
+    - *Old y-axis weapon delay / sluggishness* (dead link). [![Video icon.png](offline_stub)](offline_stub)
+    - *More precise weapon control demo video* (dead link). [![Video icon.png](offline_stub)](offline_stub)
+    - *More precise weapon control demo video2* (dead link). [![Video icon.png](offline_stub)](offline_stub)
+    - *Launcher weapons are still hard to handle* (dead link). [![Video icon.png](offline_stub)](offline_stub)
 
 ```
 In addition you are recommended to double the y axis sensitivity value
@@ -473,7 +473,7 @@ in order to get the best direct mouse control over the weapon.
 ### PROPER Gameplay Weapon Sway Reworked
 
 * *(click to download)* (dead link)
-  + Infantry weapon sway reworked. Expanded all default ArmA values a little bit (*demo video* (dead link)) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub)
+  + Infantry weapon sway reworked. Expanded all default ArmA values a little bit (*demo video* (dead link)) [![Video icon.png](offline_stub)](offline_stub)
   + Values might get an expanded even more in future updates.
   + Meant to be used in combination with [PROPER Gameplay Weapon Disperion Disabled](PROPER_Mod#proper-gameplay-weapon-disperion-disabled-propermod).
 
@@ -494,15 +494,15 @@ in order to get the best direct mouse control over the weapon.
 ### PROPER World Sahrani Rahmadi Instant IntroAnims
 
 * *(click to download)* (dead link)
-  + The intro missions in the main menu from Sahrani and Rahmadi are reworked. With this addon *the same second* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) you exit the editor, you are back in the main menu. Without it can take *several seconds* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub).
+  + The intro missions in the main menu from Sahrani and Rahmadi are reworked. With this addon *the same second* (dead link) [![Video icon.png](offline_stub)](offline_stub) you exit the editor, you are back in the main menu. Without it can take *several seconds* (dead link) [![Video icon.png](offline_stub)](offline_stub).
 
 ## PROPER Effects
 
 ### PROPER Effects Damage And Sea Texture Replacement Sakura Chan
 
 * *(click to download)* (dead link)
-  + This addon replaces most *damage textures* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) of vehicles. The *rusty ones* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) are exchanged by very transparent one with a few impact holes.
-  + In addition the *water color* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) is replaced by a new *brigher more light color* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub).
+  + This addon replaces most *damage textures* (dead link) [![Image icon.png](offline_stub)](offline_stub) of vehicles. The *rusty ones* (dead link) [![Image icon.png](offline_stub)](offline_stub) are exchanged by very transparent one with a few impact holes.
+  + In addition the *water color* (dead link) [![Image icon.png](offline_stub)](offline_stub) is replaced by a new *brigher more light color* (dead link) [![Image icon.png](offline_stub)](offline_stub).
   + Full credit to Sakura Chan - all textures are her work!
   + This is merely a repack. Permission was kindly granted by Sakura Chan.
   + The updated version is now a full PBO and does NOT need any further fiddling.
@@ -627,7 +627,7 @@ in order to get the best direct mouse control over the weapon.
   + The-F
   + Q
 * Contact:
-  + [contact_PROPER_MOD@web.de](mailto:contact_PROPER_MOD@web.de)
+  + [contact_PROPER_MOD@web.de](offline_stub)
 * Page:
   + <http://www.proper.armaholic.eu/>
 

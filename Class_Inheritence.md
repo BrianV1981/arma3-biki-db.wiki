@@ -1,4 +1,4 @@
-(Redirected from [Class Inheritence](index "Class Inheritence"))  
+(Redirected from [Class Inheritence](offline_stub "Class Inheritence"))  
 
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 

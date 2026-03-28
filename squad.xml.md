@@ -83,19 +83,19 @@ So, if your Tag is like "=[TAG]=", put the value like "TAG" into the **nick** at
 
 ## How to get your Player-UID
 
-* [![Start ArmA and select the player edit-menu](_wikidata_images_thumb_3_38_Squadxml_uid_1.jpg_120px-Squadxml_uid_1.jpg)](offline_stub "Start ArmA and select the player edit-menu")
+* [![Start ArmA and select the player edit-menu](offline_stub)](offline_stub "Start ArmA and select the player edit-menu")
 
   Start ArmA and select the player edit-menu
-* [![In the bottom-right corner you will find your 6-digit UID](_wikidata_images_thumb_4_47_Squadxml_uid_2.jpg_120px-Squadxml_uid_2.jpg)](offline_stub "In the bottom-right corner you will find your 6-digit UID")
+* [![In the bottom-right corner you will find your 6-digit UID](offline_stub)](offline_stub "In the bottom-right corner you will find your 6-digit UID")
 
   In the bottom-right corner you will find your 6-digit UID
-* [![Arma 2 player profile](_wikidata_images_thumb_6_6c_Arma2_player_profile.jpg_120px-Arma2_player_profile.jpg)](offline_stub "Arma 2 player profile")
+* [![Arma 2 player profile](offline_stub)](offline_stub "Arma 2 player profile")
 
   Arma 2 player profile
-* [![Arma 2: Operation Arrowhead player profile](_wikidata_images_thumb_c_c9_Arma2OA_player_profile.jpg_120px-Arma2OA_player_profile.jpg)](offline_stub "Arma 2: Operation Arrowhead player profile")
+* [![Arma 2: Operation Arrowhead player profile](offline_stub)](offline_stub "Arma 2: Operation Arrowhead player profile")
 
   Arma 2: Operation Arrowhead player profile
-* [![Arma 3 player profile](_wikidata_images_thumb_b_b6_Arma3_player_profile.jpg_120px-Arma3_player_profile.jpg)](offline_stub "Arma 3 player profile")
+* [![Arma 3 player profile](offline_stub)](offline_stub "Arma 3 player profile")
 
   Arma 3 player profile
 
@@ -116,16 +116,16 @@ In this tutorial we'll use [GIMP](http://www.gimp.org) - a open source tool - to
 
 All logos must a have resolution of 2^x / 2^y (e.g. 16 / 16, 32 / 32, 64 / 64, 256 /256)
 
-* [![Step 1: Create a new file](_wikidata_images_thumb_0_00_Squadxml_gimp_new_1.jpg_120px-Squadxml_gimp_new_1.jpg)](offline_stub "Step 1: Create a new file")
+* [![Step 1: Create a new file](offline_stub)](offline_stub "Step 1: Create a new file")
 
   Step 1: Create a new file
-* [![Step 2: Select the appropriate size of image and set background color to transparency](_wikidata_images_thumb_7_7c_Squadxml_gimp_new_2.jpg_104px-Squadxml_gimp_new_2.jpg)](offline_stub "Step 2: Select the appropriate size of image and set background color to transparency")
+* [![Step 2: Select the appropriate size of image and set background color to transparency](offline_stub)](offline_stub "Step 2: Select the appropriate size of image and set background color to transparency")
 
   Step 2: Select the appropriate size of image and set background color to transparency
-* [![Step 3: Draw your logo and save as TGA, uncheck RLE compression checkbox...](_wikidata_images_thumb_3_36_Squadxml_gimp_new_3.jpg_63px-Squadxml_gimp_new_3.jpg)](offline_stub "Step 3: Draw your logo and save as TGA, uncheck RLE compression checkbox...")
+* [![Step 3: Draw your logo and save as TGA, uncheck RLE compression checkbox...](offline_stub)](offline_stub "Step 3: Draw your logo and save as TGA, uncheck RLE compression checkbox...")
 
   Step 3: Draw your logo and save as TGA, uncheck RLE compression checkbox...
-* [![Step 4: after selecting TGA this window appears...](_wikidata_images_thumb_5_5d_Squadxml_gimp_new_4.jpg_120px-Squadxml_gimp_new_4.jpg)](offline_stub "Step 4: after selecting TGA this window appears...")
+* [![Step 4: after selecting TGA this window appears...](offline_stub)](offline_stub "Step 4: after selecting TGA this window appears...")
 
   Step 4: after selecting TGA this window appears...
 
@@ -133,7 +133,7 @@ As this description only covers 'Gimp', [here](http://block2000.horror-fans.com/
 
 ### Convert TGA to PAA
 
-[![](_wikidata_images_0_03_Mylogo.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Your logo should be something like this
 

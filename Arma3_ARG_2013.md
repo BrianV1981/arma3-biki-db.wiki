@@ -1,4 +1,4 @@
-(Redirected from [Arma3 ARG 2013](index "Arma3 ARG 2013"))
+(Redirected from [Arma3 ARG 2013](offline_stub "Arma3 ARG 2013"))
 
 **Welcome to the Community ARG 2013 intiated by SahraniRadio and Jerry Hopper.**
 
@@ -44,7 +44,7 @@ Previous Arma 3 ARG
   + something about receiving an intelligence from guerillias
   + VA could be related to Virginia - CIA Headquater, in relation to [RandalHubb92](RandalHubb92 "RandalHubb92")  
 
-    [![](_wikidata_images_thumb_6_6f_Ss20130224at112121.jpg_300px-Ss20130224at112121.jpg)](offline_stub)
+    [![](offline_stub)](offline_stub)
 
     Nikos Sialmas Monument
   + removing the letters, leads to **39.46764,24.9833** [google maps](https://maps.google.co.uk/maps?q=39.46764,24.9833&hl=en&sll=39.46764,24.9833&sspn=0.225018,0.528374&t=m&z=12)
@@ -110,7 +110,7 @@ Previous Arma 3 ARG
 * Server spotting @ Gamespy
   + [poweredbygamespy](http://tools.poweredbygamespy.com/masterserver/index.aspx?gamename=arma3pc)
 
-[![](_wikidata_images_thumb_0_0b_Ss__2013-02-24_at_09.57.02_.png_300px-Ss__2013-02-24_at_09.57.02_.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Login at m26.node-42.rv4a3.org
 
@@ -163,25 +163,25 @@ Login at m26.node-42.rv4a3.org
 
 * Screenshots for detections
 
-* [![twitter post by RandalHubb92](_wikidata_images_thumb_b_be_BEBViaKCcAAaRwg.png_large.png_103px-BEBViaKCcAAaRwg.png_large.png)](offline_stub "twitter post by RandalHubb92")
+* [![twitter post by RandalHubb92](offline_stub)](offline_stub "twitter post by RandalHubb92")
 
   twitter post by [RandalHubb92](RandalHubb92 "RandalHubb92")
-* [![twitter post by Tom Larkin](_wikidata_images_thumb_7_7a_BECJl0fCEAAujMM.jpg_large.jpg_120px-BECJl0fCEAAujMM.jpg_large.jpg)](offline_stub "twitter post by Tom Larkin")
+* [![twitter post by Tom Larkin](offline_stub)](offline_stub "twitter post by Tom Larkin")
 
   twitter post by [Tom Larkin](Tom_Larkin "Tom Larkin")
-* [![twitter post by RandalHubb92](_wikidata_images_thumb_3_31_BECfqzmCUAA_a7S.jpg_large.jpg_120px-BECfqzmCUAA_a7S.jpg_large.jpg)](offline_stub "twitter post by RandalHubb92")
+* [![twitter post by RandalHubb92](offline_stub)](offline_stub "twitter post by RandalHubb92")
 
   twitter post by [RandalHubb92](RandalHubb92 "RandalHubb92")
-* [![by Tom Larkin](_wikidata_images_thumb_7_71_Ticket_greece-300x225.png_120px-Ticket_greece-300x225.png)](offline_stub "by Tom Larkin")
+* [![by Tom Larkin](offline_stub)](offline_stub "by Tom Larkin")
 
   by [Tom Larkin](Tom_Larkin "Tom Larkin")
-* [![edited Ticket](_wikidata_images_thumb_a_a0_25871935.jpg_120px-25871935.jpg)](offline_stub "edited Ticket")
+* [![edited Ticket](offline_stub)](offline_stub "edited Ticket")
 
   edited Ticket
-* [![Nikos Sialmas Monument](_wikidata_images_thumb_6_6f_Ss20130224at112121.jpg_120px-Ss20130224at112121.jpg)](offline_stub "Nikos Sialmas Monument")
+* [![Nikos Sialmas Monument](offline_stub)](offline_stub "Nikos Sialmas Monument")
 
   Nikos Sialmas Monument
-* [![Arma 3 Coverart - Relation to Mike26B?](_wikidata_images_thumb_7_77_BETbKqQCMAAkhSQ.jpg_large.jpg_85px-BETbKqQCMAAkhSQ.jpg_large.jpg)](offline_stub "Arma 3 Coverart - Relation to Mike26B?")
+* [![Arma 3 Coverart - Relation to Mike26B?](offline_stub)](offline_stub "Arma 3 Coverart - Relation to Mike26B?")
 
   Arma 3 Coverart - Relation to Mike26B?
 
@@ -190,13 +190,13 @@ Login at m26.node-42.rv4a3.org
 
 ## Places
 
-* [![Stratis](_wikidata_images_thumb_4_45_Web_stratis_map_overview1.jpg_120px-Web_stratis_map_overview1.jpg)](offline_stub "Stratis")
+* [![Stratis](offline_stub)](offline_stub "Stratis")
 
   Stratis
-* [![Stratis - editor](_wikidata_images_thumb_b_bd_Kae4T0v.png_120px-Kae4T0v.png)](offline_stub "Stratis - editor")
+* [![Stratis - editor](offline_stub)](offline_stub "Stratis - editor")
 
   Stratis - editor
-* [![Stratis - real 3D](_wikidata_images_thumb_6_68_Bigimage.jpg_120px-Bigimage.jpg)](offline_stub "Stratis - real 3D")
+* [![Stratis - real 3D](offline_stub)](offline_stub "Stratis - real 3D")
 
   Stratis - real 3D
 

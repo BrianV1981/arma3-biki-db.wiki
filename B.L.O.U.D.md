@@ -6,8 +6,8 @@ It was made available to play as an [Easter Egg](offline_stub "Category:Easter E
 B.L.O.U.D gameplay
 
 * Screenshots
-* [![Bloud.gif](_wikidata_images_7_71_Bloud.gif)](offline_stub)
-* [![Bloud 2.gif](_wikidata_images_6_6d_Bloud_2.gif)](offline_stub)
+* [![Bloud.gif](offline_stub)](offline_stub)
+* [![Bloud 2.gif](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=B.L.O.U.D&oldid=293832>"
 

@@ -1,4 +1,4 @@
-(Redirected from [takeonh.cfg](index "takeonh.cfg"))  
+(Redirected from [takeonh.cfg](offline_stub "takeonh.cfg"))  
 
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 

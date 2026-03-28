@@ -100,19 +100,19 @@ Cold War Rearmed² is required for this Expansion, this is not a standalone addo
 
 ## Gallery
 
-* [![Pilot & HC.](/wikidata/images/thumb/d/d3/cwr2_uk_pilot.jpg/120px-cwr2_uk_pilot.jpg)](offline_stub "Pilot & HC.")
+* [![Pilot & HC.](offline_stub)](offline_stub "Pilot & HC.")
 
   Pilot & HC.
-* [![Challenger MBT](/wikidata/images/thumb/6/61/cwr2_uk_challenger.jpg/120px-cwr2_uk_challenger.jpg)](offline_stub "Challenger MBT")
+* [![Challenger MBT](offline_stub)](offline_stub "Challenger MBT")
 
   Challenger MBT
-* [![SAS](/wikidata/images/thumb/f/f1/cwr2_uk_sas.jpg/120px-cwr2_uk_sas.jpg)](offline_stub "SAS")
+* [![SAS](offline_stub)](offline_stub "SAS")
 
   SAS
-* [![Harrier & Milan](/wikidata/images/thumb/f/f6/cwr2_uk_harrier.jpg/120px-cwr2_uk_harrier.jpg)](offline_stub "Harrier & Milan")
+* [![Harrier & Milan](offline_stub)](offline_stub "Harrier & Milan")
 
   Harrier & Milan
-* [![Support Troops](/wikidata/images/thumb/d/d4/cwr2_uk_support.jpg/120px-cwr2_uk_support.jpg)](offline_stub "Support Troops")
+* [![Support Troops](offline_stub)](offline_stub "Support Troops")
 
   Support Troops
 

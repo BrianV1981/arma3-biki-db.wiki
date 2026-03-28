@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 Hover & click on the images for description
 
@@ -23,10 +23,10 @@ Parameters:
 :   x: [Number](Number "Number") - world x coordinate of the position
 :   y: [Number](Number "Number") - world y coordinate of the position
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 :   z or useLayerMask: [Number](Number "Number") or [Boolean](Boolean "Boolean") - When a number is provided (Z in 3D positions), it is ignored. When a boolean is provided, it defines whether the layer mask should be used. Using the layer mask is more accurate but slightly slower.
 
-    [![](/wikidata/images/thumb/8/8a/Capture.png/256px-Capture.png)](offline_stub)
+    [![](offline_stub)](offline_stub)
 
     The patches of "dirt" are defined using a layer mask. The "concrete" is the primary surface texture.
 

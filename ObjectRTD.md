@@ -1,4 +1,4 @@
-(Redirected from [ObjectRTD](index "ObjectRTD"))  
+(Redirected from [ObjectRTD](offline_stub "ObjectRTD"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")
 

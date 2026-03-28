@@ -1,4 +1,4 @@
-< [RichUK](offline_stub "User:RichUK")(Redirected from [RichUK's Sandbox](index "RichUK's Sandbox"))  
+< [RichUK](offline_stub "User:RichUK")(Redirected from [RichUK's Sandbox](offline_stub "RichUK's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
@@ -24,7 +24,7 @@ A list of users on the Biki that particularly interest me:
 
 Just a test that I can edit this.
 
-[RichUK](offline_stub "User:RichUK") ([talk](User_talk_RichUK "User talk:RichUK")) 23:50, 16 February 2020 (CET)
+[RichUK](offline_stub "User:RichUK") ([talk](offline_stub "User talk:RichUK")) 23:50, 16 February 2020 (CET)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=User:RichUK/Sandbox&oldid=226677>"
 

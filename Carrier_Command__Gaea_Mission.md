@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Carrier Command: Gaea Mission](index "Carrier Command: Gaea Mission"))
+(Redirected from [Carrier Command: Gaea Mission](offline_stub "Carrier Command: Gaea Mission"))
 
-[![carrier command gaea mission cover.jpg](_wikidata_images_thumb_9_98_carrier_command_gaea_mission_cover.jpg_250px-carrier_command_gaea_mission_cover.jpg)](offline_stub)
+[![carrier command gaea mission cover.jpg](offline_stub)](offline_stub)
 
 Released: Sep 28, 2012
 
@@ -31,10 +31,10 @@ The campaign part, inspired by a book *by P. D. Gilson*, received mixed reaction
 
 ### Gallery
 
-* [![CC 1.jpg](_wikidata_images_thumb_e_e5_CC_1.jpg_214px-CC_1.jpg)](offline_stub)
-* [![CC 2.jpg](_wikidata_images_thumb_c_c4_CC_2.jpg_214px-CC_2.jpg)](offline_stub)
-* [![CC 3.jpg](_wikidata_images_thumb_0_03_CC_3.jpg_214px-CC_3.jpg)](offline_stub)
-* [![CC 4.jpg](_wikidata_images_thumb_b_b9_CC_4.jpg_214px-CC_4.jpg)](offline_stub)
+* [![CC 1.jpg](offline_stub)](offline_stub)
+* [![CC 2.jpg](offline_stub)](offline_stub)
+* [![CC 3.jpg](offline_stub)](offline_stub)
+* [![CC 4.jpg](offline_stub)](offline_stub)
 
 ### Getting Started
 

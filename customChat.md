@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -35,7 +35,7 @@ Example 1:
 :   _unit customChat [1, "Hi, I am a custom chat message"];
 
 Example 2:
-:   [![xChat.jpg](_wikidata_images_1_13_xChat.jpg)](offline_stub)
+:   [![xChat.jpg](offline_stub)](offline_stub)
 
     <driver> <vehicle> <player> <sideChat> "sideChat";
     <driver> <vehicle> <player> <globalChat> "globalChat";

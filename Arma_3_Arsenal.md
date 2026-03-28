@@ -1,8 +1,8 @@
-(Redirected from [Arma 3 Arsenal](index "Arma 3 Arsenal"))  
+(Redirected from [Arma 3 Arsenal](offline_stub "Arma 3 Arsenal"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![a3 arsenal.png](_wikidata_images_thumb_9_94_a3_arsenal.png_400px-a3_arsenal.png)](offline_stub)
+[![a3 arsenal.png](offline_stub)](offline_stub)
 
 Arsenal is, essentially, a character, equipment and weapon viewer which has been added to [Arma 3](offline_stub "Category:Arma 3") in the Bootcamp update.
 This tool offers an overview of the available content, and enables customized loadouts to be exported to script, which can be used in the editor, other game modes, such as [Zeus](Arma_3_Zeus "Arma 3 Zeus"), and by community scenarios/mods.
@@ -83,7 +83,7 @@ linkedItems[] = { "V_PlateCarrierSpec_rgr", "H_HelmetB_light_desert", "G_Combat"
 
 ### Zeus Ammo Box
 
-[![a3 ammobox infinite.jpg](_wikidata_images_thumb_1_10_a3_ammobox_infinite.jpg_200px-a3_ammobox_infinite.jpg)](offline_stub)
+[![a3 ammobox infinite.jpg](offline_stub)](offline_stub)
 
 As Zeus, you can create virtual ammo box where players can endlessly resupply. Instead going through the classic inventory screen, they'll be able to access Arsenal and select any item you'll give them.
 
@@ -96,7 +96,7 @@ As Zeus, you can create virtual ammo box where players can endlessly resupply. I
 
 ### Zeus Unit Arsenal
 
-[![a3 arsenal module.png](_wikidata_images_thumb_6_63_a3_arsenal_module.png_200px-a3_arsenal_module.png)](offline_stub)
+[![a3 arsenal module.png](offline_stub)](offline_stub)
 
 Zeus can use **Arsenal** module to quickly customize gear of any AI soldier. It doesn't work on players, dead units or vehicles.
 
@@ -108,9 +108,9 @@ Zeus can use **Arsenal** module to quickly customize gear of any AI soldier. It 
 
 ### Zeus Respawn Loadouts
 
-[![a3 arsenal loadout save.png](_wikidata_images_thumb_e_e2_a3_arsenal_loadout_save.png_200px-a3_arsenal_loadout_save.png)](offline_stub)
+[![a3 arsenal loadout save.png](offline_stub)](offline_stub)
 
-[![a3 arsenal loadout load.png](_wikidata_images_thumb_1_15_a3_arsenal_loadout_load.png_200px-a3_arsenal_loadout_load.png)](offline_stub)
+[![a3 arsenal loadout load.png](offline_stub)](offline_stub)
 
 Saved loadout can be given to players as respawn loadouts by Zeus. Works only in scenarios with [MenuInventory](Arma_3__Respawn#respawn-templates-arma-3-respawn) respawn template enabled.
 

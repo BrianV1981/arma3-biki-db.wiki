@@ -1,6 +1,6 @@
 Category: [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")
 
-[![Cwrlogo2s.jpg](_wikidata_images_thumb_9_97_Cwrlogo2s.jpg_300px-Cwrlogo2s.jpg)](offline_stub)
+[![Cwrlogo2s.jpg](offline_stub)](offline_stub)
 
 # OVERVIEW
 

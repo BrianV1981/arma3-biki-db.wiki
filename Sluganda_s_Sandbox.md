@@ -1,4 +1,4 @@
-< [Sluganda](offline_stub "User:Sluganda")(Redirected from [Sluganda's Sandbox](index "Sluganda's Sandbox"))  
+< [Sluganda](offline_stub "User:Sluganda")(Redirected from [Sluganda's Sandbox](offline_stub "Sluganda's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

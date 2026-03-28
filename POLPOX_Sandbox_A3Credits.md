@@ -1,4 +1,4 @@
-< [POLPOX](offline_stub "User:POLPOX")‎ | [Sandbox](offline_stub "User:POLPOX/Sandbox")(Redirected from [POLPOX/Sandbox/A3Credits](index "POLPOX/Sandbox/A3Credits"))
+< [POLPOX](offline_stub "User:POLPOX")‎ | [Sandbox](offline_stub "User:POLPOX/Sandbox")(Redirected from [POLPOX/Sandbox/A3Credits](offline_stub "POLPOX/Sandbox/A3Credits"))
 
 | Project Leads | | |
 | --- | --- | --- |

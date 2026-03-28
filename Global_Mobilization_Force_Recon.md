@@ -2,7 +2,7 @@ Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
 ## Game Mode
 
-[![gm fr collection background.jpg](_wikidata_images_thumb_e_e5_gm_fr_collection_background.jpg_300px-gm_fr_collection_background.jpg)](offline_stub)
+[![gm fr collection background.jpg](offline_stub)](offline_stub)
 
 ### What is Force Recon
 
@@ -40,7 +40,7 @@ The longer you stay to transmit info over the radio, and the more destruction yo
 
 #### Steam Workshop Collection
 
-[![](_wikidata_images_thumb_d_d3_gm_fr_collection.jpg_300px-gm_fr_collection.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 [Steam Workshop Link](https://steamcommunity.com/workshop/filedetails/?id=2956669368)
 
@@ -175,7 +175,7 @@ You can pick and choose which ones you want. If you only wish to enable full Ars
 
 ### Adding a Custom Terrain
 
-[![](_wikidata_images_thumb_6_6b_gm_fr_editor_map.jpg_300px-gm_fr_editor_map.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The map will become quite cluttered with a lot of helper objects...
 
@@ -221,7 +221,7 @@ Military bases, factories, farms, secluded hamlets, radio towers. Anything worth
 
 #### Guard Towers
 
-[![](_wikidata_images_8_86_gm_fr_layers.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 ... so it is wise to use layers in 3DEN.
 
@@ -250,7 +250,7 @@ Trainyards, stations or sections of railway that are straight. Have these every 
 
 #### Patrol Areas
 
-[![](_wikidata_images_thumb_7_7c_gm_fr_basesetup.jpg_300px-gm_fr_basesetup.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 You can place things close together and have a chance of this becoming a very dense military area.
 

@@ -5,7 +5,7 @@ Category: [Control Types](offline_stub "Category:Control Types")
 | Text/Image/Video | [CT_STATIC](CT_STATIC "CT STATIC") (0) | [CT_EDIT](CT_EDIT "CT EDIT") (2) | [CT_HTML](CT_HTML "CT HTML") (9) | [CT_STRUCTURED_TEXT](CT_STRUCTURED_TEXT "CT STRUCTURED TEXT") (13) |
 | Buttons | [CT_BUTTON](CT_BUTTON "CT BUTTON") (1) | [CT_ACTIVETEXT](CT_ACTIVETEXT "CT ACTIVETEXT") (11) | CT_SHORTCUTBUTTON (16) | [CT_CHECKBOX](CT_CHECKBOX "CT CHECKBOX") (77) | [CT_XBUTTON](CT_XBUTTON "CT XBUTTON") (41) |
 | Lists | [CT_COMBO](CT_COMBO "CT COMBO") (4) | [CT_TOOLBOX](CT_TOOLBOX "CT TOOLBOX") (6) | [CT_CHECKBOXES](CT_CHECKBOXES "CT CHECKBOXES") (7) | [CT_TREE](CT_TREE "CT TREE") (12) | [CT_CONTROLS_TABLE](CT_CONTROLS_TABLE "CT CONTROLS TABLE") (19) | [CT_XCOMBO](CT_XCOMBO "CT XCOMBO") (44) | [CT_LISTBOX](CT_LISTBOX "CT LISTBOX") (5) | [CT_LISTNBOX](CT_LISTNBOX "CT LISTNBOX") (102) | [CT_LISTNBOX_CHECKABLE](CT_LISTNBOX_CHECKABLE "CT LISTNBOX CHECKABLE") (104) | [CT_XLISTBOX](CT_XLISTBOX "CT XLISTBOX") (45) |
-| 3D Objects | [CT_OBJECT](CT_OBJECT "CT OBJECT") (80) | [CT_OBJECT_ZOOM](CT_OBJECT_ZOOM "CT OBJECT ZOOM") (81) | [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER") (82) | [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM") (83) |
+| 3D Objects | [CT_OBJECT](CT_OBJECT "CT OBJECT") (80) | [CT_OBJECT_ZOOM](offline_stub "CT OBJECT ZOOM") (81) | [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER") (82) | [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM") (83) |
 | Maps | [CT_MAP](CT_MAP "CT MAP") (100) | [CT_MAP_MAIN](CT_MAP_MAIN "CT MAP MAIN") (101) |
 | Meta | [CT_SLIDER](CT_SLIDER "CT SLIDER") (3) | [CT_XSLIDER](CT_XSLIDER "CT XSLIDER") (43) | [CT_PROGRESS](CT_PROGRESS "CT PROGRESS") (8) | [CT_CONTROLS_GROUP](CT_CONTROLS_GROUP "CT CONTROLS GROUP") (15) | [CT_WEBBROWSER](CT_WEBBROWSER "CT WEBBROWSER") (106) | [CT_EXTENSION](CT_EXTENSION "CT EXTENSION") (107) |
 | Menu | [CT_CONTEXT_MENU](CT_CONTEXT_MENU "CT CONTEXT MENU") (14) | [CT_MENU](CT_MENU "CT MENU") (46) | [CT_MENU_STRIP](CT_MENU_STRIP "CT MENU STRIP") (47) |
@@ -15,16 +15,16 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 A more customizable and modern version of [CT_BUTTON](CT_BUTTON "CT BUTTON") that also supports [Structured Text](Structured_Text "Structured Text") and an image with text at the same time (see [below](#other-examples)).
 
-* [![The escape menu with shortcutbuttons in the bottom left.](_wikidata_images_thumb_8_86_A3_console_mission.jpg_240px-A3_console_mission.jpg)](offline_stub "The escape menu with shortcutbuttons in the bottom left.")
+* [![The escape menu with shortcutbuttons in the bottom left.](offline_stub)](offline_stub "The escape menu with shortcutbuttons in the bottom left.")
 
   The escape menu with shortcutbuttons in the bottom left.
-* [![ShortcutButton with the steam logo (texture) and text.](_wikidata_images_thumb_c_c8_CT_SHORTCUTBUTTON_steam.png_240px-CT_SHORTCUTBUTTON_steam.png)](offline_stub "ShortcutButton with the steam logo (texture) and text.")
+* [![ShortcutButton with the steam logo (texture) and text.](offline_stub)](offline_stub "ShortcutButton with the steam logo (texture) and text.")
 
   ShortcutButton with the steam logo (texture) and text.
-* [![ShortcutButton with secondary text.](_wikidata_images_thumb_a_a8_CT_SHORTCUTBUTTON_secondaryText.jpg_240px-CT_SHORTCUTBUTTON_secondaryText.jpg)](offline_stub "ShortcutButton with secondary text.")
+* [![ShortcutButton with secondary text.](offline_stub)](offline_stub "ShortcutButton with secondary text.")
 
   ShortcutButton with secondary text.
-* [![Image and text on the same button.](_wikidata_images_thumb_0_01_CT_SHORTCUT_BUTTON-Steam.png_240px-CT_SHORTCUT_BUTTON-Steam.png)](offline_stub "Image and text on the same button.")
+* [![Image and text on the same button.](offline_stub)](offline_stub "Image and text on the same button.")
 
   Image and text on the same button.
 
@@ -179,7 +179,7 @@ Type
 :   [Boolean](TokenNameValueTypes "TokenNameValueTypes")
 
 Description
-:   Introduced with [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10"). Default: [false](false "false"). When this attribute set to [true](true "true") the texture will be rendered in the following way:
+:   Introduced with [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10"). Default: [false](false "false"). When this attribute set to [true](true "true") the texture will be rendered in the following way:
 
 * If the original texture aspect ratio is 2:1 or more (w >= 2 * h) and the button aspect ration is 2:1 or more (w >= 2 * h), the corners of the texture are preserved (rounded corners would scale but not stretch).
 * In all other cases the texture is stretched to cover the button.
@@ -582,7 +582,7 @@ url = "https://steamcommunity.com/workshop/browse?appid=107410";
 
 ## Default Classes
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

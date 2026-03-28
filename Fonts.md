@@ -1,8 +1,8 @@
-(Redirected from [Fonts](index "Fonts"))  
+(Redirected from [Fonts](offline_stub "Fonts"))  
 
 Categories: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")
 
-[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -13,7 +13,7 @@ Bohemia Interactive is not willing to tolerate use of such tools if it contraven
 
 ## Introduction
 
-[![](_wikidata_images_thumb_e_ef_LucidaConsoleB11-01.paa.gif_150px-LucidaConsoleB11-01.paa.gif)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 PAA layout of a font
 
@@ -161,7 +161,7 @@ AlphaFlag: 1
 
 ### Arma 3
 
-[![](_wikidata_images_thumb_0_0e_Arma3Fonts.png_280px-Arma3Fonts.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Some of Arma 3's fonts
 
@@ -184,7 +184,7 @@ These fonts can be found in CfgFontFamilies:
 
 ### Arma 2
 
-[![](_wikidata_images_thumb_f_f3_ArmA2OAFonts_CO.png_280px-ArmA2OAFonts_CO.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Arma 2's fonts
 

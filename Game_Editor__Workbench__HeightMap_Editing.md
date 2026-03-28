@@ -2,7 +2,7 @@
 
 ## Basic Tools
 
-[![HeightMap tools.jpg](_wikidata_images_7_72_HeightMap_tools.jpg)](offline_stub)
+[![HeightMap tools.jpg](offline_stub)](offline_stub)
 
 ### Add
 
@@ -22,7 +22,7 @@ Add local random noise, on strength depending the maximum of random value.
 
 ## Tools Parameters
 
-[![HeightMap toolsParameters.jpg](_wikidata_images_d_d0_HeightMap_toolsParameters.jpg)](offline_stub)
+[![HeightMap toolsParameters.jpg](offline_stub)](offline_stub)
 
 Each tool is defined by his outer width, inner width, strength, shape outline and progression between inner and outer width.
 
@@ -31,7 +31,7 @@ Each tool is defined by his outer width, inner width, strength, shape outline an
 * **Strength** designates how much the tool will modify the original data.
 
 On the image you can see how these parameters are visualize in editor ( for the round tool )   
-[![HeightMap ToolVizualization.jpg](_wikidata_images_c_cb_HeightMap_ToolVizualization.jpg)](offline_stub)
+[![HeightMap ToolVizualization.jpg](offline_stub)](offline_stub)
 
 | ShortCuts | |
 | --- | --- |
@@ -44,23 +44,23 @@ On the image you can see how these parameters are visualize in editor ( for the 
 
 ## Tools Shape
 
-[![HeightMap toolsShape.jpg](_wikidata_images_b_b9_HeightMap_toolsShape.jpg)](offline_stub)
+[![HeightMap toolsShape.jpg](offline_stub)](offline_stub)
 
 You can also set the tool shape, you can use predefined ones ( Round or Square ). Or you can make you own shape and load it through the user option. Supported files types are: PNG, BMP, RAW.
 
 ## Tools Edge
 
-[![HeightMap toolsEdge.jpg](_wikidata_images_2_21_HeightMap_toolsEdge.jpg)](offline_stub)
+[![HeightMap toolsEdge.jpg](offline_stub)](offline_stub)
 
 Using the right edge of tool can helps a lot while editing. It's actually behaviour of the function between inner and outer width of tool. As was written above inner width designates max influence of the tool and outer width max distance. So we can say that the terrain data out of the outer width is affected by 0 x strength of tool and data which are closer than inner width is affected by 1 x strength of tool. The data is interpolated between them (by the selected curve).
 
-[![HeightMap Edges.jpg](_wikidata_images_1_18_HeightMap_Edges.jpg)](offline_stub)
+[![HeightMap Edges.jpg](offline_stub)](offline_stub)
 
 ## Constraints
 
-[![HeightMap constraints.jpg](_wikidata_images_e_e2_HeightMap_constraints.jpg)](offline_stub)
+[![HeightMap constraints.jpg](offline_stub)](offline_stub)
 
-[![HeightMap constraintsSelected.jpg](_wikidata_images_2_2c_HeightMap_constraintsSelected.jpg)](offline_stub)
+[![HeightMap constraintsSelected.jpg](offline_stub)](offline_stub)
 
 Here you can ( if you check up the box ) set the limits for editing.
 

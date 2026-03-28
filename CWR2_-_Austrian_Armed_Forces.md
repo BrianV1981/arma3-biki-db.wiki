@@ -76,22 +76,22 @@ The only active units immediately available in an emergency were those of the st
 
 ## Gallery
 
-* [![Soldiers](/wikidata/images/thumb/a/a3/cwr2_bh_soldiers.jpg/120px-cwr2_bh_soldiers.jpg)](offline_stub "Soldiers")
+* [![Soldiers](offline_stub)](offline_stub "Soldiers")
 
   Soldiers
-* [![Pinzgauer](/wikidata/images/thumb/2/25/cwr2_bh_pinzgauer.jpg/120px-cwr2_bh_pinzgauer.jpg)](offline_stub "Pinzgauer")
+* [![Pinzgauer](offline_stub)](offline_stub "Pinzgauer")
 
   Pinzgauer
-* [![Special Forces (Jaegerkommando)](/wikidata/images/thumb/5/57/cwr2_bh_jaegerkommando.jpg/120px-cwr2_bh_jaegerkommando.jpg)](offline_stub "Special Forces (Jaegerkommando)")
+* [![Special Forces (Jaegerkommando)](offline_stub)](offline_stub "Special Forces (Jaegerkommando)")
 
   Special Forces (Jaegerkommando)
-* [![UN Troops](/wikidata/images/thumb/3/32/cwr2_bh_un.jpg/120px-cwr2_bh_un.jpg)](offline_stub "UN Troops")
+* [![UN Troops](offline_stub)](offline_stub "UN Troops")
 
   UN Troops
-* [![VW 181](/wikidata/images/thumb/6/65/cwr2_bh_vw181.jpg/120px-cwr2_bh_vw181.jpg)](offline_stub "VW 181")
+* [![VW 181](offline_stub)](offline_stub "VW 181")
 
   VW 181
-* [![M60A3](/wikidata/images/thumb/f/f9/cwr2_bh_m60a3.jpg/120px-cwr2_bh_m60a3.jpg)](offline_stub "M60A3")
+* [![M60A3](offline_stub)](offline_stub "M60A3")
 
   M60A3
 

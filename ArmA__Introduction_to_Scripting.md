@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Introduction to Scripting](index "ArmA: Introduction to Scripting"))  
+(Redirected from [ArmA: Introduction to Scripting](offline_stub "ArmA: Introduction to Scripting"))  
 
 Categories: [To-do](offline_stub "Category:To-do")[Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 

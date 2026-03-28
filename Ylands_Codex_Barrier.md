@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Barrier](index "Ylands Codex Barrier"))
+(Redirected from [Ylands Codex Barrier](offline_stub "Ylands Codex Barrier"))
 
 When starting a new Exploration game, you are equipped with a damaged Protective Barrier Generator.
 

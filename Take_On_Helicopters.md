@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Take On Helicopters](index "Take On Helicopters"))
+(Redirected from [Take On Helicopters](offline_stub "Take On Helicopters"))
 
-[![Logo TakOH full.png](_wikidata_images_thumb_9_9c_Logo_TakOH_full.png_250px-Logo_TakOH_full.png)](offline_stub)
+[![Logo TakOH full.png](offline_stub)](offline_stub)
 
 Released: Oct 27, 2011
 
@@ -29,9 +29,9 @@ Built upon over 10 years of experience in cutting-edge simulator development, Ta
 
 ### Gallery
 
-* [![TKOH POBInfo.jpg](_wikidata_images_thumb_a_a1_TKOH_POBInfo.jpg_300px-TKOH_POBInfo.jpg)](offline_stub)
-* [![tkoh FIG Preview1.jpg](_wikidata_images_thumb_6_68_tkoh_FIG_Preview1.jpg_160px-tkoh_FIG_Preview1.jpg)](offline_stub)
-* [![tkoh loading.jpg](_wikidata_images_thumb_2_29_tkoh_loading.jpg_192px-tkoh_loading.jpg)](offline_stub)
+* [![TKOH POBInfo.jpg](offline_stub)](offline_stub)
+* [![tkoh FIG Preview1.jpg](offline_stub)](offline_stub)
+* [![tkoh loading.jpg](offline_stub)](offline_stub)
 
 ### Getting Started
 

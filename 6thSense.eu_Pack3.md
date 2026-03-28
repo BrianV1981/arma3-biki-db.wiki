@@ -1,4 +1,4 @@
-Category: [ArmA: Armed Assault: Addons](Category_ArmA__Armed_Assault__Addons "Category:ArmA: Armed Assault: Addons")
+Category: [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")
 
 by [6thSense.eu](6thSense.eu "6thSense.eu")
 
@@ -95,6 +95,6 @@ Credits:
 
 Retrieved from "<https://community.bistudio.com/wiki?title=6thSense.eu:Pack3&oldid=339229>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ArmA: Armed Assault: Addons](Category_ArmA__Armed_Assault__Addons "Category:ArmA: Armed Assault: Addons")
+* [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")

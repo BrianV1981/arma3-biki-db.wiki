@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
@@ -17,7 +17,7 @@ Syntax:
 :   create3DENEntity [mode, class, position, isEmpty]
 
 Parameters:
-:   mode: [String](String "String") - can be "Object", "Trigger", "Waypoint", "Logic", "Marker" or [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") "Comment"
+:   mode: [String](String "String") - can be "Object", "Trigger", "Waypoint", "Logic", "Marker" or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") "Comment"
 :   class: [String](String "String") - entity class, defined in one of the following classes:
 
     * CfgVehicles - objects and logic entities
@@ -41,7 +41,7 @@ Parameters:
     * When missing for AI characters, a new group is created for them
     * When missing for waypoints, an error is logged and nothing is created
     * When used on any other mode, it is ignored and the entity is created as usual
-:   mode: [String](String "String") - can be "Object", "Trigger", "Waypoint", "Logic", "Marker" or [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") "Comment"
+:   mode: [String](String "String") - can be "Object", "Trigger", "Waypoint", "Logic", "Marker" or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") "Comment"
 :   class: [String](String "String") - entity class
 :   position: [Position](Position "Position")
 
@@ -63,14 +63,14 @@ Example 4:
 :   mytrigger [=](a___b) create3DENEntity ["Trigger", "EmptyDetectorArea10x10", <getPosATL> <player>];
 
 Example 5:
-:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") Create a shape marker:
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") Create a shape marker:
 
     m [=](a___b) create3DENEntity ["Marker", "", <getPosATL> <player>]; // default rectangular marker
     m <set3DENAttribute> ["markerType", 1]; // 0 - rectangle; 1 - ellipse
     m <set3DENAttribute> ["brush", "DiagGrid"];
 
 Example 6:
-:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") Create a comment:
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") Create a comment:
 
     myComment [=](a___b) create3DENEntity ["Comment", "loc_talk", [0,0,0]];
     myComment <set3DENAttribute> ["name", "Title Here"];

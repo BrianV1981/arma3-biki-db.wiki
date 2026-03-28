@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Public Data](index "Public Data"))
+(Redirected from [Public Data](offline_stub "Public Data"))
 
-[![Public data soldiers.png](/wikidata/images/thumb/0/05/Public_data_soldiers.png/500px-Public_data_soldiers.png)](offline_stub)
+[![Public data soldiers.png](offline_stub)](offline_stub)
 
 ## Introduction
 

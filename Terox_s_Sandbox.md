@@ -1,4 +1,4 @@
-< [Terox](offline_stub "User:Terox")(Redirected from [Terox's Sandbox](index "Terox's Sandbox"))  
+< [Terox](offline_stub "User:Terox")(Redirected from [Terox's Sandbox](offline_stub "Terox's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

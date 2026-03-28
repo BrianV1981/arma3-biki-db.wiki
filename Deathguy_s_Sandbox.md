@@ -1,4 +1,4 @@
-< [Deathguy](offline_stub "User:Deathguy")(Redirected from [Deathguy's Sandbox](index "Deathguy's Sandbox"))  
+< [Deathguy](offline_stub "User:Deathguy")(Redirected from [Deathguy's Sandbox](offline_stub "Deathguy's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

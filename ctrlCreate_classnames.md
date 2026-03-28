@@ -1,4 +1,4 @@
-(Redirected from [ctrlCreate/classnames](index "ctrlCreate/classnames"))  
+(Redirected from [ctrlCreate/classnames](offline_stub "ctrlCreate/classnames"))  
 
 Categories: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")[GUI Topics](offline_stub "Category:GUI Topics")
 

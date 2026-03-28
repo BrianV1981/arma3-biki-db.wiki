@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Howto Model Config](index "ArmA: Howto Model Config"))  
+(Redirected from [ArmA: Howto Model Config](offline_stub "ArmA: Howto Model Config"))  
 
 Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")
 

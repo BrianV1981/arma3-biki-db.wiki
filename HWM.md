@@ -1,6 +1,6 @@
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![HWM Team Logo](_wikidata_images_e_e9_HWM_BANNER.jpg)](offline_stub "HWM Team Logo")
+[![HWM Team Logo](offline_stub)](offline_stub "HWM Team Logo")
 
 **Hellenic Warfare MOD** ([HWM](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2F_hosted%2Fmmstudios%2Fnews.php) link courtesy of  
 [OFP-Faguss.com](https://ofp-faguss.com/)) was formed in May 2003 by Sparky. Working solo until 2006 HWM none of his previous work was releasable. Towards the end of the year HWM teamed up with Hellenic ArmA Community ([HAC](http://arma.unreal.gr:)) and advanced to the next cricial level: production, beta testing and implementation of the addons - MOD.

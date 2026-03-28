@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgWeapons Items](index "Arma 3 CfgWeapons Items"))  
+(Redirected from [Arma 3 CfgWeapons Items](offline_stub "Arma 3 CfgWeapons Items"))  
 
 Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -160,7 +160,7 @@ Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Edi
 | [arma3-gear toolkit ca.png](offline_stub) | **ToolKit** | *Toolkit* | *Enables repair of vehicles - Engineer Enables deactivating explosives - Demo expert* |  | [C_Story_Mechanic_01_F](Arma_3_CfgVehicles_CIV#c-story-mechanic-01-f-arma-3-cfgvehicles-civ) |
 | [arma3-clear empty.png](offline_stub) | **Zasleh2** |  |  |  |  |
 
-Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 19:17, 9 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 19:17, 9 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

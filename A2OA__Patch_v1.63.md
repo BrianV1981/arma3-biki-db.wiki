@@ -1,4 +1,4 @@
-Category: [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
+Category: [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")
 
 ### ARMA 2: Combined Operations / Operation Arrowhead / Reinforcements Update 1.63
 
@@ -378,6 +378,6 @@ We would like to thanks all BIF & CIT staff/mods/volunteers, whole ARMA communit
 
 Retrieved from "<https://community.bistudio.com/wiki?title=A2OA:_Patch_v1.63&oldid=347293>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
+* [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")

@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Field Manual - Firing Drills](index "Arma 3 Field Manual - Firing Drills"))  
+(Redirected from [Arma 3 Field Manual - Firing Drills](offline_stub "Arma 3 Field Manual - Firing Drills"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 

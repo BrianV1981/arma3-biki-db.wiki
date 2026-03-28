@@ -1,4 +1,4 @@
-< [Macguba](offline_stub "User:Macguba")(Redirected from [Macguba's Sandbox](index "Macguba's Sandbox"))  
+< [Macguba](offline_stub "User:Macguba")(Redirected from [Macguba's Sandbox](offline_stub "Macguba's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

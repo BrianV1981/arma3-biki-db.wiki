@@ -1,12 +1,12 @@
-(Redirected from [Dynamic Groups](index "Dynamic Groups"))  
+(Redirected from [Dynamic Groups](offline_stub "Dynamic Groups"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
-[![Dynamic Groups](_wikidata_images_thumb_a_a2_arma3_DynamicGroups.jpg_300px-arma3_DynamicGroups.jpg)](offline_stub)
+[![Dynamic Groups](offline_stub)](offline_stub)
 
 Dynamic Groups
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 ## Installation
 

@@ -1,4 +1,4 @@
-(Redirected from [Cold War Rearmed²](index "Cold War Rearmed²"))  
+(Redirected from [Cold War Rearmed²](offline_stub "Cold War Rearmed²"))  
 
 Category: [ArmA: Armed Assault: Extensions](offline_stub "Category:ArmA: Armed Assault: Extensions")
 

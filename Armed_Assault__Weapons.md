@@ -1,4 +1,4 @@
-(Redirected from [Armed Assault: Weapons](index "Armed Assault: Weapons"))  
+(Redirected from [Armed Assault: Weapons](offline_stub "Armed Assault: Weapons"))  
 
 Categories: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")[CfgWeapons](offline_stub "Category:CfgWeapons")
 

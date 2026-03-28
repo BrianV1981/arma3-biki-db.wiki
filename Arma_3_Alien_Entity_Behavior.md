@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Alien Entity Behavior](index "Arma 3 Alien Entity Behavior"))  
+(Redirected from [Arma 3 Alien Entity Behavior](offline_stub "Arma 3 Alien Entity Behavior"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
@@ -7,7 +7,7 @@ Spoiler Warning
 **The following text contains game spoilers such as story details or mission walkthroughs. Read at your own risk!**  
 The potential spoilers concern the following topic: "First Contact" campaign of [Arma 3 Contact](Arma_3_Contact "Arma 3 Contact").
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
 The small Alien Entity (AE - referred to as Drone in technical systems) is used by ET for surveillance, reconnaissance, research, and defense as needed. It is made from unknown and supremely tough materials.
 The entity has local control of gravity, and it moves in pulses. It can collect and utilize almost any type of matter from the local environment. The AE appears to communicate on the broad electromagnetic spectrum.
@@ -41,7 +41,7 @@ After an Alien Entity (Small) is placed on the map, you need to execute the foll
 
 Drone is only able to move in a generated grid. It can be generated on-the-fly via **BIN_fnc_setObjectGrid** or by using a movement grid module.
 
-[![contactMovementGrid.png](_wikidata_images_thumb_e_e8_contactMovementGrid.png_600px-contactMovementGrid.png)](offline_stub)
+[![contactMovementGrid.png](offline_stub)](offline_stub)
 
 Syntax:
 
@@ -153,7 +153,7 @@ Movement properties can be modified within the game editor. In order to access t
 
 <call> <BIN_fnc_bezierEditor>;
 
-[![contact bezier curve.png](_wikidata_images_thumb_b_b8_contact_bezier_curve.png_600px-contact_bezier_curve.png)](offline_stub)
+[![contact bezier curve.png](offline_stub)](offline_stub)
 
 You can add points to that graph by double clicking on the middle area. It is possible to move those points once they are created. When you are are ready, press the "Copy" button and paste the result to your config.
 It is not possible to obtain these values from mission files at the moment.

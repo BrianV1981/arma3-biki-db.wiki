@@ -1,4 +1,4 @@
-(Redirected from [argument](index "argument"))  
+(Redirected from [argument](offline_stub "argument"))  
 
 Category: [Syntax](offline_stub "Category:Syntax")
 

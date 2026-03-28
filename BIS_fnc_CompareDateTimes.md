@@ -1,6 +1,6 @@
-(Redirected from [BIS fnc CompareDateTimes](index "BIS fnc CompareDateTimes"))
+(Redirected from [BIS fnc CompareDateTimes](offline_stub "BIS fnc CompareDateTimes"))
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.86") [1.86](offline_stub "Category:Introduced with Arma 3 version 1.86")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.86") [1.86](offline_stub "Category:Introduced with Arma 3 version 1.86")
 
 Hover & click on the images for description
 

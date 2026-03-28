@@ -1,4 +1,4 @@
-< [JörgF.](offline_stub "User:JörgF.")(Redirected from [JörgF.'s Sandbox](index "JörgF.'s Sandbox"))  
+< [JörgF.](offline_stub "User:JörgF.")(Redirected from [JörgF.'s Sandbox](offline_stub "JörgF.'s Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

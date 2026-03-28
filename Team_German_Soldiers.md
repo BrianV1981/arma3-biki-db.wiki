@@ -1,6 +1,6 @@
 Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
 
-[![AAMPSQUADTGS.jpg](_wikidata_images_2_27_AAMPSQUADTGS.jpg)](offline_stub)
+[![AAMPSQUADTGS.jpg](offline_stub)](offline_stub)
 
 | Team German Soldiers powered by German Gamers Club |
 | --- |

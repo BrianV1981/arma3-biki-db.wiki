@@ -1,8 +1,8 @@
-(Redirected from [Side relations](index "Side relations"))  
+(Redirected from [Side relations](offline_stub "Side relations"))  
 
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 This page deals with all **Arma 3** sides, which has more than previous games. See the [Side](Side "Side") page to see previous titles' available sides.
 

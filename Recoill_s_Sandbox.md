@@ -1,4 +1,4 @@
-< [Recoill](offline_stub "User:Recoill")(Redirected from [Recoill's Sandbox](index "Recoill's Sandbox"))  
+< [Recoill](offline_stub "User:Recoill")(Redirected from [Recoill's Sandbox](offline_stub "Recoill's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

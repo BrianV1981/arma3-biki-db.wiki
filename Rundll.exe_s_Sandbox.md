@@ -1,4 +1,4 @@
-< [Rundll.exe](offline_stub "User:Rundll.exe")(Redirected from [Rundll.exe's Sandbox](index "Rundll.exe's Sandbox"))  
+< [Rundll.exe](offline_stub "User:Rundll.exe")(Redirected from [Rundll.exe's Sandbox](offline_stub "Rundll.exe's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

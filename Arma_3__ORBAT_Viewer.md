@@ -1,6 +1,6 @@
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![A3 ORBATViewer.jpg](_wikidata_images_thumb_5_57_A3_ORBATViewer.jpg_800px-A3_ORBATViewer.jpg)](offline_stub)
+[![A3 ORBATViewer.jpg](offline_stub)](offline_stub)
 
 The ORBAT Viewer can be used to displayed the hiearchy of troops present in a scenario. Inside the ORBAT Viewer pressing `H` will toggle the visibility of the UI.
 
@@ -161,7 +161,7 @@ Size1..Size11 will not display a size-icon indicator, such as Ø.
 
 Tags are used by [BIS_fnc_ORBATOpen](BIS_fnc_ORBATOpen "BIS fnc ORBATOpen"). The function will search and classes with given tags.
 
-[![](_wikidata_images_thumb_5_52_A3_ORBATGroup_Module.jpg_400px-A3_ORBATGroup_Module.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The ORBAT Group module
 

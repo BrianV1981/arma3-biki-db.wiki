@@ -1,6 +1,6 @@
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
-[![tkoh loading.jpg](_wikidata_images_thumb_2_29_tkoh_loading.jpg_300px-tkoh_loading.jpg)](offline_stub)
+[![tkoh loading.jpg](offline_stub)](offline_stub)
 
 ## Images
 

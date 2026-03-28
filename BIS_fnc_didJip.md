@@ -1,6 +1,6 @@
-(Redirected from [BIS fnc didJip](index "BIS fnc didJip"))
+(Redirected from [BIS fnc didJip](offline_stub "BIS fnc didJip"))
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 Hover & click on the images for description
 
@@ -11,7 +11,7 @@ Description:
 
     ⚠
 
-    [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") Use [didJIP](didJIP "didJIP") instead.
+    [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") Use [didJIP](didJIP "didJIP") instead.
 
 Execution:
 :   [call](call "call")

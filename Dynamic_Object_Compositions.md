@@ -1,4 +1,4 @@
-(Redirected from [Dynamic Object Compositions](index "Dynamic Object Compositions"))  
+(Redirected from [Dynamic Object Compositions](offline_stub "Dynamic Object Compositions"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 

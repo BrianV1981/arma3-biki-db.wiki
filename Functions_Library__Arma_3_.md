@@ -1,4 +1,4 @@
-(Redirected from [Functions Library (Arma 3)](index "Functions Library (Arma 3)"))  
+(Redirected from [Functions Library (Arma 3)](offline_stub "Functions Library (Arma 3)"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Functions Library](offline_stub "Category:Functions Library")
 
@@ -146,9 +146,9 @@ The category can skip loading if a required addon is missing by setting its depe
 
 By convention, the function class should be named in **camelCase** and not have its first letter capitalised (e.g PascalCase):
 
-* ![Checked](_wikidata_images_thumb_c_c0_Ico_ok.png_24px-Ico_ok.png "Checked") TAG_fnc_myFunction
-* ![Unchecked](_wikidata_images_thumb_f_f6_Ico_none.png_24px-Ico_none.png "Unchecked") TAG_fnc_MyFunction
-* ![Checked](_wikidata_images_thumb_c_c0_Ico_ok.png_24px-Ico_ok.png "Checked") TAG_fnc_POWRescue
+* ![Checked](offline_stub "Checked") TAG_fnc_myFunction
+* ![Unchecked](offline_stub "Unchecked") TAG_fnc_MyFunction
+* ![Checked](offline_stub "Checked") TAG_fnc_POWRescue
 
 ```
 class CfgFunctions

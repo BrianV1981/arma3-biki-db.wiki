@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [ArmA: The AI](index "ArmA: The AI"))
+(Redirected from [ArmA: The AI](offline_stub "ArmA: The AI"))
 
 ## Pages in category "AI"
 

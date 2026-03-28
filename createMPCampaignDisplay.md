@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -45,7 +45,7 @@ See also:
 :   Posted on Jul 14, 2016 - 23:16 (UTC)
 :   <findDisplay> 46 createMPCampaignDisplay "123";
 
-    [![APEX Protocol Campaign Screen](_wikidata_images_9_92_MPCampaignDisplay_Apex_Protocol.jpg)](offline_stub "APEX Protocol Campaign Screen")
+    [![APEX Protocol Campaign Screen](offline_stub)](offline_stub "APEX Protocol Campaign Screen")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=createMPCampaignDisplay&oldid=368963>"
 

@@ -1,24 +1,24 @@
-Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
+Category: [2D Editor](offline_stub "Category:2D Editor")
 
 Unit mode is used to add individual units, vehicles and objects on the map. To do so, double click on the empty space where you would like to add a unit. This will open the *Unit Dialogue*. You can also open the unit menu of an existing unit while in any editing mode other than waypoints by double clicking on the unit. Note that if there is no player unit on the map, the unit dialogue will only allow valid player units may be placed.
 
 ## Menu
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_b_b1_OFP_editor_units.jpg_99px-OFP_editor_units.jpg)](File_OFP_editor_units.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](File_OFP_editor_units.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![ArmA](_wikidata_images_thumb_1_11_ArmA_editor_unit.jpg_110px-ArmA_editor_unit.jpg)](File_ArmA_editor_unit.jpg "ArmA")
+* [![ArmA](offline_stub)](File_ArmA_editor_unit.jpg "ArmA")
 
-  [ArmA](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_a_ac_Arma2_editor_unit.jpg_120px-Arma2_editor_unit.jpg)](File_Arma2_editor_unit.jpg "Arma 2")
+  [ArmA](offline_stub "Category:ArmA: Armed Assault")
+* [![Arma 2](offline_stub)](File_Arma2_editor_unit.jpg "Arma 2")
 
-  [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_6_69_tkoh_editor_units.jpg_120px-tkoh_editor_units.jpg)](File_tkoh_editor_units.jpg "Take On Helicopters")
+  [Arma 2](offline_stub "Category:Arma 2")
+* [![Take On Helicopters](offline_stub)](File_tkoh_editor_units.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_5_5c_Arma3_editor_unit.jpg_120px-Arma3_editor_unit.jpg)](File_Arma3_editor_unit.jpg "Arma 3")
+* [![Arma 3](offline_stub)](File_Arma3_editor_unit.jpg "Arma 3")
 
-  [Arma 3](Category_Arma_3 "Category:Arma 3")
+  [Arma 3](offline_stub "Category:Arma 3")
 
 ### Side
 
@@ -36,7 +36,7 @@ This is the general type of entity you wish to place. The purpose of this class 
 
 ### Control
 
-[![](_wikidata_images_d_dc_icon_map_unit.jpg)](File_icon_map_unit.jpg)
+[![](offline_stub)](File_icon_map_unit.jpg)
 
 Player unit / playable unit / non-playable unit
 
@@ -116,7 +116,7 @@ This is a script code condition which must return true in order for the object t
 
 Changes the object's starting position to a random point within a circle of this radius, in metres. This can be used to add some randomness to your mission. For grouped units, the placement radius is only used by the group leader, and group members with a [*Special*](#special) setting of *None* (or *In Cargo* for a group without suitable vehicle).
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ### Show Info
 
@@ -124,6 +124,6 @@ Displays description of currently selected entity, including map icon, command b
 
 Retrieved from "<https://community.bistudio.com/wiki?title=2D_Editor:_Units&oldid=353522>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [2D Editor](Category_2D_Editor "Category:2D Editor")
+* [2D Editor](offline_stub "Category:2D Editor")

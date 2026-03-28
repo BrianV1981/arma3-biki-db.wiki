@@ -1,4 +1,4 @@
-(Redirected from [Operation Flashpoint: Actions List](index "Operation Flashpoint: Actions List"))  
+(Redirected from [Operation Flashpoint: Actions List](offline_stub "Operation Flashpoint: Actions List"))  
 
 Categories: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")[Actions](offline_stub "Category:Actions")
 

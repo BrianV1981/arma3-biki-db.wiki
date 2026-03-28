@@ -1,6 +1,6 @@
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![](_wikidata_images_thumb_0_03_a3_insignia.png_300px-a3_insignia.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 [AAF soldier with *TFAegis* insignia](https://twitter.com/KarelMoricky/status/469814986471403520)
 

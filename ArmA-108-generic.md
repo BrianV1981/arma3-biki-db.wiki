@@ -1,4 +1,4 @@
-(Redirected from [ArmA-108-generic](index "ArmA-108-generic"))  
+(Redirected from [ArmA-108-generic](offline_stub "ArmA-108-generic"))  
 
 Category: [ArmA: Armed Assault: Windows Error Reporting](offline_stub "Category:ArmA: Armed Assault: Windows Error Reporting")
 

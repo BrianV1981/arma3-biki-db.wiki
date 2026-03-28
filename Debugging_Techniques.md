@@ -39,7 +39,7 @@ Make sure you enable *Show Script Errors* in the Launcher (for Arma 3) or set th
 
 A script error will greet you with this box:
 
-[![](/wikidata/images/thumb/e/eb/A3_ScriptErrorMsg.jpg/500px-A3_ScriptErrorMsg.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Script error message
 

@@ -1,4 +1,4 @@
-(Redirected from [Stringtable.csv File Format](index "Stringtable.csv File Format"))  
+(Redirected from [Stringtable.csv File Format](offline_stub "Stringtable.csv File Format"))  
 
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")
 

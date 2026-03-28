@@ -1,4 +1,4 @@
-< [Squeeze](offline_stub "User:Squeeze")(Redirected from [Squeeze's Sandbox](index "Squeeze's Sandbox"))  
+< [Squeeze](offline_stub "User:Squeeze")(Redirected from [Squeeze's Sandbox](offline_stub "Squeeze's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

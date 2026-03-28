@@ -1,6 +1,6 @@
 Category: [Take On Mars Craters](offline_stub "Category:Take On Mars Craters")
 
-[![TKOM Victoria Crater Panorama.jpg](_wikidata_images_8_8d_TKOM_Victoria_Crater_Panorama.jpg)](offline_stub)
+[![TKOM Victoria Crater Panorama.jpg](offline_stub)](offline_stub)
 
 Victoria is an impact crater on Mars located at 2.05°S, 5.50°W, it is 730 metres wide, and approximately 70 metres deep. It was origonaly explored by Opportunity in 2006, however in this game any vehicle will be used to explore the game model of Victoria crater.
 

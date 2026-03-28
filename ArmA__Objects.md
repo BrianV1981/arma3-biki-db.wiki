@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Objects](index "ArmA: Objects"))  
+(Redirected from [ArmA: Objects](offline_stub "ArmA: Objects"))  
 
 Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")
 

@@ -1,4 +1,4 @@
-(Redirected from [Armed Assault: Wish List](index "Armed Assault: Wish List"))  
+(Redirected from [Armed Assault: Wish List](offline_stub "Armed Assault: Wish List"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 

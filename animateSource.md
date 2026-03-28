@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -9,7 +9,7 @@ Hover & click on the images for description
 Description:
 :   Process an animation of the object. If [animate](animate "animate") uses class name from [CfgModels](CfgModels "CfgModels") *Animations*, animateSource uses name defined by the *source* property. AnimationSources can animate multiple [animate](animate "animate") Animations. AnimationSource is defined in [CfgVehicles](offline_stub "Category:CfgVehicles")' [AnimationSources](Model_Config#animationsources-model-config) (see [Arma 3: createVehicle/vehicles](Arma_3__createVehicle_vehicles "Arma 3: createVehicle/vehicles")).
 
-    [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
     It is recommended that animateSource command is used instead of [animate](animate "animate") whenever is possible, as it is more efficient and optimized for MP
 
@@ -32,7 +32,7 @@ Parameters:
 :   speed: [Boolean](Boolean "Boolean") or [Number](Number "Number") - (Optional, default [false](false "false"))
 
     * [Boolean](Boolean "Boolean") - when set to [true](true "true"), animation is instant
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") [Number](Number "Number") > 0 is treated as config speed value multiplier. Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") values <= 0 will instantly reset animation to initPhase.
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") [Number](Number "Number") > 0 is treated as config speed value multiplier. Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") values <= 0 will instantly reset animation to initPhase.
 
 Return Value:
 :   [Nothing](Nothing "Nothing")

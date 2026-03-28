@@ -1,4 +1,4 @@
-(Redirected from [Text](index "Text"))  
+(Redirected from [Text](offline_stub "Text"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")
 
@@ -84,7 +84,7 @@ Images could be created with either of the following markups:
 
 Or could also be inserted via the [composeText](composeText "composeText") / [formatText](formatText "formatText") and [image](image "image") commands.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00")[?](offline_stub "Category:Introduced with Arma 3 version (page does not exist)")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00")[?](offline_stub "Category:Introduced with Arma 3 version (page does not exist)")
 
 ### Hyperlink
 

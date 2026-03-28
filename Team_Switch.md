@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Team Switch](index "Team Switch"))
+(Redirected from [Team Switch](offline_stub "Team Switch"))
 
-[![A3 teamSwitch dialogue.jpg](_wikidata_images_thumb_5_5e_A3_teamSwitch_dialogue.jpg_300px-A3_teamSwitch_dialogue.jpg)](offline_stub)
+[![A3 teamSwitch dialogue.jpg](offline_stub)](offline_stub)
 
 **Team Switch** is a feature introduced with [Armed Assault](offline_stub "Category:ArmA: Armed Assault") that provides the ability to switch between units.  
 It is available in singleplayer and multiplayer.
@@ -11,7 +11,7 @@ It is available in singleplayer and multiplayer.
 * In Multiplayer, switching is only possible with units **on the same side**.  
   Team Switch is available with Side respawn ([respawn = 5](Description.ext#respawn-descriptionext)).
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 * the **Team Switch Dialogue** can be opened by pressing **U**.
 * a [TeamSwitch Mission Event Handler](Arma_3__Mission_Event_Handlers#teamswitch-arma-3-mission-event-handlers) is available.

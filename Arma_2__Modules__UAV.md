@@ -20,7 +20,7 @@ ca\modules\uav
 
 ### Editor setup
 
-[![Uav.jpg](_wikidata_images_5_5a_Uav.jpg)](offline_stub)
+[![Uav.jpg](offline_stub)](offline_stub)
 Synchronize (F5) following objects to initialize the module:
 
 1. **UAV manager** - module manager.

@@ -1,4 +1,4 @@
-(Redirected from [J W's Sandbox](index "J W's Sandbox"))  
+(Redirected from [J W's Sandbox](offline_stub "J W's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

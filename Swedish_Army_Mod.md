@@ -13,7 +13,7 @@ Category: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 | Version | 1.1 beta |
 | Web | <http://www.samstudios.se/> |
 
-[![Swedish Army Mod](_wikidata_images_4_4d_SAMLogo.jpg)](offline_stub "Swedish Army Mod")
+[![Swedish Army Mod](offline_stub)](offline_stub "Swedish Army Mod")
 
 ## Introduction
 

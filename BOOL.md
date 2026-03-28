@@ -1,4 +1,4 @@
-(Redirected from [BOOL](index "BOOL"))  
+(Redirected from [BOOL](offline_stub "BOOL"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")
 

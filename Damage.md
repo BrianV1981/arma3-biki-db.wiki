@@ -61,7 +61,7 @@ See [Weapons settings](Weapons_settings "Weapons settings").
 
 # Infantry
 
-By [Q1184](User_talk_Q1184 "User talk:Q1184"):
+By [Q1184](offline_stub "User talk:Q1184"):
 
 Findings on indirectHit damage, tested on humans:
 

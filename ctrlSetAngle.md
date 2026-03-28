@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -11,7 +11,7 @@ Description:
     Only requires [ctrlCommit](ctrlCommit "ctrlCommit") when fourth parameter is set to [false](false "false"). Procedural textures filled controls do not rotate. Supported control types:
 
     * [CT_STATIC](CT_STATIC "CT STATIC")
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") [CT_ACTIVETEXT](CT_ACTIVETEXT "CT ACTIVETEXT")
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") [CT_ACTIVETEXT](CT_ACTIVETEXT "CT ACTIVETEXT")
 
     ⚠
 
@@ -31,7 +31,7 @@ Parameters:
 :   centerX: [Number](Number "Number") in range 0..1 - rotation center X. Control center is 0.5
 :   centerY: [Number](Number "Number") in range 0..1 - rotation center Y. Control center is 0.5
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
 :   now: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) if [false](false "false"), control will wait for [ctrlCommit](ctrlCommit "ctrlCommit") input for result to apply
 
 Return Value:

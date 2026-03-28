@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 Hover & click on the images for description
 
@@ -36,7 +36,7 @@ Example 1:
 :   <private> _terrainInfo [=](a___b) getTerrainInfo; // Stratis: [32,256,4,2048,0]; Altis: [30,1024,7.5,4096,0]
 
 Example 2:
-:   [![](/wikidata/images/thumb/5/56/Terrain_grid_on_Stratis.jpg/300px-Terrain_grid_on_Stratis.jpg)](offline_stub)
+:   [![](offline_stub)](offline_stub)
 
     Terrain grid on Stratis
 

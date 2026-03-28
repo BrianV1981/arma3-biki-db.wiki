@@ -78,16 +78,16 @@ Cold War Rearmed²is required for this Expansion, this is not a standalone addon
 
 ## Gallery
 
-* [![Danish Leopard](_wikidata_images_thumb_a_aa_cwr2_dk_leopard.jpg_120px-cwr2_dk_leopard.jpg)](offline_stub "Danish Leopard")
+* [![Danish Leopard](offline_stub)](offline_stub "Danish Leopard")
 
   Danish Leopard
-* [![M/92](_wikidata_images_thumb_e_eb_cwr2_dk_m92.jpg_120px-cwr2_dk_m92.jpg)](offline_stub "M/92")
+* [![M/92](offline_stub)](offline_stub "M/92")
 
   M/92
-* [![Unimog 416 medic](_wikidata_images_thumb_3_39_cwr2_dk_medic.jpg_120px-cwr2_dk_medic.jpg)](offline_stub "Unimog 416 medic")
+* [![Unimog 416 medic](offline_stub)](offline_stub "Unimog 416 medic")
 
   Unimog 416 medic
-* [![Danish Lynx Mk.80](_wikidata_images_thumb_2_2f_cwr2_dk_lynx.jpg_120px-cwr2_dk_lynx.jpg)](offline_stub "Danish Lynx Mk.80")
+* [![Danish Lynx Mk.80](offline_stub)](offline_stub "Danish Lynx Mk.80")
 
   Danish Lynx Mk.80
 

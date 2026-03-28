@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   [![BIS fnc moduleCoverMap.jpg](/wikidata/images/thumb/6/6f/BIS_fnc_moduleCoverMap.jpg/500px-BIS_fnc_moduleCoverMap.jpg)](offline_stub)
+:   [![BIS fnc moduleCoverMap.jpg](offline_stub)](offline_stub)
 
     Covers the map except for a defined area. This function was designed to be used by the [Modules framework](Modules "Modules"), but it can also be used without the module. The effect does not move with the centerObject.
 

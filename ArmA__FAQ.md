@@ -1,4 +1,4 @@
-(Redirected from [ArmA: FAQ](index "ArmA: FAQ"))  
+(Redirected from [ArmA: FAQ](offline_stub "ArmA: FAQ"))  
 
 Categories: [Arma 2: Troubleshooting](offline_stub "Category:Arma 2: Troubleshooting")[ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")
 

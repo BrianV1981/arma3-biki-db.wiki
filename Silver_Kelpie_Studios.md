@@ -12,7 +12,7 @@ Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Ope
 | Version | n/a |
 | Link | <http://silverkelpie.ofpbase.com> |
 
-[![Silver Kelpie Studios logo](_wikidata_images_thumb_3_36_silver_kelpie_logo.jpg_530px-silver_kelpie_logo.jpg)](offline_stub "Silver Kelpie Studios logo")
+[![Silver Kelpie Studios logo](offline_stub)](offline_stub "Silver Kelpie Studios logo")
 
 ## The beginning
 
@@ -73,7 +73,7 @@ We’re a group of enthusiasts working together. Our common aim is to create mod
 
 ## Releases
 
-[![Desert Sky](_wikidata_images_thumb_f_f3_silverkelpie_mod5.jpg_170px-silverkelpie_mod5.jpg)](offline_stub "Desert Sky")
+[![Desert Sky](offline_stub)](offline_stub "Desert Sky")
 
 ### Addons
 

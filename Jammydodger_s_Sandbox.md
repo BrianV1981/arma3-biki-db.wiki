@@ -1,4 +1,4 @@
-< [Jammydodger](offline_stub "User:Jammydodger")(Redirected from [Jammydodger's Sandbox](index "Jammydodger's Sandbox"))  
+< [Jammydodger](offline_stub "User:Jammydodger")(Redirected from [Jammydodger's Sandbox](offline_stub "Jammydodger's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

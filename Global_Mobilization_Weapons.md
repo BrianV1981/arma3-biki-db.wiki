@@ -1,6 +1,6 @@
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![borderless](_wikidata_images_thumb_6_6c_gm_picture_ca.png_60px-gm_picture_ca.png)](Global_Mobilization "borderless")
+[![borderless](offline_stub)](Global_Mobilization "borderless")
 
 ## Weapons
 

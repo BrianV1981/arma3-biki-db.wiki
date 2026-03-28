@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -33,7 +33,7 @@ Parameters:
 :   color:
 
     * [Color (RGBA)](Color "Color") - icon color
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") [Array](Array "Array") of two [Arrays](Array "Array") format [Color (RGBA)](Color "Color") - Icon and text color
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") [Array](Array "Array") of two [Arrays](Array "Array") format [Color (RGBA)](Color "Color") - Icon and text color
 :   position: [PositionAGL](Position#positionagl-position) - icon position
 :   width: [Number](Number "Number") - icon width
 :   height: [Number](Number "Number") - icon height
@@ -57,16 +57,16 @@ Parameters:
     * "center" - aligns the middle of text line with the given position (text appears central to the position)
 :   drawSideArrows: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to draw arrows and the text label at edge of screen when the icon moves off the screen
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 :   offsetX: [Number](Number "Number") - (Optional, default 0) X offset for the icon text
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 :   offsetY: [Number](Number "Number") - (Optional, default 0) Y offset for the icon text
 
 Return Value:
 :   [Nothing](Nothing "Nothing")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ### Alternative Syntax
 
@@ -165,7 +165,7 @@ Example 3:
     }];
 
 Example 4:
-:   Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+:   Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
     pos [=](a___b) <player> <getPos> [10, 0] <vectorAdd> [0,0,2];
     <addMissionEventHandler> ["draw3D",
@@ -191,7 +191,7 @@ Example 4:
     }];
 
 Example 5:
-:   Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+:   Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
     <removeAllMissionEventHandlers> "Draw3D";
     <deleteVehicle> flagA;

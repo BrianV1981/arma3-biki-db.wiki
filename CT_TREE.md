@@ -5,7 +5,7 @@ Category: [Control Types](offline_stub "Category:Control Types")
 | Text/Image/Video | [CT_STATIC](CT_STATIC "CT STATIC") (0) | [CT_EDIT](CT_EDIT "CT EDIT") (2) | [CT_HTML](CT_HTML "CT HTML") (9) | [CT_STRUCTURED_TEXT](CT_STRUCTURED_TEXT "CT STRUCTURED TEXT") (13) |
 | Buttons | [CT_BUTTON](CT_BUTTON "CT BUTTON") (1) | [CT_ACTIVETEXT](CT_ACTIVETEXT "CT ACTIVETEXT") (11) | [CT_SHORTCUTBUTTON](CT_SHORTCUTBUTTON "CT SHORTCUTBUTTON") (16) | [CT_CHECKBOX](CT_CHECKBOX "CT CHECKBOX") (77) | [CT_XBUTTON](CT_XBUTTON "CT XBUTTON") (41) |
 | Lists | [CT_COMBO](CT_COMBO "CT COMBO") (4) | [CT_TOOLBOX](CT_TOOLBOX "CT TOOLBOX") (6) | [CT_CHECKBOXES](CT_CHECKBOXES "CT CHECKBOXES") (7) | CT_TREE (12) | [CT_CONTROLS_TABLE](CT_CONTROLS_TABLE "CT CONTROLS TABLE") (19) | [CT_XCOMBO](CT_XCOMBO "CT XCOMBO") (44) | [CT_LISTBOX](CT_LISTBOX "CT LISTBOX") (5) | [CT_LISTNBOX](CT_LISTNBOX "CT LISTNBOX") (102) | [CT_LISTNBOX_CHECKABLE](CT_LISTNBOX_CHECKABLE "CT LISTNBOX CHECKABLE") (104) | [CT_XLISTBOX](CT_XLISTBOX "CT XLISTBOX") (45) |
-| 3D Objects | [CT_OBJECT](CT_OBJECT "CT OBJECT") (80) | [CT_OBJECT_ZOOM](CT_OBJECT_ZOOM "CT OBJECT ZOOM") (81) | [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER") (82) | [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM") (83) |
+| 3D Objects | [CT_OBJECT](CT_OBJECT "CT OBJECT") (80) | [CT_OBJECT_ZOOM](offline_stub "CT OBJECT ZOOM") (81) | [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER") (82) | [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM") (83) |
 | Maps | [CT_MAP](CT_MAP "CT MAP") (100) | [CT_MAP_MAIN](CT_MAP_MAIN "CT MAP MAIN") (101) |
 | Meta | [CT_SLIDER](CT_SLIDER "CT SLIDER") (3) | [CT_XSLIDER](CT_XSLIDER "CT XSLIDER") (43) | [CT_PROGRESS](CT_PROGRESS "CT PROGRESS") (8) | [CT_CONTROLS_GROUP](CT_CONTROLS_GROUP "CT CONTROLS GROUP") (15) | [CT_WEBBROWSER](CT_WEBBROWSER "CT WEBBROWSER") (106) | [CT_EXTENSION](CT_EXTENSION "CT EXTENSION") (107) |
 | Menu | [CT_CONTEXT_MENU](CT_CONTEXT_MENU "CT CONTEXT MENU") (14) | [CT_MENU](CT_MENU "CT MENU") (46) | [CT_MENU_STRIP](CT_MENU_STRIP "CT MENU STRIP") (47) |
@@ -14,18 +14,18 @@ Category: [Control Types](offline_stub "Category:Control Types")
 ## Introduction
 
 The CT_TREE, also referred to as tree view (tv), is a control with similar functionality as the [CT_LISTBOX](CT_LISTBOX "CT LISTBOX"). In addition to that it supports multiple levels of entries as well as a search functionality.  
-Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.01") [2.01](offline_stub "Category:Introduced with Arma 3 version 2.01 (page does not exist)"): Multiple selections are now also supported via commands.
+Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.01") [2.01](offline_stub "Category:Introduced with Arma 3 version 2.01 (page does not exist)"): Multiple selections are now also supported via commands.
 
 ⚠
 
 The engine driven search is very slow. Searching a tree view with many entries can freeze the game.
 
-* [![A CT_TREE in 1.96.](_wikidata_images_thumb_a_a6_CT_TREE.png_207px-CT_TREE.png)](offline_stub "A CT_TREE in 1.96.")
+* [![A CT_TREE in 1.96.](offline_stub)](offline_stub "A CT_TREE in 1.96.")
 
-  A CT_TREE in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96").
-* [![A CT_TREE with search in 1.96.](_wikidata_images_thumb_1_16_CT_TREE_SEARCH.jpg_190px-CT_TREE_SEARCH.jpg)](offline_stub "A CT_TREE with search in 1.96.")
+  A CT_TREE in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96").
+* [![A CT_TREE with search in 1.96.](offline_stub)](offline_stub "A CT_TREE with search in 1.96.")
 
-  A CT_TREE with search in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96").
+  A CT_TREE with search in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96").
 
 ### Related commands & functions
 
@@ -104,10 +104,10 @@ Type
 Description
 :   These lines connect the different entries for better clarity.
 
-* [![colorLines[] = {1,1,1,1};](_wikidata_images_thumb_b_b6_CT_TREE_Lines.jpg_120px-CT_TREE_Lines.jpg)](offline_stub "colorLines[] = {1,1,1,1};")
+* [![colorLines[] = {1,1,1,1};](offline_stub)](offline_stub "colorLines[] = {1,1,1,1};")
 
   colorLines[] = {1,1,1,1};
-* [![colorLines[] = {0,0,0,0};](_wikidata_images_thumb_a_a1_CT_TREE_NoLines.jpg_120px-CT_TREE_NoLines.jpg)](offline_stub "colorLines[] = {0,0,0,0};")
+* [![colorLines[] = {0,0,0,0};](offline_stub)](offline_stub "colorLines[] = {0,0,0,0};")
 
   colorLines[] = {0,0,0,0};
 
@@ -411,7 +411,7 @@ Description
 
 ⓘ
 
-Commands to retrieve all selected entries in a multi selection tv are only available after [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.01") [2.01](offline_stub "Category:Introduced with Arma 3 version 2.01 (page does not exist)").
+Commands to retrieve all selected entries in a multi selection tv are only available after [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.01") [2.01](offline_stub "Category:Introduced with Arma 3 version 2.01 (page does not exist)").
 
 ```
 multiselectEnabled = 1;
@@ -419,7 +419,7 @@ multiselectEnabled = 1;
 
 ## Default Classes
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

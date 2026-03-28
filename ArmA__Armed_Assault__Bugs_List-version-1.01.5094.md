@@ -585,7 +585,7 @@ examples:
 
 * Silenced weapon ammunitions, which should be subsonic, make supersonic cracks - [Whisper](offline_stub "User:Whisper") 12:16, 14 December 2006 (CET)
 
-* AI gives you headshot from a tent, because of its X-Vision super eagle eyes [![Bug missing tent2.JPG](_wikidata_images_thumb_1_18_Bug_missing_tent2.JPG_50px-Bug_missing_tent2.JPG)](offline_stub) [![Bug headshot from tent1.JPG](_wikidata_images_thumb_a_ac_Bug_headshot_from_tent1.JPG_50px-Bug_headshot_from_tent1.JPG)](offline_stub) *[1.01.5094]* --[Boecko](offline_stub "User:Boecko") 02:55, 15 December 2006 (CET)
+* AI gives you headshot from a tent, because of its X-Vision super eagle eyes [![Bug missing tent2.JPG](offline_stub)](offline_stub) [![Bug headshot from tent1.JPG](offline_stub)](offline_stub) *[1.01.5094]* --[Boecko](offline_stub "User:Boecko") 02:55, 15 December 2006 (CET)
 
 * Firing to a tent with a tank makes the tent to be destroyed but leave the men inside this tent alive [1.01.5094] 15 December 2006
 
@@ -595,7 +595,7 @@ examples:
 
 * Several vehicles (M1A1, some M2 mounts and fixed weapons) lack a 'normal' view. The only available options are the optics view or 3rd person. Other vehicles have these views. [Canalien](offline_stub "User:Canalien") 06:31, 15 December 2006 (CET)
 
-* White faces show up on several vehicles when destroyed **(only on lower LOD models except for the UAZ's)** and the (BRDM-2 ATGM) when destroyed shows up the rear tail lights. It's hard to take good pics as these problems are only on the lower LOD's. Here's the screenshot [![White Faces On Destroyed Vehicles](_wikidata_images_9_90_ArmA_White_Vehicle_Faces_Low_Detail_LODs.jpg)](offline_stub "White Faces On Destroyed Vehicles") [1.01.5094] [AUS_Twisted](offline_stub "User:AUS Twisted")
+* White faces show up on several vehicles when destroyed **(only on lower LOD models except for the UAZ's)** and the (BRDM-2 ATGM) when destroyed shows up the rear tail lights. It's hard to take good pics as these problems are only on the lower LOD's. Here's the screenshot [![White Faces On Destroyed Vehicles](offline_stub)](offline_stub "White Faces On Destroyed Vehicles") [1.01.5094] [AUS_Twisted](offline_stub "User:AUS Twisted")
 
 * (M249) The firing animation for the ammo belt is moving from right to left into the magazine, it should be moving from left to right. [1.01.5094] [AUS_Twisted](offline_stub "User:AUS Twisted")
 
@@ -697,7 +697,7 @@ examples:
 
 * Barrels on artillery guns don´t always point into the right direction, hard to describe [see video](http://hx3.de/files/team/mrburns/arma_arty-barrel.avi) *[1.01.5094]* [burns](offline_stub "User:Burns (page does not exist)") 20:29, 13 December 2006 (CET)
 
-* when standing at a corner buildings are gone [![Bug missing tent1.JPG](_wikidata_images_thumb_0_06_Bug_missing_tent1.JPG_50px-Bug_missing_tent1.JPG)](offline_stub) [![Bug missing tent2.JPG](_wikidata_images_thumb_1_18_Bug_missing_tent2.JPG_50px-Bug_missing_tent2.JPG)](offline_stub) *[1.01.5094]* --[Boecko](offline_stub "User:Boecko") 02:55, 15 December 2006 (CET)
+* when standing at a corner buildings are gone [![Bug missing tent1.JPG](offline_stub)](offline_stub) [![Bug missing tent2.JPG](offline_stub)](offline_stub) *[1.01.5094]* --[Boecko](offline_stub "User:Boecko") 02:55, 15 December 2006 (CET)
 
 * Standing next to littlebird located inside a hangar, you can see the area past the wall of the hangar when looking through the windshield. Hangar walls are invisible in this case. *[1.01.5094]* --[Leopard2](offline_stub "User:Leopard2") 05:55, 15 December 2006 (CET)
 

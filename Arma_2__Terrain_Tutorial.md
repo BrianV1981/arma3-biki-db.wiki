@@ -1,6 +1,6 @@
 Categories: [Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
-[![Terraintutoverview.jpg](_wikidata_images_2_2b_Terraintutoverview.jpg)](offline_stub)
+[![Terraintutoverview.jpg](offline_stub)](offline_stub)
 
 *This simple learning by doing tutorial will explain the basic process of creating an island for Arma 2, Operation Arrowhead or Combined Operations.*
 
@@ -40,7 +40,7 @@ In this tutorial we will use the partition: O:\.
 In our example: O:\BIS TOOLS 2\.
 ```
 
-[![Tutorial tool install 1.jpg](_wikidata_images_7_72_Tutorial_tool_install_1.jpg)](offline_stub)
+[![Tutorial tool install 1.jpg](offline_stub)](offline_stub)
 
 ```
 Make sure to define the respective path for each tool. E.g.: 
@@ -52,7 +52,7 @@ O:\BIS TOOLS 2\Visitor 3
 * 5: All tools should be installed now in respective directory (**O:\BIS TOOLS 2\**).   
    Every Tool is stored in its own folder:
 
-[![Tutorial tool install 2.jpg](_wikidata_images_3_36_Tutorial_tool_install_2.jpg)](offline_stub)
+[![Tutorial tool install 2.jpg](offline_stub)](offline_stub)
 
 ### Video Tutorial
 
@@ -110,7 +110,7 @@ We will ignore these for now.
   + *You can do this with all other pbos but for this tutorial we are only using **building2&plants2**.*
 * *7: When it´s done so your **P:\CA\** should look as shown in the picture below. (XP home users convert all Chernarus content have folder/subfolders same name , .cpp file down in tut.)*
 
-[![Tutorial tool install 3.jpg](_wikidata_images_7_71_Tutorial_tool_install_3.jpg)](offline_stub)
+[![Tutorial tool install 3.jpg](offline_stub)](offline_stub)
 
 ## Create Your Project folder
 
@@ -186,7 +186,7 @@ xcopy *.cpp P:\TUT\ca\ /S /Y
 * 5: Open **Tools -> SystemPreferences** and check if all paths are correct.
 * 6: You may wish to use -exthreads=0 setting in the command to launch buldozer as this dramatically reduces buldozer launch times when using the arma2oa.exe v1.55 and above.
 
-[![Tutorial tool install 4.jpg](_wikidata_images_b_b0_Tutorial_tool_install_4.jpg)](offline_stub)
+[![Tutorial tool install 4.jpg](offline_stub)](offline_stub)
 
 ### Update buldozer
 
@@ -203,7 +203,7 @@ Hint: If you are using arma2.exe from your present game version then you need to
   + Terrain grid size **512x512**
   + Terrain cell size **10**
 
-[![Tutorial tool install 5.jpg](_wikidata_images_7_75_Tutorial_tool_install_5.jpg)](offline_stub)
+[![Tutorial tool install 5.jpg](offline_stub)](offline_stub)
 
 ```
 You find detailed information about the Project Parameters in the Visitor 3 Manual.
@@ -214,19 +214,19 @@ You find detailed information about the Project Parameters in the Visitor 3 Manu
 * 5: Set **Image Size (Pixels): 5120**.
 * 6. Hit apply and close only the calculator.
 
-[![Tutorial tool install 6.jpg](_wikidata_images_a_ae_Tutorial_tool_install_6.jpg)](offline_stub)
+[![Tutorial tool install 6.jpg](offline_stub)](offline_stub)
 
 * 7: Open **Tools -> ProjectPreferences**.
 * 8: Enter the path to your data folder (textures), like: **P:\TUT\TUT_SampleMap\Data\**.
 * 9: Click ok and close.
 
-[![Tutorial tool install 8.jpg](_wikidata_images_3_35_Tutorial_tool_install_8.jpg)](offline_stub)
+[![Tutorial tool install 8.jpg](offline_stub)](offline_stub)
 
 * 10: In the **Project parameters** window click on **Base (active)** and press the **Edit** button.
 * 11: Choose 40x40m texture size.
 * 12: Apply and close the **Project parameters** window.
 
-[![Tutorial tool install 7.jpg](_wikidata_images_4_40_Tutorial_tool_install_7.jpg)](offline_stub)
+[![Tutorial tool install 7.jpg](offline_stub)](offline_stub)
 
 ### Import the terrain data
 
@@ -237,7 +237,7 @@ You find detailed information about the Project Parameters in the Visitor 3 Manu
 Be sure you set the view to elevation color style (hit the 5th button from the left) to see the contours.
 ```
 
-[![vis b Filter.JPG](_wikidata_images_4_44_vis_b_Filter.JPG)](offline_stub)
+[![vis b Filter.JPG](offline_stub)](offline_stub)
 
 ### Save after each step
 

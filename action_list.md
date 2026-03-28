@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [action/list](index "action/list"))
+(Redirected from [action/list](offline_stub "action/list"))
 
 ## Pages in category "Actions"
 

@@ -1,6 +1,6 @@
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
-As of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06"), mods are able to define keys that can be bound by the user in the keybindings.
+As of [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06"), mods are able to define keys that can be bound by the user in the keybindings.
 
 ```
 class CfgUserActions
@@ -229,7 +229,7 @@ Combined code = 0x1E130130
 
 combo key is DIK_A (1E), combo key device type is INPUT_DEVICE_COMBO_KB (1), main key device type is INPUT_DEVICE_MAIN_KB (3), doubletap (01), main key is IDK_B (30)
 
-Example for `A` + ![Middle Mouse Button](/wikidata/images/thumb/e/e1/mouse-button-middle.png/32px-mouse-button-middle.png "Middle Mouse Button")
+Example for `A` + ![Middle Mouse Button](offline_stub "Middle Mouse Button")
 
 ```
 DIK_A = 0x1E, middle mouse hold = 0x2
@@ -247,7 +247,7 @@ Combined code 0x1E120001
 
 Combo key is DIK_A (1E), combo key device type is INPUT_DEVICE_COMBO_KB (1), main key device is INPUT_DEVICE_MAIN_MA (2), no double tap (00), main key is MOUSE_AXIS_RIGHT (1)
 
-Example for ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") + ![Middle Mouse Button](/wikidata/images/thumb/e/e1/mouse-button-middle.png/32px-mouse-button-middle.png "Middle Mouse Button")
+Example for ![Left Mouse Button](offline_stub "Left Mouse Button") + ![Middle Mouse Button](offline_stub "Middle Mouse Button")
 
 ```
 MOUSE_BUTTONS_LEFT = 0, MOUSE_BUTTONS_MIDDLE = 2

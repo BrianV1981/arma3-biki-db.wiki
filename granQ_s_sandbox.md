@@ -1,4 +1,4 @@
-< [GranQ](offline_stub "User:GranQ")(Redirected from [granQ's sandbox](index "granQ's sandbox"))  
+< [GranQ](offline_stub "User:GranQ")(Redirected from [granQ's sandbox](offline_stub "granQ's sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
@@ -22,7 +22,7 @@ Start with adding two new deployment points under SCR_WeaponAttachmentsStorageCo
 
 The first point will be our rotation point with the bipods folded and the second point will be used to define the points with the aimpoint down.
 
-[![](_wikidata_images_thumb_5_50_bipod_tutorial_deploymentpoints.jpg_300px-bipod_tutorial_deploymentpoints.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Add new Deployment points under the SCR_WeaponAttachmentsStorageComponent
 
@@ -30,17 +30,17 @@ Next we start adjusting the values, the first one will have a system identifier 
 
 Notice on the second that we have system identifier as 2, this is bipod down. For this one, also add two stabilization points.
 
-[![](_wikidata_images_thumb_a_a3_bipod_tutorial2.jpg_300px-bipod_tutorial2.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Notice the system identifier and the stabilization points
 
-[![](_wikidata_images_thumb_6_67_bipod_tutorial3.jpg_300px-bipod_tutorial3.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Move the stablisation points so they are aligned with the bipod, also make sure they are attached to the bone.
 
 ## Hands
 
-[![](_wikidata_images_thumb_f_f2_bipod_tutorial4.jpg_300px-bipod_tutorial4.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Change the position of the hands if needed, as far as I know you can't change fingers etc.
 

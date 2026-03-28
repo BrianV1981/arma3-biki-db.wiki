@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Experimental Ports](index "Arma 3 Experimental Ports"))  
+(Redirected from [Arma 3 Experimental Ports](offline_stub "Arma 3 Experimental Ports"))  
 
 Category: [Arma 3](offline_stub "Category:Arma 3")
 

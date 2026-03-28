@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -28,7 +28,7 @@ Example 1:
     // returns e.g
     /*
     [
-    "6.5mm 30Rnd STANAG Mag(30/30)[id/cr:1/0](3x)"
+    "6.5mm 30Rnd STANAG Mag(30/30)[id/cr:1/0](offline_stub)"
     ]
     */
 

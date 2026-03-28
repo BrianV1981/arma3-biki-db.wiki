@@ -52,7 +52,7 @@ Categories: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operati
 
 ## Main Characters
 
-* [![Col. Muhammad Rahim Aziz](/wikidata/images/thumb/e/e6/Arma2_oa_aziz.jpg/120px-Arma2_oa_aziz.jpg)](offline_stub "Col. Muhammad Rahim Aziz")
+* [![Col. Muhammad Rahim Aziz](offline_stub)](offline_stub "Col. Muhammad Rahim Aziz")
 
   Col. Muhammad Rahim Aziz
 

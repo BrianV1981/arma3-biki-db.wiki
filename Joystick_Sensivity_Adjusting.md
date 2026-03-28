@@ -1,10 +1,10 @@
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
-[![](_wikidata_images_thumb_5_53_joystickaxis.jpg_300px-joystickaxis.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Joystick axes
 
-Since [![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_22px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.02") [1.02](offline_stub "Category:Introduced with Armed Assault version 1.02 (page does not exist)") you can adjust the sensivity of your joystick. There are sixteen values handling the sensitivity. These values can be found in the user's ARMAPROFILE file, in the userfolder created at game installation, in these lines :
+Since [![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.02") [1.02](offline_stub "Category:Introduced with Armed Assault version 1.02 (page does not exist)") you can adjust the sensivity of your joystick. There are sixteen values handling the sensitivity. These values can be found in the user's ARMAPROFILE file, in the userfolder created at game installation, in these lines :
 
 ```
 joystickSensitivity [] = {

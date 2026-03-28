@@ -44,7 +44,7 @@ HelloThere [=](a___b) 42;
 HelloThere [=](a___b) <nil>;
 <isNil> "HelloThere"; // true
 
-[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
 ### isNil Workaround 1
 
@@ -58,7 +58,7 @@ _nil [=](a___b) <format> ["%1", _undefinedVariable]
 _nil [=](a___b) <format> ["%1", _undefinedVariable];
 <if> (<format> ["%1", variableToTest] [==](a____b) _nil) <then> { <hint> "variableToTest is nil" };
 
-[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
 ### isNil Workaround 2
 

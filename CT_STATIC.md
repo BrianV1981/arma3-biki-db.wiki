@@ -5,7 +5,7 @@ Category: [Control Types](offline_stub "Category:Control Types")
 | Text/Image/Video | CT_STATIC (0) | [CT_EDIT](CT_EDIT "CT EDIT") (2) | [CT_HTML](CT_HTML "CT HTML") (9) | [CT_STRUCTURED_TEXT](CT_STRUCTURED_TEXT "CT STRUCTURED TEXT") (13) |
 | Buttons | [CT_BUTTON](CT_BUTTON "CT BUTTON") (1) | [CT_ACTIVETEXT](CT_ACTIVETEXT "CT ACTIVETEXT") (11) | [CT_SHORTCUTBUTTON](CT_SHORTCUTBUTTON "CT SHORTCUTBUTTON") (16) | [CT_CHECKBOX](CT_CHECKBOX "CT CHECKBOX") (77) | [CT_XBUTTON](CT_XBUTTON "CT XBUTTON") (41) |
 | Lists | [CT_COMBO](CT_COMBO "CT COMBO") (4) | [CT_TOOLBOX](CT_TOOLBOX "CT TOOLBOX") (6) | [CT_CHECKBOXES](CT_CHECKBOXES "CT CHECKBOXES") (7) | [CT_TREE](CT_TREE "CT TREE") (12) | [CT_CONTROLS_TABLE](CT_CONTROLS_TABLE "CT CONTROLS TABLE") (19) | [CT_XCOMBO](CT_XCOMBO "CT XCOMBO") (44) | [CT_LISTBOX](CT_LISTBOX "CT LISTBOX") (5) | [CT_LISTNBOX](CT_LISTNBOX "CT LISTNBOX") (102) | [CT_LISTNBOX_CHECKABLE](CT_LISTNBOX_CHECKABLE "CT LISTNBOX CHECKABLE") (104) | [CT_XLISTBOX](CT_XLISTBOX "CT XLISTBOX") (45) |
-| 3D Objects | [CT_OBJECT](CT_OBJECT "CT OBJECT") (80) | [CT_OBJECT_ZOOM](CT_OBJECT_ZOOM "CT OBJECT ZOOM") (81) | [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER") (82) | [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM") (83) |
+| 3D Objects | [CT_OBJECT](CT_OBJECT "CT OBJECT") (80) | [CT_OBJECT_ZOOM](offline_stub "CT OBJECT ZOOM") (81) | [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER") (82) | [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM") (83) |
 | Maps | [CT_MAP](CT_MAP "CT MAP") (100) | [CT_MAP_MAIN](CT_MAP_MAIN "CT MAP MAIN") (101) |
 | Meta | [CT_SLIDER](CT_SLIDER "CT SLIDER") (3) | [CT_XSLIDER](CT_XSLIDER "CT XSLIDER") (43) | [CT_PROGRESS](CT_PROGRESS "CT PROGRESS") (8) | [CT_CONTROLS_GROUP](CT_CONTROLS_GROUP "CT CONTROLS GROUP") (15) | [CT_WEBBROWSER](CT_WEBBROWSER "CT WEBBROWSER") (106) | [CT_EXTENSION](CT_EXTENSION "CT EXTENSION") (107) |
 | Menu | [CT_CONTEXT_MENU](CT_CONTEXT_MENU "CT CONTEXT MENU") (14) | [CT_MENU](CT_MENU "CT MENU") (46) | [CT_MENU_STRIP](CT_MENU_STRIP "CT MENU STRIP") (47) |
@@ -288,7 +288,7 @@ widgetLineWidth = 10;
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 
@@ -301,7 +301,7 @@ In older versions, use "Default" <call> <BIS_fnc_exportGUIBaseClasses>; and past
 
 ### RscText
 
-[![](/wikidata/images/0/03/Dialog_controls_text.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *Hello world* text with semi-transparent background
 
@@ -348,7 +348,7 @@ _ctrl <ctrlSetFontHeight> 0.5;
 
 ### RscLine
 
-[![](/wikidata/images/thumb/6/6b/Arma_RscLine.png/300px-Arma_RscLine.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 RscLine control with black background.
 
@@ -371,7 +371,7 @@ class RscLine : RscText
 
 ### RscFrame
 
-[![](/wikidata/images/thumb/9/9c/Arma_RscFrame.png/300px-Arma_RscFrame.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Example of a RscFrame in the Arma 3 server browser.
 
@@ -403,7 +403,7 @@ Using specific style constants you can enhance your dialogs with pictures too.
 These pictures should reside in your mission folder as [paa](PAA_File_Format "PAA File Format")-files.
 Then set your *style* property to ST_PICTURE (to display it once) or ST_TILE_PICTURE (to tile it) and use the *text* property to locate the paa image you want to use, relative to your addon or mission folder (*absolute paths should not be used*).
 
-[![](/wikidata/images/thumb/9/9a/Dialog_controls_picture.jpg/100px-Dialog_controls_picture.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Dialog control showing a picture
 
@@ -445,7 +445,7 @@ class RscPictureKeepAspect : RscPicture
 };
 ```
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56") [1.56](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56")
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56") [1.56](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56")
 
 ### RscVideo
 
@@ -465,7 +465,7 @@ class RscVideo : RscPicture
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version ?")[?](offline_stub "Category:Introduced with Arma 3 version ? (page does not exist)")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version ?")[?](offline_stub "Category:Introduced with Arma 3 version ? (page does not exist)")
 
 ### RscVideoKeepAspect
 
@@ -484,7 +484,7 @@ class RscVideoKeepAspect : RscVideo
 
 ### Static background
 
-[![](/wikidata/images/0/05/Dialog_controls_background.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Semi-transparent background
 

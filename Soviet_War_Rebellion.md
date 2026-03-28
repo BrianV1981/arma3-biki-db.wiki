@@ -15,7 +15,7 @@ Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:O
 
 ## SwR
 
-[![swrban.jpg](_wikidata_images_d_d5_swrban.jpg)](offline_stub)
+[![swrban.jpg](offline_stub)](offline_stub)
 
 **...mod currently paused...**
 

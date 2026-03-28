@@ -1,6 +1,6 @@
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![COMBAT!](_wikidata_images_8_85_COMBAT_header.jpg)](offline_stub "COMBAT!")
+[![COMBAT!](offline_stub)](offline_stub "COMBAT!")
 
 | Combat! | |
 | --- | --- |

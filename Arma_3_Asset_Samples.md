@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Asset Samples](index "Arma 3 Asset Samples"))  
+(Redirected from [Arma 3 Asset Samples](offline_stub "Arma 3 Asset Samples"))  
 
 Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")
 

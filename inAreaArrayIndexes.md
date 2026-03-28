@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 Hover & click on the images for description
 
@@ -13,7 +13,7 @@ Description:
 
     ⚠
 
-    Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") this command is fully compatible with [inAreaArray](inAreaArray "inAreaArray"), i.e by default all positions given as [Array](Array "Array") or as objects are treated as [PositionAGL](PositionAGL "PositionAGL"). There is also an option to force them to [PositionWorld](PositionWorld "PositionWorld") format.
+    Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") this command is fully compatible with [inAreaArray](inAreaArray "inAreaArray"), i.e by default all positions given as [Array](Array "Array") or as objects are treated as [PositionAGL](PositionAGL "PositionAGL"). There is also an option to force them to [PositionWorld](PositionWorld "PositionWorld") format.
 
 Groups:
 :   [Triggers](offline_stub "Category:Command Group: Triggers")[Markers](offline_stub "Category:Command Group: Markers")[Locations](offline_stub "Category:Command Group: Locations")[Positions](offline_stub "Category:Command Group: Positions")[Groups](offline_stub "Category:Command Group: Groups")
@@ -48,7 +48,7 @@ Parameters:
 :   isRectangle: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") if rectangle, [false](false "false") if ellipse
 :   c: [Number](Number "Number") - (Optional, default -1: unlimited) z axis (z / 2)
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 :   usePosWorld: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) set to [true](true "true") to treat all positions as [PositionWorld](PositionWorld "PositionWorld")
 
 Return Value:

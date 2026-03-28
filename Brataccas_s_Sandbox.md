@@ -1,4 +1,4 @@
-< [Brataccas](offline_stub "User:Brataccas")(Redirected from [Brataccas's Sandbox](index "Brataccas's Sandbox"))  
+< [Brataccas](offline_stub "User:Brataccas")(Redirected from [Brataccas's Sandbox](offline_stub "Brataccas's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

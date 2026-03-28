@@ -14,7 +14,7 @@ Editor Workspace is a standard scenario where editing takes places. [Time simula
 
 However, this state is not permanent. When preview starts, the workspace scenario is closed and is replaced by preview scenario. Returning back to the editor ends the preview and opens the workspace scenario again, but completely fresh - for example none of previously saved variables will be available again. The same happens when a new terrain is loaded.
 
-[![3den workspace mission.png](/wikidata/images/3/37/3den_workspace_mission.png)](offline_stub)
+[![3den workspace mission.png](offline_stub)](offline_stub)
 
 Because of this, you have to be really careful when working with scenario-specific data. All of the following information will be lost when scenario ends:
 
@@ -33,7 +33,7 @@ A scenario can be edited with two kinds of addons installed:
 
 When you publish a mission, standard addons are still required. When you place a soldier from a specific addon, player still needs to have that addon installed to see the soldier. However, editor addons are not required anymore. They add some functionality for the scenario designer, but player doesn't care about them.
 
-[![3den addons.png](/wikidata/images/0/00/3den_addons.png)](offline_stub)
+[![3den addons.png](offline_stub)](offline_stub)
 
 ### Addon Configuration
 

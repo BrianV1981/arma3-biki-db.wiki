@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgRemoteExec](index "Arma 3 CfgRemoteExec"))  
+(Redirected from [Arma 3 CfgRemoteExec](offline_stub "Arma 3 CfgRemoteExec"))  
 
 Categories: [Arma 3: Remote Execution](offline_stub "Category:Arma 3: Remote Execution")[Introduced with Arma 3 version 1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
@@ -96,7 +96,7 @@ class CfgRemoteExec
 };
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ## Mission Compatibility With Mods
 

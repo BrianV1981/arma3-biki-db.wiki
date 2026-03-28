@@ -1,6 +1,6 @@
 Category: [Eden Editor: Interface](offline_stub "Category:Eden Editor: Interface")
 
-[![3den menubar.jpg](/wikidata/images/1/1b/3den_menubar.jpg)](offline_stub)
+[![3den menubar.jpg](offline_stub)](offline_stub)
 
 The **Menu Bar** is displayed at the top of the Workspace. It contains almost all available actions and tools in the Eden Editor, sorted into logical categories.
 

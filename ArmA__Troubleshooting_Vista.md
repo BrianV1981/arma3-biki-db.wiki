@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Troubleshooting Vista](index "ArmA: Troubleshooting Vista"))  
+(Redirected from [ArmA: Troubleshooting Vista](offline_stub "ArmA: Troubleshooting Vista"))  
 
 Category: [ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")
 

@@ -1,4 +1,4 @@
-< [RichUK](offline_stub "User:RichUK")‎ | [Sandbox](offline_stub "User:RichUK/Sandbox")(Redirected from [RichUK's Sandbox/Walkthrough:Resistance](index "RichUK's Sandbox/Walkthrough:Resistance"))  
+< [RichUK](offline_stub "User:RichUK")‎ | [Sandbox](offline_stub "User:RichUK/Sandbox")(Redirected from [RichUK's Sandbox/Walkthrough:Resistance](offline_stub "RichUK's Sandbox/Walkthrough:Resistance"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

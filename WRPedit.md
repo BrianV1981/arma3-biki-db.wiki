@@ -1,6 +1,6 @@
 Category: [Operation Flashpoint: Terrain Editing](offline_stub "Category:Operation Flashpoint: Terrain Editing")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes an unofficial tool created without permission or support of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive").**  
 
@@ -17,7 +17,7 @@ With a little bit of minor editing, even Nogova can be read in WrpEdit
 However it has a 3dview which comes in handy for seeing how your Island is progressing.
   
   
-[![Wrpedit 1.jpg](/wikidata/images/1/1d/Wrpedit_1.jpg)](offline_stub)  
+[![Wrpedit 1.jpg](offline_stub)](offline_stub)  
   
 (The 3dview)
 

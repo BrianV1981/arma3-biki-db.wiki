@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sound: cfgSound3DProcessors](index "Arma 3 Sound: cfgSound3DProcessors"))  
+(Redirected from [Arma 3 Sound: cfgSound3DProcessors](offline_stub "Arma 3 Sound: cfgSound3DProcessors"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

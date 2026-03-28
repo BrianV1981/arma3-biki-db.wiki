@@ -1,4 +1,4 @@
-(Redirected from [OFP: Weapons](index "OFP: Weapons"))  
+(Redirected from [OFP: Weapons](offline_stub "OFP: Weapons"))  
 
 Categories: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")[CfgWeapons](offline_stub "Category:CfgWeapons")
 

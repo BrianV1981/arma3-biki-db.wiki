@@ -79,22 +79,22 @@ The soldiers are dressed with the 1980's woodland camo suit and new kevlar helme
 
 This gallery shows the famous US Army main characters of the campaigns in Operation Flashpoint.
 
-* [![David Armstrong](_wikidata_images_thumb_8_89_Ofp_david.jpg_120px-Ofp_david.jpg)](offline_stub "David Armstrong")
+* [![David Armstrong](offline_stub)](offline_stub "David Armstrong")
 
   [David Armstrong](Operation_Flashpoint__Main_Characters#david-armstrong-operation-flashpoint-main-characters)
-* [![Robert Hammer](_wikidata_images_thumb_d_d2_Ofp_robert.jpg_120px-Ofp_robert.jpg)](offline_stub "Robert Hammer")
+* [![Robert Hammer](offline_stub)](offline_stub "Robert Hammer")
 
   [Robert Hammer](Operation_Flashpoint__Main_Characters#robert-hammer-operation-flashpoint-main-characters)
-* [![Sam Nicols](_wikidata_images_thumb_e_e2_Ofp_sam.jpg_120px-Ofp_sam.jpg)](offline_stub "Sam Nicols")
+* [![Sam Nicols](offline_stub)](offline_stub "Sam Nicols")
 
   [Sam Nicols](Operation_Flashpoint__Main_Characters#sam-nicols-operation-flashpoint-main-characters)
-* [![James Gastovski](_wikidata_images_thumb_3_38_Ofp_james.jpg_120px-Ofp_james.jpg)](offline_stub "James Gastovski")
+* [![James Gastovski](offline_stub)](offline_stub "James Gastovski")
 
   [James Gastovski](Operation_Flashpoint__Main_Characters#james-gastovski-operation-flashpoint-main-characters)
-* [![Sgt Berghoff](_wikidata_images_thumb_2_24_Ofp_berghoff.png_120px-Ofp_berghoff.png)](offline_stub "Sgt Berghoff")
+* [![Sgt Berghoff](offline_stub)](offline_stub "Sgt Berghoff")
 
   Sgt Berghoff
-* [![Col. Caper Blake](_wikidata_images_thumb_8_8c_Ofp_blake.jpg_120px-Ofp_blake.jpg)](offline_stub "Col. Caper Blake")
+* [![Col. Caper Blake](offline_stub)](offline_stub "Col. Caper Blake")
 
   [Col. Caper Blake](Operation_Flashpoint__Main_Characters#colonel-blake-operation-flashpoint-main-characters)
 

@@ -1,4 +1,4 @@
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -33,23 +33,23 @@ Parameters:
 :   hitPointName: [String](String "String") - name of the Hit Point class
 :   damage: [Number](Number "Number") - level of damage, in range 0..1
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
 :   useEffects: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) [false](false "false") to skip destruction effects
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
 :   killer: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) the entity that caused the damage. If the damage leads to the death of the unit, the killer will be used as the object that caused the kill.   
 
     * It can be used to show "killed by player" in debriefing statistics and kill messages in the chat (if death messages are enabled).
     * It will alter the killer's [rating](rating "rating") as if the killer directly killed the unit.
     * It will be listed as _killer parameter in the [Killed](Arma_3__Event_Handlers#killed-arma-3-event-handlers) event handler.
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 :   instigator: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) the person that instigated the damage.
 
     * if a tank is a killer, the tank gunner that pulled the trigger is instigator
     * it will be listed as _instigator parameter in the [Killed](Arma_3__Event_Handlers#killed-arma-3-event-handlers) event handler.
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 :   breakRotor: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) if the hitpoint is rotor on a helicopter, [true](true "true") will break the rotor as well as play corresponding sound if 'useEffects' is also [true](true "true").
 
 Return Value:

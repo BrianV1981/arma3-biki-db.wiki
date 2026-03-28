@@ -1,4 +1,4 @@
-< [Marss911](offline_stub "User:Marss911")(Redirected from [Marss911's Sandbox](index "Marss911's Sandbox"))  
+< [Marss911](offline_stub "User:Marss911")(Redirected from [Marss911's Sandbox](offline_stub "Marss911's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

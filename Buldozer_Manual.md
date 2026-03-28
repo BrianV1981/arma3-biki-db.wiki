@@ -25,7 +25,7 @@ The first iteration of the tools (without P: drive) was more meant for expert us
 3. **Preparation**: (optional) By default, the P drive will be located in the document folder (e.g.: C:\Users\UserNamel\Documents\Arma 3 Projects) but you may want to change it.  
    Here, two methods:
    1. Run Arma3Tools.exe, click “Preferences” >> “Edit Settings” (or CTRL+E), then, go into P Drive tab, uncheck “Use default” and define your path  
-      [![a3ct settings.jpg](/wikidata/images/thumb/f/fb/a3ct_settings.jpg/300px-a3ct_settings.jpg)](offline_stub)
+      [![a3ct settings.jpg](offline_stub)](offline_stub)
    2. You can also edit your file settings.ini (root directory of Arma 3 Tools) manually, the result will the same with an additional risk of error.
 4. Test: Now, let’s mount P, just to be sure it’s working. Open [Arma 3: Tools Launcher](Arma_3__Tools_Launcher "Arma 3: Tools Launcher") and click on mount the Project Drive.
 
@@ -35,7 +35,7 @@ If at this stage, you were able to mount your P, you’re good for the next. So,
 
 1. From Arma3Tools.exe, at the bottom, there is a group called “misc”, click over “P: Drive (DevP)”
 2. “default” and click “Run”   
-   [![a3ct mainExe devp.jpg](/wikidata/images/1/1f/a3ct_mainExe_devp.jpg)](offline_stub)
+   [![a3ct mainExe devp.jpg](offline_stub)](offline_stub)
 3. This step is automatic, you just need to wait (generally, it takes from 30 seconds to 2 minutes)
 4. Let’s check if it succeeded, at this step, you should have a working P: Drive containing:
 
@@ -63,13 +63,13 @@ By default [Work Drive](Work_Drive "Work Drive") will do this step and apply the
 1. Run Buldozer Configurator
 2. Select the preset you want and click apply configuration
 3. Buldozer is configured!  
-   [![a3ct buldozerConfigurator.jpg](/wikidata/images/thumb/c/cb/a3ct_buldozerConfigurator.jpg/300px-a3ct_buldozerConfigurator.jpg)](offline_stub)
+   [![a3ct buldozerConfigurator.jpg](offline_stub)](offline_stub)
 
 **Or** you may want to handle the process manually, as usual, there is an additional risk of error:
 
 * Open Object Builder, go into “File” >> “Options”
 * Set the following parameters:  
-  [![a3ct objectBuilder options.jpg](/wikidata/images/thumb/6/6e/a3ct_objectBuilder_options.jpg/300px-a3ct_objectBuilder_options.jpg)](offline_stub)
+  [![a3ct objectBuilder options.jpg](offline_stub)](offline_stub)
   + External Viewer: **P:\buldozer.exe -buldozer -name=Buldozer -window -noLand -exThreads=0 -noLogs -noAsserts -cfg=p:\buldozer.cfg**
   + DLL Folder: **<steamPath>\steamapps\common\Arma 3 Tools\ObjectBuilder**
 
@@ -78,7 +78,7 @@ By default [Work Drive](Work_Drive "Work Drive") will do this step and apply the
 * + Path for textures: **P:\**
 * Open Terrain Builder, go into “Tools” >> “Preferences”
 * Set the following parameters:  
-  [![a3ct terrainBuilder options.jpg](/wikidata/images/thumb/e/e5/a3ct_terrainBuilder_options.jpg/300px-a3ct_terrainBuilder_options.jpg)](offline_stub)
+  [![a3ct terrainBuilder options.jpg](offline_stub)](offline_stub)
   + .exe file path: **P:\Buldozer.exe**
   + Launch parameters: **-buldozer -name=Buldozer -window -exThreads=0 -disableSteam -noAsserts -cfg=p:\buldozer.cfg**
   + Data Directory: **P:\**
@@ -103,11 +103,11 @@ Here some details about the startup (launch) parameters for buldozer:
 
 You need to have a loaded model (p3d), then, just click on the “red icon” (this is the icon of the very first game of the series: Arma: Cold War Assault) and click “Start/Restart”.
 
-[![a3ct objectBuilder toolbar.jpg](/wikidata/images/thumb/b/bb/a3ct_objectBuilder_toolbar.jpg/300px-a3ct_objectBuilder_toolbar.jpg)](offline_stub)
+[![a3ct objectBuilder toolbar.jpg](offline_stub)](offline_stub)
 
 From this red icon, you can refine what Buldozer shows, here an example with hidden textures & materials and shown wireframe & shadow:
 
-[![a3ct samples House01.jpg](/wikidata/images/thumb/1/16/a3ct_samples_House01.jpg/400px-a3ct_samples_House01.jpg)](offline_stub)
+[![a3ct samples House01.jpg](offline_stub)](offline_stub)
 
 ### Use Buldozer
 
@@ -142,7 +142,7 @@ Square brackets **[** and **]** Animate the selection (slow) (on german keyboard
 
 **Keys may differ from a keyboard map to another*
 
-[![a3ct samples house01 FrontDoor.jpg](/wikidata/images/thumb/5/5a/a3ct_samples_house01_FrontDoor.jpg/400px-a3ct_samples_house01_FrontDoor.jpg)](offline_stub)
+[![a3ct samples house01 FrontDoor.jpg](offline_stub)](offline_stub)
 
 ## From Terrain Builder
 
@@ -150,11 +150,11 @@ Square brackets **[** and **]** Animate the selection (slow) (on german keyboard
 
 You need a loaded project with at least a configured map frame, click Tools, then “Connect to Buldozer”.
 
-[![a3ct terrainBuilder toolbar.jpg](/wikidata/images/thumb/0/04/a3ct_terrainBuilder_toolbar.jpg/400px-a3ct_terrainBuilder_toolbar.jpg)](offline_stub)
+[![a3ct terrainBuilder toolbar.jpg](offline_stub)](offline_stub)
 
 You can use the menu item “Connect to Buldozer”, or run a “steamed” instance, also, you can start Buldozer with the “clap” icon located in tools bar.
 
-[![a3ct terrainBuilder buldozer.jpg](/wikidata/images/thumb/1/15/a3ct_terrainBuilder_buldozer.jpg/400px-a3ct_terrainBuilder_buldozer.jpg)](offline_stub)
+[![a3ct terrainBuilder buldozer.jpg](offline_stub)](offline_stub)
 
 ### Use Buldozer
 

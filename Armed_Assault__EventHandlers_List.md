@@ -1,4 +1,4 @@
-(Redirected from [Armed Assault: EventHandlers List](index "Armed Assault: EventHandlers List"))  
+(Redirected from [Armed Assault: EventHandlers List](offline_stub "Armed Assault: EventHandlers List"))  
 
 Categories: [Event Handlers](offline_stub "Category:Event Handlers")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")
 

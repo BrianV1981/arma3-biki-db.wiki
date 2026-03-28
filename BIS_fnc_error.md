@@ -1,11 +1,11 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![BIS fnc error.png](_wikidata_images_thumb_5_5b_BIS_fnc_error.png_300px-BIS_fnc_error.png)](offline_stub)
+:   [![BIS fnc error.png](offline_stub)](offline_stub)
 
     Logs an error message and shows an ingame error message. The message is shown when either of the following is true:
 

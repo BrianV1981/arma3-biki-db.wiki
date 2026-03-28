@@ -1,4 +1,4 @@
-(Redirected from [BIS](index "BIS"))  
+(Redirected from [BIS](offline_stub "BIS"))  
 
 Category: [Bohemia Interactive](offline_stub "Category:Bohemia Interactive")
 

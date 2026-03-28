@@ -1,4 +1,4 @@
-(Redirected from [param2](index "param2"))  
+(Redirected from [param2](offline_stub "param2"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
@@ -13,17 +13,17 @@ In short:
 
 In any case, a person selecting parameters from parameters menu at the beginning of the mission has the final say what those options will be.
 
-* [!["Parameters" GUI](/wikidata/images/thumb/f/ff/params.png/500px-params.png)](offline_stub "\"Parameters\" GUI")
+* [!["Parameters" GUI](offline_stub)](offline_stub "\"Parameters\" GUI")
 
   "Parameters" GUI
-* [![Available Options](/wikidata/images/thumb/1/14/params_options.png/500px-params_options.png)](offline_stub "Available Options")
+* [![Available Options](offline_stub)](offline_stub "Available Options")
 
   Available Options
-* [![Editing Options](/wikidata/images/thumb/2/22/params_edit.png/500px-params_edit.png)](offline_stub "Editing Options")
+* [![Editing Options](offline_stub)](offline_stub "Editing Options")
 
   Editing Options
 
-Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") it is possible to deactivate automatic parameter initialization in **singleplayer** by setting BIS_fnc_initParams_skip to [true](true "true") in [preInit](Arma_3__Functions_Library "Arma 3: Functions Library").
+Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") it is possible to deactivate automatic parameter initialization in **singleplayer** by setting BIS_fnc_initParams_skip to [true](true "true") in [preInit](Arma_3__Functions_Library "Arma 3: Functions Library").
 
 ## Param Types
 
@@ -73,7 +73,7 @@ As with *defValueParam* provided override values **must** match one of the *valu
 
 Try to **avoid using Primary Params** in **Arma 2 v1.03** and above and use **[Secondary Params](#secondary-params)** instead!
 
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.03") [1.03](offline_stub "Category:Introduced with Arma 2 version 1.03")
+[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.03") [1.03](offline_stub "Category:Introduced with Arma 2 version 1.03")
 
 ### Secondary Params
 
@@ -114,7 +114,7 @@ As you can see the structure is the same, but the names of the entries are sligh
 * *texts* - (same as *textsParam*) - These are options presented to the server admin or host when they double click on the title in the parameters menu
 * *values* - (same as *valuesParam*) - These are the actual (numerical) param values for each of the text options, that will be passed to the mission accordingly to chosen option
 
-  [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+  [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   Since Arma 3, *values* can only be integers (0, 1, 42, -33). Before it, floats were accepted (1.25, 17.2, etc).
 * *default* - (same as *defValueParam*) - This is default option which would be passed to the mission if no selection was made. It **must** match one of the *values* values

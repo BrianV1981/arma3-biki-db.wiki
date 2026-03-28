@@ -1,6 +1,6 @@
 Categories: [Introduced with Arma 3 version 1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")[Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
 
 **Meta.cpp** file contains additional information about mods published on Steam Workshop.
 This file is automatically created when a mod is published by [Arma 3: Publisher](Arma_3__Publisher "Arma 3: Publisher") to Steam Workshop.

@@ -1387,7 +1387,7 @@ Type
 Description
 :   If false weapon gets hidden from the player once there's no ammo left for it.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version ?")[?](offline_stub "Category:Introduced with Arma 3 version ? (page does not exist)")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version ?")[?](offline_stub "Category:Introduced with Arma 3 version ? (page does not exist)")
 
 #### showHandgunMagProxy
 
@@ -1397,7 +1397,7 @@ Type
 Description
 :   **Vest config**. Default 1. Renders magazine proxy when gun is in its holster.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version ?")[?](offline_stub "Category:Introduced with Arma 3 version ? (page does not exist)")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version ?")[?](offline_stub "Category:Introduced with Arma 3 version ? (page does not exist)")
 
 #### showHolsterMagazineProxy
 

@@ -1,4 +1,4 @@
-(Redirected from [Initialization Order](index "Initialization Order"))  
+(Redirected from [Initialization Order](offline_stub "Initialization Order"))  
 
 Categories: [Mission Editing](offline_stub "Category:Mission Editing")[Scripting Topics](offline_stub "Category:Scripting Topics")
 

@@ -5,11 +5,11 @@ Spoiler Warning
 **The following text contains game spoilers such as story details or mission walkthroughs. Read at your own risk!**  
 The potential spoilers concern the following topic: [Arma 3 Contact](Arma_3_Contact "Arma 3 Contact")'s "First Contact" campaign.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
 ## ED-1E Mini UGV
 
-[![miniugv tracklock.jpg](_wikidata_images_thumb_9_92_miniugv_tracklock.jpg_200px-miniugv_tracklock.jpg)](offline_stub)
+[![miniugv tracklock.jpg](offline_stub)](offline_stub)
 
 ### Track Lock Indicator
 
@@ -18,7 +18,7 @@ This concerns the UI indicator only, actual track locking is done by attaching t
 
 nameOfVehicle <setVariable> ["BIN_ugv_trackLock", <true>];
 
-[![miniugv mfds.gif](_wikidata_images_thumb_0_09_miniugv_mfds.gif_600px-miniugv_mfds.gif)](offline_stub)
+[![miniugv mfds.gif](offline_stub)](offline_stub)
 
 ### Mini UGV MFD Animations
 

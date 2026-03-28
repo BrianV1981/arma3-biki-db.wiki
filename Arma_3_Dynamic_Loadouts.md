@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Dynamic Loadouts](index "Arma 3 Dynamic Loadouts"))  
+(Redirected from [Arma 3 Dynamic Loadouts](offline_stub "Arma 3 Dynamic Loadouts"))  
 
 Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 

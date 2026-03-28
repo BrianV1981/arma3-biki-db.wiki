@@ -1,8 +1,8 @@
-(Redirected from [vcb](index "vcb"))  
+(Redirected from [vcb](offline_stub "vcb"))  
 
 Categories: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")[Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multiplayer Squads")
 
-[![vcb logo.jpg](_wikidata_images_a_ab_vcb_logo.jpg)](offline_stub)
+[![vcb logo.jpg](offline_stub)](offline_stub)
 
 ## History
 

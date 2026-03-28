@@ -1,6 +1,6 @@
 Category: [GUI Topics](offline_stub "Category:GUI Topics")
 
-[![](_wikidata_images_thumb_1_19_UI_Size.jpg_200px-UI_Size.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Safezone and Absolute proportions (16:10 / Normal)
 
@@ -84,34 +84,34 @@ h = safeZoneH / 2 * (4/3);
 
 ### Aspect Ratio and Interface Size combinations
 
-* [![All aspect ratios / All UI sizes](_wikidata_images_thumb_2_2c_UI_all.jpg_120px-UI_all.jpg)](offline_stub "All aspect ratios / All UI sizes")
+* [![All aspect ratios / All UI sizes](offline_stub)](offline_stub "All aspect ratios / All UI sizes")
 
   All aspect ratios / All UI sizes
-* [![16:10 / Normal](_wikidata_images_thumb_7_76_UI_16-10_Normal.jpg_120px-UI_16-10_Normal.jpg)](offline_stub "16:10 / Normal")
+* [![16:10 / Normal](offline_stub)](offline_stub "16:10 / Normal")
 
   16:10 / Normal
-* [![16:9 / Very Small](_wikidata_images_thumb_e_e9_UI_16-9_VerySmall.jpg_120px-UI_16-9_VerySmall.jpg)](offline_stub "16:9 / Very Small")
+* [![16:9 / Very Small](offline_stub)](offline_stub "16:9 / Very Small")
 
   16:9 / Very Small
-* [![4:3 / Very Large (Arma:CWA's default)](_wikidata_images_thumb_6_64_UI_4-3_VeryLarge.jpg_120px-UI_4-3_VeryLarge.jpg)](offline_stub "4:3 / Very Large (Arma:CWA's default)")
+* [![4:3 / Very Large (Arma:CWA's default)](offline_stub)](offline_stub "4:3 / Very Large (Arma:CWA's default)")
 
   4:3 / Very Large ([Arma:CWA](offline_stub "Category:Operation Flashpoint")'s default)
-* [![12:3 (TripleHead)](_wikidata_images_thumb_6_6b_UI_12-3.jpg_120px-UI_12-3.jpg)](offline_stub "12:3 (TripleHead)")
+* [![12:3 (TripleHead)](offline_stub)](offline_stub "12:3 (TripleHead)")
 
   12:3 (TripleHead)
 
 ### Video Options
 
-* [![Arma 2 - Interface Size](_wikidata_images_thumb_4_47_UI_options_size_Arma2.jpg_120px-UI_options_size_Arma2.jpg)](offline_stub "Arma 2 - Interface Size")
+* [![Arma 2 - Interface Size](offline_stub)](offline_stub "Arma 2 - Interface Size")
 
   Arma 2 - Interface Size
-* [![Arma 2 - Aspect Ratio](_wikidata_images_thumb_b_b0_UI_options_aspect_Arma2.jpg_120px-UI_options_aspect_Arma2.jpg)](offline_stub "Arma 2 - Aspect Ratio")
+* [![Arma 2 - Aspect Ratio](offline_stub)](offline_stub "Arma 2 - Aspect Ratio")
 
   Arma 2 - Aspect Ratio
-* [![Take On Helicopters - Interface Size](_wikidata_images_thumb_6_62_UI_options_size_TakeOn.jpg_120px-UI_options_size_TakeOn.jpg)](offline_stub "Take On Helicopters - Interface Size")
+* [![Take On Helicopters - Interface Size](offline_stub)](offline_stub "Take On Helicopters - Interface Size")
 
   Take On Helicopters - Interface Size
-* [![Take On Helicopters - Aspect Ratio](_wikidata_images_thumb_3_32_UI_options_aspect_TakeOn.jpg_120px-UI_options_aspect_TakeOn.jpg)](offline_stub "Take On Helicopters - Aspect Ratio")
+* [![Take On Helicopters - Aspect Ratio](offline_stub)](offline_stub "Take On Helicopters - Aspect Ratio")
 
   Take On Helicopters - Aspect Ratio
 

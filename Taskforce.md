@@ -1,6 +1,6 @@
 Category: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
-[![Taskforce logo 128.png](_wikidata_images_3_32_Taskforce_logo_128.png)](offline_stub)
+[![Taskforce logo 128.png](offline_stub)](offline_stub)
 
 ## General
 

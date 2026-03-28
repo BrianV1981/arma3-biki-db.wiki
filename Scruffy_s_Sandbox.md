@@ -1,4 +1,4 @@
-< [Scruffy](offline_stub "User:Scruffy")(Redirected from [Scruffy's Sandbox](index "Scruffy's Sandbox"))  
+< [Scruffy](offline_stub "User:Scruffy")(Redirected from [Scruffy's Sandbox](offline_stub "Scruffy's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

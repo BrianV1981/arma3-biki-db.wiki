@@ -1,11 +1,11 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![](/wikidata/images/thumb/9/9d/A3_BIS_fnc_initListNBoxSorting_example.jpg/300px-A3_BIS_fnc_initListNBoxSorting_example.jpg)](offline_stub)
+:   [![](offline_stub)](offline_stub)
 
     A GUI using BIS_fnc_initListNBoxSorting
 

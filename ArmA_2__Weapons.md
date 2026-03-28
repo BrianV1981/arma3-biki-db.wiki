@@ -1,4 +1,4 @@
-(Redirected from [ArmA 2: Weapons](index "ArmA 2: Weapons"))  
+(Redirected from [ArmA 2: Weapons](offline_stub "ArmA 2: Weapons"))  
 
 Category: [CfgWeapons](offline_stub "Category:CfgWeapons")
 

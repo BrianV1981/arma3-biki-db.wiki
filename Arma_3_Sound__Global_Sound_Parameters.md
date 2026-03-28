@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sound: Global Sound Parameters](index "Arma 3 Sound: Global Sound Parameters"))  
+(Redirected from [Arma 3 Sound: Global Sound Parameters](offline_stub "Arma 3 Sound: Global Sound Parameters"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

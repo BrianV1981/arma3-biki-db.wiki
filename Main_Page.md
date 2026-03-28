@@ -1,16 +1,16 @@
 Category: [Community Wiki](offline_stub "Category:Community Wiki")
 
-[![bohemia interactive logo black.png](_wikidata_images_thumb_b_b9_bohemia_interactive_logo_black.png_200px-bohemia_interactive_logo_black.png)](Bohemia_Interactive_Community_About "Bohemia Interactive Community:About")
+[![bohemia interactive logo black.png](offline_stub)](Bohemia_Interactive_Community_About "Bohemia Interactive Community:About")
 
 **Welcome to the Bohemia Interactive Community Wiki, a.k.a BIKI.**
 
 [13 active editors](offline_stub "Special:ActiveUsers") are currently maintaining [6,321 articles](offline_stub "Special:AllPages") and [27,127 images](offline_stub "Special:ListFiles") since Apr 03, 2006.
 
-If you want to participate in editing the BIKI, see [Getting Started](Bohemia_Interactive_Community_Getting_Started "Bohemia Interactive Community:Getting Started") to obtain an account!
+If you want to participate in editing the BIKI, see [Getting Started](offline_stub "Bohemia Interactive Community:Getting Started") to obtain an account!
 
 ### [About Arma Reforger](offline_stub "About Arma Reforger")
 
-[Getting started](Arma_Reforger_Getting_Started "Arma Reforger:Getting Started")  
+[Getting started](offline_stub "Arma Reforger:Getting Started")  
 [Content](offline_stub "Category:Arma Reforger/Content") / [Modding](offline_stub "Category:Arma Reforger/Modding") / [Support](offline_stub "Category:Arma Reforger/Support")
   
 [Documentation Tree](https://community.bistudio.com/wiki?title=Special:CategoryTree&target=Category:Arma_Reforger&mode=all) -

@@ -1,4 +1,4 @@
-(Redirected from [rpt](index "rpt"))  
+(Redirected from [rpt](offline_stub "rpt"))  
 
 Categories: [Operation Flashpoint: Troubleshooting](offline_stub "Category:Operation Flashpoint: Troubleshooting")[ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")[Arma 2: Troubleshooting](offline_stub "Category:Arma 2: Troubleshooting")[Arma 3: Troubleshooting](offline_stub "Category:Arma 3: Troubleshooting")
 
@@ -30,7 +30,7 @@ See other paths for other games/operating systems in the table below.
 
 ## Log File Content Explained
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 This section is only valid for Arma 3!
 

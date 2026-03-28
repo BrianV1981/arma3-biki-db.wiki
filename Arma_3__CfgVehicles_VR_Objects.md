@@ -36,7 +36,7 @@
 | [arma3-land vr shape 01 cube 1m f.jpg](offline_stub) | **Land_VR_Shape_01_cube_1m_F** | *VR Game Block (Cube, 1m)* | Civilian | VR Objects | Blocks | Public | [mark icon ca.png](offline_stub) | [A3_Structures_F_Mark_VR_Shapes](Arma_3_CfgPatches_CfgVehicles#a3-structures-f-mark-vr-shapes-arma-3-cfgpatches-cfgvehicles) | **Randomization:** No **Camo selections:** 7 **Slingloadable:** No |
 | [arma3-land vr slope 01 f.jpg](offline_stub) | **Land_VR_Slope_01_F** | *VR Slope (10x5x4)* | Civilian | VR Objects | Blocks | Public |  | [A3_Structures_F_Exp_A_VR_Blocks](Arma_3_CfgPatches_CfgVehicles#a3-structures-f-exp-a-vr-blocks-arma-3-cfgpatches-cfgvehicles) | **Randomization:** No **Camo selections:** 2 **Slingloadable:** No |
 
-Generated in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 18:03, 8 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 18:03, 8 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

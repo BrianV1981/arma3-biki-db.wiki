@@ -1,4 +1,4 @@
-< [Praxtor](offline_stub "User:Praxtor")(Redirected from [Praxtor's Sandbox](index "Praxtor's Sandbox"))  
+< [Praxtor](offline_stub "User:Praxtor")(Redirected from [Praxtor's Sandbox](offline_stub "Praxtor's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,6 +1,6 @@
 Category: [Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multiplayer Squads")
 
-[![logo.jpg](_wikidata_images_f_f1_logo.jpg)](offline_stub)
+[![logo.jpg](offline_stub)](offline_stub)
 
 ## XIII COMPANY
 
@@ -25,11 +25,11 @@ LA XIII COMPAÑIA
 
 ### Server ArmA
 
-[![B 560x95.JPG](_wikidata_images_7_7b_B_560x95.JPG)](offline_stub)
+[![B 560x95.JPG](offline_stub)](offline_stub)
 
 ### Server Teamspeak
 
-[![Banner 560x95.JPG](_wikidata_images_2_2b_Banner_560x95.JPG)](offline_stub)
+[![Banner 560x95.JPG](offline_stub)](offline_stub)
 
 ## ENLACES
 

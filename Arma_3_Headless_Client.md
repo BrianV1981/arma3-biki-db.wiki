@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Headless Client](index "Arma 3 Headless Client"))  
+(Redirected from [Arma 3 Headless Client](offline_stub "Arma 3 Headless Client"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 

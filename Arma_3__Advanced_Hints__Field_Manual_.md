@@ -1,6 +1,6 @@
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![example](_wikidata_images_thumb_1_15_Arma_3_advHint_1.PNG_180px-Arma_3_advHint_1.PNG)](offline_stub "example")
+[![example](offline_stub)](offline_stub "example")
 
 Advanced hints are system of educative/informative hints. There are two place where you can see these hints:
 

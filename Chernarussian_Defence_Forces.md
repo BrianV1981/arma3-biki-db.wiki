@@ -78,7 +78,7 @@ The Chernarussian government had tried to update the CDF with newer equipment se
 
 ## Main characters
 
-* [![Nikola Nikitin](_wikidata_images_thumb_1_15_Arma2_nikitin.jpg_120px-Arma2_nikitin.jpg)](offline_stub "Nikola Nikitin")
+* [![Nikola Nikitin](offline_stub)](offline_stub "Nikola Nikitin")
 
   Nikola Nikitin
 

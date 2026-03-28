@@ -1,4 +1,4 @@
-< [STACKER](offline_stub "User:STACKER")(Redirected from [STACKER's Sandbox](index "STACKER's Sandbox"))  
+< [STACKER](offline_stub "User:STACKER")(Redirected from [STACKER's Sandbox](offline_stub "STACKER's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

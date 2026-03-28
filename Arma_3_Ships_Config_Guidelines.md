@@ -1,8 +1,8 @@
-(Redirected from [Arma 3 Ships Config Guidelines](index "Arma 3 Ships Config Guidelines"))  
+(Redirected from [Arma 3 Ships Config Guidelines](offline_stub "Arma 3 Ships Config Guidelines"))  
 
 Categories: [ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
-[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Important:**  
 Please be aware of the [Arma 3 Modding License](Licenses "Licenses").
@@ -82,7 +82,7 @@ One approach is to create 4 small boxes for the bow, port side, starboard and st
 * ShadowVolume 0, 10, 1000, 1010
 * Buoyancy LOD Pictured right.
 
-  [![Buoyancy LOD](_wikidata_images_thumb_e_e7_mkv_bouy_lod.PNG_400px-mkv_bouy_lod.PNG)](offline_stub "Buoyancy LOD")
+  [![Buoyancy LOD](offline_stub)](offline_stub "Buoyancy LOD")
 
   + You must add a named property called buoyancy = 1 (to geometry lod, not to buoyancy geometry lod).
   + buoyancy LOD can contain more than one component (convex/closed/tris). but for components in the water (especially all the time), they really should be a single component with physx geometry in general, it is usually best to have no intersecting geometry. especially with the bouy lod. as it will double physx calcs in the water. Outside of that.. nothing really special about it. you want to keep the face count as low as possible. but honestly it can handle a lot before you actually see performance hits in a typical environment.
@@ -103,10 +103,10 @@ The ideal displacement LOD is built of a single component which matches (approxi
 The displacement LOD adheres to the normal rules for geometry LODs.
 ```
 
-* + Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") can have animated=1 property, which when set allows animation/movement of buoyancy components, allowing to change the floating height of ship.
+* + Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") can have animated=1 property, which when set allows animation/movement of buoyancy components, allowing to change the floating height of ship.
 * A new PhysX LOD - Pictured right
 
-  [![PhysX LOD](_wikidata_images_thumb_9_90_mkv_physx_lod.PNG_400px-mkv_physx_lod.PNG)](offline_stub "PhysX LOD")
+  [![PhysX LOD](offline_stub)](offline_stub "PhysX LOD")
 
   + ensure this LOD is tris "/"
   + There needs to be a lod (4e13) consisting of convex components as simple as possible.

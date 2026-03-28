@@ -8,7 +8,7 @@ Note that this is the relevant page for Arma 3 AI configuration. Implementations
 
 # [CfgBrains Config Reference](Arma_3_CfgBrains_Config_Reference "Arma 3 CfgBrains Config Reference")
 
-As of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") it contains three classes
+As of [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") it contains three classes
 
 * DefaultAnimalBrain
 * DefaultCivilianBrain
@@ -405,7 +405,7 @@ Description
 
 ## AIBrainTargetSelectorComponent
 
-As of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") this component appears to be unimplemented and empty.
+As of [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") this component appears to be unimplemented and empty.
 
 # [AI Skill Config Reference](Arma_3_AI_Skill "Arma 3 AI Skill")
 
@@ -1451,7 +1451,7 @@ attendant = true;
 
 #### AttributeValues
 
-[![Eden Editor](_wikidata_images_thumb_0_0a_edenEditor_logo.png_48px-edenEditor_logo.png)](offline_stub "Eden Editor")
+[![Eden Editor](offline_stub)](offline_stub "Eden Editor")
 
 Editing the *AttributeValues* class of objects allows you to change the default values.
 

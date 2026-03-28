@@ -1,6 +1,6 @@
-(Redirected from [uavControl](index "uavControl"))
+(Redirected from [uavControl](offline_stub "uavControl"))
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -43,13 +43,13 @@ Return Value:
 :   * [Array](Array "Array") with [unit, vehicleRole]
       + unit: [Object](Object "Object") - UAV operator
       + vehicleRole: [String](String "String") - vehicle role of the operator in UAV. Can be "DRIVER", "GUNNER" or "" (not in control)
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") [Array](Array "Array") with [unit, vehicleRole, unit2, vehicleRole2] (see [Example 2](#example-2))
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") [Array](Array "Array") with [unit, vehicleRole, unit2, vehicleRole2] (see [Example 2](#example-2))
       + unit: [Object](Object "Object") - UAV operator
       + vehicleRole: [String](String "String") - vehicle role of the operator in UAV. Can be "DRIVER", "GUNNER" or "" (not in control)
       + unit2: [Object](Object "Object") - see [Example 2](#example-2)
       + vehicleRole2: Can be "DRIVER", "GUNNER", or "". (see [Example 2](#example-2))
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ### Alternative Syntax
 
@@ -76,7 +76,7 @@ Example 1:
 :   <private> _result [=](a___b) UAVControl _myUAV;
 
 Example 2:
-:   Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") this command returns both driver and gunner units if the UAV is controlled by 2 players. Here is the list of all expected outputs:
+:   Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") this command returns both driver and gunner units if the UAV is controlled by 2 players. Here is the list of all expected outputs:
 
     [player1, "DRIVER"]; // player1 is controlling the UAV and is the pilot
     [player2, "GUNNER"]; // player2 is controlling the UAV and is the gunner

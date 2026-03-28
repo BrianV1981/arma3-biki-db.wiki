@@ -1,4 +1,4 @@
-< [Armandobronca](offline_stub "User:Armandobronca")(Redirected from [Armandobronca's Sandbox](index "Armandobronca's Sandbox"))  
+< [Armandobronca](offline_stub "User:Armandobronca")(Redirected from [Armandobronca's Sandbox](offline_stub "Armandobronca's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

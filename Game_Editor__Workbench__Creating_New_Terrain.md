@@ -4,7 +4,7 @@ Categories: [Carrier Command: Gaea Mission: Official Tools](offline_stub "Catego
 
 To create new World (island) just select **File -> New** in menu and the dialog will show up.
 
-[![NewEnt.jpg](/wikidata/images/e/e8/NewEnt.jpg)](offline_stub)
+[![NewEnt.jpg](offline_stub)](offline_stub)
 
 ### World Bounds
 
@@ -56,7 +56,7 @@ X is linear number of tile, Y number of the layer texture.
 
 ## TerrainManager
 
-[![NewTerrain.jpg](/wikidata/images/9/91/NewTerrain.jpg)](offline_stub)
+[![NewTerrain.jpg](offline_stub)](offline_stub)
 
 ### Unit Scale
 

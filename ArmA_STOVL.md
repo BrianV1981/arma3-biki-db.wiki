@@ -1,4 +1,4 @@
-(Redirected from [ArmA:STOVL](index "ArmA:STOVL"))  
+(Redirected from [ArmA:STOVL](offline_stub "ArmA:STOVL"))  
 
 Category: [Hints & Tips](offline_stub "Category:Hints & Tips")
 

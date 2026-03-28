@@ -1,4 +1,4 @@
-(Redirected from [New Terrain Setup](index "New Terrain Setup"))  
+(Redirected from [New Terrain Setup](offline_stub "New Terrain Setup"))  
 
 Category: [Arma Reforger](offline_stub "Category:Arma Reforger")/[Modding](offline_stub "Category:Arma Reforger/Modding")/[Terrains](offline_stub "Category:Arma Reforger/Modding/Terrains")/[Tutorials](offline_stub "Category:Arma Reforger/Modding/Terrains/Tutorials")
 
@@ -8,17 +8,17 @@ This tutorial explains the very first steps of how to setup a new terrain.
 
 ### Create a New World
 
-In [World Editor](Arma_Reforger_World_Editor "Arma Reforger:World Editor"), click on **Create new World** to open the **Create world** interface.
+In [World Editor](offline_stub "Arma Reforger:World Editor"), click on **Create new World** to open the **Create world** interface.
 
 In there, set **world type** to **Base scene** (the new world is to start 100% from scratch, **Sub-scene** would make an "additional layer" on an existing, opened terrain).
 
 ### Create the Terrain Entity
 
-1. In the **Resource Browser**, search for "terrain" and drag and drop a [GenericTerrain_Default.et](enfusion___ResourceManager__ArmaReforger_Prefabs_World_DefaultWorld_GenericTerrain_Default.et) Prefab in the world.
+1. In the **Resource Browser**, search for "terrain" and drag and drop a [GenericTerrain_Default.et](offline_stub) Prefab in the world.
 
    ⚠
 
-   This prefab will set correct terrain parameters like for instance **Terrain** [Layer Preset](Arma_Reforger_Collision_Layer "Arma Reforger:Collision Layer"), without which vehicles might not behave correctly!   
+   This prefab will set correct terrain parameters like for instance **Terrain** [Layer Preset](offline_stub "Arma Reforger:Collision Layer"), without which vehicles might not behave correctly!   
    Incorrect behavior can be manifested, for example, by **bouncing or colliding wheels of vehicles**.
 2. Set its position to X: 0, Y:0, Z:0
 
@@ -29,13 +29,13 @@ In there, set **world type** to **Base scene** (the new world is to start 100% f
 4. Right-click on the created GenericTerrainEntity and choose **Create new terrain...**; this will open the New Terrain interface, allowing to set terrain grid resolution values.
 5. When everything is setup, press the Create button.
 
-**Et voilà !** The newly created terrain is now ready to be sculpted with [World Editor's sculpting tools](Arma_Reforger_World_Editor__Terrain_Creation_Tool#sculpt-arma-reforgerworld-editor-terrain-creation-tool).
+**Et voilà !** The newly created terrain is now ready to be sculpted with [World Editor's sculpting tools](offline_stub).
 
 ## Environment Setup
 
 ### Sun
 
-In the **Create** tab, search for "light" to drag and drop a [GenericWorldLightEntity](enfusion___ScriptEditor_scripts_GameLib_generated_Entities_GenericWorldLightEntity.c_16) in the world.
+In the **Create** tab, search for "light" to drag and drop a [GenericWorldLightEntity](offline_stub) in the world.
 
 #### Transformation
 
@@ -66,7 +66,7 @@ In the **Create** tab, search for "light" to drag and drop a [GenericWorldLightE
 
 #### Sky Preset
 
-In **world** entity's properties, set **Sky Preset** field (under **Environment**) to [Atmosphere.emat](enfusion___ResourceManager__ArmaReforger_Terrains_Common_Sky_Atmosphere_Atmosphere.emat) - this setups a "real world" atmosphere for the world.
+In **world** entity's properties, set **Sky Preset** field (under **Environment**) to [Atmosphere.emat](offline_stub) - this setups a "real world" atmosphere for the world.
 
 ⓘ
 
@@ -74,36 +74,36 @@ The screen will turn white for a moment, this is normal as the HDR takes time to
 
 ⚠
 
-Using a static skybox (e.g [HDRi_01.emat](enfusion___ResourceManager__ArmaReforger_Terrains_Common_Sky_SkyBox_HDRi_01.emat)) is a quick possibility but does not allow for further configuration such as adding Clouds or Celestial Bodies.
+Using a static skybox (e.g [HDRi_01.emat](offline_stub)) is a quick possibility but does not allow for further configuration such as adding Clouds or Celestial Bodies.
 
 #### Celestial Bodies
 
 In **world** entity's properties, add celestial bodies by adding items to the **Planet Preset** list (by clicking "+") and add the following:
 
-* [Sun_01.emat](enfusion___ResourceManager__ArmaReforger_Terrains_Common_Sky_Planets_Sun_01.emat) - set a material to the skybox's light source
-* [Moon_01.emat](enfusion___ResourceManager__ArmaReforger_Terrains_Common_Sky_Planets_Moon_01.emat)
-* [Stars_01.emat](enfusion___ResourceManager__ArmaReforger_Terrains_Common_Sky_Planets_Stars_01.emat)
+* [Sun_01.emat](offline_stub) - set a material to the skybox's light source
+* [Moon_01.emat](offline_stub)
+* [Stars_01.emat](offline_stub)
 
 #### Clouds
 
 In **world** entity's properties, set **Clouds Renderer** to **SkyVolCloudsRenderer**.
 
-Set **Clouds Preset** to [Clouds_Volumetric.emat](enfusion___ResourceManager__ArmaReforger_Terrains_Common_Sky_Clouds_Clouds_Volumetric.emat) - this setups the volumetric clouds.
+Set **Clouds Preset** to [Clouds_Volumetric.emat](offline_stub) - this setups the volumetric clouds.
 
 ### Fog
 
-In **Resource Browser**, search for fog .et to drag and drop [FogHaze_Default.et](enfusion___ResourceManager__ArmaReforger_Prefabs_World_DefaultWorld_FogHaze_Default.et) for fog to reach this world.
+In **Resource Browser**, search for fog .et to drag and drop [FogHaze_Default.et](offline_stub) for fog to reach this world.
 
 ### Ocean
 
 In **world** entity's properties,
 
-* set the **Ocean Material** field to e.g [ocean.emat](enfusion___ResourceManager__ArmaReforger_Terrains_Common_Water_Ocean_ocean.emat) (along others in the [Ocean](enfusion___ResourceManager__ArmaReforger_Terrains_Common_Water_Ocean) directory) - this setups the ocean's surface.
-* set the **Ocean Simulation** field to e.g [oceanSimIsland.emat](enfusion___ResourceManager__ArmaReforger_Terrains_Common_Water_Ocean_Simulation_oceanSimIsland.emat) (along others in the [Simulation](enfusion___ResourceManager__ArmaReforger_Terrains_Common_Water_Ocean_Simulation) directory) - this setups the ocean's simulation.
+* set the **Ocean Material** field to e.g [ocean.emat](offline_stub) (along others in the [Ocean](offline_stub) directory) - this setups the ocean's surface.
+* set the **Ocean Simulation** field to e.g [oceanSimIsland.emat](offline_stub) (along others in the [Simulation](offline_stub) directory) - this setups the ocean's simulation.
 
 ### Post-Process Effects
 
-In **Resource Browser**, search for PP_ .et to drag and drop a [GenericWorldPP_Default.et](enfusion___ResourceManager__ArmaReforger_Prefabs_World_DefaultWorld_GenericWorldPP_Default.et) Prefab that setups the most commonly required post-process effects (PPAA, HDR, etc).
+In **Resource Browser**, search for PP_ .et to drag and drop a [GenericWorldPP_Default.et](offline_stub) Prefab that setups the most commonly required post-process effects (PPAA, HDR, etc).
 
 Typical PP effects:
 
@@ -120,7 +120,7 @@ Typical PP effects:
 | HDR | 16 | Camera setting |
 | PPAA | 17 | Post-process antialiasing |
 | N/A | 18 | Unknown |
-| Noise | 19 | Night noise (to prevent brightness/gamma advantage - uses [NightNoise.emat](enfusion___ResourceManager__ArmaReforger_Common_Postprocess_NightNoise.emat)) |
+| Noise | 19 | Night noise (to prevent brightness/gamma advantage - uses [NightNoise.emat](offline_stub)) |
 
 ### Weather
 
@@ -133,41 +133,41 @@ Be sure to properly set the Geographic Coordinates:
 | + | North | East |
 | - | South | West |
 
-In the **Resource Browser**, search for WeatherM .et to drag and drop a [TimeAndWeatherManager.et](enfusion___ResourceManager__ArmaReforger_Prefabs_World_Game_TimeAndWeatherManager.et) entity in the world.
+In the **Resource Browser**, search for WeatherM .et to drag and drop a [TimeAndWeatherManager.et](offline_stub) entity in the world.
 
-* In its **Weather State Machine** field, set the [WeatherStates.conf](enfusion___ResourceManager__ArmaReforger_Terrains_Common_WeatherPresets_StateMachine_WeatherStates.conf) config.
-* In its **Weather Parameters** field, set the [WeatherParameters.conf](enfusion___ResourceManager__ArmaReforger_Terrains_Common_WeatherPresets_WeatherParameters.conf) config.
+* In its **Weather State Machine** field, set the [WeatherStates.conf](offline_stub) config.
+* In its **Weather Parameters** field, set the [WeatherParameters.conf](offline_stub) config.
 
 Set the weather by opening the **Weather Editor** by its icon (a sun behind a cloud) in the main toolbar.
 
 * Click "Enable Preset"
-* Set the **Preset File** field to [WeatherStates.conf](enfusion___ResourceManager__ArmaReforger_Terrains_Common_WeatherPresets_StateMachine_WeatherStates.conf) config.
-* Set the **Master Cycle** field to e.g [Variant_Clear_items.conf](enfusion___ResourceManager__ArmaReforger_Terrains_Common_WeatherPresets_StateMachine_Items_Variant_Clear_items.conf) config (along others in [Items](enfusion___ResourceManager__ArmaReforger_Terrains_Common_WeatherPresets_StateMachine_Items) directory).
+* Set the **Preset File** field to [WeatherStates.conf](offline_stub) config.
+* Set the **Master Cycle** field to e.g [Variant_Clear_items.conf](offline_stub) config (along others in [Items](offline_stub) directory).
 
 ### Local Environment Probe
 
-In the **Resource Browser**, search for envp .et to drag and drop an [EnvProbe_Default.et](enfusion___ResourceManager__ArmaReforger_Prefabs_World_DefaultWorld_EnvProbe_Default.et) Prefab in the world to properly capture local reflection / diffuse.
+In the **Resource Browser**, search for envp .et to drag and drop an [EnvProbe_Default.et](offline_stub) Prefab in the world to properly capture local reflection / diffuse.
 
 ## AI Setup
 
 A world needs some elements for the AI to behave as expected:
 
-* an AI world provide navmeshes to AIs for them to navigate the world; drag and drop [SCR_AIWorld.et](enfusion___ResourceManager__ArmaReforger_Prefabs_AI_SCR_AIWorld.et) in the world
+* an AI world provide navmeshes to AIs for them to navigate the world; drag and drop [SCR_AIWorld.et](offline_stub) in the world
 
   ⚠
 
-  Only **one** AIWorld-type entity can exist in the world; the present AIWorld can however contain multiple [NavmeshWorldComponent](enfusion___ScriptEditor_scripts_Game_generated_AI_NavmeshWorldComponent.c_16) in order to hold multiple navmeshes.
+  Only **one** AIWorld-type entity can exist in the world; the present AIWorld can however contain multiple [NavmeshWorldComponent](offline_stub) in order to hold multiple navmeshes.
 
   ⓘ
 
-  See the [Navmesh Tutorial](Arma_Reforger_Navmesh_Tutorial "Arma Reforger:Navmesh Tutorial") for more information on how to create, and [setup](Arma_Reforger_Navmesh_Tutorial#usage-arma-reforgernavmesh-tutorial) a navmesh.
+  See the [Navmesh Tutorial](offline_stub "Arma Reforger:Navmesh Tutorial") for more information on how to create, and [setup](offline_stub) a navmesh.
 * a faction manager is required to make the AIs understand their affiliation and enmities
 
   ⚠
 
   A faction manager requires a **game mode** to work.  
-  Drag and drop e.g [GameMode_Plain.et](enfusion___ResourceManager__ArmaReforger_Prefabs_MP_Modes_Plain_GameMode_Plain.et) (or any game mode in the [Modes](enfusion___ResourceManager__ArmaReforger_Prefabs_MP_Modes) directory) for a simple game mode.
-* a perception manager is required for AI spotting, fighting and understanding its environment; drag and drop [PerceptionManager.et](enfusion___ResourceManager__ArmaReforger_Prefabs_World_Game_PerceptionManager.et)
+  Drag and drop e.g [GameMode_Plain.et](offline_stub) (or any game mode in the [Modes](offline_stub) directory) for a simple game mode.
+* a perception manager is required for AI spotting, fighting and understanding its environment; drag and drop [PerceptionManager.et](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_Reforger:New_Terrain_Setup&oldid=370932>"
 

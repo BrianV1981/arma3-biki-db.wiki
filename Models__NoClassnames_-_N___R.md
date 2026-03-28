@@ -1,4 +1,4 @@
-(Redirected from [Models: NoClassnames - N : R](index "Models: NoClassnames - N : R"))  
+(Redirected from [Models: NoClassnames - N : R](offline_stub "Models: NoClassnames - N : R"))  
 
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 

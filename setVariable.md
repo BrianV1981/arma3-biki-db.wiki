@@ -1,4 +1,4 @@
-[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -28,19 +28,19 @@ Parameters:
 
     * [Namespace](Namespace "Namespace")
     * [Object](Object "Object")
-      + ![Checked](_wikidata_images_thumb_c_c0_Ico_ok.png_24px-Ico_ok.png "Checked") [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") CfgAmmo [Objects](Object "Object") (bullets, mines etc)
-      + ![Unchecked](_wikidata_images_thumb_f_f6_Ico_none.png_24px-Ico_none.png "Unchecked") CfgNonAIVehicles [Objects](Object "Object") (butterflies, proxies etc - EmptyDetectors (triggers) work)
-      + ![Unchecked](_wikidata_images_thumb_f_f6_Ico_none.png_24px-Ico_none.png "Unchecked") #local [Objects](Object "Object") (#lightpoint, #soundsource etc - see [createVehicleLocal](createVehicleLocal "createVehicleLocal"))
+      + ![Checked](offline_stub "Checked") [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") CfgAmmo [Objects](Object "Object") (bullets, mines etc)
+      + ![Unchecked](offline_stub "Unchecked") CfgNonAIVehicles [Objects](Object "Object") (butterflies, proxies etc - EmptyDetectors (triggers) work)
+      + ![Unchecked](offline_stub "Unchecked") #local [Objects](Object "Object") (#lightpoint, #soundsource etc - see [createVehicleLocal](createVehicleLocal "createVehicleLocal"))
     * [Group](Group "Group")
-    * [Location](Location "Location") ([![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") [scripted ones](createLocation "createLocation") only)
-    * [![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_22px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00") [Team Member](Team_Member "Team Member")
-    * [![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_22px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00") [Task](Task "Task") - *value* will actually be set on the [Task](Task "Task")'s [FSM](FSM "FSM") **if** it exists.
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") [Control](Control "Control")
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") [Display](Display "Display")
+    * [Location](Location "Location") ([![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") [scripted ones](createLocation "createLocation") only)
+    * [![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00") [Team Member](Team_Member "Team Member")
+    * [![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00") [Task](Task "Task") - *value* will actually be set on the [Task](Task "Task")'s [FSM](FSM "FSM") **if** it exists.
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") [Control](Control "Control")
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") [Display](Display "Display")
 :   name: [String](String "String") - variable name ([Identifier](Identifier "Identifier"))
 :   value: [Anything](Anything "Anything") - variable value
 
-since [![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_25px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
+since [![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
 :   public - (Optional, default [false](false "false")) can be one of:
 
     * [Boolean](Boolean "Boolean") - if set to [true](true "true"), the variable is broadcast globally and is persistent ([JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) compatible) [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
@@ -111,7 +111,7 @@ See also:
 
 [Leopard20](offline_stub "User:Leopard20") - [c](offline_stub "Special:Contributions/Leopard20")
 :   Posted on Mar 23, 2022 - 08:59 (UTC)
-:   Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") setVariable works on CfgAmmo objects (such as bullets, missiles, grenades, mines, etc) as well.
+:   Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") setVariable works on CfgAmmo objects (such as bullets, missiles, grenades, mines, etc) as well.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=setVariable&oldid=369355>"
 

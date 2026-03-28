@@ -1,4 +1,4 @@
-< [Evil Echo](offline_stub "User:Evil Echo")(Redirected from [Evil Echo's Sandbox](index "Evil Echo's Sandbox"))  
+< [Evil Echo](offline_stub "User:Evil Echo")(Redirected from [Evil Echo's Sandbox](offline_stub "Evil Echo's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

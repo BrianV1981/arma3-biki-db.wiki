@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Field Manual - Spectating](index "Arma 3 Field Manual - Spectating"))  
+(Redirected from [Arma 3 Field Manual - Spectating](offline_stub "Arma 3 Field Manual - Spectating"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 
@@ -11,7 +11,7 @@ Spectator camera is a tool for watching the game whilst you cannot or do not wan
 ### Camera Controls
 
 * Use **[Space]** to switch between unit view and free camera.
-* Use **[Arrow left]**, **[Arrow right]** to scroll through watchable soldiers. The selected one is marked with an icon [![a3 fm select.png](_wikidata_images_thumb_2_2c_a3_fm_select.png_24px-a3_fm_select.png)](offline_stub).
+* Use **[Arrow left]**, **[Arrow right]** to scroll through watchable soldiers. The selected one is marked with an icon [![a3 fm select.png](offline_stub)](offline_stub).
 * Tap **[M]** to open the map.
 * Clicking **[LMB]** anywhere on the map will move the free camera under the cursor position.
 * Press **[N]** to toggle night vision.

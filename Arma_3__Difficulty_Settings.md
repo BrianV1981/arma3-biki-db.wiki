@@ -1,9 +1,9 @@
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-The [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") update brought a lot of changes to the difficulty system. A list of the most significant ones can be found at the [bottom of the page](#difficulty-overhaul).  
+The [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") update brought a lot of changes to the difficulty system. A list of the most significant ones can be found at the [bottom of the page](#difficulty-overhaul).  
 There is a [related forum thread](https://forums.bistudio.com/topic/188661-difficulty-overhaul/) where the changes can be discussed.
 
-[![20170725165627 1.jpg](_wikidata_images_thumb_0_0f_20170725165627_1.jpg_450px-20170725165627_1.jpg)](offline_stub)
+[![20170725165627 1.jpg](offline_stub)](offline_stub)
 
 ## Difficulty Menu
 

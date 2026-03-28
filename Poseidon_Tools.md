@@ -14,7 +14,7 @@ Download:
 ### Description
 
 Description:
-:   [![](_wikidata_images_thumb_f_f6_Poseidon_Tools_1.jpg_300px-Poseidon_Tools_1.jpg)](offline_stub)
+:   [![](offline_stub)](offline_stub)
 
     Full workspace
 

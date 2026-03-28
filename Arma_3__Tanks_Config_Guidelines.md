@@ -23,7 +23,7 @@ Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle
 
 * A new PhysX LOD
 
-  [![](_wikidata_images_thumb_9_9d_Test_Tank_01_Geometry_PhysX_LOD.jpg_300px-Test_Tank_01_Geometry_PhysX_LOD.jpg)](offline_stub)
+  [![](offline_stub)](offline_stub)
 
   Test_Tank_01: Geometry PhysX LOD
 
@@ -33,7 +33,7 @@ Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle
 
 * Memory LOD
 
-  [![](_wikidata_images_thumb_2_24_Test_Tank_01_Memory_LOD_PhysX_Wheels.jpg_300px-Test_Tank_01_Memory_LOD_PhysX_Wheels.jpg)](offline_stub)
+  [![](offline_stub)](offline_stub)
 
   Test_Tank_01: Memory LOD PhysX Wheels
 
@@ -115,7 +115,7 @@ Use **armor** to represent overall thickness of vehicle as seen by AI units, and
 
 Armour plates consist of convex components in **[Fire Geometry](LOD#fire-geometry-lod)**.
 
-[![](_wikidata_images_thumb_6_69_Test_Tank_01_Fire_Geometry_LOD.jpg_300px-Test_Tank_01_Fire_Geometry_LOD.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Test_Tank_01: Fire Geometry LOD
 
@@ -142,7 +142,7 @@ Hitpoints represent **weak points** in structure of tanks: turret servos, ammo s
 
 There are 3 common hitpoint categories in Arma 3's tracked vehicles:
 
-[![](_wikidata_images_thumb_b_b0_Test_Tank_01_Hit_Points_LOD.jpg_300px-Test_Tank_01_Hit_Points_LOD.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Test_Tank_01: Hit Points LOD
 
@@ -166,7 +166,7 @@ Hitpoints gained two important config attributes in Arma 3:
 
 Internal damage is handled by HitHull class. When KE round penetrates the armor plates, it passes the damage to HitHull hitpoints array as seen in example model. The hitpoint vertices are set up in such way that the nearest distance between them equals RADIUS attribute in HitHull class, and they cannot be activated by rounds that fail to penetrate armor.
 
-[![](_wikidata_images_thumb_7_72_Test_Tank_01_HitHull_vertices_vs._Fire_Geometry_LOD.jpg_300px-Test_Tank_01_HitHull_vertices_vs._Fire_Geometry_LOD.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Test_Tank_01: HitHull vertices vs. Fire Geometry LOD
 

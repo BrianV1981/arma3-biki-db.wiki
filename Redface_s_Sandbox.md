@@ -1,4 +1,4 @@
-< [Redface](offline_stub "User:Redface")(Redirected from [Redface's Sandbox](index "Redface's Sandbox"))  
+< [Redface](offline_stub "User:Redface")(Redirected from [Redface's Sandbox](offline_stub "Redface's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
@@ -18,7 +18,7 @@ The OFP Easter Eggs are described here [link](Operation_Flashpoint__Easter_Eggs 
 
 ## Santa in the Chimney
 
-[![](/wikidata/images/thumb/e/e5/ArmA_EasterEgg3.jpg/150px-ArmA_EasterEgg3.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Santa Easter Egg  
 Credits: leedeth
@@ -27,7 +27,7 @@ As a runner up to OFP's most famous easter egg, many users reported BIS to have 
 
 ## Ghosthouse face in the wall
 
-[![](/wikidata/images/thumb/3/30/ArmA_Easter2.jpg/150px-ArmA_Easter2.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Face in The Wall
 
@@ -41,7 +41,7 @@ class Civil_Undead_2: Civil_Undead_1
 
 ## Abridged Brand Names
 
-[![](/wikidata/images/thumb/4/42/ArmA_EasterEgg4.jpg/150px-ArmA_EasterEgg4.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Credits: Aimpoint
 
@@ -49,7 +49,7 @@ Armed Assault is suspected to sport quite a large range of customized brand name
 
 ## Special button
 
-[![](/wikidata/images/thumb/c/c4/ArmA_EasterEgg5.jpg/150px-ArmA_EasterEgg5.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Credits: teaser
 

@@ -1,4 +1,4 @@
-< [Daithi](offline_stub "User:Daithi")(Redirected from [Daithi's Sandbox](index "Daithi's Sandbox"))  
+< [Daithi](offline_stub "User:Daithi")(Redirected from [Daithi's Sandbox](offline_stub "Daithi's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

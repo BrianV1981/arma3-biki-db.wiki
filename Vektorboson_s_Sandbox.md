@@ -1,4 +1,4 @@
-< [Vektorboson](offline_stub "User:Vektorboson")(Redirected from [Vektorboson's Sandbox](index "Vektorboson's Sandbox"))  
+< [Vektorboson](offline_stub "User:Vektorboson")(Redirected from [Vektorboson's Sandbox](offline_stub "Vektorboson's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

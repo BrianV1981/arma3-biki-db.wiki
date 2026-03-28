@@ -1,4 +1,4 @@
-(Redirected from [ArmA 2 Operation Arrowhead: Upgrade to Beta Version](index "ArmA 2 Operation Arrowhead: Upgrade to Beta Version"))  
+(Redirected from [ArmA 2 Operation Arrowhead: Upgrade to Beta Version](offline_stub "ArmA 2 Operation Arrowhead: Upgrade to Beta Version"))  
 
 Category: [Arma 2: Windows Error Reporting](offline_stub "Category:Arma 2: Windows Error Reporting")
 

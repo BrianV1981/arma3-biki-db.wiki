@@ -1,4 +1,4 @@
-(Redirected from [Splendid Camera](index "Splendid Camera"))  
+(Redirected from [Splendid Camera](offline_stub "Splendid Camera"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -6,7 +6,7 @@ The **Splendid Camera** is available in [Eden Editor](offline_stub "Category:Ede
 
 ## Controls
 
-[![A3 Splendid Camera.jpg](_wikidata_images_thumb_c_cf_A3_Splendid_Camera.jpg_500px-A3_Splendid_Camera.jpg)](offline_stub)
+[![A3 Splendid Camera.jpg](offline_stub)](offline_stub)
 
 |  |  |
 | --- | --- |

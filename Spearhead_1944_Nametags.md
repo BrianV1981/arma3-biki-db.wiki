@@ -8,7 +8,7 @@ In multiplayer, they are shown for all group members of groups that have a playe
 
 The nametags show the [role](Spearhead_1944_CfgRoles "Spearhead 1944 CfgRoles"), the squad, the unit ID in the squad, the name and wether the unit is an AI.
 
-[![spe nametags preview.jpg](/wikidata/images/thumb/a/a7/spe_nametags_preview.jpg/500px-spe_nametags_preview.jpg)](offline_stub)
+[![spe nametags preview.jpg](offline_stub)](offline_stub)
 
 ## Setup
 
@@ -29,9 +29,9 @@ The nametag system will not get initialized if ACE nametags are enabled.
 The nametag system comes with the option to be customized by the player.
 The settings menu can be found in the pause menu `ESC`. Settings are only available after a scenario has started.
 
-[![spe nametags settings pause menu.jpg](/wikidata/images/b/b1/spe_nametags_settings_pause_menu.jpg)](offline_stub)  
+[![spe nametags settings pause menu.jpg](offline_stub)](offline_stub)  
   
-[![spe nametags settings.jpg](/wikidata/images/thumb/8/8d/spe_nametags_settings.jpg/500px-spe_nametags_settings.jpg)](offline_stub)
+[![spe nametags settings.jpg](offline_stub)](offline_stub)
 
 ### Settings Description
 

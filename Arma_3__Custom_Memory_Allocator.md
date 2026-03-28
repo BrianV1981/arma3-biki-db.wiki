@@ -1,6 +1,6 @@
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 
-[![Arma 2](/wikidata/images/thumb/9/97/Logo_A2.png/48px-Logo_A2.png)](offline_stub "Arma 2")
+[![Arma 2](offline_stub)](offline_stub "Arma 2")
 
 This page is about Arma 3 functionality. For similar functionality in Arma 2, see [Arma 2: Custom Memory Allocator](Arma_2__Custom_Memory_Allocator "Arma 2: Custom Memory Allocator").
 

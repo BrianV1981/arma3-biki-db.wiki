@@ -1,4 +1,4 @@
-(Redirected from [Ylands Game Mechanics](index "Ylands Game Mechanics"))
+(Redirected from [Ylands Game Mechanics](offline_stub "Ylands Game Mechanics"))
 
 Here you can find all information about controls and basic functions you can encounter and use in many games, be it Exploration, Sandbox or user-created content.
 
@@ -29,8 +29,8 @@ The Character panel shows your character and its state. You can switch here betw
 
 Controls:
 
-* Light attack - ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button")
-* Heavy attack - Hold ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button")
+* Light attack - ![Left Mouse Button](offline_stub "Left Mouse Button")
+* Heavy attack - Hold ![Left Mouse Button](offline_stub "Left Mouse Button")
 * Parry - `Ctrl`
 * Dodge - `⇧ Shift`
 
@@ -68,7 +68,7 @@ Commands:
 
 You can trade with other players and even with NPCs.
 
-* Click on ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") to Trade with NPC or player.
+* Click on ![Right Mouse Button](offline_stub "Right Mouse Button") to Trade with NPC or player.
 * Other players can accept, cancel or ignore (this session) your trade offer.
 * If the player accepts your offer, you will see each other’s items offered for trading.
 * The prices are present only when you trade with an NPC.
@@ -82,8 +82,8 @@ After the ship is assembled (also hold down `Q` at the helm), all building block
 
 Controls:
 
-* Toggle engines or sails: ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button")
-* Release controls: hold ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button")
+* Toggle engines or sails: ![Right Mouse Button](offline_stub "Right Mouse Button")
+* Release controls: hold ![Right Mouse Button](offline_stub "Right Mouse Button")
 * Sail forward: `W`
 * Lower sails: `S`
 * Sail back: hold `S`
@@ -97,9 +97,9 @@ Unless you have a Creator Cube equipped, you need to first place the appropriate
 
 Controls:
 
-* Feeding animal: ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") while food is equipped
-* Petting animal: ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") while nothing is equipped in your hand
-* Dismount: ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button")
+* Feeding animal: ![Left Mouse Button](offline_stub "Left Mouse Button") while food is equipped
+* Petting animal: ![Left Mouse Button](offline_stub "Left Mouse Button") while nothing is equipped in your hand
+* Dismount: ![Right Mouse Button](offline_stub "Right Mouse Button")
 * Start autorun:
 
 ⓘ
@@ -131,11 +131,11 @@ Free placing mode:
 
 * Toggle on and off by `V`
 * Switch item variant: `K`, `L`
-* Build range - `LControl` + ![Mouse Scrollwheel](_wikidata_images_thumb_c_c5_mouse-button-scrollwheel.png_32px-mouse-button-scrollwheel.png "Mouse Scrollwheel")
-* Pick item: ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button")
-* Reposition item: hold: ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") + forward: `W`, back: `S`, left: `A`, right: `D`. For repositioning up: `U` and down: `J` you don't need to hold ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button").
-* Rotate item: hold ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") + `G`, `F`, `H`
-* Place multiple blocks: hold ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") (click and drag)
+* Build range - `LControl` + ![Mouse Scrollwheel](offline_stub "Mouse Scrollwheel")
+* Pick item: ![Right Mouse Button](offline_stub "Right Mouse Button")
+* Reposition item: hold: ![Right Mouse Button](offline_stub "Right Mouse Button") + forward: `W`, back: `S`, left: `A`, right: `D`. For repositioning up: `U` and down: `J` you don't need to hold ![Right Mouse Button](offline_stub "Right Mouse Button").
+* Rotate item: hold ![Right Mouse Button](offline_stub "Right Mouse Button") + `G`, `F`, `H`
+* Place multiple blocks: hold ![Left Mouse Button](offline_stub "Left Mouse Button") (click and drag)
 
 Deconstructing blocks is only possible when you are set to Mayor (all blocks) or Citizen (just your blocks) in the Co-op settings.
 You can use a demolition hammer to deconstruct one block at a time or a demolition sledgehammer to deconstruct multiple blocks at once.

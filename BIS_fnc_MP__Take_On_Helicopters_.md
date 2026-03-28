@@ -1,10 +1,10 @@
-(Redirected from [BIS fnc MP (Take On Helicopters)](index "BIS fnc MP (Take On Helicopters)"))
+(Redirected from [BIS fnc MP (Take On Helicopters)](offline_stub "BIS fnc MP (Take On Helicopters)"))
 
-![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_24px-tkoh_logo_small.png) Take On Helicopters
+![tkoh logo small.png](offline_stub) Take On Helicopters
 
-![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_24px-Arma_3_logo_black.png) Arma 3
+![Arma 3 logo black.png](offline_stub) Arma 3
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 Hover & click on the images for description
 
@@ -57,7 +57,7 @@ See also:
     **Only post proven facts here!**
     [Add Note](https://community.bistudio.com/wiki?title=BIS_fnc_MP&action=edit&section=new&preload=Template:Preload/Base&preloadparams%5B%5D=%7B%7Bsubst%3APreload%2FNote%7C1%3D%0D%0A%3C%21--%0D%0A%2A%20Write%20your%20comment%20here%20%28remove%20both%20%22arrows%22%20top%20and%20bottom%29%0D%0A%2A%20Pipe%20signs%20%22%7C%22%20MUST%20be%20written%20%7B%7B%21%7D%7D%0D%0A%2A%20New%20lines%20can%20be%20forced%20with%20%3Cbr%3E%0D%0A%2A%20Please%20-PREVIEW%20YOUR%20ADDITION%20BEFORE%20SAVING-%0D%0A%0D%0A%2A%20Video%20Tutorial%3A%20https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DNtOl1gLz3Fo%0D%0A--%3E%0D%0A%7D%7D&preloadtitle=&summary=New+note&nosummary=true)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -68,7 +68,7 @@ Description:
 
     ⚠
 
-    [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") This function has been replaced by [remoteExec](remoteExec "remoteExec") and [remoteExecCall](remoteExecCall "remoteExecCall"). While BIS_fnc_MP still works (to provide backwards compatibility), it is now deprecated and should no longer be used. See [Arma 3: Remote Execution](Arma_3__Remote_Execution "Arma 3: Remote Execution") for more information.
+    [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") This function has been replaced by [remoteExec](remoteExec "remoteExec") and [remoteExecCall](remoteExecCall "remoteExecCall"). While BIS_fnc_MP still works (to provide backwards compatibility), it is now deprecated and should no longer be used. See [Arma 3: Remote Execution](Arma_3__Remote_Execution "Arma 3: Remote Execution") for more information.
 
 Execution:
 :   [call](call "call")
@@ -184,7 +184,7 @@ See also:
 
 [Warka](offline_stub "User:Warka") - [c](offline_stub "Special:Contributions/Warka")
 :   Posted on Jun 08, 2015 - 12:08 (UTC)
-:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
     From version 1.50 the function BIS_fnc_MP will use the engine based remote execution.
 

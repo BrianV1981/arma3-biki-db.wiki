@@ -1,6 +1,6 @@
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")
 
-[![NamedSelection.gif](/wikidata/images/d/d4/NamedSelection.gif)](offline_stub)
+[![NamedSelection.gif](offline_stub)](offline_stub)
 
 Some objects or vertexes need to be named in order for them to work properly.
 

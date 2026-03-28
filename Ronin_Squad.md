@@ -97,7 +97,7 @@ Inactive members
 
 ## Standings and Achievements
 
-[![](/wikidata/images/d/db/Ronin_team_logo.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The former -=Ronin=- team logo
 
@@ -146,7 +146,7 @@ During the ECL 2006 Spring season, -=Ronin=- won 22 games from a total of 28 dur
 
 *Information as of December 2011*
 
-[![](/wikidata/images/thumb/8/80/Ronin_Squad_member_picture.jpg/300px-Ronin_Squad_member_picture.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Most of the squad members ever to a party
 

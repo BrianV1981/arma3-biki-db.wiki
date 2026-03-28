@@ -16,7 +16,7 @@ The Ural truck is the standard transport vehicle of the east forces. In Arma 2 t
 
 ### Ural
 
-[![](/wikidata/images/thumb/3/3f/Zivi_ural02.jpg/230px-Zivi_ural02.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Ural Civil
 
@@ -63,16 +63,16 @@ Ural Civil
 
 ## Gallery
 
-* [![Ural (Armed Assault)](/wikidata/images/thumb/3/3f/Ural.jpg/120px-Ural.jpg)](offline_stub "Ural (Armed Assault)")
+* [![Ural (Armed Assault)](offline_stub)](offline_stub "Ural (Armed Assault)")
 
   Ural (Armed Assault)
-* [![Ural Reammo(Armed Assault)](/wikidata/images/thumb/0/0e/Uralreammo.jpg/120px-Uralreammo.jpg)](offline_stub "Ural Reammo(Armed Assault)")
+* [![Ural Reammo(Armed Assault)](offline_stub)](offline_stub "Ural Reammo(Armed Assault)")
 
   Ural Reammo(Armed Assault)
-* [![Ural Repair(Armed Assault)](/wikidata/images/thumb/3/31/Uralrepair.jpg/120px-Uralrepair.jpg)](offline_stub "Ural Repair(Armed Assault)")
+* [![Ural Repair(Armed Assault)](offline_stub)](offline_stub "Ural Repair(Armed Assault)")
 
   Ural Repair(Armed Assault)
-* [![Ural Refuel(Armed Assault)](/wikidata/images/thumb/3/33/Uralrefuel.jpg/120px-Uralrefuel.jpg)](offline_stub "Ural Refuel(Armed Assault)")
+* [![Ural Refuel(Armed Assault)](offline_stub)](offline_stub "Ural Refuel(Armed Assault)")
 
   Ural Refuel(Armed Assault)
 

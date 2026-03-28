@@ -1,4 +1,4 @@
-< [Espectro](offline_stub "User:Espectro")(Redirected from [Espectro's Sandbox](index "Espectro's Sandbox"))  
+< [Espectro](offline_stub "User:Espectro")(Redirected from [Espectro's Sandbox](offline_stub "Espectro's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

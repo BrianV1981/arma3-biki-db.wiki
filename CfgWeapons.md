@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [CfgWeapons](index "CfgWeapons"))
+(Redirected from [CfgWeapons](offline_stub "CfgWeapons"))
 
 ## Pages in category "CfgWeapons"
 

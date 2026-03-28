@@ -1,4 +1,4 @@
-[![Banner biki.jpg](/wikidata/images/2/25/Banner_biki.jpg)](offline_stub)
+[![Banner biki.jpg](offline_stub)](offline_stub)
 
 # # I. Download and play
 
@@ -28,7 +28,7 @@ Launch Yoma Addon Snyc 2009 once the installation is complete.
 Next you should check **Settings** to verify if it found your ArmA directory.  
 Normally this works automatically.
 
-[![](/wikidata/images/thumb/d/d0/Oac_yas_1_configure_arma_location.png/600px-Oac_yas_1_configure_arma_location.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Configure the arma location
 
@@ -43,11 +43,11 @@ Once you have downloaded and installed YAS, add a **new server** with following 
 **As alternative** head to the *OAC filebase* (dead link), download the .yas files and add  
 the server profiles by opening the .yas files with the Yoma Addon Sync 2009 app.
 
-[![](/wikidata/images/7/75/Oac_yas_2_add_new_server.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Click add 'new server' button.
 
-[![](/wikidata/images/thumb/1/19/Oac_yas_3_configure_server.png/600px-Oac_yas_3_configure_server.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Configure the OAC YAS server settings
 
@@ -88,11 +88,11 @@ Do NOT forgot to load the modfolders.
 Use your favorite launcher application or create links yourself.  
 Read next what you need to use as modfolder paths.
 
-[![](/wikidata/images/8/81/Oac_yas_4_select_download_tab.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Select the download tab
 
-[![](/wikidata/images/thumb/e/e2/Oac_yas_5_select_files_and_download.png/600px-Oac_yas_5_select_files_and_download.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Select the desired files and hit download
 

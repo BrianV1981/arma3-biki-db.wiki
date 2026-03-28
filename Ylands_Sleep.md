@@ -1,4 +1,4 @@
-(Redirected from [Ylands Sleep](index "Ylands Sleep"))
+(Redirected from [Ylands Sleep](offline_stub "Ylands Sleep"))
 
 You can sleep in the game to pass the time.
 

@@ -1,4 +1,4 @@
-< [Tyger](offline_stub "User:Tyger")(Redirected from [Tyger's Sandbox](index "Tyger's Sandbox"))  
+< [Tyger](offline_stub "User:Tyger")(Redirected from [Tyger's Sandbox](offline_stub "Tyger's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

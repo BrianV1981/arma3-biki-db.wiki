@@ -6,21 +6,21 @@ This tutorial will show you how to make use of the multi-material shader.
 
 ## Step One: Preparing the Model
 
-[![MBG Tut Unwrap.png](/wikidata/images/thumb/0/07/MBG_Tut_Unwrap.png/150px-MBG_Tut_Unwrap.png)](offline_stub)
+[![MBG Tut Unwrap.png](offline_stub)](offline_stub)
 
 First on we need to create a proper [UV-Map](Mondkalb_s_Addon_Tutorial#step-four-creating-the-uv-map-mondkalbs-addon-tutorial).
 This will give us a basis on which you can then later on "paint" where you want to have specified textures.
 
 ## Step Two: Creating textures
 
-[![MBG Tut Layermask.png](/wikidata/images/thumb/e/ea/MBG_Tut_Layermask.png/150px-MBG_Tut_Layermask.png)](offline_stub)
+[![MBG Tut Layermask.png](offline_stub)](offline_stub)
 
 Once you created the UV-Map, export it as an EMF. Convert this EMF to JPG, TGA or something else your graphics software can read.
 Now paint plain colors where you want to apply textures. This is very similar to the creation of a layermask texture used for the creation of islands. The EMF will help you where to put what. When you're done, it could look like the picture to the left.
 
 Next on create an MC texture using the exported EMF. The MC texture will be giving a special tint to the complete model. You can consider this the "real" texture, while the multiMaterial only defines textures that overlay to increase the resolution and fidelity of the applied texture. Similar to a Detail-map.
 
-[![MBG Tut MC.png](/wikidata/images/thumb/f/fd/MBG_Tut_MC.png/150px-MBG_Tut_MC.png)](offline_stub)
+[![MBG Tut MC.png](offline_stub)](offline_stub)
 
 If you fancy Ambient Shadow - which you should - you can create one of those, too. See some of the BIS-Ambient shadow maps (Tagged either *_AS.paa or *_ADS.paa) to get a picture of what It should look like.
 
@@ -220,7 +220,7 @@ This RVMAT is rather self-explanatory. Just keep in mind the following texGens a
 
 Now you need to select all of the faces of your model you want to use the new material. You can do this by either selecting specific faces or using the UV-Editor and the "select in model" function. (The latter being easier and faster). Once all faces selected, hit **E** and remove any applied texture, and add your material.
 
-[![MBG Tut Material only.png](/wikidata/images/1/1d/MBG_Tut_Material_only.png)](offline_stub)
+[![MBG Tut Material only.png](offline_stub)](offline_stub)
 
 ## Step Five: Scaling textures
 
@@ -228,20 +228,20 @@ If you look at your model in Buldozer now, it will look pretty ugly, as the text
 To fix that, we need to tell the engine where to look for the UV-Coordinates defining the placement for textures, and where to look for UV-Coordinates defining the scale of the applied textures. (texGen=0..3)
 Simply create a new UV-Set to do so. Use the green plus-symbol in the UV-Editor:
 
-[![MBG Tut NewUvSet.png](/wikidata/images/d/de/MBG_Tut_NewUvSet.png)](offline_stub)
+[![MBG Tut NewUvSet.png](offline_stub)](offline_stub)
 
-[![MBG Tut UVsets.png](/wikidata/images/3/30/MBG_Tut_UVsets.png)](offline_stub)
+[![MBG Tut UVsets.png](offline_stub)](offline_stub)
 
 Once done that, copy all the contents of your UVSet 0 into the newly created UVSet 1. UVSet 1 will define where to put what texture, UVSet 0 will define the scale. So go back to UVSet 0, select everything and scale it up big time. One of the dotted squares represents a full size applied texture. This is why multimaterial allows for such awesome texture-fidelity.
 
 This is UVSet 0. **Leave UVSet 1 untouched!**
-[![MBG Tut UvSet0.png](/wikidata/images/thumb/4/4a/MBG_Tut_UvSet0.png/350px-MBG_Tut_UvSet0.png)](offline_stub)
+[![MBG Tut UvSet0.png](offline_stub)](offline_stub)
 
 ## Step Six: Being done
 
 If everything went well, you should now see an awesome, high-res textured object:
 
-[![MBG Tut BeingDone.png](/wikidata/images/thumb/6/68/MBG_Tut_BeingDone.png/350px-MBG_Tut_BeingDone.png)](offline_stub)
+[![MBG Tut BeingDone.png](offline_stub)](offline_stub)
 
 --[Mondkalb](offline_stub "User:Mondkalb") 19:40, 20 May 2011 (CEST)
 

@@ -1,4 +1,4 @@
-(Redirected from [P3D File Format - ODOL](index "P3D File Format - ODOL"))  
+(Redirected from [P3D File Format - ODOL](offline_stub "P3D File Format - ODOL"))  
 Redirect page
 
 Redirect to:

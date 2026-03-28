@@ -41,61 +41,61 @@ The faster the bayonet is traveling, the more damage it will deal.
 
 ### Gewehr 43
 
-[![Left](/wikidata/images/d/da/Gear_G43_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Gewehr 43, or Karabiner 43, was a successor to the Gewehr 41. Its intended role was to increase the firepower of the individual riflemen who were using bolt-action Kar 98k rifles at the time. The Gewehr 43 improved on the G41 by adding a detachable 10-round box magazine, which could still be fed from Kar 98k stripper clips when required. Captured SVT-38s and SVT-40s were reverse-engineered to develop the gas operating system used for the Gewehr 43, replacing the bang system used on the early G41.
 
 ### Kar 98k
 
-[![Left](/wikidata/images/9/9e/Gear_K98_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Karabiner 98 Kurz, or Kar 98k, is a bolt action rifle that was used by the German army during World War II. It's chambered in 7.92 by 57 mm Mauser, also known as 8 mm Mauser. Fed from 5-round stripper clips. The Kar 98k can accept a bayonet or rifle grenade adaptor. Kar 98ks with higher-than-normal accuracy were fitted with a telescopic sight and used as sniper rifles.
 
 ### Kar 98k (1944)
 
-[![Left](/wikidata/images/0/05/Gear_K98_Late_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Karabiner 98 Kurz, or Kar 98k, is a bolt action rifle that was used by the German army during World War II. It's chambered in 7.92 by 57 mm Mauser, also known as 8 mm Mauser. Fed from 5-round stripper clips. The Kar 98k can accept a bayonet or rifle grenade adaptor. Kar 98ks with higher-than-normal accuracy were fitted with a telescopic sight and used as sniper rifles.
 
 ### Kar 98k (ZF39)
 
-[![Left](/wikidata/images/5/52/Gear_K98ZF39_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Karabiner 98 Kurz, or Kar 98k, is a bolt action rifle that was used by the German army during World War II. It's chambered in 7.92 by 57 mm Mauser, also known as 8 mm Mauser. Fed from 5-round stripper clips. The Kar 98k can accept a bayonet or rifle grenade adaptor. Kar 98ks with higher-than-normal accuracy were fitted with a telescopic sight and used as sniper rifles.
 
 ### MG 34
 
-[![Left](/wikidata/images/3/33/Gear_MG34_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The MG 34 introduced a new concept, the universal machine gun. The MG 34 could be used as a light machine gun when fired from the bipod, a medium machine gun when mounted on a tripod for sustained fire, or mounted on vehicles on pintle mounts or in tanks as the coaxial machine gun. The MG 34 fires 7.92 x 57 mm Mauser rounds in non-disintegrating metal-linked belts. When used in the light role, it used a 50-round Gurttrommel, also known as a 'Belt Drum'.
 
 ### MG 42
 
-[![Left](/wikidata/images/4/40/Gear_MG42_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The MG 42 was the result of an effort to produce an easier-to-manufacture and lighter machine gun for the German military. The allies nicknamed the MG 42 the buzzsaw due to the sound it made while firing at a high rate of fire. The MG 42 shares many characteristics with its predecessor, the MG 34, but is lighter and has a higher rate of fire. The MG 42 can only utilize the 50-round drum magazines in the light role. The MG 42 couldn't replace the MG 34 as a machine gun for tanks due to its barrel change procedure.
 
 ### MP 40
 
-[![Left](/wikidata/images/e/ef/Gear_MP40_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The standard-issue German submachine gun was the MP 38/MP 40. Sometimes erroneously called the Schmeisser by Allies. The MP 38 was replaced by the MP 40, a simplification of the manufacturing process. The MP 40 is chambered in 9x19 parabellum and fed from a 32-round stick magazine. The MP 40 operates from an open bolt and is blowback operated. Although fully automatic only, it can be fired accurately in short bursts with its low rate of fire. Platoon and squad leaders often carried the MP 40, as well as paratroopers, pioneers, and designated soldiers in the infantry squads.
 
 ### MP 35/I
 
-[![Left](/wikidata/images/a/ab/Gear_MP35_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The MP 35 was a German submachine gun designed for the commercial/export market during the inter-war period, available in a multitude of calibers, barrel lengths, and configurations. With the outbreak of World War II, it was pressed into service by various German police, security services, and paramilitary forces. The MP 35 design is typical of submachine guns of the period, featuring a wooden stock and mostly milled metal parts. It includes a side-loaded magazine, loaded from the right rather than the left, a 'bolt-action' style cocking handle at the rear of the receiver, and a trigger with an additional lever enabling semi-automatic or, when activated, full-automatic fire.
 
 ### StG 44
 
-[![Left](/wikidata/images/f/f8/Gear_STG44_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Maschinenpistole 44, later renamed the Sturmgewehr 44, was a revolutionary new design that can be considered the first assault rifle. It combined the accuracy and stopping power of a rifle with the rate of fire and magazine capacity of a submachine gun. Intended to replace the Kar 98k, MP 40s, and G43s in service, although it never fully did. The Sturmgewehr 44 utilized a new cartridge, the 7.92 x 33 mm Kurz, which was in itself a shortened rifle round. The Sturmgewehr 44 is select fire with Semi and fully automatic. It's fed from 30-round detachable box magazines.
 
 ### Flammenwerfer 41
 
-[![Left](/wikidata/images/a/a2/Gear_Flammenwerfer41_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Flammenwerfer41, or FW41, was the standard flamethrower used by Germany during the Second World War. It was intended to replace the older, heavier FW35, but both were used concurrently up until the end of the war. The flamethrower consists of a handheld nozzle with a hydrogen torch attached above it, with a hose connecting to the propellant and fuel tanks carried on the back of the soldier. The hydrogen torch included a small battery-powered igniter system and would ignite the stream of propellant and fuel.  
   
@@ -103,145 +103,145 @@ Later versions of the FW41 removed the hydrogen torch and instead opted for a 'c
 
 ### M1 Carbine
 
-[![Left](/wikidata/images/2/24/Gear_M1_Carbine_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1 Carbine is a personal defense weapon that was standard issue to support personnel in the US Army. Adopted into use in 1941 to supplement the M1 Garand for troops not directly involved in front-line combat, such as radiomen, bazooka gunners, mortar men, or truck drivers. The M1 Carbine is chambered in .30 Carbine and fed from a 15-round detachable box magazine. It's semi-automatic only and lacks the stopping power and range of full-sized rifle rounds, although it's smaller, lighter, and easier to handle. In order to easily exit aircraft, US paratroopers were issued an M1A1 Carbine with a folding stock.
 
 ### M1 Garand
 
-[![Left](/wikidata/images/c/cf/Gear_M1_Garand_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1 Garand is the standard issue service rifle of the US Army. Adopted into service in 1936, the M1 replaced the bolt action M1903 Springfield as the US service rifle. The M1 Garand is a .30-06 caliber semi-automatic rifle fed from 8-round en-bloc clips. The clips are ejected automatically when empty creating a distinctive 'ping' noise. The M1 10-inch bayonet can be fitted on the Garand. Alternatively, the M7 grenade launcher adapter can be mounted to allow the rifle to fire rifle-grenades.
 
 ### M1903A3 Springfield
 
-[![Left](/wikidata/images/4/4b/Gear_M1903A3_Springfield_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1903 Springfield was the standard issue US service rifle leading into World War II. The Springfield is a bolt action rifle chambered in 30-06 and fed by 5-round stripper clips. A bayonet can be mounted. It was used by United States Marines during the early conflicts before being replaced by the semi-automatic M1 Garand. The M1903A4 continued to see service as the standard issue sniper rifle during the remainder of World War II. The M1903A4 is equipped with a 2.75x telescopic sight.
 
 ### M1903A4 Springfield
 
-[![Left](/wikidata/images/1/1f/Gear_M1903A4_Springfield_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1903 Springfield was the standard issue US service rifle leading into World War II. The Springfield is a bolt action rifle chambered in 30-06 and fed by 5-round stripper clips. A bayonet can be mounted. It was used by United States Marines during the early conflicts before being replaced by the semi-automatic M1 Garand. The M1903A4 continued to see service as the standard issue sniper rifle during the remainder of World War II. The M1903A4 is equipped with a 2.75x telescopic sight.
 
 ### M1918A2 BAR
 
-[![Left](/wikidata/images/8/8e/Gear_M1918A2_BAR_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Although the weapon did see some action in World War I, the BAR didn't become standard issue in the US Army until 1938, when it was issued to squads as a portable light machine gun. The BAR is chambered in 30-06 and fed from 20 round box magazines. Bipod legs were provided, although troops found them somewhat cumbersome and unwieldy and occasionally removed them in the field. The BAR fulfilled US Army requirements but wasn't able to provide the sustained firepower of other light machine guns field by other nations at the time. The US doctrine allowed for this shortcoming with the increased firepower of the individual rifleman fielding semi-automatic rifles. The BAR is large and difficult to shoulder but more manageable compared to other LMGs.
 
 ### M1919A4
 
-[![Left](/wikidata/images/1/19/Gear_M1919A4_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1919 was the standard medium machine gun used by the US Army during World War II. It saw use as a medium machine gun in the A4 configuration and was later upgraded to operate as a light machine gun in the A6 configuration. It was also mounted on vehicles as hull machine guns, coaxial machine guns, and pintle mounts. The M1919 is chambered in 03-06 and fed from cloth belts. The A4 can be fired from a handheld position but isn't very effective unless mounted on a tripod. The A6 version can be fired from the shoulder or deployed on the bipod but can't be mounted on the tripod.
 
 ### M1919A6
 
-[![Left](/wikidata/images/2/2e/Gear_M1919A6_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1919 was the standard medium machine gun used by the US Army during World War II. It saw use as a medium machine gun in the A4 configuration and was later upgraded to operate as a light machine gun in the A6 configuration. It was also mounted on vehicles as hull machine guns, coaxial machine guns, and pintle mounts. The M1919 is chambered in 03-06 and fed from cloth belts. The A4 can be fired from a handheld position but isn't very effective unless mounted on a tripod. The A6 version can be fired from the shoulder or deployed on the bipod but can't be mounted on the tripod.
 
 ### M2 Flamethrower
 
-[![Left](/wikidata/images/d/dd/Gear_M2_Flamethrower_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M2 Flamethrower was an American man-portable backpack flamethrower that was used in World War II. The flamethrower consists of a handheld nozzle, a backpack fuel tank, and fuel inside the tank. The fuel flows from the tank through the hose through the nozzle and is propelled 20-30 m. An igniter in the wand sets the fuel on fire as it leaves the wand. The stream of fire causes significant damage to infantry and can burn out fortified positions.
 
 ### M1A1 Thompson
 
-[![Left](/wikidata/images/7/75/Gear_M1A1_Thompson_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Thompson was the standard issue Sub-machine gun for the US Army at the time of entering World War II. It was replaced by the much simpler and easier-to-manufacture M3 Grease gun close to the end of World War II. Commonwealth forces also saw widespread use of the Thompson sub-machine during the early parts of WW2. The design dates back to the end of WW1, the Thompson first saw notoriety in the hands of law enforcement and gangsters. The Thompson is chambered in .45 ACP and fed from 20 or 30-round magazines. The M1928 and M1928A1 sub-machine guns were also capable of accepting 50-round drum magazines. Those earlier models were replaced with the M1 and M1A1 Thompson submachine guns.
 
 ### M3A1 Grease Gun
 
-[![Left](/wikidata/images/f/f2/Gear_M3_GreaseGun_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M3 Grease Gun began to replace the Thompson submachine guns during World War II. It shares the same .45 ACP round but fed from a different 30-round box magazine. The M3 Grease gun was the result of an effort to provide a replacement for the Thompson that was easier to manufacture. The M3 was nicknamed the `Grease Gun` or `Greaser` by troops in the field due to its resemblance to the mechanic's tool.
 
 ### FM Mle. 1924 M29
 
-[![Left](/wikidata/images/8/81/Gear_FM_24_M29_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 After the First World War, the French army sought a replacement for the rapidly developed and produced Chauchat. With lessons learned from the Chauchat's development and the war, Lieutenant Colonel Reibel, with the backing of the Manufacture d'Armes de Châtellerault, proposed a weapon partially derived from the BAR. This weapon featured a new 7.5 mm cartridge, integrated bipod, and pistol grip and was fed from a top-mounted 25-round detachable box magazine. It featured two separate triggers, the front for semi-automatic fire and the rear for automatic fire. The new machine gun was accepted and adopted in 1924 as the Fusil-Mitrailleur Mle 1924, entering production in 1925. In 1929, problems with the new ammunition being too similar in dimension to the 7.92x57 Mauser led to the cartridge being modified to 7.5x54 mm, and re-barreled guns were renamed Fusil-Mitrailleur Mle 1924 M29, which continued to see service well into the 1960s.
 
 ### Sten Mk II
 
-[![Left](/wikidata/images/4/4e/Gear_Sten_Mk2_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Sten, or Sten gun, is a widely fielded sub-machine gun utilized by the United Kingdom. It features a distinct nine o'clock mounted 32-round detachable box magazine. It's chambered in the 9x19 parabellum round. The MkII was easily produced with an extremely simplified design featuring a wire frame stock.
 
 ### Sten Mk II (Suppressed)
 
-[![Left](/wikidata/images/5/56/Gear_Sten_Mk2_Suppressed_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Sten, or Sten gun, is a widely fielded sub-machine gun utilized by the United Kingdom. It features a distinct nine o'clock mounted 32-round detachable box magazine. It's chambered in the 9x19 parabellum round. The MkII was easily produced with an extremely simplified design featuring a wire frame stock.
 
 ### Fusil Mle. 208 12G
 
-[![Left](/wikidata/images/0/0b/Gear_Fusil_Mle_208_12_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Fusil Mle. 208 'Robust' is a double-barrel shotgun that traces its lineage to an extremely popular design of French long guns that have been built since 1913. It was available in many different calibers, sizes, and fitting arrangements, and various versions of it continued to be made well into the 1980s.
 
 ### Fusil Mle. 208 12G (Sawed-Off)
 
-[![Left](/wikidata/images/f/f2/Gear_Fusil_Mle_208_12_Sawedoff_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Fusil Mle. 208 'Robust' is a double-barrel shotgun that traces its lineage to an extremely popular design of French long guns that have been built since 1913. It was available in many different calibers, sizes, and fitting arrangements, and various versions of it continued to be made well into the 1980s.
 
 ### No.3 Mk.1* Enfield
 
-[![Left](/wikidata/images/e/ee/Gear_No3_Mk1_Enfield_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Pattern 14 Enfield rifle, adopted by the British Army in 1914, was a bolt-action rifle designed for service during World War I. Manufactured primarily in the United States due to British production constraints, it featured a Mauser-style action and fired the .303 British cartridge. Though initially intended as a stopgap measure, it saw extensive service on the Western Front. Despite being overshadowed by the Lee-Enfield, its accuracy and reliability were highly regarded. Post-war, the rifle was renamed No. 3 Mk 1 and found use in World War II as a rear-guard and sniper rifle in British Service. Outside British service, it was a common sight amongst Resistance forces due to it frequently being provided in Allied airdrops. While not as iconic as its successor, the Pattern 14 Enfield played a significant role in early 20th-century conflicts.
 
 ### MAS Mle. 36
 
-[![Left](/wikidata/images/5/5a/Gear_MAS_36_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The MAS Modￃﾨle 36 rifle was adopted by France in 1936 with the intention of being an economical, simple rifle for rear-echelon troops, while the more complex semi-automatic MAS-40 would serve as France's standard infantry rifle. This plan was cut short by the German invasion and the MAS-36 was pressed into frontline service. Despite its simple appearance, the MAS-36 was greatly influenced by some of the best bolt-action rifles of the First World War and, as a result, incorporates design features that improve ergonomics as well as overall usability in field conditions. It features an integral bayonet, a 'dog-legged' bolt handle for faster operation, and feeds from 5-round stripper clips.
 
 ### FG 42 Ausf. E
 
-[![Left](/wikidata/images/c/c2/Gear_FG42_E_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The FG 42, or Fallschirmjￃﾤgergewehr 42, was a revolutionary German automatic rifle developed during World War II for elite paratroopers. Introduced in 1942, it featured select-fire capability, a folding bipod, a side-mounted magazine, and a unique bolt system allowing it to be fired from either an open or closed bolt for automatic and semi-automatic fire, respectively. Despite its advanced design, production challenges limited its use, and as a result, it saw limited action, primarily with Fallschirmjￃﾤger units on both the Eastern and Western Fronts. Its design saw further use after the war as many of its features were incorporated in the American M60 Machinegun.
 
 ### Brno-Enfield Mk II
 
-[![Left](/wikidata/images/4/4e/Gear_LMG_303_Mk2_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Brno-Enfield Light Machine Gun is a joint British-Czechoslovakian firearm that gained prominence during World War II. Adopted in the late 1930s, it served as the primary infantry support weapon for the British and Commonwealth forces. Renowned for its reliability, accuracy, and ease of use, it fired the .303 British cartridge from a top-mounted magazine. The Brno-Enfield LMG saw action across various theaters of the war, earning a reputation for its effectiveness and durability. Outside of Commonwealth use, it was frequently seen in the hands of both the French Resistance and supporters of the Vichy government due to many Brno-Enfield guns being left by British forces in the Dunkirk evacuation, as well as it being common amongst Allied airdrops intended for the Resistance.
 
 ### M1A1 Carbine
 
-[![Left](/wikidata/images/6/6e/Gear_M1A1_X_carbine_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1 Carbine is a personal defense weapon that was standard issue to support personnel in the US Army. Adopted into use in 1941 to supplement the M1 Garand for troops not directly involved in front-line combat, such as radiomen, bazooka gunners, mortar men, or truck drivers. The M1 Carbine is chambered in .30 Carbine and fed from a 15-round detachable box magazine. It's semi-automatic only and lacks the stopping power and range of full-sized rifle rounds, although it's smaller, lighter, and easier to handle. In order to easily exit aircraft, US paratroopers were issued an M1A1 Carbine with a folding stock.
 
 ### M1918A2 BAR (Converted)
 
-[![Left](/wikidata/images/3/3b/Gear_M1918A2_erla_BAR_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Although the weapon did see some action in World War I, the BAR didn't become standard issue in the US Army until 1938, when it was issued to squads as a portable light machine gun. The BAR is chambered in 30-06 and fed from 20 round box magazines. Bipod legs were provided, although troops found them somewhat cumbersome and unwieldy and occasionally removed them in the field. The BAR fulfilled US Army requirements but wasn't able to provide the sustained firepower of other light machine guns field by other nations at the time. The US doctrine allowed for this shortcoming with the increased firepower of the individual rifleman fielding semi-automatic rifles. The BAR is large and difficult to shoulder but more manageable compared to other LMGs.
 
 ### M1918 BAR
 
-[![Left](/wikidata/images/c/c7/Gear_M1918A0_BAR_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Although the weapon did see some action in World War I, the BAR didn't become standard issue in the US Army until 1938, when it was issued to squads as a portable light machine gun. The BAR is chambered in 30-06 and fed from 20 round box magazines. Bipod legs were provided, although troops found them somewhat cumbersome and unwieldy and occasionally removed them in the field. The BAR fulfilled US Army requirements but wasn't able to provide the sustained firepower of other light machine guns field by other nations at the time. The US doctrine allowed for this shortcoming with the increased firepower of the individual rifleman fielding semi-automatic rifles. The BAR is large and difficult to shoulder but more manageable compared to other LMGs.
 
 ### M37 Trench Gun 12G
 
-[![Left](/wikidata/images/e/e0/Gear_Model_37_Trenchgun_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Model 37 shotgun is a pump-action shotgun known for its reliability and simplicity. Introduced in 1937, it became popular among hunters, sports shooters, and military and law enforcement agencies. Its distinctive bottom-loading and ejection system and solid steel receiver contributed to its durability. Used extensively by American troops in World War II, Korea, and Vietnam, it earned a reputation for its ruggedness and effectiveness in combat. Its continued production and popularity in civilian and law enforcement markets underscore its enduring legacy as a versatile and dependable shotgun. This version features a heatshield with a bayonet lug for military service.
 
 ### M37 Riot Gun 12G
 
-[![Left](/wikidata/images/5/5f/Gear_Model_37_Riotgun_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Model 37 shotgun is a pump-action shotgun known for its reliability and simplicity. Introduced in 1937, it became popular among hunters, sports shooters, and military and law enforcement agencies. Its distinctive bottom-loading and ejection system and solid steel receiver contributed to its durability. Used extensively by American troops in World War II, Korea, and Vietnam, it earned a reputation for its ruggedness and effectiveness in combat. Its continued production and popularity in civilian and law enforcement markets underscore its enduring legacy as a versatile and dependable shotgun.
 
@@ -309,13 +309,13 @@ Ammunition
 
 ### M1911A1 .45
 
-[![Left](/wikidata/images/0/0f/Gear_M1911_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1911A1 was the standard issue sidearm during World War II. It's a single-action, semi-automatic, magazine-fed, recoil-operated pistol. It's chambered in the .45 ACP cartridge fed from a 7-round magazine. The M1911 trades off low magazine capacity for stopping power.
 
 ### Luger, Pistole 08
 
-[![Left](/wikidata/images/0/0b/Gear_P08_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The P08 Luger continued to see use during World War II despite being replaced by the P38 Walther in 1939. The Luger is a toggle-locked, recoil-operated, semi-automatic pistol. It's fed from an eight-round magazine in 9 x 19 mm parabellum. The P-08 Luger was preferred by officers over the P38 and was used throughout the war. The Luger was a sought-after war trophy by Allied soldiers.
 
@@ -323,49 +323,49 @@ The P08 Luger continued to see use during World War II despite being replaced by
 
 ### Faustpatrone 30
 
-[![Left](/wikidata/images/2/21/Gear_Faustpatrone_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Panzerfaust, or 'tank fist,' was a single-shot disposable anti-tank weapon widely used by the Wehrmacht. The Faustpatrone 30 was the first version which has a smaller 100 mm warhead. The Panzerfaust 30 has a larger 149 mm warhead. These versions' sights have a fixed 30 m zero and a relatively short range. The Panzerfaust 60 has an adjustable sight with 30 m, 60 m, and 80 m settings. The Panzerfaust, despite being short range was able to defeat most tanks and could be used extremely effectively in close terrain to destroy advancing armored vehicles.
 
 ### M1A1 Bazooka
 
-[![Left](/wikidata/images/c/c3/Gear_M1A1_Bazooka_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1A1 Bazooka is a shoulder-fired anti-tank rocket launcher employed by the US Army during World War II. It was also provided to Allies via lend-lease. The Bazooka used an electric impulse to launch a 2.36-inch HEAT warhead. The M6A1 HEAT rocket was able to penetrate up to 3 inches of armor. The Bazooka has a limited effective range due to the trajectory of the rocket.
 
 ### Panzerfaust 30
 
-[![Left](/wikidata/images/4/4f/Gear_PzFaust_30m_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Panzerfaust, or 'tank fist,' was a single-shot disposable anti-tank weapon widely used by the Wehrmacht. The Faustpatrone 30 was the first version which has a smaller 100 mm warhead. The Panzerfaust 30 has a larger 149 mm warhead. These versions' sights have a fixed 30 m zero and a relatively short range. The Panzerfaust 60 has an adjustable sight with 30 m, 60 m, and 80 m settings. The Panzerfaust, despite being short range was able to defeat most tanks and could be used extremely effectively in close terrain to destroy advancing armored vehicles.
 
 ### Panzerfaust 60
 
-[![Left](/wikidata/images/4/4a/Gear_PzFaust_60m_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Panzerfaust, or 'tank fist,' was a single-shot disposable anti-tank weapon widely used by the Wehrmacht. The Faustpatrone 30 was the first version which has a smaller 100 mm warhead. The Panzerfaust 30 has a larger 149 mm warhead. These versions' sights have a fixed 30 m zero and a relatively short range. The Panzerfaust 60 has an adjustable sight with 30 m, 60 m, and 80 m settings. The Panzerfaust, despite being short range was able to defeat most tanks and could be used extremely effectively in close terrain to destroy advancing armored vehicles.
 
 ### RPzB 54 Panzerschreck
 
-[![Left](/wikidata/images/4/40/Gear_RPzB_54_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Panzerschreck, also known as the Raketenpanzerbￃﾼchse 54, was a German anti-tank rocket launcher developed during World War II. Utilizing a rocket-propelled shaped charge, it was effective against most armored vehicles of the era, with it only struggling against the frontal armor of the heaviest examples. Unlike the American-made Bazooka that inspired its design, the Panzerschreck's rocket engine continues to burn after it leaves the barrel, requiring the operator to wear protective equipment. This later version of the weapon features a blast shield and no longer requires protective equipment.
 
 ### RPzB 43 Panzerschreck
 
-[![Left](/wikidata/images/9/96/Gear_RPzB_43_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Panzerschreck, also known as the Raketenpanzerbￃﾼchse 54, was a German anti-tank rocket launcher developed during World War II. Utilizing a rocket-propelled shaped charge, it was effective against most armored vehicles of the era, with it only struggling against the frontal armor of the heaviest examples. Unlike the American-made Bazooka that inspired its design, the Panzerschrecks rocket engine continues to burn after it leaves the barrel, requiring the operator to wear protective equipment.
 
 ### M9 Bazooka
 
-[![Left](/wikidata/images/c/cb/Gear_M9_Bazooka_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M9 Bazooka was another iteration of the American anti-tank rocket launchers commonly referred to as 'Bazookas'. Influenced by the German Panzerschreck, it opted for a magneto sparker system to ignite the rocket motor, allowing for more reliable ignition and no longer requiring the use of batteries. This new ignition system also came with a new rocket design, the M6A3, which featured a 'blunt' warhead and new fin assembly, allowing for more reliable penetration and better flight stability. It also incorporated an improved design aperture sight and the ability to disassemble the launch tube into two pieces allowing for easier carrying and stowage, something made very necessary by the increased overall length and weight of the weapon.
 
 ### M9A1 Bazooka
 
-[![Left](/wikidata/images/f/f4/Gear_M9A1_Bazooka_X_ca.png)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M9A1 Bazooka was another iteration of the American anti-tank rocket launchers commonly referred to as 'Bazookas'. It is an upgrade from the M9 model and replaces the aperture sight with a T90 Optical Reflector sight, as well as multiple manufacturing improvements.
 
@@ -393,137 +393,137 @@ As infantry, you can push AT guns into place by selecting the 'Push' option in t
 
 ### M3 105 mm Howitzer
 
-[![Left](/wikidata/images/3/35/SPE_105mm_M3.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The 105mm Howitzer M3 was a US-made howitzer originally designed for use by airborne troops; however, it was also issued to cannon companies of infantry regiments. The gun was produced between 1943 and 1945, with over 2,500 guns built, and it was used in combat during the Normandy campaign. Assessments following its use determined it did not live up to expectations due to its relatively short range of 6.63 km compared to the 11.4 km of the M2 it was replacing. Despite this, it was also supplied via lend-lease to several countries and continued to be used in the Korean War by the Republic of Korea.
 
 ### 57 mm Gun M1
 
-[![Left](/wikidata/images/d/df/SPE_57mm_M1.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Developed initially by the British as the '6 pounder', US forces began manufacturing the newly designated 57 mm M1 in early 1942. A towed anti-tank gun, the M1 saw service in many Allied units throughout the war. The bocage of Northern France limited the M1's effectiveness as maneuverability was difficult. However, it was still employed as the main AT gun for US infantry until late into the war.
 
 ### G-508 CCKW 353
 
-[![Left](/wikidata/images/f/fa/SPE_CCKW_353.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The G-508 CCKW was a highly successful standardized truck design used by the US Army through most of WW2 in very large numbers. A total of well over 500,000 vehicles were built in a large number of variants for specialized purposes. It served as the backbone for Allied supply lines during the Normandy campaign and gained fame as part of the Red Ball Express. The vehicle eventually began to be phased out and replaced by the M35 in the 1950s but continued to see use well into the 60s.
 
 ### G-508 CCKW 353 (Fuel)
 
-[![Left](/wikidata/images/d/d7/SPE_CCKW_353_Fuel.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The G-508 CCKW was a highly successful standardized truck design used by the US Army through most of WW2 in very large numbers. A total of well over 500,000 vehicles were built in a large number of variants for specialized purposes. It served as the backbone for Allied supply lines during the Normandy campaign and gained fame as part of the Red Ball Express. The vehicle eventually began to be phased out and replaced by the M35 in the 1950s but continued to see use well into the 60s.
 
 ### G-508 CCKW 353 (Repair)
 
-[![Left](/wikidata/images/9/9b/SPE_CCKW_353_Repair.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The G-508 CCKW was a highly successful standardized truck design used by the US Army through most of WW2 in very large numbers. A total of well over 500,000 vehicles were built in a large number of variants for specialized purposes. It served as the backbone for Allied supply lines during the Normandy campaign and gained fame as part of the Red Ball Express. The vehicle eventually began to be phased out and replaced by the M35 in the 1950s but continued to see use well into the 60s.
 
 ### FlaK 36
 
-[![Left](/wikidata/images/d/dd/SPE_FlaK_36.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 An 88 mm anti-aircraft and anti-tank gun, the Fliegerabwehrkanone, or 'aircraft defense cannon,' led to the generic term for AA fire, 'Flak.' The carriage the gun was fitted to enable the weapon to be fired as an improvised anti-tank weapon in a very short amount of time. The gun design itself would later see use in Tiger 1 heavy tanks.
 
 ### FlaK 38
 
-[![Left](/wikidata/images/f/f9/SPE_FlaK_38.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The FlaK 38 was a 20 mm anti-aircraft gun that was first introduced in 1934 as the FlaK30. By the war's end, over 40,000 had been produced, more than any other artillery piece.  
 The FlaK 38 was a simplified version of the FlaK 30, featuring a higher rate of fire and lower overall weight. Later in the war, the FlaK 38 would spawn its own variants, including a 4-barrelled version - the FlaKvierling 38.
 
 ### Fw 190 F-8
 
-[![Left](/wikidata/images/8/8e/SPE_FW190F8.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The F-8 was a ground attack version of the popular fighter. Armed with 2 x 20 mm guns in the wings and 2 x 13 mm guns above the engine, along with racks for 5 bombs.  
 The FW190 was regarded as one of the best fighter planes of the war, outgunning and, at medium to low altitude, outperforming the perhaps better-known Bf109.
 
 ### Pkw.Kfz. 1 R200
 
-[![Left](/wikidata/images/1/10/SPE_GER_R200_Unarmed.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Kfz.1 R200 was developed as part of the Einheits-PKW der Wehrmacht program. The intention of this program was to develop a set of standard multi-purpose vehicles for the Wehrmacht based on three uniform chassis. The program was ultimately a failure, with only small numbers of vehicles being produced from multiple manufacturers. The R200 was largely replaced by the Kubelwagen but continued production into 1943, seeing service for troop transport, reconnaissance, and aerial defense in North Africa through to the end of the war in increasingly limited numbers.
 
 ### Search Light
 
-[![Left](/wikidata/images/9/9a/SPE_GER_SearchLight.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The searchlight is a very strong reflector device that projects a strong light beam in a particular direction. Commonly it's possible to move this light.  
 The searchlight is useful for night fights to locate enemy units and aid in aiming. It can be used against aircraft, vehicles, men, or boats.
 
 ### 8.14 cm GrW 278/1 (f)
 
-[![Left](/wikidata/images/5/5e/SPE_GrW278_1.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The 278/1(f) was the German designation for captured French Brandt 81 mm mortars. The same mortar that the US M1 was based on.
 
 ### Sd.Kfz. 173 Jagdpanther
 
-[![Left](/wikidata/images/0/05/SPE_Jagdpanther_G1.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Sd.Kfz. 173 Jagdpanther was a heavy tank destroyer built to combine the armor and mobility of the Panther with the 8.8 cm Pak 43 gun used on the Tiger II. The vehicle primarily saw combat on the eastern front but was also encountered in small numbers during the Battle of Normandy. Despite its effective armor and powerful gun, due to its development late in the war when resources were scarce and its specialized role, there was only a small production of a few hundred vehicles.
 
 ### 10.5 cm leFH18 (Artillery)
 
-[![Left](/wikidata/images/4/4a/SPE_leFH18.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The standard artillery piece of the Wehrmacht, this light howitzer was first introduced in 1935. This gun has a range of up to 10,000 m and was easily towed by the Blitz or even horse, although its weight made the latter difficult on certain terrains.
 
 ### M10 Tank Destroyer
 
-[![Left](/wikidata/images/b/b2/SPE_M10.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M10 was born from a need to equip newly formed Tank Destroyer formations in the US Army. A faster, more maneuverable tank was needed to counter blitzkrieg tactics. More lightly armored but with a heavier 3-inch gun, the M10 was designed to respond rapidly to any breakthroughs of enemy armor and counter them using ambush tactics, taking advantage of its speed and agility to defend itself. Based on the chassis of an M4 Sherman, the M10 has a fully rotational, open-topped turret fitted with the main gun, contrary to many other Tank Destroyer designs of the era.
 
 ### M18 Hellcat
 
-[![Left](/wikidata/images/1/1e/SPE_M18_Hellcat.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M18 began combat duties in the Spring of 1944. Despite the success of the M10, it was believed a lighter, more agile Tank Destroyer was needed. After many trials, the M18 was selected to enter production.  
 Whilst the M10 was based on the Sherman chassis, the M18 was custom designed from the ground up, resulting in a lighter, faster vehicle that was easier to maintain by troops. Carrying the same armament as a Sherman 76, the M18 boasts a faster traversal speed and improved depression and elevation. By the end of the war, the M18 was the most successful Tank Destroyer in the US arsenal.
 
 ### M1919A4
 
-[![Left](/wikidata/images/a/af/SPE_M1919_M2.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1919 is a .30 cal machine gun that saw widespread use during World War II. Deployed as an infantry weapon, coaxial, mounted aircraft, and anti-aircraft, it was one of the most prolific machine guns of the war. Intended for use as a company support weapon, the 30cal was deployed with a tripod for a sustained fire role.
 
 ### M1 81 mm
 
-[![Left](/wikidata/images/c/cd/SPE_M1_81.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M1 is an 81 mm caliber mortar, able to fire HE, Smoke, and WP rounds to a distance of up to 3 km. Based on the French Brandt mortar, the M1 saw service from 1935 until after the Vietnam War.
 
 ### M20 Armored Utility Car
 
-[![Left](/wikidata/images/e/ee/SPE_M20_AUC.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M20 Armored Utility Car (AUC) was a variant of the M8 Light Armored Car, which traded the 37mm gun and turret for extra seating space and additional radio equipment. It entered service in 1943 alongside the M8, and around 3,700 vehicles were built.
 
 ### M2 .50 (Tripod)
 
-[![Left](/wikidata/images/2/2f/SPE_M2_M3.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M2 .50 caliber machine gun, introduced in the 1930s, is an iconic American heavy machine gun known for its firepower and reliability. It fires the .50 BMG cartridge, capable of penetrating light armor and engaging both ground and air targets effectively. Used extensively by the U.S. military in World War II and subsequent conflicts, it served as a primary anti-aircraft and anti-personnel weapon. Its rugged design made it a staple weapon for ground forces, mounted on various vehicles and aircraft in multiple configurations. The M2 .50 caliber remains in service worldwide.
 
 ### M45 Quadmount
 
-[![Left](/wikidata/images/6/67/SPE_M45_Quadmount.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M45 Quad mount is the Turret assembly attached to the M16 Half-Track. Attached to a trailer to be utilized in more static defensive positions and transported by support vehicles, the Quad mount is an Anti-Aircraft gun featuring 4 50 .cal machine guns with an effective firing range of 1.5 km.
 
 ### M4(105) Sherman
 
-[![Left](/wikidata/images/5/51/SPE_M4A0_105.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Some Shermans designated to be deployed with Assault Gun Platoons had their typical 75mm guns replaced with a 105mm M4 Howitzer. These vehicles were primarily designed to fire HE shells to destroy pill boxes, light armored vehicles and infantry positions. However they were also armed with HEAT shells for self defence.
 
 ### M4 Sherman (Late)
 
-[![Left](/wikidata/images/b/b0/SPE_M4A0_75.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Evolving from the M3 medium tank, the M4 Sherman became the most widely used medium tank by Allied forces, with over 49,000 being built.  
  Armed with a 75 mm gun, and 3 machine guns, the Sherman became a well-liked infantry support tank. With multiple variations made and with the M4 seeing service across many nations, the Sherman became an iconic symbol of the Allied efforts, seeing action on almost all fronts.  
@@ -532,7 +532,7 @@ The M4 featured a continental radial engine and a welded hull.
 
 ### M4 Sherman
 
-[![Left](/wikidata/images/7/79/SPE_M4A0_75_Early.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Evolving from the M3 medium tank, the M4 Sherman became the most widely used medium tank by Allied forces, with over 49,000 being built.  
  Armed with a 75 mm gun, and 3 machine guns, the Sherman became a well-liked infantry support tank. With multiple variations made and with the M4 seeing service across many nations, the Sherman became an iconic symbol of the Allied efforts, seeing action on almost all fronts.  
@@ -541,7 +541,7 @@ The M4 featured a continental radial engine and a welded hull.
 
 ### M4 Sherman (Composite)
 
-[![Left](/wikidata/images/4/45/SPE_M4A0_composite.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Evolving from the M3 medium tank, the M4 Sherman became the most widely used medium tank by Allied forces, with over 49,000 being built.  
  Armed with a 75 mm gun, and 3 machine guns, the Sherman became a well-liked infantry support tank. With multiple variations made and with the M4 seeing service across many nations, the Sherman became an iconic symbol of the Allied efforts, seeing action on almost all fronts.  
@@ -550,7 +550,7 @@ The M4 featured a continental radial engine and a welded hull.
 
 ### M4A1 Sherman (Late)
 
-[![Left](/wikidata/images/a/ac/SPE_M4A1_75.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Evolving from the M3 medium tank, the M4 Sherman became the most widely used medium tank by Allied forces, with over 49,000 being built.  
  Armed with a 75 mm gun, and 3 machine guns, the Sherman became a well-liked infantry support tank. With multiple variations made and with the M4 seeing service across many nations, the Sherman became an iconic symbol of the Allied efforts, seeing action on almost all fronts.  
@@ -559,7 +559,7 @@ The M4A1 featured a continental radial engine and a one-piece cast hull.
 
 ### M4A1 Sherman
 
-[![Left](/wikidata/images/3/3d/SPE_M4A1_75_erla.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Evolving from the M3 medium tank, the M4 Sherman became the most widely used medium tank by Allied forces, with over 49,000 being built.  
  Armed with a 75 mm gun, and 3 machine guns, the Sherman became a well-liked infantry support tank. With multiple variations made and with the M4 seeing service across many nations, the Sherman became an iconic symbol of the Allied efforts, seeing action on almost all fronts.  
@@ -568,197 +568,197 @@ The M4A1 featured a continental radial engine and a one-piece cast hull.
 
 ### M4A1(76)W Sherman
 
-[![Left](/wikidata/images/a/a9/SPE_M4A1_76.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Operation Cobra saw the first use of the 76(W) version of the Sherman. Encounters against German Panthers in the early days of the Normandy campaign saw the standard 75 mm gun on the M4's lacking, and an upgrade was desperately needed to counter the German armor.  
 The 76 mm gun offered increased shell velocity and gave the US vehicles equal firepower to many of the German vehicles they encountered. After January 1945, it was determined that any further M4s that were sent to Europe would need to carry the 76 mm guns.
 
 ### M4A1-T34 Calliope Sherman (Artillery)
 
-[![Left](/wikidata/images/7/77/SPE_M4A1_T34_Calliope.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Named after the musical instrument, the Calliope was mounted to the chassis of an M4 Sherman. Carrying up to 60 rockets, the Calliope was envisioned to be used as a 'bunker-busting' weapon in support of armored units. Although it didn't see widespread use initially, many launchers were put to use as Allied forces advanced later in the war.
 
 ### M4A3(105) Sherman
 
-[![Left](/wikidata/images/1/1e/SPE_M4A3_105.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Some Shermans designated to be deployed with Assault Gun Platoons had their typical 75mm guns replaced with a 105mm M4 Howitzer. These vehicles were primarily designed to fire HE shells to destroy pill boxes, light armored vehicles and infantry positions. However they were also armed with HEAT shells for self defence.
 
 ### M4A3(75)W Sherman
 
-[![Left](/wikidata/images/b/b1/SPE_M4A3_75.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Evolving from the M3 medium tank, the M4 Sherman became the most widely used medium tank by Allied forces, with over 49,000 being built.  
  Armed with a 75 mm gun, and 3 machine guns, the Sherman became a well-liked infantry support tank. With multiple variations made and with the M4 seeing service across many nations, the Sherman became an iconic symbol of the Allied efforts, seeing action on almost all fronts.
 
 ### M4A3(76)W Sherman
 
-[![Left](/wikidata/images/2/23/SPE_M4A3_76.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Operation Cobra saw the first use of the 76(W) version of the Sherman. Encounters against German Panthers in the early days of the Normandy campaign saw the standard 75 mm gun on the M4's lacking, and an upgrade was desperately needed to counter the German armor.  
 The 76 mm gun offered increased shell velocity and gave the US vehicles equal firepower to many of the German vehicles they encountered. After January 1945, it was determined that any further M4s that were sent to Europe would need to carry the 76 mm guns.
 
 ### M4A3-T34 Calliope Sherman (Artillery)
 
-[![Left](/wikidata/images/8/85/SPE_M4A3_T34_Calliope.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Named after the musical instrument, the Calliope was mounted to the chassis of an M4 Sherman. Carrying up to 60 rockets, the Calliope was envisioned to be used as a 'bunker-busting' weapon in support of armored units. Although it didn't see widespread use initially, many launchers were put to use as Allied forces advanced later in the war.
 
 ### M8 Armored Car
 
-[![Left](/wikidata/images/f/fa/SPE_M8_LAC.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The M8 Light Armored Car (LAC), also known as the Greyhound by British forces, was a 6ￃﾗ6 armored car that was primarily used by reconnaissance troops. It entered service in 1943 armed with a 37mm (M6) gun and a coaxially mounted .30 caliber machine gun in a hand-cranked turret. In the build-up to D-Day, most M8s were equipped with extra belly armor, as well as a .50 cal MG often mounted in an M50 ring mount. Although its limited off-road mobility and large turning circle hampered its usefulness in the narrow European streets, the M8 LAC proved effective when its high road speed and range could be used to maximum advantage, such as during the breakout across France. Overall, around 8,500 M8 LACs were produced up until June 1945, and as a result of the Military Assistance Program, it continued to serve for a considerable period following the war.
 
 ### MG 34
 
-[![Left](/wikidata/images/c/c2/SPE_MG34_Lafette_Deployed.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Fitted to a Lafette tripod in the static 'Heavy Machine gun' role.  
 Considered the world's first general-purpose machine gun, the MG 34 was the main support weapon of German Forces until 1942. It would, however, continue to be used and produced until 1945 due to its effectiveness. With an effective range of up to 2,000m and a fire rate of 1,200 rounds/min, the MG 34 found use in conflicts for many years after WW2.
 
 ### MG 42
 
-[![Left](/wikidata/images/a/a6/SPE_MG42_Lafette_Deployed.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Fitted to a Lafette tripod in the static 'Heavy Machine gun' role.  
 Intended as a replacement for the MG 34, the 42 had many design improvements to enhance the reliability and lower cost of the next general purpose machine gun of the German Armed Forces. Dubbed 'Hitler's Buzzsaw' by Allied troops due to its high rate of fire, the MG 42 was a feared and effective weapon system. Upgraded versions of the weapon system are still in service to the present day.
 
 ### Sd.Kfz. 164 Nashorn
 
-[![Left](/wikidata/images/5/50/SPE_Nashorn.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Nashorn was developed in 1942 as a short-term solution for the requirement of 'tank hunter.' By using pre-existing equipment, namely Panzer 3 and 4 chassis and a variation of the reliable Pak 43 as its main gun, the Nashorn was quickly pressed into service and made its debut at the battle of Kursk in 1943, where it performed exceptionally well.
 
 ### Sd.Kfz. 305 Blitz
 
-[![Left](/wikidata/images/4/41/SPE_OpelBlitz.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Adapted from a popular civilian commercial truck, the Blitz became the standard cargo truck for the German military. Over 70,000 were delivered to the German Armed Forces during the war period, with multiple variants available, such as ambulances, troop carriers, mobile workshops, fuel trucks, and command centers. The versatility of the Blitz made them integral to armored divisions.
 
 ### Sd.Kfz. 305 Blitz (Ambulance)
 
-[![Left](/wikidata/images/2/23/SPE_OpelBlitz_Ambulance.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Adapted from a popular civilian commercial truck, the Blitz became the standard cargo truck for the German military. Over 70,000 were delivered to the German Armed Forces during the war period, with multiple variants available, such as ambulances, troop carriers, mobile workshops, fuel trucks, and command centers. The versatility of the Blitz made them integral to armored divisions.
 
 ### Sd.Kfz. 305 Blitz (FlaK 38)
 
-[![Left](/wikidata/images/3/3e/SPE_OpelBlitz_Flak38.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Adapted from a popular civilian commercial truck, the Blitz became the standard cargo truck for the German military. Over 70,000 were delivered to the German Armed Forces during the war period, with multiple variants available, such as ambulances, troop carriers, mobile workshops, fuel trucks, and command centers. The versatility of the Blitz made them integral to armored divisions.
 
 ### P-47D Thunderbolt
 
-[![Left](/wikidata/images/3/3e/SPE_P47.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The P-47D was the most prolific fighter bomber in the US arsenal. With 8 x 50 .cal machine guns and the ability to carry rockets or a 2,500lb bomb load, the aircraft was incredibly versatile. Armored and with the ability to remain airworthy even when heavily damaged, the P-47 made the ideal ground attack fighter. First introduced in 1942, by the end of the war, over 15,000 had been made.
 
 ### PaK 40
 
-[![Left](/wikidata/images/6/6e/SPE_Pak40.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 With a 7.5 cm gun, this anti-tank weapon first saw service in 1942 and quickly became the main anti-tank gun in use by the German Armed Forces. The gun itself would prove so effective that variants were developed to be attached to vehicles of all types.
 
 ### PzKpfw III Ausf.J
 
-[![Left](/wikidata/images/1/1a/SPE_PzKpfwIII_J.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Commonly known as the Panzer 3, this medium tank saw service from the first campaigns of the war. It underwent various upgrades during its service, depending on operational requirements and crew feedback.  
 The 'J' variant was the most produced, with an increase of hull and turret front armor to 50mm. It was armed with a short barrel 5 cm cannon. Some Js were later upgraded with the longer L/60 cannon and redesignated as Ausf. L.
 
 ### PzKpfw III Ausf.L
 
-[![Left](/wikidata/images/8/8f/SPE_PzKpfwIII_L.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Commonly known as the Panzer 3, this medium tank saw service from the first campaigns of the war. It underwent various upgrades during its service, depending on operational requirements and crew feedback.  
 The 'L' variant was equipped with a long 5 cm gun, an extra 20 mm of spaced frontal armor, and improved performance.
 
 ### PzKpfw III Ausf.M
 
-[![Left](/wikidata/images/5/54/SPE_PzKpfwIII_M.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Commonly known as the Panzer 3, this medium tank saw service from the first campaigns of the war. It underwent various upgrades during its service, depending on operational requirements and crew feedback.  
 The 'M' variant was based on the Ausf. L. It added a deep wading exhaust and additional side armor panels known as Schￃﾼrzen.
 
 ### PzKpfw III Ausf.N
 
-[![Left](/wikidata/images/4/48/SPE_PzKpfwIII_N.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Commonly known as the Panzer 3, this medium tank saw service from the first campaigns of the war. It underwent various upgrades during its service, depending on operational requirements and crew feedback.  
 The 'N' variant was developed from the M variant into an infantry support tank, equipped with a short-barrelled low-velocity 7.5 cm gun.
 
 ### PzKpfw IV Ausf.G
 
-[![Left](/wikidata/images/f/ff/SPE_PzKpfwIV_G.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Panzer 4 was first introduced into service in 1937. By 1944 it had received numerous upgrades and developments, leading to the designation of Ausf. G. The 'G' featured a high-velocity 7.5 cm cannon, new turret-mounted smoke launchers, and an increase to front hull armor (80mm). Later in the war, G variants were also upgraded with Schￃﾼrzen armor skirts to the side hull and turret.  
 By the end of WW2, over 8,000 Panzer 4's had been produced.
 
 ### PzKpfw V Ausf.G Panther
 
-[![Left](/wikidata/images/1/1a/SPE_PzKpfwV_G.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Panzerkampfwagen V Panther, sometimes referred to as the "Mark V" by the Allies, is a German medium tank that entered the war in 1943. It was intended as a compromise between the Panzer IV and the Tiger I, trading some of the Tiger's armor for better mobility while maintaining similar offensive capabilities with its 7.5cm KwK 42 L/70. The tank proved to be a formidable vehicle on all fronts and was produced in much higher numbers than the likes of the Tiger, with a total production of around 6,000 vehicles. During the Normandy campaign, almost 40 percent of the German tanks encountered were Panthers.
 
 ### PzKpfw VI Ausf.H1 Tiger
 
-[![Left](/wikidata/images/c/c1/SPE_PzKpfwVI_H1.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Tiger I, or simply Tiger, was introduced into service in 1942 and first saw combat with the western allies in Tunisia in December of that year. Featuring a high-velocity 8.8 cm gun and thick frontal armor, the Tiger quickly gained infamy and was the tank of choice of many 'Panzer Aces' during the war.
 
 ### Sd.Kfz. 250/1
 
-[![Left](/wikidata/images/3/35/SPE_SdKfz250_1.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 A lightly armored half-track. Smaller in design than the standard 251 German half-track, the 250 was a troop carrier for recon or specialist roles. Open topped and armed with a single MG 34, the vehicles saw service across multiple theatres after it was introduced in 1941.
 
 ### Sd.Kfz. 142/1 StuG III G (Early)
 
-[![Left](/wikidata/images/2/29/SPE_StuG_III_G_Early.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Sturmgeschￃﾼtz III (StuG III) is one of Germany's most produced and effective armored vehicles of WW2. Based on a modified Panzer 3 chassis, it entered service in 1940 and continued production until the end of the war. Despite being originally intended for infantry support as a mobile assault gun, it ended up being very effective in a tank destroyer role as the war progressed. By the end of WW2, over 10,000 StuG IIIs were produced.
 
 ### Sd.Kfz. 142/1 StuG III G (Late)
 
-[![Left](/wikidata/images/8/8e/SPE_StuG_III_G_Late.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Sturmgeschￃﾼtz III (StuG III) is one of Germany's most produced and effective armored vehicles of WW2. Based on a modified Panzer 3 chassis, it entered service in 1940 and continued production until the end of the war. Despite being originally intended for infantry support as a mobile assault gun, it ended up being very effective in a tank destroyer role as the war progressed. By the end of WW2, over 10,000 StuG IIIs were produced.
 
 ### Sd.Kfz. 142/1 StuG III G (SKB)
 
-[![Left](/wikidata/images/0/00/SPE_StuG_III_G_SKB.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The Sturmgeschￃﾼtz III (StuG III) is one of Germany's most produced and effective armored vehicles of WW2. Based on a modified Panzer 3 chassis, it entered service in 1940 and continued production until the end of the war. Despite being originally intended for infantry support as a mobile assault gun, it ended up being very effective in a tank destroyer role as the war progressed. By the end of WW2, over 10,000 StuG IIIs were produced.
 
 ### Sd.Kfz. 142/2 StuH 42
 
-[![Left](/wikidata/images/a/ad/SPE_StuH_42.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 In 1942, a variant of the StuG III was produced which mounted the 10.5 cm leFH 18 howitzer in place of the typical 7.5 cm StuK 40 L/43 gun. This up-gunned variant was designated the StuH 42 and over 1,200 vehicles were produced.
 
 ### G-503 MB 4x4
 
-[![Left](/wikidata/images/3/36/SPE_US_G503_MB.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 The famed G503 MB was an off-road light utility vehicle used by the US Army in very large quantities through most of WW2. It was one of the first ever mass-produced vehicles, with production exceeding 600,000 vehicles. Its design was standardized and very simple, with the intent of being easily repairable or replaceable in the field. Throughout the war, It proved to be extremely reliable and versatile, allowing it to be used in a large variety of roles, including transport, artillery, reconnaissance, and many more, including as an improvised attack vehicle mounted with weapons such as the M1919, M2, and even bazooka rocket launchers. Through lend-lease, the MB was also provided to multiple allied countries, including the Commonwealth and Soviet Union.
 
 ### M16 Half-Track
 
-[![Left](/wikidata/images/8/8c/SPE_US_M16_Halftrack.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 Nicknamed 'the meat chopper,' the M16 'Multiple Gun Motor Carriage' or simply the M16 Half-track was first introduced to the frontlines in early 1944. Primarily an Anti-Air platform, it also saw use in the infantry support role. Armed with 4 12.7 mm M2 machine guns, the M16 was a firm favorite amongst troops, used by nearly all Allied factions in multiple theatres during the war. By 1945, over 3,000 had been produced.
 
 ### M3A1 Half-Track
 
-[![Left](/wikidata/images/1/18/SPE_US_M3_Halftrack.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 A workhorse of the Allied efforts and coming in multiple variants, over 38,000 M3s were produced during the war. Seeing service with US, Commonwealth, and Soviet forces. Lightly armored for protection against small arms, the M3 can support your efforts with the standard version, ambulance, repair, fuel, and ammunition supply variants.
 
 ### M3 Half-Track (Unarmed)
 
-[![Left](/wikidata/images/5/5d/SPE_US_M3_Halftrack_Unarmed.jpg)](offline_stub "Left")
+[![Left](offline_stub)](offline_stub "Left")
 
 A workhorse of the Allied efforts and coming in multiple variants, over 38,000 M3s were produced during the war. Seeing service with US, Commonwealth, and Soviet forces. Lightly armored for protection against small arms, the M3 can support your efforts with the standard version, ambulance, repair, fuel, and ammunition supply variants.
 
@@ -768,7 +768,7 @@ A workhorse of the Allied efforts and coming in multiple variants, over 38,000 M
 
 Both American and German tank and static gun optics feature the ability to illuminate their reticles. This is useful when fighting in low-light or night conditions as it provides better contrast for the reticle markings on darker backgrounds.
 
-[![illuminatedoptichelper co.png](/wikidata/images/thumb/f/fd/illuminatedoptichelper_co.png/256px-illuminatedoptichelper_co.png)](offline_stub)
+[![illuminatedoptichelper co.png](offline_stub)](offline_stub)
 
 ⓘ
 
@@ -779,7 +779,7 @@ To switch between illumination modes use the "N" key.
 American tank and anti-tank gun telescopes provide range graduations on their reticle. These range graduations are in yards and follow the trajectory of a specific round for the vehicle they're fitted to.
 At the top of the reticle is the Caliber of the weapon and the Specific Round that the sight is calibrated to. This is typically the main Armor-Piercing ammunition of the weapon system, and other ammunition types may have a similar but different ballistic trajectory.
 
-[![ustelescopehelper ca.png](/wikidata/images/thumb/7/74/ustelescopehelper_ca.png/256px-ustelescopehelper_ca.png)](offline_stub)
+[![ustelescopehelper ca.png](offline_stub)](offline_stub)
 
 At the center of the reticle is a crosshair indicating the bore sight and represents the range of0 yards. The bottom of the crosshair represents200 yards. Directly below the small crosshair is a series of vertical lines, each corresponding in length to a range change of200 yards. The vertical lines are separated by spaces, each of which corresponds to a range change of200 yards.
 
@@ -795,7 +795,7 @@ German TZF tank optics come in many variations but can usually be broken down in
 
 * 3. The Pointer at the top of the optic indicates the current setting on the range plate.
 
-[![germantanksighthelper ca.png](/wikidata/images/thumb/9/93/germantanksighthelper_ca.png/256px-germantanksighthelper_ca.png)](offline_stub)
+[![germantanksighthelper ca.png](offline_stub)](offline_stub)
 
 For the sake of simplicity, when changing ammo type (or switching to the coaxial machine gun), the range plate will automatically rotate to the correct range scale for the selected weapon/ammunition. It's only a matter of reading the correct scale for the loaded ammo type and adjusting the range with your "Left Ctrl+Mouse wheel up" and "Left Ctrl+Mouse wheel down" keys. To slow the rotation of the plate for finer tuning, use the "Left Shift" modifier key. Each mark (or dot) represents100 meters, with the numbers also representinghundreds of meters. So, the '30' mark is the position for3,000 meters, '5' for500 meters, etc.
 
@@ -809,7 +809,7 @@ In the example image, we're using the scale for the machine gun and the SprGr34 
 
 The PaK 40 Anti-Tank gun uses a ZF sight attached to a range drum for sighting purposes. You can rotate the range drum up and down using the "Left Ctrl+Mouse wheel up" and "Left Ctrl+Mouse wheel down" keys. As you do so, the optic view will move up and down depending on the setting of the range drum.
 
-[![pak40 zfhelper ca.png](/wikidata/images/thumb/6/63/pak40_zfhelper_ca.png/256px-pak40_zfhelper_ca.png)](offline_stub)
+[![pak40 zfhelper ca.png](offline_stub)](offline_stub)
 
 Reading/Using the range drum is as follows:
 
@@ -835,7 +835,7 @@ In the above example, we're using PzGr39 AP rounds and have the range set to 600
 
 The Nashorn Tank destroyer uses Sfl ZF Optic that's attached to a range drum for sighting purposes. Unlike the vertical range drum used on the PaK 40, the Nashorn range drum is mounted horizontally and features a pointer for the specific range scale, which automatically moves when changing ammunition. To rotate the drum, use the "Left Ctrl+Mouse wheel up" and "Left Ctrl+Mouse wheel down" keys. Doing so will shift the optic up and down to reflect the change of zeroing.
 
-[![nashorn optichelper ca.png](/wikidata/images/thumb/a/a2/nashorn_optichelper_ca.png/256px-nashorn_optichelper_ca.png)](offline_stub)
+[![nashorn optichelper ca.png](offline_stub)](offline_stub)
 
 Reading/Using the range drum is as follows:
 
@@ -855,7 +855,7 @@ In the above example, we're using PzGr40 APCR rounds, and due to its flat trajec
 
 ### Armor-Piercing (AP)
 
-[![ap ca.png](/wikidata/images/2/25/ap_ca.png)](offline_stub)
+[![ap ca.png](offline_stub)](offline_stub)
 
 Represents 'solid-shot' ammunition that doesn't have a 'cap' and features no explosive charge.
 
@@ -874,7 +874,7 @@ Cons:
 
 ### Armor-Piercing-Capped-Ballistic-Capped (APC)
 
-[![apc ca.png](/wikidata/images/a/a8/apc_ca.png)](offline_stub)
+[![apc ca.png](offline_stub)](offline_stub)
 
 Represents ammunition that combines both a standard cap to aid with shell normalization, and a ballistic cap made of a softer material to aid in aerodynamics. It deflects significantly less than its non-capped sibling.
 
@@ -891,7 +891,7 @@ Cons:
 
 ### Armor-Piercing-HE-Capped-Ballistic-Capped (APHE)
 
-[![aphe ca.png](/wikidata/images/b/b2/aphe_ca.png)](offline_stub)
+[![aphe ca.png](offline_stub)](offline_stub)
 
 Represents ammunition that combines both a standard cap to aid with shell normalization, and a ballistic cap made of a softer material to aid in aerodynamics. It deflects significantly less than its non-capped sibling.
 
@@ -908,7 +908,7 @@ Cons:
 
 ### High-Explosive-Anti-Tank (HEAT)
 
-[![heat ca.png](/wikidata/images/c/c4/heat_ca.png)](offline_stub)
+[![heat ca.png](offline_stub)](offline_stub)
 
 Speciality ammunition that's more used by Infantry Rockets but may be available for some tanks. Uses a high-explosive shaped charge to create a molten copper jet that pierces through the armor.
 
@@ -932,7 +932,7 @@ Cons:
 
 ### Armor-Piercing-Composite-Rigid (APCR)
 
-[![apcr ca.png](/wikidata/images/f/fd/apcr_ca.png)](offline_stub)
+[![apcr ca.png](offline_stub)](offline_stub)
 
 Speciality ammunition that uses a sub-caliber penetrator of hardened material. This allows for far greater penetration than standard AP ammunition but suffers from a severe drop off of penetration ability at longer ranges.
 
@@ -956,7 +956,7 @@ Cons:
 
 ### Armor-Piercing-Discarding-Sabot (APDS)
 
-[![apds ca.png](/wikidata/images/5/52/apds_ca.png)](offline_stub)
+[![apds ca.png](offline_stub)](offline_stub)
 
 Speciality ammunition that uses a sub-caliber penetrator of hardened material. Unlike APCR, its sabot is discarded after it leaves the barrel. This allows for far higher velocity and greater penetration and has less chance to ricochet from sloped armor than APCR, but suffers from poor accuracy.
 
@@ -977,7 +977,7 @@ Cons:
 
 ### High-Explosive (HE)
 
-[![he ca.png](/wikidata/images/3/3e/he_ca.png)](offline_stub)
+[![he ca.png](offline_stub)](offline_stub)
 
 High Explosive ammunition, used for engaging soft-targets such as cars or infantry. Larger calibers may be capable of damaging armored vehicles but otherwise are only capable of damaging outer components on tanks (tracks etc.).
 
@@ -995,13 +995,13 @@ Cons:
 
 ### Smoke (SMK)
 
-[![smoke ca.png](/wikidata/images/e/e4/smoke_ca.png)](offline_stub)
+[![smoke ca.png](offline_stub)](offline_stub)
 
 Smoke ammunition, used for concealment or screening. Detonates instantly and typically has a similar trajectory to HE.
 
 ### White Phosphorous (WP)
 
-[![wpsmoke ca.png](/wikidata/images/2/2f/wpsmoke_ca.png)](offline_stub)
+[![wpsmoke ca.png](offline_stub)](offline_stub)
 
 Smoke ammunition, used for concealment or screening. Detonates instantly and typically has a similar trajectory to HE. Unlike smoke, it causes damage to exposed infantry making it great for clearing bunkers or buildings.
 
@@ -1047,7 +1047,7 @@ The German 8.8 cm FlaK 36 Anti-Aircraft variant features a range finding and Lea
 
 The range finder is operated by the Commander by entering their optic, placing the aircraft in the center of the screen, and holding the "T" key. After the progress bar is complete, the estimated distance to the target will display and can be forwarded to the Gunner for setting the fuse. Do note the range finder is only intended for air targets.
 
-[![flak36helper ca.png](/wikidata/images/thumb/9/9d/flak36helper_ca.png/256px-flak36helper_ca.png)](offline_stub)
+[![flak36helper ca.png](offline_stub)](offline_stub)
 
 # Flamethrowers
 
@@ -1083,7 +1083,7 @@ Editor/Zeus placed static weapons are the exception to this and are set up with 
 
 Assembling a static weapon is similar to the Vanilla Arma 3 CSW system, with the only difference being that the tripod needs to be dropped first, which will convert it into a semi-assembled state.
 
-[![static helper3 ca.png](/wikidata/images/thumb/c/c0/static_helper3_ca.png/256px-static_helper3_ca.png)](offline_stub)
+[![static helper3 ca.png](offline_stub)](offline_stub)
 
 This hold action will take time depending on the complexity of the weapon and will result in an assembled weapon. Machine guns that were already loaded with a magazine will continue to have it loaded in their new static role.
 
@@ -1091,7 +1091,7 @@ This hold action will take time depending on the complexity of the weapon and wi
 
 When you assemble a static weapon for the first time, several new actions will appear. We're using a mortar in this example.
 
-[![static helper5 ca.png](/wikidata/images/4/4f/static_helper5_ca.png)](offline_stub)
+[![static helper5 ca.png](offline_stub)](offline_stub)
 
 With an ammo type 'prepped' the load action will appear, which can be selected from the action menu either manning the weapon or nearby it. The "R" or "XBox X" hotkey can also be used.
 
@@ -1110,7 +1110,7 @@ If you wish to switch the currently loaded shell out without firing it, an unloa
 
 ### Artillery Rangetables
 
-[![rangetable helper ca.png](/wikidata/images/thumb/b/bf/rangetable_helper_ca.png/256px-rangetable_helper_ca.png)](offline_stub)
+[![rangetable helper ca.png](offline_stub)](offline_stub)
 
 Designed as an alternative for the artillery computer, simple range tables have been provided for indirect fire. To use them, calculate the distance and direction to the intended target, reference the distance on the range table, and set the correct elevation angle using "Left Ctrl+Mouse wheel up" or "Page Up"/"Left Ctrl+Mouse wheel down".
 

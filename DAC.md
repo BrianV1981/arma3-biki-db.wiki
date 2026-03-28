@@ -1,4 +1,4 @@
-(Redirected from [DAC](index "DAC"))  
+(Redirected from [DAC](offline_stub "DAC"))  
 
 Category: [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")
 

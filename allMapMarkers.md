@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -9,11 +9,11 @@ Description:
 
     ⓘ
 
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") User-defined markers have the following name format: _USER_DEFINED #<PlayerID>/<MarkerID>/<ChannelID>, where:
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") User-defined markers have the following name format: _USER_DEFINED #<PlayerID>/<MarkerID>/<ChannelID>, where:
       + <PlayerID> - unique network id of the player in [String](String "String") format, also available as [String](String "String") in the 6th param in  ["PlayerConnected"](Arma_3__Mission_Event_Handlers#playerconnected-arma-3-mission-event-handlers) and ["PlayerDisconnected"](Arma_3__Mission_Event_Handlers#playerdisconnected-arma-3-mission-event-handlers) Event Handlers
       + <MarkerID> - an incrementing marker counter id
       + <ChannelID> - id of the chat channel in which the marker was placed (see [currentChannel](currentChannel "currentChannel"))
-    * To obtain the custom waypoint's (set with `⇧ Shift` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button")) position, see [customWaypointPosition](customWaypointPosition "customWaypointPosition").
+    * To obtain the custom waypoint's (set with `⇧ Shift` + ![Left Mouse Button](offline_stub "Left Mouse Button")) position, see [customWaypointPosition](customWaypointPosition "customWaypointPosition").
 
 Groups:
 :   [Markers](offline_stub "Category:Command Group: Markers")

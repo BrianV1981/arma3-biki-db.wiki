@@ -1,6 +1,6 @@
 Category: [Arma 3: Terrains](offline_stub "Category:Arma 3: Terrains")
 
-[![A3 Stratis birdView.jpg](/wikidata/images/thumb/f/f9/A3_Stratis_birdView.jpg/400px-A3_Stratis_birdView.jpg)](offline_stub)
+[![A3 Stratis birdView.jpg](offline_stub)](offline_stub)
 
 **Stratis** is an [Arma 3](offline_stub "Category:Arma 3") terrain, released with the game. It is a Mediterranean island with an area of 20 km2 based on the real-life island [Agios Efstratios](https://en.wikipedia.org/wiki/Agios_Efstratios).
 It has a Mediterranean flora, complete with Mediterranean geology and geography. The island is entirely mountaneous, with very little delta and plain terrain. The capital is **Agia Marina**.

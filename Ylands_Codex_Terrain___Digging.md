@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Terrain & Digging](index "Ylands Codex Terrain & Digging"))
+(Redirected from [Ylands Codex Terrain & Digging](offline_stub "Ylands Codex Terrain & Digging"))
 
 Every piece of terrain in Ylands is modifiable (except the mobile version). Softer surfaces can be modified even by simply hitting them with your hand, but if you want to dig deep or into a dense material you will need a specific tool.
 

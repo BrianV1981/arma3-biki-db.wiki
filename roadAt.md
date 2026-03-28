@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -18,7 +18,7 @@ Syntax:
 :   roadAt position
 
 Parameters:
-:   position: [Object](Object "Object") or [PositionAGL](Position#positionagl-position) (especially on bridges) or [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") [Position2D](Position#introduction-position) - array, in which case Z will be automatically deduced as the height of the road surface
+:   position: [Object](Object "Object") or [PositionAGL](Position#positionagl-position) (especially on bridges) or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") [Position2D](Position#introduction-position) - array, in which case Z will be automatically deduced as the height of the road surface
 
 Return Value:
 :   [Object](Object "Object") - road segment or [objNull](objNull "objNull")

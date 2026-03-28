@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Livonia Props](index "Arma 3 Livonia Props"))  
+(Redirected from [Arma 3 Livonia Props](offline_stub "Arma 3 Livonia Props"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 

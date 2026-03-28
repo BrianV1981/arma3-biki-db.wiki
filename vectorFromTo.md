@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
 
 Hover & click on the images for description
 
@@ -17,8 +17,8 @@ Syntax:
 :   vector1 vectorFromTo vector2
 
 Parameters:
-:   vector1: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D") or [Vector2D](Vector2D "Vector2D") - 3D or [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") 2D vector (z coordinate is defaulted to 0)
-:   vector2: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D") or [Vector2D](Vector2D "Vector2D") - 3D or [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") 2D vector (z coordinate is defaulted to 0)
+:   vector1: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D") or [Vector2D](Vector2D "Vector2D") - 3D or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") 2D vector (z coordinate is defaulted to 0)
+:   vector2: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D") or [Vector2D](Vector2D "Vector2D") - 3D or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") 2D vector (z coordinate is defaulted to 0)
 
 Return Value:
 :   [Vector3D](Vector3D "Vector3D")
@@ -43,7 +43,7 @@ See also:
 
 [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5") - [c](offline_stub "Special:Contributions/ffur2007slx2 5")
 :   Posted on Jul 19, 2014 - 16:01 (UTC)
-:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26") Algorithm:
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26") Algorithm:
 
     _vector1 [=](a___b) [x1,y1,z1];
     _vector2 [=](a___b) [x2,y2,z2];

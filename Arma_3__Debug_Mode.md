@@ -1,6 +1,6 @@
 Categories: [Introduced with Arma 3 version 2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")[Arma 3: Troubleshooting](offline_stub "Category:Arma 3: Troubleshooting")[Startup Parameters](offline_stub "Category:Startup Parameters")[Scripting Topics](offline_stub "Category:Scripting Topics")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 Arma 3 now has an additional debug mode that can be enabled with the [-debug startup parameter](Arma_3__Startup_Parameters "Arma 3: Startup Parameters").
 Enabling it causes the game engine to be more verbose with its logging, providing additional contextual information for some information, and logging information that it otherwise would not.
@@ -25,7 +25,7 @@ When in debug mode, many errors will provide additional context around where the
 ### Additional errors
 
 Debug mode also unlocks additional errors that are hidden during normal execution.
-An example of it, coming in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08"), is a check on [getVariable](getVariable "getVariable") that logs if it is called on a null object.
+An example of it, coming in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08"), is a check on [getVariable](getVariable "getVariable") that logs if it is called on a null object.
 
 ⓘ
 

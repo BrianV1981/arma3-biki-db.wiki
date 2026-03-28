@@ -1,4 +1,4 @@
-< [Db](offline_stub "User:Db")(Redirected from [Db's Sandbox](index "Db's Sandbox"))  
+< [Db](offline_stub "User:Db")(Redirected from [Db's Sandbox](offline_stub "Db's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,8 +1,8 @@
-Categories: [Operation Flashpoint: Vehicles](Category_Operation_Flashpoint__Vehicles "Category:Operation Flashpoint: Vehicles")[ArmA: Armed Assault: Vehicles](Category_ArmA__Armed_Assault__Vehicles "Category:ArmA: Armed Assault: Vehicles")[Arma 2: Addon Groups](Category_Arma_2__Addon_Groups "Category:Arma 2: Addon Groups")
+Categories: [Operation Flashpoint: Vehicles](offline_stub "Category:Operation Flashpoint: Vehicles")[ArmA: Armed Assault: Vehicles](offline_stub "Category:ArmA: Armed Assault: Vehicles")[Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
 | **AH1** | |
 | --- | --- |
-| [Ofp ah1.jpg](File_Ofp_ah1.jpg) | |
+| [Ofp ah1.jpg](offline_stub) | |
 | BI Studios | |
 | Crew | 2 [Pilots](Crew#pilot-crew) |
 | Armor | 50 |
@@ -16,13 +16,13 @@ The AH-1 Cobra helicopter was the backbone of the US Army until the 1980s. Today
 
 | Game | name | config name | weapon class |
 | --- | --- | --- | --- |
-| [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint") | AH1 | Cobra | MachineGun30W HellfireLauncherCobra ZuniLauncher38 |
-| [Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault") | AH-1W | AH1W | CMFlareLauncher M197 HellfireLauncher FFARLauncher SidewinderLaucher_AH1Z |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | AH-1Z [USMC] | AH1Z | CMFlareLauncher,M197 HellfireLauncher FFARLauncher SidewinderLaucher_AH1Z |
+| [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") | AH1 | Cobra | MachineGun30W HellfireLauncherCobra ZuniLauncher38 |
+| [Armed Assault](offline_stub "Category:ArmA: Armed Assault") | AH-1W | AH1W | CMFlareLauncher M197 HellfireLauncher FFARLauncher SidewinderLaucher_AH1Z |
+| [Arma 2](offline_stub "Category:Arma 2") | AH-1Z [USMC] | AH1Z | CMFlareLauncher,M197 HellfireLauncher FFARLauncher SidewinderLaucher_AH1Z |
 
 ## Gallery
 
-* [![AH-1W (ArmA)](_wikidata_images_thumb_1_14_Ah1w.jpg_120px-Ah1w.jpg)](File_Ah1w.jpg "AH-1W (ArmA)")
+* [![AH-1W (ArmA)](offline_stub)](File_Ah1w.jpg "AH-1W (ArmA)")
 
   AH-1W (ArmA)
 
@@ -30,10 +30,10 @@ The AH-1 Cobra helicopter was the backbone of the US Army until the 1980s. Today
 
 * SEBNAM Mod (Operation Flashpoint)
 * Vit's AH-1 Cobras (Operation Flashpoint)
-* [Cold War Rearmed](Cold_War_Rearmed "Cold War Rearmed") ([Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault"))
-* [Project 1985](Project_1985 "Project 1985") ([Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault"))
+* [Cold War Rearmed](Cold_War_Rearmed "Cold War Rearmed") ([Armed Assault](offline_stub "Category:ArmA: Armed Assault"))
+* [Project 1985](Project_1985 "Project 1985") ([Armed Assault](offline_stub "Category:ArmA: Armed Assault"))
 
-| [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint") sides | |
+| [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") sides | |
 | --- | --- |
 | Sides | [USA](Operation_Flashpoint__USA "Operation Flashpoint: USA") |  [Red Army](Operation_Flashpoint__Red_Army "Operation Flashpoint: Red Army") |  [FIA](Operation_Flashpoint__FIA "Operation Flashpoint: FIA") | *Civilians* |
 | Men | [Soldier](Soldier "Soldier") | [Grenadier](Grenadier "Grenadier") | *Medic* | *Machinegunner* | *LAW Soldier* | *AT Soldier |* Sniper *|* Saboteur *|* Officer *| [Crew](Crew "Crew") |* Special |
@@ -44,8 +44,8 @@ The AH-1 Cobra helicopter was the backbone of the US Army until the 1980s. Today
 
 Retrieved from "<https://community.bistudio.com/wiki?title=AH1&oldid=353538>"
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [Operation Flashpoint: Vehicles](Category_Operation_Flashpoint__Vehicles "Category:Operation Flashpoint: Vehicles")
-* [ArmA: Armed Assault: Vehicles](Category_ArmA__Armed_Assault__Vehicles "Category:ArmA: Armed Assault: Vehicles")
-* [Arma 2: Addon Groups](Category_Arma_2__Addon_Groups "Category:Arma 2: Addon Groups")
+* [Operation Flashpoint: Vehicles](offline_stub "Category:Operation Flashpoint: Vehicles")
+* [ArmA: Armed Assault: Vehicles](offline_stub "Category:ArmA: Armed Assault: Vehicles")
+* [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")

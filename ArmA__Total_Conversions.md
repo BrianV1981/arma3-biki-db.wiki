@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Total Conversions](index "ArmA: Total Conversions"))  
+(Redirected from [ArmA: Total Conversions](offline_stub "ArmA: Total Conversions"))  
 
 Category: [ArmA: Armed Assault: Total Conversions](offline_stub "Category:ArmA: Armed Assault: Total Conversions")
 

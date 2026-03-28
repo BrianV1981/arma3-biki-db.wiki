@@ -1,4 +1,4 @@
-< [Razor](offline_stub "User:Razor")(Redirected from [Razor's Sandbox](index "Razor's Sandbox"))  
+< [Razor](offline_stub "User:Razor")(Redirected from [Razor's Sandbox](offline_stub "Razor's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

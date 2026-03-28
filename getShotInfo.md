@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 Hover & click on the images for description
 
@@ -23,14 +23,14 @@ Return Value:
 
     * 0 - effectiveTimeToLive: [Number](Number "Number") - how much more shot has to live.
     * 1 - fuseDistanceLeft: [Number](Number "Number") - how long shot has to travel more to get fused (undebarrel grenade for example).
-    * 2 - timeToExplosion: [Number](Number "Number") - how long before shot fuse explodes (hand grenade for example) [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") works on mines too.
+    * 2 - timeToExplosion: [Number](Number "Number") - how long before shot fuse explodes (hand grenade for example) [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") works on mines too.
     * 3 - triggerIsForced: [Boolean](Boolean "Boolean") - [true](true "true") if shot ammo was triggered with [triggerAmmo](triggerAmmo "triggerAmmo").
     * 4 - shownTracer: [Boolean](Boolean "Boolean") - [true](true "true") if the shot shown as tracer.
     * 5 - isReal: [Boolean](Boolean "Boolean") - [true](true "true") if the shot is considered in damage events.
     * 6 - isSubmunitionTriggered: [Boolean](Boolean "Boolean") - [true](true "true") if the shot contains submunition and it is triggered.
     * 7 - isSetForDeletion: [Boolean](Boolean "Boolean") - [true](true "true") if the shot is already set for deletion but not yet removed from the scene.
-    * 8 - [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") shotParent: [Object](Object "Object") - the vehicle that produced shot.
-    * 9 - [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") shotInstigator: [Object](Object "Object") - the person who pulled the trigger.
+    * 8 - [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") shotParent: [Object](Object "Object") - the vehicle that produced shot.
+    * 9 - [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") shotInstigator: [Object](Object "Object") - the person who pulled the trigger.
 
 ### Alternative Syntax
 

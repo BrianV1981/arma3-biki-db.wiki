@@ -1,4 +1,4 @@
-(Redirected from [Vector](index "Vector"))  
+(Redirected from [Vector](offline_stub "Vector"))  
 
 Category: [Arrays](offline_stub "Category:Arrays")
 

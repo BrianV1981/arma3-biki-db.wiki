@@ -1,4 +1,4 @@
-(Redirected from [Mission Editor: Intel](index "Mission Editor: Intel"))  
+(Redirected from [Mission Editor: Intel](offline_stub "Mission Editor: Intel"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
@@ -6,19 +6,19 @@ The Intel box is the dark grey box with a weather icon, the time and date. It al
 
 ## Menu
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_0_0b_OFP_editor_intel.jpg_107px-OFP_editor_intel.jpg)](offline_stub "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](offline_stub "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![ArmA](_wikidata_images_thumb_c_cc_ArmA_editor_intel.jpg_97px-ArmA_editor_intel.jpg)](offline_stub "ArmA")
+* [![ArmA](offline_stub)](offline_stub "ArmA")
 
   [ArmA](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_3_35_Arma2_editor_intel.jpg_120px-Arma2_editor_intel.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_9_9d_tkoh_editor_intel.jpg_120px-tkoh_editor_intel.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_5_5a_arma_3_editor_intel.jpg_120px-arma_3_editor_intel.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 

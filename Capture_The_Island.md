@@ -1,4 +1,4 @@
-(Redirected from [Capture The Island](index "Capture The Island"))  
+(Redirected from [Capture The Island](offline_stub "Capture The Island"))  
 
 Categories: [Operation Flashpoint: Missions](offline_stub "Category:Operation Flashpoint: Missions")[Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")
 

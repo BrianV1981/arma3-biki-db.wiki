@@ -1,6 +1,6 @@
 Categories: [Scripting Topics](offline_stub "Category:Scripting Topics")[Introduced with Arma 3 version 2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 The import keyword **can only be used** in [mission config](Description.ext "Description.ext"), pretty much like class keyword, in order to import a class from main config into mission config.
 Useful for UI creation as UI controls have a lot of properties which are already defined in main config, so if only some tweaks are required, it could be easily done after importing the class.
 
@@ -34,7 +34,7 @@ class CfgTasks
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### as
 
@@ -103,7 +103,7 @@ class MyRscDisplayEmpty : RscDisplayEmpty
 
 And the result, after executing <findDisplay> 46 <createDisplay> "MyRscDisplayEmpty"; in debug console:
 
-[![vignette modified.jpg](/wikidata/images/thumb/d/d5/vignette_modified.jpg/600px-vignette_modified.jpg)](offline_stub)
+[![vignette modified.jpg](offline_stub)](offline_stub)
 
 ## Check Imported Classes
 

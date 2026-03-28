@@ -1,6 +1,6 @@
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![borderless](_wikidata_images_thumb_6_6c_gm_picture_ca.png_60px-gm_picture_ca.png)](Global_Mobilization "borderless")
+[![borderless](offline_stub)](Global_Mobilization "borderless")
 
 The vehicles added in **[Global Mobilization](Global_Mobilization "Global Mobilization")** offer a great amount of customization through the editor.
 
@@ -8,7 +8,7 @@ Apart from the ability to change their vehicle color and camo, they are also abl
 
 This page will provide an overview of the available insignia types and also guide you with some documentation through how to add your own custom insignia to be used within the modular system.
 
-[![insignia reference reduced.png](_wikidata_images_1_14_insignia_reference_reduced.png)](offline_stub)
+[![insignia reference reduced.png](offline_stub)](offline_stub)
 
 # Insignia
 
@@ -20,7 +20,7 @@ Every slot can be disabled through the attribute editor if desired.
 
 ## a.) Crest
 
-[![](_wikidata_images_thumb_e_e7_gm_ge_pzbrig2_col_ca.png_100px-gm_ge_pzbrig2_col_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Crest example
 
@@ -30,7 +30,7 @@ The crest insignia is used to display the unit's coat of arms. On civilian vehic
 
 ## b.) Mission (Large)
 
-[![](_wikidata_images_thumb_e_e9_gm_hfor_01_blk_ca.png_100px-gm_hfor_01_blk_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Mission symbol example
 
@@ -47,7 +47,7 @@ This insignia slot is used for some mascot of the unit or even some specific art
 
 ## d.) Marking
 
-[![](_wikidata_images_thumb_c_c2_gm_octagon_17_org_ca.png_100px-gm_octagon_17_org_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Marking example
 
@@ -105,7 +105,7 @@ The following insignia types exist within the config structure:
 
 National emblems are slightly different from regular insignia, as these allow for mirrored symbols for the other side of the vehicle.
 
-[![](_wikidata_images_thumb_1_1d_gm_cs_army_01_ca.png_250px-gm_cs_army_01_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 National Emblem Template. Note the mirrored extra item.
 
@@ -124,7 +124,7 @@ value = "myMOD_insignia_aaf_01"; // identical to the classname of this item.
 
 ## Insignia
 
-[![insignia menu.png](_wikidata_images_thumb_6_64_insignia_menu.png_350px-insignia_menu.png)](offline_stub)
+[![insignia menu.png](offline_stub)](offline_stub)
 
 Template configuration:
  `class myMOD_insignia_symbol_01 // class name of your new entry. MUST be unique name
@@ -160,7 +160,7 @@ To make a specific insignia available under the "Mission Insignia (Large)" categ
 
 #### Marking
 
-[![](_wikidata_images_thumb_b_bf_gm_insignia_car.png_400px-gm_insignia_car.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 A civilian P601 marked up.
 
@@ -196,7 +196,7 @@ To make a specific insignia available under the "Formation" category, place the 
 
 ## Tactical Sign
 
-[![](_wikidata_images_thumb_9_95_gm_tacticalSigns_nato_airborneInfantry_ca.png_200px-gm_tacticalSigns_nato_airborneInfantry_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Template image for custom NATO tactical signs.
 
@@ -218,7 +218,7 @@ Fonts used by the GM insignia system are somewhat more complex to configure:
 A font requires a set of individual letter textures present in a folder where each file is named like the symbol it is liked to.
 For example if you wish to provide your custom font with the letter "8", you'll have to place an image of your font's 8 letter in a specific folder and save it as "8_ca.paa"
 
-[![gm fonts folder example.png](_wikidata_images_b_b8_gm_fonts_folder_example.png)](offline_stub)
+[![gm fonts folder example.png](offline_stub)](offline_stub)
 
 *(We know, not ideal. An alternative font-definition exists for character nametags that already makes use of ascii code to link letters, allowing differentiation between lower and upper case as well as special characters.)*
 
@@ -255,7 +255,7 @@ DefaultDigits = "$$ ##-##"; // Default mask for license plates. Use $ as a place
 };
 };`
 
-[![](_wikidata_images_thumb_2_20_gm_ge_army_blk_ca.png_200px-gm_ge_army_blk_ca.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Template for custom license plate background.
 

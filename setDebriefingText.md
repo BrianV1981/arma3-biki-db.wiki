@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -13,7 +13,7 @@ Description:
 
     In order to benefit from alternative syntax functionality, there will have to be at least **three** arguments passed to the command; **two** arguments will trigger the old behaviour.
 
-    [![endMission.jpg](/wikidata/images/thumb/5/56/endMission.jpg/400px-endMission.jpg)](offline_stub) [![failMission.jpg](/wikidata/images/thumb/6/68/failMission.jpg/400px-failMission.jpg)](offline_stub)
+    [![endMission.jpg](offline_stub)](offline_stub) [![failMission.jpg](offline_stub)](offline_stub)
 
 Groups:
 :   [Briefing](offline_stub "Category:Command Group: Briefing")
@@ -31,7 +31,7 @@ Parameters:
 Return Value:
 :   [Nothing](Nothing "Nothing")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### Alternative Syntax
 

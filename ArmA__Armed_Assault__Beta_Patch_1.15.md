@@ -41,7 +41,7 @@ This application will update your *Armed Assault / Combat Operations* (dead link
 
 [GOL (UK)](http://www.gol-clan.net/downloads/patches/ARMA_BETAPATCH_115.zip)
 
-[ArmA-Fr.net (France)](ftp___ftp.arma-fr.net_patchs_ARMA_BETAPATCH_115.zip)
+[ArmA-Fr.net (France)](offline_stub)
 
 [ePrison.de (Europe)](http://www.eprison.de/files/139/5114)
 

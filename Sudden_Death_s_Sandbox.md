@@ -1,4 +1,4 @@
-< [Sudden Death](offline_stub "User:Sudden Death")(Redirected from [Sudden Death's Sandbox](index "Sudden Death's Sandbox"))  
+< [Sudden Death](offline_stub "User:Sudden Death")(Redirected from [Sudden Death's Sandbox](offline_stub "Sudden Death's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

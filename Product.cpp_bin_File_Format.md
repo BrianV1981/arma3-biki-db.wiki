@@ -1,6 +1,6 @@
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -9,7 +9,7 @@ This page contains unofficial information.
 Some usage of this information may constitute a violation of the rights of Bohemia Interactive and is in no way endorsed or recommended by Bohemia Interactive.  
 Bohemia Interactive is not willing to tolerate use of such tools if it contravenes any general licenses granted to end users of this community wiki or BI products.
 
-[![Operation Flashpoint](/wikidata/images/thumb/0/04/Logo_A0.png/48px-Logo_A0.png)](offline_stub "Operation Flashpoint")
+[![Operation Flashpoint](offline_stub)](offline_stub "Operation Flashpoint")
 
 This page does **not** concern Operation Flashpoint.
 

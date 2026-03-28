@@ -1,4 +1,4 @@
-(Redirected from [Advanced Helicopter Flight Model in Arma3](index "Advanced Helicopter Flight Model in Arma3"))  
+(Redirected from [Advanced Helicopter Flight Model in Arma3](offline_stub "Advanced Helicopter Flight Model in Arma3"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 

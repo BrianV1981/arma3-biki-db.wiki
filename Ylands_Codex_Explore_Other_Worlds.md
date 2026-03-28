@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Explore Other Worlds](index "Ylands Codex Explore Other Worlds"))
+(Redirected from [Ylands Codex Explore Other Worlds](offline_stub "Ylands Codex Explore Other Worlds"))
 
 You can travel to other worlds by sailing in your own ship to the edge of the map and then choosing a destination Yland on the Region map (M).
 

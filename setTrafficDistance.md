@@ -1,4 +1,4 @@
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.01") [1.01](offline_stub "Category:Introduced with Take On Helicopters version 1.01")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.01") [1.01](offline_stub "Category:Introduced with Take On Helicopters version 1.01")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Set maximum ambient traffic draw distance (in 2D).
 
-    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
     This command does nothing in Arma 3.
 

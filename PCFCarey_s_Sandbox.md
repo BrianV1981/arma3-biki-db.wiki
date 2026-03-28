@@ -1,4 +1,4 @@
-< [PCFCarey](offline_stub "User:PCFCarey")(Redirected from [PCFCarey's Sandbox](index "PCFCarey's Sandbox"))  
+< [PCFCarey](offline_stub "User:PCFCarey")(Redirected from [PCFCarey's Sandbox](offline_stub "PCFCarey's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

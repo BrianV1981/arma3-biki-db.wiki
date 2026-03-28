@@ -1,6 +1,6 @@
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![gm module automaticfurnitrue.jpg](_wikidata_images_thumb_f_f0_gm_module_automaticfurnitrue.jpg_300px-gm_module_automaticfurnitrue.jpg)](offline_stub)
+[![gm module automaticfurnitrue.jpg](offline_stub)](offline_stub)
 
 ## Overview
 
@@ -19,7 +19,7 @@ With the initial release of the Module in GM’s 1.5 Update the module comes rea
 * All Contact Buildings (Livonia)
 * All Malden Buildings
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 The module is not bound to any terrain. Custom user made terrains that use these assets will be automatically supported by the Automatic Furniture module.
 

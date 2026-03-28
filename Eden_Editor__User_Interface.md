@@ -1,4 +1,4 @@
-(Redirected from [Eden Editor: User Interface](index "Eden Editor: User Interface"))  
+(Redirected from [Eden Editor: User Interface](offline_stub "Eden Editor: User Interface"))  
 
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 

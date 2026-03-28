@@ -1,16 +1,16 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![](_wikidata_images_thumb_a_a6_BIS_fnc_3DENDiagFonts_example.jpg_300px-BIS_fnc_3DENDiagFonts_example.jpg)](offline_stub)
+:   [![](offline_stub)](offline_stub)
 
     This display is opened when the function is called in Eden.
 
     Displays given font in various different sizes. The fontID is the index of the font in <configFile> [>>](config_greater_greater_name) "CfgFontFamilies".  
-    Fonts for [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"):
+    Fonts for [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"):
 
     0. LucidaConsoleB
     1. TahomaB

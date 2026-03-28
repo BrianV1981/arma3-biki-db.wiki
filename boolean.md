@@ -1,4 +1,4 @@
-(Redirected from [boolean](index "boolean"))  
+(Redirected from [boolean](offline_stub "boolean"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")
 

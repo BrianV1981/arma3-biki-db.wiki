@@ -1,4 +1,4 @@
-(Redirected from [server.cfg](index "server.cfg"))  
+(Redirected from [server.cfg](offline_stub "server.cfg"))  
 
 Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
@@ -8,7 +8,7 @@ Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 | Files | Arma 3: Server Config File ● [Arma 3: Basic Server Config File](Arma_3__Basic_Server_Config_File "Arma 3: Basic Server Config File") ● [Arma 3: Server Profile](Arma_3__Server_Profile "Arma 3: Server Profile") |
 | Other | [Multiplayer Server Commands](Multiplayer_Server_Commands "Multiplayer Server Commands") ● [Arma 3: Mission voting](Arma_3__Mission_voting "Arma 3: Mission voting") ● [Arma 3: Headless Client](Arma_3__Headless_Client "Arma 3: Headless Client") ● [BattlEye](BattlEye "BattlEye") |
 
-[![Arma 2: Operation Arrowhead](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_48px-A2_OA_Logo.png)](offline_stub "Arma 2: Operation Arrowhead")
+[![Arma 2: Operation Arrowhead](offline_stub)](offline_stub "Arma 2: Operation Arrowhead")
 
 This page is about **Arma 3** server configuration. For previous titles, see [Arma 2: Server Config File](Arma_2__Server_Config_File "Arma 2: Server Config File").
 

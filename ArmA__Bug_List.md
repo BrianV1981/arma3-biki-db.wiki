@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Bug List](index "ArmA: Bug List"))
+(Redirected from [ArmA: Bug List](offline_stub "ArmA: Bug List"))
 
 ⚠
 

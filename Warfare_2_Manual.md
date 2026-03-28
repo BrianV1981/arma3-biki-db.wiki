@@ -1,6 +1,6 @@
 Categories: [Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")[Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")
 
-[![WF2M logo.jpg](_wikidata_images_a_ae_WF2M_logo.jpg)](offline_stub)
+[![WF2M logo.jpg](offline_stub)](offline_stub)
 
 Arma Warfare 2 is a blend of a team-based multiplayer mission and realtime strategy present in Arma 2, Arma 2: Operation Arrowhead and Arma 2: Combined Operations. Two sides (BLUFOR vs. OPFOR) fight for control of the whole map.
 The side that loses their headquarters loses the game. Players capture cities to gain resources (supply points). Another resource - money - is gained from killing enemies and also in part from capturing cities.
@@ -240,7 +240,7 @@ As the commander, you have the option to change the roles of AI teams. Infantry 
 
 #### High Command
 
-[![WF2M HighCommand.jpg](_wikidata_images_thumb_d_d5_WF2M_HighCommand.jpg_400px-WF2M_HighCommand.jpg)](offline_stub)
+[![WF2M HighCommand.jpg](offline_stub)](offline_stub)
 
 The commander can use High Command to order teams. When the HC Bar is enabled, it is also possible to right-click on the map to create missions or open the City Menu by right-clicking on a captured town's Depot.
 

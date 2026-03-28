@@ -1,4 +1,4 @@
-(Redirected from [PEW](index "PEW"))  
+(Redirected from [PEW](offline_stub "PEW"))  
 Redirect page
 
 Redirect to:

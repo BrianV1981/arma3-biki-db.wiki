@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Energy Basics](index "Ylands Codex Energy Basics"))
+(Redirected from [Ylands Codex Energy Basics](offline_stub "Ylands Codex Energy Basics"))
 
 Some items in the game need energy to work. With it you can charge your car engine or light your house.
 

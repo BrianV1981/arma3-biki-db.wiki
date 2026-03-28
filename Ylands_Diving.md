@@ -1,4 +1,4 @@
-(Redirected from [Ylands Diving](index "Ylands Diving"))
+(Redirected from [Ylands Diving](offline_stub "Ylands Diving"))
 
 Diving is a big part of exploration in Ylands. In the ocean, you will find many resources for crafting and interesting places.
 

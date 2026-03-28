@@ -1,12 +1,12 @@
-(Redirected from [Arma 3 Leaflets](index "Arma 3 Leaflets"))  
+(Redirected from [Arma 3 Leaflets](offline_stub "Arma 3 Leaflets"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![](/wikidata/images/0/0b/a3_orange_leaflets_drone.gif)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 A drone dropping leaflets
 
-Propaganda leaflets are a new feature introduced in [Arma 3 Laws of War](Arma_3_Laws_of_War "Arma 3 Laws of War") DLC ([![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.76") [1.76](offline_stub "Category:Introduced with Arma 3 version 1.76"))
+Propaganda leaflets are a new feature introduced in [Arma 3 Laws of War](Arma_3_Laws_of_War "Arma 3 Laws of War") DLC ([![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.76") [1.76](offline_stub "Category:Introduced with Arma 3 version 1.76"))
 
 ### Mission Usage
 
@@ -14,7 +14,7 @@ Leaflets are a special weapon which can be fired both by a player or AI.
 
 To add leaflets to an Utility Drone, use pylons settings in [Eden Editor](offline_stub "Category:Eden Editor"):
 
-[![a3 orange leaflets pylons.jpg](/wikidata/images/thumb/8/86/a3_orange_leaflets_pylons.jpg/240px-a3_orange_leaflets_pylons.jpg)](offline_stub)
+[![a3 orange leaflets pylons.jpg](offline_stub)](offline_stub)
 
 Alternatively, you can add them by script:
 
@@ -66,10 +66,10 @@ class CfgLeaflets
 
 Once a leaflet falls on the ground, it can be inspected using hold action. It will bring up a full-screen leaflet preview with the ability to show localized text of the leaflet.
 
-* [![Leaflet preview](/wikidata/images/thumb/b/be/a3_orange_leaflets_preview.jpg/120px-a3_orange_leaflets_preview.jpg)](offline_stub "Leaflet preview")
+* [![Leaflet preview](offline_stub)](offline_stub "Leaflet preview")
 
   Leaflet preview
-* [![Leaflet preview with text](/wikidata/images/thumb/0/08/a3_orange_leaflets_preview_text.jpg/120px-a3_orange_leaflets_preview_text.jpg)](offline_stub "Leaflet preview with text")
+* [![Leaflet preview with text](offline_stub)](offline_stub "Leaflet preview with text")
 
   Leaflet preview with text
 

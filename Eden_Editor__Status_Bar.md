@@ -2,7 +2,7 @@ Category: [Eden Editor: Interface](offline_stub "Category:Eden Editor: Interface
 
 The **Status Bar** provides real-time information about the view and the current game session.
 
-[![3den statusBar.png](/wikidata/images/1/1a/3den_statusBar.png)](offline_stub)
+[![3den statusBar.png](offline_stub)](offline_stub)
 
 ## Status Bar Entries
 

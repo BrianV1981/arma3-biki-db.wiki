@@ -1,4 +1,4 @@
-(Redirected from [Event based scripts](index "Event based scripts"))  
+(Redirected from [Event based scripts](offline_stub "Event based scripts"))  
 
 Categories: [Event Handlers](offline_stub "Category:Event Handlers")[Scripting Topics](offline_stub "Category:Scripting Topics")[Mission Editing](offline_stub "Category:Mission Editing")
 

@@ -2,7 +2,7 @@ Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 The Functions Viewer allows you to view all functions, modded or default that are defined in CfgFunctions.
 
-[![](_wikidata_images_thumb_a_ad_A3_FunctionViewer_Overview.png_300px-A3_FunctionViewer_Overview.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The Functions Viewer UI in Arma 3.
 

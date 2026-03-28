@@ -1,4 +1,4 @@
-(Redirected from [FuturaToP](index "FuturaToP"))  
+(Redirected from [FuturaToP](offline_stub "FuturaToP"))  
 
 Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")
 

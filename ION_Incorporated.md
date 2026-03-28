@@ -49,19 +49,19 @@ Due to these controversial accusations, then-Black Element "re-branded" its corp
 
 ## Main characters
 
-* [![Brian Frost](_wikidata_images_thumb_3_37_Arma2_pmc_frost.jpg_120px-Arma2_pmc_frost.jpg)](offline_stub "Brian Frost")
+* [![Brian Frost](offline_stub)](offline_stub "Brian Frost")
 
   Brian Frost
-* [![Henry Asano](_wikidata_images_thumb_3_32_Arma2_pmc_asano.jpg_120px-Arma2_pmc_asano.jpg)](offline_stub "Henry Asano")
+* [![Henry Asano](offline_stub)](offline_stub "Henry Asano")
 
   Henry Asano
-* [![Mark Reynolds](_wikidata_images_thumb_d_d4_Arma2_pmc_reynolds.jpg_120px-Arma2_pmc_reynolds.jpg)](offline_stub "Mark Reynolds")
+* [![Mark Reynolds](offline_stub)](offline_stub "Mark Reynolds")
 
   [Mark Reynolds](http://ion-inc.com/profile/stranger)
-* [![Patrick Dixon](_wikidata_images_thumb_c_ce_Arma2_pmc_dixon.jpg_120px-Arma2_pmc_dixon.jpg)](offline_stub "Patrick Dixon")
+* [![Patrick Dixon](offline_stub)](offline_stub "Patrick Dixon")
 
   Patrick Dixon
-* [!['Tanny' Radcliffe](_wikidata_images_thumb_f_fd_Arma2_pmc_tanny.jpg_120px-Arma2_pmc_tanny.jpg)](offline_stub "'Tanny' Radcliffe")
+* [!['Tanny' Radcliffe](offline_stub)](offline_stub "'Tanny' Radcliffe")
 
   'Tanny' Radcliffe
 

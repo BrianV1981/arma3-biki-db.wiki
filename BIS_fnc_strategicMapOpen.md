@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Creates a strategic map.
 
-    [![A3 strategicMap.jpg](/wikidata/images/thumb/2/2d/A3_strategicMap.jpg/600px-A3_strategicMap.jpg)](offline_stub)
+    [![A3 strategicMap.jpg](offline_stub)](offline_stub)
 
 Execution:
 :   [call](call "call")

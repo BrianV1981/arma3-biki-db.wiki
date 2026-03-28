@@ -1,4 +1,4 @@
-(Redirected from [Ambient Animals](index "Ambient Animals"))  
+(Redirected from [Ambient Animals](offline_stub "Ambient Animals"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 

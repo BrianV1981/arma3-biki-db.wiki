@@ -10,7 +10,7 @@ Get action state, can be 0 or 1. Available only for selected actions (see the **
 
 <get3DENActionState> "actionName"
 
-Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") some actions can also have an argument. See syntax 2 of [do3DENAction](do3DENAction "do3DENAction").
+Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") some actions can also have an argument. See syntax 2 of [do3DENAction](do3DENAction "do3DENAction").
 
 | Action | Description | State | Argument |
 | --- | --- | --- | --- |

@@ -2,7 +2,7 @@ Category: [Eden Editor: Scenario](offline_stub "Category:Eden Editor: Scenario")
 
 The scenario is divided into four phases. Each has its own set of entities and environmental settings (e.g. a night scenario with a player in a tank can have an infantry only intro set during the day).
 
-[![3den scenario phases.png](_wikidata_images_a_a2_3den_scenario_phases.png)](offline_stub)
+[![3den scenario phases.png](offline_stub)](offline_stub)
 
 The sequence of phases is:
 

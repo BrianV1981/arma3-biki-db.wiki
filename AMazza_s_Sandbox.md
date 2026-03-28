@@ -1,9 +1,9 @@
-< [AMazza](User_AMazza "User:AMazza")(Redirected from [AMazza's Sandbox](index "AMazza's Sandbox"))  
+< [AMazza](offline_stub "User:AMazza")(Redirected from [AMazza's Sandbox](offline_stub "AMazza's Sandbox"))  
 
-Category: [Sandbox](Category_Sandbox "Category:Sandbox")
+Category: [Sandbox](offline_stub "Category:Sandbox")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=User:AMazza/Sandbox&oldid=110876>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Sandbox](Category_Sandbox "Category:Sandbox")
+* [Sandbox](offline_stub "Category:Sandbox")

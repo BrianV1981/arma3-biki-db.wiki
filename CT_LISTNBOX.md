@@ -5,7 +5,7 @@ Category: [Control Types](offline_stub "Category:Control Types")
 | Text/Image/Video | [CT_STATIC](CT_STATIC "CT STATIC") (0) | [CT_EDIT](CT_EDIT "CT EDIT") (2) | [CT_HTML](CT_HTML "CT HTML") (9) | [CT_STRUCTURED_TEXT](CT_STRUCTURED_TEXT "CT STRUCTURED TEXT") (13) |
 | Buttons | [CT_BUTTON](CT_BUTTON "CT BUTTON") (1) | [CT_ACTIVETEXT](CT_ACTIVETEXT "CT ACTIVETEXT") (11) | [CT_SHORTCUTBUTTON](CT_SHORTCUTBUTTON "CT SHORTCUTBUTTON") (16) | [CT_CHECKBOX](CT_CHECKBOX "CT CHECKBOX") (77) | [CT_XBUTTON](CT_XBUTTON "CT XBUTTON") (41) |
 | Lists | [CT_COMBO](CT_COMBO "CT COMBO") (4) | [CT_TOOLBOX](CT_TOOLBOX "CT TOOLBOX") (6) | [CT_CHECKBOXES](CT_CHECKBOXES "CT CHECKBOXES") (7) | [CT_TREE](CT_TREE "CT TREE") (12) | [CT_CONTROLS_TABLE](CT_CONTROLS_TABLE "CT CONTROLS TABLE") (19) | [CT_XCOMBO](CT_XCOMBO "CT XCOMBO") (44) | [CT_LISTBOX](CT_LISTBOX "CT LISTBOX") (5) | CT_LISTNBOX (102) | [CT_LISTNBOX_CHECKABLE](CT_LISTNBOX_CHECKABLE "CT LISTNBOX CHECKABLE") (104) | [CT_XLISTBOX](CT_XLISTBOX "CT XLISTBOX") (45) |
-| 3D Objects | [CT_OBJECT](CT_OBJECT "CT OBJECT") (80) | [CT_OBJECT_ZOOM](CT_OBJECT_ZOOM "CT OBJECT ZOOM") (81) | [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER") (82) | [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM") (83) |
+| 3D Objects | [CT_OBJECT](CT_OBJECT "CT OBJECT") (80) | [CT_OBJECT_ZOOM](offline_stub "CT OBJECT ZOOM") (81) | [CT_OBJECT_CONTAINER](CT_OBJECT_CONTAINER "CT OBJECT CONTAINER") (82) | [CT_OBJECT_CONT_ANIM](CT_OBJECT_CONT_ANIM "CT OBJECT CONT ANIM") (83) |
 | Maps | [CT_MAP](CT_MAP "CT MAP") (100) | [CT_MAP_MAIN](CT_MAP_MAIN "CT MAP MAIN") (101) |
 | Meta | [CT_SLIDER](CT_SLIDER "CT SLIDER") (3) | [CT_XSLIDER](CT_XSLIDER "CT XSLIDER") (43) | [CT_PROGRESS](CT_PROGRESS "CT PROGRESS") (8) | [CT_CONTROLS_GROUP](CT_CONTROLS_GROUP "CT CONTROLS GROUP") (15) | [CT_WEBBROWSER](CT_WEBBROWSER "CT WEBBROWSER") (106) | [CT_EXTENSION](CT_EXTENSION "CT EXTENSION") (107) |
 | Menu | [CT_CONTEXT_MENU](CT_CONTEXT_MENU "CT CONTEXT MENU") (14) | [CT_MENU](CT_MENU "CT MENU") (46) | [CT_MENU_STRIP](CT_MENU_STRIP "CT MENU STRIP") (47) |
@@ -19,20 +19,20 @@ Similar to [CT_LISTBOX](CT_LISTBOX "CT LISTBOX"). Additionally this control supp
 
 CT_LISTNBOX controls frequently cause unexpected issues with other controls if idcLeft and idcRight are set to -1. Use other values for idcLeft and idcRight to avoid these issues.
 
-* [![The Arsenal uses CT_LISTNBOX for example.](_wikidata_images_thumb_e_e2_a3_arsenal_loadout_save.png_240px-a3_arsenal_loadout_save.png)](offline_stub "The Arsenal uses CT_LISTNBOX for example.")
+* [![The Arsenal uses CT_LISTNBOX for example.](offline_stub)](offline_stub "The Arsenal uses CT_LISTNBOX for example.")
 
   The Arsenal uses CT_LISTNBOX for example.
-* [![This Arsenal control utilizes the abbility of CT_LISTNBOX to add buttons to rows.](_wikidata_images_thumb_e_e9_CT_LISTNBOX_buttons.jpg_149px-CT_LISTNBOX_buttons.jpg)](offline_stub "This Arsenal control utilizes the abbility of CT_LISTNBOX to add buttons to rows.")
+* [![This Arsenal control utilizes the abbility of CT_LISTNBOX to add buttons to rows.](offline_stub)](offline_stub "This Arsenal control utilizes the abbility of CT_LISTNBOX to add buttons to rows.")
 
   This Arsenal control utilizes the abbility of CT_LISTNBOX to add buttons to rows.
-* [![Example for a CT_LISTNBOX with an image as the first column.](_wikidata_images_thumb_c_cc_WuChaoRen_000.png_240px-WuChaoRen_000.png)](offline_stub "Example for a CT_LISTNBOX with an image as the first column.")
+* [![Example for a CT_LISTNBOX with an image as the first column.](offline_stub)](offline_stub "Example for a CT_LISTNBOX with an image as the first column.")
 
   Example for a CT_LISTNBOX with an image as the first column.
-* [![WuChaoRen 001.png](_wikidata_images_thumb_d_d5_WuChaoRen_001.png_240px-WuChaoRen_001.png)](offline_stub)
-* [![CT_LISTNBOX with a column that is moved to the middle of the control.](_wikidata_images_thumb_e_e9_WuChaoRen_002.png_240px-WuChaoRen_002.png)](offline_stub "CT_LISTNBOX with a column that is moved to the middle of the control.")
+* [![WuChaoRen 001.png](offline_stub)](offline_stub)
+* [![CT_LISTNBOX with a column that is moved to the middle of the control.](offline_stub)](offline_stub "CT_LISTNBOX with a column that is moved to the middle of the control.")
 
   CT_LISTNBOX with a column that is moved to the middle of the control.
-* [![WuChaoRen 003.png](_wikidata_images_thumb_d_db_WuChaoRen_003.png_240px-WuChaoRen_003.png)](offline_stub)
+* [![WuChaoRen 003.png](offline_stub)](offline_stub)
 
 ### Related commands & functions
 
@@ -580,7 +580,7 @@ Type
 Description
 :   Enable row selection with the right mouse button.
 
-    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
     Since Arma 3 v2.00.
 
@@ -670,7 +670,7 @@ Type
 Description
 :   If set to [true](true "true"), each cell can have a different tooltip. (Optional - default: [false](false "false"))
 
-    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
     Since Arma 3 v2.01.147037.
 
@@ -680,7 +680,7 @@ tooltipPerColumn = true;
 
 ## Default Classes
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 
@@ -818,7 +818,7 @@ For a direct visible control over CT_LISTNBOX:
 
 [BIS_fnc_initListNBoxSorting](BIS_fnc_initListNBoxSorting "BIS fnc initListNBoxSorting") can be used to create a sortable CT_LISTNBOX. To that end, two separate CT_LISTNBOX controls are required: One filter control and one content control. The filter control becomes the header of the sortable CT_LISTNBOX.
 
-[![](_wikidata_images_thumb_9_9d_A3_BIS_fnc_initListNBoxSorting_example.jpg_300px-A3_BIS_fnc_initListNBoxSorting_example.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 A GUI using [BIS_fnc_initListNBoxSorting](BIS_fnc_initListNBoxSorting "BIS fnc initListNBoxSorting")
 

@@ -6,7 +6,7 @@ Nearly all of the Spearhead 1944 assets can be retextured. There are two ways to
 
 # Retexturing
 
-[![spe hiddenSelections.gif](/wikidata/images/thumb/8/8b/spe_hiddenSelections.gif/300px-spe_hiddenSelections.gif)](offline_stub)
+[![spe hiddenSelections.gif](offline_stub)](offline_stub)
 
 The easiest way to retexture assets is with the commands [setObjectTexture](setObjectTexture "setObjectTexture") and [setObjectTextureGlobal](setObjectTextureGlobal "setObjectTextureGlobal"). This can be done with [Procedural Textures](Procedural_Textures "Procedural Textures") or custom textures created. See [Retexturing with setObjectTexture](Retexturing_with_setObjectTexture "Retexturing with setObjectTexture") for more information.
 
@@ -26,9 +26,9 @@ In order to help the community create their own custom textures, the Spearhead 1
 
 See the following tutorial to find out how to modify the textures in Photoshop.
 
-[![FFI Equipment.jpg](/wikidata/images/thumb/b/be/FFI_Equipment.jpg/300px-FFI_Equipment.jpg)](offline_stub)
+[![FFI Equipment.jpg](offline_stub)](offline_stub)
 
-[![GER M40 Offizier Feldanzug.jpg](/wikidata/images/thumb/9/95/GER_M40_Offizier_Feldanzug.jpg/300px-GER_M40_Offizier_Feldanzug.jpg)](offline_stub) [![GER Webgear Equipment.jpg](/wikidata/images/thumb/3/3f/GER_Webgear_Equipment.jpg/300px-GER_Webgear_Equipment.jpg)](offline_stub) [![US M1 Helmet.jpg](/wikidata/images/thumb/5/53/US_M1_Helmet.jpg/300px-US_M1_Helmet.jpg)](offline_stub)
+[![GER M40 Offizier Feldanzug.jpg](offline_stub)](offline_stub) [![GER Webgear Equipment.jpg](offline_stub)](offline_stub) [![US M1 Helmet.jpg](offline_stub)](offline_stub)
 
 ## Downloads
 

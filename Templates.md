@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Templates](index "Templates"))
+(Redirected from [Templates](offline_stub "Templates"))
 
 ### Useful Links
 

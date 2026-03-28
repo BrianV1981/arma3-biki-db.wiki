@@ -1,6 +1,6 @@
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![TargetBootcampHumanSimple F.jpg](_wikidata_images_thumb_5_5e_TargetBootcampHumanSimple_F.jpg_270px-TargetBootcampHumanSimple_F.jpg)](offline_stub)
+[![TargetBootcampHumanSimple F.jpg](offline_stub)](offline_stub)
 
 Arma 3 comes with a variety of shooting targets. Most of these targets come with a somewhat hidden functionality which is explained on this page.
 

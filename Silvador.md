@@ -1,6 +1,6 @@
 Category: [ArmA: Armed Assault: Official Tools](offline_stub "Category:ArmA: Armed Assault: Official Tools")
 
-[![Silvador](_wikidata_images_8_8f_silvador.png)](offline_stub "Silvador")
+[![Silvador](offline_stub)](offline_stub "Silvador")
 
 ### Basic information
 

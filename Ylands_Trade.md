@@ -1,4 +1,4 @@
-(Redirected from [Ylands Trade](index "Ylands Trade"))
+(Redirected from [Ylands Trade](offline_stub "Ylands Trade"))
 
 You are able to trade with other players and even with NPC.
 

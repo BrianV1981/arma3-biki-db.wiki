@@ -1,11 +1,11 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![objectParent.jpg](/wikidata/images/thumb/4/49/objectParent.jpg/500px-objectParent.jpg)](offline_stub)
+:   [![objectParent.jpg](offline_stub)](offline_stub)
 
     Returns the parent of an object if said object is a proxy.
 

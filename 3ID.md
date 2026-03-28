@@ -1,11 +1,11 @@
-(Redirected from [3ID](index "3ID"))  
+(Redirected from [3ID](offline_stub "3ID"))  
 
-Category: [ArmA: Armed Assault: Multiplayer Squads](Category_ArmA__Armed_Assault__Multiplayer_Squads "Category:ArmA: Armed Assault: Multiplayer Squads")
+Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
 
-| 3rd Infantry Division  [3idrocky.JPG](File_3idrocky.JPG) |
+| 3rd Infantry Division  [3idrocky.JPG](offline_stub) |
 | --- |
 | Members |
-| [Latest](http://3rdinf-hq.com/e107_plugins/eDTMS/roster/roster.php) HQ  Blackbird, Viper  Dash (Fixed Wing)  Callahan, Luke  Talon (Rotary Wing)  Cook, Jackal, Warpack, Chillspider, WarDog  Puma  BigMac, Serf, Weez, SlapShot, Delta99, Jynx, RockSteel, Jellow, Hartley, Hawk, Dragon, Jon, Gary, Clark, D3, Brainplay, Kalashnikov, Sniper121  Saber (Armored)  Hevymetal, CYCO, Gooden, [Doolittle](User_Doolittle "User:Doolittle"), Apone  Wolf (Special Operatives)  Lirethion, Cataclyzm, Winchester, Mooch, Gramps, RedHawk, Humper, Hazell  Indigo (Recruits)  Not listed |
+| [Latest](http://3rdinf-hq.com/e107_plugins/eDTMS/roster/roster.php) HQ  Blackbird, Viper  Dash (Fixed Wing)  Callahan, Luke  Talon (Rotary Wing)  Cook, Jackal, Warpack, Chillspider, WarDog  Puma  BigMac, Serf, Weez, SlapShot, Delta99, Jynx, RockSteel, Jellow, Hartley, Hawk, Dragon, Jon, Gary, Clark, D3, Brainplay, Kalashnikov, Sniper121  Saber (Armored)  Hevymetal, CYCO, Gooden, [Doolittle](offline_stub "User:Doolittle"), Apone  Wolf (Special Operatives)  Lirethion, Cataclyzm, Winchester, Mooch, Gramps, RedHawk, Humper, Hazell  Indigo (Recruits)  Not listed |
 | Former members |
 | MA75, Thumper, VVolfman |
 | Successes |
@@ -15,13 +15,13 @@ Category: [ArmA: Armed Assault: Multiplayer Squads](Category_ArmA__Armed_Assault
 | Website |
 | [http://www.3rdinf-hq.com/](http://armed-assault.top100arena.com/go_out.asp?id=16275) <http://www.learntoflyahc.com/> |
 
-[![3idbanner.JPG](_wikidata_images_a_a0_3idbanner.JPG)](File_3idbanner.JPG)
+[![3idbanner.JPG](offline_stub)](File_3idbanner.JPG)
 
 ## Greetings
 
 At Regiment Hq we aim to bring you the most realistic military simulation unit that you might ever come across when playing games online today. Approximately 90% of our group is active or former military. We strive for 100 % realism and our team work is something that other clans and squads try to replicate.
 
-[![3idtraining.JPG](_wikidata_images_6_6e_3idtraining.JPG)](File_3idtraining.JPG)
+[![3idtraining.JPG](offline_stub)](File_3idtraining.JPG)
 
 ## About
 
@@ -66,6 +66,6 @@ The objective of the 3rd Infantry Division - besides having fun - is to recreate
 
 Retrieved from "<https://community.bistudio.com/wiki?title=3rd_Infantry_Division&oldid=349975>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ArmA: Armed Assault: Multiplayer Squads](Category_ArmA__Armed_Assault__Multiplayer_Squads "Category:ArmA: Armed Assault: Multiplayer Squads")
+* [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")

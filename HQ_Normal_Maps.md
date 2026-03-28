@@ -5,11 +5,11 @@ Normal maps may be represented as DXT1 or swizzled DXT5, two or three components
 
 Motivation picture:
 
-[![HQNormalSpecular.jpg](_wikidata_images_1_1f_HQNormalSpecular.jpg)](offline_stub)
+[![HQNormalSpecular.jpg](offline_stub)](offline_stub)
 
 Confrontation of HQ and non HQ normal map:
 
-[![HQvsNHQNormalMap.jpg](_wikidata_images_a_af_HQvsNHQNormalMap.jpg)](offline_stub)
+[![HQvsNHQNormalMap.jpg](offline_stub)](offline_stub)
 
 ## New pixel shaders
 
@@ -165,7 +165,7 @@ c = color[x,y,blue p,1];
 
 Example of specular map:
 
-[![Specmap SM.jpg](_wikidata_images_2_2c_Specmap_SM.jpg)](offline_stub)
+[![Specmap SM.jpg](offline_stub)](offline_stub)
 
 ### Optimized specular map onto bit depth
 

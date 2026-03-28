@@ -1,4 +1,4 @@
-(Redirected from [Ylands HorseRiding](index "Ylands HorseRiding"))
+(Redirected from [Ylands HorseRiding](offline_stub "Ylands HorseRiding"))
 
 When seen for the first time, horses are wild. You'll have to feed them to be able to mount them. Just give them some vegetables or grass.
 

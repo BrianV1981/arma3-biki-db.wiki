@@ -1,4 +1,4 @@
-Category: [Operation Flashpoint: Multiplayer Squads](Category_Operation_Flashpoint__Multiplayer_Squads "Category:Operation Flashpoint: Multiplayer Squads")
+Category: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
 ## Introduction
 
@@ -14,6 +14,6 @@ The clan has one clan server PFS: 153.19.40.56:2302
 
 Retrieved from "<https://community.bistudio.com/wiki?title=8_Brygada_Zmechanizowana&oldid=286629>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Operation Flashpoint: Multiplayer Squads](Category_Operation_Flashpoint__Multiplayer_Squads "Category:Operation Flashpoint: Multiplayer Squads")
+* [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")

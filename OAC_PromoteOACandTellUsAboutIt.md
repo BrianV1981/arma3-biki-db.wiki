@@ -1,4 +1,4 @@
-[![Banner biki.jpg](/wikidata/images/2/25/Banner_biki.jpg)](offline_stub)
+[![Banner biki.jpg](offline_stub)](offline_stub)
 
 # # II. Promote OAC and tell us about it
 

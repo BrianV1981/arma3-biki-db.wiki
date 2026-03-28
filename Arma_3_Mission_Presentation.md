@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Mission Presentation](index "Arma 3 Mission Presentation"))  
+(Redirected from [Arma 3 Mission Presentation](offline_stub "Arma 3 Mission Presentation"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 

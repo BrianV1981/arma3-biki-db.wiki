@@ -1,4 +1,4 @@
-< [Lukaskiller](offline_stub "User:Lukaskiller")(Redirected from [Lukaskiller's Sandbox](index "Lukaskiller's Sandbox"))  
+< [Lukaskiller](offline_stub "User:Lukaskiller")(Redirected from [Lukaskiller's Sandbox](offline_stub "Lukaskiller's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

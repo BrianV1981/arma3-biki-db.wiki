@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgWeapons Equipment](index "Arma 3 CfgWeapons Equipment"))  
+(Redirected from [Arma 3 CfgWeapons Equipment](offline_stub "Arma 3 CfgWeapons Equipment"))  
 
 Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -599,7 +599,7 @@ Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Edi
 | [arma3-icon v tacvest camo ca.png](offline_stub) | **V_TacVestCamo_khk** | *Camouflaged Vest* | *Armor Level I* |  |  |
 | [arma3-icon v tacvestir blk ca.png](offline_stub) | **V_TacVestIR_blk** | *Raven Vest* | *Armor Level I* |  |  |
 
-Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 19:36, 9 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 19:36, 9 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

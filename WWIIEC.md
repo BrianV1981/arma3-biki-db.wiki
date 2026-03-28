@@ -1,10 +1,10 @@
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![WWIIEC World War II Engineers Corp](/wikidata/images/7/78/WWIIEC_logo.jpg)](offline_stub "WWIIEC World War II Engineers Corp")
+[![WWIIEC World War II Engineers Corp](offline_stub)](offline_stub "WWIIEC World War II Engineers Corp")
 
 ## CAEN 1944 Project
 
-[![Caen 1944](/wikidata/images/4/47/WWIIEC_caen.jpg)](offline_stub "Caen 1944")
+[![Caen 1944](offline_stub)](offline_stub "Caen 1944")
 
 [CAEN 1944 News](http://ww2ec.3dactionplanet.gamespy.com/msgboard/index.php?board=51.0)  
 [CAEN Gallery](http://ww2ec.3dactionplanet.gamespy.com/msgboard/index.php?board=52.0)
@@ -100,7 +100,7 @@ definitly move on to ArmA when the time is right.
 
 ## About WWIIEC
 
-[![Caen 1944](/wikidata/images/b/b6/WWIIEC_cean2.jpg)](offline_stub "Caen 1944")
+[![Caen 1944](offline_stub)](offline_stub "Caen 1944")
 
 [WWIIEC news site](http://ww2ec.3dactionplanet.gamespy.com/news.php)  
 [WWIIEC forum](http://ww2ec.3dactionplanet.gamespy.com/msgboard/index.php)

@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Terrain Editing](index "ArmA: Terrain Editing"))  
+(Redirected from [ArmA: Terrain Editing](offline_stub "ArmA: Terrain Editing"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[ArmA: Armed Assault: Terrain Editing](offline_stub "Category:ArmA: Armed Assault: Terrain Editing")
 

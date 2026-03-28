@@ -7,13 +7,13 @@ Connecting can bind certain entities together and affect their functionality.
 To connect entities together, click the **right mouse button** on an entity, expand the **Connect** folder and pick a connection type to start the connecting operation.
 Click the **left mouse button** on the desired target to connect all selected entities to the target. You can also press the **right mouse button** to cancel the operation.
 
-[![3den connectMenu.gif](_wikidata_images_8_8b_3den_connectMenu.gif)](offline_stub)
+[![3den connectMenu.gif](offline_stub)](offline_stub)
 
 ## Disconnecting Entities
 
 To remove an existing connection, hover over the connection line in the scene and press `Del`. Alternatively, clicking into an empty space while connecting will remove any connection of the selected type.
 
-[![3den connectEmpty.gif](_wikidata_images_7_7e_3den_connectEmpty.gif)](offline_stub)
+[![3den connectEmpty.gif](offline_stub)](offline_stub)
 
 ## Additional Notes
 
@@ -32,7 +32,7 @@ Grouping can also be quickly accessed by **holding** `Ctrl` and dragging a line 
 
 Read more: [Eden Editor: Group](Eden_Editor__Group "Eden Editor: Group")
 
-[![3den connectGroup.gif](_wikidata_images_4_45_3den_connectGroup.gif)](offline_stub)
+[![3den connectGroup.gif](offline_stub)](offline_stub)
 
 ### Syncing
 

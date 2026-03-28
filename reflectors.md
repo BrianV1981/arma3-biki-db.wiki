@@ -1,4 +1,4 @@
-(Redirected from [reflectors](index "reflectors"))  
+(Redirected from [reflectors](offline_stub "reflectors"))  
 
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
@@ -302,7 +302,7 @@ animationDrop = "\AnyAddon\AnyRTM(.rtm)";
 
 [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) format [[String](TokenNameValueTypes#strings-tokennamevaluetypes), [Float](TokenNameValueTypes#floats-tokennamevaluetypes)]
 
-(possibly introduced in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24") when other randomisation features were added)
+(possibly introduced in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24") when other randomisation features were added)
 
 Array of animation sources to randomize the vehicle with similar to facewear/headgear randomization for characters (See [Arma 3: Characters And Gear Encoding Guide - FIA headgear and facewear randomization](Arma_3__Characters_And_Gear_Encoding_Guide#fia-headgear-and-facewear-randomization-arma-3-characters-and-gear-encoding-guide); format is:
 
@@ -675,7 +675,7 @@ cargoIsCoDriver[] = { true, true, false };	// 1st two passenger positions for a 
 
 The number of elements in **this** array correspond to the <#transportSoldier> value declared for **this** class model.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 #### cargoReversedGetOut
 
@@ -853,7 +853,7 @@ dammageFull[] = { "\AnyAddon\AnyPAA.paa", "\AnyAddon\AnyOtherPAA.paa", ... };
 
 When 'vehicle' is considered at least half way to destruction, the series of pictures is applied to the model.
 
-[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 ##### damageResistance
 
@@ -994,7 +994,7 @@ see <#has...>
 driverForceOptics = true;
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 #### driverReversedGetOut
 
@@ -1437,7 +1437,7 @@ class EventHandlers
 };
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
 Arma 3 introduced **extended event handlers**. It's possible to define event handlers within unique sub-classes, which prevents compatibility issues when multiple addons wants to set the same handler type to single vehicle class.
 
 ```
@@ -3362,7 +3362,7 @@ A3:
 
 Complex (string, float) [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
-Introduced with [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24"), the Bootcamp Update, along with a lot of other randomization features.
+Introduced with [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24"), the Bootcamp Update, along with a lot of other randomization features.
 
 Array of texture sources to randomize the vehicle with similar to facewear/headgear randomization for characters (See [Arma 3: Characters And Gear Encoding Guide#FIA headgear and facewear randomization](Arma_3__Characters_And_Gear_Encoding_Guide#fia-headgear-and-facewear-randomization-arma-3-characters-and-gear-encoding-guide)); format is:
 

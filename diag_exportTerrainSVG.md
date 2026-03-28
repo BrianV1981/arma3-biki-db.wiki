@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 Hover & click on the images for description
 
@@ -9,7 +9,7 @@ Only available in [Diagnostic](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe"
 ### Description
 
 Description:
-:   [![](_wikidata_images_thumb_0_04_A3_diag_exportTerrainSVG_Example.jpg_400px-A3_diag_exportTerrainSVG_Example.jpg)](offline_stub)
+:   [![](offline_stub)](offline_stub)
 
     Highly detailed map of [Stratis](Stratis "Stratis")
 

@@ -78,7 +78,7 @@ The available parameters include:
 
 ## Mission Parameter Config
 
-[![spe enhanced revivive parameters.jpg](_wikidata_images_thumb_d_df_spe_enhanced_revivive_parameters.jpg_500px-spe_enhanced_revivive_parameters.jpg)](offline_stub)
+[![spe enhanced revivive parameters.jpg](offline_stub)](offline_stub)
 
 There are several parameters that can be included into the [description.ext](description.ext "description.ext") to make them available as [Mission Parameters](Mission_Parameters "Mission Parameters").
 

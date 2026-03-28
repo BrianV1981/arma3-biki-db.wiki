@@ -16,7 +16,7 @@ The Jeep was the standard command vehicle in Operation Flashpoint. In the demo v
 
 ### Willy's Jeep
 
-[![](/wikidata/images/thumb/8/80/Ofp_jeep2.jpg/300px-Ofp_jeep2.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Jeep (Res) (OFP)
 
@@ -26,7 +26,7 @@ Jeep (Res) (OFP)
 
 ### Ford Mutt
 
-[![](/wikidata/images/thumb/7/77/Ofp_jeep_mg.jpg/300px-Ofp_jeep_mg.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Jeep with MG (OFP)
 
@@ -37,7 +37,7 @@ Jeep with MG (OFP)
 
 ### Jeep Wrangler
 
-[![](/wikidata/images/thumb/6/6f/Ofp_jeep_police.jpg/300px-Ofp_jeep_police.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Jeep Police (OFP)
 
@@ -47,7 +47,7 @@ Jeep Police (OFP)
 
 ## Mods
 
-[![](/wikidata/images/thumb/6/65/P85_jeep.jpg/200px-P85_jeep.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Ford Mutt (Project 1985)
 

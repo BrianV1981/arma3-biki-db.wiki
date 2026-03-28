@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sound: SoundSet](index "Arma 3 Sound: SoundSet"))  
+(Redirected from [Arma 3 Sound: SoundSet](offline_stub "Arma 3 Sound: SoundSet"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

@@ -1,6 +1,6 @@
-Category: [ArmA: Armed Assault: Addon Groups](Category_ArmA__Armed_Assault__Addon_Groups "Category:ArmA: Armed Assault: Addon Groups")
+Category: [ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![6thSense.eu logo.png](_wikidata_images_c_c3_6thSense.eu_logo.png)](File_6thSense.eu_logo.png)
+[![6thSense.eu logo.png](offline_stub)](File_6thSense.eu_logo.png)
 
 ## Info
 
@@ -17,14 +17,14 @@ We believe in cooperation on any level and are as such open to ideas aswell as t
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| Current Members      |  |  | | --- | --- | | [**Sickboy**](User_Sickboy "User:Sickboy") | ***Administrator*** *Scripter* *Config/Addon Designer*   --- |  |  |  | | --- | --- | | **Garlay** | *Models* *Textures*   --- |  |  |  | | --- | --- | | **Sonsalt** | *Configs* *Script Tweaking*   --- | |
+| Current Members      |  |  | | --- | --- | | [**Sickboy**](offline_stub "User:Sickboy") | ***Administrator*** *Scripter* *Config/Addon Designer*   --- |  |  |  | | --- | --- | | **Garlay** | *Models* *Textures*   --- |  |  |  | | --- | --- | | **Sonsalt** | *Configs* *Script Tweaking*   --- | |
 |  |
 
 ## Armed Assault Release Overview
 
 |  |  |
 | --- | --- |
-| Mods  * **[6thSense.eu "Pack1"](6thSense.eu_Pack1 "6thSense.eu:Pack1")** *[Sickboy](User_Sickboy "User:Sickboy")* * **[6thSense.eu "Pack2"](6thSense.eu_Pack2 "6thSense.eu:Pack2")** *[Sickboy](User_Sickboy "User:Sickboy"), Alex T and Sonsalt* * **[6thSense.eu "Pack3"](6thSense.eu_Pack3 "6thSense.eu:Pack3")** *[Sickboy](User_Sickboy "User:Sickboy"), and Sonsalt* * **[6thSense.eu Mod](6thSense.eu_Mod "6thSense.eu:Mod")** *[Sickboy](User_Sickboy "User:Sickboy")*  Weapons  * **6thSense.eu Weaponpack** *[Sickboy](User_Sickboy "User:Sickboy"), Garlay and scubaman3d* | Mission Scripts  * **[6thSense.eu AI-Manager](6thSense.eu_AI-Manager "6thSense.eu:AI-Manager")** *[Sickboy](User_Sickboy "User:Sickboy")*  Other  * **[6thSense.eu MP Scripting EditorGuide](6thSense.eu_EG "6thSense.eu:EG")** *[Sickboy](User_Sickboy "User:Sickboy")* * **[6thSense.eu Config EditorGuide](6thSense.eu_CG "6thSense.eu:CG")** *[Sickboy](User_Sickboy "User:Sickboy")* |
+| Mods  * **[6thSense.eu "Pack1"](6thSense.eu_Pack1 "6thSense.eu:Pack1")** *[Sickboy](offline_stub "User:Sickboy")* * **[6thSense.eu "Pack2"](6thSense.eu_Pack2 "6thSense.eu:Pack2")** *[Sickboy](offline_stub "User:Sickboy"), Alex T and Sonsalt* * **[6thSense.eu "Pack3"](6thSense.eu_Pack3 "6thSense.eu:Pack3")** *[Sickboy](offline_stub "User:Sickboy"), and Sonsalt* * **[6thSense.eu Mod](6thSense.eu_Mod "6thSense.eu:Mod")** *[Sickboy](offline_stub "User:Sickboy")*  Weapons  * **6thSense.eu Weaponpack** *[Sickboy](offline_stub "User:Sickboy"), Garlay and scubaman3d* | Mission Scripts  * **[6thSense.eu AI-Manager](6thSense.eu_AI-Manager "6thSense.eu:AI-Manager")** *[Sickboy](offline_stub "User:Sickboy")*  Other  * **[6thSense.eu MP Scripting EditorGuide](6thSense.eu_EG "6thSense.eu:EG")** *[Sickboy](offline_stub "User:Sickboy")* * **[6thSense.eu Config EditorGuide](6thSense.eu_CG "6thSense.eu:CG")** *[Sickboy](offline_stub "User:Sickboy")* |
 
 ## External Links
 
@@ -32,6 +32,6 @@ We believe in cooperation on any level and are as such open to ideas aswell as t
 
 Retrieved from "<https://community.bistudio.com/wiki?title=6thSense.eu&oldid=349874>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ArmA: Armed Assault: Addon Groups](Category_ArmA__Armed_Assault__Addon_Groups "Category:ArmA: Armed Assault: Addon Groups")
+* [ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")

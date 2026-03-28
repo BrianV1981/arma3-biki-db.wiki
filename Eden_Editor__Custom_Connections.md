@@ -1,6 +1,6 @@
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
-Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") it is possible to create custom connections.
+Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") it is possible to create custom connections.
 
 ## Config
 

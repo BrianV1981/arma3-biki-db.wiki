@@ -1,6 +1,6 @@
-(Redirected from [buldozer IsEnabledRoadDiag](index "buldozer IsEnabledRoadDiag"))
+(Redirected from [buldozer IsEnabledRoadDiag](offline_stub "buldozer IsEnabledRoadDiag"))
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
 
 Hover & click on the images for description
 

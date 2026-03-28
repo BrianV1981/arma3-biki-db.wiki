@@ -1,4 +1,4 @@
-(Redirected from [Exploration](index "Exploration"))
+(Redirected from [Exploration](offline_stub "Exploration"))
 
 Survive on a deserted island, build your own ship, and explore a whole randomly generated world in the Exploration paid DLC. Entering Exploration allows you to explore infinite islands with different biomes, diverse flora and fauna, and dangerous encounters.
 

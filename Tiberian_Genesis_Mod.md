@@ -13,7 +13,7 @@ Categories: [ArmA: Armed Assault: Total Conversions](offline_stub "Category:ArmA
 | Betatest | still nothing to test |
 | Released | When it is done. |
 
-[![tiberian sun genesis banner.jpg](_wikidata_images_4_49_tiberian_sun_genesis_banner.jpg)](offline_stub)
+[![tiberian sun genesis banner.jpg](offline_stub)](offline_stub)
 
 Tiberian Genesis is a modification planned for [Armed Assault](offline_stub "Category:ArmA: Armed Assault") which will combine the RTS feeling of [Command & Conquer™: Tiberian Sun™](https://en.wikipedia.org/wiki/Tiberian_sun) with the military simulation Armed Assault
 
@@ -43,16 +43,16 @@ at [ofp.info](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.
 **Addons:**
 
 We have released 2 Addons for [Operation Flashpoint: Resistance](Operation_Flashpoint__Resistance "Operation Flashpoint: Resistance") v1.96.  
-1. ([GDI Titan](ftp___ftp.gamepark.cz_8021_ofpd_unofaddons2_GDI_Titan_v1.0.zip)) / Screenshots: [1](http://www.tiberian-genesis.com/potm/images/gdi_titanb.jpg)/[2](http://www.tiberian-genesis.com/potm/images/gdi_titanb2.jpg)/[3](http://www.tiberian-genesis.com/potm/images/gdi_titanb3.jpg) /
+1. ([GDI Titan](offline_stub)) / Screenshots: [1](http://www.tiberian-genesis.com/potm/images/gdi_titanb.jpg)/[2](http://www.tiberian-genesis.com/potm/images/gdi_titanb2.jpg)/[3](http://www.tiberian-genesis.com/potm/images/gdi_titanb3.jpg) /
 Date: 06.12.2004   
-2. ([GDI Juggernaut](ftp___www.gamepark.cz_8021_ofpd_unofaddons2_tg_mod_jugger.rar)) / Screenshots: [1](http://www.tiberian-genesis.com/potm/images/gdi_juggernaut.jpg)/[2](http://www.tiberian-genesis.com/potm/images/gdi_juggb.jpg)/[3](http://www.tiberian-genesis.com/potm/images/gdi_juggb2.jpg) / Date: 08.02.2006
+2. ([GDI Juggernaut](offline_stub)) / Screenshots: [1](http://www.tiberian-genesis.com/potm/images/gdi_juggernaut.jpg)/[2](http://www.tiberian-genesis.com/potm/images/gdi_juggb.jpg)/[3](http://www.tiberian-genesis.com/potm/images/gdi_juggb2.jpg) / Date: 08.02.2006
 
 **Videos:**
 
 Buildmenu (early WIP Alpha-version)  
 [Buildmenu](http://www.fire-bursts.com/cms/videos.php?do=show&video=107)   
 GDI Juggernaut Walkanim   
-[juggernaut_walk_beta_0.8.wmv](ftp___ftp.gamepark.cz_8021_ofpd_videos_juggernaut_walk_beta_0.8.wmv)
+[juggernaut_walk_beta_0.8.wmv](offline_stub)
 
 GUI Menu for ArmA (WIP)  
 [GUI Menu for ArmA](http://www.fire-bursts.com/cms/videos.php?do=show&video=108)

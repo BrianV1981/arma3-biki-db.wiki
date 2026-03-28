@@ -1,4 +1,4 @@
-(Redirected from [Ylands Combat](index "Ylands Combat"))
+(Redirected from [Ylands Combat](offline_stub "Ylands Combat"))
 
 New version of Combat, includes light attack, heavy attack, block, jump attack and dodge.
 

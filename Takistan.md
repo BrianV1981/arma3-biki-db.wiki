@@ -1,6 +1,6 @@
 Category: [Arma 2: Operation Arrowhead: Terrains](offline_stub "Category:Arma 2: Operation Arrowhead: Terrains")
 
-[![](_wikidata_images_thumb_9_97_Takistan_flag.jpg_300px-Takistan_flag.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Flag of Takistan
 

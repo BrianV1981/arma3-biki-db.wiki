@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Armed Assault: Introduction to Scripting](index "ArmA: Armed Assault: Introduction to Scripting"))  
+(Redirected from [ArmA: Armed Assault: Introduction to Scripting](offline_stub "ArmA: Armed Assault: Introduction to Scripting"))  
 
 Categories: [To-do](offline_stub "Category:To-do")[Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 

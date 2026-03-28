@@ -110,17 +110,17 @@ Launch Trailer
 
 ## Gallery
 
-* [![rf screenshot 01.jpg](_wikidata_images_thumb_7_77_rf_screenshot_01.jpg_120px-rf_screenshot_01.jpg)](offline_stub)
-* [![rf screenshot 02.jpg](_wikidata_images_thumb_0_03_rf_screenshot_02.jpg_120px-rf_screenshot_02.jpg)](offline_stub)
-* [![rf screenshot 03.jpg](_wikidata_images_thumb_2_27_rf_screenshot_03.jpg_120px-rf_screenshot_03.jpg)](offline_stub)
-* [![rf screenshot 04.jpg](_wikidata_images_thumb_9_9d_rf_screenshot_04.jpg_120px-rf_screenshot_04.jpg)](offline_stub)
-* [![rf screenshot 05.jpg](_wikidata_images_thumb_b_bc_rf_screenshot_05.jpg_120px-rf_screenshot_05.jpg)](offline_stub)
-* [![rf screenshot 06.jpg](_wikidata_images_thumb_1_17_rf_screenshot_06.jpg_120px-rf_screenshot_06.jpg)](offline_stub)
-* [![rf screenshot 07.jpg](_wikidata_images_thumb_a_a3_rf_screenshot_07.jpg_120px-rf_screenshot_07.jpg)](offline_stub)
-* [![rf screenshot 08.jpg](_wikidata_images_thumb_c_ce_rf_screenshot_08.jpg_120px-rf_screenshot_08.jpg)](offline_stub)
-* [![rf screenshot 09.jpg](_wikidata_images_thumb_5_5c_rf_screenshot_09.jpg_120px-rf_screenshot_09.jpg)](offline_stub)
-* [![rf screenshot 10.jpg](_wikidata_images_thumb_4_4a_rf_screenshot_10.jpg_120px-rf_screenshot_10.jpg)](offline_stub)
-* [![rf screenshot 11.jpg](_wikidata_images_thumb_3_3c_rf_screenshot_11.jpg_120px-rf_screenshot_11.jpg)](offline_stub)
+* [![rf screenshot 01.jpg](offline_stub)](offline_stub)
+* [![rf screenshot 02.jpg](offline_stub)](offline_stub)
+* [![rf screenshot 03.jpg](offline_stub)](offline_stub)
+* [![rf screenshot 04.jpg](offline_stub)](offline_stub)
+* [![rf screenshot 05.jpg](offline_stub)](offline_stub)
+* [![rf screenshot 06.jpg](offline_stub)](offline_stub)
+* [![rf screenshot 07.jpg](offline_stub)](offline_stub)
+* [![rf screenshot 08.jpg](offline_stub)](offline_stub)
+* [![rf screenshot 09.jpg](offline_stub)](offline_stub)
+* [![rf screenshot 10.jpg](offline_stub)](offline_stub)
+* [![rf screenshot 11.jpg](offline_stub)](offline_stub)
 
 ## About the Developers
 

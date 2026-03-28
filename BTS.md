@@ -1,4 +1,4 @@
-(Redirected from [BTS](index "BTS"))  
+(Redirected from [BTS](offline_stub "BTS"))  
 
 Category: [BTS](offline_stub "Category:BTS")
 
@@ -13,7 +13,7 @@ Attention
 
 ## Logging into the system
 
-[![BTS-Login.gif](_wikidata_images_thumb_a_a8_BTS-Login.gif_300px-BTS-Login.gif)](offline_stub)
+[![BTS-Login.gif](offline_stub)](offline_stub)
 
 To file a bug, you need an account on the system.
 
@@ -22,7 +22,7 @@ To file a bug, you need an account on the system.
 
 ## Search for existing bugs
 
-[![BTS-ViewIssues.gif](_wikidata_images_thumb_6_6f_BTS-ViewIssues.gif_300px-BTS-ViewIssues.gif)](offline_stub)
+[![BTS-ViewIssues.gif](offline_stub)](offline_stub)
 
 Before you file a bug, you should first check whether something similar has been submitted already.
 
@@ -35,7 +35,7 @@ Attention
 
 ### Select Project
 
-[![BTS-SelectProject.gif](_wikidata_images_thumb_c_c7_BTS-SelectProject.gif_300px-BTS-SelectProject.gif)](offline_stub)
+[![BTS-SelectProject.gif](offline_stub)](offline_stub)
 
 The first step is to select the project you're filing a bug for.
 
@@ -48,25 +48,25 @@ If you check "Make Default", you will not have to select the project anymore, th
 
 ### Select Category
 
-[![BTS-ReportCategory.gif](_wikidata_images_thumb_b_b6_BTS-ReportCategory.gif_300px-BTS-ReportCategory.gif)](offline_stub)
+[![BTS-ReportCategory.gif](offline_stub)](offline_stub)
 
 Select which category the issue falls under.
 
 ### Select Reproducibility
 
-[![BTS-ReportReproducibility.gif](_wikidata_images_thumb_6_6b_BTS-ReportReproducibility.gif_300px-BTS-ReportReproducibility.gif)](offline_stub)
+[![BTS-ReportReproducibility.gif](offline_stub)](offline_stub)
 
 Select whether the bug appears *all the time*, or only occasionally, etc.
 
 ### Select Severity
 
-[![BTS-ReportSeverity.gif](_wikidata_images_thumb_a_a6_BTS-ReportSeverity.gif_300px-BTS-ReportSeverity.gif)](offline_stub)
+[![BTS-ReportSeverity.gif](offline_stub)](offline_stub)
 
 Leave the "Severity" at the default setting of "minor". A sysop will later assign it a proper priority status.
 
 ### Select Version
 
-[![BTS-ReportVersion.gif](_wikidata_images_d_d8_BTS-ReportVersion.gif)](offline_stub)
+[![BTS-ReportVersion.gif](offline_stub)](offline_stub)
 
 Select which version of ArmA this bug appears under.
 
@@ -74,7 +74,7 @@ The version number is visible on your main ArmA screen, at the bottom left.
 
 ### Complete Report
 
-[![BTS-ReportComplete.gif](_wikidata_images_thumb_c_c8_BTS-ReportComplete.gif_300px-BTS-ReportComplete.gif)](offline_stub)
+[![BTS-ReportComplete.gif](offline_stub)](offline_stub)
 
 * insert a description to reproduce the issue
 * it is often advisable to attach a file to the entry to clarify things:
@@ -86,13 +86,13 @@ Attention
 
 ## View after Report is filed
 
-[![BTS-ReportFiled.gif](_wikidata_images_thumb_2_20_BTS-ReportFiled.gif_300px-BTS-ReportFiled.gif)](offline_stub)
+[![BTS-ReportFiled.gif](offline_stub)](offline_stub)
 
 After the report is filed, you will see an updated listing of current bugs that should include your new report.
 
 ## Update/Monitor Reports
 
-[![BTS-ReportUpdate.gif](_wikidata_images_thumb_8_88_BTS-ReportUpdate.gif_300px-BTS-ReportUpdate.gif)](offline_stub)
+[![BTS-ReportUpdate.gif](offline_stub)](offline_stub)
 
 If you wish to receive an email notification if the status of your filed bug is changed, click on the "Monitor Issue" button.
 By default you will receive email notifications on issues you did setup yourself or added notes to. If you want to change this behaviour, go to [My Account - Preferences](http://bugs.armed-assault.net/account_prefs_page.php) and configure your desired settings.
@@ -126,7 +126,7 @@ The color of each bug entry indicated its current status.
 * **resolved** (light green): the bug has been fixed in the latest patch.
 * **closed** (gray): the bug has been fixed, and the reporter has closed the report.
 
-[![BTS-ColorCodes.gif](_wikidata_images_7_78_BTS-ColorCodes.gif)](offline_stub)
+[![BTS-ColorCodes.gif](offline_stub)](offline_stub)
 
 ## Where?
 

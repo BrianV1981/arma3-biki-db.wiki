@@ -1,4 +1,4 @@
-< [Pennywise](offline_stub "User:Pennywise")(Redirected from [Pennywise's Sandbox](index "Pennywise's Sandbox"))  
+< [Pennywise](offline_stub "User:Pennywise")(Redirected from [Pennywise's Sandbox](offline_stub "Pennywise's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

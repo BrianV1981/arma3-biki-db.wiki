@@ -1,4 +1,4 @@
-< [Bearclaw](offline_stub "User:Bearclaw")(Redirected from [Bearclaw's Sandbox](index "Bearclaw's Sandbox"))  
+< [Bearclaw](offline_stub "User:Bearclaw")(Redirected from [Bearclaw's Sandbox](offline_stub "Bearclaw's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -145,7 +145,7 @@ Show RGB values on a 0..1 scale (not 0..255)
 
 #### Mouse controls
 
-Hold {{![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") and drag the texture by mouse if it cannot fit on screen, use mouse wheel to zoom in and out.
+Hold {{![Right Mouse Button](offline_stub "Right Mouse Button") and drag the texture by mouse if it cannot fit on screen, use mouse wheel to zoom in and out.
 
 ### Command Line Conversion
 

@@ -1,4 +1,4 @@
-< [SePL](offline_stub "User:SePL")(Redirected from [SePL's Sandbox](index "SePL's Sandbox"))  
+< [SePL](offline_stub "User:SePL")(Redirected from [SePL's Sandbox](offline_stub "SePL's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

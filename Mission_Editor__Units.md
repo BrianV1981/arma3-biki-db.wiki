@@ -1,4 +1,4 @@
-(Redirected from [Mission Editor: Units](index "Mission Editor: Units"))  
+(Redirected from [Mission Editor: Units](offline_stub "Mission Editor: Units"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
@@ -6,19 +6,19 @@ Unit mode is used to add individual units, vehicles and objects on the map. To d
 
 ## Menu
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_b_b1_OFP_editor_units.jpg_99px-OFP_editor_units.jpg)](offline_stub "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](offline_stub "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![ArmA](_wikidata_images_thumb_1_11_ArmA_editor_unit.jpg_110px-ArmA_editor_unit.jpg)](offline_stub "ArmA")
+* [![ArmA](offline_stub)](offline_stub "ArmA")
 
   [ArmA](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_a_ac_Arma2_editor_unit.jpg_120px-Arma2_editor_unit.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_6_69_tkoh_editor_units.jpg_120px-tkoh_editor_units.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_5_5c_Arma3_editor_unit.jpg_120px-Arma3_editor_unit.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
@@ -38,7 +38,7 @@ This is the general type of entity you wish to place. The purpose of this class 
 
 ### Control
 
-[![](_wikidata_images_d_dc_icon_map_unit.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Player unit / playable unit / non-playable unit
 
@@ -118,7 +118,7 @@ This is a script code condition which must return true in order for the object t
 
 Changes the object's starting position to a random point within a circle of this radius, in metres. This can be used to add some randomness to your mission. For grouped units, the placement radius is only used by the group leader, and group members with a [*Special*](#special) setting of *None* (or *In Cargo* for a group without suitable vehicle).
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ### Show Info
 

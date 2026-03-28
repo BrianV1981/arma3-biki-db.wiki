@@ -1,4 +1,4 @@
-(Redirected from [Take On Mars: Mission Control - Gravon](index "Take On Mars: Mission Control - Gravon"))  
+(Redirected from [Take On Mars: Mission Control - Gravon](offline_stub "Take On Mars: Mission Control - Gravon"))  
 
 Category: [Take On Mars](offline_stub "Category:Take On Mars")
 

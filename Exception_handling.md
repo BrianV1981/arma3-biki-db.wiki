@@ -1,6 +1,6 @@
 Categories: [Scripting Topics](offline_stub "Category:Scripting Topics")[Introduced with Armed Assault version 1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
-[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 Armed Assault introduced exception handling through the [try](try "try"), [catch](catch "catch") and [throw](throw "throw") scripting commands, allowing scripts to create and react to exceptions.
 

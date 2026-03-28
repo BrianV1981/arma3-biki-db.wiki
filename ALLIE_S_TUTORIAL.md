@@ -1,6 +1,6 @@
-(Redirected from [ALLIE'S TUTORIAL](index "ALLIE'S TUTORIAL"))  
+(Redirected from [ALLIE'S TUTORIAL](offline_stub "ALLIE'S TUTORIAL"))  
 
-Category: [ArmA: Armed Assault: Tutorials](Category_ArmA__Armed_Assault__Tutorials "Category:ArmA: Armed Assault: Tutorials")
+Category: [ArmA: Armed Assault: Tutorials](offline_stub "Category:ArmA: Armed Assault: Tutorials")
 
 ⓘ
 
@@ -20,6 +20,6 @@ This information is **obsolete**. Reason: You can eventually use it for certain 
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Allie%27s_Visitor_3_Tutorial&oldid=363833>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ArmA: Armed Assault: Tutorials](Category_ArmA__Armed_Assault__Tutorials "Category:ArmA: Armed Assault: Tutorials")
+* [ArmA: Armed Assault: Tutorials](offline_stub "Category:ArmA: Armed Assault: Tutorials")

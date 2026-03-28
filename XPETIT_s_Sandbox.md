@@ -1,4 +1,4 @@
-< [XPETIT](offline_stub "User:XPETIT")(Redirected from [XPETIT's Sandbox](index "XPETIT's Sandbox"))  
+< [XPETIT](offline_stub "User:XPETIT")(Redirected from [XPETIT's Sandbox](offline_stub "XPETIT's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

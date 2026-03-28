@@ -104,49 +104,49 @@ Some Vehicles also included in winter and NATO camo.
 
 ## Gallery
 
-* [![Soldiers](_wikidata_images_thumb_f_f9_CWR2_BW_soldiers.jpg_120px-CWR2_BW_soldiers.jpg)](offline_stub "Soldiers")
+* [![Soldiers](offline_stub)](offline_stub "Soldiers")
 
   Soldiers
-* [![G3 series](_wikidata_images_thumb_c_c0_CWR2_bw_G3series.jpg_120px-CWR2_bw_G3series.jpg)](offline_stub "G3 series")
+* [![G3 series](offline_stub)](offline_stub "G3 series")
 
   G3 series
-* [![Targets](_wikidata_images_thumb_4_4d_cwr2_bw_targets.jpg_77px-cwr2_bw_targets.jpg)](offline_stub "Targets")
+* [![Targets](offline_stub)](offline_stub "Targets")
 
   Targets
-* [![Crates](_wikidata_images_thumb_0_04_cwr2_bw_crate.jpg_120px-cwr2_bw_crate.jpg)](offline_stub "Crates")
+* [![Crates](offline_stub)](offline_stub "Crates")
 
   Crates
-* [![Weapons](_wikidata_images_thumb_4_4f_CWR2_bw_mg_mp_gren.jpg_120px-CWR2_bw_mg_mp_gren.jpg)](offline_stub "Weapons")
+* [![Weapons](offline_stub)](offline_stub "Weapons")
 
   Weapons
-* [![VW Iltis Jeep (with Milan)](_wikidata_images_thumb_2_21_cwr2_bw_vw_iltis_milan.jpg_120px-cwr2_bw_vw_iltis_milan.jpg)](offline_stub "VW Iltis Jeep (with Milan)")
+* [![VW Iltis Jeep (with Milan)](offline_stub)](offline_stub "VW Iltis Jeep (with Milan)")
 
   VW Iltis Jeep (with Milan)
-* [![Unimog](_wikidata_images_thumb_7_73_cwr2_unimog.jpg_120px-cwr2_unimog.jpg)](offline_stub "Unimog")
+* [![Unimog](offline_stub)](offline_stub "Unimog")
 
   Unimog
-* [![M113A1](_wikidata_images_thumb_1_15_cwr2_bw_m113.jpg_120px-cwr2_bw_m113.jpg)](offline_stub "M113A1")
+* [![M113A1](offline_stub)](offline_stub "M113A1")
 
   M113A1
-* [![MAN 630 L2AE](_wikidata_images_thumb_0_0c_cwr2_de_MAN_630.jpg_120px-cwr2_de_MAN_630.jpg)](offline_stub "MAN 630 L2AE")
+* [![MAN 630 L2AE](offline_stub)](offline_stub "MAN 630 L2AE")
 
   MAN 630 L2AE
-* [![Leopard 2 at Eilte](_wikidata_images_thumb_0_0e_cwr2_bw_leo2.jpg_120px-cwr2_bw_leo2.jpg)](offline_stub "Leopard 2 at Eilte")
+* [![Leopard 2 at Eilte](offline_stub)](offline_stub "Leopard 2 at Eilte")
 
   Leopard 2 at Eilte
-* [![Marder 1A1](_wikidata_images_thumb_b_b8_cwr2_marder_1A1.jpg_120px-cwr2_marder_1A1.jpg)](offline_stub "Marder 1A1")
+* [![Marder 1A1](offline_stub)](offline_stub "Marder 1A1")
 
   Marder 1A1
-* [![UH1-D](_wikidata_images_thumb_d_de_cwr2_bw_uh1d_olive.jpg_120px-cwr2_bw_uh1d_olive.jpg)](offline_stub "UH1-D")
+* [![UH1-D](offline_stub)](offline_stub "UH1-D")
 
   UH1-D
-* [![Medical Unimog](_wikidata_images_thumb_f_f7_cwr2_bw_unimog_krkw.jpg_120px-cwr2_bw_unimog_krkw.jpg)](offline_stub "Medical Unimog")
+* [![Medical Unimog](offline_stub)](offline_stub "Medical Unimog")
 
   Medical Unimog
-* [![SpPz Luchs A1](_wikidata_images_thumb_4_42_Luchs_A1_Bundeswehr.jpeg_120px-Luchs_A1_Bundeswehr.jpeg)](offline_stub "SpPz Luchs A1")
+* [![SpPz Luchs A1](offline_stub)](offline_stub "SpPz Luchs A1")
 
   SpPz Luchs A1
-* [![G.91 Gina bomber](_wikidata_images_thumb_5_54_cwr2_bw_g91g.jpg_120px-cwr2_bw_g91g.jpg)](offline_stub "G.91 Gina bomber")
+* [![G.91 Gina bomber](offline_stub)](offline_stub "G.91 Gina bomber")
 
   G.91 Gina bomber
 

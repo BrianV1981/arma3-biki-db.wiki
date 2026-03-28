@@ -1,4 +1,4 @@
-(Redirected from [CfgBase](index "CfgBase"))  
+(Redirected from [CfgBase](offline_stub "CfgBase"))  
 
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 

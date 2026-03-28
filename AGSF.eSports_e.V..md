@@ -1,6 +1,6 @@
-Categories: [ArmA: Armed Assault: Multiplayer Squads](Category_ArmA__Armed_Assault__Multiplayer_Squads "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](Category_Operation_Flashpoint__Multiplayer_Squads "Category:Operation Flashpoint: Multiplayer Squads")
+Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
-| AGSF.eSports e.V.  [Agsf logo 230.png](File_Agsf_logo_230.png) |
+| AGSF.eSports e.V.  [Agsf logo 230.png](offline_stub) |
 | --- |
 | Members |
 | **active:** Angie, Belisar, Black@Dragon, C.Lupus.M, CMW, Comanche, Corp, Delta One, DrHonigtau, Easy Trub, Evil, Fola, Freakout, Jutsche, Khaine, MathMagic, Methew201, Neophyte, Nightwish, Prätorianer, Seth, Storm, Timmey, Wolf; **inactive:** Attack, Baderborn, BTrug, Cokemik, Electrosphere, Kanni, Lestat, Sass, Schmerzbringer, Scorpion, Sidewinder, Sonar; **tryouts:** Angelus, Drakon, Ghaz, Jeff, Pueppie, TheSilencer |
@@ -15,7 +15,7 @@ Categories: [ArmA: Armed Assault: Multiplayer Squads](Category_ArmA__Armed_Assau
 
 **AGSF.eSports e.V.** (**Austrian German Special Forces**) is an incorporated society for electronic games with focus on Operation Flashpoint & Armed Assault.
 
-## [Agsf logo 25.png](File_Agsf_logo_25.png) Name, clantag and logo
+## [Agsf logo 25.png](offline_stub) Name, clantag and logo
 
 * **Name and clantag**
 
@@ -25,15 +25,15 @@ The three founders looked for a name to identify with, and it had to allow a uni
 
 It was a long process till we came upon our actual logo. You can see on the right where we started :)
 
-[![](_wikidata_images_4_45_Firstlogo.jpg)](File_Firstlogo.jpg)
+[![](offline_stub)](File_Firstlogo.jpg)
 
 Beginning of a creative process
 
-## [Agsf logo 25.png](File_Agsf_logo_25.png) Philosophy
+## [Agsf logo 25.png](offline_stub) Philosophy
 
 According to the [statutes](http://www.agsf-clan.org/cmpro.integration/statuten.php), we focus on providing a platform for successful computer gaming in a well-organised team. However, our most important goal is to establish long term relationships between our members.
 
-## [Agsf logo 25.png](File_Agsf_logo_25.png) History
+## [Agsf logo 25.png](offline_stub) History
 
 * 2000
 
@@ -73,7 +73,7 @@ According to the [statutes](http://www.agsf-clan.org/cmpro.integration/statuten.
 
 * 2006
 
-## [Agsf logo 25.png](File_Agsf_logo_25.png) Structure
+## [Agsf logo 25.png](offline_stub) Structure
 
 ### Committee
 
@@ -105,7 +105,7 @@ AGSF.ofp is our most famous section. Temporary with 60 members or more, we never
 
 ### AGSF.bf2
 
-The Battlefield 2 section was founded originally as a temporary solution to get over the time till the release of [Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault"). Meanwhile it has evolved to a fully functional standalone section which participates with moderate success in several leagues.
+The Battlefield 2 section was founded originally as a temporary solution to get over the time till the release of [Armed Assault](offline_stub "Category:ArmA: Armed Assault"). Meanwhile it has evolved to a fully functional standalone section which participates with moderate success in several leagues.
 
 ### AGSF.rts
 
@@ -115,7 +115,7 @@ This is our "Real Time Strategy" section (RTS) which is currently completely ina
 
 This section contains all players who like to play just for fun and have no semi-professional ambitions. Retired players, who have become good friends to us, also often stay in AGSF.fun to keep in touch with us.
 
-## [Agsf logo 25.png](File_Agsf_logo_25.png) Gameserver
+## [Agsf logo 25.png](offline_stub) Gameserver
 
 We rent a rootserver from [NGZ](http://www.ngz-server.de) which has the following specifications:
 
@@ -131,7 +131,7 @@ This allows us to provide multiple gameservers (listed below) to the community:
 * AGSF Felder der Ehre III 85.14.218.177:3500 *Train/War Server*
 * AGSF Felder der Ehre IV 85.14.218.177:3600 ***Public**Mod Server* (planned)
 
-## [Agsf logo 25.png](File_Agsf_logo_25.png) Community & Projects
+## [Agsf logo 25.png](offline_stub) Community & Projects
 
 ### Community Area @ Armed-Assault.de
 
@@ -139,7 +139,7 @@ We maintain an own area at [Armed-Assault.de](http://armed-assault.de/szene), wh
 
 ### Red Planet LAN party
 
-After 5 years of visiting different LAN parties as guests, we decided to arrange our own community LAN party, which was a great community event, and an even greater success for us. [Red Planet](http://red-planet.info) II will take part with [Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault").
+After 5 years of visiting different LAN parties as guests, we decided to arrange our own community LAN party, which was a great community event, and an even greater success for us. [Red Planet](http://red-planet.info) II will take part with [Armed Assault](offline_stub "Category:ArmA: Armed Assault").
 
 ### Clan Manager Pro
 
@@ -149,26 +149,26 @@ The [Clan Manager Pro](http://www.cmpro.eu) (CMPro) is a modular PHP and SQL bas
 
 The project eSports offers services for clans. These services include check-ups of the infrastructure and appropriate enhancements, the establishment of a quality management system and the development of clan-specific software. We act as a betatesting instance for their services.
 
-## [Agsf logo 25.png](File_Agsf_logo_25.png) Participated Leagues and Tournaments
+## [Agsf logo 25.png](offline_stub) Participated Leagues and Tournaments
 
 * [Electronic Sports League](http://www.esl.eu)
 
 * [Border Conflict League](http://www.border-conflict.de.vu)
 
-## [Agsf logo 25.png](File_Agsf_logo_25.png) Partners & Friends
+## [Agsf logo 25.png](offline_stub) Partners & Friends
 
 * [7th Cavalry](http://www.7thcavalry.de)
 * [Armed-Assault.de](http://amred-assault.de)
 * [United States Intelligence](http://www.usi-team.net)
 
-## [Agsf logo 25.png](File_Agsf_logo_25.png) Links
+## [Agsf logo 25.png](offline_stub) Links
 
 * [AGSF.eSports e.V. Mainpage](http://www.agsf-esports.eu)
 * [AGSF.eSports e.V. History](http://www.agsf-clan.org/cmpro.integration/history.php)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=AGSF.eSports_e.V.&oldid=349844>"
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [ArmA: Armed Assault: Multiplayer Squads](Category_ArmA__Armed_Assault__Multiplayer_Squads "Category:ArmA: Armed Assault: Multiplayer Squads")
-* [Operation Flashpoint: Multiplayer Squads](Category_Operation_Flashpoint__Multiplayer_Squads "Category:Operation Flashpoint: Multiplayer Squads")
+* [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
+* [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")

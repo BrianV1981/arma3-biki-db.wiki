@@ -1,12 +1,12 @@
-(Redirected from [ArmA: Armed Assault: Arma Dedicated Server](index "ArmA: Armed Assault: Arma Dedicated Server"))  
+(Redirected from [ArmA: Armed Assault: Arma Dedicated Server](offline_stub "ArmA: Armed Assault: Arma Dedicated Server"))  
 
 Category: [ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")
 
-[![Arma 2](_wikidata_images_thumb_9_97_Logo_A2.png_48px-Logo_A2.png)](offline_stub "Arma 2")
+[![Arma 2](offline_stub)](offline_stub "Arma 2")
 
 For Arma 2 see [Arma 2: Dedicated Server](Arma_2__Dedicated_Server "Arma 2: Dedicated Server").
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 For Arma 3 see [Arma 3: Dedicated Server](Arma_3__Dedicated_Server "Arma 3: Dedicated Server").
 

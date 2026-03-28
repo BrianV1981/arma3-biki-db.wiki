@@ -1,4 +1,4 @@
-(Redirected from [diag](index "diag"))  
+(Redirected from [diag](offline_stub "diag"))  
 
 Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")
 

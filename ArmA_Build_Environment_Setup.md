@@ -1,4 +1,4 @@
-(Redirected from [ArmA Build Environment Setup](index "ArmA Build Environment Setup"))  
+(Redirected from [ArmA Build Environment Setup](offline_stub "ArmA Build Environment Setup"))  
 
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 

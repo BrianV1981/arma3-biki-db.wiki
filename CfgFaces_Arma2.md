@@ -1,4 +1,4 @@
-(Redirected from [CfgFaces Arma2](index "CfgFaces Arma2"))  
+(Redirected from [CfgFaces Arma2](offline_stub "CfgFaces Arma2"))  
 
 Category: [Arma 2: Reference Lists](offline_stub "Category:Arma 2: Reference Lists")
 

@@ -1,4 +1,4 @@
-(Redirected from [New model editor for OFP,ARMA](index "New model editor for OFP,ARMA"))  
+(Redirected from [New model editor for OFP,ARMA](offline_stub "New model editor for OFP,ARMA"))  
 
 Category: [Community Tools](offline_stub "Category:Community Tools")
 
@@ -35,15 +35,15 @@ This software is based on OXYGEN 2 Light (c) Bohemia Interactive Studio.
 Developed by SG MOD for Operation Flashpoint, programmed by BXBX.
 Free for nonprofit using.
 
-[![GateBuilder error msg.JPG](_wikidata_images_d_d2_GateBuilder_error_msg.JPG)](offline_stub)
+[![GateBuilder error msg.JPG](offline_stub)](offline_stub)
 
 ### Some pics
 
-[![Bxgatebuilder1.jpg](_wikidata_images_2_24_Bxgatebuilder1.jpg)](offline_stub)
+[![Bxgatebuilder1.jpg](offline_stub)](offline_stub)
 
-[![Bxgatebuilder2.jpg](_wikidata_images_1_19_Bxgatebuilder2.jpg)](offline_stub)
+[![Bxgatebuilder2.jpg](offline_stub)](offline_stub)
 
-[![Bxgatebuilder3.jpg](_wikidata_images_d_d7_Bxgatebuilder3.jpg)](offline_stub)
+[![Bxgatebuilder3.jpg](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=GateBuilder&oldid=349706>"
 

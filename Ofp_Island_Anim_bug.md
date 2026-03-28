@@ -1,4 +1,4 @@
-(Redirected from [Ofp Island Anim bug](index "Ofp Island Anim bug"))
+(Redirected from [Ofp Island Anim bug](offline_stub "Ofp Island Anim bug"))
 
 Considering the gigantic whole of Operation Flashpoint, one small oversight is impressively small.
 

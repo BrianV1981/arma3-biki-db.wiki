@@ -76,10 +76,10 @@ Cold War Rearmed²is required for this Expansion, this is not a standalone addon
 
 ## Gallery
 
-* [![Leopard 1A5](/wikidata/images/thumb/4/4c/cwr2_nor_leopard.jpg/120px-cwr2_nor_leopard.jpg)](offline_stub "Leopard 1A5")
+* [![Leopard 1A5](offline_stub)](offline_stub "Leopard 1A5")
 
   Leopard 1A5
-* [![UH-1B](/wikidata/images/thumb/4/4f/cwr2_nor_uh1.jpg/120px-cwr2_nor_uh1.jpg)](offline_stub "UH-1B")
+* [![UH-1B](offline_stub)](offline_stub "UH-1B")
 
   UH-1B
 

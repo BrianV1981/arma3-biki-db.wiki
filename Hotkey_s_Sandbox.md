@@ -1,4 +1,4 @@
-< [Hotkey](offline_stub "User:Hotkey")(Redirected from [Hotkey's Sandbox](index "Hotkey's Sandbox"))  
+< [Hotkey](offline_stub "User:Hotkey")(Redirected from [Hotkey's Sandbox](offline_stub "Hotkey's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

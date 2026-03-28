@@ -91,7 +91,7 @@ For "leader speech", you can use multiple keywords to make a unique callsign, e.
 
 ### Using ARTY with the Secop Manager
 
-[![Artillery with SOM](_wikidata_images_4_46_Arty_somlink.png)](offline_stub "Artillery with SOM")
+[![Artillery with SOM](offline_stub)](offline_stub "Artillery with SOM")
 
 The Secop manager is currently the simplest way to take advantage of the artillery system. To use this, you must have a Secop Manager gamelogic synced to the player. If you want to use SOM with a real artillery battery, you must have constructed a battery using either real or virtual artillery.
 

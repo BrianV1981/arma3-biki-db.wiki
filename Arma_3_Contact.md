@@ -1,8 +1,8 @@
 Categories: [Introduced with Arma 3 version 1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 Contact logo black.png](_wikidata_images_thumb_c_ce_arma3_Contact_logo_black.png_300px-arma3_Contact_logo_black.png)](offline_stub)
+[![arma3 Contact logo black.png](offline_stub)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")  
+Introduced with: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")  
 Released: Jul 25, 2019
 
 ### Introduction
@@ -36,10 +36,10 @@ What if humanity suddenly encounters extraterrestrial intelligence on Earth? Boh
 
 ### Gallery
 
-* [![arma3 contact screenshot 01.jpg](_wikidata_images_thumb_e_e7_arma3_contact_screenshot_01.jpg_214px-arma3_contact_screenshot_01.jpg)](offline_stub)
-* [![arma3 contact screenshot 02.jpg](_wikidata_images_thumb_6_6e_arma3_contact_screenshot_02.jpg_214px-arma3_contact_screenshot_02.jpg)](offline_stub)
-* [![arma3 contact screenshot 03.jpg](_wikidata_images_thumb_b_b7_arma3_contact_screenshot_03.jpg_214px-arma3_contact_screenshot_03.jpg)](offline_stub)
-* [![arma3 contact screenshot 16.jpg](_wikidata_images_thumb_8_8b_arma3_contact_screenshot_16.jpg_214px-arma3_contact_screenshot_16.jpg)](offline_stub)
+* [![arma3 contact screenshot 01.jpg](offline_stub)](offline_stub)
+* [![arma3 contact screenshot 02.jpg](offline_stub)](offline_stub)
+* [![arma3 contact screenshot 03.jpg](offline_stub)](offline_stub)
+* [![arma3 contact screenshot 16.jpg](offline_stub)](offline_stub)
 
 Trailer
 

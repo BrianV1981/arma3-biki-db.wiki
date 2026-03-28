@@ -1,6 +1,6 @@
 Category: [Arma 3: Editor Modules](offline_stub "Category:Arma 3: Editor Modules")
 
-[![AnimalsModule.png](_wikidata_images_2_29_AnimalsModule.png)](offline_stub)
+[![AnimalsModule.png](offline_stub)](offline_stub)
 
 Creates a group of animals and handles their basic behavior. Deleting the module will delete animals as well.
 
@@ -22,7 +22,7 @@ The number of animals spawned. Caution: Too high of a number will overload the e
 
 ## Synching Diagram
 
-[![AnimalsModuleInfo1.png](_wikidata_images_3_3d_AnimalsModuleInfo1.png)](offline_stub) [![AnimalsModuleInfo2.png](_wikidata_images_e_ed_AnimalsModuleInfo2.png)](offline_stub)
+[![AnimalsModuleInfo1.png](offline_stub)](offline_stub) [![AnimalsModuleInfo2.png](offline_stub)](offline_stub)
 
 ## Module Variables
 

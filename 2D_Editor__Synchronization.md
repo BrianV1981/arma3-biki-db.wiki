@@ -1,6 +1,6 @@
-Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
+Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](_wikidata_images_b_bb_icon_map_synchro.jpg)](File_icon_map_synchro.jpg)
+[![](offline_stub)](File_icon_map_synchro.jpg)
 
 Trigger synchronised to waypoint
 
@@ -25,6 +25,6 @@ See those waypoints types descriptions for details. Game Logic's *OR* type waypo
 
 Retrieved from "<https://community.bistudio.com/wiki?title=2D_Editor:_Synchronization&oldid=369649>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [2D Editor](Category_2D_Editor "Category:2D Editor")
+* [2D Editor](offline_stub "Category:2D Editor")

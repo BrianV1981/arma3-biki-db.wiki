@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
 
 Hover & click on the images for description
 
@@ -16,8 +16,8 @@ Syntax:
 :   point1 vectorDistance point2
 
 Parameters:
-:   point1: [Position3D](Position#introduction-position) or [Position2D](Position#introduction-position) - (since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"), z coordinate is defaulted to 0)
-:   point2: [Position3D](Position#introduction-position) or [Position2D](Position#introduction-position) - (since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"), z coordinate is defaulted to 0)
+:   point1: [Position3D](Position#introduction-position) or [Position2D](Position#introduction-position) - (since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"), z coordinate is defaulted to 0)
+:   point2: [Position3D](Position#introduction-position) or [Position2D](Position#introduction-position) - (since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"), z coordinate is defaulted to 0)
 
 Return Value:
 :   [Number](Number "Number")
@@ -46,7 +46,7 @@ See also:
 :   Posted on 28 Jun, 2014
 
 [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5")
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22") Algorithm:
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22") Algorithm:
 
     Vector1 [=](a___b) [x1,y1,z1];
     Vector2 [=](a___b) [x2,y2,z2];

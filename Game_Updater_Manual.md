@@ -12,14 +12,14 @@ Firstly, you need to have Arma 3 Tools installed correctly. Installation manual 
 
 1. Run Arma 3 Tools from Steam
 2. Find GU on the main form  
-   [![a3ct mainForm.jpg](_wikidata_images_thumb_e_e2_a3ct_mainForm.jpg_200px-a3ct_mainForm.jpg)](offline_stub)
+   [![a3ct mainForm.jpg](offline_stub)](offline_stub)
 
 Then, from GU itself, on the first startup, click ok in the message box telling you GU is not installed and:
 
 1. Type your Steam credentials (leave Steam Guard Code empty) and click "Ok"  
-   [![a3ct gu steamAcc.jpg](_wikidata_images_thumb_4_48_a3ct_gu_steamAcc.jpg_200px-a3ct_gu_steamAcc.jpg)](offline_stub)
+   [![a3ct gu steamAcc.jpg](offline_stub)](offline_stub)
 2. A console window appears, to check your Steam account  
-   [![a3ct gu guardCode.jpg](_wikidata_images_thumb_5_55_a3ct_gu_guardCode.jpg_200px-a3ct_gu_guardCode.jpg)](offline_stub)
+   [![a3ct gu guardCode.jpg](offline_stub)](offline_stub)
    1. If your account is protected by Steam Guard, it will ask you the code that you will find in your emails (sent automatically)
    2. Type the given code and hit ENTER
 3. After a few seconds, the time to check your Steam license, the console window will close itself and the main form of GU should appears
@@ -39,7 +39,7 @@ Once it is installed, there are two forms in which you should have a look.
 
 From the main form of GU, click on "options"
 
-[![a3ct gu options.jpg](_wikidata_images_thumb_0_02_a3ct_gu_options.jpg_200px-a3ct_gu_options.jpg)](offline_stub)
+[![a3ct gu options.jpg](offline_stub)](offline_stub)
 
 * "Select Branch" allows you to select what branch you want to use to install or update
   + In case you want to install, either legacy or RC branch, a access code will be asked. If it is incorrect, the update process will fail.
@@ -51,7 +51,7 @@ From the main form of GU, click on "options"
   + If checked, It will check for errors or corrupted files in the existing data. The update process will be a bit longer but it is the safer method.
   + Otherwise, it will just download the modified data from your version to the newer, without any check on existing files.
 
-[![a3ct gu mainForm.jpg](_wikidata_images_thumb_d_dc_a3ct_gu_mainForm.jpg_200px-a3ct_gu_mainForm.jpg)](offline_stub)
+[![a3ct gu mainForm.jpg](offline_stub)](offline_stub)
 
 In the main form, the only available option is the path to the installation to add or update. By default, this is "...\YourSteamPath\steamapps\common\Arma 3 [development]", change it if needed.
 
@@ -68,7 +68,7 @@ Be careful on your installation path when you change the branch. The main form g
    2. A message box is displayed, click yes to proceed (by clicking "No", the main form will be displayed)
    3. Other questions may be asked
 4. Here you are, just wait until the end of the update process  
-   [![a3ct gu update.jpeg](_wikidata_images_thumb_0_00_a3ct_gu_update.jpeg_200px-a3ct_gu_update.jpeg)](offline_stub)
+   [![a3ct gu update.jpeg](offline_stub)](offline_stub)
    1. If you are using the mobile authenticator, its code will be asked
 5. Once the update done, you can open the installation directory or just exit GU.
 

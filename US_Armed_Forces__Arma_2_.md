@@ -1,4 +1,4 @@
-(Redirected from [US Armed Forces (Arma 2)](index "US Armed Forces (Arma 2)"))  
+(Redirected from [US Armed Forces (Arma 2)](offline_stub "US Armed Forces (Arma 2)"))  
 
 Categories: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")[Armaverse](offline_stub "Category:Armaverse")
 
@@ -83,19 +83,19 @@ The United States Army is main driving force that invades Takistan to stop Colon
 
 ## Main Characters
 
-* [![CPL Howard "Hitman" Drake](/wikidata/images/thumb/4/4e/Arma2_oa_drake.jpg/120px-Arma2_oa_drake.jpg)](offline_stub "CPL Howard \"Hitman\" Drake")
+* [![CPL Howard "Hitman" Drake](offline_stub)](offline_stub "CPL Howard \"Hitman\" Drake")
 
   CPL Howard   
   "Hitman" Drake
-* [![CPT Garry Pierce, callsign "Renegade One"](/wikidata/images/thumb/7/7b/Arma2_oa_pierce.jpg/120px-Arma2_oa_pierce.jpg)](offline_stub "CPT Garry Pierce, callsign \"Renegade One\"")
+* [![CPT Garry Pierce, callsign "Renegade One"](offline_stub)](offline_stub "CPT Garry Pierce, callsign \"Renegade One\"")
 
   CPT Garry Pierce, callsign   
   "Renegade One"
-* [![1LT Ben "Badger" Herrera](/wikidata/images/thumb/0/04/Arma2_oa_herrera.jpg/120px-Arma2_oa_herrera.jpg)](offline_stub "1LT Ben \"Badger\" Herrera")
+* [![1LT Ben "Badger" Herrera](offline_stub)](offline_stub "1LT Ben \"Badger\" Herrera")
 
   1LT Ben   
   "Badger" Herrera
-* [![SFC Terry "Gambler" Graves](/wikidata/images/thumb/e/e0/Arma2_oa_graves.jpg/120px-Arma2_oa_graves.jpg)](offline_stub "SFC Terry \"Gambler\" Graves")
+* [![SFC Terry "Gambler" Graves](offline_stub)](offline_stub "SFC Terry \"Gambler\" Graves")
 
   SFC Terry   
   "Gambler" Graves

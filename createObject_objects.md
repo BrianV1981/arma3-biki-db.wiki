@@ -1,8 +1,8 @@
-(Redirected from [createObject/objects](index "createObject/objects"))  
+(Redirected from [createObject/objects](offline_stub "createObject/objects"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
-Ancillary sub-page of [createSimpleObject](createSimpleObject "createSimpleObject"), listing object models available in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+Ancillary sub-page of [createSimpleObject](createSimpleObject "createSimpleObject"), listing object models available in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ⓘ
 

@@ -4,7 +4,7 @@ Categories: [Take On Helicopters: Editing](offline_stub "Category:Take On Helico
 
 ## Presets
 
-[![](_wikidata_images_thumb_b_bd_UI_InterfaceColors.jpg_200px-UI_InterfaceColors.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Interface Colors menu
 

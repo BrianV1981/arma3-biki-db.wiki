@@ -1,4 +1,4 @@
-< [The Avon Lady](offline_stub "User:The Avon Lady")(Redirected from [The Avon Lady's Sandbox](index "The Avon Lady's Sandbox"))  
+< [The Avon Lady](offline_stub "User:The Avon Lady")(Redirected from [The Avon Lady's Sandbox](offline_stub "The Avon Lady's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

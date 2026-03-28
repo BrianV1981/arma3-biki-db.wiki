@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [DayZ](index "DayZ"))
+(Redirected from [DayZ](offline_stub "DayZ"))
 
-[![dayz store logo.jpg](/wikidata/images/thumb/f/fc/dayz_store_logo.jpg/400px-dayz_store_logo.jpg)](offline_stub)
+[![dayz store logo.jpg](offline_stub)](offline_stub)
 
 Early Access: Dec 16, 2013  
 Released: Dec 13, 2018
@@ -34,16 +34,16 @@ Your choices and your decisions create a gameplay experience that's completely u
 
 ### Gallery
 
-* [![dayz 1.jpg](/wikidata/images/thumb/7/70/dayz_1.jpg/214px-dayz_1.jpg)](offline_stub)
-* [![dayz 2.jpg](/wikidata/images/thumb/c/c3/dayz_2.jpg/214px-dayz_2.jpg)](offline_stub)
-* [![dayz 3.jpg](/wikidata/images/thumb/0/07/dayz_3.jpg/214px-dayz_3.jpg)](offline_stub)
-* [![dayz 4.jpg](/wikidata/images/thumb/0/0b/dayz_4.jpg/214px-dayz_4.jpg)](offline_stub)
+* [![dayz 1.jpg](offline_stub)](offline_stub)
+* [![dayz 2.jpg](offline_stub)](offline_stub)
+* [![dayz 3.jpg](offline_stub)](offline_stub)
+* [![dayz 4.jpg](offline_stub)](offline_stub)
 
 Trailer
 
 ### Getting Started
 
-* [DayZ: Survival](DayZ_Survival "DayZ:Survival")
+* [DayZ: Survival](offline_stub "DayZ:Survival")
 * [DayZ: Server](offline_stub "Category:DayZ: Server")
 * [DayZ: Tutorials](offline_stub "Category:DayZ: Tutorials")
 * [DayZ: Editing](offline_stub "Category:DayZ: Editing")
@@ -65,22 +65,22 @@ The following 16 pages are in this category, out of 16 total.
 
 ### 
 
-* [DayZ:CE: Ambient Spawner](DayZ_CE__Ambient_Spawner "DayZ:CE: Ambient Spawner")
+* [DayZ:CE: Ambient Spawner](offline_stub "DayZ:CE: Ambient Spawner")
 * [DayZ:Contaminated Areas Configuration](DayZ_Contaminated_Areas_Configuration "DayZ:Contaminated Areas Configuration")
-* [DayZ:Diag Menu](DayZ_Diag_Menu "DayZ:Diag Menu")
+* [DayZ:Diag Menu](offline_stub "DayZ:Diag Menu")
 * [DayZ:Error Codes](DayZ_Error_Codes "DayZ:Error Codes")
-* [DayZ:Gameplay Settings](DayZ_Gameplay_Settings "DayZ:Gameplay Settings")
-* [DayZ:Hosting a Linux Server](DayZ_Hosting_a_Linux_Server "DayZ:Hosting a Linux Server")
-* [DayZ:Object Spawner](DayZ_Object_Spawner "DayZ:Object Spawner")
-* [DayZ:Player Spawning Configuration](DayZ_Player_Spawning_Configuration "DayZ:Player Spawning Configuration")
-* [DayZ:Projection Layer](DayZ_Projection_Layer "DayZ:Projection Layer")
-* [DayZ:Server Configuration](DayZ_Server_Configuration "DayZ:Server Configuration")
-* [DayZ:Spawning Gear Configuration](DayZ_Spawning_Gear_Configuration "DayZ:Spawning Gear Configuration")
+* [DayZ:Gameplay Settings](offline_stub "DayZ:Gameplay Settings")
+* [DayZ:Hosting a Linux Server](offline_stub "DayZ:Hosting a Linux Server")
+* [DayZ:Object Spawner](offline_stub "DayZ:Object Spawner")
+* [DayZ:Player Spawning Configuration](offline_stub "DayZ:Player Spawning Configuration")
+* [DayZ:Projection Layer](offline_stub "DayZ:Projection Layer")
+* [DayZ:Server Configuration](offline_stub "DayZ:Server Configuration")
+* [DayZ:Spawning Gear Configuration](offline_stub "DayZ:Spawning Gear Configuration")
 * [Steam](Steam "Steam")
-* [DayZ:Survival](DayZ_Survival "DayZ:Survival")
-* [DayZ:Underground Areas Configuration](DayZ_Underground_Areas_Configuration "DayZ:Underground Areas Configuration")
-* [DayZ:Vehicle Configuration](DayZ_Vehicle_Configuration "DayZ:Vehicle Configuration")
-* [DayZ:Weather Configuration](DayZ_Weather_Configuration "DayZ:Weather Configuration")
+* [DayZ:Survival](offline_stub "DayZ:Survival")
+* [DayZ:Underground Areas Configuration](offline_stub "DayZ:Underground Areas Configuration")
+* [DayZ:Vehicle Configuration](offline_stub "DayZ:Vehicle Configuration")
+* [DayZ:Weather Configuration](offline_stub "DayZ:Weather Configuration")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Category:DayZ&oldid=336172>"
 

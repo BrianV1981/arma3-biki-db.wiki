@@ -1,18 +1,18 @@
-(Redirected from [Arma 3 Assets](index "Arma 3 Assets"))  
+(Redirected from [Arma 3 Assets](offline_stub "Arma 3 Assets"))  
 
 Categories: [CfgVehicles](offline_stub "Category:CfgVehicles")[Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
-[![arma3-o mbt 02 cannon f.jpg](_wikidata_images_thumb_4_42_arma3-o_mbt_02_cannon_f.jpg_200px-arma3-o_mbt_02_cannon_f.jpg)](offline_stub)
-[![arma3-i mrap 03 hmg f.jpg](_wikidata_images_thumb_9_97_arma3-i_mrap_03_hmg_f.jpg_200px-arma3-i_mrap_03_hmg_f.jpg)](offline_stub)
-[![arma3-b heli attack 01 f.jpg](_wikidata_images_thumb_6_61_arma3-b_heli_attack_01_f.jpg_200px-arma3-b_heli_attack_01_f.jpg)](offline_stub)
-[![arma3-c boat civil 01 f.jpg](_wikidata_images_thumb_3_35_arma3-c_boat_civil_01_f.jpg_200px-arma3-c_boat_civil_01_f.jpg)](offline_stub)
-[![arma3-land cargo hq v1 f.jpg](_wikidata_images_thumb_d_de_arma3-land_cargo_hq_v1_f.jpg_200px-arma3-land_cargo_hq_v1_f.jpg)](offline_stub)
+[![arma3-o mbt 02 cannon f.jpg](offline_stub)](offline_stub)
+[![arma3-i mrap 03 hmg f.jpg](offline_stub)](offline_stub)
+[![arma3-b heli attack 01 f.jpg](offline_stub)](offline_stub)
+[![arma3-c boat civil 01 f.jpg](offline_stub)](offline_stub)
+[![arma3-land cargo hq v1 f.jpg](offline_stub)](offline_stub)
   
-[![arma3-icon arifle ak12 arid f ca.png](_wikidata_images_thumb_8_8d_arma3-icon_arifle_ak12_arid_f_ca.png_200px-arma3-icon_arifle_ak12_arid_f_ca.png)](offline_stub)
-[![arma3-gear uav controller rgr ca.png](_wikidata_images_thumb_d_d7_arma3-gear_uav_controller_rgr_ca.png_200px-arma3-gear_uav_controller_rgr_ca.png)](offline_stub)
-[![arma3-icon u c arttshirt 01 v3 f ca.png](_wikidata_images_thumb_9_90_arma3-icon_u_c_arttshirt_01_v3_f_ca.png_200px-arma3-icon_u_c_arttshirt_01_v3_f_ca.png)](offline_stub)
-[![arma3-icon v bandollier blk ca.png](_wikidata_images_thumb_7_7c_arma3-icon_v_bandollier_blk_ca.png_200px-arma3-icon_v_bandollier_blk_ca.png)](offline_stub)
-[![arma3-icon h beret02 ca.png](_wikidata_images_thumb_5_50_arma3-icon_h_beret02_ca.png_200px-arma3-icon_h_beret02_ca.png)](offline_stub)
+[![arma3-icon arifle ak12 arid f ca.png](offline_stub)](offline_stub)
+[![arma3-gear uav controller rgr ca.png](offline_stub)](offline_stub)
+[![arma3-icon u c arttshirt 01 v3 f ca.png](offline_stub)](offline_stub)
+[![arma3-icon v bandollier blk ca.png](offline_stub)](offline_stub)
+[![arma3-icon h beret02 ca.png](offline_stub)](offline_stub)
 
 |  |  |
 | --- | --- |

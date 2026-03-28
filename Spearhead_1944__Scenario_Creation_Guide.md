@@ -1,4 +1,4 @@
-(Redirected from [Spearhead 1944: Scenario Creation Guide](index "Spearhead 1944: Scenario Creation Guide"))  
+(Redirected from [Spearhead 1944: Scenario Creation Guide](offline_stub "Spearhead 1944: Scenario Creation Guide"))  
 
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
@@ -8,7 +8,7 @@ Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 This guide was created by [HeadUp](https://steamcommunity.com/id/h34dup/myworkshopfiles/) and is additionally avaiable as flipbook [here](https://issuu.com/h34dup/docs/arma_3_scenario_editing_guide_the_making_of_the_l)!  
 
-[![spe scenario guide flipbook.jpg](_wikidata_images_thumb_2_23_spe_scenario_guide_flipbook.jpg_250px-spe_scenario_guide_flipbook.jpg)](offline_stub)
+[![spe scenario guide flipbook.jpg](offline_stub)](offline_stub)
 
 You can find the link to the scenario ***The Lock*** [here](https://drive.google.com/file/d/1WuckrMjweG5_av3Lax2YpcKH_OWASsR3).
 
@@ -39,7 +39,7 @@ So, with that, let’s dive into the making of “The Lock” from end-to-end!
 
 ## Step 1: Getting Started
 
-[![spe scenario guide history.jpg](_wikidata_images_thumb_4_43_spe_scenario_guide_history.jpg_1024px-spe_scenario_guide_history.jpg)](offline_stub)
+[![spe scenario guide history.jpg](offline_stub)](offline_stub)
 
 ### Start with the History
 
@@ -63,7 +63,7 @@ Thirdly, bear in mind your own skill level in the Editor. Even if you’re no sc
 
 ### Make a Marker Sketch
 
-[![spe scenario guide sketch 1 bridgehead.jpg](_wikidata_images_thumb_e_e6_spe_scenario_guide_sketch_1_bridgehead.jpg_500px-spe_scenario_guide_sketch_1_bridgehead.jpg)](offline_stub) [![spe scenario guide sketch 2 droueries.jpg](_wikidata_images_thumb_2_20_spe_scenario_guide_sketch_2_droueries.jpg_500px-spe_scenario_guide_sketch_2_droueries.jpg)](offline_stub)
+[![spe scenario guide sketch 1 bridgehead.jpg](offline_stub)](offline_stub) [![spe scenario guide sketch 2 droueries.jpg](offline_stub)](offline_stub)
 
 OK enough about ideation, let’s have some fun and put “pen to paper” by creating a marker sketch. Here are a few marker sketches I came up with for the Carentan terrain for example.
 
@@ -71,7 +71,7 @@ As you can see, the marker sketches include information about the starting posit
 
 You should be able to account for the entire scenario in your marker sketch, from start to finish. And while you don’t necessarily need to account for every detail now, you should have some idea of how the entire scenario is meant to play out. You don’t want to be in a position where you’ve created the entire scenario, spent maybe hours testing and adjusting, but haven’t figured out how it will end.
 
-[![spe scenario guide sketch lock.jpg](_wikidata_images_thumb_7_75_spe_scenario_guide_sketch_lock.jpg_1024px-spe_scenario_guide_sketch_lock.jpg)](offline_stub)
+[![spe scenario guide sketch lock.jpg](offline_stub)](offline_stub)
 
 Above is my marker sketch for The Lock. As you can see, I have the starting location, which would later change as I determined a better location later in the process -- and that’s totally fine, the marker sketch is not intended to be the end-all be-all for your scenario, it’s just supposed to help you stay clear, focused, and organized. I have marked each task I plan to include, both required, and optional, and the basic sequence of the tasks. I have marked the anticipated player movements, as well as key enemy movements if applicable.
 
@@ -163,7 +163,7 @@ So, now that we have the skeletons for the basic script files and are able to te
 
 As a professional designer during my working hours, I use a lot of creative tools on a daily basis, and have become painfully familiar with the need to have a project well-organized into named layers that have a clear and consistent hierarchy. Not only does it help keep things really organized and clear, so that you can open a project back up years later and still know where to find something, but having clearly named and well-organized layers in the editor is how we will manage huge numbers of units that, if all simulated at once, would quickly tank performance, or even risk crashing the game. By smartly managing everything in layers, you can ensure players always have lots of action taking place but aren’t leaving stuff they can’t see or interact with to hog precious CPU.
 
-[![spe scenario guide layers.png](_wikidata_images_8_8b_spe_scenario_guide_layers.png)](offline_stub)
+[![spe scenario guide layers.png](offline_stub)](offline_stub)
 
 As you may have noticed, I am using "SPE_" frequently as a prefix to help make clear any and all custom variable names. We did this out of necessity for the CDLC, I am doing this optionally for my own unofficial projects simply because it helps me stay organized and clear on what I have input into the system. In addition to the prefix, I am trying to include in all custom names, a little detail on what the thing is, for example:
 
@@ -230,7 +230,7 @@ The basic components of a task in the editor will be:
 * SPE_trig_taskSetSucceed_x this trigger controls the conditions to complete the trigger, you might separately add triggers and modules for task failure
 * SPE_sys_taskSetSucceed_x this is the Intel / Set Task Status module that allows you to sync it to both the taskCreate module and the taskSetSucceed trigger to use those conditions to complete the sync’ed task
 
-[![spe scenario guide tasks.jpg](_wikidata_images_thumb_1_1c_spe_scenario_guide_tasks.jpg_1024px-spe_scenario_guide_tasks.jpg)](offline_stub)
+[![spe scenario guide tasks.jpg](offline_stub)](offline_stub)
 
 I keep all of my task modules in a layer within SPE_l_Systems, called SPE_l_Task_Systems, and all my task triggers in the SPE_l_Triggers layer (rather than together w/ the other systems), how you do it is totally up to you.
 
@@ -293,7 +293,7 @@ At a minimum, you should consider VO lines to cover the following:
 
 I was pretty surprised at how the bot’s Mason voice sounded, even with just the free default tone (ttsmaker offers different emotions, such as anger, or fear, for a paid subscription). While it sounded believable enough, I intended for most of these lines to sound as if they’re coming over radio. While Arma 3 does have some radio effect that can be applied, it isn’t quite as simple to script, nor does it sound authentic as it sounds more modern and anachronistic to the WWII setting. I’m no sound engineer, but I know how to use Audacity and freesound.org to give these sound files I got off ttsmaker a radio effect that resembled older radio transmissions. Here’s what I did from here:
 
-[![spe scenario guide audacity.png](_wikidata_images_thumb_7_77_spe_scenario_guide_audacity.png_1024px-spe_scenario_guide_audacity.png)](offline_stub)
+[![spe scenario guide audacity.png](offline_stub)](offline_stub)
 
 Open Audacity (you can download it for free if you don’t have it)
 Open your voice file in Audacity
@@ -345,7 +345,7 @@ Do I name groups and units like this before I do anything else like add more uni
 Group Composition and Formation
 For [Spearhead 1944](Spearhead_1944 "Spearhead 1944"), as a mission making standard, we aimed for infantry groups of no more than 4 units unless they are either static units (eg. defenders that have their AI path disabled) or have some special purpose. In addition, we almost always had these 4-man units in Diamond formation, as this appeared the most effective for combat situations in Arma 3. Sadly, the historically common formations of lines, columns, and staggered columns simply don’t perform as well in the engine.
 
-[![spe scenario guide units.jpg](_wikidata_images_thumb_9_91_spe_scenario_guide_units.jpg_1024px-spe_scenario_guide_units.jpg)](offline_stub)
+[![spe scenario guide units.jpg](offline_stub)](offline_stub)
 
 You should then consider the types of units you add to the group, which should reflect the role of the group. SPE and SPEX offer a ton of options for different classes of units, not only for special weapons but assistants and ammo bearers as well. You can refer to historical sources to learn more about how the Allied and Axis armies used various types of infantry formations. Consider the following types of group roles for your missions:
 
@@ -364,7 +364,7 @@ Patrols (using the handy Patrol module added in SPE 1.1)
 Unit Detailing
 The fun doesn’t stop with the mere selection of classes. SPE and SPEX offer a wealth of loadout customization options that can take your units from either a generic or even potentially historically inaccurate loadout to one that more closely reflects the specific units you are rendering. While it’s not an exhaustive selection, the inclusion of texture templates enable players to create their own custom textures, some of which are available on the Workshop. This is actually one of my favorite parts. Seek out historical photos or illustrations of your sources and go the extra mile.
 
-[![spe scenario guide loadout.jpg](_wikidata_images_thumb_1_12_spe_scenario_guide_loadout.jpg_1024px-spe_scenario_guide_loadout.jpg)](offline_stub)
+[![spe scenario guide loadout.jpg](offline_stub)](offline_stub)
 
 For example, the 101st Airborne Units in the Editor are equipped by default with the 502 PIR variants of the airborne helmets. In “The Lock,” I intend to depict the 501st PIR, so I must go into (nearly) every loadout and ensure the helmets are swapped to 501st. There are, of course, easy ways to do this by script, so whatever works.
 
@@ -402,7 +402,7 @@ In addition to both static and patrolling units, I will often place units that h
 
 As for where to place units, this is one way to achieve remarkably varied results, depending on many factors, including the terrain, available CPU, and player/AI behavior. Where you place the units, especially static units, matters a lot! I developed a reputation, even before working on [Spearhead 1944](Spearhead_1944 "Spearhead 1944"), with many of my [S.O.G. Prairie Fire](S.O.G._Prairie_Fire "S.O.G. Prairie Fire") missions, for brutal placement of ambushers in every inconvenient corner. I spend a fair amount of time in the editor not only imagining the story of my protagonists, but also thinking in detail about enemy presence, direction of movement, and motivation. I also utilize the “Presence” attribute for the majority of AI combat units to add an element of randomness and improve replayability factor, most of the time setting unit probability of presence to simple values like 25%, 33%, 50%, 66%, or 75%. Of course, many units should be present every time, but I will often place turrets, mines, and other threats randomly.
 
-[![spe scenario guide vantage.jpg](_wikidata_images_thumb_a_ad_spe_scenario_guide_vantage.jpg_1024px-spe_scenario_guide_vantage.jpg)](offline_stub)
+[![spe scenario guide vantage.jpg](offline_stub)](offline_stub)
 
 As for placement, it’s really helpful to refer to historical accounts. There are diagrams of how the Axis used the labyrinthine hedgerows to devastating effect, placing machine guns in the corners to provide overlapping fields of fire. While sometimes this proves simply too effective for AI, or frustrating for players, it pays to pay close attention to the available military fortifications already present on the map, and to create similar sorts of fortifications in the field to add a unique challenge to your scenario. I’ll go into more detail about prop placement next.
 
@@ -419,7 +419,7 @@ An airborne supply container prop for the objective to locate and retrieve it
 An oil canister for an objective to locate and return it to the engineer in order to unlock a 4x4 patrol vehicle for the player to use
 Mission props should always have a variable name, as they will often need to be targeted by task-related triggers. They should be placed in a separate layer apart from other props so that they can be easily found within the entities pane of the editor.
 
-[![spe scenario guide props.jpg](_wikidata_images_thumb_3_30_spe_scenario_guide_props.jpg_1024px-spe_scenario_guide_props.jpg)](offline_stub)
+[![spe scenario guide props.jpg](offline_stub)](offline_stub)
 
 ### Supply Props
 

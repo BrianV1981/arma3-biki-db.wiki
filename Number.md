@@ -127,7 +127,7 @@ Floating-point formats are designed so that the density of floating-point number
 
 ## String Number Formats
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 Some config entries or script parameters support receiving numbers as a string.  
 These string formats are Case-Sensitive!
 

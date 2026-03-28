@@ -6,7 +6,7 @@ A comment is an annotation in the scenario. It is a virtual entity which only ex
 
 To place a comment, click the **right mouse button** on an empty space and select the **Place Comment** option. This will create the comment and open its [attributes editing window](Eden_Editor__Entity_Attributes "Eden Editor: Entity Attributes"), where you can set a title and a tooltip.
 
-[![3den comment.gif](/wikidata/images/8/86/3den_comment.gif)](offline_stub)
+[![3den comment.gif](offline_stub)](offline_stub)
 
 ## Editing Comments
 

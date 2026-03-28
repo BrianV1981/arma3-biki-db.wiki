@@ -31,11 +31,11 @@ Personal use means **for oneself only**. Personal use does **not** cover group u
 
 ## Bohemia Interactive
 
-[![Arma Reforger](/wikidata/images/thumb/6/69/armareforger-symbol_black.png/48px-armareforger-symbol_black.png)](offline_stub "Arma Reforger")
+[![Arma Reforger](offline_stub)](offline_stub "Arma Reforger")
 
 For Arma Reforger, see [Workbench](offline_stub "Category:Arma Reforger/Modding/Official Tools")'s [EULA](https://store.steampowered.com/eula/1874910_eula_1) and its [FAQ](https://reforger.armaplatform.com/news/eula-faq).
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Important:**  
  Regarding BI Tools usage, **anything that went through [BI Tools](offline_stub "Category:Official Tools") can NOT be sold** by default, without **express authorisation** from Bohemia Interactive.
@@ -63,7 +63,7 @@ See [BITools EULA](End_User_License_Agreement_for_BI_s_Tools "End User License A
 See also:
 
 * [Meta:General disclaimer](Meta_General_disclaimer "Meta:General disclaimer")
-* [Bohemia Interactive Community:Guidelines](Bohemia_Interactive_Community_Guidelines "Bohemia Interactive Community:Guidelines")
+* [Bohemia Interactive Community:Guidelines](offline_stub "Bohemia Interactive Community:Guidelines")
 
 ### Arma
 
@@ -90,7 +90,7 @@ See also:
 In a general manner, companies do not agree to usage of their Intellectual Property without a license agreement.
 Here are some licenses detailed **for a free, non-commercial use**.
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Important:**  
  Please note that this table is provided **as an assistance** and should in no way be considered a legal reference.  
@@ -119,8 +119,8 @@ This table was last updated on **2024-05-30** and may be obsolete at the time of
 | [Halo](https://www.halowaypoint.com/) | [Microsoft Studios](https://www.microsoft.com/) | [Dev Rules](https://www.xbox.com/en-US/developers/rules) | *Seems* to be accepted | N/A |
 | Marvel Comics | [The Walt Disney Company Marvel](https://www.disneystudiolicensing.com/who-do-i-contact-to-license-content-from-marvel-films/) | * [Walt Disney Studios Licensing](https://www.disneystudiolicensing.com/) * [Terms of Use](https://disneytermsofuse.com/english/) | No | [Contact info 1](https://www.disneystudiolicensing.com/who-do-i-contact-to-license-content-from-marvel-films/)  [Contact info 2](https://www.marvel.com/help/category/11) |
 | [Metal Gear Solid](https://www.metalgearsolid.com/) | [Konami](https://www.konami.com/) | N/A | Unknown | N/A |
-| [SCP Foundation](http://www.scpwiki.com/) | [SCP wiki](http://www.scpwiki.com/) | [SCP Licensing Guide](http://www.scpwiki.com/licensing-guide) ([CC-BY-SA](https://creativecommons.org/licenses/by-sa/2.0/)) | *Seems* to be tolerated  [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") **not** to be uploaded to [Steam](Steam "Steam")'s Workshop as it would go against EULA  [armareforger-symbol black.png](offline_stub "Category:Arma Reforger/Version 1.0.0") [1.0.0](offline_stub "Category:Arma Reforger/Version 1.0.0 (page does not exist)") [Workshop](Arma_Reforger_Workshop "Arma Reforger:Workshop") upload is OK with a custom license | [Contact info](http://05command.wikidot.com/license-experts-main) |
-| [S.T.A.L.K.E.R](https://www.stalker-game.com/) | [GSC Game](https://www.gsc-game.com/) | * [EULA](https://www.gsc-game.com/eula/) * [Fan Content Creation Guidelines](https://www.gsc-game.com/guidelines/) | No | [support@gsc-game.com](mailto:support@gsc-game.com)  [legal@gsc-game.com](mailto:legal@gsc-game.com) |
+| [SCP Foundation](http://www.scpwiki.com/) | [SCP wiki](http://www.scpwiki.com/) | [SCP Licensing Guide](http://www.scpwiki.com/licensing-guide) ([CC-BY-SA](https://creativecommons.org/licenses/by-sa/2.0/)) | *Seems* to be tolerated  [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") **not** to be uploaded to [Steam](Steam "Steam")'s Workshop as it would go against EULA  [armareforger-symbol black.png](offline_stub "Category:Arma Reforger/Version 1.0.0") [1.0.0](offline_stub "Category:Arma Reforger/Version 1.0.0 (page does not exist)") [Workshop](offline_stub "Arma Reforger:Workshop") upload is OK with a custom license | [Contact info](http://05command.wikidot.com/license-experts-main) |
+| [S.T.A.L.K.E.R](https://www.stalker-game.com/) | [GSC Game](https://www.gsc-game.com/) | * [EULA](https://www.gsc-game.com/eula/) * [Fan Content Creation Guidelines](https://www.gsc-game.com/guidelines/) | No | [support@gsc-game.com](offline_stub)  [legal@gsc-game.com](offline_stub) |
 | [Stargate](https://www.mgm.com/franchise/stargate) | [Metro-Goldwyn-Mayer Studios](https://www.mgm.com/) | N/A | No | N/A |
 | [Starship Troopers](http://www.starshiptroopers.com/) | [Sony Pictures Home Entertainement](https://www.sonypictures.com/) | N/A | Unknown | N/A |
 | [Star Trek](https://www.startrek.com/) | [CBS Entertainment](https://intl.startrek.com/licensees) | [Terms of Use](https://cbsinteractive.com/legal/cbsi/terms-of-use/) | *Seems* to be tolerated | N/A |
@@ -134,7 +134,7 @@ You may already have a "no", but all you risk is a "yes"!
 
 ## Frequently Asked Questions
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Important:**  
  Please note that this FAQ is provided **as an assistance** and should in no way be considered a legal reference.  

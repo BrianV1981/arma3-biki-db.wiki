@@ -1,4 +1,4 @@
-(Redirected from [User Interface Macros](index "User Interface Macros"))  
+(Redirected from [User Interface Macros](offline_stub "User Interface Macros"))  
 
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 

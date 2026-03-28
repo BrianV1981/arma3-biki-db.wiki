@@ -1,4 +1,4 @@
-(Redirected from [PositionASL](index "PositionASL"))  
+(Redirected from [PositionASL](offline_stub "PositionASL"))  
 
 Category: [Arrays](offline_stub "Category:Arrays")
 
@@ -10,7 +10,7 @@ Positions in Arma games are always represented as [arrays](Array "Array"). There
 On the map and on the terrain, the X-axis runs from west to east and the Y-axis runs from south to north. The origin [0, 0] is (usually) located in the bottom left corner.  
 While the Z-coordinate is always the height/altitude, the point relative to which that height is measured depends on the specific position format (see [Types](#types) below).
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 Since Arma 3 v1.94: X, Y and Z are limited to values between -50km and +500km. Using any **setPos*** command with values greater than that will [clamp](https://en.wikipedia.org/wiki/Clamping_(graphics)) the value to within these boundaries, not throwing any errors. e.g:
 
@@ -25,7 +25,7 @@ See:
 
 ## Types
 
-[![](/wikidata/images/thumb/2/23/position.jpg/400px-position.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 A comparison of most common formats, where each curve shows the reference height (Z = 0) for that format. Notice that the ASL format is absolute, i.e. its reference height doesn't change from one place to another, unlike other formats. For example, an object on a mountain and an object at the bottom of the sea both have an ATL height equal to 0.
 
@@ -97,7 +97,7 @@ Z is the same as in [PositionASLW](Position#positionaslw-position) when over sea
 
 Over land, Z is measured as height over terrain level minus the height of surface over terrain level underneath. If such surface exists and is counted in, the resulting Z becomes 0.
 
-[![](/wikidata/images/7/78/z.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Obtaining Z for a unit standing on a rock
 

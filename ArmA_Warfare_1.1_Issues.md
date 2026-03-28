@@ -1,4 +1,4 @@
-(Redirected from [ArmA Warfare/1.1/Issues](index "ArmA Warfare/1.1/Issues"))
+(Redirected from [ArmA Warfare/1.1/Issues](offline_stub "ArmA Warfare/1.1/Issues"))
 
 <<[ArmA Warfare/1.1](ArmA_Warfare_1.1 "ArmA Warfare/1.1")
 

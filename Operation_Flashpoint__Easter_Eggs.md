@@ -4,7 +4,7 @@ In Operation Flashpoint and Operation Flashpoint: Resistance there are quite a f
 
 ## Christmas Trees
 
-[![](_wikidata_images_thumb_6_6a_EveronEj53.jpg_150px-EveronEj53.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Christmas Tree Easter Egg
 
@@ -43,7 +43,7 @@ class CfgVehicles
 
 ## Lenin photo in guardpost
 
-[![](_wikidata_images_thumb_d_d2_MaldenFi17.jpg_150px-MaldenFi17.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Lenin Easter Egg
 
@@ -51,7 +51,7 @@ In the guardpost building you can see through a small opening, a photo of [Lenin
 
 ## Poster of Stalin
 
-[![](_wikidata_images_thumb_b_be_Stalin.jpg_150px-Stalin.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Stalin Easter Egg
 
@@ -59,7 +59,7 @@ In the barracks buildings found on [Kolgujev](Kolgujev "Kolgujev"), in the hallw
 
 ## Static Artillery
 
-[![](_wikidata_images_thumb_b_ba_arty.jpg_150px-arty.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Artillery Easter Egg
 
@@ -67,7 +67,7 @@ Perhaps this object is just decoration or did **BI** plan to have it in OFP but 
 
 ## Man with Briefcase?
 
-[![](_wikidata_images_thumb_e_e3_Bistudio_egg.jpeg_150px-Bistudio_egg.jpeg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Special BIS page
 
@@ -80,7 +80,7 @@ Above the wheels of the Hummer you can see **"DnA"**, **"Sith"**, **"AnG"** & **
 
 ## Mysterious Stonehenge
 
-[![](_wikidata_images_thumb_1_14_ofp.egg.stonehenge.jpg_150px-ofp.egg.stonehenge.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Malden Stonehenge
 
@@ -93,7 +93,7 @@ This one is quite scary, you can see an evil smiling face on the poster between 
 
 ## Elevator Shaft Text
 
-[![](_wikidata_images_thumb_a_a1_OFP-R_Easter_Egg_Nogova_elevator_shaft_1.jpg_150px-OFP-R_Easter_Egg_Nogova_elevator_shaft_1.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Graffiti
 

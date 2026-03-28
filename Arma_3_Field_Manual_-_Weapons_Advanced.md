@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Field Manual - Weapons Advanced](index "Arma 3 Field Manual - Weapons Advanced"))  
+(Redirected from [Arma 3 Field Manual - Weapons Advanced](offline_stub "Arma 3 Field Manual - Weapons Advanced"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 
@@ -23,7 +23,7 @@ M6 SLAM Mine and Claymore Charge are directional explosives with a narrow arc of
 To disarm an explosive, you have to be an **Explosives expert** or an **Engineer**, have a **Toolkit** and know the location of the explosive.
 
 * Crawl **[Z]** to the explosive.
-* Select **Disarm**[![a3 fm ico off.png](_wikidata_images_thumb_9_99_a3_fm_ico_off.png_24px-a3_fm_ico_off.png)](offline_stub) from the action menu.
+* Select **Disarm**[![a3 fm ico off.png](offline_stub)](offline_stub) from the action menu.
 
 WARNING: if you don't approach the explosive carefully in a prone position, it will detonate.
 

@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Custom Info](index "Arma 3 Custom Info"))  
+(Redirected from [Arma 3 Custom Info](offline_stub "Arma 3 Custom Info"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -8,7 +8,7 @@ Forum topic: [Main thread](https://forums.bistudio.com/topic/200468-jets-custom-
 
 ## User Interface
 
-[![Arma 3 Custom Info overview.jpeg](_wikidata_images_thumb_e_ec_Arma_3_Custom_Info_overview.jpeg_450px-Arma_3_Custom_Info_overview.jpeg)](offline_stub)
+[![Arma 3 Custom Info overview.jpeg](offline_stub)](offline_stub)
 
 ### Action keybinds (default)
 

@@ -1,4 +1,4 @@
-(Redirected from [Multiplayer scripting](index "Multiplayer scripting"))  
+(Redirected from [Multiplayer scripting](offline_stub "Multiplayer scripting"))  
 
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 
@@ -13,7 +13,7 @@ It features three parts:
 
 ## The basics
 
-[![](/wikidata/images/thumb/1/16/network_client-server.png/300px-network_client-server.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Client-Server relationship
 
@@ -86,7 +86,7 @@ See also:
 
 ⓘ
 
-Before [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.99") [1.99](offline_stub "Category:Introduced with Operation Flashpoint version 1.99") and the backport of [isServer](isServer "isServer"), the server could be identified by placing a [Game Logic](Game_Logic "Game Logic") in the editor (that would always remain local to the server), then using the following: <local> myLogic.
+Before [![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.99") [1.99](offline_stub "Category:Introduced with Operation Flashpoint version 1.99") and the backport of [isServer](isServer "isServer"), the server could be identified by placing a [Game Logic](Game_Logic "Game Logic") in the editor (that would always remain local to the server), then using the following: <local> myLogic.
 
 | Targeted machine | Operation Flashpoint | Armed Assault | Arma 2 | Arma 3 |
 | --- | --- | --- | --- | --- |
@@ -103,11 +103,11 @@ Before [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)
 * If you want to know if the current machine is a server (Dedicated Server or Player Server), use [isServer](isServer "isServer").
 * If you want to know if the current machine has a player (Player Server included), use [hasInterface](hasInterface "hasInterface").
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 Since Arma 3, a server-only init file is available: **initServer.sqf** (see [Event Scripts](Event_Scripts "Event Scripts"))
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 **[BIS_fnc_getNetMode](BIS_fnc_getNetMode "BIS fnc getNetMode")** can be used to have a string value representing the local machine status ("DedicatedServer", "Server", "HeadlessClient", "Client", "SinglePlayer" ).  
 This function doesn't make the JIP distinction and should be used along [didJIP](didJIP "didJIP").
@@ -136,7 +136,7 @@ This function doesn't make the JIP distinction and should be used along [didJIP]
 * locality will change from server to client when a player gets in an empty vehicle
 * locality can also change in the event of a [Team Switch](Team_Switch "Team Switch") or usage of [selectPlayer](selectPlayer "selectPlayer")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 Since Arma 3 the ["Local" Event Handler](Arma_3__Event_Handlers#local-arma-3-event-handlers) triggers when an object's locality is changed.
 
@@ -234,7 +234,7 @@ This sends the variable name and value to the clients.
 
 Available since Arma 2, the **public** version of the [setVariable](setVariable "setVariable") command (alternative syntax) allows you to store a variable into an object and spread this variable across the network.
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 In Arma 3 it is possible to broadcast the [nil](nil "nil") value, thus deleting the variable from the target.
 
@@ -269,11 +269,11 @@ A client state is the client's connection state. It can be obtained with [getCli
 | 11 | "GAME FINISHED" | Game was finished |
 | 12 | "DEBRIEFING READ" | Debriefing read, ready to continue with next mission |
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 ## Join In Progress
 
-[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")
+[![ofpe logo.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")
 
 **Join In Progress** (JIP) is the ability for a player to connect while a game is running, unlike in Operation Flashpoint where one had to wait for the game to be over.  
 It was introduced in [Operation Flashpoint: Elite](offline_stub "Category:Operation Flashpoint: Elite") on Xbox and [Armed Assault](offline_stub "Category:ArmA: Armed Assault") on PC.

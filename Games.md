@@ -1,4 +1,4 @@
-(Redirected from [Games](index "Games"))
+(Redirected from [Games](offline_stub "Games"))
 
 ### Main Menu
 

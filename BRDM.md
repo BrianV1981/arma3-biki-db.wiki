@@ -34,14 +34,14 @@ The BRDM was released with a patch after the first launch of Operation Flashpoin
 
 ## Gallery
 
-* [![BRDM-2 (Armed Assault)](_wikidata_images_thumb_c_c8_Brdm2.jpg_120px-Brdm2.jpg)](offline_stub "BRDM-2 (Armed Assault)")
+* [![BRDM-2 (Armed Assault)](offline_stub)](offline_stub "BRDM-2 (Armed Assault)")
 
   BRDM-2 (Armed Assault)
-* [![BRDM-2 ATGM (Armed Assault)](_wikidata_images_thumb_a_ac_Brdm2_atgm.jpg_120px-Brdm2_atgm.jpg)](offline_stub "BRDM-2 ATGM (Armed Assault)")
+* [![BRDM-2 ATGM (Armed Assault)](offline_stub)](offline_stub "BRDM-2 ATGM (Armed Assault)")
 
   BRDM-2 ATGM  
   (Armed Assault)
-* [![BRDM-2 (Armed Assault)](_wikidata_images_thumb_b_b1_BRDM2_MG01.jpg_120px-BRDM2_MG01.jpg)](offline_stub "BRDM-2 (Armed Assault)")
+* [![BRDM-2 (Armed Assault)](offline_stub)](offline_stub "BRDM-2 (Armed Assault)")
 
   BRDM-2 (Armed Assault)
 

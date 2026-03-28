@@ -1,4 +1,4 @@
-(Redirected from [ArmA Beta Patch 1.16](index "ArmA Beta Patch 1.16"))  
+(Redirected from [ArmA Beta Patch 1.16](offline_stub "ArmA Beta Patch 1.16"))  
 
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 

@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Ylands](index "Ylands"))
+(Redirected from [Ylands](offline_stub "Ylands"))
 
-[![Ylands 3D Logo.png](/wikidata/images/thumb/f/ff/Ylands_3D_Logo.png/350px-Ylands_3D_Logo.png)](offline_stub)
+[![Ylands 3D Logo.png](offline_stub)](offline_stub)
 
 Early Access: Dec 06, 2017  
 Released: Dec 05, 2019
@@ -23,20 +23,20 @@ Ylands is being continuously supported with regular updates. The **2022** roadma
 
 ### Gallery
 
-* [![ylands 1.jpg](/wikidata/images/thumb/5/55/ylands_1.jpg/214px-ylands_1.jpg)](offline_stub)
-* [![ylands 2.jpg](/wikidata/images/thumb/c/c7/ylands_2.jpg/214px-ylands_2.jpg)](offline_stub)
-* [![ylands 3.jpg](/wikidata/images/thumb/4/40/ylands_3.jpg/214px-ylands_3.jpg)](offline_stub)
-* [![ylands 4.jpg](/wikidata/images/thumb/9/94/ylands_4.jpg/214px-ylands_4.jpg)](offline_stub)
+* [![ylands 1.jpg](offline_stub)](offline_stub)
+* [![ylands 2.jpg](offline_stub)](offline_stub)
+* [![ylands 3.jpg](offline_stub)](offline_stub)
+* [![ylands 4.jpg](offline_stub)](offline_stub)
 
 Trailer
 
 ### Getting Started
 
 * [Ylands:Basic Controls and Mechanics](Ylands_Basic_Controls_and_Mechanics "Ylands:Basic Controls and Mechanics")
-* [Ylands:Games](Ylands_Games "Ylands:Games")
+* [Ylands:Games](offline_stub "Ylands:Games")
 * [Editor](Ylands_Editor "Ylands:Editor")
-* [Ylands:Exploration](Ylands_Exploration "Ylands:Exploration")
-* [Ylands:Shop](Ylands_Shop "Ylands:Shop")
+* [Ylands:Exploration](offline_stub "Ylands:Exploration")
+* [Ylands:Shop](offline_stub "Ylands:Shop")
 * [Monetization](Ylands_Monetization_description "Ylands:Monetization description")
 
 ### Social Media

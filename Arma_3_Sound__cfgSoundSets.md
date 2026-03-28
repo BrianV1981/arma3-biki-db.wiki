@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sound: cfgSoundSets](index "Arma 3 Sound: cfgSoundSets"))  
+(Redirected from [Arma 3 Sound: cfgSoundSets](offline_stub "Arma 3 Sound: cfgSoundSets"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

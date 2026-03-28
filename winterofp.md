@@ -1,8 +1,8 @@
-(Redirected from [winterofp](index "winterofp"))  
+(Redirected from [winterofp](offline_stub "winterofp"))  
 
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
-[![winterofp banner.gif](/wikidata/images/6/65/winterofp_banner.gif)](offline_stub)
+[![winterofp banner.gif](offline_stub)](offline_stub)
 
 ## Introduction
 

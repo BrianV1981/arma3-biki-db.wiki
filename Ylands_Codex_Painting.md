@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Painting](index "Ylands Codex Painting"))
+(Redirected from [Ylands Codex Painting](offline_stub "Ylands Codex Painting"))
 
 All items in the world around you can be painted by Paintgun, include flora.
 

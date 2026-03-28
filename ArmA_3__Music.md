@@ -1,4 +1,4 @@
-(Redirected from [ArmA 3: Music](index "ArmA 3: Music"))  
+(Redirected from [ArmA 3: Music](offline_stub "ArmA 3: Music"))  
 
 Category: [Arma 3](offline_stub "Category:Arma 3")
 

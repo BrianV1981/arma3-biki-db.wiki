@@ -1,4 +1,4 @@
-< [Canalien](offline_stub "User:Canalien")(Redirected from [Canalien's Sandbox](index "Canalien's Sandbox"))  
+< [Canalien](offline_stub "User:Canalien")(Redirected from [Canalien's Sandbox](offline_stub "Canalien's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

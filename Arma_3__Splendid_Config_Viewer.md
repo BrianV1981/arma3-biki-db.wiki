@@ -2,7 +2,7 @@ Category: [Arma 3](offline_stub "Category:Arma 3")
 
 The Splendid™ Config Viewer is a way to access the contents of the game's current config.
 
-[![](_wikidata_images_thumb_3_33_Config_Viewer.png_300px-Config_Viewer.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The Splendid™ Config Viewer's UI in Arma 3.
 

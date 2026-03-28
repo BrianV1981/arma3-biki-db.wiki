@@ -1,4 +1,4 @@
-(Redirected from [HTML-Files](index "HTML-Files"))  
+(Redirected from [HTML-Files](offline_stub "HTML-Files"))  
 
 Category: [ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")
 

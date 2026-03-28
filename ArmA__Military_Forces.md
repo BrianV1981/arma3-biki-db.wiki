@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Military Forces](index "ArmA: Military Forces"))  
+(Redirected from [ArmA: Military Forces](offline_stub "ArmA: Military Forces"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
@@ -10,7 +10,7 @@ The following military forces are just a proposal! See it as a try to get an ide
 
 ## Royal Army Corps Sahrani (RACS)
 
-[![Arma te kg.png](_wikidata_images_1_11_Arma_te_kg.png)](offline_stub)
+[![Arma te kg.png](offline_stub)](offline_stub)
 
 | **Brigade** | **Unit** | **Peace** | **War** |
 | --- | --- | --- | --- |
@@ -305,7 +305,7 @@ After the war south sahrani (KSS) took control of northern part (DRS) and the na
 
 ## Sahrani Liberation Army (SLA)
 
-[![Arma te vk en.png](_wikidata_images_a_a9_Arma_te_vk_en.png)](offline_stub)
+[![Arma te vk en.png](offline_stub)](offline_stub)
 
 * **Defence Command / DC**
   + **2. Mech Bataillon / 2.MechB**

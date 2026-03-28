@@ -1,4 +1,4 @@
-(Redirected from [Arma 2 OA: Infantry](index "Arma 2 OA: Infantry"))  
+(Redirected from [Arma 2 OA: Infantry](offline_stub "Arma 2 OA: Infantry"))  
 
 Category: [Arma 2: Operation Arrowhead: Reference Lists](offline_stub "Category:Arma 2: Operation Arrowhead: Reference Lists")
 

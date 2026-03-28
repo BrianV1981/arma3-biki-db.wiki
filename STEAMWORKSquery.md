@@ -1,4 +1,4 @@
-(Redirected from [STEAMWORKSquery](index "STEAMWORKSquery"))  
+(Redirected from [STEAMWORKSquery](offline_stub "STEAMWORKSquery"))  
 
 Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 

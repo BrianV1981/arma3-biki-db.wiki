@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Crafting panel](index "Ylands Codex Crafting panel"))
+(Redirected from [Ylands Codex Crafting panel](offline_stub "Ylands Codex Crafting panel"))
 
 Crafting panel shows all items recipes in the game, divided by categories. The crafting formulas become known once you've had all the ingredients in your inventory at some point (not necessarily at the same time).
 

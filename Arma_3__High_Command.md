@@ -1,6 +1,6 @@
 Category: [Arma 3: Editor Modules](offline_stub "Category:Arma 3: Editor Modules")
 
-[![Arma 2: Operation Arrowhead](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_48px-A2_OA_Logo.png)](offline_stub "Arma 2: Operation Arrowhead")
+[![Arma 2: Operation Arrowhead](offline_stub)](offline_stub "Arma 2: Operation Arrowhead")
 
 For the **Arma 2** and **Arma 2: Operation Arrowhead** version see [High Command](High_Command "High Command").
 
@@ -16,7 +16,7 @@ High Command (HC) allows the player to slip into the role of a commander. Instea
 6. Place one group for every **High Command - Subordinate** module. Any group type will do e.g., Sentry, Fire Team, Weapon Team, tank platoon
 7. Synchronize each group with one of the previously placed modules.
 
-[![A3 HighCommand Layout.png](_wikidata_images_thumb_e_e0_A3_HighCommand_Layout.png_800px-A3_HighCommand_Layout.png)](offline_stub)
+[![A3 HighCommand Layout.png](offline_stub)](offline_stub)
 
 ### Additional Information
 
@@ -26,23 +26,23 @@ High Command (HC) allows the player to slip into the role of a commander. Instea
 
 After pressing the **preview** button, you take control over the groups by pressing `Left Ctrl` + `Space` or the `App Menu` key. The *command bar* will now display the groups. Select them with `F1` to `F...` and give them orders.
 
-[![A3 HighCommand CommandMenu.png](_wikidata_images_thumb_6_61_A3_HighCommand_CommandMenu.png_800px-A3_HighCommand_CommandMenu.png)](offline_stub)
+[![A3 HighCommand CommandMenu.png](offline_stub)](offline_stub)
 
 ### Requesting a SITREP
 
 To request a SITREP, select a group with `F1` to `F...`, press `0` and then `1`. A hint will appear displaying the time, group icon and the members of the group.
 
-[![A3 HighCommand SITREP.png](_wikidata_images_thumb_a_a0_A3_HighCommand_SITREP.png_800px-A3_HighCommand_SITREP.png)](offline_stub)
+[![A3 HighCommand SITREP.png](offline_stub)](offline_stub)
 
 ### In Map View
 
 Groups can also be selected with opened map. Open the map, click on one of the group markers and then click anywhere on the map to command the group to move to this position.
 
-[![Your setup should now look like this](_wikidata_images_thumb_a_a5_A3_HighCommand_MapView.png_800px-A3_HighCommand_MapView.png)](offline_stub "Your setup should now look like this")
+[![Your setup should now look like this](offline_stub)](offline_stub "Your setup should now look like this")
 
 Hovering over the group markers in map view will also provide additional information such as condition and callsign of the group and name and rank of the group leader. Furthermore, current waypoints of the groups will also be shown on the map. They are indicated by an X symbol.
 
-[![A3 HighCommand MapUnitStatus.png](_wikidata_images_thumb_0_05_A3_HighCommand_MapUnitStatus.png_800px-A3_HighCommand_MapUnitStatus.png)](offline_stub)
+[![A3 HighCommand MapUnitStatus.png](offline_stub)](offline_stub)
 
 #### Advanced Waypoint Usage
 
@@ -64,7 +64,7 @@ When the map is opened, multiple waypoints can be place by holding `Left Ctrl` a
 
 The cycle waypoint behaves a bit differently from what we are used to. The if a waypoint it set to *cycle* the group will actually never move toward it. Also timeouts and other waypoint properties are ignored. Instead, once the cycle waypoint is the last waypoint left, the previous waypoints are re-created.
 
-[![A3 HighCommand WPCycle.gif](_wikidata_images_thumb_f_ff_A3_HighCommand_WPCycle.gif_800px-A3_HighCommand_WPCycle.gif)](offline_stub)
+[![A3 HighCommand WPCycle.gif](offline_stub)](offline_stub)
 
 ## Group Type Markers
 
@@ -72,49 +72,49 @@ In High Command, various unit types are indicated by an icon.
 
 ### Type
 
-* [![Infantry](_wikidata_images_4_4d_a3_fm_b_inf.png)](offline_stub "Infantry")
+* [![Infantry](offline_stub)](offline_stub "Infantry")
 
   Infantry
-* [![Armor](_wikidata_images_c_c7_a3_fm_b_armor.png)](offline_stub "Armor")
+* [![Armor](offline_stub)](offline_stub "Armor")
 
   Armor
-* [![Motorized Infantry](_wikidata_images_9_9d_a3_fm_b_motor_inf.png)](offline_stub "Motorized Infantry")
+* [![Motorized Infantry](offline_stub)](offline_stub "Motorized Infantry")
 
   Motorized Infantry
-* [![Mechanized Infantry](_wikidata_images_1_19_a3_fm_b_mech_inf.png)](offline_stub "Mechanized Infantry")
+* [![Mechanized Infantry](offline_stub)](offline_stub "Mechanized Infantry")
 
   Mechanized Infantry
-* [![UAV](_wikidata_images_1_19_a3_fm_b_uav.png)](offline_stub "UAV")
+* [![UAV](offline_stub)](offline_stub "UAV")
 
   UAV
-* [![Artillery](_wikidata_images_f_f1_a3_fm_b_artillery.png)](offline_stub "Artillery")
+* [![Artillery](offline_stub)](offline_stub "Artillery")
 
   Artillery
-* [![Recon](_wikidata_images_8_8f_a3_fm_b_recon.png)](offline_stub "Recon")
+* [![Recon](offline_stub)](offline_stub "Recon")
 
   Recon
-* [![Helicopters](_wikidata_images_b_be_a3_fm_b_air.png)](offline_stub "Helicopters")
+* [![Helicopters](offline_stub)](offline_stub "Helicopters")
 
   Helicopters
-* [![Airplanes](_wikidata_images_3_35_a3_fm_b_plane.png)](offline_stub "Airplanes")
+* [![Airplanes](offline_stub)](offline_stub "Airplanes")
 
   Airplanes
 
 ### Size
 
-* [![Fireteam (2-4)](_wikidata_images_b_b3_a3_fm_group_0.png)](offline_stub "Fireteam (2-4)")
+* [![Fireteam (2-4)](offline_stub)](offline_stub "Fireteam (2-4)")
 
   Fireteam (2-4)
-* [![Section (> 4)](_wikidata_images_8_84_a3_fm_group_1.png)](offline_stub "Section (> 4)")
+* [![Section (> 4)](offline_stub)](offline_stub "Section (> 4)")
 
   Section (> 4)
-* [![Squad (> 12)](_wikidata_images_d_d1_a3_fm_group_2.png)](offline_stub "Squad (> 12)")
+* [![Squad (> 12)](offline_stub)](offline_stub "Squad (> 12)")
 
   Squad (> 12)
-* [![Platoon (> 25)](_wikidata_images_0_0a_a3_fm_group_3.png)](offline_stub "Platoon (> 25)")
+* [![Platoon (> 25)](offline_stub)](offline_stub "Platoon (> 25)")
 
   Platoon (> 25)
-* [![Company (> 60)](_wikidata_images_1_1e_a3_fm_group_4.png)](offline_stub "Company (> 60)")
+* [![Company (> 60)](offline_stub)](offline_stub "Company (> 60)")
 
   Company (> 60)
 

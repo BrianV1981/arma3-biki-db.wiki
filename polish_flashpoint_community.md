@@ -1,4 +1,4 @@
-(Redirected from [polish flashpoint community](index "polish flashpoint community"))  
+(Redirected from [polish flashpoint community](offline_stub "polish flashpoint community"))  
 
 Categories: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")[Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multiplayer Squads")
 

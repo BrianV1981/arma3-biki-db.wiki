@@ -1,10 +1,10 @@
 Category: [Arma 3: Terrains](offline_stub "Category:Arma 3: Terrains")
 
-[![](/wikidata/images/thumb/c/c1/B_Protagonist_VR_F.jpg/300px-B_Protagonist_VR_F.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 A soldier in VR gear
 
-[![](/wikidata/images/thumb/7/7d/Arma3_VR_ground_1024x1024_measurements.png/300px-Arma3_VR_ground_1024x1024_measurements.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 VR ground square sizes
 

@@ -1,4 +1,4 @@
-(Redirected from [USA (OFP)](index "USA (OFP)"))  
+(Redirected from [USA (OFP)](offline_stub "USA (OFP)"))  
 
 Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")[Armaverse](offline_stub "Category:Armaverse")
 
@@ -81,22 +81,22 @@ The soldiers are dressed with the 1980's woodland camo suit and new kevlar helme
 
 This gallery shows the famous US Army main characters of the campaigns in Operation Flashpoint.
 
-* [![David Armstrong](/wikidata/images/thumb/8/89/Ofp_david.jpg/120px-Ofp_david.jpg)](offline_stub "David Armstrong")
+* [![David Armstrong](offline_stub)](offline_stub "David Armstrong")
 
   [David Armstrong](Operation_Flashpoint__Main_Characters#david-armstrong-operation-flashpoint-main-characters)
-* [![Robert Hammer](/wikidata/images/thumb/d/d2/Ofp_robert.jpg/120px-Ofp_robert.jpg)](offline_stub "Robert Hammer")
+* [![Robert Hammer](offline_stub)](offline_stub "Robert Hammer")
 
   [Robert Hammer](Operation_Flashpoint__Main_Characters#robert-hammer-operation-flashpoint-main-characters)
-* [![Sam Nicols](/wikidata/images/thumb/e/e2/Ofp_sam.jpg/120px-Ofp_sam.jpg)](offline_stub "Sam Nicols")
+* [![Sam Nicols](offline_stub)](offline_stub "Sam Nicols")
 
   [Sam Nicols](Operation_Flashpoint__Main_Characters#sam-nicols-operation-flashpoint-main-characters)
-* [![James Gastovski](/wikidata/images/thumb/3/38/Ofp_james.jpg/120px-Ofp_james.jpg)](offline_stub "James Gastovski")
+* [![James Gastovski](offline_stub)](offline_stub "James Gastovski")
 
   [James Gastovski](Operation_Flashpoint__Main_Characters#james-gastovski-operation-flashpoint-main-characters)
-* [![Sgt Berghoff](/wikidata/images/thumb/2/24/Ofp_berghoff.png/120px-Ofp_berghoff.png)](offline_stub "Sgt Berghoff")
+* [![Sgt Berghoff](offline_stub)](offline_stub "Sgt Berghoff")
 
   Sgt Berghoff
-* [![Col. Caper Blake](/wikidata/images/thumb/8/8c/Ofp_blake.jpg/120px-Ofp_blake.jpg)](offline_stub "Col. Caper Blake")
+* [![Col. Caper Blake](offline_stub)](offline_stub "Col. Caper Blake")
 
   [Col. Caper Blake](Operation_Flashpoint__Main_Characters#colonel-blake-operation-flashpoint-main-characters)
 

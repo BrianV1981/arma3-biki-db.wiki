@@ -1,13 +1,13 @@
-(Redirected from [Biki:About](index "Biki:About"))  
+(Redirected from [Biki:About](offline_stub "Biki:About"))  
 
 Category: [Community Wiki](offline_stub "Category:Community Wiki")
 
-[![bohemia interactive logo black.png](_wikidata_images_thumb_b_b9_bohemia_interactive_logo_black.png_360px-bohemia_interactive_logo_black.png)](offline_stub)
+[![bohemia interactive logo black.png](offline_stub)](offline_stub)
 
 ## About the Community Wiki
 
 The **Bohemia Interactive Community Wiki (Biki)** is the up-to-date knowledge base related to all the [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") projects.  
-It is [always worked on](offline_stub "Special:RecentChanges") and all members of the community are welcome to contribute to it. Do you want to contribute? See [Getting Started](Bohemia_Interactive_Community_Getting_Started "Bohemia Interactive Community:Getting Started")!
+It is [always worked on](offline_stub "Special:RecentChanges") and all members of the community are welcome to contribute to it. Do you want to contribute? See [Getting Started](offline_stub "Bohemia Interactive Community:Getting Started")!
 
 ## About Bohemia Interactive
 

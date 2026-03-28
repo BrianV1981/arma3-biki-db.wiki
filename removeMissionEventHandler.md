@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -55,7 +55,7 @@ See also:
 
 [SilentSpike](offline_stub "User:SilentSpike")
 :   As of Arma 3 version 1.38 you can safely remove mission event handlers without worrying about decrementing higher indices.  
-    **EDIT:** this command used to decrement other EH ids above the deleted one (e.g EH 0,1,2,3, delete EH 1, EH would be 0,1,2 now and not 0,2,3) - [Lou Montana](offline_stub "User:Lou Montana") ([talk](User_talk_Lou_Montana "User talk:Lou Montana")) 19:29, 25 June 2020 (CEST)
+    **EDIT:** this command used to decrement other EH ids above the deleted one (e.g EH 0,1,2,3, delete EH 1, EH would be 0,1,2 now and not 0,2,3) - [Lou Montana](offline_stub "User:Lou Montana") ([talk](offline_stub "User talk:Lou Montana")) 19:29, 25 June 2020 (CEST)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=removeMissionEventHandler&oldid=369303>"
 

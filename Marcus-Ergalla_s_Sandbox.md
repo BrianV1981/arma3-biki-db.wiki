@@ -1,4 +1,4 @@
-< [Marcus-Ergalla](offline_stub "User:Marcus-Ergalla")(Redirected from [Marcus-Ergalla's Sandbox](index "Marcus-Ergalla's Sandbox"))  
+< [Marcus-Ergalla](offline_stub "User:Marcus-Ergalla")(Redirected from [Marcus-Ergalla's Sandbox](offline_stub "Marcus-Ergalla's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

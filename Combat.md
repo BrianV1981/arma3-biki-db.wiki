@@ -1,4 +1,4 @@
-(Redirected from [Combat](index "Combat"))
+(Redirected from [Combat](offline_stub "Combat"))
 
 * COMBAT SKILLS
 

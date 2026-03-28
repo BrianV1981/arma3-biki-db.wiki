@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Dedicated Server](index "Arma 3 Dedicated Server"))  
+(Redirected from [Arma 3 Dedicated Server](offline_stub "Arma 3 Dedicated Server"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
@@ -6,7 +6,7 @@ Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Tutorials](offline_st
 | --- | --- |
 | [Arma 2](offline_stub "Arma 2")  For Arma 2/Arma 2:OA, see [Arma 2: Dedicated Server](Arma_2__Dedicated_Server "Arma 2: Dedicated Server"). | ⓘ  For other titles, see [Dedicated Server](Dedicated_Server "Dedicated Server"). |
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_200px-Arma_3_logo_black.png)](offline_stub)
+[![Arma 3 logo black.png](offline_stub)](offline_stub)
 
 This page contains useful information on how to install and configure an Arma 3 server and includes step by step guides of the install process. Also information on how to configure and run a server.
 The majority of directories and paths are customisable, however those defined are all consistent with the tutorial instructions.
@@ -18,7 +18,7 @@ Much of the tutorial here was created using [this forum guide](https://forums.bo
 About steamCMD utility: if you are using it on a dedicated host to install and update Arma 3 dedicated server, it is a good practice to create a separate steam account for that.
 Arma 3 Dedicated server package is available for free (does not require regular Arma 3 to be purchased).
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
 
 ## Simple Setup
 

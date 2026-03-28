@@ -1,4 +1,4 @@
-[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -18,13 +18,13 @@ Description:
     * in order to stop a say3D sound:
       + delete the returned **sound source** with [deleteVehicle](deleteVehicle "deleteVehicle"), or
       + kill the **sound source** with e.g [setDamage](setDamage "setDamage").
-    * prior to [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"), the **sound source** object was not returned by the command, so the **from** object had to be deleted instead (see Examples [2](#example-2) and [3](#example-3)).
+    * prior to [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"), the **sound source** object was not returned by the command, so the **from** object had to be deleted instead (see Examples [2](#example-2) and [3](#example-3)).
     * forcing the speed of sound simulation:
       + may delay the queued sound to play right after the previous sound, even if the second sound does not simulate sound delay (e.g sound 1 plays with a 5s delay, ends, *then* sound 2 plays)
       + if the queued sound uses speed of sound simulation, it will be delayed from the end of the first sound (they will not follow "as expected")
       + makes the *offset* parameter ignored.
 
-    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
     In earlier Arma 3 versions, the sound created was greatly attenuated if the player was in first person view inside a vehicle at the moment of execution.
 
@@ -50,15 +50,15 @@ Parameters:
       + sound: [String](String "String") - classname of the sound to be played. Defined in [CfgSounds](Description.ext#cfgsounds-descriptionext) including [Description.ext](Description.ext "Description.ext")
       + maxDistance: [Number](Number "Number") - (Optional, default 100) maximum distance in meters at which the sound can be heard
       + pitch: [Number](Number "Number") - (Optional, default 1) pitch of the sound
-      + [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92") isSpeech: [Boolean](Boolean "Boolean") or [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") [Number](Number "Number") - (Optional, default [false](false "false"))
+      + [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92") isSpeech: [Boolean](Boolean "Boolean") or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") [Number](Number "Number") - (Optional, default [false](false "false"))
         - 0/[false](false "false") = play as sound ([fadeSound](fadeSound "fadeSound") applies)
         - 1/[true](true "true") = play as speech ([fadeSpeech](fadeSpeech "fadeSpeech") applies), filters are not applied to it (i.e. house or vehicle interior one)
         - 2 = play as sound ([fadeSound](fadeSound "fadeSound") applies) without interior/vehicle muffling
-      + [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") offset: [Number](Number "Number") - (Optional, default 0) offset in seconds; ignored when *simulateSpeedOfSound* is used
-      + [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") simulateSpeedOfSound: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to simulate speed of sound (see description note)
+      + [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") offset: [Number](Number "Number") - (Optional, default 0) offset in seconds; ignored when *simulateSpeedOfSound* is used
+      + [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") simulateSpeedOfSound: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to simulate speed of sound (see description note)
 
 Return Value:
-:   [Object](Object "Object") - the sound source (was [Nothing](Nothing "Nothing") before [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"))
+:   [Object](Object "Object") - the sound source (was [Nothing](Nothing "Nothing") before [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"))
 
 ### Examples
 

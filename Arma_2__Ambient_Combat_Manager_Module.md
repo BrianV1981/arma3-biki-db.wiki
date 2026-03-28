@@ -10,7 +10,7 @@ After starting a mission with an ACM it may take some time for the patrols to ap
 
 ## Quickstart
 
-[![ACM Quickstart1.jpg](_wikidata_images_9_9f_ACM_Quickstart1.jpg)](offline_stub)
+[![ACM Quickstart1.jpg](offline_stub)](offline_stub)
 
 1. Place at least one unit in your mission.
 2. Place an ACM near this unit (*Modules (F7)* > *Ambient Combat*).

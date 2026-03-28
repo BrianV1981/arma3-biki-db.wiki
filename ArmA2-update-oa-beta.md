@@ -1,4 +1,4 @@
-(Redirected from [ArmA2-update-oa-beta](index "ArmA2-update-oa-beta"))  
+(Redirected from [ArmA2-update-oa-beta](offline_stub "ArmA2-update-oa-beta"))  
 
 Category: [Arma 2: Windows Error Reporting](offline_stub "Category:Arma 2: Windows Error Reporting")
 

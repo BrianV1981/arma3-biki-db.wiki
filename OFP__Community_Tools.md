@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [OFP: Community Tools](index "OFP: Community Tools"))
+(Redirected from [OFP: Community Tools](offline_stub "OFP: Community Tools"))
 
-[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes an unofficial tool created without permission or support of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive").**  
 

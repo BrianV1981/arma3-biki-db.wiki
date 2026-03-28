@@ -1,4 +1,4 @@
-(Redirected from [Ylands Zone](index "Ylands Zone"))  
+(Redirected from [Ylands Zone](offline_stub "Ylands Zone"))  
 
 Category: [Game Logic Type](offline_stub "Category:Game Logic Type")
 
@@ -36,11 +36,11 @@ Common Zones:
 
 * The shape of the zone can be set to:
   + Block   
-     [![Ylands Zone Block Example.png](/wikidata/images/thumb/3/30/Ylands_Zone_Block_Example.png/200px-Ylands_Zone_Block_Example.png)](offline_stub)
+     [![Ylands Zone Block Example.png](offline_stub)](offline_stub)
   + Capsule   
-     [![Ylands Zone Capsule Example.png](/wikidata/images/thumb/9/9a/Ylands_Zone_Capsule_Example.png/200px-Ylands_Zone_Capsule_Example.png)](offline_stub)
+     [![Ylands Zone Capsule Example.png](offline_stub)](offline_stub)
   + Sphere   
-     [![Ylands Zone Sphere Example.png](/wikidata/images/thumb/b/ba/Ylands_Zone_Sphere_Example.png/200px-Ylands_Zone_Sphere_Example.png)](offline_stub)
+     [![Ylands Zone Sphere Example.png](offline_stub)](offline_stub)
 
 ### Radius / Dimensions
 

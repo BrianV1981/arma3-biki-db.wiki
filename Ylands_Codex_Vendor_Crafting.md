@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Vendor Crafting](index "Ylands Codex Vendor Crafting"))
+(Redirected from [Ylands Codex Vendor Crafting](offline_stub "Ylands Codex Vendor Crafting"))
 
 New workstation **Pigeon post** allows crafting **Vendor banners**. These banners can then be placed in the world, and a vendor will appear in their place shortly.  
   

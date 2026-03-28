@@ -83,7 +83,7 @@ This function is **deprecated** and was replaced with [diag_exportTerrainSVG](di
 7. **Done!**
    * If everything went ok, you would have <worldname>.png file created next to <woldname>.emf file
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
 
 ### EXPORTNOGRID
 
@@ -104,21 +104,21 @@ The [_this](Magic_Variables#this-magic-variables) variable will contain "GETALLG
 
 Flush all video memory to cure performance issue caused by textures being placed in the AGP memory
 
-In Arma 3, up until [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") this had no effect.
+In Arma 3, up until [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") this had no effect.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### SUPERFLUSH
 
 Flush all video memory and as much system memory as possible. Empties all caches. Tries to free as much memory as possible.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### ENDLOAD
 
 Forcefully ends a scripted [loading screen](startLoadingScreen "startLoadingScreen").
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
 
 ### ENTITIES
 
@@ -128,7 +128,7 @@ Only available in [Diagnostic](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe"
 
 Triggers [logEntities](logEntities "logEntities").
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 ### REMAINS
 
@@ -138,7 +138,7 @@ Only available in [Diagnostic](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe"
 
 Logs remains collector entities into a file in the [RPT](arma.RPT "arma.RPT") directory. See also <diag_remainsCollector> -1 and [#logremains](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands) [server command](Multiplayer_Server_Commands "Multiplayer Server Commands").
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
 
 ### FRAME
 
@@ -148,7 +148,7 @@ Only available in [Diagnostic](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe"
 
 Triggers [diag_captureFrame](diag_captureFrame "diag captureFrame").
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16")
 
 ### SFRAME
 

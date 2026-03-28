@@ -1,8 +1,8 @@
-(Redirected from [SQM](index "SQM"))  
+(Redirected from [SQM](offline_stub "SQM"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
-[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -132,7 +132,7 @@ Flag Details
 
 #### Mods
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") Mods listed here have is3DENMod = 1; set in [CfgPatches](Eden_Editor__Modding#addon-configuration-eden-editor-modding).
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") Mods listed here have is3DENMod = 1; set in [CfgPatches](Eden_Editor__Modding#addon-configuration-eden-editor-modding).
 
 #### class ItemIDProvider
 

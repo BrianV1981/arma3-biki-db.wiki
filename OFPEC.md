@@ -1,6 +1,6 @@
 Category: [Editing Websites](offline_stub "Category:Editing Websites")
 
-[![OFPEC Logo](_wikidata_images_e_e9_Ofpeclogotoys.jpg)](offline_stub "OFPEC Logo")
+[![OFPEC Logo](offline_stub)](offline_stub "OFPEC Logo")
 
 ### Introduction
 

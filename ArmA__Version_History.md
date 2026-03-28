@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Version History](index "ArmA: Version History"))  
+(Redirected from [ArmA: Version History](offline_stub "ArmA: Version History"))  
 
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 

@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 Hover & click on the images for description
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Return an array with the vehicle's all pylons info.  
     Note that the podObject can only be used for very few operations. It is not a real Entity.  
-    Note until [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") the relativeDir orientation was inverted.
+    Note until [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") the relativeDir orientation was inverted.
 
 Groups:
 :   [Vehicle Loadouts](offline_stub "Category:Command Group: Vehicle Loadouts")
@@ -21,7 +21,7 @@ Parameters:
 :   vehicle: [Object](Object "Object")
 
 Return Value:
-:   [Array](Array "Array") of [Arrays](Array "Array") in format [Pylon index, Pylon name, Assigned turret, Magazine className, Magazine ammo count, [Magazine detail](currentMagazineDetail "currentMagazineDetail"), [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [relativePos, relativeDir, relativeUp], [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") podObject]
+:   [Array](Array "Array") of [Arrays](Array "Array") in format [Pylon index, Pylon name, Assigned turret, Magazine className, Magazine ammo count, [Magazine detail](currentMagazineDetail "currentMagazineDetail"), [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [relativePos, relativeDir, relativeUp], [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") podObject]
 
 ### Examples
 

@@ -55,7 +55,7 @@ Help them fight for their cause.
 
 The campaign can be downloaded from steam workshop. Click the picture below to get to appropriate store page.
 
-[![](_wikidata_images_thumb_3_34_csla_is_campaign.jpg_150px-csla_is_campaign.jpg)](https://steamcommunity.com/sharedfiles/filedetails/?id=2534376765)
+[![](offline_stub)](https://steamcommunity.com/sharedfiles/filedetails/?id=2534376765)
 
 Indian Summer Campaign download page
 

@@ -1,4 +1,4 @@
-< [Mr Reality](offline_stub "User:Mr Reality")(Redirected from [Mr Reality's Sandbox](index "Mr Reality's Sandbox"))  
+< [Mr Reality](offline_stub "User:Mr Reality")(Redirected from [Mr Reality's Sandbox](offline_stub "Mr Reality's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

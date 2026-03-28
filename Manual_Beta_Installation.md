@@ -1,4 +1,4 @@
-(Redirected from [Manual Beta Installation](index "Manual Beta Installation"))
+(Redirected from [Manual Beta Installation](offline_stub "Manual Beta Installation"))
 
 ## Note of Warning
 

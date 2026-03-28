@@ -1,4 +1,4 @@
-< [Mr.anonym](offline_stub "User:Mr.anonym")(Redirected from [Mr.anonym's Sandbox](index "Mr.anonym's Sandbox"))  
+< [Mr.anonym](offline_stub "User:Mr.anonym")(Redirected from [Mr.anonym's Sandbox](offline_stub "Mr.anonym's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

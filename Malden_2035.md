@@ -1,6 +1,6 @@
 Category: [Arma 3: Terrains](offline_stub "Category:Arma 3: Terrains")
 
-[![A3 Malden2035 birdView.jpg](/wikidata/images/thumb/1/16/A3_Malden2035_birdView.jpg/400px-A3_Malden2035_birdView.jpg)](offline_stub)
+[![A3 Malden2035 birdView.jpg](offline_stub)](offline_stub)
 
 Malden 2035 is a fresh take on the original Malden terrain featured in the very first Arma game. While Malden 2035 re-uses many vanilla Arma 3 structures, vegetation, and similar assets, it also includes additions such as colored buildings, vineyards, and barns. Malden 2035 was initially developed for Bohemia Interactive’s free tactical multiplayer shooter, Argo, and benefits greatly from Argo's infantry focus. A lot of effort was put into the gameplay flow of each location, and as such, this new version of Malden is ideal for Close Quarters Combat.
 

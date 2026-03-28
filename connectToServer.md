@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 Hover & click on the images for description
 
@@ -12,7 +12,7 @@ Description:
     * only works on the [Main Menu](Arma_3__Main_Menu "Arma 3: Main Menu").
     * must be executed from  [UI context](isUIContext "isUIContext"), such as *onButtonDown* or similar events (see [User Interface Event Handlers](User_Interface_Event_Handlers "User Interface Event Handlers")).
 
-    [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+    [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
     If port is 0, the IP will be resolved as a SRV DNS Record.  
 
@@ -29,7 +29,7 @@ Syntax:
 :   connectToServer [ip, port, password]
 
 Parameters:
-:   ip: [String](String "String") - IP in [IPv4](https://en.wikipedia.org/wiki/IPv4) format or [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") domain name
+:   ip: [String](String "String") - IP in [IPv4](https://en.wikipedia.org/wiki/IPv4) format or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") domain name
 :   port: [Number](Number "Number")
 :   password: [String](String "String") - "" if no password
 

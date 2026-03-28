@@ -1,4 +1,4 @@
-[![Banner biki.jpg](_wikidata_images_2_25_Banner_biki.jpg)](offline_stub)
+[![Banner biki.jpg](offline_stub)](offline_stub)
 
 by the [OAC Project Team](OAC_Project#oac-project-team-oacproject)
 
@@ -230,7 +230,7 @@ Add yourself if you want to contribute.
   + Yoma (Yoma Addon Sync developer)
 
 * Contact:
-  + Mail: [kju@dev-heaven.net](mailto_kju_dev-heaven.net)
+  + Mail: [kju@dev-heaven.net](offline_stub)
   + Account @ dev-heaven.net: *kju* (dead link)
   + *project page* (dead link)
 

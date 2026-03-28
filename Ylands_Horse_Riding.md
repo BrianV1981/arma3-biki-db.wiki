@@ -1,4 +1,4 @@
-(Redirected from [Ylands Horse Riding](index "Ylands Horse Riding"))
+(Redirected from [Ylands Horse Riding](offline_stub "Ylands Horse Riding"))
 
 Wild horses are not tamed and you can’t mount them. You can feed a horse, for example, with carrots or grass to tame it.
 

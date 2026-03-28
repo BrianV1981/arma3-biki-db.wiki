@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Advanced Helicopter Flight Model](index "Arma 3 Advanced Helicopter Flight Model"))  
+(Redirected from [Arma 3 Advanced Helicopter Flight Model](offline_stub "Arma 3 Advanced Helicopter Flight Model"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 

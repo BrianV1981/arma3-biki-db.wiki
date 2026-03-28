@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sound: cfgSoundCurves](index "Arma 3 Sound: cfgSoundCurves"))  
+(Redirected from [Arma 3 Sound: cfgSoundCurves](offline_stub "Arma 3 Sound: cfgSoundCurves"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Character panel](index "Ylands Codex Character panel"))
+(Redirected from [Ylands Codex Character panel](offline_stub "Ylands Codex Character panel"))
 
 Character panel shows your character and state, Inventory, Crafting, Blueprints, Costumes and Pets tabs.
 

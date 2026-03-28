@@ -1,4 +1,4 @@
-< [Manchot](offline_stub "User:Manchot")(Redirected from [Manchot's Sandbox](index "Manchot's Sandbox"))  
+< [Manchot](offline_stub "User:Manchot")(Redirected from [Manchot's Sandbox](offline_stub "Manchot's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

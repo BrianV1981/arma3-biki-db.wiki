@@ -1,4 +1,4 @@
-(Redirected from [cfgRecoils](index "cfgRecoils"))  
+(Redirected from [cfgRecoils](offline_stub "cfgRecoils"))  
 
 Category: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")
 

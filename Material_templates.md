@@ -1,4 +1,4 @@
-(Redirected from [Material templates](index "Material templates"))
+(Redirected from [Material templates](offline_stub "Material templates"))
 
 ## Air
 

@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Animals: Ambient System](index "Arma 3 Animals: Ambient System"))  
+(Redirected from [Arma 3 Animals: Ambient System](offline_stub "Arma 3 Animals: Ambient System"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -14,7 +14,7 @@ Animals created by the Ambient System are only local and every player in multipl
 
 ### Basic terms
 
-[![](_wikidata_images_thumb_f_fb_Ambient_creation.png_200px-Ambient_creation.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Working of the Ambient System in Arma 3.
 

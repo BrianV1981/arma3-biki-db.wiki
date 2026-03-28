@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Armed Assault: Beta Patch 1.07](index "ArmA: Armed Assault: Beta Patch 1.07"))  
+(Redirected from [ArmA: Armed Assault: Beta Patch 1.07](offline_stub "ArmA: Armed Assault: Beta Patch 1.07"))  
 
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 

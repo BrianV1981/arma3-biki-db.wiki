@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Mission Overview](index "Arma 3 Mission Overview"))  
+(Redirected from [Arma 3 Mission Overview](offline_stub "Arma 3 Mission Overview"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
@@ -16,9 +16,9 @@ The overview is visible in the following menus:
 
 ## Displayed Information
 
-[![A3 missionOverview.jpg](/wikidata/images/thumb/a/a9/A3_missionOverview.jpg/400px-A3_missionOverview.jpg)](offline_stub)
+[![A3 missionOverview.jpg](offline_stub)](offline_stub)
 
-[![A3 customMissionOverview.jpg](/wikidata/images/thumb/4/42/A3_customMissionOverview.jpg/400px-A3_customMissionOverview.jpg)](offline_stub)
+[![A3 customMissionOverview.jpg](offline_stub)](offline_stub)
 
 The overview consists of:
 

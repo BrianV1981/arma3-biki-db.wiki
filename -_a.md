@@ -1,6 +1,6 @@
-(Redirected from [- a](index "- a"))
+(Redirected from [- a](offline_stub "- a"))
 
-[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](Category_Introduced_with_Operation_Flashpoint_version_1.00 "Category:Introduced with Operation Flashpoint version 1.00") [1.00](Category_Introduced_with_Operation_Flashpoint_version_1.00 "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](Category_Introduced_with_Operation_Flashpoint__Elite_version_1.00 "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](Category_Introduced_with_Operation_Flashpoint__Elite_version_1.00 "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](Category_Introduced_with_Armed_Assault_version_1.00 "Category:Introduced with Armed Assault version 1.00") [1.00](Category_Introduced_with_Armed_Assault_version_1.00 "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](Category_Introduced_with_Arma_2_version_1.00 "Category:Introduced with Arma 2 version 1.00") [1.00](Category_Introduced_with_Arma_2_version_1.00 "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](Category_Introduced_with_Arma_2__Operation_Arrowhead_version_1.50 "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](Category_Introduced_with_Arma_2__Operation_Arrowhead_version_1.50 "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_0.50 "Category:Introduced with Arma 3 version 0.50") [0.50](Category_Introduced_with_Arma_3_version_0.50 "Category:Introduced with Arma 3 version 0.50")
+[![Logo A0.png](offline_stub)](Category_Introduced_with_Operation_Flashpoint_version_1.00 "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](offline_stub)](Category_Introduced_with_Operation_Flashpoint__Elite_version_1.00 "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](offline_stub)](Category_Introduced_with_Armed_Assault_version_1.00 "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](offline_stub)](Category_Introduced_with_Arma_2_version_1.00 "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](offline_stub)](Category_Introduced_with_Arma_2__Operation_Arrowhead_version_1.50 "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](offline_stub)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_0.50 "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -9,12 +9,12 @@ Hover & click on the images for description
 Description:
 :   Subtracts numbers or arrays from each another, negates a number. For arrays also see [deleteAt](deleteAt "deleteAt") and [deleteRange](deleteRange "deleteRange").
 
-    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](Category_Arma_3 "Arma 3")
+    [![Arma 3](offline_stub)](Category_Arma_3 "Arma 3")
 
     In Arma 3 it is possible to subtract nested arrays.
 
 Groups:
-:   [Math](Category_Command_Group__Math "Category:Command Group: Math")[Arrays](Category_Command_Group__Arrays "Category:Command Group: Arrays")
+:   [Math](offline_stub "Category:Command Group: Math")[Arrays](offline_stub "Category:Command Group: Arrays")
 
 ### Syntax 1
 
@@ -65,7 +65,7 @@ Example 3:
 :   _result [=](a___b) [1, 2, 2, <player>, "String"] - [2, <player>, <player>, "String"]; // _result is [1]
 
 Example 4:
-:   _result [=](a___b) [0, [0], [[0]]] - [0]; // [[0], [0](index "0 (page does not exist)")]
+:   _result [=](a___b) [0, [0], [[0]]] - [0]; // [[0], [0](offline_stub "0 (page does not exist)")]
 
 Example 5:
 :   _result [=](a___b) [0, [0], [[0]]] - [[0]]; // [0, [[0]]] - Since Arma 3
@@ -84,21 +84,21 @@ See also:
 
 Retrieved from "<https://community.bistudio.com/wiki?title=-&oldid=377197>"
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [Scripting Commands](Category_Scripting_Commands "Category:Scripting Commands")
-* [Introduced with Operation Flashpoint version 1.00](Category_Introduced_with_Operation_Flashpoint_version_1.00 "Category:Introduced with Operation Flashpoint version 1.00")
-* [Operation Flashpoint: New Scripting Commands](Category_Operation_Flashpoint__New_Scripting_Commands "Category:Operation Flashpoint: New Scripting Commands")
-* [Operation Flashpoint: Scripting Commands](Category_Operation_Flashpoint__Scripting_Commands "Category:Operation Flashpoint: Scripting Commands")
-* [Operation Flashpoint: Elite: Scripting Commands](Category_Operation_Flashpoint__Elite__Scripting_Commands "Category:Operation Flashpoint: Elite: Scripting Commands")
-* [ArmA: Armed Assault: Scripting Commands](Category_ArmA__Armed_Assault__Scripting_Commands "Category:ArmA: Armed Assault: Scripting Commands")
-* [Arma 2: Scripting Commands](Category_Arma_2__Scripting_Commands "Category:Arma 2: Scripting Commands")
-* [Arma 2: Operation Arrowhead: Scripting Commands](Category_Arma_2__Operation_Arrowhead__Scripting_Commands "Category:Arma 2: Operation Arrowhead: Scripting Commands")
-* [Take On Helicopters: Scripting Commands](Category_Take_On_Helicopters__Scripting_Commands "Category:Take On Helicopters: Scripting Commands")
-* [Arma 3: Scripting Commands](Category_Arma_3__Scripting_Commands "Category:Arma 3: Scripting Commands")
-* [Command Group: Math](Category_Command_Group__Math "Category:Command Group: Math")
-* [Command Group: Arrays](Category_Command_Group__Arrays "Category:Command Group: Arrays")
+* [Scripting Commands](offline_stub "Category:Scripting Commands")
+* [Introduced with Operation Flashpoint version 1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+* [Operation Flashpoint: New Scripting Commands](offline_stub "Category:Operation Flashpoint: New Scripting Commands")
+* [Operation Flashpoint: Scripting Commands](offline_stub "Category:Operation Flashpoint: Scripting Commands")
+* [Operation Flashpoint: Elite: Scripting Commands](offline_stub "Category:Operation Flashpoint: Elite: Scripting Commands")
+* [ArmA: Armed Assault: Scripting Commands](offline_stub "Category:ArmA: Armed Assault: Scripting Commands")
+* [Arma 2: Scripting Commands](offline_stub "Category:Arma 2: Scripting Commands")
+* [Arma 2: Operation Arrowhead: Scripting Commands](offline_stub "Category:Arma 2: Operation Arrowhead: Scripting Commands")
+* [Take On Helicopters: Scripting Commands](offline_stub "Category:Take On Helicopters: Scripting Commands")
+* [Arma 3: Scripting Commands](offline_stub "Category:Arma 3: Scripting Commands")
+* [Command Group: Math](offline_stub "Category:Command Group: Math")
+* [Command Group: Arrays](offline_stub "Category:Command Group: Arrays")
 
 Hidden category:
 
-* [Maintenance/RV](Category_Maintenance_RV "Category:Maintenance/RV")
+* [Maintenance/RV](offline_stub "Category:Maintenance/RV")

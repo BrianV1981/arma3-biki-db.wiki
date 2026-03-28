@@ -1,4 +1,4 @@
-(Redirected from [Umbrella Studios](index "Umbrella Studios"))
+(Redirected from [Umbrella Studios](offline_stub "Umbrella Studios"))
 
 ## Umbrella Studios
 

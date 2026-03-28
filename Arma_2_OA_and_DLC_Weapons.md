@@ -1,4 +1,4 @@
-(Redirected from [Arma 2:OA and DLC Weapons](index "Arma 2:OA and DLC Weapons"))  
+(Redirected from [Arma 2:OA and DLC Weapons](offline_stub "Arma 2:OA and DLC Weapons"))  
 
 Category: [CfgWeapons](offline_stub "Category:CfgWeapons")
 

@@ -1,4 +1,4 @@
-< [ThruYerStErNuM](offline_stub "User:ThruYerStErNuM")(Redirected from [ThruYerStErNuM's Sandbox](index "ThruYerStErNuM's Sandbox"))  
+< [ThruYerStErNuM](offline_stub "User:ThruYerStErNuM")(Redirected from [ThruYerStErNuM's Sandbox](offline_stub "ThruYerStErNuM's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

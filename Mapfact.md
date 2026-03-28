@@ -1,6 +1,6 @@
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![MAP Banner 1.jpg](/wikidata/images/3/3a/MAP_Banner_1.jpg)](offline_stub)
+[![MAP Banner 1.jpg](offline_stub)](offline_stub)
 
 # Mapfact is down
 
@@ -47,7 +47,7 @@ Of course we will stay in touch with each other and you are invited to do the sa
 
 # The Team
 
-[![](/wikidata/images/thumb/a/a2/Mapfact-Team.jpg/500px-Mapfact-Team.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 **A part of the Mapfact team on the first OFP Workshop 2005 in Duisburg, Germany**  
  Left-To-Right: BadAss / Sniping-Jack / JörgF. / raedor / Chneemann / Silola / Lockheed Martin$ch

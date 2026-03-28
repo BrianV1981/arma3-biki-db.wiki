@@ -1,4 +1,4 @@
-< [Pholme](offline_stub "User:Pholme")(Redirected from [Pholme's Sandbox](index "Pholme's Sandbox"))  
+< [Pholme](offline_stub "User:Pholme")(Redirected from [Pholme's Sandbox](offline_stub "Pholme's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,6 +1,6 @@
 Categories: [GUI Topics](offline_stub "Category:GUI Topics")[Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
-[![](_wikidata_images_thumb_d_d1_A3_display3denCopy.png_500px-A3_display3denCopy.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 display3denCopy with some example text
 

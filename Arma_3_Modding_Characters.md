@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Modding Characters](index "Arma 3 Modding Characters"))  
+(Redirected from [Arma 3 Modding Characters](offline_stub "Arma 3 Modding Characters"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
@@ -45,7 +45,7 @@ Please be aware of the [Arma 3: Modding License](Arma_3__Modding_License "Arma 3
 
 #### Part 2: Export from 3dsmax
 
-* install VM_s-P3D_Export.mcr (included in [A3_Character_Examples_1.1.zip](index "A3 Character Examples 1.1.zip") ) into 3dsmax (like this: <http://www.scriptspot.com/files/Run&Install_MacroScript.wmv> , except our groups name is VM's) or Google "installing macroscripts in 3dsmax"
+* install VM_s-P3D_Export.mcr (included in [A3_Character_Examples_1.1.zip](offline_stub "A3 Character Examples 1.1.zip") ) into 3dsmax (like this: <http://www.scriptspot.com/files/Run&Install_MacroScript.wmv> , except our groups name is VM's) or Google "installing macroscripts in 3dsmax"
 * make sure the mesh is flawless, no zero faces, isolated vertices etc. Make sure the shadow LOD is closed geometry
 * triangulate your mesh (not mandatory, but provides consistency with normals - O2 likes to flip hidden edges)
 * the export model must be editable mesh or editable poly, with "Skin" modifier on top, with some bones assigned, or you get errors.

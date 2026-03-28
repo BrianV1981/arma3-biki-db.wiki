@@ -4,7 +4,7 @@ The **Splendid Camera** is available in [Eden Editor](offline_stub "Category:Ede
 
 ## Controls
 
-[![A3 Splendid Camera.jpg](_wikidata_images_thumb_c_cf_A3_Splendid_Camera.jpg_500px-A3_Splendid_Camera.jpg)](offline_stub)
+[![A3 Splendid Camera.jpg](offline_stub)](offline_stub)
 
 |  |  |
 | --- | --- |

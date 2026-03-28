@@ -1,25 +1,25 @@
-(Redirected from [Magazine Proxies](index "Magazine Proxies"))  
+(Redirected from [Magazine Proxies](offline_stub "Magazine Proxies"))  
 
 Category: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")
 
 Magazine Proxies, as name suggest, is a technology that allows moving weapon magazines to separate proxy & swap it dynamically by just swapping a different magazine. Magazine
-Following feature was introduced in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78") version of game.
+Following feature was introduced in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78") version of game.
 
 ## Configuration
 
 ### P3D
 
-Magazines in all LODs (shadow & geometry too) need to be replaced with new proxy which is linked to cfgNonAIVehicles entry. In [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.80") [1.80](offline_stub "Category:Introduced with Arma 3 version 1.80") patch following proxy was created for this purpose A3\Data_f\proxies\weapon_slots\MAGAZINESLOT.p3d
+Magazines in all LODs (shadow & geometry too) need to be replaced with new proxy which is linked to cfgNonAIVehicles entry. In [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.80") [1.80](offline_stub "Category:Introduced with Arma 3 version 1.80") patch following proxy was created for this purpose A3\Data_f\proxies\weapon_slots\MAGAZINESLOT.p3d
 
 ⓘ
 
 See [Object Builder manual](Oxygen_2_-_Manual#proxy-objects-oxygen-2---manual) for some tips regarding handling of proxies.
 
-[![magazineProxies MX profile.png](/wikidata/images/thumb/6/6a/magazineProxies_MX_profile.png/800px-magazineProxies_MX_profile.png)](offline_stub)
+[![magazineProxies MX profile.png](offline_stub)](offline_stub)
 
 *MX magazine in separate p3d*
 
-[![magazineProxies MX magazine.png](/wikidata/images/thumb/9/9d/magazineProxies_MX_magazine.png/800px-magazineProxies_MX_magazine.png)](offline_stub)
+[![magazineProxies MX magazine.png](offline_stub)](offline_stub)
 
 For testing purposes (especially when you are repositioning magazine) it is good to directly link in proxy to p3d containing your magazine so you can easily see it in buldozer
 

@@ -1,8 +1,8 @@
-(Redirected from [BAF](index "BAF"))  
+(Redirected from [BAF](offline_stub "BAF"))  
 
 Category: [Arma 2: DLC](offline_stub "Category:Arma 2: DLC")
 
-[![arma 2 british armed forces box art.jpg](_wikidata_images_thumb_6_6e_arma_2_british_armed_forces_box_art.jpg_250px-arma_2_british_armed_forces_box_art.jpg)](offline_stub)
+[![arma 2 british armed forces box art.jpg](offline_stub)](offline_stub)
 
 Released: Aug 27, 2010
 
@@ -19,10 +19,10 @@ Two months after the Allied military victory in [Takistan](Takistan "Takistan"),
 
 ### Gallery
 
-* [![arma 2 british armed forces ingame shot 01.jpg](_wikidata_images_thumb_8_80_arma_2_british_armed_forces_ingame_shot_01.jpg_192px-arma_2_british_armed_forces_ingame_shot_01.jpg)](offline_stub)
-* [![arma 2 british armed forces ingame shot 02.jpg](_wikidata_images_thumb_f_f5_arma_2_british_armed_forces_ingame_shot_02.jpg_192px-arma_2_british_armed_forces_ingame_shot_02.jpg)](offline_stub)
-* [![arma 2 british armed forces ingame shot 03.jpg](_wikidata_images_thumb_8_8c_arma_2_british_armed_forces_ingame_shot_03.jpg_192px-arma_2_british_armed_forces_ingame_shot_03.jpg)](offline_stub)
-* [![arma 2 british armed forces ingame shot 04.jpg](_wikidata_images_thumb_0_0a_arma_2_british_armed_forces_ingame_shot_04.jpg_192px-arma_2_british_armed_forces_ingame_shot_04.jpg)](offline_stub)
+* [![arma 2 british armed forces ingame shot 01.jpg](offline_stub)](offline_stub)
+* [![arma 2 british armed forces ingame shot 02.jpg](offline_stub)](offline_stub)
+* [![arma 2 british armed forces ingame shot 03.jpg](offline_stub)](offline_stub)
+* [![arma 2 british armed forces ingame shot 04.jpg](offline_stub)](offline_stub)
 
 ### Getting Started
 

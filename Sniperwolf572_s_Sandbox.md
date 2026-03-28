@@ -1,4 +1,4 @@
-< [Sniperwolf572](offline_stub "User:Sniperwolf572")(Redirected from [Sniperwolf572's Sandbox](index "Sniperwolf572's Sandbox"))  
+< [Sniperwolf572](offline_stub "User:Sniperwolf572")(Redirected from [Sniperwolf572's Sandbox](offline_stub "Sniperwolf572's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

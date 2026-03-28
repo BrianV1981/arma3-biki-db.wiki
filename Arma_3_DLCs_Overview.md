@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Arma 3 DLCs Overview](index "Arma 3 DLCs Overview"))
+(Redirected from [Arma 3 DLCs Overview](offline_stub "Arma 3 DLCs Overview"))
 
 A list of all official DLCs; Premium contents are **Bolded**.
 

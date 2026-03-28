@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Countermeasures](index "Arma 3 Countermeasures"))  
+(Redirected from [Arma 3 Countermeasures](offline_stub "Arma 3 Countermeasures"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 

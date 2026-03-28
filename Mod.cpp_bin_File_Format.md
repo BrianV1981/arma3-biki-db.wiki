@@ -1,6 +1,6 @@
 Categories: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -48,7 +48,7 @@ This is the standard, easy to apply, method.
 
 As convenient (and clever) as it may be, it does not fit well with standard methods of distribution. E.g.m, all things pbo.
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 In Arma 3 the mod.cpp is needed to display mod information in the [Arma 3: Launcher](Arma_3__Launcher "Arma 3: Launcher").
 
@@ -56,7 +56,7 @@ In Arma 3 the mod.cpp is needed to display mod information in the [Arma 3: Launc
 
 ⚠
 
-As of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") CfgMods is broken and does not work!
+As of [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") CfgMods is broken and does not work!
 
 The alternative is to insert a CfgMods class into one of your pbo's, or, make one specifically for this.
 The following are BI samples of how it is done (find more samples [here](Arma_3_DLC_Content_Licensing "Arma 3 DLC Content Licensing")):

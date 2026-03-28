@@ -1,6 +1,6 @@
 Category: [Take On Helicopters](offline_stub "Category:Take On Helicopters")
 
-[![tkoh hinds store.jpg](/wikidata/images/thumb/e/e9/tkoh_hinds_store.jpg/250px-tkoh_hinds_store.jpg)](offline_stub)
+[![tkoh hinds store.jpg](offline_stub)](offline_stub)
 
 ### Introduction
 
@@ -23,10 +23,10 @@ Take On Helicopters: Hinds comes with ENG/GER/CZ/IT/FR/SP localization, features
 
 ### Gallery
 
-* [![tkoh hinds 1.jpg](/wikidata/images/thumb/4/44/tkoh_hinds_1.jpg/192px-tkoh_hinds_1.jpg)](offline_stub)
-* [![tkoh hinds 2.jpg](/wikidata/images/thumb/d/d9/tkoh_hinds_2.jpg/192px-tkoh_hinds_2.jpg)](offline_stub)
-* [![tkoh hinds 3.jpg](/wikidata/images/thumb/a/af/tkoh_hinds_3.jpg/192px-tkoh_hinds_3.jpg)](offline_stub)
-* [![tkoh hinds 4.jpg](/wikidata/images/thumb/2/2e/tkoh_hinds_4.jpg/192px-tkoh_hinds_4.jpg)](offline_stub)
+* [![tkoh hinds 1.jpg](offline_stub)](offline_stub)
+* [![tkoh hinds 2.jpg](offline_stub)](offline_stub)
+* [![tkoh hinds 3.jpg](offline_stub)](offline_stub)
+* [![tkoh hinds 4.jpg](offline_stub)](offline_stub)
 
 ### Getting Started
 

@@ -1,4 +1,4 @@
-[![Cwrlogo2s.jpg](_wikidata_images_thumb_9_97_Cwrlogo2s.jpg_300px-Cwrlogo2s.jpg)](offline_stub)
+[![Cwrlogo2s.jpg](offline_stub)](offline_stub)
 
 The ArmA: Cold War Rearmed (CWR) modification is a collaborative project with Bohemia Interactive and community fans to bring the ever popular Cold War Crisis campaign and content into Armed Assault (1.14 or higher).
 
@@ -31,7 +31,7 @@ The Public Beta Release contains everything that was included in OFP and OFP: Re
 The filesize is approx. 1.4GB.
 
 * *Courtesy of ArmAholic* (dead link)
-* [Courtesy of E-UTP.NET](ftp___ftp.e-utp.net_pub_mirror_arma-zone.pl_CWR_RC3_4392.rar)
+* [Courtesy of E-UTP.NET](offline_stub)
 * [Courtesy of arma2.pl](http://www.alcarda.eu/CWR_RC3_4392.rar)
 * [Armed-Assault.de](http://armed-assault.de/downloads/cwr-cold-war-rearmed-public-beta)
 * [Courtesy of armagame.info](http://www.armagame.info/pliki/CWR_RC3_4392.rar)

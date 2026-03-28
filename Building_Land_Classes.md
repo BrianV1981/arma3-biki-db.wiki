@@ -10,7 +10,7 @@ Destroyed Buildings that used the DestructEngine type will vaporise (dissappear)
 
 The class needs to be called Land_*xxx* for ruins to work.
 
-[![Armed Assault](_wikidata_images_thumb_e_ef_Logo_A1_black.png_48px-Logo_A1_black.png)](offline_stub "Armed Assault")
+[![Armed Assault](offline_stub)](offline_stub "Armed Assault")
 
 The class needs to be called Land_*xxx* for building animations to work in Armed Assault; this is not true for later titles. See the *How to ensure doors are working* for more information.
 

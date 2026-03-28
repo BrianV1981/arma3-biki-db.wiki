@@ -1,4 +1,4 @@
-< [Grabber](offline_stub "User:Grabber")(Redirected from [Grabber's Sandbox](index "Grabber's Sandbox"))  
+< [Grabber](offline_stub "User:Grabber")(Redirected from [Grabber's Sandbox](offline_stub "Grabber's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

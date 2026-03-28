@@ -1,8 +1,8 @@
 Categories: [Introduced with Arma 3 version 2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 artofwar logo.png](_wikidata_images_thumb_c_c9_arma3_artofwar_logo.png_300px-arma3_artofwar_logo.png)](offline_stub)
+[![arma3 artofwar logo.png](offline_stub)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")  
+Introduced with: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")  
 Released: Feb 23, 2021
 
 ### Introduction
@@ -30,10 +30,10 @@ Released: Feb 23, 2021
 
 ### Gallery
 
-* [![arma3 dlc artofwar screenshot 01.jpg](_wikidata_images_thumb_5_50_arma3_dlc_artofwar_screenshot_01.jpg_214px-arma3_dlc_artofwar_screenshot_01.jpg)](offline_stub)
-* [![arma3 dlc artofwar screenshot 02.jpg](_wikidata_images_thumb_2_27_arma3_dlc_artofwar_screenshot_02.jpg_214px-arma3_dlc_artofwar_screenshot_02.jpg)](offline_stub)
-* [![arma3 dlc artofwar screenshot 03.jpg](_wikidata_images_thumb_0_06_arma3_dlc_artofwar_screenshot_03.jpg_214px-arma3_dlc_artofwar_screenshot_03.jpg)](offline_stub)
-* [![arma3 dlc artofwar screenshot 04.jpg](_wikidata_images_thumb_0_01_arma3_dlc_artofwar_screenshot_04.jpg_214px-arma3_dlc_artofwar_screenshot_04.jpg)](offline_stub)
+* [![arma3 dlc artofwar screenshot 01.jpg](offline_stub)](offline_stub)
+* [![arma3 dlc artofwar screenshot 02.jpg](offline_stub)](offline_stub)
+* [![arma3 dlc artofwar screenshot 03.jpg](offline_stub)](offline_stub)
+* [![arma3 dlc artofwar screenshot 04.jpg](offline_stub)](offline_stub)
 
 Trailer
 

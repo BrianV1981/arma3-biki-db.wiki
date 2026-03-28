@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -22,7 +22,7 @@ Syntax:
 :   unitOrGroup targets [enemyOnly, maxDistance, sides, maxAge, alternateCenter]
 
 Parameters:
-:   unitOrGroup: [Object](Object "Object") or [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") [Group](Group "Group") - unit or group which target knowledge is retrieved
+:   unitOrGroup: [Object](Object "Object") or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") [Group](Group "Group") - unit or group which target knowledge is retrieved
 :   enemyOnly: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to include only enemy targets, [false](false "false") to include all targets
 :   maxDistance: [Number](Number "Number") - (Optional, default -1) maximum **2D** distance based on target's expected position; use 0 to ignore the filter
 :   sides: [Array](Array "Array") of [Sides](Side "Side") - (Optional, default []) array of accepted sides; use [] to ignore the side filter

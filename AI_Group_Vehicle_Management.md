@@ -1,4 +1,4 @@
-Categories: [To-do](Category_To-do "Category:To-do")[Clarification needed](Category_Clarification_needed "Category:Clarification needed")[AI](Category_AI "Category:AI")
+Categories: [To-do](offline_stub "Category:To-do")[Clarification needed](offline_stub "Category:Clarification needed")[AI](offline_stub "Category:AI")
 
 [Real Virtuality](Real_Virtuality "Real Virtuality") games' AI groups all work the same way with vehicles. Aside from game-specific commands, this page applies from Operation Flashpoint to Arma 3.
 
@@ -18,14 +18,14 @@ Categories: [To-do](Category_To-do "Category:To-do")[Clarification needed](Categ
 
 🚧
 
-**[TODO](Category_To-do "Category:To-do"):** Sort this.
+**[TODO](offline_stub "Category:To-do"):** Sort this.
 
 * The AI choosing what vehicle to use based on the vehicle's [cost](CfgVehicles_Config_Reference#cost-cfgvehicles-config-reference) value. The distance from the vehicle may also play a role.
 * When deciding whether to board a vehicle, AI leaders seem to only consider the transport benefit of a vehicle, ignoring any combat benefits the vehicle may provide.
 * An AI group leader can be forced to order his group to board the specified vehicle with [orderGetIn](orderGetIn "orderGetIn") [true](true "true"). Setting to [false](false "false") will cancel the order, but the AI will first enter to get out again immediately thereafter. To immediately (potentially temporarily) halt the AI moving to the vehicle one can use [allowGetIn](allowGetIn "allowGetIn") [false](false "false").
-* When a vehicle is added this way, it can appear as a target for the enemy - even if the vehicle currently has no crew.[Clarify](Category_Clarification_needed "Category:Clarification needed")
+* When a vehicle is added this way, it can appear as a target for the enemy - even if the vehicle currently has no crew.[Clarify](offline_stub "Category:Clarification needed")
 * If used on a vehicle already driven by a member of another group, the driver will continue under his own group's orders, which may not benefit the [addVehicle](addVehicle "addVehicle")'d group.
-* Seems to have no affect on AI under player command - at least as long as the player remains the GL.[Clarify](Category_Clarification_needed "Category:Clarification needed")
+* Seems to have no affect on AI under player command - at least as long as the player remains the GL.[Clarify](offline_stub "Category:Clarification needed")
 
 ## Commands
 
@@ -42,7 +42,7 @@ Categories: [To-do](Category_To-do "Category:To-do")[Clarification needed](Categ
 
 ### Shared Commands
 
-* [fullCrew](fullCrew "fullCrew") Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.12 "Category:Introduced with Arma 3 version 2.12") [2.12](Category_Introduced_with_Arma_3_version_2.12 "Category:Introduced with Arma 3 version 2.12") the output of the command includes vehicle's assigned units
+* [fullCrew](fullCrew "fullCrew") Since [![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_2.12 "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") the output of the command includes vehicle's assigned units
 
 ---
 
@@ -50,7 +50,7 @@ from [assignedVehicle](assignedVehicle "assignedVehicle")
 
 🚧
 
-**[TODO](Category_To-do "Category:To-do"):** Sort this.
+**[TODO](offline_stub "Category:To-do"):** Sort this.
 
 * The assignment happens via the various assignAsXXX/moveInXXX commands, or player/AI GL getIn radio commands, getIn waypoint, or when units start in vehicles or get moved in to a vehicle by Zeus/via Eden.
 * [addVehicle](addVehicle "addVehicle") indirectly may also add the vehicle, however only if an AI GL assigns [vehicle roles](assignedVehicleRole "assignedVehicleRole") (which depends on various things).
@@ -63,7 +63,7 @@ from [assignedVehicleRole](assignedVehicleRole "assignedVehicleRole")
 
 🚧
 
-**[TODO](Category_To-do "Category:To-do"):** Sort this.
+**[TODO](offline_stub "Category:To-do"):** Sort this.
 
 * When an unit enters a vehicle crew position, it gets assigned the vehicle role automatically for the given crew position.
 * The unit does not have to be in the vehicle when getting the role assignment (ie via assignAsXXX or human/AI GL getIn radio commands).
@@ -78,7 +78,7 @@ from [unassignVehicle](unassignVehicle "unassignVehicle")
 
 🚧
 
-**[TODO](Category_To-do "Category:To-do"):** Sort this.
+**[TODO](offline_stub "Category:To-do"):** Sort this.
 
 * Important is to understand the basic system first:
 
@@ -96,7 +96,7 @@ from [orderGetIn](orderGetIn "orderGetIn")
 
 🚧
 
-**[TODO](Category_To-do "Category:To-do"):** Sort this.
+**[TODO](offline_stub "Category:To-do"):** Sort this.
 
 * The command has no effect on AI lead by a player Group Leader (GL)
 * A vehicle needs be assigned via [addVehicle](addVehicle "addVehicle") or assignAsXXX or moveInXXX first for the command to have any effect. [orderGetIn](orderGetIn "orderGetIn") [true](true "true") makes the AI to board the vehicle. Or the AI GL orders them due to other means (ie getIn, guard waypoints).
@@ -110,7 +110,7 @@ from [orderGetIn](orderGetIn "orderGetIn")
 
 ## Dis/Embarking Behaviour
 
-Courtesy of [ffur2007slx2_5](User_Ffur2007slx2_5 "User:Ffur2007slx2 5")
+Courtesy of [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5")
 
 | Command | Remote Control | Behaviour | Role Unassigning |
 | --- | --- | --- | --- |
@@ -125,8 +125,8 @@ Courtesy of [ffur2007slx2_5](User_Ffur2007slx2_5 "User:Ffur2007slx2 5")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=AI_Group_Vehicle_Management&oldid=330316>"
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [To-do](Category_To-do "Category:To-do")
-* [Clarification needed](Category_Clarification_needed "Category:Clarification needed")
-* [AI](Category_AI "Category:AI")
+* [To-do](offline_stub "Category:To-do")
+* [Clarification needed](offline_stub "Category:Clarification needed")
+* [AI](offline_stub "Category:AI")

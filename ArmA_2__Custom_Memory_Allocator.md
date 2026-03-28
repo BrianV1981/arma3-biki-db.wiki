@@ -1,8 +1,8 @@
-(Redirected from [ArmA 2: Custom Memory Allocator](index "ArmA 2: Custom Memory Allocator"))  
+(Redirected from [ArmA 2: Custom Memory Allocator](offline_stub "ArmA 2: Custom Memory Allocator"))  
 
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 This page is about Arma 2 functionality. For similar functionality in Arma 3, see [Arma 3: Custom Memory Allocator](Arma_3__Custom_Memory_Allocator "Arma 3: Custom Memory Allocator").
 

@@ -679,7 +679,7 @@ Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Edi
 |  | **60Rnd_75mm_RailGun_APFSDS_mag** | *APFSDS-KE* |  | Sh_75mm_Railgun_APFSDS | [cannon_railgun](Arma_3_CfgWeapons_Vehicle_Weapons#cannon-railgun-arma-3-cfgweapons-vehicle-weapons) |
 |  | **RailGun_01_DummyMagazine** | *APFSDS-KE* |  | Sh_75mm_Railgun_APFSDS_fake | [cannon_railgun_fake](Arma_3_CfgWeapons_Vehicle_Weapons#cannon-railgun-fake-arma-3-cfgweapons-vehicle-weapons) |
 
-Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 13:39, 10 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 13:39, 10 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

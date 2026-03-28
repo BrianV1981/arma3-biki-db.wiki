@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -8,7 +8,7 @@ Hover & click on the images for description
 
 Description:
 :   Simple handling of the Support Team's scripted IFF.  
-    [![BIS fnc EXP camp IFF.png](_wikidata_images_thumb_4_47_BIS_fnc_EXP_camp_IFF.png_350px-BIS_fnc_EXP_camp_IFF.png)](offline_stub)
+    [![BIS fnc EXP camp IFF.png](offline_stub)](offline_stub)
 
     ⓘ
 

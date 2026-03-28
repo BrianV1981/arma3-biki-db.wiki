@@ -1,6 +1,6 @@
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](_wikidata_images_thumb_b_b8_tkoh_editor_debug.jpg_300px-tkoh_editor_debug.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Debug Console
 

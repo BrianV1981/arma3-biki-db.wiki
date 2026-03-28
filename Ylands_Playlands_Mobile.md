@@ -1,4 +1,4 @@
-(Redirected from [Ylands Playlands Mobile](index "Ylands Playlands Mobile"))
+(Redirected from [Ylands Playlands Mobile](offline_stub "Ylands Playlands Mobile"))
 
 wip
 

@@ -5,12 +5,12 @@ Introduced with [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault
 
 This handle's status can be checked with [scriptDone](scriptDone "scriptDone"), it can be terminated with [terminate](terminate "terminate").
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 In Arma 3:
 
 * the handle's status can also be checked with [isNull](isNull "isNull") (A completed script will become null)
-* the handle can be accessed from whithin itself using [_thisScript](Magic_Variables#thisscript) (since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54"))
+* the handle can be accessed from whithin itself using [_thisScript](Magic_Variables#thisscript) (since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54"))
 
 ⓘ
 
@@ -18,7 +18,7 @@ For more information about scripts and scripting, see [Scripting Topics](offline
 
 ## Promise Handles
 
-Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Script handles can be used as [promises](https://en.wikipedia.org/wiki/Futures_and_promises).
+Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Script handles can be used as [promises](https://en.wikipedia.org/wiki/Futures_and_promises).
 
 A Promise is either a Script Handle to a [spawn](spawn "spawn")'ed or [execVM](execVM "execVM")'ed script, or an "Empty Handle" that does not hold a backing script.
 The Handle can be used to wait for the a result to be available. In case of a "real" handle that means the scheduled script returning a value, or in the case of a "Empty Handle" by using [terminate](terminate "terminate") to set a result value.

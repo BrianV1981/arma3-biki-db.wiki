@@ -1,14 +1,14 @@
-Category: [Disambiguation Pages](Category_Disambiguation_Pages "Category:Disambiguation Pages")
+Category: [Disambiguation Pages](offline_stub "Category:Disambiguation Pages")
 
-![Disambiguation](_wikidata_images_6_69_Disambig.png "Disambiguation")
+![Disambiguation](offline_stub "Disambiguation")
 
-This [disambiguation page](Category_Disambiguation_Pages "Category:Disambiguation Pages") lists articles associated with the same title.
+This [disambiguation page](offline_stub "Category:Disambiguation Pages") lists articles associated with the same title.
 
 * [Ambient Combat Manager](Ambient_Combat_Manager "Ambient Combat Manager")
 * [Ambient Combat Manager - Functions](Ambient_Combat_Manager_-_Functions "Ambient Combat Manager - Functions")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=ACM&oldid=244188>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Disambiguation Pages](Category_Disambiguation_Pages "Category:Disambiguation Pages")
+* [Disambiguation Pages](offline_stub "Category:Disambiguation Pages")

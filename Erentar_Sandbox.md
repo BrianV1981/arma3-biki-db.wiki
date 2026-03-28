@@ -1,4 +1,4 @@
-< [Erentar](offline_stub "User:Erentar")(Redirected from [Erentar/Sandbox](index "Erentar/Sandbox"))
+< [Erentar](offline_stub "User:Erentar")(Redirected from [Erentar/Sandbox](offline_stub "Erentar/Sandbox"))
 
 |  |  |  |
 | --- | --- | --- |

@@ -1,11 +1,11 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns player's custom waypoint (`⇧ Shift` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button")) position.
+:   Returns player's custom waypoint (`⇧ Shift` + ![Left Mouse Button](offline_stub "Left Mouse Button")) position.
 
 Groups:
 :   [Waypoints](offline_stub "Category:Command Group: Waypoints")

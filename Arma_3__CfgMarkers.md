@@ -1,6 +1,6 @@
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
-[![](_wikidata_images_thumb_f_f0_A3_MarkerTypes.png_500px-A3_MarkerTypes.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 All marker icons
 

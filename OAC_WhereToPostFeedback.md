@@ -1,4 +1,4 @@
-[![Banner biki.jpg](_wikidata_images_2_25_Banner_biki.jpg)](offline_stub)
+[![Banner biki.jpg](offline_stub)](offline_stub)
 
 # # III. Where to post feedback
 

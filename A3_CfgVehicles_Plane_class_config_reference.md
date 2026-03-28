@@ -1,6 +1,6 @@
-(Redirected from [A3 CfgVehicles Plane class config reference](index "A3 CfgVehicles Plane class config reference"))  
+(Redirected from [A3 CfgVehicles Plane class config reference](offline_stub "A3 CfgVehicles Plane class config reference"))  
 
-Category: [Arma 3: Vehicle Configuration](Category_Arma_3__Vehicle_Configuration "Category:Arma 3: Vehicle Configuration")
+Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
 All config values related to Plane class configuration can be found here.
 
@@ -118,7 +118,7 @@ altNoForce = 7000;	// V-44 Blackfish
 
 #### angleOfIndicence
 
-angleOfIndicence[sic](Template_sic "Template:sic")
+angleOfIndicence[sic](offline_stub "Template:sic")
 
 [of incidence (aerodynamics) Angle of incidence (aerodynamics)](https://en.wikipedia.org/wiki/Angle)
 
@@ -498,7 +498,7 @@ stallSpeed = 180;	// V-44 Blackfish
 
 #### stallWarningTreshold
 
-stallWarningTreshold[sic](Template_sic "Template:sic")
+stallWarningTreshold[sic](offline_stub "Template:sic")
 
 Threshold of the stall warning - relates to display sources (i.e. airspeed indicated in red color).
 
@@ -621,6 +621,6 @@ wheelSteeringSensitivity = 0.8;	// V-44 Blackfish
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_CfgVehicles_Plane_class_config_reference&oldid=376062>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Arma 3: Vehicle Configuration](Category_Arma_3__Vehicle_Configuration "Category:Arma 3: Vehicle Configuration")
+* [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")

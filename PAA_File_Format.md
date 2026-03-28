@@ -1,6 +1,6 @@
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
-[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -462,7 +462,7 @@ see [Compressed LZSS File Format](Compressed_LZSS_File_Format "Compressed LZSS F
 
 The 0x4747 format mentioned in this picture indicates index palette format, because 0x4747 is the "GG" of "GGAT" signature.
 
-[![Paacformat.gif](_wikidata_images_1_1f_Paacformat.gif)](offline_stub)
+[![Paacformat.gif](offline_stub)](offline_stub)
 
 ### Alpha channel interpolation
 
@@ -470,11 +470,11 @@ These two images visualize difference between alpha channel interpolation (FLAGT
 
 #### FLAGTAGG = 1, interpolated alpha channel (default behaviour)
 
-[![paa alpha channel default.jpg](_wikidata_images_d_da_paa_alpha_channel_default.jpg)](offline_stub)
+[![paa alpha channel default.jpg](offline_stub)](offline_stub)
 
 #### FLAGTAGG = 2, alpha channel interpolation disabled
 
-[![paa alpha channel no interpolation.jpg](_wikidata_images_9_9f_paa_alpha_channel_no_interpolation.jpg)](offline_stub)
+[![paa alpha channel no interpolation.jpg](offline_stub)](offline_stub)
 
 ## Bibliography
 

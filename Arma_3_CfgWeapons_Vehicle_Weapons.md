@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgWeapons Vehicle Weapons](index "Arma 3 CfgWeapons Vehicle Weapons"))  
+(Redirected from [Arma 3 CfgWeapons Vehicle Weapons](offline_stub "Arma 3 CfgWeapons Vehicle Weapons"))  
 
 Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -148,7 +148,7 @@ Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Edi
 | **weapon_VLS_01** | *Venator Cruise Missile* |  | [magazine_Missiles_Cruise_01_x18](Arma_3_CfgMagazines#magazine-missiles-cruise-01-x18-arma-3-cfgmagazines)  [magazine_Missiles_Cruise_01_Cluster_x18](Arma_3_CfgMagazines#magazine-missiles-cruise-01-cluster-x18-arma-3-cfgmagazines) | [B_Ship_MRLS_01_F](Arma_3_CfgVehicles_WEST#b-ship-mrls-01-f-arma-3-cfgvehicles-west) | [arma3-b ship mrls 01 f.jpg](offline_stub) |
 | **weapon_VLSBase** |  |  |  |  |  |
 
-Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 17:47, 9 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 17:47, 9 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

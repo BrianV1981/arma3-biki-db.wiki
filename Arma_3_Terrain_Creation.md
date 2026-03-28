@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Terrain Creation](index "Arma 3 Terrain Creation"))  
+(Redirected from [Arma 3 Terrain Creation](offline_stub "Arma 3 Terrain Creation"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 

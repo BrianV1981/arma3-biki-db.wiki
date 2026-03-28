@@ -1,4 +1,4 @@
-(Redirected from [ArmA 2: Vehicles](index "ArmA 2: Vehicles"))  
+(Redirected from [ArmA 2: Vehicles](offline_stub "ArmA 2: Vehicles"))  
 
 Category: [Arma 2: Reference Lists](offline_stub "Category:Arma 2: Reference Lists")
 

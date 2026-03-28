@@ -1,4 +1,4 @@
-(Redirected from [storied veterans](index "storied veterans"))  
+(Redirected from [storied veterans](offline_stub "storied veterans"))  
 
 Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
@@ -29,25 +29,25 @@ The structure is simple: it is called democracy! Nothing happens without a clanw
 
 ### Alpha
 
-[![Alpha](/wikidata/images/3/36/stov_xml_alpha.gif)](offline_stub "Alpha")
+[![Alpha](offline_stub)](offline_stub "Alpha")
 
 The AlphaSquad is skilled to gain air and land superiority by using aircrafts, APCs and their feet, mostly to protect first strongholds or any other vital position and second friendly armoured vehicles. They are also specialised in MOUT.
 
 ### Bravo
 
-[![BRAVO](/wikidata/images/d/d3/stov_xml_bravo.gif)](offline_stub "BRAVO")
+[![BRAVO](offline_stub)](offline_stub "BRAVO")
 
 The BravoSquad is a recon and support squad that secures friendly units on advances or fallbacks. The common gear is a handgun, long-range rifles or aussault rifles, plus at least one shot anti-armour just to protect the squad from attacks by hostile APCs.
 
 ### Charlie
 
-[![CHARLIE](/wikidata/images/6/6b/stov_xml_charlie.gif)](offline_stub "CHARLIE")
+[![CHARLIE](offline_stub)](offline_stub "CHARLIE")
 
 The CharlieSquad is the storied veteran's one and only tankplatoon, ever riding the main battle tanks on the battlefields. The squad is also skilled in destroying or disabling hostile MBTs afoot, that potentially endangering friendlies. However, the chance to get a shot from a 120mm Rheinmetall main-gun, is much higher than beeing contacted with a shouldered AT from Charlie.
 
 ### Delta
 
-[![DELTA](/wikidata/images/6/67/stov_xml_delta.gif)](offline_stub "DELTA")
+[![DELTA](offline_stub)](offline_stub "DELTA")
 
 The DeltaSquad is the storied veteran's SpecOp Squad, therefore not much intell is available, but one thing: Silence means nothing!
 

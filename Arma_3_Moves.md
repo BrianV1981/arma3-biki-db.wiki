@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Moves](index "Arma 3 Moves"))  
+(Redirected from [Arma 3 Moves](offline_stub "Arma 3 Moves"))  
 
 Categories: [Moves](offline_stub "Category:Moves")[Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 

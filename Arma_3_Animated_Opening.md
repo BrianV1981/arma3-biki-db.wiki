@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Animated Opening](index "Arma 3 Animated Opening"))  
+(Redirected from [Arma 3 Animated Opening](offline_stub "Arma 3 Animated Opening"))  
 
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 

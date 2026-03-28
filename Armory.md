@@ -1,8 +1,8 @@
-(Redirected from [Armory](index "Armory"))  
+(Redirected from [Armory](offline_stub "Armory"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
-[![Armory.jpg](_wikidata_images_a_a7_Armory.jpg)](offline_stub)
+[![Armory.jpg](offline_stub)](offline_stub)
 
 The **Armory** was introduced in the US version of [Armed Assault](offline_stub "Category:ArmA: Armed Assault") or **1.07** beta patch for most other people.
 The Armory is like a big single player mission that allows you to test out and familiarise yourself with the different units, vehicles and weapons available in the game.

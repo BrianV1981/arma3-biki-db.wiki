@@ -1,4 +1,4 @@
-(Redirected from [ArmA 2 OA: Backpacks](index "ArmA 2 OA: Backpacks"))  
+(Redirected from [ArmA 2 OA: Backpacks](offline_stub "ArmA 2 OA: Backpacks"))  
 
 Category: [Arma 2: Operation Arrowhead: Reference Lists](offline_stub "Category:Arma 2: Operation Arrowhead: Reference Lists")
 

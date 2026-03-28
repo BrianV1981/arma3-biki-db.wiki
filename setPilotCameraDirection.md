@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Sets the direction of airplane's or helicopter's [pilotCamera](Arma_3__Targeting_config_reference#class-pilotcamera-arma-3-targeting-config-reference).
+:   Sets the direction of airplane's or helicopter's [pilotCamera](offline_stub).
 
 Groups:
 :   [Pilot Camera](offline_stub "Category:Command Group: Pilot Camera")

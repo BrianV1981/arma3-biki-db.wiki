@@ -31,7 +31,7 @@ We can separete the User Interface in Game Editor into two main groups:
 
 Panels which you can undock are: Entities, Entities Properties, Current Tool  
 All panels be can (re)opened/closed via toolbar - Panes
-[![GameEditor Layout.jpg](_wikidata_images_thumb_0_0f_GameEditor_Layout.jpg_1280px-GameEditor_Layout.jpg)](offline_stub)
+[![GameEditor Layout.jpg](offline_stub)](offline_stub)
 
 ## Content Window
 
@@ -63,7 +63,7 @@ You can have more cameras in one world. This will switch between them.
 
 ### Render Options
 
-[![ContentWindow options.jpg](_wikidata_images_9_9d_ContentWindow_options.jpg)](offline_stub)
+[![ContentWindow options.jpg](offline_stub)](offline_stub)
 
 There you can switch on/off (show/hide) a lot of things which are rendered in the game. The most used ones are:
 
@@ -113,29 +113,29 @@ Each tool has his own settings, which can be found in Current Tool window.
 
 [Entity Editing](Game_Editor__Workbench__Entity_Editing "Game Editor (Workbench) Entity Editing")
 
-[![Tool Entity.jpg](_wikidata_images_f_f7_Tool_Entity.jpg)](offline_stub) Entity Manipulation Tool
+[![Tool Entity.jpg](offline_stub)](offline_stub) Entity Manipulation Tool
 
 [Terrain Editing](Game_Editor__Workbench__Terrain_Editing "Game Editor (Workbench) Terrain Editing")
 
-[![Tool Pattern.jpg](_wikidata_images_9_92_Tool_Pattern.jpg)](offline_stub) [Pattern Brush](Game_Editor__Workbench__Pattern_Brush "Game Editor (Workbench) Pattern Brush")
+[![Tool Pattern.jpg](offline_stub)](offline_stub) [Pattern Brush](Game_Editor__Workbench__Pattern_Brush "Game Editor (Workbench) Pattern Brush")
 
-[![Tool Terrain.jpg](_wikidata_images_5_57_Tool_Terrain.jpg)](offline_stub) [HeightMap Editing](Game_Editor__Workbench__HeightMap_Editing "Game Editor (Workbench) HeightMap Editing")
+[![Tool Terrain.jpg](offline_stub)](offline_stub) [HeightMap Editing](Game_Editor__Workbench__HeightMap_Editing "Game Editor (Workbench) HeightMap Editing")
 
-[![Tool Blocks.jpg](_wikidata_images_3_3a_Tool_Blocks.jpg)](offline_stub) [Blocks Editing](Game_Editor__Workbench__Blocks_Editing "Game Editor (Workbench) Blocks Editing")
+[![Tool Blocks.jpg](offline_stub)](offline_stub) [Blocks Editing](Game_Editor__Workbench__Blocks_Editing "Game Editor (Workbench) Blocks Editing")
 
-[![Tool Material.jpg](_wikidata_images_0_01_Tool_Material.jpg)](offline_stub) [Material Editing](Game_Editor__Workbench__Material_Editing "Game Editor (Workbench) Material Editing")
+[![Tool Material.jpg](offline_stub)](offline_stub) [Material Editing](Game_Editor__Workbench__Material_Editing "Game Editor (Workbench) Material Editing")
 
-[![Tool Other.jpg](_wikidata_images_8_87_Tool_Other.jpg)](offline_stub) [Other Terrain Tools](Game_Editor__Workbench__Other_Terrain_Tools "Game Editor (Workbench) Other Terrain Tools")
+[![Tool Other.jpg](offline_stub)](offline_stub) [Other Terrain Tools](Game_Editor__Workbench__Other_Terrain_Tools "Game Editor (Workbench) Other Terrain Tools")
 
-[![Tool Roads.jpg](_wikidata_images_d_d1_Tool_Roads.jpg)](offline_stub) [Roads Editing](Game_Editor__Workbench__Roads_Editing "Game Editor (Workbench) Roads Editing")
+[![Tool Roads.jpg](offline_stub)](offline_stub) [Roads Editing](Game_Editor__Workbench__Roads_Editing "Game Editor (Workbench) Roads Editing")
 
 [Other Tools](offline_stub "Game Editor (Workbench) Other Tools (page does not exist)")
 
-[![Tool Sky.jpg](_wikidata_images_0_0d_Tool_Sky.jpg)](offline_stub) Sky Preset Editor
+[![Tool Sky.jpg](offline_stub)](offline_stub) Sky Preset Editor
 
-[![Tool Camera.jpg](_wikidata_images_1_11_Tool_Camera.jpg)](offline_stub) Camera Animation
+[![Tool Camera.jpg](offline_stub)](offline_stub) Camera Animation
 
-[![Tool Tape.jpg](_wikidata_images_c_cb_Tool_Tape.jpg)](offline_stub) Tape tool
+[![Tool Tape.jpg](offline_stub)](offline_stub) Tape tool
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Game_Editor_(Workbench)&oldid=377853>"
 

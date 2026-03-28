@@ -1,4 +1,4 @@
-< [Cleanrock](offline_stub "User:Cleanrock")(Redirected from [Cleanrock's Sandbox](index "Cleanrock's Sandbox"))  
+< [Cleanrock](offline_stub "User:Cleanrock")(Redirected from [Cleanrock's Sandbox](offline_stub "Cleanrock's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

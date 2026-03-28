@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Module: Combat Get In](index "Arma 3 Module: Combat Get In"))  
+(Redirected from [Arma 3 Module: Combat Get In](offline_stub "Arma 3 Module: Combat Get In"))  
 
 Category: [Arma 3: Editor Modules](offline_stub "Category:Arma 3: Editor Modules")
 

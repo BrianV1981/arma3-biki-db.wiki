@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.06") [1.06](offline_stub "Category:Introduced with Arma 3 version 1.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.06") [1.06](offline_stub "Category:Introduced with Arma 3 version 1.06")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -34,7 +34,7 @@ Parameters:
     * [Side](Side "Side") - all objects of the given side
     * [Array](Array "Array") - collection of above types
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
 :   removeFromJIP: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to also remove task from JIP queue
 
 Return Value:

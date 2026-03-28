@@ -1,4 +1,4 @@
-(Redirected from [General](index "General"))  
+(Redirected from [General](offline_stub "General"))  
 
 Category: [ArmA: Armed Assault: Official Tools](offline_stub "Category:ArmA: Armed Assault: Official Tools")
 

@@ -1,4 +1,4 @@
-(Redirected from [ArmA: RVMAT](index "ArmA: RVMAT"))  
+(Redirected from [ArmA: RVMAT](offline_stub "ArmA: RVMAT"))  
 
 Category: [ArmA: Armed Assault: Addon Editing](offline_stub "Category:ArmA: Armed Assault: Addon Editing")
 
@@ -94,7 +94,7 @@ specularPower=40;
 
 Also called **Glossiness**. Defines how sharp the hotspot will be. Some shaders use IRRADIANCE TABLE instead of this value.
 
-[![MaterialSettings.jpg](_wikidata_images_b_b1_MaterialSettings.jpg)](offline_stub)
+[![MaterialSettings.jpg](offline_stub)](offline_stub)
 
 **All above mentioned settings can be calculated in some shaders per pixel using effect bitmaps.**
 

@@ -1,4 +1,4 @@
-(Redirected from [Sample Mission 1](index "Sample Mission 1"))  
+(Redirected from [Sample Mission 1](offline_stub "Sample Mission 1"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
@@ -19,7 +19,7 @@ This mission is designed to introduce players that are completely unfamiliar wit
 2. **Editor interface**
    * We've updated the community wiki page, which explains the basic principles, icons, etc: [Mission Editor](Mission_Editor "Mission Editor")
 
-* [![Seattle Terrain in the Editor menu](_wikidata_images_thumb_2_2c_tkoh_FIG_Started.jpg_120px-tkoh_FIG_Started.jpg)](offline_stub "Seattle Terrain in the Editor menu")
+* [![Seattle Terrain in the Editor menu](offline_stub)](offline_stub "Seattle Terrain in the Editor menu")
 
   Seattle Terrain in the Editor menu
 
@@ -59,22 +59,22 @@ This mission is designed to introduce players that are completely unfamiliar wit
    * You should start, at the heliport, in a heavy helicopter, and might be able to see the ship you placed.
    * If you don't, something is wrong, and you should check to see if you've made an error!
 
-* [![Modules interface with heliport selected](_wikidata_images_thumb_9_93_tkoh_FIG_Modules.jpg_120px-tkoh_FIG_Modules.jpg)](offline_stub "Modules interface with heliport selected")
+* [![Modules interface with heliport selected](offline_stub)](offline_stub "Modules interface with heliport selected")
 
   Modules interface with heliport selected
-* [![Unit interface with Player selected](_wikidata_images_thumb_3_38_tkoh_FIG_Player.jpg_120px-tkoh_FIG_Player.jpg)](offline_stub "Unit interface with Player selected")
+* [![Unit interface with Player selected](offline_stub)](offline_stub "Unit interface with Player selected")
 
   Unit interface with Player selected
-* [![Unit interface with heavy heli selected](_wikidata_images_thumb_2_2c_tkoh_FIG_HeavyHeli.jpg_120px-tkoh_FIG_HeavyHeli.jpg)](offline_stub "Unit interface with heavy heli selected")
+* [![Unit interface with heavy heli selected](offline_stub)](offline_stub "Unit interface with heavy heli selected")
 
   Unit interface with heavy heli selected
-* [![Unit interface with Player selected](_wikidata_images_thumb_b_ba_tkoh_FIG_Sync.jpg_120px-tkoh_FIG_Sync.jpg)](offline_stub "Unit interface with Player selected")
+* [![Unit interface with Player selected](offline_stub)](offline_stub "Unit interface with Player selected")
 
   Unit interface with Player selected
-* [![Unit interface with a ship selected](_wikidata_images_thumb_2_29_tkoh_FIG_Ship.jpg_120px-tkoh_FIG_Ship.jpg)](offline_stub "Unit interface with a ship selected")
+* [![Unit interface with a ship selected](offline_stub)](offline_stub "Unit interface with a ship selected")
 
   Unit interface with a ship selected
-* [![A heavy helicopter facing Seattle](_wikidata_images_thumb_6_68_tkoh_FIG_Preview1.jpg_120px-tkoh_FIG_Preview1.jpg)](offline_stub "A heavy helicopter facing Seattle")
+* [![A heavy helicopter facing Seattle](offline_stub)](offline_stub "A heavy helicopter facing Seattle")
 
   A heavy helicopter facing Seattle
 
@@ -124,22 +124,22 @@ This mission is designed to introduce players that are completely unfamiliar wit
    * You should then be prompted to fly back and drop off the cargo.
    * If you don't, something is wrong, and you should check to see if you've made an error!
 
-* [![Screenshot of the Edit Unit interface with a cargo and init script](_wikidata_images_thumb_5_57_tkoh_FIG_Script1.jpg_120px-tkoh_FIG_Script1.jpg)](offline_stub "Screenshot of the Edit Unit interface with a cargo and init script")
+* [![Screenshot of the Edit Unit interface with a cargo and init script](offline_stub)](offline_stub "Screenshot of the Edit Unit interface with a cargo and init script")
 
   Screenshot of the Edit Unit interface with a cargo and init script
-* [![Insert Trigger Interface edited axis variables](_wikidata_images_thumb_7_7e_tkoh_FIG_Trigger1.jpg_120px-tkoh_FIG_Trigger1.jpg)](offline_stub "Insert Trigger Interface edited axis variables")
+* [![Insert Trigger Interface edited axis variables](offline_stub)](offline_stub "Insert Trigger Interface edited axis variables")
 
   Insert Trigger Interface edited axis variables
-* [![Connecting the unit to the trigger](_wikidata_images_thumb_6_6d_tkoh_FIG_Group1.jpg_120px-tkoh_FIG_Group1.jpg)](offline_stub "Connecting the unit to the trigger")
+* [![Connecting the unit to the trigger](offline_stub)](offline_stub "Connecting the unit to the trigger")
 
   Connecting the unit to the trigger
-* [![Insert Trigger Interface with edited On Act. variables](_wikidata_images_thumb_2_24_tkoh_FIG_Trigger2.jpg_120px-tkoh_FIG_Trigger2.jpg)](offline_stub "Insert Trigger Interface with edited On Act. variables")
+* [![Insert Trigger Interface with edited On Act. variables](offline_stub)](offline_stub "Insert Trigger Interface with edited On Act. variables")
 
   Insert Trigger Interface with edited On Act. variables
-* [![Insert Waypoint Interface with scripted slingload attach](_wikidata_images_thumb_c_cd_tkoh_FIG_Waypoint1.jpg_120px-tkoh_FIG_Waypoint1.jpg)](offline_stub "Insert Waypoint Interface with scripted slingload attach")
+* [![Insert Waypoint Interface with scripted slingload attach](offline_stub)](offline_stub "Insert Waypoint Interface with scripted slingload attach")
 
   Insert Waypoint Interface with scripted slingload attach
-* [![Insert Waypoint Interface with scripted slingload detach](_wikidata_images_thumb_4_4a_tkoh_FIG_Waypoint2.jpg_120px-tkoh_FIG_Waypoint2.jpg)](offline_stub "Insert Waypoint Interface with scripted slingload detach")
+* [![Insert Waypoint Interface with scripted slingload detach](offline_stub)](offline_stub "Insert Waypoint Interface with scripted slingload detach")
 
   Insert Waypoint Interface with scripted slingload detach
 
@@ -163,13 +163,13 @@ This mission is designed to introduce players that are completely unfamiliar wit
    * Enter a Name for your mission and, if you like, a description.
      + *note, the description is only visible in Multiplayer, the single-player overview is defined elsewhere*
 
-* [![Insert Waypoint Interface with scripted land](_wikidata_images_thumb_1_11_tkoh_FIG_Waypoint3.jpg_120px-tkoh_FIG_Waypoint3.jpg)](offline_stub "Insert Waypoint Interface with scripted land")
+* [![Insert Waypoint Interface with scripted land](offline_stub)](offline_stub "Insert Waypoint Interface with scripted land")
 
   Insert Waypoint Interface with scripted land
-* [![Insert Marker Interface](_wikidata_images_thumb_5_5b_tkoh_FIG_Markers.jpg_120px-tkoh_FIG_Markers.jpg)](offline_stub "Insert Marker Interface")
+* [![Insert Marker Interface](offline_stub)](offline_stub "Insert Marker Interface")
 
   Insert Marker Interface
-* [![Intel interface](_wikidata_images_thumb_1_18_tkoh_FIG_Intel.jpg_120px-tkoh_FIG_Intel.jpg)](offline_stub "Intel interface")
+* [![Intel interface](offline_stub)](offline_stub "Intel interface")
 
   Intel interface
 

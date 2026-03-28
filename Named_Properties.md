@@ -1,6 +1,6 @@
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
-[![Operation Flashpoint](_wikidata_images_thumb_0_04_Logo_A0.png_48px-Logo_A0.png)](offline_stub "Operation Flashpoint")
+[![Operation Flashpoint](offline_stub)](offline_stub "Operation Flashpoint")
 
 This page is about Operation Flashpoint and may be heavily outdated for later games. See [Arma 3: Named Properties](Arma_3__Named_Properties "Arma 3: Named Properties") instead.
 

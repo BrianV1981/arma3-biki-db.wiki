@@ -1,4 +1,4 @@
-(Redirected from [Arma 3: Input Actions](index "Arma 3: Input Actions"))  
+(Redirected from [Arma 3: Input Actions](offline_stub "Arma 3: Input Actions"))  
 
 Category: [Arma 3: Controls](offline_stub "Category:Arma 3: Controls")
 

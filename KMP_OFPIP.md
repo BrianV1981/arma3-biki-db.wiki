@@ -126,11 +126,11 @@ All islands have 50 terrain cell size.
 * OFP World
 * Uwar Desert
 
-[![](/wikidata/images/thumb/c/ce/ACE_IslandPack_OFPWorld.JPG/300px-ACE_IslandPack_OFPWorld.JPG)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 OFP World layout
 
-[![](/wikidata/images/thumb/2/27/Aceip_singletree_forest.jpg/320px-Aceip_singletree_forest.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Woods drawn on the map
 

@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Cars](index "Ylands Codex Cars"))
+(Redirected from [Ylands Codex Cars](offline_stub "Ylands Codex Cars"))
 
 You can move on ylands not only by foot, with propeller pack or on ships and boats, but also on car.
 

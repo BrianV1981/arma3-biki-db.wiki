@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Alchemy](index "Ylands Codex Alchemy"))
+(Redirected from [Ylands Codex Alchemy](offline_stub "Ylands Codex Alchemy"))
 
 Make your game more interesting and funny - open Alchemy to yourself! Alchemy allows you make potions.
 

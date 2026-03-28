@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -28,12 +28,12 @@ Example 1:
     // returns e.g
     /*
     [
-    "6.5mm 30Rnd STANAG Mag(30/30)[id/cr:4/0](2x)",
-    "9mm 16Rnd Mag(16/16)[id/cr:7/0](2x)",
-    "RGO Frag Grenade(1/1)[id/cr:10/0](2x)",
-    "Smoke Grenade (White)(1/1)[id/cr:12/0](1x)",
-    "Smoke Grenade (Green)(1/1)[id/cr:13/0](1x)",
-    "Chemlight (Green)(1/1)[id/cr:14/0](2x)"
+    "6.5mm 30Rnd STANAG Mag(30/30)[id/cr:4/0](offline_stub)",
+    "9mm 16Rnd Mag(16/16)[id/cr:7/0](offline_stub)",
+    "RGO Frag Grenade(1/1)[id/cr:10/0](offline_stub)",
+    "Smoke Grenade (White)(1/1)[id/cr:12/0](offline_stub)",
+    "Smoke Grenade (Green)(1/1)[id/cr:13/0](offline_stub)",
+    "Chemlight (Green)(1/1)[id/cr:14/0](offline_stub)"
     ]
     */
 

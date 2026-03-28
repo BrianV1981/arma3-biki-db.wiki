@@ -1,6 +1,6 @@
 Category: [ArmA: Armed Assault: Terrains](offline_stub "Category:ArmA: Armed Assault: Terrains")
 
-[![](_wikidata_images_thumb_5_55_Porto_island.jpg_300px-Porto_island.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Porto (aerial view)
 

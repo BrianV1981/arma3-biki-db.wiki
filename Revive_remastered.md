@@ -1,8 +1,8 @@
-(Redirected from [Revive remastered](index "Revive remastered"))  
+(Redirected from [Revive remastered](offline_stub "Revive remastered"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 Revive is a multiplayer system built to enhance teamwork during infantry gameplay. Its main highlights are:
 
 * Deep customization that allows tailoring for different gamestyles

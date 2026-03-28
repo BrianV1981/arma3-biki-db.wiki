@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Animals: Override Default Animal Behaviour Via Script](index "Arma 3 Animals: Override Default Animal Behaviour Via Script"))  
+(Redirected from [Arma 3 Animals: Override Default Animal Behaviour Via Script](offline_stub "Arma 3 Animals: Override Default Animal Behaviour Via Script"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
@@ -17,7 +17,7 @@ therefore, they **cannot** be controlled via commands such as [doMove](doMove "d
 
 For a basic example see [Example script](#example-script).
 
-[![](_wikidata_images_thumb_f_fa_arma3_animals_module_in_menu.png_175px-arma3_animals_module_in_menu.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Animals Module location
 

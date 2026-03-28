@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
 
 Hover & click on the images for description
 
@@ -6,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Gets interpolated value based on [Bézier curve](https://en.wikipedia.org/wiki/Bézier_curve) with given control points (progress value is 0...1 for a curve that starts at pos0 and finishes at posN)   
-    [![bezierInterpolation2.jpg](_wikidata_images_thumb_0_06_bezierInterpolation2.jpg_400px-bezierInterpolation2.jpg)](offline_stub)
+    [![bezierInterpolation2.jpg](offline_stub)](offline_stub)
 
 Groups:
 :   [Math](offline_stub "Category:Command Group: Math")

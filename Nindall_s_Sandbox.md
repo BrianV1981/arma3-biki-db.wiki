@@ -1,4 +1,4 @@
-< [Nindall](offline_stub "User:Nindall")(Redirected from [Nindall's Sandbox](index "Nindall's Sandbox"))  
+< [Nindall](offline_stub "User:Nindall")(Redirected from [Nindall's Sandbox](offline_stub "Nindall's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,4 +1,4 @@
-(Redirected from [Ambient Civilians](index "Ambient Civilians"))  
+(Redirected from [Ambient Civilians](offline_stub "Ambient Civilians"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 

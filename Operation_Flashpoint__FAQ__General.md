@@ -104,7 +104,7 @@ To search through past posts in the Operation Flashpoint NG, I recommend using [
 
 Yes there are both single player and multi-player versions of the demo available!
 
-To download the demos, go to BIS' *Operation Flashpoint demo download page* (dead link). If you're looking specifically for the Operation Flashpoint demo's original version, look [here](http://www.filefront.com/?filepath==/theofpfaq/misc/Operation_Flashpoint_File_OriginalSPDemo.zip) or [here](ftp___ftp.edome.net_demot_actionpelit_opflashdemo_www_edome_net.zip).
+To download the demos, go to BIS' *Operation Flashpoint demo download page* (dead link). If you're looking specifically for the Operation Flashpoint demo's original version, look [here](http://www.filefront.com/?filepath==/theofpfaq/misc/Operation_Flashpoint_File_OriginalSPDemo.zip) or [here](offline_stub).
 
 NOTE: the zipped single player demo file is 61MB and the multi-player demo is 50MB. If you don't have a broadband link, be patient till the download is completed.
 

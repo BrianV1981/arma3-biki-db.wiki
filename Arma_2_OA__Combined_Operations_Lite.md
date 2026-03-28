@@ -1,8 +1,8 @@
-(Redirected from [Arma 2 OA: Combined Operations Lite](index "Arma 2 OA: Combined Operations Lite"))  
+(Redirected from [Arma 2 OA: Combined Operations Lite](offline_stub "Arma 2 OA: Combined Operations Lite"))  
 
 Category: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")
 
-[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 This is an **unofficial guide** provided by community members and not done by Bohemia Interactive.  
 CO Lite is still **experimental** as more feedback from people testing with the various distributions is needed.
@@ -105,7 +105,7 @@ arma2oa.exe "-mod=@A2F_Subset;Expansion;..."
 
 If you want to upgrade your CO Lite setup to CO Full your best option is to [buy Arma 2 on Steam](https://store.steampowered.com/app/33900/Arma_2/).
 
-[![BuyA2co-dvdbox.png](_wikidata_images_f_f5_BuyA2co-dvdbox.png)](offline_stub)
+[![BuyA2co-dvdbox.png](offline_stub)](offline_stub)
 
 Or [buy Combined Operations](https://store.steampowered.com/sub/4639/) itself and make your Operation Arrowhead copy a gift to a friend to convert more people to the series. :)
 

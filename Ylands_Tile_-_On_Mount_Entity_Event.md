@@ -1,4 +1,4 @@
-(Redirected from [Ylands Tile - On Mount Entity Event](index "Ylands Tile - On Mount Entity Event"))
+(Redirected from [Ylands Tile - On Mount Entity Event](offline_stub "Ylands Tile - On Mount Entity Event"))
 
 -obsolete-
 

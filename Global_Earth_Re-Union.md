@@ -13,7 +13,7 @@ Categories: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Op
 | Website |
 | <http://www.globalearth.de/> |
 
-[![[GER] Logo](_wikidata_images_b_b7_GER-logo3.png)](offline_stub "[GER] Logo")
+[![[GER] Logo](offline_stub)](offline_stub "[GER] Logo")
 
 ## About
 

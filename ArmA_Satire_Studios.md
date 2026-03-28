@@ -26,7 +26,7 @@ The **ArmA Satire Studios Release Candidate 1 Beta 1 Phase 1**, commonly known a
 
 ### Content
 
-[![](_wikidata_images_thumb_f_fc_ASS1_Packshot.jpg_200px-ASS1_Packshot.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 ASS1 Packshot
 
@@ -50,7 +50,7 @@ The **Tripwire1** is a plug-and-play device that can be placed everywhere by eve
 
 The **HOLE** (Highly Optimized Launching Executer) is along with the Basic1-Pack main feature of ASS1. The HOLE initializes all services to ensure maximum performance gainage while being less annoying than ever before. The HOLE keeps you informed of the current version of ASS.
 
-[![](_wikidata_images_b_be_Before-After.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Spinning banana
 

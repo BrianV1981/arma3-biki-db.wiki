@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -8,7 +8,7 @@ Hover & click on the images for description
 
 Description:
 :   Shows notification banner with given text, animated or not, at the top of the screen in the [Eden Editor](offline_stub "Category:Eden Editor").  
-    Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") this function will no longer throw an error outside of [Eden Editor](offline_stub "Category:Eden Editor"). Because Display3DEN (<findDisplay> 313) is not available, it will only play the sound according to the message type.
+    Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") this function will no longer throw an error outside of [Eden Editor](offline_stub "Category:Eden Editor"). Because Display3DEN (<findDisplay> 313) is not available, it will only play the sound according to the message type.
     The sound is played through the UI channel with [playSoundUI](playSoundUI "playSoundUI").
 
 Execution:
@@ -28,7 +28,7 @@ Parameters:
 :   duration: [Number](Number "Number") - (Optional, default 2) duration in seconds (+ 1 sec for each new line)
 :   animate: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) toggle animation
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 :   volume: [Number](Number "Number") - (Optional, default 1) volume adjustment
 
 Return Value:

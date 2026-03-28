@@ -1,4 +1,4 @@
-(Redirected from [Triple-S Theory](index "Triple-S Theory"))  
+(Redirected from [Triple-S Theory](offline_stub "Triple-S Theory"))  
 
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 

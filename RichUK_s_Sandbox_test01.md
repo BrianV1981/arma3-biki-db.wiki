@@ -1,4 +1,4 @@
-< [RichUK](offline_stub "User:RichUK")‎ | [Sandbox](offline_stub "User:RichUK/Sandbox")(Redirected from [RichUK's Sandbox/test01](index "RichUK's Sandbox/test01"))  
+< [RichUK](offline_stub "User:RichUK")‎ | [Sandbox](offline_stub "User:RichUK/Sandbox")(Redirected from [RichUK's Sandbox/test01](offline_stub "RichUK's Sandbox/test01"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

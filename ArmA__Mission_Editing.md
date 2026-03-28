@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Mission Editing](index "ArmA: Mission Editing"))  
+(Redirected from [ArmA: Mission Editing](offline_stub "ArmA: Mission Editing"))  
 
 Category: [ArmA: Armed Assault: Mission Editing](offline_stub "Category:ArmA: Armed Assault: Mission Editing")
 

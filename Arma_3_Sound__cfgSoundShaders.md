@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sound: cfgSoundShaders](index "Arma 3 Sound: cfgSoundShaders"))  
+(Redirected from [Arma 3 Sound: cfgSoundShaders](offline_stub "Arma 3 Sound: cfgSoundShaders"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

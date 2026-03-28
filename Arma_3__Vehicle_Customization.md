@@ -1,8 +1,8 @@
-(Redirected from [Arma 3: Vehicle Customization](index "Arma 3: Vehicle Customization"))  
+(Redirected from [Arma 3: Vehicle Customization](offline_stub "Arma 3: Vehicle Customization"))  
 
 Categories: [Introduced with Arma 3 version 1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 The **V**e**h**icle **C**ustomisation (VhC) is the system responsible for the customisation of vehicles, either, defined or randomised.
 It consists of a set of config properties and classes and a set of functions.
 It has been introduced in Arma 3 v1.42 in order to replace the old system which consisted in a set of scripts.

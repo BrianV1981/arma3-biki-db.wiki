@@ -1,4 +1,4 @@
-(Redirected from [findDisplay/Arma 3 IDD list](index "findDisplay/Arma 3 IDD list"))  
+(Redirected from [findDisplay/Arma 3 IDD list](offline_stub "findDisplay/Arma 3 IDD list"))  
 
 Category: [GUI Topics](offline_stub "Category:GUI Topics")
 

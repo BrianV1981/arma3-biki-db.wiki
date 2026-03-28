@@ -1,4 +1,4 @@
-(Redirected from [ArmA: CfgIdentities](index "ArmA: CfgIdentities"))  
+(Redirected from [ArmA: CfgIdentities](offline_stub "ArmA: CfgIdentities"))  
 
 Categories: [CfgIdentities](offline_stub "Category:CfgIdentities")[ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")
 

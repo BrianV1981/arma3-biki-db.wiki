@@ -1,4 +1,4 @@
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -22,10 +22,10 @@ Description:
     Returns the moon to sun transition state in range 0..1.  
     The return value is either 0 or 1 most of the time, the in-between values only returned during a few minutes in the morning and in the evening, depending on the [date](date "date"), and could be similar to shown here:
 
-    * [![Sunrise in Arma 3 VR](/wikidata/images/thumb/b/bd/sunOrMoon_VR_up.png/416px-sunOrMoon_VR_up.png)](offline_stub "Sunrise in Arma 3 VR")
+    * [![Sunrise in Arma 3 VR](offline_stub)](offline_stub "Sunrise in Arma 3 VR")
 
       Sunrise in Arma 3 VR
-    * [![Sunset in Arma 3 VR](/wikidata/images/thumb/8/8b/sunOrMoon_VR_down.png/416px-sunOrMoon_VR_down.png)](offline_stub "Sunset in Arma 3 VR")
+    * [![Sunset in Arma 3 VR](offline_stub)](offline_stub "Sunset in Arma 3 VR")
 
       Sunset in Arma 3 VR
 

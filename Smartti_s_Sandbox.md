@@ -1,4 +1,4 @@
-< [Smartti](offline_stub "User:Smartti")(Redirected from [Smartti's Sandbox](index "Smartti's Sandbox"))  
+< [Smartti](offline_stub "User:Smartti")(Redirected from [Smartti's Sandbox](offline_stub "Smartti's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

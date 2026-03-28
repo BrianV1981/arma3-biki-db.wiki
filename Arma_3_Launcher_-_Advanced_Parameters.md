@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Launcher - Advanced Parameters](index "Arma 3 Launcher - Advanced Parameters"))
+(Redirected from [Arma 3 Launcher - Advanced Parameters](offline_stub "Arma 3 Launcher - Advanced Parameters"))
 
 This page is summary of advanced parameters available in [Arma 3 Launcher](Arma_3_Launcher "Arma 3 Launcher").  
 Majority of these parameters is based on [Arma 3 startup parameters](Arma_3_Startup_Parameters "Arma 3 Startup Parameters").

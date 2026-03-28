@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Particle Effects: Config Parameters](index "Arma 3 Particle Effects: Config Parameters"))  
+(Redirected from [Arma 3 Particle Effects: Config Parameters](offline_stub "Arma 3 Particle Effects: Config Parameters"))  
 
 Category: [Particle System](offline_stub "Category:Particle System")
 

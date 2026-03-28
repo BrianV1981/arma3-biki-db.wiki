@@ -1,4 +1,4 @@
-Category: [ArmA: Armed Assault: Addons](Category_ArmA__Armed_Assault__Addons "Category:ArmA: Armed Assault: Addons")
+Category: [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")
 
 by [6thSense.eu](6thSense.eu "6thSense.eu")
 
@@ -422,6 +422,6 @@ All Addons are now grouped together in a @SIX_Pack1 folder, you can remove (/lea
 
 Retrieved from "<https://community.bistudio.com/wiki?title=6thSense.eu:Pack1&oldid=339228>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [ArmA: Armed Assault: Addons](Category_ArmA__Armed_Assault__Addons "Category:ArmA: Armed Assault: Addons")
+* [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")

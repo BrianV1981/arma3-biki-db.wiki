@@ -1,4 +1,4 @@
-< [Lin Chino](offline_stub "User:Lin Chino")(Redirected from [Lin Chino's Sandbox](index "Lin Chino's Sandbox"))  
+< [Lin Chino](offline_stub "User:Lin Chino")(Redirected from [Lin Chino's Sandbox](offline_stub "Lin Chino's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

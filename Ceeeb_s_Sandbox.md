@@ -1,4 +1,4 @@
-< [Ceeeb](offline_stub "User:Ceeeb")(Redirected from [Ceeeb's Sandbox](index "Ceeeb's Sandbox"))  
+< [Ceeeb](offline_stub "User:Ceeeb")(Redirected from [Ceeeb's Sandbox](offline_stub "Ceeeb's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
@@ -420,7 +420,7 @@ Category: [Sandbox](offline_stub "Category:Sandbox")
 * [BIS_fnc_missionConversations](BIS_fnc_missionConversations "BIS fnc missionConversations")
 * [BIS_fnc_missionConversationsLocal](BIS_fnc_missionConversationsLocal "BIS fnc missionConversationsLocal")
 * [BIS_fnc_missionFlow](BIS_fnc_missionFlow "BIS fnc missionFlow")
-* [BIS_fnc_missionHandlers](BIS_fnc_missionHandlers "BIS fnc missionHandlers")
+* [BIS_fnc_missionHandlers](offline_stub "BIS fnc missionHandlers")
 * [BIS_fnc_missionRespawnType](BIS_fnc_missionRespawnType "BIS fnc missionRespawnType")
 * [BIS_fnc_missionTasks](BIS_fnc_missionTasks "BIS fnc missionTasks")
 * [BIS_fnc_missionTasksLocal](BIS_fnc_missionTasksLocal "BIS fnc missionTasksLocal")

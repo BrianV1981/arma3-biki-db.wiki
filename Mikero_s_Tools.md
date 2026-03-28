@@ -1,4 +1,4 @@
-(Redirected from [Mikero's Tools](index "Mikero's Tools"))  
+(Redirected from [Mikero's Tools](offline_stub "Mikero's Tools"))  
 
 Category: [Mikero Tools](offline_stub "Category:Mikero Tools")
 

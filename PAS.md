@@ -1,4 +1,4 @@
-(Redirected from [PAS](index "PAS"))  
+(Redirected from [PAS](offline_stub "PAS"))  
 
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 

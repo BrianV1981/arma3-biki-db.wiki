@@ -1,10 +1,10 @@
-(Redirected from [Arma 2: CfgLocationTypes](index "Arma 2: CfgLocationTypes"))  
+(Redirected from [Arma 2: CfgLocationTypes](offline_stub "Arma 2: CfgLocationTypes"))  
 
 Categories: [Data Types](offline_stub "Category:Data Types")[Introduced with Armed Assault version 1.08](offline_stub "Category:Introduced with Armed Assault version 1.08")
 
 A location is an extended type of marker. For example city names displayed on the map are locations; their information can be accessed and modified with [Location commands](offline_stub "Category:Command Group: Locations").
 
-Location notion was introduced in [![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08").
+Location notion was introduced in [![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08").
 
 ## Specifics
 
@@ -34,7 +34,7 @@ Terrain built-in locations:
 
 ## Location Types
 
-[![](_wikidata_images_thumb_1_1d_LocationTypes.JPG_300px-LocationTypes.JPG)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Armed Assault Location icons and fonts
 
@@ -58,7 +58,7 @@ Possible location types are:
 * VegetationPalm
 * VegetationVineyard
 
-[![](_wikidata_images_thumb_5_50_Arma2_CfgLocationTypes.jpg_300px-Arma2_CfgLocationTypes.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Arma 2 Location icons and fonts
 
@@ -86,7 +86,7 @@ Arma 2 Location icons and fonts
 * VegetationPalm
 * VegetationVineyard
 
-[![](_wikidata_images_thumb_1_19_CfgLocationTypes_Arma3.png_300px-CfgLocationTypes_Arma3.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Arma 3 Location icons and fonts
 

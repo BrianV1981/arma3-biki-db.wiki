@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Main Updates](index "Arma 3 Main Updates"))  
+(Redirected from [Arma 3 Main Updates](offline_stub "Arma 3 Main Updates"))  
 
 Category: [Arma 3](offline_stub "Category:Arma 3")
 

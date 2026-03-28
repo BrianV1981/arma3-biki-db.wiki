@@ -29,7 +29,7 @@ neither Bohemia Interactive nor any other Wiki contributor can be made responsib
 
 ## Conduct on the Site
 
-See Bohemia Interactive **[Bohemia Interactive Community:Guidelines](Bohemia_Interactive_Community_Guidelines "Bohemia Interactive Community:Guidelines")** for the complete article
+See Bohemia Interactive **[Bohemia Interactive Community:Guidelines](offline_stub "Bohemia Interactive Community:Guidelines")** for the complete article
 
 ## Copyright Infringement.
 

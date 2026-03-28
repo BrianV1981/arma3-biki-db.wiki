@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Armed Assault: JEdit Syntax-Highlighting](index "ArmA: Armed Assault: JEdit Syntax-Highlighting"))  
+(Redirected from [ArmA: Armed Assault: JEdit Syntax-Highlighting](offline_stub "ArmA: Armed Assault: JEdit Syntax-Highlighting"))  
 
 Category: [Community Tools](offline_stub "Category:Community Tools")
 
@@ -19,7 +19,7 @@ Download:
 ### Description
 
 Description:
-:   [![Jedit arma highlight.jpg](_wikidata_images_thumb_d_df_Jedit_arma_highlight.jpg_300px-Jedit_arma_highlight.jpg)](offline_stub)
+:   [![Jedit arma highlight.jpg](offline_stub)](offline_stub)
 
     jEdit is a powerful text-editor. See its [website](http://www.jedit.org) for more information.
 

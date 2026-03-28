@@ -1,4 +1,4 @@
-< [Feersum](offline_stub "User:Feersum")(Redirected from [Feersum's Sandbox](index "Feersum's Sandbox"))  
+< [Feersum](offline_stub "User:Feersum")(Redirected from [Feersum's Sandbox](offline_stub "Feersum's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

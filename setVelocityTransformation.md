@@ -1,4 +1,4 @@
-[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   [![setVelocityTransformation.jpg](_wikidata_images_thumb_d_d3_setVelocityTransformation.jpg_300px-setVelocityTransformation.jpg)](offline_stub)
+:   [![setVelocityTransformation.jpg](offline_stub)](offline_stub)
 
     Interpolates and applies [PositionASL](Position#positionasl-position), [velocity](velocity "velocity"), [vectorDir](vectorDir "vectorDir") and [vectorUp](vectorUp "vectorUp") to the given object based on the interval value.
 
@@ -54,7 +54,7 @@ Parameters:
 :   toVectorUp: [Vector3D](Vector3D "Vector3D") - ending [vectorUp](vectorUp "vectorUp") of the object
 :   interval: [Number](Number "Number") - interpolation interval (variable value, normally between 0 and 1)
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
 :   customCenter: [PositionRelative](Position#positionrelative-position) - (Optional, default placing point of the model (see [getModelInfo](getModelInfo "getModelInfo"))) custom center [x, y, z] to which transformation would be applied in model coordinates
 
 Return Value:

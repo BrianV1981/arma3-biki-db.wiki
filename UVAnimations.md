@@ -1,8 +1,8 @@
-(Redirected from [UVAnimations](index "UVAnimations"))  
+(Redirected from [UVAnimations](offline_stub "UVAnimations"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.84](offline_stub "Category:Introduced with Arma 3 version 1.84")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.84") [1.84](offline_stub "Category:Introduced with Arma 3 version 1.84")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.84") [1.84](offline_stub "Category:Introduced with Arma 3 version 1.84")
 
 UV animations, in contrast to regular animations, are not part of model.cfg but main vehicle configuration.
 

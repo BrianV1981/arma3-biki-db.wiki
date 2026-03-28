@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 ItemInfo Config Reference](index "Arma 3 ItemInfo Config Reference"))  
+(Redirected from [Arma 3 ItemInfo Config Reference](offline_stub "Arma 3 ItemInfo Config Reference"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 

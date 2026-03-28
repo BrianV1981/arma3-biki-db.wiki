@@ -1,4 +1,4 @@
-< [Mondkalb](offline_stub "User:Mondkalb")(Redirected from [Mondkalb's Sandbox](index "Mondkalb's Sandbox"))  
+< [Mondkalb](offline_stub "User:Mondkalb")(Redirected from [Mondkalb's Sandbox](offline_stub "Mondkalb's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

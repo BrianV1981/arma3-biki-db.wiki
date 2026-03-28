@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Time Trials](index "Arma 3 Time Trials"))  
+(Redirected from [Arma 3 Time Trials](offline_stub "Arma 3 Time Trials"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -39,13 +39,13 @@ See also:
    };
 7. Place a *Time Trial* module (ModuleTimeTrial_F).
 
-   [![](_wikidata_images_thumb_0_04_arma3_tt_cp_start.jpg_250px-arma3_tt_cp_start.jpg)](offline_stub)
+   [![](offline_stub)](offline_stub)
 
    Start CP setup
 8. Insert an ellipse trigger with default properties named BIS_TT (this will be referenced later).
    Resize the trigger to encompass the entire trial and a little extra buffer area (make sure to resize it later as the scenario grows).
 
-   [![](_wikidata_images_thumb_0_0b_arma3_tt_cp.jpg_250px-arma3_tt_cp.jpg)](offline_stub)
+   [![](offline_stub)](offline_stub)
 
    CP setup
 9. Place a *Target - Oval (Ground)* prop.
@@ -65,13 +65,13 @@ See also:
 12. Place a trigger with default properties named BIS_TT_quitSelector1 (this will be referenced later).
     Resize and orient the trigger so that it encompasses the target from the step above and forms a suitable parking spot for BIS_TT_Vehicle.
 
-    [![](_wikidata_images_thumb_a_a2_arma3_tt_cp_finish.jpg_250px-arma3_tt_cp_finish.jpg)](offline_stub)
+    [![](offline_stub)](offline_stub)
 
     Finish CP setup
 13. For each CP (including start and finish), insert a trigger with default properties named BIS_TT_CP1 (this will be referenced later; remember to adjust the index at the end of the name).
 
 * Resizing the trigger does not influence actual CP detection (unlike in Firing Drills), but it can still be resized as a visual aid (see radius configuration below - default 5 meters).
-* It is important to orient most CPs well to determine the valid entry angles (i.e. by rotating it in the direction of the next CP with `⇧ Shift` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button")).
+* It is important to orient most CPs well to determine the valid entry angles (i.e. by rotating it in the direction of the next CP with `⇧ Shift` + ![Left Mouse Button](offline_stub "Left Mouse Button")).
 * Alternatively, 3D helpers can be used as CP objects (circles are commonly used for aerial trials).
 
 ⓘ

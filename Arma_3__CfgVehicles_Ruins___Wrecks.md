@@ -240,7 +240,7 @@
 | [arma3-spaceshipcapsule 01 wreck f.jpg](offline_stub) | **SpaceshipCapsule_01_wreck_F** | *Space Capsule Wreck* | Civilian | Wrecks | Space | Public | [malden icon ca.png](offline_stub) | [A3_Props_F_Decade_Spaceship](Arma_3_CfgPatches_CfgVehicles#a3-props-f-decade-spaceship-arma-3-cfgpatches-cfgvehicles) | **Randomization:** No **Camo selections:** 2 **Slingloadable:** No |
 | [arma3-spaceshipcapsule 01 debris f.jpg](offline_stub) | **SpaceshipCapsule_01_debris_F** | *Space Capsule Wreck (Debris)* | Civilian | Wrecks | Space | Public | Decade | [A3_Props_F_Decade_Spaceship](Arma_3_CfgPatches_CfgVehicles#a3-props-f-decade-spaceship-arma-3-cfgpatches-cfgvehicles) | **Randomization:** No **Camo selections:** 0 **Slingloadable:** No |
 
-Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 18:10, 8 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 18:10, 8 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

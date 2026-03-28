@@ -1,4 +1,4 @@
-(Redirected from [Shop](index "Shop"))
+(Redirected from [Shop](offline_stub "Shop"))
 
 Emphasize your individuality with the cool things from our Store: Costumes, Pets, and Emotes or purchase special services like Servers and Sharegames. You can purchase them with the in-game currency, Coyns, which is available in the Store.
 

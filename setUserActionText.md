@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   [![setUserActionText.jpg](/wikidata/images/thumb/d/df/setUserActionText.jpg/350px-setUserActionText.jpg)](offline_stub)
+:   [![setUserActionText.jpg](offline_stub)](offline_stub)
 
     Changes user added action (see [addAction](addAction "addAction")) menu item text.
 
@@ -24,10 +24,10 @@ Parameters:
 :   actionIndex: [Number](Number "Number") - action id returned by [addAction](addAction "addAction")
 :   textMenu: [String](String "String") or [Structured Text](Structured_Text "Structured Text") - text title shown in scroll action menu
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 :   textWindowBackground: [String](String "String") or [Structured Text](Structured_Text "Structured Text") - (Optional, default "") background text
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 :   textWindowForeground: [String](String "String") or [Structured Text](Structured_Text "Structured Text") - (Optional, default "") foreground text
 
 Return Value:

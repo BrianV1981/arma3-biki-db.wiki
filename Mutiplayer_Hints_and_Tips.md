@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Mutiplayer Hints and Tips](index "Mutiplayer Hints and Tips"))
+(Redirected from [Mutiplayer Hints and Tips](offline_stub "Mutiplayer Hints and Tips"))
 
 ## Pages in category "Multiplayer Hints and Tips"
 

@@ -1,4 +1,4 @@
-< [Synide](offline_stub "User:Synide")(Redirected from [Sy's Sandbox](index "Sy's Sandbox"))  
+< [Synide](offline_stub "User:Synide")(Redirected from [Sy's Sandbox](offline_stub "Sy's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Infantry](index "ArmA: Infantry"))  
+(Redirected from [ArmA: Infantry](offline_stub "ArmA: Infantry"))  
 
 Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")
 

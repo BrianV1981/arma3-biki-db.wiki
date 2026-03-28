@@ -1,6 +1,6 @@
-(Redirected from [createObject](index "createObject"))
+(Redirected from [createObject](offline_stub "createObject"))
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -24,7 +24,7 @@ Description:
     * [addAction](addAction "addAction") does not work with simple objects.
     * objects created with [Syntax 1](#syntax-1) cannot be textured. Some objects may also have inverted default direction.
     * objects created with [Syntax 2](#syntax-2) can be textured. The default direction should match the direction of the object if it was created with [createVehicle](createVehicle "createVehicle").
-    * only as of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") do simple objects support [getVariable](getVariable "getVariable") and [setVariable](setVariable "setVariable").
+    * only as of [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") do simple objects support [getVariable](getVariable "getVariable") and [setVariable](setVariable "setVariable").
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")
@@ -38,7 +38,7 @@ Parameters:
 :   shapeName: [String](String "String") - path to the 3d model (can be obtained with [getModelInfo](getModelInfo "getModelInfo") command)
 :   positionWorld: [PositionASL](Position#positionasl-position) - placement position by the **model centre**'s position (see [getPosWorld](getPosWorld "getPosWorld"))
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 :   local: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to create a local instance only
 
 Return Value:
@@ -53,7 +53,7 @@ Parameters:
 :   className: [String](String "String") - [CfgVehicles](CfgVehicles "CfgVehicles") class name
 :   positionASL: [PositionASL](Position#positionasl-position) - placement position
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 :   local: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to create a local instance only
 
 Return Value:

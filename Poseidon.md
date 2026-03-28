@@ -1,4 +1,4 @@
-(Redirected from [Poseidon](index "Poseidon"))  
+(Redirected from [Poseidon](offline_stub "Poseidon"))  
 
 Category: [Projects](offline_stub "Category:Projects")
 

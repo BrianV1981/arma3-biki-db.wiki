@@ -1,4 +1,4 @@
-< [Dslyecxi](offline_stub "User:Dslyecxi")(Redirected from [Dslyecxi's Sandbox](index "Dslyecxi's Sandbox"))  
+< [Dslyecxi](offline_stub "User:Dslyecxi")(Redirected from [Dslyecxi's Sandbox](offline_stub "Dslyecxi's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,4 +1,4 @@
-< [Illuminator](offline_stub "User:Illuminator")(Redirected from [Illuminator's Sandbox](index "Illuminator's Sandbox"))  
+< [Illuminator](offline_stub "User:Illuminator")(Redirected from [Illuminator's Sandbox](offline_stub "Illuminator's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

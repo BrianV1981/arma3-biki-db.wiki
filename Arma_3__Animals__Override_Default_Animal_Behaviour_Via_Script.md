@@ -15,7 +15,7 @@ therefore, they **cannot** be controlled via commands such as [doMove](doMove "d
 
 For a basic example see [Example script](#example-script).
 
-[![](_wikidata_images_thumb_f_fa_arma3_animals_module_in_menu.png_175px-arma3_animals_module_in_menu.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Animals Module location
 

@@ -1,4 +1,4 @@
-< [CrashDome](offline_stub "User:CrashDome")(Redirected from [CrashDome's Sandbox](index "CrashDome's Sandbox"))  
+< [CrashDome](offline_stub "User:CrashDome")(Redirected from [CrashDome's Sandbox](offline_stub "CrashDome's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

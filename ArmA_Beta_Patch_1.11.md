@@ -1,4 +1,4 @@
-(Redirected from [ArmA Beta Patch 1.11](index "ArmA Beta Patch 1.11"))  
+(Redirected from [ArmA Beta Patch 1.11](offline_stub "ArmA Beta Patch 1.11"))  
 
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 
@@ -21,15 +21,15 @@ This application will update your *Armed Assault / Combat Operations* (dead link
 
 **This patch is now obsolete and replaced by [ArmA Beta Patch 1.12](ArmA_Beta_Patch_1.12 "ArmA Beta Patch 1.12")**
 
-[SquadServer.com (USA - Chicago FTP)](ftp___ch1.squadserver.com_patch_ARMAPatch_1_11_betaPUBLIC.zip)
+[SquadServer.com (USA - Chicago FTP)](offline_stub)
 
-[SquadServer.com (USA - NewYork 1 FTP)](ftp___ny1.squadserver.com_patch_ARMAPatch_1_11_betaPUBLIC.zip)
+[SquadServer.com (USA - NewYork 1 FTP)](offline_stub)
 
-[SquadServer.com (USA - NewYork 2 FTP)](ftp___ny2.squadserver.com_patch_ARMAPatch_1_11_betaPUBLIC.zip)
+[SquadServer.com (USA - NewYork 2 FTP)](offline_stub)
 
-[SquadServer.co.uk (UK 1 FTP)](ftp___uk1.squadserver.com_patch_ARMAPatch_1_11_betaPUBLIC.zip)
+[SquadServer.co.uk (UK 1 FTP)](offline_stub)
 
-[SquadServer.co.uk (UK 2 FTP)](ftp___uk2.squadserver.com_patch_ARMAPatch_1_11_betaPUBLIC.zip)
+[SquadServer.co.uk (UK 2 FTP)](offline_stub)
 
 *armedassault.com (Czech Republic)* (dead link)
 

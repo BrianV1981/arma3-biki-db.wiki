@@ -1,4 +1,4 @@
-(Redirected from [OFP: CfgIdentities](index "OFP: CfgIdentities"))  
+(Redirected from [OFP: CfgIdentities](offline_stub "OFP: CfgIdentities"))  
 
 Categories: [CfgIdentities](offline_stub "Category:CfgIdentities")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
 

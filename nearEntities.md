@@ -1,4 +1,4 @@
-[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   [![sphere radius.jpg](_wikidata_images_thumb_a_ae_sphere_radius.jpg_200px-sphere_radius.jpg)](offline_stub)
+:   [![sphere radius.jpg](offline_stub)](offline_stub)
 
     Finds entities inside a sphere with the given radius. If the alternative syntax is used, only entities of given types or subtypes are listed.
     Entities returned are not sorted by distance.
@@ -46,7 +46,7 @@ Parameters:
 Return Value:
 :   [Array](Array "Array") of [Objects](Object "Object") - not sorted
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### Syntax 3
 
@@ -58,7 +58,7 @@ Parameters:
 
     * [String](String "String") - marker name
     * [Object](Object "Object") - trigger
-    * [Array](Array "Array") - format [center, a, b, angle, isRectangular, c] or [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") [center, a, b, angle, isRectangular, c, usePosWorld] (see [inArea](inArea "inArea"))
+    * [Array](Array "Array") - format [center, a, b, angle, isRectangular, c] or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") [center, a, b, angle, isRectangular, c, usePosWorld] (see [inArea](inArea "inArea"))
 :   types: [Array](Array "Array") of [Strings](String "String") - type(s) to search for or [] empty array to return every type
 :   matchExactType: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") for an exact type match, [false](false "false") for an [isKindOf](isKindOf "isKindOf") match
 :   aliveOnly: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) [true](true "true") to ignore dead entities, [false](false "false") to include them

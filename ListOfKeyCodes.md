@@ -1,4 +1,4 @@
-(Redirected from [ListOfKeyCodes](index "ListOfKeyCodes"))  
+(Redirected from [ListOfKeyCodes](offline_stub "ListOfKeyCodes"))  
 
 Category: [Reference Lists](offline_stub "Category:Reference Lists")
 

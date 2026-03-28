@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Difficulty](index "ArmA: Difficulty"))  
+(Redirected from [ArmA: Difficulty](offline_stub "ArmA: Difficulty"))  
 
 Category: [AI](offline_stub "Category:AI")
 

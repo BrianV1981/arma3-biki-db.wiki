@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 Hover & click on the images for description
 
@@ -16,12 +16,12 @@ Syntax:
 :   isFinal variable
 
 Parameters:
-:   variable: [Code](Code "Code"), [String](String "String"), [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") [Array](Array "Array") or [HashMap](HashMap "HashMap")
+:   variable: [Code](Code "Code"), [String](String "String"), [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") [Array](Array "Array") or [HashMap](HashMap "HashMap")
 
     * [Code](Code "Code")
     * [String](String "String") - the name of the variable holding [Code](Code "Code")
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") [Array](Array "Array") - an array that is a [HashMapKey](HashMapKey "HashMapKey"), a trigger's [thisList](Magic_Variables#thislist) array, made final with [compileFinal](compileFinal "compileFinal") etc.
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") [HashMap](HashMap "HashMap") - a hashmap made final with [compileFinal](compileFinal "compileFinal")
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") [Array](Array "Array") - an array that is a [HashMapKey](HashMapKey "HashMapKey"), a trigger's [thisList](Magic_Variables#thislist) array, made final with [compileFinal](compileFinal "compileFinal") etc.
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") [HashMap](HashMap "HashMap") - a hashmap made final with [compileFinal](compileFinal "compileFinal")
 
 Return Value:
 :   [Boolean](Boolean "Boolean") - [true](true "true") if final, [false](false "false") if not

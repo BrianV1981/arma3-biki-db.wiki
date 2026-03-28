@@ -5,7 +5,7 @@
 Status
 :   Released
 
-[![arma3 USAF AC 130.jpg](_wikidata_images_7_70_arma3_USAF_AC_130.jpg)](offline_stub)
+[![arma3 USAF AC 130.jpg](offline_stub)](offline_stub)
 
 AC-130U Spooky II
 
@@ -27,7 +27,7 @@ Status
 Status
 :   Released
 
-[![arma3 USAF B1B.jpg](_wikidata_images_3_3e_arma3_USAF_B1B.jpg)](offline_stub)
+[![arma3 USAF B1B.jpg](offline_stub)](offline_stub)
 
 Armament
 
@@ -49,35 +49,35 @@ Status
 Status
 :   Released
 
-[![arma3 USAF C5.jpg](_wikidata_images_0_04_arma3_USAF_C5.jpg)](offline_stub)
+[![arma3 USAF C5.jpg](offline_stub)](offline_stub)
 
 ### C-17A Globemaster III
 
 Status
 :   Not Released
 
-[![arma3 USAF C17.jpg](_wikidata_images_4_42_arma3_USAF_C17.jpg)](offline_stub)
+[![arma3 USAF C17.jpg](offline_stub)](offline_stub)
 
 ### C-130J Super Hercules
 
 Status
 :   Released
 
-[![arma3 USAF c130j.jpg](_wikidata_images_2_21_arma3_USAF_c130j.jpg)](offline_stub)
+[![arma3 USAF c130j.jpg](offline_stub)](offline_stub)
 
 ### CV-22B Osprey
 
 Status
 :   Not Released
 
-[![arma3 USAF CV22.jpg](_wikidata_images_3_35_arma3_USAF_CV22.jpg)](offline_stub)
+[![arma3 USAF CV22.jpg](offline_stub)](offline_stub)
 
 ### MC-130J Commando II
 
 Status
 :   Released
 
-[![arma3 USAF MC130J.jpg](_wikidata_images_c_c2_arma3_USAF_MC130J.jpg)](offline_stub)
+[![arma3 USAF MC130J.jpg](offline_stub)](offline_stub)
 
 ## Special Electronic
 
@@ -86,7 +86,7 @@ Status
 Status
 :   Not Released
 
-[![arma3 USAF E3.jpg](_wikidata_images_2_2d_arma3_USAF_E3.jpg)](offline_stub)
+[![arma3 USAF E3.jpg](offline_stub)](offline_stub)
 
 ## Fighter
 
@@ -117,7 +117,7 @@ Status
 Status
 :   Released
 
-[![arma3 USAF KC135.jpg](_wikidata_images_a_ae_arma3_USAF_KC135.jpg)](offline_stub)
+[![arma3 USAF KC135.jpg](offline_stub)](offline_stub)
 
 ## UAV
 
@@ -131,14 +131,14 @@ Status
 Status
 :   Not Released
 
-[![arma3 USAF MQ9.jpg](_wikidata_images_2_27_arma3_USAF_MQ9.jpg)](offline_stub)
+[![arma3 USAF MQ9.jpg](offline_stub)](offline_stub)
 
 ### RQ-4A Global Hawk
 
 Status
 :   Not Released
 
-[![arma3 USAF RQ4A.jpg](_wikidata_images_d_dd_arma3_USAF_RQ4A.jpg)](offline_stub)
+[![arma3 USAF RQ4A.jpg](offline_stub)](offline_stub)
 
 ## Trainer
 

@@ -50,9 +50,9 @@ For each shape (areal) do :
 
 ### Sample
 
-[![TerrainProcessor CircleClusterSettings.png](_wikidata_images_2_2d_TerrainProcessor_CircleClusterSettings.png)](offline_stub)
+[![TerrainProcessor CircleClusterSettings.png](offline_stub)](offline_stub)
 
-[![TerrainProcessor CircleCluster.png](_wikidata_images_5_59_TerrainProcessor_CircleCluster.png)](offline_stub)
+[![TerrainProcessor CircleCluster.png](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Terrain_Processor:_Area:_Low-density_Cluster_(circle)&oldid=349809>"
 

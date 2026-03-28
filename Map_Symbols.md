@@ -124,7 +124,7 @@ List of values (class - Named Property):
 * Rocks
 * Power Lines
 
-[![](_wikidata_images_thumb_0_03_Map_symbols1.jpg_200px-Map_symbols1.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Icons for 2D map
 

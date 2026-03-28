@@ -1,4 +1,4 @@
-(Redirected from [CWR](index "CWR"))  
+(Redirected from [CWR](offline_stub "CWR"))  
 
 Category: [ArmA: Armed Assault: Extensions](offline_stub "Category:ArmA: Armed Assault: Extensions")
 

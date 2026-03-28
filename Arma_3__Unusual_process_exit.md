@@ -1,12 +1,12 @@
-(Redirected from [Arma 3: Unusual process exit](index "Arma 3: Unusual process exit"))  
+(Redirected from [Arma 3: Unusual process exit](offline_stub "Arma 3: Unusual process exit"))  
 
 Categories: [Introduced with Arma 3 version 1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")[Arma 3: Troubleshooting](offline_stub "Category:Arma 3: Troubleshooting")
 
-[![](_wikidata_images_f_f7_UnusualProcessExit.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 A screenshot of an *Unusual process exit* message
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 An *“Unusual process exit”* message is displayed by [Arma 3: Launcher](Arma_3__Launcher "Arma 3: Launcher") whenever it detects that the game was not closed correctly.
 That may mean that the Operating System (OS) was unable to start the game or that the game has crashed.

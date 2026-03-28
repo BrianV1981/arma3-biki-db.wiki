@@ -8,13 +8,13 @@ This technology allows show environmental reflections on materials.Environment i
 
 Environmental map may looks like this:
 
-[![EnvironmentalMap.jpg](_wikidata_images_e_e3_EnvironmentalMap.jpg)](offline_stub)
+[![EnvironmentalMap.jpg](offline_stub)](offline_stub)
 
 For use gradually ensue set of shaders which will use environmental map.
 
 #### New shader for glass
 
-[![Sklo](_wikidata_images_e_e2_Glass.jpg)](offline_stub "Sklo")
+[![Sklo](offline_stub)](offline_stub "Sklo")
 
 New shader was made which can work with environmental map.It's used for glass sheets.On input it has besides environmental map also lookup texture for fresnel equations.Is it possible to generate fresnel texture inside TexView2 with use of code. Yet it is easier to use procedural texture.
 

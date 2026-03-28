@@ -1,4 +1,4 @@
-< [Djura](offline_stub "User:Djura")(Redirected from [Djura's Sandbox](index "Djura's Sandbox"))  
+< [Djura](offline_stub "User:Djura")(Redirected from [Djura's Sandbox](offline_stub "Djura's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -79,7 +79,7 @@ Mind that described path must end with backslash - \, otherwise it will be consi
 
 Typical setup of realtime viewer parameters:
 
-[![vis w SystemPref.JPG](_wikidata_images_b_bf_vis_w_SystemPref.JPG)](offline_stub)
+[![vis w SystemPref.JPG](offline_stub)](offline_stub)
 
 ```
 o:\arma\Arma2Int.exe -buldozer -window -addons=ofp2addons.txt -maxmem=1024
@@ -96,34 +96,34 @@ It is also possible not to specify the viewer exe. This tells Visitor it should 
 Most of the buttons are self-explanatory, so only the important ones should be explained.
 If you used old Visitor, you will notice that the buttons for selections and object handling disappeared. This is now handled over a combination of Shift\Ctrl and mouse buttons.
 
-Most important in first line of tool buttons are [![vis b buldozer.JPG](_wikidata_images_2_29_vis_b_buldozer.JPG)](offline_stub) (Connect\disconnect to Buldozer) and [![vis b alignToWindow.JPG](_wikidata_images_9_94_vis_b_alignToWindow.JPG)](offline_stub) (Fit to window).
+Most important in first line of tool buttons are [![vis b buldozer.JPG](offline_stub)](offline_stub) (Connect\disconnect to Buldozer) and [![vis b alignToWindow.JPG](offline_stub)](offline_stub) (Fit to window).
 
-[![vis b Filter.JPG](_wikidata_images_4_44_vis_b_Filter.JPG)](offline_stub)
+[![vis b Filter.JPG](offline_stub)](offline_stub)
 contains additional filters and view options.
 
 The actual view is shown in the map window:
 
-[![vis w currentmap.JPG](_wikidata_images_d_dc_vis_w_currentmap.JPG)](offline_stub)
+[![vis w currentmap.JPG](offline_stub)](offline_stub)
 
 The current editor mode is shown in this window:
 
-[![vis w currentediting.JPG](_wikidata_images_f_fc_vis_w_currentediting.JPG)](offline_stub)
+[![vis w currentediting.JPG](offline_stub)](offline_stub)
 
 #### Navigation in Map View
 
-* ![Middle Mouse Button](_wikidata_images_thumb_e_e1_mouse-button-middle.png_32px-mouse-button-middle.png "Middle Mouse Button") - pointing location.
-* ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") - panning the map.
+* ![Middle Mouse Button](offline_stub "Middle Mouse Button") - pointing location.
+* ![Right Mouse Button](offline_stub "Right Mouse Button") - panning the map.
 * `Ctrl` + `J` - to get to cursor location.
 
 #### Objects and areas selection
 
-* ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") - place or select/deselect objects and surfaces.
-* Press-hold ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") and move the mouse over the area - select it.
-* `Ctrl` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") - including areas to the selected one.
-* `⇧ Shift` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") - excluding areas.
-* ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on an object - select it.
-* `Ctrl` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") or press-hold the ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") and drag a selection box around several objects - select them.
-* Press-hold `Ctrl` or `⇧ Shift`, click ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on them and move the mouse up or down -rotate one or several selected object(s), .
+* ![Left Mouse Button](offline_stub "Left Mouse Button") - place or select/deselect objects and surfaces.
+* Press-hold ![Left Mouse Button](offline_stub "Left Mouse Button") and move the mouse over the area - select it.
+* `Ctrl` + ![Left Mouse Button](offline_stub "Left Mouse Button") - including areas to the selected one.
+* `⇧ Shift` + ![Left Mouse Button](offline_stub "Left Mouse Button") - excluding areas.
+* ![Left Mouse Button](offline_stub "Left Mouse Button") on an object - select it.
+* `Ctrl` + ![Left Mouse Button](offline_stub "Left Mouse Button") or press-hold the ![Left Mouse Button](offline_stub "Left Mouse Button") and drag a selection box around several objects - select them.
+* Press-hold `Ctrl` or `⇧ Shift`, click ![Left Mouse Button](offline_stub "Left Mouse Button") on them and move the mouse up or down -rotate one or several selected object(s), .
 
 ### Basic Map Processing
 
@@ -156,7 +156,7 @@ In new engine, surface textures are not controlled from the toolbox. Instead of 
 
 These data are imported using **Import satellite & mask** option in Tools menu. This causes deleting of all previous surface definitions, segments of satellite texture and mask are generated to folder specified in **Project Preferences** as Textures folder.
 
-In toolbox, there is only definition of texture layer size, which can be edited by ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") on its name in the list.
+In toolbox, there is only definition of texture layer size, which can be edited by ![Right Mouse Button](offline_stub "Right Mouse Button") on its name in the list.
 
 ##### OFP
 
@@ -164,12 +164,12 @@ This describes how surfaces were edited in older version of engine (Operation Fl
 
 All surfaces/terrain surface definitions are made here. Visitor works with 2 types of textures: main textures (Primary and variants textures) and transisition textures. While you have to provide the first type, transition textures are created by Visitor to blend the transitions from one texture to another.
 
-[![vis t terrDef.JPG](_wikidata_images_b_bc_vis_t_terrDef.JPG)](offline_stub)
+[![vis t terrDef.JPG](offline_stub)](offline_stub)
 
 * "New...": Define a new terrain type.
 * "Add": Add a surface type to a terrain type.
 
-[![vis t terrTextures.JPG](_wikidata_images_9_92_vis_t_terrTextures.JPG)](offline_stub)
+[![vis t terrTextures.JPG](offline_stub)](offline_stub)
 
 * Disable transitions on surface: Forces Visitor to create no transition textures between different terraintextures.
 * "Select": Select primary texture. Note that you have to keep the name under 20 characters, so delete long paths from the name. Also keep in mind that the path is a relative path, so you have to force a folder stucture similar to the OFP2 structure.
@@ -180,13 +180,13 @@ All surfaces/terrain surface definitions are made here. Visitor works with 2 typ
 
 All vegetation is defined in the Nature Objects Definition box. You can use Natural objects filter button in main toolbar to hide or unhide them.
 
-[![vis t natobj.jpg](_wikidata_images_a_ac_vis_t_natobj.jpg)](offline_stub)
+[![vis t natobj.jpg](offline_stub)](offline_stub)
 
 #### Artificial Objects
 
 All artificial objects are defined in the Artificial Objects Definition box. Artificial objects filter button can be used to hide or unhide them.
 
-[![vis t artobj.jpg](_wikidata_images_3_30_vis_t_artobj.jpg)](offline_stub)
+[![vis t artobj.jpg](offline_stub)](offline_stub)
 
 **Values of adjustments**
 
@@ -204,41 +204,41 @@ Randomness happens as well during insertion objects placed by a script.
 
 Road types and road sections are defined here. Each road consists of curved parts and straight parts with standard dimensions. For each road, curved and straight parts should be defined, as well as terminator segments (6.25 m segment with fading texture). Crossroads are special cases which need to have suitable road types defined for each of their ending direction.
 
-* To start new road, ![Double Left Mouse Button](_wikidata_images_thumb_a_af_mouse-button-left-double.png_32px-mouse-button-left-double.png "Double Left Mouse Button") on the map when **Road network** is selected in the toolbox. New key segment is created (any segment may become key segment) and road can be edited for every available direction (ending - one direction, curves and straight parts - two directions, crossroads - 3-4 directions).
-* To edit existing road, ![Double Left Mouse Button](_wikidata_images_thumb_a_af_mouse-button-left-double.png_32px-mouse-button-left-double.png "Double Left Mouse Button") on it to access main editing dialogue.
+* To start new road, ![Double Left Mouse Button](offline_stub "Double Left Mouse Button") on the map when **Road network** is selected in the toolbox. New key segment is created (any segment may become key segment) and road can be edited for every available direction (ending - one direction, curves and straight parts - two directions, crossroads - 3-4 directions).
+* To edit existing road, ![Double Left Mouse Button](offline_stub "Double Left Mouse Button") on it to access main editing dialogue.
 
-[![vis t roadsMain.JPG](_wikidata_images_b_bd_vis_t_roadsMain.JPG)](offline_stub)
+[![vis t roadsMain.JPG](offline_stub)](offline_stub)
 
 After hitting "Add" or "Edit" the Main setting window for the road shows up.
 
 * Road: Main settings for given road type.
 
-[![vis t roadsDef.JPG](_wikidata_images_e_ee_vis_t_roadsDef.JPG)](offline_stub)
+[![vis t roadsDef.JPG](offline_stub)](offline_stub)
 
 * Straight Parts: all straight sections of this road type.
 
 NOTE: those parts need a certain length: 6.25, 12.5 or 25 meters.
 
-[![vis t roadsAddType.JPG](_wikidata_images_f_f0_vis_t_roadsAddType.JPG)](offline_stub)
+[![vis t roadsAddType.JPG](offline_stub)](offline_stub)
 
-[![vis t roadsAddTypeDef.JPG](_wikidata_images_6_6e_vis_t_roadsAddTypeDef.JPG)](offline_stub)
+[![vis t roadsAddTypeDef.JPG](offline_stub)](offline_stub)
 
 * Curves: all curved section of this road type.
 
 NOTE: those parts need a certain radius: 25, 50, 75 or 100 meters.
 
-[![vis t roadsCurveDef.JPG](_wikidata_images_b_b1_vis_t_roadsCurveDef.JPG)](offline_stub)
+[![vis t roadsCurveDef.JPG](offline_stub)](offline_stub)
 
 * Special Parts: sections with a T-shape.
 * Terminators: Sections that ends a road.
 
-[![vis t roadsTermDef.JPG](_wikidata_images_f_f0_vis_t_roadsTermDef.JPG)](offline_stub)
+[![vis t roadsTermDef.JPG](offline_stub)](offline_stub)
 
 #### Project Preferences
 
 Paths to textures and objects (if stored in a specific place) and other project specific settings.
 
-[![vis t ProPref.JPG](_wikidata_images_0_0a_vis_t_ProPref.JPG)](offline_stub)
+[![vis t ProPref.JPG](offline_stub)](offline_stub)
 
 * Folder - Textures: Path to the folder where all lanscape textures are stored.
 
@@ -263,7 +263,7 @@ If size of resolution LOD or Geometry LOD of a custom model changed, these funct
 
 Deletes or replaces all instances of an object (models) from the map.
 
-[![vis t ReplObj.JPG](_wikidata_images_e_eb_vis_t_ReplObj.JPG)](offline_stub)
+[![vis t ReplObj.JPG](offline_stub)](offline_stub)
 
 #### Snap Objects
 
@@ -277,7 +277,7 @@ NOTE: objects need to be prepared for snapping.
 
 Placing artificial objects, except roads.
 
-[![vis em artobj.jpg](_wikidata_images_a_ae_vis_em_artobj.jpg)](offline_stub)
+[![vis em artobj.jpg](offline_stub)](offline_stub)
 
 Select an object and click LMB on the map where you want to place it.
 
@@ -285,7 +285,7 @@ Select an object and click LMB on the map where you want to place it.
 
 Placing natural objects, except forest.
 
-[![vis em natobj.jpg](_wikidata_images_0_05_vis_em_natobj.jpg)](offline_stub)
+[![vis em natobj.jpg](offline_stub)](offline_stub)
 
 Select an object and click LMB on the map where you want to place it.
 
@@ -297,13 +297,13 @@ list of new roads.
 
 Placing roads.
 
-[![vis em nets.JPG](_wikidata_images_c_cf_vis_em_nets.JPG)](offline_stub)
+[![vis em nets.JPG](offline_stub)](offline_stub)
 
 Select a road type and click LMB on the map where you want to place it. A dialog will appear leading you through the placement process.
 
 NOTE: You only have to place the first key part of a road section. Then you can simply click LMB on the map and Visitor will try to reach the point automatically. You can do it manually. If you click LMB on a placed road, the road property window will appear.
 
-[![vis em RoadsProperties.JPG](_wikidata_images_d_dc_vis_em_RoadsProperties.JPG)](offline_stub)
+[![vis em RoadsProperties.JPG](offline_stub)](offline_stub)
 
 Every road part, except terminators, have two main directions: A and B, reflecting both ends of key section. Visitor uses the closest end of a road to reach a point on the map.
 
@@ -312,7 +312,7 @@ Every road part, except terminators, have two main directions: A and B, reflecti
 * Gen.Terminator: Create Terminator or new Key section at the end of direction
 * Modify Dir. A:
 
-[![vis em RoadsDirect.JPG](_wikidata_images_8_89_vis_em_RoadsDirect.JPG)](offline_stub)
+[![vis em RoadsDirect.JPG](offline_stub)](offline_stub)
 
 Note: Deleting or Adding a part in the middle of the road changes the rest of the road. Added sections will be inserted before the section marked in "All Parts Of This Direction".
 
@@ -328,7 +328,7 @@ Note: Deleting or Adding a part in the middle of the road changes the rest of th
 Display/Create key points.
 List of all key points on the map. To add key points, click LMB on the map in this editing mode.
 
-[![vis em keypoints.JPG](_wikidata_images_a_a5_vis_em_keypoints.JPG)](offline_stub)
+[![vis em keypoints.JPG](offline_stub)](offline_stub)
 
 Same options as in [[#Named Zones [F6]]] editing mode.
 
@@ -336,11 +336,11 @@ Same options as in [[#Named Zones [F6]]] editing mode.
 
 Landscape height changing. Landscape forming tool.
 
-[![vis em LandVertexes.JPG](_wikidata_images_4_49_vis_em_LandVertexes.JPG)](offline_stub)
+[![vis em LandVertexes.JPG](offline_stub)](offline_stub)
 
 Change Height: Changes the height of points/area on the map.
 
-[![vis em LandVertexesHeight.JPG](_wikidata_images_7_72_vis_em_LandVertexesHeight.JPG)](offline_stub)
+[![vis em LandVertexesHeight.JPG](offline_stub)](offline_stub)
 
 * Change only: Shows only up when the selection has sea and land points.
 
@@ -358,7 +358,7 @@ Sea (Negative Height): Only points below sealevel will be changed.
 
 Erosion: Erodes Landscape.
 
-[![vis em LandVertexesErosion.JPG](_wikidata_images_4_4b_vis_em_LandVertexesErosion.JPG)](offline_stub)
+[![vis em LandVertexesErosion.JPG](offline_stub)](offline_stub)
 
 * nGens: Number of generations of erosion (max. 128 generations).
 * WashCoef: Wash Coeficiant, how strong does water flow affect terrain.
@@ -375,12 +375,12 @@ Sets a background picture as reference.
 
 NOTE: only .bmp format are supported.
 
-[![vis em backPic.JPG](_wikidata_images_0_0a_vis_em_backPic.JPG)](offline_stub)
+[![vis em backPic.JPG](offline_stub)](offline_stub)
 
 To see the background image, in the "Create background image" dialogue (below), first choose some BMP file. Placement values are coordinates for top left corner (for the image covering whole map, set both to 0). Width and Height are true sizes of imported image. *Example: If the map is e.g. 10240x10240 meters and the background image covers whole area, set Width and Height values to 10240.*
 Smaller hi-res images can be used as well, if the coordinates and size are set correctly.
 
-[![vis em backPicCreate.JPG](_wikidata_images_c_c7_vis_em_backPicCreate.JPG)](offline_stub)
+[![vis em backPicCreate.JPG](offline_stub)](offline_stub)
 
 #### Named zones [F8]
 
@@ -388,7 +388,7 @@ Display/Create named zones.
 
 List of all named zones on the map. To name a zone click LMB on map screen the selection box.
 
-[![vis em namedzones.JPG](_wikidata_images_b_b6_vis_em_namedzones.JPG)](offline_stub)
+[![vis em namedzones.JPG](offline_stub)](offline_stub)
 
 * Go To...: Centers view on selected zone.
 * Properties: Opens properties window (same as doubleclicking the selection).
@@ -401,13 +401,13 @@ List of all named zones on the map. To name a zone click LMB on map screen the s
 
 Browser for all named objects on the map.
 
-[![vis em namedobj.JPG](_wikidata_images_2_20_vis_em_namedobj.JPG)](offline_stub)
+[![vis em namedobj.JPG](offline_stub)](offline_stub)
 
 #### Surfaces (OFP) [F10]
 
 Sets textures/properties to surfaces.
 
-[![vis em LandTex.jpg](_wikidata_images_6_66_vis_em_LandTex.jpg)](offline_stub)
+[![vis em LandTex.jpg](offline_stub)](offline_stub)
 
 * Terrain type: Current selected terrain type.
 * Surfaces: Current selected surface.

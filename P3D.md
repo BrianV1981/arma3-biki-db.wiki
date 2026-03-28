@@ -1,4 +1,4 @@
-(Redirected from [P3D](index "P3D"))  
+(Redirected from [P3D](offline_stub "P3D"))  
 Redirect page
 
 Redirect to:

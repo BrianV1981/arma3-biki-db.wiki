@@ -62,7 +62,7 @@ CeaseFire includes the "Cancel Support" option. Replace **WEST** with **EAST** o
 
 When you have one or more SSM options available you'll see a small beige icon in the lower right of your screen, like these:
 
-[![SSM Icons](_wikidata_images_b_bd_SSMIcons.jpg)](offline_stub "SSM Icons")
+[![SSM Icons](offline_stub)](offline_stub "SSM Icons")
 
 Those icons denote, in order from top to bottom: Artillery, Mortar, Airstrike, Ammo Drop, Units Drop
 
@@ -70,7 +70,7 @@ Those icons denote, in order from top to bottom: Artillery, Mortar, Airstrike, A
 
 To use one of the options first point your cursor at the location you want your support to arrive. This includes both attack and support options, so don't look at your feet while ordering a mortar strike! Once your cursor is pointing where you want it, press **Spacebar** then select **Communications** to open up the Support Menu. You'll notice your cursor is now a circle and X icon as shown below. Scroll down to the type of support you wish to call to that location and select it from the menu. If you move your cursor over an illegible location, such as the sky, your support options will gray out and be unavailable.
 
-[![SSM Options](_wikidata_images_e_ed_SSMOptions.jpg)](offline_stub "SSM Options")
+[![SSM Options](offline_stub)](offline_stub "SSM Options")
 
 Once you click the Request option the delivery will begin. If you decide you didn't want the support at that time, access the Communication menu again and choose **Cancel support(s)**.
 

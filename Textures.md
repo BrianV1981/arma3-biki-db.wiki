@@ -1,4 +1,4 @@
-(Redirected from [Textures](index "Textures"))  
+(Redirected from [Textures](offline_stub "Textures"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[ArmA: Armed Assault: Texturing](offline_stub "Category:ArmA: Armed Assault: Texturing")
 

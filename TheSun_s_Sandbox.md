@@ -1,4 +1,4 @@
-< [TheSun](offline_stub "User:TheSun")(Redirected from [TheSun's Sandbox](index "TheSun's Sandbox"))  
+< [TheSun](offline_stub "User:TheSun")(Redirected from [TheSun's Sandbox](offline_stub "TheSun's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.52") [1.52](offline_stub "Category:Introduced with Arma 3 version 1.52")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.52") [1.52](offline_stub "Category:Introduced with Arma 3 version 1.52")
 
 Hover & click on the images for description
 
@@ -8,7 +8,7 @@ Description:
 :   Gets rotation info of a control set as ST_PICTURE. Supported control types:
 
     * [CT_STATIC](CT_STATIC "CT STATIC")
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") [CT_ACTIVETEXT](CT_ACTIVETEXT "CT ACTIVETEXT")
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") [CT_ACTIVETEXT](CT_ACTIVETEXT "CT ACTIVETEXT")
 
 Groups:
 :   [GUI Control - Positioning](offline_stub "Category:Command Group: GUI Control - Positioning")

@@ -1,4 +1,4 @@
-< [Thebarricade](offline_stub "User:Thebarricade")(Redirected from [Thebarricade's Sandbox](index "Thebarricade's Sandbox"))  
+< [Thebarricade](offline_stub "User:Thebarricade")(Redirected from [Thebarricade's Sandbox](offline_stub "Thebarricade's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

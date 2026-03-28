@@ -1,6 +1,6 @@
-(Redirected from [BIS fnc Carrier01CrewInAnim](index "BIS fnc Carrier01CrewInAnim"))
+(Redirected from [BIS fnc Carrier01CrewInAnim](offline_stub "BIS fnc Carrier01CrewInAnim"))
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 

@@ -1,8 +1,8 @@
-(Redirected from [CTITC](index "CTITC"))  
+(Redirected from [CTITC](offline_stub "CTITC"))  
 
 Category: [Operation Flashpoint: Tournaments](offline_stub "Category:Operation Flashpoint: Tournaments")
 
-[![CTITC.gif](_wikidata_images_2_22_CTITC.gif)](offline_stub)
+[![CTITC.gif](offline_stub)](offline_stub)
 
 ## **Conquer the Island Team Competition**
 

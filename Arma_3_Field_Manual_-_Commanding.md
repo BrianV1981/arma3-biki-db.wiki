@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Field Manual - Commanding](index "Arma 3 Field Manual - Commanding"))  
+(Redirected from [Arma 3 Field Manual - Commanding](offline_stub "Arma 3 Field Manual - Commanding"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 
@@ -9,13 +9,13 @@ Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 The command bar displays information about subordinate units. Each unit under your command shows:
 
 * ID: 1, 2, 3 ...
-* Rank ([![a3 fm private.png](_wikidata_images_thumb_8_86_a3_fm_private.png_24px-a3_fm_private.png)](offline_stub) [![a3 fm sergeant.png](_wikidata_images_thumb_a_a4_a3_fm_sergeant.png_24px-a3_fm_sergeant.png)](offline_stub) [![a3 fm corporal.png](_wikidata_images_thumb_2_2b_a3_fm_corporal.png_24px-a3_fm_corporal.png)](offline_stub) [![a3 fm major.png](_wikidata_images_thumb_9_99_a3_fm_major.png_24px-a3_fm_major.png)](offline_stub)...)
-* Specialization ([![a3 fm aa.png](_wikidata_images_thumb_9_93_a3_fm_aa.png_24px-a3_fm_aa.png)](offline_stub) [![a3 fm at.png](_wikidata_images_thumb_9_99_a3_fm_at.png_24px-a3_fm_at.png)](offline_stub) [![a3 fm gl.png](_wikidata_images_thumb_b_b1_a3_fm_gl.png_24px-a3_fm_gl.png)](offline_stub) [![a3 fm mg.png](_wikidata_images_thumb_4_45_a3_fm_mg.png_24px-a3_fm_mg.png)](offline_stub) [![a3 fm scuba.png](_wikidata_images_thumb_1_19_a3_fm_scuba.png_24px-a3_fm_scuba.png)](offline_stub) [![a3 fm srifle.png](_wikidata_images_thumb_5_59_a3_fm_srifle.png_24px-a3_fm_srifle.png)](offline_stub))
+* Rank ([![a3 fm private.png](offline_stub)](offline_stub) [![a3 fm sergeant.png](offline_stub)](offline_stub) [![a3 fm corporal.png](offline_stub)](offline_stub) [![a3 fm major.png](offline_stub)](offline_stub)...)
+* Specialization ([![a3 fm aa.png](offline_stub)](offline_stub) [![a3 fm at.png](offline_stub)](offline_stub) [![a3 fm gl.png](offline_stub)](offline_stub) [![a3 fm mg.png](offline_stub)](offline_stub) [![a3 fm scuba.png](offline_stub)](offline_stub) [![a3 fm srifle.png](offline_stub)](offline_stub))
 * Vehicle occupation
-* Vehicle role ([![a3 fm imageDriver.png](_wikidata_images_thumb_5_5d_a3_fm_imageDriver.png_24px-a3_fm_imageDriver.png)](offline_stub) [![a3 fm imageCargo.png](_wikidata_images_thumb_f_f9_a3_fm_imageCargo.png_24px-a3_fm_imageCargo.png)](offline_stub) [![a3 fm imageCommander.png](_wikidata_images_thumb_0_0a_a3_fm_imageCommander.png_24px-a3_fm_imageCommander.png)](offline_stub) [![a3 fm imageGunner.png](_wikidata_images_thumb_3_3c_a3_fm_imageGunner.png_24px-a3_fm_imageGunner.png)](offline_stub))
-* Health Condition: Wounded [![a3 fm unitNameBackground normal wounded.png](_wikidata_images_thumb_2_2d_a3_fm_unitNameBackground_normal_wounded.png_24px-a3_fm_unitNameBackground_normal_wounded.png)](offline_stub), No Ammo [![a3 fm unitNameBackground normal noAmmo.png](_wikidata_images_thumb_1_1f_a3_fm_unitNameBackground_normal_noAmmo.png_24px-a3_fm_unitNameBackground_normal_noAmmo.png)](offline_stub)
-* [Combat mode](Combat_Modes "Combat Modes"): Hold Fire [![a3 fm unitCombatMode red.png](_wikidata_images_thumb_a_a6_a3_fm_unitCombatMode_red.png_24px-a3_fm_unitCombatMode_red.png)](offline_stub)
-* Behavior: Stealth [![a3 fm unitBehavior stealth.png](_wikidata_images_thumb_4_46_a3_fm_unitBehavior_stealth.png_24px-a3_fm_unitBehavior_stealth.png)](offline_stub), Combat [![a3 fm unitBehavior combat.png](_wikidata_images_thumb_5_58_a3_fm_unitBehavior_combat.png_24px-a3_fm_unitBehavior_combat.png)](offline_stub)
+* Vehicle role ([![a3 fm imageDriver.png](offline_stub)](offline_stub) [![a3 fm imageCargo.png](offline_stub)](offline_stub) [![a3 fm imageCommander.png](offline_stub)](offline_stub) [![a3 fm imageGunner.png](offline_stub)](offline_stub))
+* Health Condition: Wounded [![a3 fm unitNameBackground normal wounded.png](offline_stub)](offline_stub), No Ammo [![a3 fm unitNameBackground normal noAmmo.png](offline_stub)](offline_stub)
+* [Combat mode](Combat_Modes "Combat Modes"): Hold Fire [![a3 fm unitCombatMode red.png](offline_stub)](offline_stub)
+* Behavior: Stealth [![a3 fm unitBehavior stealth.png](offline_stub)](offline_stub), Combat [![a3 fm unitBehavior combat.png](offline_stub)](offline_stub)
 * Current orders: 'Move'
 
 ### Complex Commands
@@ -54,10 +54,10 @@ You can also assign targets individually:
 ### Side Markers
 
 Units are marked according to their side.  
-[![a3 fm b unknown blue.png](_wikidata_images_thumb_c_c2_a3_fm_b_unknown_blue.png_24px-a3_fm_b_unknown_blue.png)](offline_stub) – BLUFOR (Blue)  
-[![a3 fm o unknown red.png](_wikidata_images_thumb_1_1f_a3_fm_o_unknown_red.png_24px-a3_fm_o_unknown_red.png)](offline_stub) – OPFOR (Red)  
-[![a3 fm n unknown green.png](_wikidata_images_thumb_1_1f_a3_fm_n_unknown_green.png_24px-a3_fm_n_unknown_green.png)](offline_stub) – Independent (Green Army, Green Guerillas)  
-[![a3 fm n unknown purple.png](_wikidata_images_thumb_b_bf_a3_fm_n_unknown_purple.png_24px-a3_fm_n_unknown_purple.png)](offline_stub) – Neutral (Civilians)
+[![a3 fm b unknown blue.png](offline_stub)](offline_stub) – BLUFOR (Blue)  
+[![a3 fm o unknown red.png](offline_stub)](offline_stub) – OPFOR (Red)  
+[![a3 fm n unknown green.png](offline_stub)](offline_stub) – Independent (Green Army, Green Guerillas)  
+[![a3 fm n unknown purple.png](offline_stub)](offline_stub) – Neutral (Civilians)
 
 ### Quick Commands
 
@@ -120,7 +120,7 @@ To issue a single waypoint without entering the map:
 * Select **Move there**.
 * Confirm with **[Space]**.
 
-Issue a waypoint [![a3 fm waypoint.png](_wikidata_images_thumb_5_53_a3_fm_waypoint.png_24px-a3_fm_waypoint.png)](offline_stub) using the map:
+Issue a waypoint [![a3 fm waypoint.png](offline_stub)](offline_stub) using the map:
 
 * Open the map **[M]**.
 * Select units with **[F2–F10] keys**.

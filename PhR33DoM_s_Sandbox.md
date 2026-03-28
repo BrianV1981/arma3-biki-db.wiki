@@ -1,4 +1,4 @@
-< [PhR33DoM](offline_stub "User:PhR33DoM")(Redirected from [PhR33DoM's Sandbox](index "PhR33DoM's Sandbox"))  
+< [PhR33DoM](offline_stub "User:PhR33DoM")(Redirected from [PhR33DoM's Sandbox](offline_stub "PhR33DoM's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

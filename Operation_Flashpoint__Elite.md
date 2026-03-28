@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Operation Flashpoint: Elite](index "Operation Flashpoint: Elite"))
+(Redirected from [Operation Flashpoint: Elite](offline_stub "Operation Flashpoint: Elite"))
 
-[![OFPElite Cover.jpg](_wikidata_images_thumb_2_2e_OFPElite_Cover.jpg_250px-OFPElite_Cover.jpg)](offline_stub)
+[![OFPElite Cover.jpg](offline_stub)](offline_stub)
 
 Released: Oct 28, 2005
 
@@ -13,9 +13,9 @@ Multiplayer modes "Xbox Live" and "System Link" include over 50 multiplayer miss
 
 ### Gallery
 
-* [![OFP editor advanced.jpg](_wikidata_images_thumb_0_04_OFP_editor_advanced.jpg_160px-OFP_editor_advanced.jpg)](offline_stub)
-* [![ofp 1.jpg](_wikidata_images_thumb_7_75_ofp_1.jpg_160px-ofp_1.jpg)](offline_stub)
-* [![ofp 2.jpg](_wikidata_images_thumb_2_27_ofp_2.jpg_160px-ofp_2.jpg)](offline_stub)
+* [![OFP editor advanced.jpg](offline_stub)](offline_stub)
+* [![ofp 1.jpg](offline_stub)](offline_stub)
+* [![ofp 2.jpg](offline_stub)](offline_stub)
 
 ## Subcategories
 

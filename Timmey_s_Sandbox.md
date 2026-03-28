@@ -1,4 +1,4 @@
-< [Timmey](offline_stub "User:Timmey")(Redirected from [Timmey's Sandbox](index "Timmey's Sandbox"))  
+< [Timmey](offline_stub "User:Timmey")(Redirected from [Timmey's Sandbox](offline_stub "Timmey's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

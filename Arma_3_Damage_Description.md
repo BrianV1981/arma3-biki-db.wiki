@@ -1,8 +1,8 @@
-(Redirected from [Arma 3 Damage Description](index "Arma 3 Damage Description"))  
+(Redirected from [Arma 3 Damage Description](offline_stub "Arma 3 Damage Description"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
-An ongoing investigation on how damage and armor actually work in Arma 3. This page was initially based on [Olds](offline_stub "User:Olds") ([talk](User_talk_Olds "User talk:Olds")) research during the creation of the Real Armor Mod ("RAM").
+An ongoing investigation on how damage and armor actually work in Arma 3. This page was initially based on [Olds](offline_stub "User:Olds") ([talk](offline_stub "User talk:Olds")) research during the creation of the Real Armor Mod ("RAM").
 
 Sometime in Q1 of 2015, the RAM information will be removed from this page and relocated to its own wiki.
 
@@ -15,7 +15,7 @@ It's important to understand that penetration and damage are not exactly the sam
 
 **In Simple terms: an attack must *simultaneously* penetrate *both* fire geometry and a hitpoint radius to cause the most damage to a vehicle.**
 
-[![damage summary diag 2.JPG](_wikidata_images_7_7e_damage_summary_diag_2.JPG)](offline_stub)
+[![damage summary diag 2.JPG](offline_stub)](offline_stub)
 
 In the diagram above, attacks A-D are examples of direct attacks (indirectHit & indirectHitRange = 0). Attack E is an example of an indirectHit attack. As the diagram shows, armor (in the form of fire geometry) can protect against direct damage--but indirectHit damage can easily occur *without* penetration (especially when indirectHitRange is large). Only a hitpoint's minimalHit and explosionShielding values can protect against indirectHit reaching through armor to cause damage.
 
@@ -33,7 +33,7 @@ The consequences of the damage system for armor modeling is discussed [later in 
 
 This is how damage usually transpires with stock Arma vehicles (and most mod content as well, since it tends to conform to BI standards of vehicle creation).
 
-[![Olds damage diagram sm.gif](_wikidata_images_1_1e_Olds_damage_diagram_sm.gif)](offline_stub)
+[![Olds damage diagram sm.gif](offline_stub)](offline_stub)
 
 ### Pre-impact
 
@@ -63,7 +63,7 @@ And, yes, this description holds true for human targets (shoot someone in the ha
 
 ### IndirectHit
 
-[![Olds iHit diagram sm.gif](_wikidata_images_6_6d_Olds_iHit_diagram_sm.gif)](offline_stub)
+[![Olds iHit diagram sm.gif](offline_stub)](offline_stub)
 
 IndirectHit represents damage from explosions (not to be confused with the BIS "explosive" property).
 IndirectHit damage is applied whenever a weapon with that config property hits something (you, the ground, etc.)
@@ -81,7 +81,7 @@ Note 2: since 1/4^4 is not 0, certain indirectHit values will kill certain targe
 
 The indirectHit damage falloff looks like this:
 
-[![indirectDamage Falloff.png](_wikidata_images_c_c0_indirectDamage_Falloff.png)](offline_stub)
+[![indirectDamage Falloff.png](offline_stub)](offline_stub)
 
 ### Explosive
 
@@ -160,11 +160,11 @@ Consider the following two approaches to hitpoint placement for the same vehicle
 
 **Old Arma Approach**
 
-[![armor-hp-1.jpg](_wikidata_images_thumb_a_ad_armor-hp-1.jpg_300px-armor-hp-1.jpg)](offline_stub)
+[![armor-hp-1.jpg](offline_stub)](offline_stub)
 
 **Modified "Internal" Approach**
 
-[![armor-hp-2.jpg](_wikidata_images_thumb_5_50_armor-hp-2.jpg_300px-armor-hp-2.jpg)](offline_stub)
+[![armor-hp-2.jpg](offline_stub)](offline_stub)
 
 In the first approach, the vehicle will take major damage from non-penetrating hits. This is because the hitpoint spheres poke through the vehicle's FG. In the second approach, the hitpoints are constrained to be inside the armor layer (blue polygons). The second vehicle will take only trivial damage from non-penetrating hits.
 
@@ -176,11 +176,11 @@ Now let's consider two different approaches to hitpoint "stacking":
 
 **Old Arma Approach to Stacking**
 
-[![armor-hp-4.jpg](_wikidata_images_thumb_a_a9_armor-hp-4.jpg_300px-armor-hp-4.jpg)](offline_stub)
+[![armor-hp-4.jpg](offline_stub)](offline_stub)
 
 **Modified "Overlapping" Approach**
 
-[![armor-hp-3.jpg](_wikidata_images_thumb_9_91_armor-hp-3.jpg_300px-armor-hp-3.jpg)](offline_stub)
+[![armor-hp-3.jpg](offline_stub)](offline_stub)
 
 In the first example, hitpoint spheres are stacked so they do not overlap. This occurs frequently in Arma 3 vehicles. The second approach allows the spheres to overlap, with two resulting benefits:
 
@@ -202,7 +202,7 @@ Note: BI itself has been moving away from the "Old Arma" method of hitpoint plac
 
 The previous section focused on general hitpoint placement with respect to armor and the penetration sim. But your FG must also accommodate the way the *damage* sim works. It is ***extremely*** easy to get ***very random*** damage results if you don't build your damage-receiving fire geometry and hitpoint (spheres) according to some very specific rules.
 
-[![hitpoint guide.JPG](_wikidata_images_4_4a_hitpoint_guide.JPG)](offline_stub)
+[![hitpoint guide.JPG](offline_stub)](offline_stub)
 
 The diagram above shows 3 different methods of assigning hitpoint spheres to fire geometry ("FG"). The red FG represents an area you want to receive damage, while the blue FG represents armor that should not cause damage when hit. The purple circles represent hitpoint spheres (P3D vertices with radii defined by hitpoint class config file).
 

@@ -32,16 +32,16 @@ See the [Custom panels](Arma_3__Custom_Info "Arma 3: Custom Info") page for more
 
 ## Indication
 
-* [![A marked target, tracked and visible, is indicated by square brackets.](_wikidata_images_9_90_Arma3_Targeting_Marked.jpg)](offline_stub "A marked target, tracked and visible, is indicated by square brackets.")
+* [![A marked target, tracked and visible, is indicated by square brackets.](offline_stub)](offline_stub "A marked target, tracked and visible, is indicated by square brackets.")
 
   A marked target, tracked and visible, is indicated by square brackets.
-* [![Once the marked target moves out of the sensor's line-of-sight or gets masked the indication changes into a dashed square and the target's actual position is only an estimate.](_wikidata_images_7_71_Arma3_Targeting_NoLOS.png)](offline_stub "Once the marked target moves out of the sensor's line-of-sight or gets masked the indication changes into a dashed square and the target's actual position is only an estimate.")
+* [![Once the marked target moves out of the sensor's line-of-sight or gets masked the indication changes into a dashed square and the target's actual position is only an estimate.](offline_stub)](offline_stub "Once the marked target moves out of the sensor's line-of-sight or gets masked the indication changes into a dashed square and the target's actual position is only an estimate.")
 
   Once the marked target moves out of the sensor's line-of-sight or gets masked the indication changes into a dashed square and the target's actual position is only an estimate.
-* [![A full square indicates that the currently selected weapon is able to acquire a lock and be guided on the target.](_wikidata_images_0_06_Arma3_Targeting_Lockable.jpg)](offline_stub "A full square indicates that the currently selected weapon is able to acquire a lock and be guided on the target.")
+* [![A full square indicates that the currently selected weapon is able to acquire a lock and be guided on the target.](offline_stub)](offline_stub "A full square indicates that the currently selected weapon is able to acquire a lock and be guided on the target.")
 
   A full square indicates that the currently selected weapon is able to acquire a lock and be guided on the target.
-* [![A crossed square indicates a friendly unit.](_wikidata_images_2_25_Arma3_Targeting_Friendly.jpeg)](offline_stub "A crossed square indicates a friendly unit.")
+* [![A crossed square indicates a friendly unit.](offline_stub)](offline_stub "A crossed square indicates a friendly unit.")
 
   A crossed square indicates a friendly unit.
 
@@ -55,7 +55,7 @@ Target Lead Indication (used in jets and AAAs) and Automatic Lead/Range (RCWS, t
 
 #### Indication
 
-[![Different types of fire control and ballistic aids](_wikidata_images_f_f7_ballisticsComputer.jpg)](offline_stub "Different types of fire control and ballistic aids")
+[![Different types of fire control and ballistic aids](offline_stub)](offline_stub "Different types of fire control and ballistic aids")
 
 * AUTO - Full green square indicates that firing the weapon now will most probably result in a hit. Lead and zeroing are shifted automatically according to the target's distance, speed and direction, so player only has to make sure the crosshair is on target when pulling the trigger. **(no longer used in vanilla assets)**
 * TLI - A line with a circle on its end indicates where the player has to aim to hit the target. Weapon crosshair needs to be placed on the small circle when pulling the trigger.
@@ -64,7 +64,7 @@ Target Lead Indication (used in jets and AAAs) and Automatic Lead/Range (RCWS, t
 ### Precision-guided Munition
 
 * A diamond indicates the lock acquisition. Once a dot appears in the center it means that the lock has been acquired and weapon can be launched. If there is no dot the locking is still in progress.  
-  [![Arma3 Targeting Locked.jpg](_wikidata_images_c_cb_Arma3_Targeting_Locked.jpg)](offline_stub)
+  [![Arma3 Targeting Locked.jpg](offline_stub)](offline_stub)
 
 ## Crew coordination and awareness
 
@@ -72,7 +72,7 @@ General turret directions are shown on the radar or compass on the top of the sc
 
 #### Indication
 
-[![Different types of precise indication where a crewmate is looking or aiming](_wikidata_images_3_3f_showCrewAim.jpg)](offline_stub "Different types of precise indication where a crewmate is looking or aiming")
+[![Different types of precise indication where a crewmate is looking or aiming](offline_stub)](offline_stub "Different types of precise indication where a crewmate is looking or aiming")
 
 * An X indicates where the gunner is aiming when he's operating his weapon autonomously
 * A cross indicates where the gunner is aiming. Once the gunner aimed at target a circle appears in the middle of the cross.

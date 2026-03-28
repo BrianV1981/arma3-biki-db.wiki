@@ -1,8 +1,8 @@
-(Redirected from [SCF](index "SCF"))
+(Redirected from [SCF](offline_stub "SCF"))
 
 |  |  |
 | --- | --- |
-| [CSS](offline_stub "User:Vektorboson/common.css (page does not exist)") • [Talk](User_talk_Vektorboson "User talk:Vektorboson")  **Vektorboson** is my username | |
+| [CSS](offline_stub "User:Vektorboson/common.css (page does not exist)") • [Talk](offline_stub "User talk:Vektorboson")  **Vektorboson** is my username | |
 | [**My Sandbox** User:Vektorboson/Sandbox](offline_stub "User:Vektorboson/Sandbox") | [**My Contributions** Special:Contributions/Vektorboson](offline_stub "Special:Contributions/Vektorboson") |
 
 On [my homepage](http://home.arcor.de/vektorboson) you'll find some useful utilities for modding OFP. One is a config-syntax checker, that may be used on every text-config (config.cpp, resource.cpp, description.ext, mission.sqm, ...) that OFP knows.
@@ -23,14 +23,14 @@ Current projects I am working on:
 ## German Artillery Pack
 
 * German Artillery Pack
-* [![M109 A3 GE A2, German upgraded version of the M109](_wikidata_images_thumb_7_79_Scfbw_m109a3ga2.jpg_120px-Scfbw_m109a3ga2.jpg)](offline_stub "M109 A3 GE A2, German upgraded version of the M109")
+* [![M109 A3 GE A2, German upgraded version of the M109](offline_stub)](offline_stub "M109 A3 GE A2, German upgraded version of the M109")
 
   M109 A3 GE A2, German upgraded version of the M109
-* [![Scfbw m109a3ga2 2.jpg](_wikidata_images_thumb_4_45_Scfbw_m109a3ga2_2.jpg_120px-Scfbw_m109a3ga2_2.jpg)](offline_stub)
-* [![MARS, the German designation for the M270 MLRS](_wikidata_images_thumb_a_af_Scfbw_mars.jpg_120px-Scfbw_mars.jpg)](offline_stub "MARS, the German designation for the M270 MLRS")
+* [![Scfbw m109a3ga2 2.jpg](offline_stub)](offline_stub)
+* [![MARS, the German designation for the M270 MLRS](offline_stub)](offline_stub "MARS, the German designation for the M270 MLRS")
 
   MARS, the German designation for the M270 MLRS
-* [![Scfbw mars 2.jpg](_wikidata_images_thumb_7_73_Scfbw_mars_2.jpg_120px-Scfbw_mars_2.jpg)](offline_stub)
+* [![Scfbw mars 2.jpg](offline_stub)](offline_stub)
 
 ## Editing Tag
 

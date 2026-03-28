@@ -1,8 +1,8 @@
-(Redirected from [Arma 3: Tasks Overhaul](index "Arma 3: Tasks Overhaul"))  
+(Redirected from [Arma 3: Tasks Overhaul](offline_stub "Arma 3: Tasks Overhaul"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 # Framework Structure
 
@@ -89,7 +89,7 @@ Although all setters can be replaced by direct call of [BIS_fnc_setTask](BIS_fnc
 
 The task modules in [Eden Editor](offline_stub "Category:Eden Editor") also work in multiplayer, but compared to the scripted framework provided limited customization options.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 # Task Overhaul
 

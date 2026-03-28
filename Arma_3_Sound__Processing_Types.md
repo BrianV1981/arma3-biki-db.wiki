@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sound: Processing Types](index "Arma 3 Sound: Processing Types"))  
+(Redirected from [Arma 3 Sound: Processing Types](offline_stub "Arma 3 Sound: Processing Types"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

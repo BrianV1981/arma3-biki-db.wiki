@@ -1,6 +1,6 @@
 Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
 
-[![ArmA QSF Header.jpg](_wikidata_images_d_d3_ArmA_QSF_Header.jpg)](offline_stub)
+[![ArmA QSF Header.jpg](offline_stub)](offline_stub)
 
 | QSF |
 | --- |

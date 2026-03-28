@@ -45,10 +45,10 @@ The soldiers of the RACS wearing the old US Desert Storm suit from 1990/91. They
 
 In the main campaign Captain Riboli recovers the bloody work of the SLA in their own cities after the short occupation. Rumor has it the RACS killed their own people after an US unit found some runaways on the SLA area.
 
-* [![Cpt. Riboli](_wikidata_images_thumb_3_3c_Arma_riboli.jpg_120px-Arma_riboli.jpg)](offline_stub "Cpt. Riboli")
+* [![Cpt. Riboli](offline_stub)](offline_stub "Cpt. Riboli")
 
   Cpt. Riboli
-* [![King Josef](_wikidata_images_thumb_0_0e_Arma_king_josef.jpg_120px-Arma_king_josef.jpg)](offline_stub "King Josef")
+* [![King Josef](offline_stub)](offline_stub "King Josef")
 
   King Josef
 
@@ -58,13 +58,13 @@ In the main campaign Captain Riboli recovers the bloody work of the SLA in their
 
 After the death of king Josef his son Prince Orlando seems to be also killed by the accident. His sister has taken the power over the country. After the mercenaries found Orland as commander of the rebel forces they help him to getting his country back.
 
-* [![Prince Orlando](_wikidata_images_thumb_d_d4_Arma_qg_prince.jpg_120px-Arma_qg_prince.jpg)](offline_stub "Prince Orlando")
+* [![Prince Orlando](offline_stub)](offline_stub "Prince Orlando")
 
   Prince Orlando
-* [![Chancelor](_wikidata_images_thumb_9_9d_Arma_qg_chancelor.jpg_120px-Arma_qg_chancelor.jpg)](offline_stub "Chancelor")
+* [![Chancelor](offline_stub)](offline_stub "Chancelor")
 
   Chancelor
-* [![Prince Adjutant](_wikidata_images_thumb_e_e8_Arma_qg_adjutant.jpg_120px-Arma_qg_adjutant.jpg)](offline_stub "Prince Adjutant")
+* [![Prince Adjutant](offline_stub)](offline_stub "Prince Adjutant")
 
   Prince Adjutant
 

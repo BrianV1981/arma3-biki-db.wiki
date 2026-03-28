@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Suppression](index "Arma 3 Suppression"))  
+(Redirected from [Arma 3 Suppression](offline_stub "Arma 3 Suppression"))  
 
 Categories: [AI](offline_stub "Category:AI")[Arma 3](offline_stub "Category:Arma 3")
 
@@ -8,7 +8,7 @@ Categories: [AI](offline_stub "Category:AI")[Arma 3](offline_stub "Category:Arma
 
 There is an Event Handler for suppression events: [Arma 3: Event Handlers - Suppressed](Arma_3__Event_Handlers#suppressed-arma-3-event-handlers).
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Hand grenades can be used for suppression.
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Hand grenades can be used for suppression.
 When thrown grenade is detected near an enemy unit, the unit may shout a warning and attempt a defensive action. The EH will also trigger for this unit.
 
 The 2 new config parameters for suppression for hand grenades are:

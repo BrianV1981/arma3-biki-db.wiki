@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 Hover & click on the images for description
 
@@ -18,7 +18,7 @@ Syntax:
 Parameters:
 :   option: [Number](Number "Number") - can be one of:
 
-    * -1: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") log remains collector entities into a file in the [RPT](arma.RPT "arma.RPT") directory - see also the [REMAINS](Arma_3__Cheats#remains-arma-3-cheats) cheat and the [#logremains](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands) [server command](Multiplayer_Server_Commands "Multiplayer Server Commands").
+    * -1: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") log remains collector entities into a file in the [RPT](arma.RPT "arma.RPT") directory - see also the [REMAINS](Arma_3__Cheats#remains-arma-3-cheats) cheat and the [#logremains](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands) [server command](Multiplayer_Server_Commands "Multiplayer Server Commands").
 
       ⚠
 
@@ -26,7 +26,7 @@ Parameters:
     * 0: corpses - returns [disposalPeriod, managerMode, removeLimit, removeMinTime, removeMaxTime, minPlayerDistance, unit1, unit2...]
     * 1: wrecks - returns [disposalPeriod, managerMode, removeLimit, removeMinTime, removeMaxTime, minPlayerDistance, unit1, unit2...]
     * 2: weaponholders - returns [disposalPeriod, managerMode, removeLimit, removeMinTime, removeMaxTime, minPlayerDistance, unit1, unit2...]
-    * 3: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") overrideTimes - returns [overrideTimeCorpses, overrideTimeWrecks, overrideTimeWeaponholders]
+    * 3: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") overrideTimes - returns [overrideTimeCorpses, overrideTimeWrecks, overrideTimeWeaponholders]
 
 Return Value:
 :   [Array](Array "Array") with [disposalPeriod, managerMode, removeLimit, removeMinTime, removeMaxTime, minPlayerDistance, unit1, unit2...] or [overrideTimeCorpses, overrideTimeWrecks, overrideTimeWeaponholders]

@@ -1,4 +1,4 @@
-(Redirected from [External Scripting Quickstart (ArmA 2)](index "External Scripting Quickstart (ArmA 2)"))  
+(Redirected from [External Scripting Quickstart (ArmA 2)](offline_stub "External Scripting Quickstart (ArmA 2)"))  
 
 Category: [Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")
 

@@ -6,23 +6,23 @@ Categories: [Terrain Processor Manual](offline_stub "Category:Terrain Processor 
 
 Start Microsoft Visual Studio and create a new Project.
 
-[![TerrainProcessor SDK newProject.png](_wikidata_images_thumb_4_46_TerrainProcessor_SDK_newProject.png_400px-TerrainProcessor_SDK_newProject.png)](offline_stub)
+[![TerrainProcessor SDK newProject.png](offline_stub)](offline_stub)
 
 Configure it to be an empty DLL.
 
-[![TerrainProcessor SDK projectType.png](_wikidata_images_thumb_b_bc_TerrainProcessor_SDK_projectType.png_400px-TerrainProcessor_SDK_projectType.png)](offline_stub)
+[![TerrainProcessor SDK projectType.png](offline_stub)](offline_stub)
 
 ## Add include and library directories
 
 Then, go to the configuration of the project and edit the debug configuration to include the library directory (VC++ Directories option group).
 
-[![TerrainProcessor SDK configLibs.png](_wikidata_images_thumb_e_ed_TerrainProcessor_SDK_configLibs.png_400px-TerrainProcessor_SDK_configLibs.png)](offline_stub)
+[![TerrainProcessor SDK configLibs.png](offline_stub)](offline_stub)
 
 ## Add lib to dependencies
 
 From the project configuration, go to *Linker*, *Input* and define the additional dependencies.
 
-[![TerrainProcessor SDK configInput.png](_wikidata_images_thumb_a_a8_TerrainProcessor_SDK_configInput.png_400px-TerrainProcessor_SDK_configInput.png)](offline_stub)
+[![TerrainProcessor SDK configInput.png](offline_stub)](offline_stub)
 
 ## Create plugin source files
 

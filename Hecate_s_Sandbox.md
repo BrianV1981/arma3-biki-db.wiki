@@ -1,4 +1,4 @@
-< [Hecate](offline_stub "User:Hecate")(Redirected from [Hecate's Sandbox](index "Hecate's Sandbox"))  
+< [Hecate](offline_stub "User:Hecate")(Redirected from [Hecate's Sandbox](offline_stub "Hecate's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

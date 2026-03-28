@@ -1,8 +1,8 @@
-(Redirected from [Arma 3: Event Handlers/addMissionEventHandler](index "Arma 3: Event Handlers/addMissionEventHandler"))  
+(Redirected from [Arma 3: Event Handlers/addMissionEventHandler](offline_stub "Arma 3: Event Handlers/addMissionEventHandler"))  
 
 Categories: [Event Handlers](offline_stub "Category:Event Handlers")[Introduced with Arma 3 version 0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Mission event handlers are specific EHs that are anchored to the running mission and automatically removed when mission is over.
 These events fire only on the machine where they have been added.  
@@ -27,7 +27,7 @@ For all other available EHs see the [Event Handlers main page](Arma_3__Event_Han
 
 ## Events
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### ArtilleryShellFired
 
@@ -46,7 +46,7 @@ Global Mission Event Handler. Executes each time a vehicle classified as artille
 * targetPosition: [Position](Position "Position") - ground position the shell is aimed at
 * shell: [Object](Object "Object") - the projectile
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
 
 #### BuildingChanged
 
@@ -60,7 +60,7 @@ Fired each time a building model changes, for example due to stages of destructi
 * to: [Object](Object "Object") - building it changes to
 * isRuin: [Boolean](Boolean "Boolean") - [true](true "true") if changes to ruins
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 #### CommandModeChanged
 
@@ -73,7 +73,7 @@ Executes assigned code when user switches to/from High Command mode (`⇧ Shift`
 * isHighCommand: [Boolean](Boolean "Boolean") - same as _isHighCommand param
 * isForced: [Boolean](Boolean "Boolean") - [true](true "true") if command mode was forced
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### ControlsShifted
 
@@ -89,7 +89,7 @@ Triggers when control of a vehicle is shifted (pilot->co-pilot, co-pilot->pilot)
 * copilotEnabled: [Boolean](Boolean "Boolean") - [true](true "true") if copilot is enabled
 * controlsUnlocked: [Boolean](Boolean "Boolean") - [true](true "true") if controls are unlocked
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### Draw2D
 
@@ -100,7 +100,7 @@ Will stop executing when UI loses focus (`Alt` + `↹ Tab` for example). Usually
 // no params
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### Draw3D
 
@@ -111,7 +111,7 @@ Will stop executing when UI loses focus (`Alt` + `↹ Tab` for example). Usually
 // no params
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 #### Drowned
 
@@ -121,7 +121,7 @@ Runs when a vehicle gets drowned (the vehicle is submerged below 'maxFord' for l
 <params> ["_vehicle", "_drowned"];
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 #### EachFrame
 
@@ -131,7 +131,7 @@ Executes assigned code each frame. Stackable version of [onEachFrame](onEachFram
 // no params
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### Ended
 
@@ -143,7 +143,7 @@ Triggered when mission ends, either using trigger of type "End", [endMission](en
 
 * endType: [String](String "String") - mission end type. Used in [Debriefing](Debriefing "Debriefing") among other things
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 
 #### MPEnded
 
@@ -165,7 +165,7 @@ If client code must be executed on disconnect, this code can be used instead:
 }];
 };
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 #### EntityCreated
 
@@ -183,7 +183,7 @@ This event is called before variable namespace is copied to **remote** respawnin
 <params> ["_entity"];
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### EntityDeleted
 
@@ -197,7 +197,7 @@ Unlike most event handlers, the argument is entity [Object](Object "Object") and
 <params> ["_entity"];
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 #### EntityKilled
 
@@ -209,8 +209,8 @@ Triggered when an entity is killed.
 
 * unit: [Object](Object "Object") - entity that was killed
 * killer: [Object](Object "Object") - the killer (vehicle or person)
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") useEffects: [Boolean](Boolean "Boolean") - same as *useEffects* in [setDamage](setDamage "setDamage") alt syntax
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") useEffects: [Boolean](Boolean "Boolean") - same as *useEffects* in [setDamage](setDamage "setDamage") alt syntax
 
 ---
 
@@ -223,7 +223,7 @@ It's worth noting that *instigator* param is [objNull](objNull "objNull") during
 <hint> <format> ["Killed By %1", <name> _instigator];
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 #### EntityRespawned
 
@@ -236,7 +236,7 @@ Triggered when an entity is respawned.
 * newEntity: [Object](Object "Object") - respawned entity
 * oldEntity: [Object](Object "Object") - corpse/wreck
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 
 #### ExtensionCallback
 
@@ -250,7 +250,7 @@ Triggered when an  [extension](callExtension "callExtension") calls provided fun
 * function: [String](String "String") - user provided param
 * data: [String](String "String") - user provided param
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 #### GroupCreated
 
@@ -262,7 +262,7 @@ Triggered when a [Group](Group "Group") is created. Note that the group contains
 
 * group: [Group](Group "Group") - the created group
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 #### GroupDeleted
 
@@ -274,7 +274,7 @@ Triggered when a [Group](Group "Group") is [manually](deleteGroup "deleteGroup")
 
 * group: [Group](Group "Group") - the deleted group
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 #### GroupIconClick
 
@@ -291,14 +291,14 @@ Executes assigned code when user clicks on the HC group icon on the map. If [gro
 * is3D: [Boolean](Boolean "Boolean") - [true](true "true") if HUD icon, [false](false "false") if main map icon
 * group: [Group](Group "Group") - group the icon belonds to
 * waypointId: [Number](Number "Number") - waypoint ID
-* mouseButton: [Number](Number "Number") - mouse button: 0 - ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button"), 1 - ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") (only applicable to IconClick)
+* mouseButton: [Number](Number "Number") - mouse button: 0 - ![Left Mouse Button](offline_stub "Left Mouse Button"), 1 - ![Right Mouse Button](offline_stub "Right Mouse Button") (only applicable to IconClick)
 * posX: [Number](Number "Number") - screen X of the mouse
 * posY: [Number](Number "Number") - screen Y of the mouse
 * shift: [Boolean](Boolean "Boolean") - [true](true "true") if `⇧ Shift` key was pressed
 * ctrl: [Boolean](Boolean "Boolean") - [true](true "true") if `Ctrl` key was pressed
 * alt: [Boolean](Boolean "Boolean") - [true](true "true") if `Alt` key was pressed
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 #### GroupIconOverEnter
 
@@ -321,7 +321,7 @@ Executes assigned code when user clicks on the HC group icon on the map. If [gro
 * ctrl: [Boolean](Boolean "Boolean") - [true](true "true") if `Ctrl` key was pressed
 * alt: [Boolean](Boolean "Boolean") - [true](true "true") if `Alt` key was pressed
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 #### GroupIconOverLeave
 
@@ -344,7 +344,7 @@ Executes assigned code when user moves the pointer away from HC group icon it wa
 * ctrl: [Boolean](Boolean "Boolean") - [true](true "true") if `Ctrl` key was pressed
 * alt: [Boolean](Boolean "Boolean") - [true](true "true") if `Alt` key was pressed
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.90") [1.90](offline_stub "Category:Introduced with Arma 3 version 1.90")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.90") [1.90](offline_stub "Category:Introduced with Arma 3 version 1.90")
 
 #### HandleAccTime
 
@@ -358,7 +358,7 @@ Fires when user changes time acceleration with +/- keys in SP or [setAccTime](se
 * prevTimeAcc: [Number](Number "Number") - previous value
 * messageSuppressed: [Boolean](Boolean "Boolean") - [true](true "true") if on-screen message was suppressed
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 #### HandleChatMessage
 
@@ -411,7 +411,7 @@ Do not put any of the chat related script command such as [systemChat](systemCha
 * chatMessageType: [Number](Number "Number") - 0: Generic type, 1: SimpleMove type, 2: KillConfirmation type
 * params: [Array](Array "Array") of [Strings](String "String") - sentence parameters, if any
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 #### HandleDisconnect
 
@@ -435,7 +435,7 @@ A player disconnecting while not controlling a unit (not spawned, deleted unit, 
 
 **Override**: if this EH code returns [true](true "true"), the unit, previously occupied by player, gets transferred to the server, becomes AI and continues to live, even with [description.ext](Description.ext "Description.ext") param disabledAI = 1;.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 #### HCGroupSelectionChanged
 
@@ -448,7 +448,7 @@ Executes assigned code when user selects available HC group (F1, F2…). Stackab
 * group: [Group](Group "Group") - group selected (same as _group param)
 * isSelected: [Boolean](Boolean "Boolean") - [true](true "true") if selected (same as _isSelected param)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### Loaded
 
@@ -467,7 +467,7 @@ Triggered when mission is loaded from save.
   + "autosave" - automatic checkpoint, saved using [saveGame](saveGame "saveGame") command
   + "continue" - saved when leaving a mission to the main menu
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### Map
 
@@ -480,11 +480,11 @@ Triggered when map is opened or closed either by user action or script command [
 * mapIsOpened: [Boolean](Boolean "Boolean") - [true](true "true") if map is opened
 * mapIsForced: [Boolean](Boolean "Boolean") - [true](true "true") if map is forced
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 #### MapSingleClick
 
-Executes when the player clicks anywhere on the main map. Stackable version of [onMapSingleClick](onMapSingleClick "onMapSingleClick") with the limitation that it does not have the ability to override the click (e.g. to prevent the player from placing the [custom waypoint](customWaypointPosition "customWaypointPosition") with `⇧ Shift` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button")). Since the introduction of [_thisArgs](Magic_Variables#thisargs) for [addMissionEventHandler](addMissionEventHandler "addMissionEventHandler") in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04"), this EH also supports custom arguments (just like [onMapSingleClick](onMapSingleClick "onMapSingleClick")).
+Executes when the player clicks anywhere on the main map. Stackable version of [onMapSingleClick](onMapSingleClick "onMapSingleClick") with the limitation that it does not have the ability to override the click (e.g. to prevent the player from placing the [custom waypoint](customWaypointPosition "customWaypointPosition") with `⇧ Shift` + ![Left Mouse Button](offline_stub "Left Mouse Button")). Since the introduction of [_thisArgs](Magic_Variables#thisargs) for [addMissionEventHandler](addMissionEventHandler "addMissionEventHandler") in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04"), this EH also supports custom arguments (just like [onMapSingleClick](onMapSingleClick "onMapSingleClick")).
 
 <addMissionEventHandler> ["MapSingleClick", {
 <params> ["_units", "_pos", "_alt", "_shift"];
@@ -495,7 +495,7 @@ Executes when the player clicks anywhere on the main map. Stackable version of [
 * alt: [Boolean](Boolean "Boolean") - [true](true "true") if `Alt` key was pressed (same as [onMapSingleClick](onMapSingleClick "onMapSingleClick")'s _alt variable)
 * shift: [Boolean](Boolean "Boolean") - [true](true "true") if `⇧ Shift` key was pressed (same as [onMapSingleClick](onMapSingleClick "onMapSingleClick")'s _shift variable)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 #### MarkerCreated
 
@@ -508,9 +508,9 @@ Executes when a marker is created either by a user or via script command.
 * marker: [String](String "String") - the name of the created marker, can be used with the [marker commands](offline_stub "Category:Command Group: Markers")
 * channelNumber: [Number](Number "Number") - [channel](Channel_IDs "Channel IDs") in which the marker was created
 * owner: [Object](Object "Object") - player that created the marker or [objNull](objNull "objNull")
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") local: [Boolean](Boolean "Boolean") - [true](true "true") if the event originated locally, [false](false "false") if it came over the network
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") local: [Boolean](Boolean "Boolean") - [true](true "true") if the event originated locally, [false](false "false") if it came over the network
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 #### MarkerDeleted
 
@@ -521,10 +521,10 @@ Executes immediately before a marker is deleted either by a user or via script c
 }];
 
 * marker: [String](String "String") - the name of the deleted marker
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") local: [Boolean](Boolean "Boolean") - [true](true "true") if the event originated locally, [false](false "false") if it came over the network
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") deleter: [Object](Object "Object") - the player/curator unit that deleted the marker
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") local: [Boolean](Boolean "Boolean") - [true](true "true") if the event originated locally, [false](false "false") if it came over the network
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") deleter: [Object](Object "Object") - the player/curator unit that deleted the marker
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 #### MarkerUpdated
 
@@ -539,9 +539,9 @@ Changing the marker in the EH code will lead to an infinite loop and the game wi
 }];
 
 * marker: [String](String "String") - the name of the marker
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") local: [Boolean](Boolean "Boolean") - [true](true "true") if the event originated locally, [false](false "false") if it came over the network
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") local: [Boolean](Boolean "Boolean") - [true](true "true") if the event originated locally, [false](false "false") if it came over the network
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 #### OnUserConnected
 
@@ -555,7 +555,7 @@ Executes assigned code on user joining server.
 * clientStateNumber: [Number](Number "Number") - client state number (see [getClientStateNumber](getClientStateNumber "getClientStateNumber")) - always 1
 * clientState: [String](String "String") - client state (see [getClientState](getClientState "getClientState")) - always "CREATED"
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 #### OnUserDisconnected
 
@@ -569,7 +569,7 @@ Executes assigned code on user leaving server.
 * clientStateNumber: [Number](Number "Number") - client state number (see [getClientStateNumber](getClientStateNumber "getClientStateNumber")) - always 0
 * clientState: [String](String "String") - client state (see [getClientState](getClientState "getClientState")) - always "NONE"
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 #### OnUserClientStateChanged
 
@@ -583,7 +583,7 @@ Executes assigned code for every stage of user client state change.
 * clientStateNumber: [Number](Number "Number") - client state number (see [getClientStateNumber](getClientStateNumber "getClientStateNumber"))
 * clientState: [String](String "String") - client state (see [getClientState](getClientState "getClientState"))
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 #### OnUserAdminStateChanged
 
@@ -597,7 +597,7 @@ Executes assigned code after user logs in, gets voted in or logs out as admin.
 * loggedIn: [Boolean](Boolean "Boolean") - [true](true "true") if user logged in or got voted in as admin, [false](false "false") if logged out (see [admin](admin "admin"))
 * votedIn: [Boolean](Boolean "Boolean") - [true](true "true") if user got voted in as admin, [false](false "false") otherwise (see [admin](admin "admin"))
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 #### OnUserSelectedPlayer
 
@@ -609,7 +609,7 @@ Executes assigned code after player object is selected for user to take over con
 
 * networkId: [String](String "String") - user network id (see [getPlayerID](getPlayerID "getPlayerID"), [allUsers](allUsers "allUsers"))
 * playerObject: [Object](Object "Object") - player object to be controlled by the user (see [player](player "player"), [selectPlayer](selectPlayer "selectPlayer"))
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") attempts: [Number](Number "Number") - how many times server was trying to obtain non-null playerObject. Current threshold after which the event will fire anyway is 50.
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") attempts: [Number](Number "Number") - how many times server was trying to obtain non-null playerObject. Current threshold after which the event will fire anyway is 50.
 
 ⚠
 
@@ -627,7 +627,7 @@ _player <removeEventHandler> ["Local", [_thisEventHandler](Magic_Variables#thise
 
 Note that the player object would change locality again if the user goes to lobby.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 #### OnUserKicked
 
@@ -644,7 +644,7 @@ Executes assigned code after after a user has been kicked from the server provid
 * kickReason: [String](String "String") - reason given for the kick by the admin or by other means
 * kickMessageIncReason: [String](String "String") - formatted engine message including the given reason
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 #### PlayerConnected
 
@@ -690,7 +690,7 @@ That happens only for GUI clients, if HC client connects first, EH does not fire
 If dedicated server was started with -autoInit option, this EH does not fire against server, only for future clients, and all further clients appear to be JIP'ed.  
 Interesting moment for headless clients, for headless clients instead of [getPlayerUID](getPlayerUID "getPlayerUID"), handler gets string like "HC12160", where '12160' is headless client process ID (matches HC's PID observed in windows task manager)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 #### PlayerDisconnected
 
@@ -707,7 +707,7 @@ Executes assigned code when client leaves the mission in MP. Stackable version o
 * owner: [Number](Number "Number") - [owner](owner "owner") id of the leaving client (same as _owner param)
 * idstr: [String](String "String") - same as id but in string format, so could be exactly compared to  [user marker](allMapMarkers "allMapMarkers") ids
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 
 #### PlayerViewChanged
 
@@ -727,7 +727,7 @@ Fired on player view change. Player view changes when player is changing body du
 * newCameraOn: [Object](Object "Object") - [cameraOn](cameraOn "cameraOn") after EH fired
 * uav: [Object](Object "Object") - UAV reference if player is operating one ([objNull](objNull "objNull") if not operating UAV)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 #### PreloadStarted
 
@@ -741,7 +741,7 @@ This event handler also fires on client after user closes the main map.
 // no params
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 #### PreloadFinished
 
@@ -755,7 +755,7 @@ This event handler also fires on client after user closes the main map.
 // no params
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 #### ProjectileCreated
 
@@ -765,7 +765,7 @@ Triggered when a projectile is created.
 <params> ["_projectile"];
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### SaveGame
 
@@ -777,7 +777,7 @@ Triggered just BEFORE the game saving process started but [isSaving](isSaving "i
 
 * saveType: [String](String "String") - one of "autosaveold", "autosave", "save", "save2", "save3", "save4", "save5", "save6", "continue" or "".
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 #### ScriptError
 
@@ -855,7 +855,7 @@ RTM helicopter user action event
 
 Limited or non-existent functionality
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 
 #### Service
 
@@ -871,7 +871,7 @@ Executes assigned code when a serviced vehicle gets rearmed, repaired or refuele
 * needsService: [Number](Number "Number") - how much serviced vehicle  [needsSevice](needService "needService"), 0..1 where 0 - no need, 1 - need a lot
 * autoSupply: [Boolean](Boolean "Boolean") - [true](true "true") if supply started by proximity, [false](false "false") if supply started due to user action
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 #### TeamSwitch
 
@@ -884,7 +884,7 @@ Executes assigned code when player teamswitches. Stackable version of [onTeamSwi
 * previousUnit: [Object](Object "Object") - switching from unit (same as _from param)
 * newUnit: [Object](Object "Object") - switching to unit (same as _to param)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 #### UAVCrewCreated
 

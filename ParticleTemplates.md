@@ -18,7 +18,7 @@ After this the following commands can then be used.
 
 ## BIS Burning Vehicle Fire Look-Alike
 
-[![PE BurningVehicleLookAlike.jpg](_wikidata_images_thumb_7_7d_PE_BurningVehicleLookAlike.jpg_100px-PE_BurningVehicleLookAlike.jpg)](offline_stub)
+[![PE BurningVehicleLookAlike.jpg](offline_stub)](offline_stub)
 
 This one requires 3 particle sources, 1 for the fire and 2 smokes. They should all be attached to the same object.
 
@@ -47,7 +47,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Fire
 
-[![PE fire.jpg](_wikidata_images_thumb_f_f9_PE_fire.jpg_100px-PE_fire.jpg)](offline_stub)
+[![PE fire.jpg](offline_stub)](offline_stub)
 
 _PS <setParticleCircle> [0, [0, 0, 0]];
 _PS <setParticleRandom> [0.2, [1, 1, 0], [2, 2, 1], 0.2, 0.2, [0, 0, 0, 0], 0, 0];
@@ -64,7 +64,7 @@ Contributor: **Lost [OTK]** (simplified, full version [here](http://www.flashpoi
 
 ## Floating orb
 
-[![PE FloatingOrb.jpg](_wikidata_images_thumb_6_6c_PE_FloatingOrb.jpg_100px-PE_FloatingOrb.jpg)](offline_stub)
+[![PE FloatingOrb.jpg](offline_stub)](offline_stub)
 
 (this one is actually pretty useful for figuring out the shapename and associated numbers you want)
 
@@ -77,7 +77,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Heavy Oily Smoke Small
 
-[![PE HeavyOilySmokeSmall.jpg](_wikidata_images_thumb_6_64_PE_HeavyOilySmokeSmall.jpg_100px-PE_HeavyOilySmokeSmall.jpg)](offline_stub)
+[![PE HeavyOilySmokeSmall.jpg](offline_stub)](offline_stub)
 
 _ps <setParticleCircle> [0, [0, 0, 0]];
 _ps <setParticleRandom> [0, [0.25, 0.25, 0], [0.2, 0.2, 0], 0, 0.25, [0, 0, 0, 0.1], 0, 0];
@@ -88,7 +88,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Heavy Oily Smoke Medium
 
-[![PE HeavyOilySmokeMedium.jpg](_wikidata_images_thumb_0_06_PE_HeavyOilySmokeMedium.jpg_100px-PE_HeavyOilySmokeMedium.jpg)](offline_stub)
+[![PE HeavyOilySmokeMedium.jpg](offline_stub)](offline_stub)
 
 _ps <setParticleCircle> [0, [0, 0, 0]];
 _ps <setParticleRandom> [0, [0.25, 0.25, 0], [0.2, 0.2, 0], 0, 0.25, [0, 0, 0, 0.1], 0, 0];
@@ -99,7 +99,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Heavy Oily Smoke Large
 
-[![PE HeavyOilySmokeLarge.jpg](_wikidata_images_thumb_b_b1_PE_HeavyOilySmokeLarge.jpg_100px-PE_HeavyOilySmokeLarge.jpg)](offline_stub)
+[![PE HeavyOilySmokeLarge.jpg](offline_stub)](offline_stub)
 
 _ps <setParticleCircle> [0, [0, 0, 0]];
 _ps <setParticleRandom> [0, [0.5, 0.5, 0], [0.2, 0.2, 0], 0, 0.25, [0, 0, 0, 0.1], 0, 0];
@@ -110,7 +110,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Light Wood Smoke Small
 
-[![PE LightWoodSmokeSmall.jpg](_wikidata_images_thumb_f_fe_PE_LightWoodSmokeSmall.jpg_100px-PE_LightWoodSmokeSmall.jpg)](offline_stub)
+[![PE LightWoodSmokeSmall.jpg](offline_stub)](offline_stub)
 
 _ps <setParticleCircle> [0, [0, 0, 0]];
 _ps <setParticleRandom> [0, [0.25, 0.25, 0], [0.2, 0.2, 0], 0, 0.25, [0, 0, 0, 0.1], 0, 0];
@@ -121,7 +121,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Light Wood Smoke Medium
 
-[![PE LightWoodSmokeMedium.jpg](_wikidata_images_thumb_4_44_PE_LightWoodSmokeMedium.jpg_100px-PE_LightWoodSmokeMedium.jpg)](offline_stub)
+[![PE LightWoodSmokeMedium.jpg](offline_stub)](offline_stub)
 
 _ps <setParticleCircle> [0, [0, 0, 0]];
 _ps <setParticleRandom> [0, [0.25, 0.25, 0], [0.2, 0.2, 0], 0, 0.25, [0, 0, 0, 0.1], 0, 0];
@@ -132,7 +132,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Light Wood Smoke Large
 
-[![PE LightWoodSmokeLarge.jpg](_wikidata_images_thumb_b_b3_PE_LightWoodSmokeLarge.jpg_100px-PE_LightWoodSmokeLarge.jpg)](offline_stub)
+[![PE LightWoodSmokeLarge.jpg](offline_stub)](offline_stub)
 
 _ps <setParticleCircle> [0, [0, 0, 0]];
 _ps <setParticleRandom> [0, [0.5, 0.5, 0], [0.2, 0.2, 0], 0, 0.25, [0, 0, 0, 0.1], 0, 0];
@@ -143,7 +143,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Mixed Smoke Small
 
-[![PE MixedSmokeSmall.jpg](_wikidata_images_thumb_b_b7_PE_MixedSmokeSmall.jpg_100px-PE_MixedSmokeSmall.jpg)](offline_stub)
+[![PE MixedSmokeSmall.jpg](offline_stub)](offline_stub)
 
 This one requires 2 particle sources, both smokes. They should both be attached to the same object.
 
@@ -161,7 +161,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Mixed Smoke Medium
 
-[![PE MixedSmokeMedium.jpg](_wikidata_images_thumb_9_95_PE_MixedSmokeMedium.jpg_100px-PE_MixedSmokeMedium.jpg)](offline_stub)
+[![PE MixedSmokeMedium.jpg](offline_stub)](offline_stub)
 
 This one requires 2 particle sources, both smokes. They should both be attached to the same object.
 
@@ -179,7 +179,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Mixed Smoke Large
 
-[![PE MixedSmokeLarge.jpg](_wikidata_images_thumb_6_60_PE_MixedSmokeLarge.jpg_100px-PE_MixedSmokeLarge.jpg)](offline_stub)
+[![PE MixedSmokeLarge.jpg](offline_stub)](offline_stub)
 
 This one requires 2 particle sources, both smokes. They should both be attached to the same object.
 
@@ -197,7 +197,7 @@ Contributor: [ColonelSandersLite](offline_stub "User:ColonelSandersLite")
 
 ## Rock Shower
 
-[![PE RockShower.jpg](_wikidata_images_thumb_0_02_PE_RockShower.jpg_100px-PE_RockShower.jpg)](offline_stub)
+[![PE RockShower.jpg](offline_stub)](offline_stub)
 
 _PS <setParticleCircle> [0, [0, 0, 0]];
 _PS <setParticleRandom> [0, [10, 10, 0], [0.25, 0.25, 0], 0, 1.5, [0, 0, 0, 0], 0, 0];

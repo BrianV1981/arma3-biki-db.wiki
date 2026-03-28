@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 Hover & click on the images for description
 
@@ -21,8 +21,8 @@ Return Value:
     * prefix: [String](String "String") - addon prefix
     * version: [String](String "String") - addon revision version
     * isPatched: [Boolean](Boolean "Boolean") - [true](true "true") if patching is enabled and this addon is being patched
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") modIndex: [Number](Number "Number") - index of mod in [getLoadedModsInfo](getLoadedModsInfo "getLoadedModsInfo") array. -1 if not found.
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") hash: [String](String "String") - hash of the addon PBO file. "" if hashing fails.
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") modIndex: [Number](Number "Number") - index of mod in [getLoadedModsInfo](getLoadedModsInfo "getLoadedModsInfo") array. -1 if not found.
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") hash: [String](String "String") - hash of the addon PBO file. "" if hashing fails.
 
 ### Examples
 

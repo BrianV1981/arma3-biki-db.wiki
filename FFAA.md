@@ -1,6 +1,6 @@
 Category: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
-[![Site logo.JPG](_wikidata_images_b_b9_Site_logo.JPG)](offline_stub)
+[![Site logo.JPG](offline_stub)](offline_stub)
 
 | FFAA | |
 | --- | --- |

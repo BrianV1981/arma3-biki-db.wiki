@@ -1,4 +1,4 @@
-(Redirected from [Game Logic](index "Game Logic"))  
+(Redirected from [Game Logic](offline_stub "Game Logic"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")
 

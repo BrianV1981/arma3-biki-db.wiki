@@ -1,4 +1,4 @@
-< [ÐurbanPoison™](offline_stub "User:ÐurbanPoison™")(Redirected from [ÐurbanPoison™'s Sandbox](index "ÐurbanPoison™'s Sandbox"))  
+< [ÐurbanPoison™](offline_stub "User:ÐurbanPoison™")(Redirected from [ÐurbanPoison™'s Sandbox](offline_stub "ÐurbanPoison™'s Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

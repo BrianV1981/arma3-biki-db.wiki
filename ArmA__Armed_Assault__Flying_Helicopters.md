@@ -18,7 +18,7 @@ Rudder controls the power applied to the tail rotor or the differential of power
 
 Typically, the controls in a chopper are found like shown in the picture below :
 
-[![Helicopter-controls.jpg](_wikidata_images_3_39_Helicopter-controls.jpg)](offline_stub)
+[![Helicopter-controls.jpg](offline_stub)](offline_stub)
 
 ## Flight Model
 

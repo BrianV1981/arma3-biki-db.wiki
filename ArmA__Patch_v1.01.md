@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Patch v1.01](index "ArmA: Patch v1.01"))  
+(Redirected from [ArmA: Patch v1.01](offline_stub "ArmA: Patch v1.01"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 

@@ -40,51 +40,51 @@ The GermA *Bundeswehr 1985* Addon was released in 2015. It contains West German 
 
 ## Gallery
 
-* [![Soldiers in uniforms around 1985](_wikidata_images_thumb_4_43_bw85_soldiers.jpg_120px-bw85_soldiers.jpg)](offline_stub "Soldiers in uniforms around 1985")
+* [![Soldiers in uniforms around 1985](offline_stub)](offline_stub "Soldiers in uniforms around 1985")
 
   Soldiers in uniforms around 1985
-* [![SPz (kurz) 11-2 (1959 - 1982)](_wikidata_images_thumb_5_50_bw85_spz11_2.jpeg_120px-bw85_spz11_2.jpeg)](offline_stub "SPz (kurz) 11-2 (1959 - 1982)")
+* [![SPz (kurz) 11-2 (1959 - 1982)](offline_stub)](offline_stub "SPz (kurz) 11-2 (1959 - 1982)")
 
   SPz (kurz) 11-2  
   (1959 - 1982)
-* [![SPz (lang) HS-30 (1959 - 1974)](_wikidata_images_thumb_0_06_bw85_hs30.jpeg_120px-bw85_hs30.jpeg)](offline_stub "SPz (lang) HS-30 (1959 - 1974)")
+* [![SPz (lang) HS-30 (1959 - 1974)](offline_stub)](offline_stub "SPz (lang) HS-30 (1959 - 1974)")
 
   SPz (lang) HS-30  
   (1959 - 1974)
-* [![KHD Jupiter](_wikidata_images_thumb_0_02_bw85_jupiter.jpg_120px-bw85_jupiter.jpg)](offline_stub "KHD Jupiter")
+* [![KHD Jupiter](offline_stub)](offline_stub "KHD Jupiter")
 
   KHD Jupiter
-* [![KaJaPz 4-5 (1966 - 1983)](_wikidata_images_thumb_8_8b_bw85_kajapz.jpg_120px-bw85_kajapz.jpg)](offline_stub "KaJaPz 4-5 (1966 - 1983)")
+* [![KaJaPz 4-5 (1966 - 1983)](offline_stub)](offline_stub "KaJaPz 4-5 (1966 - 1983)")
 
   KaJaPz 4-5  
   (1966 - 1983)
-* [![M109G (1966 - 1985)](_wikidata_images_thumb_d_dd_bw85_m109g.jpeg_120px-bw85_m109g.jpeg)](offline_stub "M109G (1966 - 1985)")
+* [![M109G (1966 - 1985)](offline_stub)](offline_stub "M109G (1966 - 1985)")
 
   M109G  
   (1966 - 1985)
-* [![RakJPz 1&2 (1961 - 1978)](_wikidata_images_thumb_9_96_bw85_raketenpanzer.jpeg_120px-bw85_raketenpanzer.jpeg)](offline_stub "RakJPz 1&2 (1961 - 1978)")
+* [![RakJPz 1&2 (1961 - 1978)](offline_stub)](offline_stub "RakJPz 1&2 (1961 - 1978)")
 
   RakJPz 1&2  
   (1961 - 1978)
-* [![Soldier with G11 K2 (1989)](_wikidata_images_thumb_3_39_bw_soldier_g11.jpeg_120px-bw_soldier_g11.jpeg)](offline_stub "Soldier with G11 K2 (1989)")
+* [![Soldier with G11 K2 (1989)](offline_stub)](offline_stub "Soldier with G11 K2 (1989)")
 
   Soldier with G11 K2  
   (1989)
-* [![Objects](_wikidata_images_thumb_d_db_bw85_objects.jpeg_120px-bw85_objects.jpeg)](offline_stub "Objects")
+* [![Objects](offline_stub)](offline_stub "Objects")
 
   Objects
-* [![Unimog S404 (1958 - 1980)](_wikidata_images_thumb_a_ae_bw85_unimog.jpg_120px-bw85_unimog.jpg)](offline_stub "Unimog S404 (1958 - 1980)")
+* [![Unimog S404 (1958 - 1980)](offline_stub)](offline_stub "Unimog S404 (1958 - 1980)")
 
   Unimog S404  
   (1958 - 1980)
-* [![VW 183 Iltis (1978 - 2008)](_wikidata_images_thumb_3_35_bw85_vwiltis.jpg_120px-bw85_vwiltis.jpg)](offline_stub "VW 183 Iltis (1978 - 2008)")
+* [![VW 183 Iltis (1978 - 2008)](offline_stub)](offline_stub "VW 183 Iltis (1978 - 2008)")
 
   VW 183 Iltis  
   (1978 - 2008)
 
 ## Work in Progress
 
-[![](_wikidata_images_thumb_d_d6_bw85_marder_a.jpg_300px-bw85_marder_a.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Marder 1A1 (w.i.p.
 

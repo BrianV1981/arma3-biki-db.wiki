@@ -64,7 +64,7 @@ For now all we care about is the amount of pixels our heightmap will have.
 So now on to create the heightmap:
 
 Start L3DT.
-Click on the "Create a new Project"-button [![MBG TUT L3DT NewProject.jpg](/wikidata/images/3/3e/MBG_TUT_L3DT_NewProject.jpg)](offline_stub) and follow the Wizard.
+Click on the "Create a new Project"-button [![MBG TUT L3DT NewProject.jpg](offline_stub)](offline_stub) and follow the Wizard.
 
 You will want to have the following selected during the wizard:
 
@@ -76,7 +76,7 @@ You will want to have the following selected during the wizard:
 
 Depending on the parameters you provided, you will now be the proud owner of a randomly generated Heightmap. Hooray!
 
-[![MBG TUT L3DT HEIGHTMAPDONE.jpg](/wikidata/images/thumb/d/dd/MBG_TUT_L3DT_HEIGHTMAPDONE.jpg/600px-MBG_TUT_L3DT_HEIGHTMAPDONE.jpg)](offline_stub)
+[![MBG TUT L3DT HEIGHTMAPDONE.jpg](offline_stub)](offline_stub)
 
 Now, save this project as `TUT_IslandName_Heightmap.proj`.
 
@@ -85,7 +85,7 @@ Now, save this project as `TUT_IslandName_Heightmap.proj`.
 Now go to "File -> Export -> Export active map layer"
 Select "XYZ" as File format, and save this to P:\TUT_IslandName\source as "heightmap_001.xyz".
 
-[![MBG TUT L3DT SAVING.jpg](/wikidata/images/3/32/MBG_TUT_L3DT_SAVING.jpg)](offline_stub)
+[![MBG TUT L3DT SAVING.jpg](offline_stub)](offline_stub)
 
 Done!
 
@@ -104,7 +104,7 @@ Ideally you will have a 1:1 ratio for terrain (m) to satmap (px).
 
 Click "Apply proposed". Then "OK".
 
-[![MBG TUT V3 SETUPPROJECT.jpg](/wikidata/images/5/5c/MBG_TUT_V3_SETUPPROJECT.jpg)](offline_stub)
+[![MBG TUT V3 SETUPPROJECT.jpg](offline_stub)](offline_stub)
 
 ### Visior 3 configuration
 
@@ -123,7 +123,7 @@ You wills see that the terrain grid size is locked, but the Texture layers is no
 
 Click "Add..." and create a new texture layer. Name it whatever you want, and select 20.0x20.0m. The Texture size should always be the double of your terrain-cell-size (In this tutorial 10.0m).
 
-[![MBG TUT V3 CONFIGURATION.jpg](/wikidata/images/b/be/MBG_TUT_V3_CONFIGURATION.jpg)](offline_stub)
+[![MBG TUT V3 CONFIGURATION.jpg](offline_stub)](offline_stub)
 
 Go to your P:\ drive and create a new folder named `"TUT_IslandName_data".`
 
@@ -132,13 +132,13 @@ Go to your P:\ drive and create a new folder named `"TUT_IslandName_data".`
 Back in Visitor navigate to "Tools -> Project Preferences...", then enter the name of the newly created folder into the "Folder - Textures" field.
 Leave "Folder - Objects" blank.
 
-[![MBG TUT V3 SETUPPREFERENCES.jpg](/wikidata/images/f/f5/MBG_TUT_V3_SETUPPREFERENCES.jpg)](offline_stub)
+[![MBG TUT V3 SETUPPREFERENCES.jpg](offline_stub)](offline_stub)
 
 Now we're good to go.
 
 Save this project as "IslandName_001.pew" to "P:\TUT_IslandName\source"
 
-[![MBG TUT V3 SAVING.jpg](/wikidata/images/e/ee/MBG_TUT_V3_SAVING.jpg)](offline_stub)
+[![MBG TUT V3 SAVING.jpg](offline_stub)](offline_stub)
 
 Every time you save the island, save it with a new number. (i.e. _002, _003). This way, in case V3 messes up a .pew file, not everything is lost, and you've got a backup to start from.
 
@@ -150,10 +150,10 @@ Save as IslandName_002.pew
 
 ## Navigating in Visitor3
 
-* ![Right Mouse Button](/wikidata/images/thumb/8/84/mouse-button-right.png/32px-mouse-button-right.png "Right Mouse Button") will pan the map.
-* `Ctrl` + ![Mouse Scrollwheel](/wikidata/images/thumb/c/c5/mouse-button-scrollwheel.png/32px-mouse-button-scrollwheel.png "Mouse Scrollwheel") will zoom in and out
-* ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") will select objects.
-* `Ctrl` + ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") + drag will rotate objects
+* ![Right Mouse Button](offline_stub "Right Mouse Button") will pan the map.
+* `Ctrl` + ![Mouse Scrollwheel](offline_stub "Mouse Scrollwheel") will zoom in and out
+* ![Left Mouse Button](offline_stub "Left Mouse Button") will select objects.
+* `Ctrl` + ![Left Mouse Button](offline_stub "Left Mouse Button") + drag will rotate objects
 
 ## Placing objects on the island
 
@@ -162,7 +162,7 @@ When adding new objects, be aware that you can only import 6 objects at a time.
 It is a good idea to have only buildings having the standard color scheme. Walls, signs and other small stuff should have both the fill and the stroke color set to pure blue [0,0,255].
 Later on, when we export the map as picture, this will help us hide certain elements.
 
-[![MBG TUT V3 ARTIFICALOBJECTS.jpg](/wikidata/images/d/d9/MBG_TUT_V3_ARTIFICALOBJECTS.jpg)](offline_stub)
+[![MBG TUT V3 ARTIFICALOBJECTS.jpg](offline_stub)](offline_stub)
 
 Click "OK" to leave this screen. Now let's place some objects. Select "Artifical objects" from the "Panel of objects".
 If there is no such window, go to "View -> Panel of object" to bring it up again.
@@ -178,7 +178,7 @@ Make sure to tick the randomizer options like "Randomize size" and "Randomize or
 
 ## First preview
 
-Time to start the 3D viewer to adjust your objects. Do so by pressing the exclamation mark button. [![MBG TUT V3 STARTBULDOZER.jpg](/wikidata/images/8/8f/MBG_TUT_V3_STARTBULDOZER.jpg)](offline_stub)
+Time to start the 3D viewer to adjust your objects. Do so by pressing the exclamation mark button. [![MBG TUT V3 STARTBULDOZER.jpg](offline_stub)](offline_stub)
 This will start Buldozer, but then it may immediately crash! No worries, is this because the island does not have a satmap, yet.
 
 ### Create preview satmap and satmask
@@ -188,7 +188,7 @@ Start your favourite image editing software. I am stuck with using Photoshop ove
 
 Create a new image with the dimensions of "2560px x 2560px".
 
-[![MBG TUT PS SATMAPSETUP.jpg](/wikidata/images/e/ee/MBG_TUT_PS_SATMAPSETUP.jpg)](offline_stub)
+[![MBG TUT PS SATMAPSETUP.jpg](offline_stub)](offline_stub)
 
 Then fill this image with dark green as a placeholder for now. RGB: 77-88-60 should be OK.
 Save it as "TUT_NewMap_SatMap_LCO" to P:\TUT_NewIsland\source.
@@ -234,7 +234,7 @@ I recommend using these for this tutorial:
 
 Save this file as your SurfaceMapLegend.png:
 
-[![SurfaceMapLegend.png](/wikidata/images/2/2a/SurfaceMapLegend.png)](offline_stub)
+[![SurfaceMapLegend.png](offline_stub)](offline_stub)
 
 But we will be needing an .rvmat to go with this. Use this template here and save it as **tut_islandname_data\tut_islandname_grass.rvmat**.
 
@@ -279,7 +279,7 @@ Same goes for the .rvmat.
 
 Ideally, your contents of P:\TUT_IslandName_data should look like this:
 
-[![MBG TUT WIN DATAFOLDER.jpg](/wikidata/images/c/c9/MBG_TUT_WIN_DATAFOLDER.jpg)](offline_stub)
+[![MBG TUT WIN DATAFOLDER.jpg](offline_stub)](offline_stub)
 
 ### Importing the preview satmap
 
@@ -293,7 +293,7 @@ Now all is ready to import the first but temporary satmap:
 
 Then save the project again. Remember to increment the number.
 
-Now press the Buldozer button again. [![MBG TUT V3 STARTBULDOZER.jpg](/wikidata/images/8/8f/MBG_TUT_V3_STARTBULDOZER.jpg)](offline_stub)
+Now press the Buldozer button again. [![MBG TUT V3 STARTBULDOZER.jpg](offline_stub)](offline_stub)
 
 A small DOS window will appear which is converting all the small .png files that the previous loading bar created to .paa, which the game will need.
 This is one of the slowest parts.
@@ -301,7 +301,7 @@ This is one of the slowest parts.
 
 When it is done, enjoy! You've made it through the most crucial part there is.
 
-[![MBG TUT BULD FIRSTTIME.jpg](/wikidata/images/thumb/8/8e/MBG_TUT_BULD_FIRSTTIME.jpg/600px-MBG_TUT_BULD_FIRSTTIME.jpg)](offline_stub)
+[![MBG TUT BULD FIRSTTIME.jpg](offline_stub)](offline_stub)
 
 Within Buldozer you are able to move, rotate and shift the objects. You can customize the controls in Arma 2:OA -> Controls -> Buldozer, or by pressing `F1` in Buldozer, but you might get some errors if your content is not unpacked correctly.
 
@@ -311,7 +311,7 @@ Within Buldozer you are able to move, rotate and shift the objects. You can cust
 Click "Add...", then give this new road-preset a name: "Fine road".
 Avoid the color blue. I like to give roads an organe color.
 
-[![MBG TUT V3 ROADS.jpg](/wikidata/images/9/9e/MBG_TUT_V3_ROADS.jpg)](offline_stub)
+[![MBG TUT V3 ROADS.jpg](offline_stub)](offline_stub)
 
 Then go through all the categories like "Straight parts", "Curves", etc and add new roads.
 Once a category is selected, click on "Browse..", navigate to "P:\ca\roads2" and select asf1_6.
@@ -348,7 +348,7 @@ Now add some stuff like roads, buildings, bushes to the terrain. Use Buldozer to
 
 Now this panel will be of interest:
 
-[![MBG TUT V3 TOOLPANEL.jpg](/wikidata/images/8/8e/MBG_TUT_V3_TOOLPANEL.jpg)](offline_stub)
+[![MBG TUT V3 TOOLPANEL.jpg](offline_stub)](offline_stub)
 
 We can export everything that is currently displayed in visitor as .emf file. We will use this to create reference layers that we then use as help while creating the satmap.
 First hide everything except for the roads. Then click one of the four buttons that are leftmost of the panel shown above to turn the background entirely blue.
@@ -357,7 +357,7 @@ This window will appear:
 
 ### Blue Edge ™
 
-[![MBG TUT V3 EXPORTEMF.jpg](/wikidata/images/a/a8/MBG_TUT_V3_EXPORTEMF.jpg)](offline_stub)
+[![MBG TUT V3 EXPORTEMF.jpg](offline_stub)](offline_stub)
 
 *Search keyword: BLUE EDGE! ™*
 
@@ -369,7 +369,7 @@ So, in our case of having a 2560m x 2560m terrain, based on a 256px x 256px heig
 
 **The amount of extra pixels to accommodate for the Blue Edge (tm) is NOT simply the terrain cell size!**
 
-[![MBG TUT EQUATION BLUE EDGE.png](/wikidata/images/7/70/MBG_TUT_EQUATION_BLUE_EDGE.png)](offline_stub)
+[![MBG TUT EQUATION BLUE EDGE.png](offline_stub)](offline_stub)
 
 Export Plants, Buildings, Roads and the terrain separate layers. Hide and unhide as needed.
 Save those as:
@@ -390,32 +390,32 @@ Then select all of the layer, Cut it, go to the satmap, paste it have it fit int
 
 Once you have all layers in the satmap project, the layers window should look something like this:
 
-[![MBG TUT PS SATMAPLAYERS.jpg](/wikidata/images/f/f2/MBG_TUT_PS_SATMAPLAYERS.jpg)](offline_stub)
+[![MBG TUT PS SATMAPLAYERS.jpg](offline_stub)](offline_stub)
 
 Now we need to get the blue stuff away from each layer.
 Unhide all layers but the background and the buildings layer. Then Double-click the Buildings-layer and arrange the "Blend if" section to look like in the picture below:
 
-[![MBG TUT PS BLENDIF.jpg](/wikidata/images/thumb/3/3b/MBG_TUT_PS_BLENDIF.jpg/600px-MBG_TUT_PS_BLENDIF.jpg)](offline_stub)
+[![MBG TUT PS BLENDIF.jpg](offline_stub)](offline_stub)
 
 Only the red stuff will remain.
 
 To make the building-layer actually usable, create a new, empty layer, move it underneath the Buildings-layer, and then select the Buildings layer again, then press `Ctrl` + `E`.
 This will merge this into a new layer that only contains non-blue stuff. Your layer window should look like this now:
 
-[![MBG TUT PS NEWLAYERDONE.jpg](/wikidata/images/c/cb/MBG_TUT_PS_NEWLAYERDONE.jpg)](offline_stub)
+[![MBG TUT PS NEWLAYERDONE.jpg](offline_stub)](offline_stub)
 
 Do this for all layers.
 You might need the magic wand for the terrain layer to get hold of the coastline.
 If you did everything right, it should look similar to this:
 
-[![MBG TUT PS SATMAPREADYTOSTART.jpg](/wikidata/images/thumb/9/9e/MBG_TUT_PS_SATMAPREADYTOSTART.jpg/600px-MBG_TUT_PS_SATMAPREADYTOSTART.jpg)](offline_stub)
+[![MBG TUT PS SATMAPREADYTOSTART.jpg](offline_stub)](offline_stub)
 
 Now it is only up to your photoshop skills to make this an awesome satmap. But the mechanics of importing .emf files and using them as references are always the same.
 
 When you're done. It could look something like this, but that really depends on how awesome your skills with your image editing software is.
 I recommend cgtextures.com as a 1st stop for texture hunting.
 
-[![MBG TUT PS SATMAPDONE.jpg](/wikidata/images/a/a0/MBG_TUT_PS_SATMAPDONE.jpg)](offline_stub)
+[![MBG TUT PS SATMAPDONE.jpg](offline_stub)](offline_stub)
 
 ## Creating the layermask
 
@@ -427,7 +427,7 @@ So, if you use four detail maps on your terrain, the layermaks MUST contain only
 In this case I chose green for grass, yellow for sand, black for gravel underneath roads and red for gravel underneath buildings.
 It could look like this:
 
-[![MBG TUT PS LAYERMASKDONE.jpg](/wikidata/images/thumb/2/2e/MBG_TUT_PS_LAYERMASKDONE.jpg/600px-MBG_TUT_PS_LAYERMASKDONE.jpg)](offline_stub)
+[![MBG TUT PS LAYERMASKDONE.jpg](offline_stub)](offline_stub)
 
 Let's adjust the layer.cfg to match this:
 
@@ -474,7 +474,7 @@ Create corresponding textures and rvmats, then import the satmap again. Make sur
 
 And if all went well, it looks like this ingame:
 
-[![MBG TUT BULD SATMAPDONE.jpg](/wikidata/images/3/36/MBG_TUT_BULD_SATMAPDONE.jpg)](offline_stub)
+[![MBG TUT BULD SATMAPDONE.jpg](offline_stub)](offline_stub)
 
 Save again.
 

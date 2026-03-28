@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 Hover & click on the images for description
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Returns an array of all entities that are attached to the transport with [ropes](ropes "ropes"). This command is the opposite of [ropeAttachedTo](ropeAttachedTo "ropeAttachedTo").  
       
-    [![ropeAttachedObjects.jpg](/wikidata/images/thumb/a/af/ropeAttachedObjects.jpg/400px-ropeAttachedObjects.jpg)](offline_stub)
+    [![ropeAttachedObjects.jpg](offline_stub)](offline_stub)
 
 Groups:
 :   [Ropes and Sling Loading](offline_stub "Category:Command Group: Ropes and Sling Loading")

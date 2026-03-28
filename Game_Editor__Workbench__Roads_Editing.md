@@ -5,7 +5,7 @@ But we planning to extend possibilities of this tool.
 
 ## Select Path
 
-[![RoadsEditing selectPath.jpg](_wikidata_images_6_60_RoadsEditing_selectPath.jpg)](offline_stub)
+[![RoadsEditing selectPath.jpg](offline_stub)](offline_stub)
 
 * List of paths in world
 * New path
@@ -14,7 +14,7 @@ But we planning to extend possibilities of this tool.
 
 ## Road Preview Options
 
-[![RoadsEditing previewOptions.jpg](_wikidata_images_4_45_RoadsEditing_previewOptions.jpg)](offline_stub)
+[![RoadsEditing previewOptions.jpg](offline_stub)](offline_stub)
 
 * Clip road preview with z-buffer
 * Draw road preview like mesh
@@ -23,7 +23,7 @@ But we planning to extend possibilities of this tool.
 
 ## Active Points
 
-[![RoadsEditing activePoints.jpg](_wikidata_images_7_74_RoadsEditing_activePoints.jpg)](offline_stub)
+[![RoadsEditing activePoints.jpg](offline_stub)](offline_stub)
 
 * New
 * Delete
@@ -32,7 +32,7 @@ But we planning to extend possibilities of this tool.
 
 ## Points Parameters
 
-[![RoadsEditing Point Parameters.jpg](_wikidata_images_f_f1_RoadsEditing_Point_Parameters.jpg)](offline_stub)
+[![RoadsEditing Point Parameters.jpg](offline_stub)](offline_stub)
 
 * First Parameter is hidden right now - will be fixed
 * Bias
@@ -42,7 +42,7 @@ But we planning to extend possibilities of this tool.
 
 ## Cut HeightMap
 
-[![RoadsEditing Cut Heights.jpg](_wikidata_images_2_2e_RoadsEditing_Cut_Heights.jpg)](offline_stub)
+[![RoadsEditing Cut Heights.jpg](offline_stub)](offline_stub)
 
 * Set width of the road
 * Show angle bigger

@@ -1,4 +1,4 @@
-[![Acebanner.jpg](_wikidata_images_b_bf_Acebanner.jpg)](File_Acebanner.jpg)
+[![Acebanner.jpg](offline_stub)](File_Acebanner.jpg)
 
 ## General
 

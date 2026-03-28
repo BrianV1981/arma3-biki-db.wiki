@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Field Manual - Tactics](index "Arma 3 Field Manual - Tactics"))  
+(Redirected from [Arma 3 Field Manual - Tactics](offline_stub "Arma 3 Field Manual - Tactics"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 

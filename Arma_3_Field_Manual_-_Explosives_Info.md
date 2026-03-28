@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Field Manual - Explosives Info](index "Arma 3 Field Manual - Explosives Info"))  
+(Redirected from [Arma 3 Field Manual - Explosives Info](offline_stub "Arma 3 Field Manual - Explosives Info"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 

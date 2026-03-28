@@ -1,6 +1,6 @@
 Categories: [Scripting Topics](offline_stub "Category:Scripting Topics")[Introduced with Arma 2: Operation Arrowhead version 1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60")
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ## Definitions
 
@@ -20,7 +20,7 @@ Categories: [Scripting Topics](offline_stub "Category:Scripting Topics")[Introdu
 * Due to interpolation, the position might not be accurate but it is updated frequently, resulting in a smooth motion.
 * Usually, [render time scope scripting commands](offline_stub "Category:Command Group: Render Time Scope") should be used when something is visible to the player, such as UI or on-model precision.
 
-[![Render Visual Time Scope.gif](/wikidata/images/3/3b/Render_Visual_Time_Scope.gif)](offline_stub)
+[![Render Visual Time Scope.gif](offline_stub)](offline_stub)
 
 ## Simulation vs Render
 

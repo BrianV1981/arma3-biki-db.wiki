@@ -1,4 +1,4 @@
-(Redirected from [ctrlMapCursor/cursors](index "ctrlMapCursor/cursors"))  
+(Redirected from [ctrlMapCursor/cursors](offline_stub "ctrlMapCursor/cursors"))  
 
 Categories: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")[GUI Topics](offline_stub "Category:GUI Topics")
 

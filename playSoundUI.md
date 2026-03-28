@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -27,14 +27,14 @@ Parameters:
     * 2.0 → Chipmunks
 :   isEffect: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) if [true](true "true"), diverts sound through effects channel (see [fadeSound](fadeSound "fadeSound"), [soundVolume](soundVolume "soundVolume"))
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 :   offset: [Number](Number "Number") - (Optional, default 0) offset in seconds. Same as with [playSound3D](playSound3D "playSound3D") (ignored if sound is set to 'loop')
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 :   loop: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) If [true](true "true") the sound will loop forever. Use [stopSound](stopSound "stopSound") to stop
 
 Return Value:
-:   [Number](Number "Number") - id of the sound (0..65535) since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") (was [Nothing](Nothing "Nothing") before that)
+:   [Number](Number "Number") - id of the sound (0..65535) since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") (was [Nothing](Nothing "Nothing") before that)
 
 ### Examples
 

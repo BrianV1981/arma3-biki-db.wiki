@@ -1,4 +1,4 @@
-(Redirected from [Zone Restriction](index "Zone Restriction"))  
+(Redirected from [Zone Restriction](offline_stub "Zone Restriction"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 

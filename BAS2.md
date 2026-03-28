@@ -1,8 +1,8 @@
-(Redirected from [BAS2](index "BAS2"))  
+(Redirected from [BAS2](offline_stub "BAS2"))  
 
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
-[![Ballistic Addon Studios](_wikidata_images_e_ef_BAS2_Banner.jpg)](offline_stub "Ballistic Addon Studios")
+[![Ballistic Addon Studios](offline_stub)](offline_stub "Ballistic Addon Studios")
 
 | Ballistic Addon Studios2 | |
 | --- | --- |

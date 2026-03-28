@@ -1,4 +1,4 @@
-Category: [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
+Category: [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")
 
 ### ARMA 2: Combined Operations / Operation Arrowhead / Reinforcements Patch 1.60
 
@@ -277,6 +277,6 @@ Merry Christmas time, great holidays and Happy New Year! - see <http://www.bistu
 
 Retrieved from "<https://community.bistudio.com/wiki?title=A2OA:_Patch_v1.60&oldid=347903>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
+* [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")

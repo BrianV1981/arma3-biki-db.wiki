@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Instantly set date and share it across network with optional transition effect.
 
-    [![BIS fnc setDate.jpg](_wikidata_images_thumb_f_fc_BIS_fnc_setDate.jpg_300px-BIS_fnc_setDate.jpg)](offline_stub)
+    [![BIS fnc setDate.jpg](offline_stub)](offline_stub)
 
 Execution:
 :   [call](call "call")

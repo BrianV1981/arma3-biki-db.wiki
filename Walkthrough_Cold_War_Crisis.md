@@ -1,4 +1,4 @@
-(Redirected from [Walkthrough:Cold War Crisis](index "Walkthrough:Cold War Crisis"))  
+(Redirected from [Walkthrough:Cold War Crisis](offline_stub "Walkthrough:Cold War Crisis"))  
 
 Category: [Operation Flashpoint: Walkthroughs](offline_stub "Category:Operation Flashpoint: Walkthroughs")
 

@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 Hover & click on the images for description
 
@@ -18,7 +18,7 @@ Syntax:
 
 Parameters:
 :   array : [Array](Array "Array") of [Anything](Anything "Anything")
-:   index: [Number](Number "Number") - index at which the values will be inserted, -1 for append, [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") -2 for inserting at the second-to-last position, -3 before that, etc.
+:   index: [Number](Number "Number") - index at which the values will be inserted, -1 for append, [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") -2 for inserting at the second-to-last position, -3 before that, etc.
 :   valuesToInsert: [Array](Array "Array") of [Anything](Anything "Anything") - values to insert at the specified index
 :   onlyIfUnique: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) only insert if the value is unique in the array, like [pushBackUnique](pushBackUnique "pushBackUnique")
 
@@ -38,7 +38,7 @@ Parameters:
 Return Value:
 :   [String](String "String") - the new string
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 ### Syntax 3
 
@@ -53,7 +53,7 @@ Parameters:
 Return Value:
 :   [Nothing](Nothing "Nothing")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 ### Syntax 4
 

@@ -1,4 +1,4 @@
-< [Colossus](offline_stub "User:Colossus")(Redirected from [Colossus's Sandbox](index "Colossus's Sandbox"))  
+< [Colossus](offline_stub "User:Colossus")(Redirected from [Colossus's Sandbox](offline_stub "Colossus's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

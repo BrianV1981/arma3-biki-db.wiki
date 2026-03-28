@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [-config](index "-config"))
+(Redirected from [-config](offline_stub "-config"))
 
 ## Pages in category "Startup Parameters"
 
@@ -36,11 +36,11 @@ The following 16 pages are in this category, out of 16 total.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Category:Startup_Parameters&oldid=249604>"
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint")
-* [ArmA: Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [Arma 2: Operation Arrowhead](Category_Arma_2__Operation_Arrowhead "Category:Arma 2: Operation Arrowhead")
-* [Arma 3](Category_Arma_3 "Category:Arma 3")
-* [Carrier Command: Gaea Mission](Category_Carrier_Command__Gaea_Mission "Category:Carrier Command: Gaea Mission")
+* [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
+* [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
+* [Arma 2](offline_stub "Category:Arma 2")
+* [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")
+* [Arma 3](offline_stub "Category:Arma 3")
+* [Carrier Command: Gaea Mission](offline_stub "Category:Carrier Command: Gaea Mission")

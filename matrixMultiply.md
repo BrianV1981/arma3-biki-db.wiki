@@ -1,11 +1,11 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![matrixMultiply.jpg](/wikidata/images/thumb/b/b6/matrixMultiply.jpg/600px-matrixMultiply.jpg)](offline_stub)
+:   [![matrixMultiply.jpg](offline_stub)](offline_stub)
 
     Returns resulting matrix from the [multiplication](https://en.wikipedia.org/wiki/Matrix_multiplication) of two matrices. First matrix must be of the size n × **k**, while the second must be of the size **k** × m, i.e columns matrix1 == rows matrix2. The resulting matrix will be of the size n × m. If the shapes do not match, empty array [] will be returned.
 

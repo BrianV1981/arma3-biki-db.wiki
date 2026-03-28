@@ -1,4 +1,4 @@
-< [Ngistri](offline_stub "User:Ngistri")(Redirected from [Ngistri's Sandbox](index "Ngistri's Sandbox"))  
+< [Ngistri](offline_stub "User:Ngistri")(Redirected from [Ngistri's Sandbox](offline_stub "Ngistri's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -19,7 +19,7 @@ There multiple ways to create layers:
 
 Pressing the *New Layer* button without having entities selected will create an empty layer
 
-[![A3 EdenEditor CreateLayer.gif](_wikidata_images_thumb_0_0c_A3_EdenEditor_CreateLayer.gif_512px-A3_EdenEditor_CreateLayer.gif)](offline_stub)
+[![A3 EdenEditor CreateLayer.gif](offline_stub)](offline_stub)
 
 ## Deleting a layer
 
@@ -36,7 +36,7 @@ One advantage of layers is that they can be used to hide or show all entities wi
 1. Create a layer, name it *NewAO* and add some objects and markers to it.
 2. Select all objects in that layer and uncheck *Show Model* and *Enable Simulation* in the attributes. In case of markers, set the *Alpha* value to 0  
 
-   [![A3 EdenEditor HideLayerEntities.gif](_wikidata_images_thumb_b_bb_A3_EdenEditor_HideLayerEntities.gif_512px-A3_EdenEditor_HideLayerEntities.gif)](offline_stub)
+   [![A3 EdenEditor HideLayerEntities.gif](offline_stub)](offline_stub)
 3. Preview the scenario
 4. All objects and markers will now be invisible
 5. Open the [Arma 3: Debug Console](Arma_3__Debug_Console "Arma 3: Debug Console") and execute the following code. If you use want to activate the layer via a trigger, make sure to check the *Server only* checkbox

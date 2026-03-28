@@ -1,8 +1,8 @@
 Categories: [Introduced with Arma 3 version 1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 tacops logo.png](_wikidata_images_thumb_0_0a_arma3_tacops_logo.png_250px-arma3_tacops_logo.png)](offline_stub)
+[![arma3 tacops logo.png](offline_stub)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")  
+Introduced with: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")  
 Released: Nov 30, 2017
 
 ### Introduction
@@ -28,10 +28,10 @@ Released: Nov 30, 2017
 
 ### Gallery
 
-* [![a3 tacOps 1.jpg](_wikidata_images_thumb_9_99_a3_tacOps_1.jpg_214px-a3_tacOps_1.jpg)](offline_stub)
-* [![a3 tacOps 2.jpg](_wikidata_images_thumb_7_77_a3_tacOps_2.jpg_214px-a3_tacOps_2.jpg)](offline_stub)
-* [![a3 tacOps 3.jpg](_wikidata_images_thumb_2_2c_a3_tacOps_3.jpg_214px-a3_tacOps_3.jpg)](offline_stub)
-* [![a3 tacOps 4.jpg](_wikidata_images_thumb_8_86_a3_tacOps_4.jpg_214px-a3_tacOps_4.jpg)](offline_stub)
+* [![a3 tacOps 1.jpg](offline_stub)](offline_stub)
+* [![a3 tacOps 2.jpg](offline_stub)](offline_stub)
+* [![a3 tacOps 3.jpg](offline_stub)](offline_stub)
+* [![a3 tacOps 4.jpg](offline_stub)](offline_stub)
 
 Trailer
 

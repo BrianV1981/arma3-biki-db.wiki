@@ -4,7 +4,7 @@ In Game UI Event Handlers trigger when user scrolls or activates in game action 
 
 ⚠
 
-Arguments were introduced with [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50").
+Arguments were introduced with [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50").
 
 ## Related Commands
 

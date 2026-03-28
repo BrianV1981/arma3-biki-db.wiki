@@ -1,4 +1,4 @@
-(Redirected from [Arma: Cold War Assault](index "Arma: Cold War Assault"))  
+(Redirected from [Arma: Cold War Assault](offline_stub "Arma: Cold War Assault"))  
 
 Category: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
 

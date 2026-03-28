@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sensors config reference](index "Arma 3 Sensors config reference"))  
+(Redirected from [Arma 3 Sensors config reference](offline_stub "Arma 3 Sensors config reference"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -339,7 +339,7 @@ class cfgVehicles
 
 ## See Also
 
-* [Arma 3: Targeting Config Reference](Arma_3__Targeting_Config_Reference "Arma 3: Targeting Config Reference")
+* [Arma 3: Targeting Config Reference](offline_stub "Arma 3: Targeting Config Reference")
 * [CfgAmmo Config Reference](CfgAmmo_Config_Reference "CfgAmmo Config Reference")
 * [CfgVehicles Config Reference](CfgVehicles_Config_Reference "CfgVehicles Config Reference")
 * [Arma 3: Sensors](Arma_3__Sensors "Arma 3: Sensors")

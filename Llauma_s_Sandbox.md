@@ -1,4 +1,4 @@
-< [Llauma](offline_stub "User:Llauma")(Redirected from [Llauma's Sandbox](index "Llauma's Sandbox"))  
+< [Llauma](offline_stub "User:Llauma")(Redirected from [Llauma's Sandbox](offline_stub "Llauma's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

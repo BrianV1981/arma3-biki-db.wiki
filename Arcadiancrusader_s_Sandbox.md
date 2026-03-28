@@ -1,4 +1,4 @@
-(Redirected from [Arcadiancrusader's Sandbox](index "Arcadiancrusader's Sandbox"))  
+(Redirected from [Arcadiancrusader's Sandbox](offline_stub "Arcadiancrusader's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

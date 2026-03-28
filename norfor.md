@@ -1,8 +1,8 @@
-(Redirected from [norfor](index "norfor"))  
+(Redirected from [norfor](offline_stub "norfor"))  
 
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
-[![Norfor l.jpg](/wikidata/images/0/01/Norfor_l.jpg)](offline_stub)
+[![Norfor l.jpg](offline_stub)](offline_stub)
 
 ## Information
 

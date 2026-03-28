@@ -1,8 +1,8 @@
-(Redirected from [Mission Editor: Waypoints](index "Mission Editor: Waypoints"))  
+(Redirected from [Mission Editor: Waypoints](offline_stub "Mission Editor: Waypoints"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](_wikidata_images_b_b4_icon_map_waypoint.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Waypoints
 
@@ -24,24 +24,24 @@ To create a waypoint, first select any unit of the group you wish to create wayp
 Multiple waypoints can be attached to the same object by holding down shift and double left clicking on the object.
 Once a waypoint has been created, it is placement can not be swapped between a spatial waypoint and an attached waypoint (unless the attached object is deleted).
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 For information regarding [Arma 3](offline_stub "Category:Arma 3") and [Eden Editor](offline_stub "Category:Eden Editor"), refer to [Eden Editor - Waypoints](Eden_Editor__Waypoint "Eden Editor: Waypoint")
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_c_c8_OFP_editor_waypoints.jpg_120px-OFP_editor_waypoints.jpg)](offline_stub "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](offline_stub "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![ArmA](_wikidata_images_thumb_a_ad_ArmA_editor_waypoint.jpg_110px-ArmA_editor_waypoint.jpg)](offline_stub "ArmA")
+* [![ArmA](offline_stub)](offline_stub "ArmA")
 
   [ArmA](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_8_83_Arma2_editor_waypoint.jpg_120px-Arma2_editor_waypoint.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_9_91_tkoh_editor_waypoints.jpg_120px-tkoh_editor_waypoints.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ## Category
 
@@ -54,7 +54,7 @@ Defines what happens when a waypoint's conditions was fullfilled. See [Waypoints
 
 ## Waypoint Attributes
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ### Height
 
@@ -89,28 +89,28 @@ This will specify which formation the group should enter as the waypoint becomes
 
 #### Formation preview pictures (Arma 3)
 
-* [![Column](_wikidata_images_thumb_4_44_A3_Formation_Column.jpg_120px-A3_Formation_Column.jpg)](offline_stub "Column")
+* [![Column](offline_stub)](offline_stub "Column")
 
   Column
-* [![Staggered Column](_wikidata_images_thumb_4_43_A3_Formation_StaggColumn.jpg_120px-A3_Formation_StaggColumn.jpg)](offline_stub "Staggered Column")
+* [![Staggered Column](offline_stub)](offline_stub "Staggered Column")
 
   Staggered Column
-* [![Wedge](_wikidata_images_thumb_6_63_A3_Formation_Wedge.jpg_120px-A3_Formation_Wedge.jpg)](offline_stub "Wedge")
+* [![Wedge](offline_stub)](offline_stub "Wedge")
 
   Wedge
-* [![Echelon L.](_wikidata_images_thumb_4_43_A3_Formation_EchelonL.jpg_120px-A3_Formation_EchelonL.jpg)](offline_stub "Echelon L.")
+* [![Echelon L.](offline_stub)](offline_stub "Echelon L.")
 
   Echelon L.
-* [![Echelon R.](_wikidata_images_thumb_0_02_A3_Formation_EchelonR.jpg_120px-A3_Formation_EchelonR.jpg)](offline_stub "Echelon R.")
+* [![Echelon R.](offline_stub)](offline_stub "Echelon R.")
 
   Echelon R.
-* [![Vee](_wikidata_images_thumb_4_40_A3_Formation_Vee.jpg_120px-A3_Formation_Vee.jpg)](offline_stub "Vee")
+* [![Vee](offline_stub)](offline_stub "Vee")
 
   Vee
-* [![Line](_wikidata_images_thumb_0_0c_A3_Formation_Line.jpg_120px-A3_Formation_Line.jpg)](offline_stub "Line")
+* [![Line](offline_stub)](offline_stub "Line")
 
   Line
-* [![File](_wikidata_images_thumb_4_49_A3_Formation_File.jpg_120px-A3_Formation_File.jpg)](offline_stub "File")
+* [![File](offline_stub)](offline_stub "File")
 
   File
 
@@ -135,9 +135,9 @@ This option works in a similar way to a objects placement radius. The waypoint w
 Note that the waypoint's position is set during mission initialization, so a group that uses a *Cycle* loop to go to a waypoint with a placement radius more than once will always move to the same location. If the waypoint is attached to an object, the waypoint HUD marker will appear at a random location for players, until they know of the object it is attached to, when the HUD marker will reposition itself onto the object.
 AI leaders will always move directly to the object.
 
-[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
-[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ### Completion Radius
 

@@ -1,13 +1,13 @@
-(Redirected from [toUpperAnsi](index "toUpperAnsi"))
+(Redirected from [toUpperAnsi](offline_stub "toUpperAnsi"))
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![](/wikidata/images/thumb/e/ea/ISO-8859-1.jpg/300px-ISO-8859-1.jpg)](offline_stub)
+:   [![](offline_stub)](offline_stub)
 
     ISO-8859-1
 

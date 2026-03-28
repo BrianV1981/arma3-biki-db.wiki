@@ -1,4 +1,4 @@
-(Redirected from [StatNames](index "StatNames"))  
+(Redirected from [StatNames](offline_stub "StatNames"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 

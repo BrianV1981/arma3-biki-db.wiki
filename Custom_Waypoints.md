@@ -63,7 +63,7 @@ To achieve it, all of these functions are [including](PreProcessor_Commands#23in
 
 #### Waypoint (Editor)
 
-[![](_wikidata_images_thumb_b_b8_tkoh_editor_waypoints_custom.jpg_300px-tkoh_editor_waypoints_custom.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Custom waypoint settings
 

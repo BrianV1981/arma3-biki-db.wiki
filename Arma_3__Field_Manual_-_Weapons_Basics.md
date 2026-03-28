@@ -18,7 +18,7 @@ Launchers give infantry a way to neutralize armored vehicles.
 * You can press **[Hold Sec. Mouse Btn.]** to see through the launcher's optics.
 * Point at the target.
 * Shoot with **[Prim. Mouse Btn.]**.  
-  For launchers armed with guided missiles, press **[T]** to lock the target [![a3 fm lock target.png](/wikidata/images/thumb/4/44/a3_fm_lock_target.png/24px-a3_fm_lock_target.png)](offline_stub) before firing. For missiles with Top Attack option, press **[F]** to toggle Direct/Top Attack modes before firing.
+  For launchers armed with guided missiles, press **[T]** to lock the target [![a3 fm lock target.png](offline_stub)](offline_stub) before firing. For missiles with Top Attack option, press **[F]** to toggle Direct/Top Attack modes before firing.
 
 *You can switch between weapons by opening the action menu **[Mouse wheel down]** and selecting the weapon.*
 
@@ -39,7 +39,7 @@ An empty magazine is indicated by the magazine icon in the center of the screen.
 
 * Press **[R]** to reload anytime.
 
-Alternatively, use the default action **[Space]** to reload your weapon when the icon [![a3 fm reload.png](/wikidata/images/thumb/9/90/a3_fm_reload.png/24px-a3_fm_reload.png)](offline_stub) is present.
+Alternatively, use the default action **[Space]** to reload your weapon when the icon [![a3 fm reload.png](offline_stub)](offline_stub) is present.
 
 *The Action menu also gives you a selection of all magazines possible to reload. This is useful when you need to use some utility ammo.*
 

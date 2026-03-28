@@ -1,8 +1,8 @@
-(Redirected from [Mission Editor: Groups](index "Mission Editor: Groups"))  
+(Redirected from [Mission Editor: Groups](offline_stub "Mission Editor: Groups"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](_wikidata_images_9_9a_icon_map_group.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Units linked together, forming a group
 
@@ -14,19 +14,19 @@ The final function of Group Mode is to place an entire group in one step. These 
 
 ## Menu
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_1_1c_OFP_editor_group.jpg_120px-OFP_editor_group.jpg)](offline_stub "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](offline_stub "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![Armed Assault](_wikidata_images_thumb_c_c5_ArmA_editor_group.jpg_120px-ArmA_editor_group.jpg)](offline_stub "Armed Assault")
+* [![Armed Assault](offline_stub)](offline_stub "Armed Assault")
 
   [Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_9_98_Arma2_editor_group.jpg_120px-Arma2_editor_group.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](Arma_2 "Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_2_2c_tkoh_editor_groups.jpg_120px-tkoh_editor_groups.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_6_6c_Arma3_editor_group.jpg_120px-Arma3_editor_group.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 

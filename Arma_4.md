@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Arma 4](index "Arma 4"))
+(Redirected from [Arma 4](offline_stub "Arma 4"))
 
 Has Arma 4 been confirmed? Yes  
 Has Arma 4 been announced? Yes  

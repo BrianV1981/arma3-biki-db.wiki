@@ -1,14 +1,14 @@
 Category: [Before Flashpoint](offline_stub "Category:Before Flashpoint")
 
-[![](_wikidata_images_6_6e_Img2x.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Screen shot of Gravon
 
-[![](_wikidata_images_thumb_0_02_Gravon02.JPG_350px-Gravon02.JPG)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Screen shot of Gravon
 
-[![](_wikidata_images_thumb_0_03_Gravon03.jpg_350px-Gravon03.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Screen shot of Gravon
 

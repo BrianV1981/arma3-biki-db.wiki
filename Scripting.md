@@ -1,4 +1,4 @@
-(Redirected from [Scripting](index "Scripting"))  
+(Redirected from [Scripting](offline_stub "Scripting"))  
 
 Categories: [To-do](offline_stub "Category:To-do")[Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 

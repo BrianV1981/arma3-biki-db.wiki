@@ -2,12 +2,12 @@ Category: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
 
 # The ULOTC campaign
 
-[![](/wikidata/images/a/a4/Ulotc1.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 ULOTC Banner
 
 ***The ULOTC campaign*** is one, if not the first, fan made campaign for OFP.  
-The author is [Ben Morgan](mailto:challenger3@hotmail.com).
+The author is [Ben Morgan](offline_stub).
 
 ## Story and background
 
@@ -50,7 +50,7 @@ are reading this I hope you enjoy the missions!
 
 Ben Morgan
 
-Any comments/suggestions/CONSTRUCTIVE criticisms [email](mailto:challenger3@hotmail.com).
+Any comments/suggestions/CONSTRUCTIVE criticisms [email](offline_stub).
 
 ## Download
 

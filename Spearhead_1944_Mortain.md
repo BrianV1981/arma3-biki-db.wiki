@@ -1,6 +1,6 @@
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
-[![](_wikidata_images_thumb_d_d7_spe_mortain_picturemap_ca.jpg_400px-spe_mortain_picturemap_ca.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Satellite Image
 
@@ -45,17 +45,17 @@ Scenic rivers, orchards, dangerous sunken roads, isolated farmsteads, detailed d
 
 ## Gallery
 
-* [![spe mortain preview 0.jpg](_wikidata_images_thumb_a_a2_spe_mortain_preview_0.jpg_120px-spe_mortain_preview_0.jpg)](offline_stub)
-* [![spe mortain preview 1.jpg](_wikidata_images_thumb_e_e9_spe_mortain_preview_1.jpg_120px-spe_mortain_preview_1.jpg)](offline_stub)
-* [![spe mortain preview 2.jpg](_wikidata_images_thumb_e_e5_spe_mortain_preview_2.jpg_120px-spe_mortain_preview_2.jpg)](offline_stub)
-* [![spe mortain preview 3.jpg](_wikidata_images_thumb_3_39_spe_mortain_preview_3.jpg_120px-spe_mortain_preview_3.jpg)](offline_stub)
-* [![spe mortain preview 4.jpg](_wikidata_images_thumb_f_f4_spe_mortain_preview_4.jpg_120px-spe_mortain_preview_4.jpg)](offline_stub)
-* [![spe mortain preview 5.jpg](_wikidata_images_thumb_c_c0_spe_mortain_preview_5.jpg_120px-spe_mortain_preview_5.jpg)](offline_stub)
-* [![spe mortain preview 6.jpg](_wikidata_images_thumb_d_d4_spe_mortain_preview_6.jpg_120px-spe_mortain_preview_6.jpg)](offline_stub)
-* [![spe mortain preview 7.jpg](_wikidata_images_thumb_e_e8_spe_mortain_preview_7.jpg_120px-spe_mortain_preview_7.jpg)](offline_stub)
-* [![spe mortain preview 8.jpg](_wikidata_images_thumb_6_6e_spe_mortain_preview_8.jpg_120px-spe_mortain_preview_8.jpg)](offline_stub)
-* [![spe mortain preview 9.jpg](_wikidata_images_thumb_b_ba_spe_mortain_preview_9.jpg_120px-spe_mortain_preview_9.jpg)](offline_stub)
-* [![spe mortain preview 10.jpg](_wikidata_images_thumb_8_86_spe_mortain_preview_10.jpg_120px-spe_mortain_preview_10.jpg)](offline_stub)
+* [![spe mortain preview 0.jpg](offline_stub)](offline_stub)
+* [![spe mortain preview 1.jpg](offline_stub)](offline_stub)
+* [![spe mortain preview 2.jpg](offline_stub)](offline_stub)
+* [![spe mortain preview 3.jpg](offline_stub)](offline_stub)
+* [![spe mortain preview 4.jpg](offline_stub)](offline_stub)
+* [![spe mortain preview 5.jpg](offline_stub)](offline_stub)
+* [![spe mortain preview 6.jpg](offline_stub)](offline_stub)
+* [![spe mortain preview 7.jpg](offline_stub)](offline_stub)
+* [![spe mortain preview 8.jpg](offline_stub)](offline_stub)
+* [![spe mortain preview 9.jpg](offline_stub)](offline_stub)
+* [![spe mortain preview 10.jpg](offline_stub)](offline_stub)
 
 ## High Resolution Map
 

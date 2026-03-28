@@ -1,6 +1,6 @@
-Category: [AI](Category_AI "Category:AI")
+Category: [AI](offline_stub "Category:AI")
 
-[![](_wikidata_images_thumb_0_01_Behaviour_paths.gif_600px-Behaviour_paths.gif)](File_Behaviour_paths.gif)
+[![](offline_stub)](File_Behaviour_paths.gif)
 
 Difference in path between different behaviours
 
@@ -17,6 +17,6 @@ The [setBehaviour](setBehaviour "setBehaviour") and [setWaypointBehaviour](setWa
 
 Retrieved from "<https://community.bistudio.com/wiki?title=AI_Behaviour&oldid=372967>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [AI](Category_AI "Category:AI")
+* [AI](offline_stub "Category:AI")

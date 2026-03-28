@@ -1,4 +1,4 @@
-< [Smookie](offline_stub "User:Smookie")(Redirected from [Smookie's Sandbox](index "Smookie's Sandbox"))  
+< [Smookie](offline_stub "User:Smookie")(Redirected from [Smookie's Sandbox](offline_stub "Smookie's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

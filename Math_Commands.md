@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Math Commands](index "Math Commands"))
+(Redirected from [Math Commands](offline_stub "Math Commands"))
 
 General math related commands. Also see [Command Group: Math - Geometry](offline_stub "Category:Command Group: Math - Geometry") and [Command Group: Math - Vectors](offline_stub "Category:Command Group: Math - Vectors").
 

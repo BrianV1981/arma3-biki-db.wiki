@@ -1,4 +1,4 @@
-(Redirected from [OFP: Infantry](index "OFP: Infantry"))  
+(Redirected from [OFP: Infantry](offline_stub "OFP: Infantry"))  
 
 Category: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
 

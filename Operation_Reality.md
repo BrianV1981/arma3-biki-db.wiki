@@ -13,7 +13,7 @@ Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA:
 
 This page is out of date please visit [Operation Reality Gaming aka Opreal Gaming](http://gaming.operationreality.org) official site for more info.
 
-[![](_wikidata_images_thumb_a_a4_OprealGaming.jpg_300px-OprealGaming.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Operation Reailty Gaming OprealGaming
 

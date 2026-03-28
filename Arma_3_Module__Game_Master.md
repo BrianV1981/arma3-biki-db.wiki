@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Module: Game Master](index "Arma 3 Module: Game Master"))  
+(Redirected from [Arma 3 Module: Game Master](offline_stub "Arma 3 Module: Game Master"))  
 
 Category: [Arma 3: Editor Modules](offline_stub "Category:Arma 3: Editor Modules")
 

@@ -1,4 +1,4 @@
-(Redirected from [sqs](index "sqs"))  
+(Redirected from [sqs](offline_stub "sqs"))  
 
 Category: [Syntax](offline_stub "Category:Syntax")
 

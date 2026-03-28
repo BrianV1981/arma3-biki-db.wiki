@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Named Properties](index "Arma 3 Named Properties"))  
+(Redirected from [Arma 3 Named Properties](offline_stub "Arma 3 Named Properties"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 

@@ -92,19 +92,19 @@ Cold War Rearmed² is required for this Expansion, this is not a standalone addo
 
 ## Gallery
 
-* [![Fiat 6614](_wikidata_images_thumb_d_d7_ita_6614.jpg_120px-ita_6614.jpg)](offline_stub "Fiat 6614")
+* [![Fiat 6614](offline_stub)](offline_stub "Fiat 6614")
 
   Fiat 6614
-* [![G.91Y](_wikidata_images_thumb_b_b2_ita_g91.jpg_120px-ita_g91.jpg)](offline_stub "G.91Y")
+* [![G.91Y](offline_stub)](offline_stub "G.91Y")
 
   G.91Y
-* [![Leopard 1A2](_wikidata_images_thumb_8_87_ita_leopard.jpg_120px-ita_leopard.jpg)](offline_stub "Leopard 1A2")
+* [![Leopard 1A2](offline_stub)](offline_stub "Leopard 1A2")
 
   Leopard 1A2
-* [![VCC-1](_wikidata_images_thumb_e_e3_ita_vcc1.jpg_120px-ita_vcc1.jpg)](offline_stub "VCC-1")
+* [![VCC-1](offline_stub)](offline_stub "VCC-1")
 
   VCC-1
-* [![Bell-Agusta AB-212](_wikidata_images_thumb_f_f6_cwr2-ita_ab212.jpg_120px-cwr2-ita_ab212.jpg)](offline_stub "Bell-Agusta AB-212")
+* [![Bell-Agusta AB-212](offline_stub)](offline_stub "Bell-Agusta AB-212")
 
   Bell-Agusta AB-212
 

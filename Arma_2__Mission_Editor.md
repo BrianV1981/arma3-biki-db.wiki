@@ -1,8 +1,8 @@
-(Redirected from [Arma 2: Mission Editor](index "Arma 2: Mission Editor"))  
+(Redirected from [Arma 2: Mission Editor](offline_stub "Arma 2: Mission Editor"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 The 2D-Editor is now permanently replaced by [Eden Editor](offline_stub "Category:Eden Editor") (3D-Editor), but can still be invoked from the editor map selection screen with `Ctrl` + `O` shortcut for legacy purposes!
 
@@ -21,19 +21,19 @@ If no icon is present, it means the feature was always available.
 
 Editor is accessible from the main menu through the button labelled "Mission Editor" or just "Editor". In Arma 2 and Take On Helicopters, this button can be found in the Singleplayer subcategory.
 
-* [![Operation Flashpoint](_wikidata_images_thumb_4_4e_ofp_editor_menu.jpg_240px-ofp_editor_menu.jpg)](offline_stub "Operation Flashpoint")
+* [![Operation Flashpoint](offline_stub)](offline_stub "Operation Flashpoint")
 
   [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
-* [![ArmA: Armed Assault](_wikidata_images_thumb_7_75_arma_editor_menu.jpg_288px-arma_editor_menu.jpg)](offline_stub "ArmA: Armed Assault")
+* [![ArmA: Armed Assault](offline_stub)](offline_stub "ArmA: Armed Assault")
 
   [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_0_04_arma2_editor_menu.jpg_288px-arma2_editor_menu.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_0_00_tkoh_editor_menu.jpg_288px-tkoh_editor_menu.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_9_98_arma3_editor_menu.jpg_269px-arma3_editor_menu.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
@@ -66,18 +66,18 @@ Editor is accessible from the main menu through the button labelled "Mission Edi
 
 ## Map Controls
 
-* **Clicking and holding ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") anywhere on the map** allows the user to pan around the map by moving the mouse.
+* **Clicking and holding ![Right Mouse Button](offline_stub "Right Mouse Button") anywhere on the map** allows the user to pan around the map by moving the mouse.
 * The **mouse wheel** and **numpad +/-** keys control the map zoom level.
-* **![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on an entity** selects it. Selected entities are opaque, non selected entities are slightly transparent.
-* **![Double Left Mouse Button](_wikidata_images_thumb_a_af_mouse-button-left-double.png_32px-mouse-button-left-double.png "Double Left Mouse Button") on an entity** generally opens the entity's editing menu. In Waypoint mode, double left clicking on a object will create a waypoint for the selected group that is attached to the clicked object.
-* **![Double Left Mouse Button](_wikidata_images_thumb_a_af_mouse-button-left-double.png_32px-mouse-button-left-double.png "Double Left Mouse Button") on empty space** will create a new entity, if it is possible in the current editing mode.
-* **Clicking and holding ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on an entity** allows it to be dragged around the map. It is not possible to move units in group mode or move waypoints in synchronize mode.
-* **Clicking and holding ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on empty space** allows a drag box to be created for selecting multiple entities.
+* **![Left Mouse Button](offline_stub "Left Mouse Button") on an entity** selects it. Selected entities are opaque, non selected entities are slightly transparent.
+* **![Double Left Mouse Button](offline_stub "Double Left Mouse Button") on an entity** generally opens the entity's editing menu. In Waypoint mode, double left clicking on a object will create a waypoint for the selected group that is attached to the clicked object.
+* **![Double Left Mouse Button](offline_stub "Double Left Mouse Button") on empty space** will create a new entity, if it is possible in the current editing mode.
+* **Clicking and holding ![Left Mouse Button](offline_stub "Left Mouse Button") on an entity** allows it to be dragged around the map. It is not possible to move units in group mode or move waypoints in synchronize mode.
+* **Clicking and holding ![Left Mouse Button](offline_stub "Left Mouse Button") on empty space** allows a drag box to be created for selecting multiple entities.
 * **Holding `Ctrl`** allows the user to select more than one entity using the **drag box** or individually by **left clicking on them**.
-* **`⇧ Shift` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on an unit or waypoint** will select all entities associated with that unit's group.
-* **`⇧ Shift` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") holding ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on a selected entity** rotates the selected entities.
-* **`⇧ Shift` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on an object with a waypoint attached to it** selects the underlaying object.
-* **`⇧ Shift` + ![Double Left Mouse Button](_wikidata_images_thumb_a_af_mouse-button-left-double.png_32px-mouse-button-left-double.png "Double Left Mouse Button") entity with a waypoint** on it opens the appropriate entity's menu (rather than the waypoints).
+* **`⇧ Shift` + ![Left Mouse Button](offline_stub "Left Mouse Button") on an unit or waypoint** will select all entities associated with that unit's group.
+* **`⇧ Shift` + ![Left Mouse Button](offline_stub "Left Mouse Button") holding ![Left Mouse Button](offline_stub "Left Mouse Button") on a selected entity** rotates the selected entities.
+* **`⇧ Shift` + ![Left Mouse Button](offline_stub "Left Mouse Button") on an object with a waypoint attached to it** selects the underlaying object.
+* **`⇧ Shift` + ![Double Left Mouse Button](offline_stub "Double Left Mouse Button") entity with a waypoint** on it opens the appropriate entity's menu (rather than the waypoints).
 * `Del` will erase the entity under the mouse cursor.
 * `⇧ Shift` + `Del` will erase all selected entities.
 * `Ctrl` + `X` will cut the selected entities to the clipboard.
@@ -85,23 +85,23 @@ Editor is accessible from the main menu through the button labelled "Mission Edi
 * `Ctrl` + `V` will paste a copy of entities from the clipboard. Copy and pasted named entities automatically have a number appended to their names to avoid conflicts.
 * `Ctrl` + `⇧ Shift` + `V` will paste a copy of entities on their original position (useful when copying units between missions).
 
-* [![Operation Flashpoint](_wikidata_images_thumb_0_04_OFP_editor_advanced.jpg_240px-OFP_editor_advanced.jpg)](offline_stub "Operation Flashpoint")
+* [![Operation Flashpoint](offline_stub)](offline_stub "Operation Flashpoint")
 
   [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
-* [![ArmA: Armed Assault](_wikidata_images_thumb_8_8f_ArmA_editor.jpg_240px-ArmA_editor.jpg)](offline_stub "ArmA: Armed Assault")
+* [![ArmA: Armed Assault](offline_stub)](offline_stub "ArmA: Armed Assault")
 
   [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_5_59_Arma_2_Mission_Editor.jpg_240px-Arma_2_Mission_Editor.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_b_b3_tkoh_editor_map.jpg_288px-tkoh_editor_map.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_0_04_Arma_3_Mission_Editor.jpg_269px-Arma_3_Mission_Editor.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ### Status Bar
 
@@ -133,19 +133,19 @@ Unit mode is used to add individual units, vehicles and objects on the map. To d
 This will open the *Unit Menu*. You can also open the unit menu of an existing unit while in any editing mode other than waypoints by double clicking on the unit.
 Note that if there is no player unit on the map, the unit menu will only allow valid player units may be placed.
 
-* [![Operation Flashpoint](_wikidata_images_thumb_b_b1_OFP_editor_units.jpg_148px-OFP_editor_units.jpg)](offline_stub "Operation Flashpoint")
+* [![Operation Flashpoint](offline_stub)](offline_stub "Operation Flashpoint")
 
   [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
-* [![ArmA: Armed Assault](_wikidata_images_thumb_1_11_ArmA_editor_unit.jpg_165px-ArmA_editor_unit.jpg)](offline_stub "ArmA: Armed Assault")
+* [![ArmA: Armed Assault](offline_stub)](offline_stub "ArmA: Armed Assault")
 
   [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_a_ac_Arma2_editor_unit.jpg_220px-Arma2_editor_unit.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_6_69_tkoh_editor_units.jpg_288px-tkoh_editor_units.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_5_5c_Arma3_editor_unit.jpg_269px-Arma3_editor_unit.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
@@ -161,19 +161,19 @@ Group links are displayed by light blue line drawn from the leader to each other
 Removing a unit from a group is done by left clicking and holding on the unit and dragging the group link line into empty space, then releasing. The highest ranking unit in a group will generally be the leader.
 While it is possible to create extremely large groups, huge formations of AI units create path finding issues and can be very hard to manage for a human leader.
 
-* [![Operation Flashpoint](_wikidata_images_thumb_1_1c_OFP_editor_group.jpg_352px-OFP_editor_group.jpg)](offline_stub "Operation Flashpoint")
+* [![Operation Flashpoint](offline_stub)](offline_stub "Operation Flashpoint")
 
   [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
-* [![ArmA: Armed Assault](_wikidata_images_thumb_c_c5_ArmA_editor_group.jpg_350px-ArmA_editor_group.jpg)](offline_stub "ArmA: Armed Assault")
+* [![ArmA: Armed Assault](offline_stub)](offline_stub "ArmA: Armed Assault")
 
   [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_9_98_Arma2_editor_group.jpg_465px-Arma2_editor_group.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_2_2c_tkoh_editor_groups.jpg_288px-tkoh_editor_groups.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_6_6c_Arma3_editor_group.jpg_269px-Arma3_editor_group.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
@@ -192,19 +192,19 @@ and triggers do not necessarily require an *On Activation* block, instead being 
 Each trigger's *Condition* block will be checked approximately twice every second for the duration of the mission.
 To add a new trigger to your mission, double left click in some empty map space. The *Trigger Menu* will open.
 
-* [![Operation Flashpoint](_wikidata_images_thumb_3_30_OFP_editor_triggers.jpg_156px-OFP_editor_triggers.jpg)](offline_stub "Operation Flashpoint")
+* [![Operation Flashpoint](offline_stub)](offline_stub "Operation Flashpoint")
 
   [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
-* [![ArmA: Armed Assault](_wikidata_images_thumb_0_01_ArmA_editor_trigger.jpg_165px-ArmA_editor_trigger.jpg)](offline_stub "ArmA: Armed Assault")
+* [![ArmA: Armed Assault](offline_stub)](offline_stub "ArmA: Armed Assault")
 
   [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_8_8f_Arma2_editor_trigger.jpg_220px-Arma2_editor_trigger.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_3_3d_tkoh_editor_triggers.jpg_288px-tkoh_editor_triggers.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_5_5d_Arma3_editor_trigger.jpg_269px-Arma3_editor_trigger.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
@@ -214,19 +214,19 @@ To add a new trigger to your mission, double left click in some empty map space.
 
 [Waypoints](Waypoint "Waypoint") are used to define the route and behaviour of a group during the mission. At any point in time a group will have one active waypoint (generally the waypoint they are to move towards). Once a waypoint's conditions have been met, it will become complete and the group's next waypoint automatically becomes active. Some of a waypoint's settings will take place as the waypoint becomes active, others when the waypoint is complete.
 
-* [![Operation Flashpoint](_wikidata_images_thumb_c_c8_OFP_editor_waypoints.jpg_180px-OFP_editor_waypoints.jpg)](offline_stub "Operation Flashpoint")
+* [![Operation Flashpoint](offline_stub)](offline_stub "Operation Flashpoint")
 
   [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
-* [![ArmA: Armed Assault](_wikidata_images_thumb_a_ad_ArmA_editor_waypoint.jpg_165px-ArmA_editor_waypoint.jpg)](offline_stub "ArmA: Armed Assault")
+* [![ArmA: Armed Assault](offline_stub)](offline_stub "ArmA: Armed Assault")
 
   [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_8_83_Arma2_editor_waypoint.jpg_221px-Arma2_editor_waypoint.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_9_91_tkoh_editor_waypoints.jpg_288px-tkoh_editor_waypoints.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_3_30_Arma3_editor_waypoint.jpg_269px-Arma3_editor_waypoint.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
@@ -244,39 +244,39 @@ To create a synchronized link between a waypoint and another group's waypoint or
 
 Marker mode is primarily used to place visual map icons and zones on the mission map. Markers are only visible while the mission editor is in marker mode, but can still be manipulated while in other modes. To do so, hover the mouse cursor over a marker's position to display it is name. The second use of markers is to define a possible starting position for any number of objects. To do this, create a [group link](#groups) between the marker and the object. The object will begin the mission at any one of the markers it is grouped with or at it is original position, chosen at random. This offers another way to create some randomness in a mission, with more precise control compared to using the object's *Placement radius* option. Note that any marker used in this way will still be drawn on the mission map (although setting the axis sizes to 0 can be used to hide a marker). Markers can not be attached to objects. To create a map marker, double left click in empty space.
 
-* [![Operation Flashpoint](_wikidata_images_thumb_7_7d_OFP_editor_markers.jpg_314px-OFP_editor_markers.jpg)](offline_stub "Operation Flashpoint")
+* [![Operation Flashpoint](offline_stub)](offline_stub "Operation Flashpoint")
 
   [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
-* [![ArmA: Armed Assault](_wikidata_images_thumb_e_e8_ArmA_editor_marker.jpg_392px-ArmA_editor_marker.jpg)](offline_stub "ArmA: Armed Assault")
+* [![ArmA: Armed Assault](offline_stub)](offline_stub "ArmA: Armed Assault")
 
   [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_c_cb_Arma2_editor_marker.jpg_406px-Arma2_editor_marker.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_0_05_tkoh_editor_markers.jpg_288px-tkoh_editor_markers.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_e_ef_Arma3_editor_marker.jpg_269px-Arma3_editor_marker.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
 ### [icon editor module.png](offline_stub) Modules
 
-[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
-[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 *Main article: [Mission Editor: Modules](Modules "Modules")*
 
 Modules offers complex scripted solutions
 
-* [![Arma 2](_wikidata_images_thumb_e_eb_Arma2_editor_modules.jpg_315px-Arma2_editor_modules.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_d_da_tkoh_editor_modules.jpg_288px-tkoh_editor_modules.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_e_e6_Arma3_editor_modules.jpg_269px-Arma3_editor_modules.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
@@ -301,7 +301,7 @@ You can save your current mission with this menu.
 
 ### [icon editor save.png](offline_stub) Save
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 Saves a currently edited mission without opening any menu, unless mission was not saved previously.
 
@@ -339,32 +339,32 @@ Note that any changes made in the editor since you exited the preview will not b
 Intel display allows you to name your mission, give it a brief description, set the mission starting date and time, the current and forecast weather and which sides resistance forces are friendly to.
 Clicking on the Intel box will bring up the Intel menu.
 
-* [![Operation Flashpoint](_wikidata_images_thumb_0_0b_OFP_editor_intel.jpg_160px-OFP_editor_intel.jpg)](offline_stub "Operation Flashpoint")
+* [![Operation Flashpoint](offline_stub)](offline_stub "Operation Flashpoint")
 
   [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
-* [![ArmA: Armed Assault](_wikidata_images_thumb_c_cc_ArmA_editor_intel.jpg_145px-ArmA_editor_intel.jpg)](offline_stub "ArmA: Armed Assault")
+* [![ArmA: Armed Assault](offline_stub)](offline_stub "ArmA: Armed Assault")
 
   [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_3_35_Arma2_editor_intel.jpg_201px-Arma2_editor_intel.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_9_9d_tkoh_editor_intel.jpg_288px-tkoh_editor_intel.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_5_5a_arma_3_editor_intel.jpg_269px-arma_3_editor_intel.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
 ### Easy / Advanced
 
-[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
 The mission editor has two modes, easy and advanced. The easy mode simply hides aspects of the mission editor and takes away a lot of the control you have as a skilled designer, but could distract you when new to the editing.
 
-* [![Easy](_wikidata_images_thumb_b_bb_OFP_editor_easy.jpg_240px-OFP_editor_easy.jpg)](offline_stub "Easy")
+* [![Easy](offline_stub)](offline_stub "Easy")
 
   Easy
-* [![Advanced](_wikidata_images_thumb_0_04_OFP_editor_advanced.jpg_240px-OFP_editor_advanced.jpg)](offline_stub "Advanced")
+* [![Advanced](offline_stub)](offline_stub "Advanced")
 
   Advanced
 
@@ -376,44 +376,44 @@ Will exit the mission editor and return to the main menu. Any unsaved work will 
 
 ### [icon editor functions.png](offline_stub) Functions
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 *Main article: [Functions](Functions "Functions")*
 
 Functions Viewer show list of scripting functions, both official and community made.
 
-* [![Take On Helicopters](_wikidata_images_thumb_3_3f_tkoh_editor_functions.jpg_288px-tkoh_editor_functions.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_1_1b_A3_functionwViewer.png_320px-A3_functionwViewer.png)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
 ### [icon editor config.png](offline_stub) Config Viewer
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 Config Viewer allows to explore games' config files, including list of vehicles, weapons, displays etc.
 
-* [![Take On Helicopters](_wikidata_images_thumb_a_a7_tkoh_editor_config.jpg_288px-tkoh_editor_config.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_0_0c_arma_3_editor_config.jpg_269px-arma_3_editor_config.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
 ### [icon editor debug.png](offline_stub) Debug Console
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 *Main article: [Arma 3: Debug Console](Arma_3__Debug_Console "Arma 3: Debug Console")*
 
 Debug Console allows designer to watch desired values and execute custom codes.
 
-* [![Take On Helicopters](_wikidata_images_thumb_b_b8_tkoh_editor_debug.jpg_288px-tkoh_editor_debug.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](offline_stub "Category:Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_0_0c_arma_3_editor_config.jpg_269px-arma_3_editor_config.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
@@ -423,22 +423,22 @@ Debug Console allows designer to watch desired values and execute custom codes.
 
 Mission editor provides majority of tools required for designing a mission, but finishing touches are usually made outside of it. Briefings, custom scripts, multiplayer settings or final packing are only handled by separate files programs.
 
-* [![Mission Folder](_wikidata_images_thumb_2_24_editor_folder.jpg_324px-editor_folder.jpg)](offline_stub "Mission Folder")
+* [![Mission Folder](offline_stub)](offline_stub "Mission Folder")
 
   Mission Folder
-* [![Mission.sqm](_wikidata_images_thumb_0_04_editor_folder_mission.jpg_324px-editor_folder_mission.jpg)](offline_stub "Mission.sqm")
+* [![Mission.sqm](offline_stub)](offline_stub "Mission.sqm")
 
   [Mission.sqm](Mission.sqm "Mission.sqm")
-* [![Description.ext](_wikidata_images_thumb_3_3d_editor_folder_description.jpg_324px-editor_folder_description.jpg)](offline_stub "Description.ext")
+* [![Description.ext](offline_stub)](offline_stub "Description.ext")
 
   [Description.ext](Description.ext "Description.ext")
-* [![SQF](_wikidata_images_thumb_a_a9_editor_folder_init.jpg_324px-editor_folder_init.jpg)](offline_stub "SQF")
+* [![SQF](offline_stub)](offline_stub "SQF")
 
   [SQF](SQF_Syntax "SQF Syntax")
-* [![FSM](_wikidata_images_thumb_5_52_editor_folder_fsm.jpg_324px-editor_folder_fsm.jpg)](offline_stub "FSM")
+* [![FSM](offline_stub)](offline_stub "FSM")
 
   [FSM](FSM "FSM")
-* [![Overview.html](_wikidata_images_thumb_c_c4_editor_folder_overview.jpg_324px-editor_folder_overview.jpg)](offline_stub "Overview.html")
+* [![Overview.html](offline_stub)](offline_stub "Overview.html")
 
   [Overview.html](Overview "Overview.html")
 

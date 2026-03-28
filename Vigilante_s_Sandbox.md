@@ -1,8 +1,8 @@
-(Redirected from [Vigilante's Sandbox](index "Vigilante's Sandbox"))  
+(Redirected from [Vigilante's Sandbox](offline_stub "Vigilante's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
-[![VIG Logo-med.png](/wikidata/images/e/e1/VIG_Logo-med.png)](offline_stub)My Wiki username is: **Vigilante**
+[![VIG Logo-med.png](offline_stub)](offline_stub)My Wiki username is: **Vigilante**
 
 |  |  |  |
 | --- | --- | --- |

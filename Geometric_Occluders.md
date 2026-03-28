@@ -8,7 +8,7 @@ GOs are part of P3D objects, represented by either convex components or convex p
 
 Example:
 
-[![occluder 01.jpg](_wikidata_images_2_23_occluder_01.jpg)](offline_stub)
+[![occluder 01.jpg](offline_stub)](offline_stub)
 
 When some building do not offer opportunity to cover it with 1-3 occluders, it is better to leave it without occluder. When camera is inside occluder, then the occluder is omitted so you must not be afraid that you'll not see out of building with occluder.
 
@@ -33,7 +33,7 @@ Naming convention is "proxyoccluder_#", where # is number of component
 
 Examples:
 
-[![occluder 02.jpg](_wikidata_images_2_2c_occluder_02.jpg)](offline_stub) [![occluder 03.jpg](_wikidata_images_e_e1_occluder_03.jpg)](offline_stub)
+[![occluder 02.jpg](offline_stub)](offline_stub) [![occluder 03.jpg](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Geometric_Occluders&oldid=229619>"
 

@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 MP Mission Names](index "Arma 3 MP Mission Names"))  
+(Redirected from [Arma 3 MP Mission Names](offline_stub "Arma 3 MP Mission Names"))  
 
 Category: [Arma 3](offline_stub "Category:Arma 3")
 

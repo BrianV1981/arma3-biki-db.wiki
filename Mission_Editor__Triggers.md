@@ -1,8 +1,8 @@
-(Redirected from [Mission Editor: Triggers](index "Mission Editor: Triggers"))  
+(Redirected from [Mission Editor: Triggers](offline_stub "Mission Editor: Triggers"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](_wikidata_images_9_9b_icon_map_trigger.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Trigger with ellipse shape
 
@@ -10,19 +10,19 @@ A trigger is an abstract game entity that will wait until it is [condition](#con
 
 ## Menu
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_3_30_OFP_editor_triggers.jpg_104px-OFP_editor_triggers.jpg)](offline_stub "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](offline_stub "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![Armed Assault](_wikidata_images_thumb_0_01_ArmA_editor_trigger.jpg_110px-ArmA_editor_trigger.jpg)](offline_stub "Armed Assault")
+* [![Armed Assault](offline_stub)](offline_stub "Armed Assault")
 
   [Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_8_8f_Arma2_editor_trigger.jpg_120px-Arma2_editor_trigger.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_3_3d_tkoh_editor_triggers.jpg_120px-tkoh_editor_triggers.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_5_5d_Arma3_editor_trigger.jpg_120px-Arma3_editor_trigger.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
@@ -125,16 +125,16 @@ Any [expressions](Expression "Expression") in the On Dea field must return [noth
 Click on this button to open the Trigger Effects menu. It allows for the easy creation of some audio and visual effects that will be carried out immediately after the trigger's *On Activation* code block.
 More than one effect may be used at once. Note that most if not all of the effects in this menu could be created using script code in the *On Activation* block.
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_d_dd_Trigger_Effects_Window.jpg_120px-Trigger_Effects_Window.jpg)](offline_stub "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](offline_stub "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![Armed Assault](_wikidata_images_thumb_6_6c_ArmA_editor_trigger_effects.jpg_110px-ArmA_editor_trigger_effects.jpg)](offline_stub "Armed Assault")
+* [![Armed Assault](offline_stub)](offline_stub "Armed Assault")
 
   [Armed Assault](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_0_04_Arma2_editor_effects.jpg_109px-Arma2_editor_effects.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_9_91_tkoh_editor_effects.jpg_120px-tkoh_editor_effects.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
 

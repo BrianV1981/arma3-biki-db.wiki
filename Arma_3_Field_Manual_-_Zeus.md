@@ -1,8 +1,8 @@
-(Redirected from [Arma 3 Field Manual - Zeus](index "Arma 3 Field Manual - Zeus"))  
+(Redirected from [Arma 3 Field Manual - Zeus](offline_stub "Arma 3 Field Manual - Zeus"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 
-[![arma3 curator eye.png](_wikidata_images_thumb_2_26_arma3_curator_eye.png_80px-arma3_curator_eye.png)](offline_stub)
+[![arma3 curator eye.png](offline_stub)](offline_stub)
 
 **Zeus** is a new concept where scenarios are curated by one or more **Game Masters**. Using a 3D real-time editor, they can expand and manipulate scenario content in order to provide more interesting gameplay for other players.  
 Specific goals and limitations prevent them from becoming too powerful and ensures they also have some challenges to overcome themselves.
@@ -57,39 +57,39 @@ The Zeus interface provides additional features for simplified control over the 
 The map provides an unprecedented overview of everything under your control.
 
 * Open it by pressing `M`.
-* Zoom the map in or out using ![Mouse Scrollwheel](_wikidata_images_thumb_c_c5_mouse-button-scrollwheel.png_32px-mouse-button-scrollwheel.png "Mouse Scrollwheel")
-* Click ![Middle Mouse Button](_wikidata_images_thumb_e_e1_mouse-button-middle.png_32px-mouse-button-middle.png "Middle Mouse Button") to quickly teleport the camera under the cursor.
+* Zoom the map in or out using ![Mouse Scrollwheel](offline_stub "Mouse Scrollwheel")
+* Click ![Middle Mouse Button](offline_stub "Middle Mouse Button") to quickly teleport the camera under the cursor.
 * Close the map by pressing `M` or `Esc`.
 * Press `T` to toggle textures.
 
-The current camera position is represented by [![a3 fm drawCamera.png](_wikidata_images_thumb_5_55_a3_fm_drawCamera.png_32px-a3_fm_drawCamera.png)](offline_stub) and an approximate view cone.
+The current camera position is represented by [![a3 fm drawCamera.png](offline_stub)](offline_stub) and an approximate view cone.
 
 ### Selecting
 
-Select an entity by clicking ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on its icon or name in the entity list.
+Select an entity by clicking ![Left Mouse Button](offline_stub "Left Mouse Button") on its icon or name in the entity list.
 
 * Hold `Left Ctrl` to select add / remove the entity from selection.
 * Hold `Left Shift` to select multiple entities (works only in the list).
 * Press `Ctrl` + `1..0` to save the current selection, and `1..0` to restore the respective one.
-* Click and drag ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") to select multiple entities in the frame.
+* Click and drag ![Left Mouse Button](offline_stub "Left Mouse Button") to select multiple entities in the frame.
 
 While all entities can be selected, not all of them can be edited:
 
-:   [![a3 fm entitySelect object ca.png](_wikidata_images_thumb_4_48_a3_fm_entitySelect_object_ca.png_32px-a3_fm_entitySelect_object_ca.png)](offline_stub) Normal object, can be edited
-:   [![a3 fm entitySelect objectDestroyed ca.png](_wikidata_images_thumb_2_2a_a3_fm_entitySelect_objectDestroyed_ca.png_32px-a3_fm_entitySelect_objectDestroyed_ca.png)](offline_stub) Destroyed object, can be edited
-:   [![a3 fm entitySelect objectDisabled ca.png](_wikidata_images_thumb_6_66_a3_fm_entitySelect_objectDisabled_ca.png_32px-a3_fm_entitySelect_objectDisabled_ca.png)](offline_stub) Not in the editing area, cannot be edited
-:   [![a3 fm entitySelect objectPlayer ca.png](_wikidata_images_thumb_5_5e_a3_fm_entitySelect_objectPlayer_ca.png_32px-a3_fm_entitySelect_objectPlayer_ca.png)](offline_stub) Player, cannot be edited
-:   [![a3 fm waypoint ca.png](_wikidata_images_thumb_3_33_a3_fm_waypoint_ca.png_32px-a3_fm_waypoint_ca.png)](offline_stub) Waypoint, can always be edited
+:   [![a3 fm entitySelect object ca.png](offline_stub)](offline_stub) Normal object, can be edited
+:   [![a3 fm entitySelect objectDestroyed ca.png](offline_stub)](offline_stub) Destroyed object, can be edited
+:   [![a3 fm entitySelect objectDisabled ca.png](offline_stub)](offline_stub) Not in the editing area, cannot be edited
+:   [![a3 fm entitySelect objectPlayer ca.png](offline_stub)](offline_stub) Player, cannot be edited
+:   [![a3 fm waypoint ca.png](offline_stub)](offline_stub) Waypoint, can always be edited
 
 ### Editing
 
-Click and drag an entity using ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") to edit it.
+Click and drag an entity using ![Left Mouse Button](offline_stub "Left Mouse Button") to edit it.
 
-:   [![a3 fm curatorMove.png](_wikidata_images_c_ca_a3_fm_curatorMove.png)](offline_stub) Move it around by default. When vehicle crew is selected, it will be moved out of their vehicle.
-:   [![a3 fm curatorMoveZ.png](_wikidata_images_a_a2_a3_fm_curatorMoveZ.png)](offline_stub) Hold `Left Alt` to change the height.
-:   [![a3 fm curatorMoveIn.png](_wikidata_images_0_0f_a3_fm_curatorMoveIn.png)](offline_stub) When a vehicle is under the cursor, selected soldiers are moved inside.
-:   [![a3 fm curatorRotate.png](_wikidata_images_d_d8_a3_fm_curatorRotate.png)](offline_stub) Hold `Left Shift` to rotate it.
-:   [![a3 fm curatorMoveDisabled.png](_wikidata_images_2_21_a3_fm_curatorMoveDisabled.png)](offline_stub) When the entity is outside of the editing area or is being dragged into it, editing is not possible.
+:   [![a3 fm curatorMove.png](offline_stub)](offline_stub) Move it around by default. When vehicle crew is selected, it will be moved out of their vehicle.
+:   [![a3 fm curatorMoveZ.png](offline_stub)](offline_stub) Hold `Left Alt` to change the height.
+:   [![a3 fm curatorMoveIn.png](offline_stub)](offline_stub) When a vehicle is under the cursor, selected soldiers are moved inside.
+:   [![a3 fm curatorRotate.png](offline_stub)](offline_stub) Hold `Left Shift` to rotate it.
+:   [![a3 fm curatorMoveDisabled.png](offline_stub)](offline_stub) When the entity is outside of the editing area or is being dragged into it, editing is not possible.
 
 Some scenarios may limit the editing area. Its borders are visualized in the scene by blue walls and by icons on the map.
 
@@ -99,20 +99,20 @@ Some scenarios may limit the editing area. Its borders are visualized in the sce
 
 When a group (or its member) is selected, you can give it waypoints. They can be created anywhere on the map, no matter where the editing area is.
 
-* Click ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") to place a waypoint (it will replace all existing waypoints).
+* Click ![Right Mouse Button](offline_stub "Right Mouse Button") to place a waypoint (it will replace all existing waypoints).
 * Hold `Left Ctrl` while clicking to add a new waypoint, preserving the existing ones.
 
 Type is based on what you clicked on:
 
-:   [![a3 fm curatorPlaceWaypoint.png](_wikidata_images_3_31_a3_fm_curatorPlaceWaypoint.png)](offline_stub) MOVE having clicked on an empty space
-:   [![a3 fm curatorPlaceWaypointGetIn.png](_wikidata_images_d_d9_a3_fm_curatorPlaceWaypointGetIn.png)](offline_stub) GET IN having clicked on a vehicle
-:   [![a3 fm curatorPlaceWaypointDestroy.png](_wikidata_images_b_bc_a3_fm_curatorPlaceWaypointDestroy.png)](offline_stub) DESTROY having clicked on an enemy
-:   [![a3 fm curatorPlaceWaypointCycle.png](_wikidata_images_1_14_a3_fm_curatorPlaceWaypointCycle.png)](offline_stub) CYCLE when `Left Alt` is held - upon reaching it, the unit will repeat the waypoints from the first one.
+:   [![a3 fm curatorPlaceWaypoint.png](offline_stub)](offline_stub) MOVE having clicked on an empty space
+:   [![a3 fm curatorPlaceWaypointGetIn.png](offline_stub)](offline_stub) GET IN having clicked on a vehicle
+:   [![a3 fm curatorPlaceWaypointDestroy.png](offline_stub)](offline_stub) DESTROY having clicked on an enemy
+:   [![a3 fm curatorPlaceWaypointCycle.png](offline_stub)](offline_stub) CYCLE when `Left Alt` is held - upon reaching it, the unit will repeat the waypoints from the first one.
 
 ### Setting attributes
 
 Scenarios can allow you to set specific entity attributes.  
-Use ![Double Left Mouse Button](_wikidata_images_thumb_a_af_mouse-button-left-double.png_32px-mouse-button-left-double.png "Double Left Mouse Button") on the entity icon or its name in the entity list to open the attributes window.
+Use ![Double Left Mouse Button](offline_stub "Double Left Mouse Button") on the entity icon or its name in the entity list to open the attributes window.
 
 Available attributes can be:
 
@@ -125,15 +125,15 @@ Available attributes can be:
 
 ### Connecting
 
-Hold `Left Ctrl`, click ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on an object and drag the line.
+Hold `Left Ctrl`, click ![Left Mouse Button](offline_stub "Left Mouse Button") on an object and drag the line.
 
 * Release the button on another object to connect them together.
 * Release the button over an empty space to disconnect objects.
 
 Two types of connection exist:
 
-:   [![a3 fm modeUnits.png](_wikidata_images_thumb_2_2c_a3_fm_modeUnits.png_32px-a3_fm_modeUnits.png)](offline_stub)[![a3 fm modeGroups.png](_wikidata_images_thumb_b_b0_a3_fm_modeGroups.png_32px-a3_fm_modeGroups.png)](offline_stub) Grouping - when Units or Groups modes are selected, you can group them together. Works only with AI units (e.g. soldiers or manned vehicles)
-:   [![a3 fm modeModules.png](_wikidata_images_thumb_2_23_a3_fm_modeModules.png_32px-a3_fm_modeModules.png)](offline_stub) Syncing - when Modules mode is selected, objects are synchronized. Some modules may require synchronization to affected objects.
+:   [![a3 fm modeUnits.png](offline_stub)](offline_stub)[![a3 fm modeGroups.png](offline_stub)](offline_stub) Grouping - when Units or Groups modes are selected, you can group them together. Works only with AI units (e.g. soldiers or manned vehicles)
+:   [![a3 fm modeModules.png](offline_stub)](offline_stub) Syncing - when Modules mode is selected, objects are synchronized. Some modules may require synchronization to affected objects.
 
 ### Editing (Advanced)
 
@@ -151,15 +151,15 @@ Zeus can place new entities in the scene:
 
 * Select editing mode
 
-:   [![a3 fm modeUnits.png](_wikidata_images_thumb_2_2c_a3_fm_modeUnits.png_32px-a3_fm_modeUnits.png)](offline_stub) Objects (soldier, vehicles and objects, can be placed only in the editing area)
-:   [![a3 fm modeGroups.png](_wikidata_images_thumb_b_b0_a3_fm_modeGroups.png_32px-a3_fm_modeGroups.png)](offline_stub) Groups of objects
-:   [![a3 fm modeModules.png](_wikidata_images_thumb_2_23_a3_fm_modeModules.png_32px-a3_fm_modeModules.png)](offline_stub) Modules (systems like artillery strikes, respawn points, weather settings, ...). Can usually be placed anywhere.
-:   [![a3 fm modeMarkers.png](_wikidata_images_thumb_e_e9_a3_fm_modeMarkers.png_32px-a3_fm_modeMarkers.png)](offline_stub) Markers (visible to every player, can be placed anywhere for free)
+:   [![a3 fm modeUnits.png](offline_stub)](offline_stub) Objects (soldier, vehicles and objects, can be placed only in the editing area)
+:   [![a3 fm modeGroups.png](offline_stub)](offline_stub) Groups of objects
+:   [![a3 fm modeModules.png](offline_stub)](offline_stub) Modules (systems like artillery strikes, respawn points, weather settings, ...). Can usually be placed anywhere.
+:   [![a3 fm modeMarkers.png](offline_stub)](offline_stub) Markers (visible to every player, can be placed anywhere for free)
 
 * Pick a side.
 * Select an entity to place.
-* Click ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") on the ground to place the entity.
-* Hold `Left Ctrl` while clicking ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") to continue with placement afterwards.
+* Click ![Left Mouse Button](offline_stub "Left Mouse Button") on the ground to place the entity.
+* Hold `Left Ctrl` while clicking ![Left Mouse Button](offline_stub "Left Mouse Button") to continue with placement afterwards.
 
 Object cost is previewed on the resources bar at the top of the screen. Entities which are too expensive are greyed out and cannot be placed.
 

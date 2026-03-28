@@ -53,7 +53,7 @@ Instead, use the **MLOD** road model supplied with the **RC3 Tools Release**.
   + Terrain size is set automatically to **5120 x 5120** (m^2).
   + ***Satellite Grid*** field > press ***"Calculator"*** button and **Satellite grid calculator** dialog appears. Input image size corresponding to size of big surface texture you are going to import later. If 1 pixel of raster corresponds to 1 sq. meter, it is possible to set **5120**, stick to default values in the rest of editable cases (***Segment size*** and ***Segment overlap***). **Calculator** fills in necessary values. Press **Apply proposed** and **Close** buttons.
   + Set 40 x 40 meters value in **Texture Layers**. It is the size of square into which the detailed textures are mapped.  
-    [![project parameters.jpg](_wikidata_images_thumb_3_32_project_parameters.jpg_200px-project_parameters.jpg)](offline_stub) [![satellite grid calculator.jpg](_wikidata_images_thumb_8_85_satellite_grid_calculator.jpg_200px-satellite_grid_calculator.jpg)](offline_stub)
+    [![project parameters.jpg](offline_stub)](offline_stub) [![satellite grid calculator.jpg](offline_stub)](offline_stub)
 
     ⚠
 
@@ -86,7 +86,7 @@ Sometimes it is handy to make raw terrain in **Visitor** and later smooth or alt
 * Now the terrain was imported. To check it, turn on **Show contours** icon and change contour range using **Actual preferences** icon, where it is possible to set contour interval and minimum contour (both in meters).
 * Colours of sea, terrain elevations and contours can be set in **View** > **Define configuration** (`Ctrl` + `F`) in **Colors - height** tab.
 * Visible terrain elements can be set in **View** > **View settings**, (`Ctrl` + `Q`) or directly by the buttons in main toolbar.  
-  [![view settings.jpg](_wikidata_images_thumb_2_26_view_settings.jpg_200px-view_settings.jpg)](offline_stub) [![view settings toolbar.jpg](_wikidata_images_d_d2_view_settings_toolbar.jpg)](offline_stub)
+  [![view settings.jpg](offline_stub)](offline_stub) [![view settings toolbar.jpg](offline_stub)](offline_stub)
 
   ⚠
 
@@ -130,17 +130,17 @@ After import, you should see **Layers** folder in the terrain's working director
 it is not necessary to delete its content when you regenerate the textures, Visitor is capable to regenerate and replace only changed parts.
 All the new PNGs should be converted to PAAs when Buldozer is started. Before you do so, it is recommended to save the project since it bears actual UV coordinates for the segments.
 
-[![](_wikidata_images_thumb_2_2a_SurfaceMapLegend.png_600px-SurfaceMapLegend.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Content of MapLegend. Visitor uses only first row of pixels as RGB reference, rest of file does not have any function.
 
-* [![Mask for detailed surfaces in Corazol](_wikidata_images_thumb_2_22_Jnn_corazol_mask.jpg_120px-Jnn_corazol_mask.jpg)](offline_stub "Mask for detailed surfaces in Corazol")
+* [![Mask for detailed surfaces in Corazol](offline_stub)](offline_stub "Mask for detailed surfaces in Corazol")
 
   Mask for detailed surfaces in Corazol
-* [![Satellite texture for the same area](_wikidata_images_thumb_1_1d_Jnn_corazol_satellite.jpg_120px-Jnn_corazol_satellite.jpg)](offline_stub "Satellite texture for the same area")
+* [![Satellite texture for the same area](offline_stub)](offline_stub "Satellite texture for the same area")
 
   Satellite texture for the same area
-* [![Overview of game data](_wikidata_images_thumb_e_e7_Jnn_corazol_ingamemask.jpg_120px-Jnn_corazol_ingamemask.jpg)](offline_stub "Overview of game data")
+* [![Overview of game data](offline_stub)](offline_stub "Overview of game data")
 
   Overview of game data
 
@@ -249,24 +249,24 @@ Deleting object templates from the list is only possible if none of those object
 
 In **Defined Objects** window, it is possible to change name, draw properties and size of randomization, pitch and facing of selected object.
 
-[![](_wikidata_images_thumb_3_3b_Objects_definition.jpg_200px-Objects_definition.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Objects definition
 
 ### Inserting objects on the terrain
 
-* Choose an object: **View** menu > **Panel of objects** command. Window appear, select the category of objects from drop-down list then select object and insert it with a ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") click on the terrain.
-* Select inserted object by ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") click. It can be edited further:
+* Choose an object: **View** menu > **Panel of objects** command. Window appear, select the category of objects from drop-down list then select object and insert it with a ![Left Mouse Button](offline_stub "Left Mouse Button") click on the terrain.
+* Select inserted object by ![Left Mouse Button](offline_stub "Left Mouse Button") click. It can be edited further:
   + Delete (`Del` key)
   + Move by dragging by mouse
-  + Change its properties (**Object properties**), accessed by ![Double Left Mouse Button](_wikidata_images_thumb_a_af_mouse-button-left-double.png_32px-mouse-button-left-double.png "Double Left Mouse Button") or `Return ↵` key. It is possible to change:
+  + Change its properties (**Object properties**), accessed by ![Double Left Mouse Button](offline_stub "Double Left Mouse Button") or `Return ↵` key. It is possible to change:
     - Object position
     - Rotate selected object
     - Elevation relative to surface (meters)
     - Object size (%)
-* By dragging over objects while holding ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button"), multiple objects can be selected. If CTRL/SHIFT is held, objects are added/subtracted from selection.
+* By dragging over objects while holding ![Left Mouse Button](offline_stub "Left Mouse Button"), multiple objects can be selected. If CTRL/SHIFT is held, objects are added/subtracted from selection.
 
-[![](_wikidata_images_thumb_b_b7_Object_properties.jpg_200px-Object_properties.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Object properties
 
@@ -278,7 +278,7 @@ If you place mouse cursor over object and press `O`, object will be highlighted 
 
 * If the panel is not visible, it can be activated by **View** > **Named Selections Panel**.
 * When objects are selected, it is possible to make named selection of them, which can be hidden, locked etc. separately.
-* Context menu for named selections can be activated by ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") click in list of selections.
+* Context menu for named selections can be activated by ![Right Mouse Button](offline_stub "Right Mouse Button") click in list of selections.
 
 ## Editing terrain and objects in Buldozer
 
@@ -286,7 +286,7 @@ Start Buldozer: **Project** menu > **Connect to Buldozer** command (`Ctrl` + `F7
 When Buldozer is started for the first time or you change any textures (regenerating satellite segments, altering objects textures), it will converting all PNGs or TGAs to PAA format, which may take a while.
 If the application does not respond, do not try to terminate it, let it finish its job.
 
-[![](_wikidata_images_thumb_9_97_Terrain_editing.jpg_200px-Terrain_editing.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Editing terrain in Buldozer
 
@@ -296,8 +296,8 @@ Editing terrain in Buldozer
 * Camera rotation is controlled by numpad (`NUM 2`, `NUM 4`, `NUM 6`, `NUM 8`).
 * Zoom of camera relative to cursor is handled by `NUM +` (zoom in) and `NUM -` (zoom out) keys.
 * Default distance of camera from cursor is restored by the `NUM 5` key .
-* ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") selects object (if you select objects in Visitor, they are selected in Buldozer as well).
-* Objects are rotated by holding ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") and dragging mouse sideways. Origin of rotation is defined by the box cursor's position.
+* ![Left Mouse Button](offline_stub "Left Mouse Button") selects object (if you select objects in Visitor, they are selected in Buldozer as well).
+* Objects are rotated by holding ![Right Mouse Button](offline_stub "Right Mouse Button") and dragging mouse sideways. Origin of rotation is defined by the box cursor's position.
 * '`⇧ Shift` accelerates camera rotation and cursor movement.
 * Use `H` to turn on/off arrow marking closest terrain vertex.
 * Use `N` to turn on/off the FLIR Filter.

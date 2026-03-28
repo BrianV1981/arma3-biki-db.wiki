@@ -1,8 +1,8 @@
-(Redirected from [Arma 3 Cars Config Guidelines](index "Arma 3 Cars Config Guidelines"))  
+(Redirected from [Arma 3 Cars Config Guidelines](offline_stub "Arma 3 Cars Config Guidelines"))  
 
 Categories: [ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
-[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Important:**  
  Please be aware of the [Arma 3: Modding License](Arma_3__Modding_License "Arma 3: Modding License").
@@ -22,11 +22,11 @@ Categories: [ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed 
   + There needs to be a lod (4e13) consisting of convex components as simple as possible, some 60 faces shall be sufficient for most cars
     - Current public Oxygen version doesn't support showing correct name of this lod and displays only Geometry instead. Don't be afraid of having two geometries, it is going to be fixed with new tools.
   + Just the main body of car should be in this lod, wheels are added by engine later
-    - [![physx lod.jpg](_wikidata_images_thumb_6_69_physx_lod.jpg_400px-physx_lod.jpg)](offline_stub)
+    - [![physx lod.jpg](offline_stub)](offline_stub)
 * Memory lod
   + There should be an axis for each wheel named *wheel_X_Y_axis* (X is position of wheel from front, Y is 1 for left and 2 for right), the name is defined in selected wheel as **center**
   + There should be a point at the edge of each wheel named *wheel_X_Y_bound* which is used to determine wheel radius (distance from wheel axis is used for this) - there is no other need than placing the point at the edge, even memory points for tracks could be used for this, the name is defined in selected wheel as **boundary**
-    - [![physx bound.jpg](_wikidata_images_thumb_7_7a_physx_bound.jpg_400px-physx_bound.jpg)](offline_stub)
+    - [![physx bound.jpg](offline_stub)](offline_stub)
   + Mirrors and screens should have their camera position defined in *pipX_pos* and direction in *pipX_dir* - parameters **pointPosition** and **pointDirection** in class RenderTargets
   + Reflectors should have their position defined in *LightCarHeadYXX* (Y is a side - R/L, XX is a number) and direction defined in *LightCarHeadYXX_end*
 * Mirrors and screens should have RTT texture: #(argb,256,512,1)r2t(rendertargetX,1.0) - where X in rendertarget should be a number corresponding to the renderTarget memory point.
@@ -677,7 +677,7 @@ class Turrets : Turrets
   };
   ```
 * **Model**  
-  [![plateNumber objectBuilder.jpeg](_wikidata_images_thumb_5_50_plateNumber_objectBuilder.jpeg_400px-plateNumber_objectBuilder.jpeg)](offline_stub)
+  [![plateNumber objectBuilder.jpeg](offline_stub)](offline_stub)
 * **Root config**
 
   ```
@@ -725,7 +725,7 @@ class Turrets : Turrets
   };
   ```
 * **End result**  
-  [![plateNumber endResult.jpeg](_wikidata_images_thumb_7_78_plateNumber_endResult.jpeg_400px-plateNumber_endResult.jpeg)](offline_stub)
+  [![plateNumber endResult.jpeg](offline_stub)](offline_stub)
 
 #### Scripting commands for plate numbers:
 

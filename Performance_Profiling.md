@@ -93,9 +93,9 @@ Example:
 | --- | --- |
 | <diag_captureSlowFrame> ["total", "50fps"]; <diag_captureSlowFrame> ["total", "0.02s"]; <diag_captureSlowFrame> ["total", "20ms"]; | <diag_captureSlowFrame> ["total", "30fps"]; <diag_captureSlowFrame> ["total", "0.033s"]; <diag_captureSlowFrame> ["total", "33ms"]; |
 
-* [![Performance Profiling 01.png](_wikidata_images_thumb_f_fc_Performance_Profiling_01.png_120px-Performance_Profiling_01.png)](offline_stub)
-* [![Performance Profiling 02.png](_wikidata_images_thumb_7_79_Performance_Profiling_02.png_120px-Performance_Profiling_02.png)](offline_stub)
-* [![Performance Profiling 03.png](_wikidata_images_thumb_8_89_Performance_Profiling_03.png_120px-Performance_Profiling_03.png)](offline_stub)
+* [![Performance Profiling 01.png](offline_stub)](offline_stub)
+* [![Performance Profiling 02.png](offline_stub)](offline_stub)
+* [![Performance Profiling 03.png](offline_stub)](offline_stub)
 
 ## Duration Parameter
 
@@ -495,10 +495,10 @@ Advanced info:
 
 * [diag_captureFrame](diag_captureFrame "diag captureFrame")
 * [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame")
-* [diag_logSlowFrame](diag_logSlowFrame "diag logSlowFrame") - not available in Arma 3. Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") with **toFile** parameter can log to file as alternative.
+* [diag_logSlowFrame](diag_logSlowFrame "diag logSlowFrame") - not available in Arma 3. Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") with **toFile** parameter can log to file as alternative.
 * [diag_captureFrameToFile](diag_captureFrameToFile "diag captureFrameToFile")
 
-[![](_wikidata_images_thumb_7_70_Performance_Profiling_04.png_300px-Performance_Profiling_04.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 diag_captureFrame sample output with custom subtree
 

@@ -1,8 +1,8 @@
 Categories: [Introduced with Arma 3 version 1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 marksmen logo.png](_wikidata_images_thumb_8_84_arma3_marksmen_logo.png_250px-arma3_marksmen_logo.png)](offline_stub)
+[![arma3 marksmen logo.png](offline_stub)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")  
+Introduced with: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")  
 Released: Apr 08, 2015
 
 ### Introduction
@@ -27,10 +27,10 @@ Marksmen is a Paid DLC for Arma 3 that was announced on 1st May 2014.
 
 ### Gallery
 
-* [![CTRG DMR v6 prototype.jpg](_wikidata_images_thumb_5_50_CTRG_DMR_v6_prototype.jpg_184px-CTRG_DMR_v6_prototype.jpg)](offline_stub)
-* [![a3 marksmen 1.jpg](_wikidata_images_thumb_d_d6_a3_marksmen_1.jpg_192px-a3_marksmen_1.jpg)](offline_stub)
-* [![marksmen missions modes header.jpg](_wikidata_images_thumb_3_3f_marksmen_missions_modes_header.jpg_240px-marksmen_missions_modes_header.jpg)](offline_stub)
-* [![scopes header.jpg](_wikidata_images_thumb_a_af_scopes_header.jpg_240px-scopes_header.jpg)](offline_stub)
+* [![CTRG DMR v6 prototype.jpg](offline_stub)](offline_stub)
+* [![a3 marksmen 1.jpg](offline_stub)](offline_stub)
+* [![marksmen missions modes header.jpg](offline_stub)](offline_stub)
+* [![scopes header.jpg](offline_stub)](offline_stub)
 
 Trailer
 

@@ -1,6 +1,6 @@
 Category: [Eden Editor: Interface](offline_stub "Category:Eden Editor: Interface")
 
-[![3den objectCategorization.png](_wikidata_images_6_6a_3den_objectCategorization.png)](offline_stub)
+[![3den objectCategorization.png](offline_stub)](offline_stub)
 
 The **Asset Browser** shows all available assets which can be placed in the scenario, sorted into various lists. When unofficial addons are installed, assets added by them are listed as well.
 
@@ -18,8 +18,8 @@ The **Asset Browser** shows all available assets which can be placed in the scen
 3. **Search** - search the asset tree.
    * Use class prefix to search by class name (e.g., class B_Soldier)
    * Use mod prefix to search by mod name (e.g., mod kart). This can also be done via the dropdown menu (not shown in the image)
-   * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Use * and ? for wildcard matching (e.g., house*ruin)
-   * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Prefix by / to search with a Regular Expression (e.g., /(Brick)
+   * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Use * and ? for wildcard matching (e.g., house*ruin)
+   * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Prefix by / to search with a Regular Expression (e.g., /(Brick)
 4. **List** - List of actual assets, further divided by up to two layers of categorization.
    * You can use the search field to filter the list by specific asset name.
    * Entities are indicated by an icon. Category folders don't have one.

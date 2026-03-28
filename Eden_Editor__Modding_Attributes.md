@@ -1,4 +1,4 @@
-(Redirected from [Eden Editor: Modding Attributes](index "Eden Editor: Modding Attributes"))  
+(Redirected from [Eden Editor: Modding Attributes](offline_stub "Eden Editor: Modding Attributes"))  
 
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
@@ -25,7 +25,7 @@ Attributes are configured and presented in the following structure:
 
     :   └ **Attribute** - setting itself, represented by tailored user interface.
 
-[![3den editAttributes.jpg](_wikidata_images_thumb_c_c4_3den_editAttributes.jpg_640px-3den_editAttributes.jpg)](offline_stub)
+[![3den editAttributes.jpg](offline_stub)](offline_stub)
 
 ## Configuration
 
@@ -319,7 +319,7 @@ class ENH_MarkerShape
 };
 ```
 
-In this example, the attribute will only show for markers of type area. This filtering was not possible prior to [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22").
+In this example, the attribute will only show for markers of type area. This filtering was not possible prior to [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22").
 
 ### Validation
 

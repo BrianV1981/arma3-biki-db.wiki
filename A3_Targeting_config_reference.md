@@ -1,6 +1,6 @@
-(Redirected from [A3 Targeting config reference](index "A3 Targeting config reference"))  
+(Redirected from [A3 Targeting config reference](offline_stub "A3 Targeting config reference"))  
 
-Category: [Arma 3: Reference Lists](Category_Arma_3__Reference_Lists "Category:Arma 3: Reference Lists")
+Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
 ⓘ
 
@@ -335,7 +335,7 @@ weaponLockSystem = "2+4"; // Lock types can be combined (in this case, IR and La
 
 #### ballisticsComputer
 
-[![](_wikidata_images_thumb_f_f7_ballisticsComputer.jpg_300px-ballisticsComputer.jpg)](File_ballisticsComputer.jpg)
+[![](offline_stub)](File_ballisticsComputer.jpg)
 
 Fire control and aids
 
@@ -729,7 +729,7 @@ class pilotCamera
  };
 ```
 
-Related commands: [Command Group: Pilot Camera](Category_Command_Group__Pilot_Camera "Category:Command Group: Pilot Camera")
+Related commands: [Command Group: Pilot Camera](offline_stub "Category:Command Group: Pilot Camera")
 
 ### R
 
@@ -764,7 +764,7 @@ radarTargetSize = 2.0 // maximum value, vehicle can be detected at 2x the sensor
 
 #### radarType
 
-[![](_wikidata_images_thumb_3_37_Arma3radarTargetTypes.png_150px-Arma3radarTargetTypes.png)](File_Arma3radarTargetTypes.png)
+[![](offline_stub)](File_Arma3radarTargetTypes.png)
 
 Old Radar and targets indication
 
@@ -821,7 +821,7 @@ reportOwnPosition = true;
 
 #### showAllTargets
 
-[![](_wikidata_images_thumb_c_cd_showAllTargets.png_150px-showAllTargets.png)](File_showAllTargets.png)
+[![](offline_stub)](File_showAllTargets.png)
 
 showAllTargets indication
 
@@ -839,7 +839,7 @@ showAllTargets = 4; //LockLaser, show only targets from laser spot tracker (lase
 
 #### showCrewAim
 
-[![](_wikidata_images_thumb_3_3f_showCrewAim.jpg_300px-showCrewAim.jpg)](File_showCrewAim.jpg)
+[![](offline_stub)](File_showCrewAim.jpg)
 
 showCrewAim indication
 
@@ -893,6 +893,6 @@ visualTargetSize = 2.0; // maximum value, vehicle can be detected at 2x the sens
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Targeting_Config_Reference&oldid=373259>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Arma 3: Reference Lists](Category_Arma_3__Reference_Lists "Category:Arma 3: Reference Lists")
+* [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")

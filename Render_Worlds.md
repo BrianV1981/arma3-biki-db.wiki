@@ -17,9 +17,9 @@ Description:
 :   We have added three Render Worlds that may be used to take pictures or video that needs some keying to add some different scene. They need to be copied into the standard distribution and added as a mod to work correctly in game. Each one of them is of different color, the default one is white while green/blue one is obviously green/blue respectively. You can access it like any other maps, from the mission editor.
       
       
-    [![A3 renderWhite.jpg](/wikidata/images/thumb/d/d4/A3_renderWhite.jpg/300px-A3_renderWhite.jpg)](offline_stub)
-    [![A3 renderGreen.jpg](/wikidata/images/thumb/0/09/A3_renderGreen.jpg/300px-A3_renderGreen.jpg)](offline_stub)
-    [![A3 renderBlue.jpg](/wikidata/images/thumb/9/96/A3_renderBlue.jpg/300px-A3_renderBlue.jpg)](offline_stub)
+    [![A3 renderWhite.jpg](offline_stub)](offline_stub)
+    [![A3 renderGreen.jpg](offline_stub)](offline_stub)
+    [![A3 renderBlue.jpg](offline_stub)](offline_stub)
 
 Notes:
 :   Copy the RenderWorlds directory located in the Arma 3 Tools folder into the root of your Arma 3 directory to use them. Alternatively use [mapFolders](mapFolders "mapFolders") from [Arma 3 Tools](offline_stub "Category:Arma 3: Official Tools").

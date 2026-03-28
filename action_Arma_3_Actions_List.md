@@ -1,4 +1,4 @@
-(Redirected from [action/Arma 3 Actions List](index "action/Arma 3 Actions List"))  
+(Redirected from [action/Arma 3 Actions List](offline_stub "action/Arma 3 Actions List"))  
 
 Category: [Actions](offline_stub "Category:Actions")
 

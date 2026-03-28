@@ -263,7 +263,7 @@ Directory must not contain a leading \
 
 ## MPCampaign Display
 
-[![arma3-mpcampaigndisplayapex-example-filled.png](_wikidata_images_2_24_arma3-mpcampaigndisplayapex-example-filled.png)](offline_stub)
+[![arma3-mpcampaigndisplayapex-example-filled.png](offline_stub)](offline_stub)
 
 **Defining Values**
 

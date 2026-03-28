@@ -1,12 +1,12 @@
-(Redirected from [AI Sub-skills](index "AI Sub-skills"))  
+(Redirected from [AI Sub-skills](offline_stub "AI Sub-skills"))  
 
-Category: [AI](Category_AI "Category:AI")
+Category: [AI](offline_stub "Category:AI")
 
 ⓘ
 
 Some information on this page were not confirmed by Bohemia Interactive!
 
-[![](_wikidata_images_thumb_a_a5_AI_skill_and_level.png_300px-AI_skill_and_level.png)](File_AI_skill_and_level.png)
+[![](offline_stub)](File_AI_skill_and_level.png)
 
 AI skill/level/final skill
 
@@ -20,7 +20,7 @@ Additionally each sub-skill is then interpolated with the values set in CfgAISki
 
 ### Players
 
-[![](_wikidata_images_thumb_e_e8_A3_AISkill_Options.jpg_300px-A3_AISkill_Options.jpg)](File_A3_AISkill_Options.jpg)
+[![](offline_stub)](File_A3_AISkill_Options.jpg)
 
 Difficulty Menu
 
@@ -34,9 +34,9 @@ Changing the AI difficulty settings during a scenario will have no effect until 
 
 ### Scenario Designers
 
-[![](_wikidata_images_thumb_f_f9_A3_AISkill_EdenEditor.jpg_300px-A3_AISkill_EdenEditor.jpg)](File_A3_AISkill_EdenEditor.jpg)
+[![](offline_stub)](File_A3_AISkill_EdenEditor.jpg)
 
-Skill setting in [Eden Editor](Category_Eden_Editor "Category:Eden Editor")
+Skill setting in [Eden Editor](offline_stub "Category:Eden Editor")
 
 * A scenario designer has four ways to influence the AI skill:
   + By changing the skill slider in [Eden Editor](Eden_Editor__Object#attributes-eden-editor-object) for each individual unit.
@@ -76,7 +76,7 @@ They can be changed by a mod for example.
 
 ### Example
 
-[![](_wikidata_images_thumb_b_b0_CfgAISkill.jpg_300px-CfgAISkill.jpg)](File_CfgAISkill.jpg)
+[![](offline_stub)](File_CfgAISkill.jpg)
 
 Interpolation with vanilla A3 CfgAISkill
 
@@ -140,6 +140,6 @@ spotTime[] = { 0, 0, 1, 1 };
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_AI_Skill&oldid=364214>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [AI](Category_AI "Category:AI")
+* [AI](offline_stub "Category:AI")

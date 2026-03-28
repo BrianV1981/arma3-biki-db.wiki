@@ -4,7 +4,7 @@ Category: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoin
 
 First, see if your problem is discussed in detail either on this FAQ, on Codemasters' [official OFP FAQ](http://www.codemasters.com/support/faqs.php?gameid=14) or on BIS's *troubleshooting FAQ* (dead link).
 
-Next, send an email to [Problem Codemasters' customer service](mailto_custservice_codemasters.com_subject_OFP). Unlike many other PC game companies, Codemasters will usually respond within 24 to 48 hours. Make sure you provide a detailed explanation of the problem and an accurate description of your system's hardware and software specifications. Be clear and don't mince words.
+Next, send an email to [Problem Codemasters' customer service](offline_stub). Unlike many other PC game companies, Codemasters will usually respond within 24 to 48 hours. Make sure you provide a detailed explanation of the problem and an accurate description of your system's hardware and software specifications. Be clear and don't mince words.
 
 If you cannot find anything on this FAQ, on Codemasters' [official OFP FAQ](http://www.codemasters.com/support/faqs.php?gameid=14) or by searching the *forums* (dead link), and Codemasters' customer service has not resolved the problem, then post a new thread on the forum of your choice and explain that you've been through all the loops but still have come up empty-handed. This ought to generate the minimal amount of pity required for a reply from someone with a reasonable response.
 
@@ -228,7 +228,7 @@ Some owners of legitimate original OFP CDs are afraid that the FADE copy protect
 
 BIS and CM have stated that these are the major aspects of FADE technology and they are triggered by using counterfeit versions of the game, no-CD cracks, trainers or cheats. The solution is to only use the original retail version of OFP as installed from the CD, as well as applying only original upgrades and patches from official OFP web sites.
 
-However, there have been recent complaints by OFP customers with legitimate copies of OFP who are nevertheless getting this message or other symptoms that appear to be FADE related and are unable to play OFP. If you're one of these legitimate customers, contact CM's customer service by [have a legal copy of OFP but I'm getting the FADE message email](mailto_custservice_codemasters.com_subject_I).
+However, there have been recent complaints by OFP customers with legitimate copies of OFP who are nevertheless getting this message or other symptoms that appear to be FADE related and are unable to play OFP. If you're one of these legitimate customers, contact CM's customer service by [have a legal copy of OFP but I'm getting the FADE message email](offline_stub).
 
 ## When installing or upgrading OFP, I get CRC/ checksum errors on PBO or other OFP files!
 
@@ -252,7 +252,7 @@ After going through all of the above and still not having any luck, OFP player C
 
 ## Whenever I try running OFP I get an error message that says "no entry config.bin.CfgWorlds" or something similar.
 
-This was reported by several players after upgrading to OFP version 1.10. There's a possibility that the config.bin file in OFP's BIN directory has been corrupted. You could download a new copy of the [config.bin file](ftp___downloads.codemasters.com_patch_ofp_config.zip) but you should opt to upgrade to the latest version of OFP instead.
+This was reported by several players after upgrading to OFP version 1.10. There's a possibility that the config.bin file in OFP's BIN directory has been corrupted. You could download a new copy of the [config.bin file](offline_stub) but you should opt to upgrade to the latest version of OFP instead.
 
 If you have upgraded and still have this problem, there are some users out there who claim that they resolved this by simply running the OFP preferences program and clicking on the AUTODETECT button. Doesn't hurt to try, does it?
 
@@ -332,7 +332,7 @@ A workaround for this issue was implemented in the OFP: Resistance version 1.85 
 
 ## I'm getting a message "Data File Read error (obloha.p3d)" after applying an upgrade patch.
 
-Try downloading the upgrade patch again and reinstall. If you are upgrading to version 1.10, download the 1.10 ultimate upgrade from here. If that fails, contact Codemasters [customer service](mailto_custservice_codemasters.com) for assistance.
+Try downloading the upgrade patch again and reinstall. If you are upgrading to version 1.10, download the 1.10 ultimate upgrade from here. If that fails, contact Codemasters [customer service](offline_stub) for assistance.
 
 ## I'm getting a file error message when installing an upgrade patch.
 
@@ -608,7 +608,7 @@ So first make sure the the standalone server program is the same version as the 
 
 Next, make sure that the server EXE file is located in OFP's base directory and nowhere else.
 
-If you still receive this error after verifying the sever EXE file's version number and location, you should contact [Dedicated Server Error BIS support](mailto_support_bistudio.com_subject_OFP) about it. In the meantime, you can tentatively bypass the problem by running OFP's main game executable program, OPERATIONFLASHPOINT.EXE, with the -server argument and with the original CD in the CD drive.
+If you still receive this error after verifying the sever EXE file's version number and location, you should contact [Dedicated Server Error BIS support](offline_stub) about it. In the meantime, you can tentatively bypass the problem by running OFP's main game executable program, OPERATIONFLASHPOINT.EXE, with the -server argument and with the original CD in the CD drive.
 
 ## Installing Red Hammer from the OFP Gold CD downgraded me from version 1.40/1.42 back to 1.30!
 

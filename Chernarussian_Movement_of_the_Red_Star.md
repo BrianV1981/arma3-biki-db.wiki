@@ -64,10 +64,10 @@ Most of the ChDKZ' vehicles and equipment were either stolen from the Chernaruss
 
 ## Main Characters
 
-* [!['Akula' Lopotev](/wikidata/images/thumb/3/32/Arma2_lopotev.jpg/120px-Arma2_lopotev.jpg)](offline_stub "'Akula' Lopotev")
+* [!['Akula' Lopotev](offline_stub)](offline_stub "'Akula' Lopotev")
 
   'Akula' Lopotev
-* [![Mikola Bardak](/wikidata/images/thumb/8/8b/Arma2_bardak.jpg/120px-Arma2_bardak.jpg)](offline_stub "Mikola Bardak")
+* [![Mikola Bardak](offline_stub)](offline_stub "Mikola Bardak")
 
   Mikola Bardak
 

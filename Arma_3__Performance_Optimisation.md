@@ -17,13 +17,13 @@ Arma 3 performance has always been a great interrogation topic. This page brings
 
 ## Video Options
 
-* [![General](_wikidata_images_thumb_e_ed_arma3_video_options_general.png_433px-arma3_video_options_general.png)](offline_stub "General")
+* [![General](offline_stub)](offline_stub "General")
 
   **[General](#general)**
-* [![Display](_wikidata_images_thumb_b_b8_arma3_video_options_display.png_433px-arma3_video_options_display.png)](offline_stub "Display")
+* [![Display](offline_stub)](offline_stub "Display")
 
   **[Display](#display)**
-* [![AA & PP](_wikidata_images_thumb_5_57_arma3_video_options_aanpp.png_433px-arma3_video_options_aanpp.png)](offline_stub "AA & PP")
+* [![AA & PP](offline_stub)](offline_stub "AA & PP")
 
   **[AA & PP](#aa--pp)**
 

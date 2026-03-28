@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
 
 Hover & click on the images for description
 
@@ -16,8 +16,8 @@ Syntax:
 :   vector1 vectorCos vector2
 
 Parameters:
-:   vector1: [Array](Array "Array") - vector 3D or 2D ([![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") the z coordinate is defaulted to 0)
-:   vector2: [Array](Array "Array") - vector 3D or 2D ([![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") the z coordinate is defaulted to 0)
+:   vector1: [Array](Array "Array") - vector 3D or 2D ([![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") the z coordinate is defaulted to 0)
+:   vector2: [Array](Array "Array") - vector 3D or 2D ([![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") the z coordinate is defaulted to 0)
 
 Return Value:
 :   [Number](Number "Number")
@@ -41,7 +41,7 @@ See also:
 :   Posted on 28 Jun, 2014
 
 [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5")
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22") Algorithm:
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22") Algorithm:
 
     Vector1 [=](a___b) [x1,y1,z1]; Vector2 [=](a___b) [x2,y2,z2];
     Result [=](a___b) ((x1 [*](a___b) x2) [+](_) (y1 [*](a___b) y2) [+](_) (z1 [*](a___b) z2))[/](a___b)((<sqrt> (x1 [^](a___b) 2 [+](_) y1 [^](a___b) 2 [+](_) z1 [^](a___b) 2))[*](a___b)(<sqrt> (x2 [^](a___b) 2 [+](_) y2 [^](a___b) 2 [+](_) z2 [^](a___b) 2)));

@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
@@ -9,7 +9,7 @@ Description:
 
     ⓘ
 
-    Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") this command also returns the IDs of [Eden Entities](Eden_Entity "Eden Entity") of type Object, Trigger, Group and Logic during [preview](is3DENPreview "is3DENPreview").
+    Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") this command also returns the IDs of [Eden Entities](Eden_Entity "Eden Entity") of type Object, Trigger, Group and Logic during [preview](is3DENPreview "is3DENPreview").
 
 Groups:
 :   [Eden Editor](offline_stub "Category:Command Group: Eden Editor")

@@ -1,6 +1,6 @@
 Category: [SPEX - Spearhead Extended](offline_stub "Category:SPEX - Spearhead Extended")
 
-[![](_wikidata_images_thumb_e_e4_spex_utah_beach_picturemap_ca.jpg_400px-spex_utah_beach_picturemap_ca.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Satellite Image
 

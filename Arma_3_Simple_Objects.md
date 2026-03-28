@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Simple Objects](index "Arma 3 Simple Objects"))  
+(Redirected from [Arma 3 Simple Objects](offline_stub "Arma 3 Simple Objects"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -77,7 +77,7 @@ But we cannot obviously create everything out of the Super-Simple Objects. So kn
 Table below shows aggregated results for each major simulation type in comparison to clean-scene framerate.
 There you can see % framerate drop that 400 of simulated, disabled, simple and super simple objects on scene cause.
 
-[![SimpleObject PerformanceChart.png](_wikidata_images_thumb_9_96_SimpleObject_PerformanceChart.png_1000px-SimpleObject_PerformanceChart.png)](offline_stub)
+[![SimpleObject PerformanceChart.png](offline_stub)](offline_stub)
 
 ### Benchmark Details
 

@@ -45,7 +45,7 @@ Whenever you are preparing to fire an AT shot, ensure that the backblast area of
 #### C.Q.B. Sights
 
 user  
-[![ACE Keys2.jpg](_wikidata_images_f_fe_ACE_Keys2.jpg)](File_ACE_Keys2.jpg)  
+[![ACE Keys2.jpg](offline_stub)](File_ACE_Keys2.jpg)  
 config
 
 Certain optics have a CQB sight on top to give the soldier the ability to quickly target enemies at close range. ACE has this modeled in per Real Life specs
@@ -101,7 +101,7 @@ If you have a machine gun you will see a "Mount Machine Gun" option in your acti
 
 *The interact menu removes the need to use the action menu for many of the common functions involving player interaction with objects. The menu is opened with a single action menu selection that gives access to the other available options.*
 
-[![Interact.jpg](_wikidata_images_e_e9_Interact.jpg)](File_Interact.jpg)
+[![Interact.jpg](offline_stub)](File_Interact.jpg)
 
 Loading Machine Guns
 
@@ -135,7 +135,7 @@ Some of the newer and more modern armored vehicles in the BLUFOR and REDFOR armo
 This digital compass will give the correct bearing for all vehicle turrets, which speeds up target locating and in-vehicle communications.
   
   
-[![Ace bearing.jpg](_wikidata_images_a_a5_Ace_bearing.jpg)](File_Ace_bearing.jpg)
+[![Ace bearing.jpg](offline_stub)](File_Ace_bearing.jpg)
 
 #### Disposable Weapon System
 
@@ -164,7 +164,7 @@ Dogtags are not created for civilian units, since they normally don't have dogta
 #### Eject System
 
 (optional)  
-[![ACE Keys2.jpg](_wikidata_images_f_fe_ACE_Keys2.jpg)](File_ACE_Keys2.jpg)  
+[![ACE Keys2.jpg](offline_stub)](File_ACE_Keys2.jpg)  
 *eject*
 
 Eject Option
@@ -281,7 +281,7 @@ Of course the Eastern grenades also have a possibility of becoming a dud.
 #### Grenade Throw Modes
 
 User  
-[![ACE Keys2.jpg](_wikidata_images_f_fe_ACE_Keys2.jpg)](File_ACE_Keys2.jpg)  
+[![ACE Keys2.jpg](offline_stub)](File_ACE_Keys2.jpg)  
 config
 
 Allows you to select between 5 modes of throwing a grenade:
@@ -346,7 +346,7 @@ Use with:
 #### Jump
 
 User  
-[![ACE Keys2.jpg](_wikidata_images_f_fe_ACE_Keys2.jpg)](File_ACE_Keys2.jpg)  
+[![ACE Keys2.jpg](offline_stub)](File_ACE_Keys2.jpg)  
 config
 
 Simply jump over any obstacles, like sandbags and small fences or walls.
@@ -479,7 +479,7 @@ In the Initialization box of the "Change Defaults: ACE Mando Missiles" GameLogic
 
 **Example:**
 
-[![MandoChangeDefaults.png](_wikidata_images_a_a4_MandoChangeDefaults.png)](File_MandoChangeDefaults.png)
+[![MandoChangeDefaults.png](offline_stub)](File_MandoChangeDefaults.png)
 
 mando_minairalt [=](a___b) 15;
 mando_minchaffdist [=](a___b) 8;
@@ -494,7 +494,7 @@ See the defaults ACE Mando Missile configuration code here:
 #### NVG
 
 user  
-[![ACE Keys2.jpg](_wikidata_images_f_fe_ACE_Keys2.jpg)](File_ACE_Keys2.jpg)  
+[![ACE Keys2.jpg](offline_stub)](File_ACE_Keys2.jpg)  
 config
 
 In A.C.E mod the *NVG* device has two features:
@@ -520,7 +520,7 @@ The muzzleblast will mainly occur when a tank fires its maingun.
 Debris from the ground and ejected particles from the projectile will be kicked away in the direction of travel of the projectile.  
 It covers an 90° arc and has a range of ~1000 meters.
 
-[![ACE FiringDangerZone.png](_wikidata_images_1_1b_ACE_FiringDangerZone.png)](File_ACE_FiringDangerZone.png)
+[![ACE FiringDangerZone.png](offline_stub)](File_ACE_FiringDangerZone.png)
 
 Units standing in the direct LOF will either die from the overpressure caused by the shot, or become severely injured.  
 The killzone is 50m in direction of travel, minor effects are noticeable up to 200m.
@@ -593,7 +593,7 @@ Click fire to activate the display (without firing it still functions as a laser
 #### Recoil Dust
 
 This resource simulates dust that is kicked off when firing a high caliber weapon, e.g M107 or launcher type weapon inside a building.  
-[![Ace recoildust.jpg](_wikidata_images_e_ea_Ace_recoildust.jpg)](File_Ace_recoildust.jpg)
+[![Ace recoildust.jpg](offline_stub)](File_Ace_recoildust.jpg)
 
 The effects depend on the weather, arid (lot of dust) or humid (not much dust) zones and the terrain type.
 You will experience dust primarily in desert style areas.
@@ -631,7 +631,7 @@ Currently this feature is only enabled for human players to save some performanc
 
 #### Round Count
 
-[![ACE Keys2.jpg](_wikidata_images_f_fe_ACE_Keys2.jpg)](File_ACE_Keys2.jpg)  
+[![ACE Keys2.jpg](offline_stub)](File_ACE_Keys2.jpg)  
 sitDown
 
 The *RoundCount* gives you the ability to check the remaining bullets of your currently loaded magazine.
@@ -650,8 +650,8 @@ A hint will pop up and show you in words the approx. amount of rounds left in yo
 When you reload your magazine, the same hint will be shown.
 That way you will always know if you are reloading a fresh magazine or a half empty one.
 
-[![ACE RndCntHeavy.jpg](_wikidata_images_e_e8_ACE_RndCntHeavy.jpg)](File_ACE_RndCntHeavy.jpg)
-[![ACE RndCntLight.jpg](_wikidata_images_1_14_ACE_RndCntLight.jpg)](File_ACE_RndCntLight.jpg)
+[![ACE RndCntHeavy.jpg](offline_stub)](File_ACE_RndCntHeavy.jpg)
+[![ACE RndCntLight.jpg](offline_stub)](File_ACE_RndCntLight.jpg)
 
 ---
 
@@ -812,7 +812,7 @@ The sandbags should be capable of withstanding ~200 5.56 rounds before they are 
 #### Sights Adjustment
 
 user  
-[![ACE Keys2.jpg](_wikidata_images_f_fe_ACE_Keys2.jpg)](File_ACE_Keys2.jpg)  
+[![ACE Keys2.jpg](offline_stub)](File_ACE_Keys2.jpg)  
 config
 
 A number of weapon systems in ACE allow you to adjust the sights for range and windage:
@@ -880,7 +880,7 @@ Also, because of the increased sway compared to vanilla ArmA, the *hold breath* 
 
 *Tailrotors* from helicopters are as deadly as in reality in the A.C.E mod.
   
-[![Ace tailrotor.jpg](_wikidata_images_5_50_Ace_tailrotor.jpg)](File_Ace_tailrotor.jpg)
+[![Ace tailrotor.jpg](offline_stub)](File_Ace_tailrotor.jpg)
 
 Depending on the physical orientation of a tailrotor, it will kill you when you run into it, while boarding a helicopter.
 This makes proper boarding procedures and boarding safety necessary.
@@ -896,7 +896,7 @@ You may make radio voices speak Russian permanently on ACE clients as a configur
 #### Weapon Jamming
 
 user  
-[![ACE Keys2.jpg](_wikidata_images_f_fe_ACE_Keys2.jpg)](File_ACE_Keys2.jpg)  
+[![ACE Keys2.jpg](offline_stub)](File_ACE_Keys2.jpg)  
 config
 
 Player's primary weapon can jam randomly. Once you're jammed, you can press the 'R' key (can be changed in ACE_keys.hpp) for immediate action. There will also appear a user action called 'Unjam' which will do the same.
@@ -906,7 +906,7 @@ With a certain probability the jam will be too serious to be fixed with immediat
 #### Weapon Resting
 
 user  
-[![ACE Keys2.jpg](_wikidata_images_f_fe_ACE_Keys2.jpg)](File_ACE_Keys2.jpg)  
+[![ACE Keys2.jpg](offline_stub)](File_ACE_Keys2.jpg)  
 config
 
 This system allows you to 'rest' your primary weapon against horizontal or vertical edges of objects of suitable height (like vehicles, fences, buildings, trees) when you are keeled or standing.
@@ -1006,7 +1006,7 @@ Replace __hidden with __visible to show original units - Note the use of double 
 
 #### BIS Groups Hiding
 
-This setting controls the visibility of original BIS groups in the editor. It has a similar function to [BIS Class Hiding](index "BIS Class Hiding (page does not exist)"). The groups are hidden by default and can be shown by uncommenting or adding the entry;
+This setting controls the visibility of original BIS groups in the editor. It has a similar function to [BIS Class Hiding](offline_stub "BIS Class Hiding (page does not exist)"). The groups are hidden by default and can be shown by uncommenting or adding the entry;
 
 ```
 #define ACE_SCOPE_SHOW_BIS_GROUPS

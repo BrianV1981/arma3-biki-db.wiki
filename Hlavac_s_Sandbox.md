@@ -1,4 +1,4 @@
-< [Hlavac](offline_stub "User:Hlavac")(Redirected from [Hlavac's Sandbox](index "Hlavac's Sandbox"))  
+< [Hlavac](offline_stub "User:Hlavac")(Redirected from [Hlavac's Sandbox](offline_stub "Hlavac's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,4 +1,4 @@
-(Redirected from [Ylands HUB](index "Ylands HUB"))
+(Redirected from [Ylands HUB](offline_stub "Ylands HUB"))
 
 In Hub you can play funny short mini games with your friends and people from your country.
 

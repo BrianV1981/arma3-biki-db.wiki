@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Vehicle Handling Configuration](index "Arma 3 Vehicle Handling Configuration"))  
+(Redirected from [Arma 3 Vehicle Handling Configuration](offline_stub "Arma 3 Vehicle Handling Configuration"))  
 
 Categories: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")
 

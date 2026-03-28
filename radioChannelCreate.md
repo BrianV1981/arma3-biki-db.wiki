@@ -1,4 +1,4 @@
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -9,7 +9,7 @@ Hover & click on the images for description
 Description:
 :   Create a custom radio channel with the given color, label, call sign and registered characters.
     The **[custom channel ID](Channel_IDs "Channel IDs")** returned can be used to manipulate the created channel later.
-    There are **50** slots (10 slots before [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")) for custom radio channels which would correspond to channels 6..15 and 26..65 (see [getPlayerChannel](getPlayerChannel "getPlayerChannel")).
+    There are **50** slots (10 slots before [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")) for custom radio channels which would correspond to channels 6..15 and 26..65 (see [getPlayerChannel](getPlayerChannel "getPlayerChannel")).
     The command will find an unused index in this range and create it when found.
 
 Groups:
@@ -23,7 +23,7 @@ Syntax:
 Parameters:
 :   color: [Array](Array "Array") - [RGBA color](Color "Color") values
 :   label: [String](String "String") - label
-:   callSign: [String](String "String") - chat call sign (or since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") [Array](Array "Array") - [callSign, callSignVoN]) see [radioChannelSetCallSign](radioChannelSetCallSign "radioChannelSetCallSign")
+:   callSign: [String](String "String") - chat call sign (or since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") [Array](Array "Array") - [callSign, callSignVoN]) see [radioChannelSetCallSign](radioChannelSetCallSign "radioChannelSetCallSign")
 :   units: [Array](Array "Array") of [Objects](Object "Object") - units in the channel
 :   sentenceType: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true"))
 

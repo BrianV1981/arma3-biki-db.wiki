@@ -12,11 +12,11 @@ Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Ope
 | Released | n/a |
 | Version | n/a |
 
-[![Silent War Mod logo](_wikidata_images_thumb_e_e1_sw_logo.jpg_530px-sw_logo.jpg)](offline_stub "Silent War Mod logo")
+[![Silent War Mod logo](offline_stub)](offline_stub "Silent War Mod logo")
 
 ## Introduction
 
-→ The successor of this project is [![favicon.png](_wikidata_images_thumb_f_f5_favicon.png_16px-favicon.png)](offline_stub) [SILENT WAR](SILENT_WAR "SILENT WAR").
+→ The successor of this project is [![favicon.png](offline_stub)](offline_stub) [SILENT WAR](SILENT_WAR "SILENT WAR").
 
 [Poland](https://en.wikipedia.org/wiki/Poland) stays beyond the fourth
 [partition](https://en.wikipedia.org/wiki/Partitions_of_Poland). Polish allies, engaged in the other parts of the world, don't want to escalate the conflict. Poland stays alone... only you can rescue it... Do you get the challenge?
@@ -144,7 +144,7 @@ Here is the list of addons being made for our modification. The list is not full
 
 ## Releases
 
-[![KRAB Howitzer](_wikidata_images_thumb_b_b2_silent_war_mod5.jpg_170px-silent_war_mod5.jpg)](offline_stub "KRAB Howitzer")
+[![KRAB Howitzer](offline_stub)](offline_stub "KRAB Howitzer")
 
 ### Addons
 

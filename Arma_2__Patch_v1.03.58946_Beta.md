@@ -4,7 +4,7 @@ Category: [Arma 2: Patches & Updates](offline_stub "Category:Arma 2: Patches & U
 
 Filesize: 39.4MB
 
-[BIStudio.com](ftp___downloads.bistudio.com_arma2.com_update_beta_ARMA2_Build_58946.zip)
+[BIStudio.com](offline_stub)
 
 ## Change Log
 

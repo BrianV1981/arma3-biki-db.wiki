@@ -1,4 +1,4 @@
-< [Doolittle](offline_stub "User:Doolittle")(Redirected from [Doolittle's Sandbox](index "Doolittle's Sandbox"))  
+< [Doolittle](offline_stub "User:Doolittle")(Redirected from [Doolittle's Sandbox](offline_stub "Doolittle's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

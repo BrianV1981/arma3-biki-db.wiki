@@ -1,4 +1,4 @@
-< [Coward Heart](offline_stub "User:Coward Heart")(Redirected from [Coward Heart's Sandbox](index "Coward Heart's Sandbox"))  
+< [Coward Heart](offline_stub "User:Coward Heart")(Redirected from [Coward Heart's Sandbox](offline_stub "Coward Heart's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

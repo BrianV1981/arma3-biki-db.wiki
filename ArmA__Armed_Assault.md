@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [ArmA: Armed Assault](index "ArmA: Armed Assault"))
+(Redirected from [ArmA: Armed Assault](offline_stub "ArmA: Armed Assault"))
 
-[![Arma.jpg](_wikidata_images_thumb_7_72_Arma.jpg_250px-Arma.jpg)](offline_stub)
+[![Arma.jpg](offline_stub)](offline_stub)
 
 Released: Nov 10, 2006  
 Latest version: 1.18
@@ -29,10 +29,10 @@ It's refreshing for us to focus again on PC game development after years spent w
 
 ### Gallery
 
-* [![Beta 24.jpg](_wikidata_images_thumb_1_12_Beta_24.jpg_160px-Beta_24.jpg)](offline_stub)
-* [![Beta 25.jpg](_wikidata_images_thumb_e_ee_Beta_25.jpg_160px-Beta_25.jpg)](offline_stub)
-* [![Beta 27.jpg](_wikidata_images_thumb_0_09_Beta_27.jpg_160px-Beta_27.jpg)](offline_stub)
-* [![Beta 30.jpg](_wikidata_images_thumb_0_05_Beta_30.jpg_160px-Beta_30.jpg)](offline_stub)
+* [![Beta 24.jpg](offline_stub)](offline_stub)
+* [![Beta 25.jpg](offline_stub)](offline_stub)
+* [![Beta 27.jpg](offline_stub)](offline_stub)
+* [![Beta 30.jpg](offline_stub)](offline_stub)
 
 ### Getting Started
 

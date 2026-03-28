@@ -1,4 +1,4 @@
-(Redirected from [CfgFatigue Config Reference](index "CfgFatigue Config Reference"))  
+(Redirected from [CfgFatigue Config Reference](offline_stub "CfgFatigue Config Reference"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 

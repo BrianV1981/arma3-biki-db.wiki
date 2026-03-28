@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgWorlds Config Reference](index "Arma 3 CfgWorlds Config Reference"))  
+(Redirected from [Arma 3 CfgWorlds Config Reference](offline_stub "Arma 3 CfgWorlds Config Reference"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
@@ -61,7 +61,7 @@ class AnomalyPars
 
 #### aroundSunCoefExponent
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 [Float](TokenNameValueTypes#floats-tokennamevaluetypes): Modifiers of around sun coefficient for pixel shader computations.
 
 ```
@@ -71,7 +71,7 @@ aroundSunCoefExponent = "12.0f"; //value used by BI in all A3 terrains
 
 #### aroundSunCoefMultiplier
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 [Float](TokenNameValueTypes#floats-tokennamevaluetypes): Modifiers of around sun coefficient for pixel shader computations.
 
 ```
@@ -147,7 +147,7 @@ causticsTextureArea = "2.0f"; //value used by Tanoa
 
 #### causticsTextureAreaDeep
 
-[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Length of the side of the rectangle, that covers one caustics texture (in meters) in max depth [causticsDepthLimit](CfgWorlds_Config_Reference#causticsdepthlimit-cfgworlds-config-reference)(causticsDepthLimit)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Length of the side of the rectangle, that covers one caustics texture (in meters) in max depth [causticsDepthLimit](offline_stub)(causticsDepthLimit)
 
 ```
 causticsTextureAreaDeep = "156.0f"; //value used by Tanoa
@@ -250,7 +250,7 @@ clutterColoringFarSpeed = "2.0f"; //value used by Tanoa
 
 #### clutterColoringFarStart
 
-[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Distance (in m) when [clutterColoringFarCoef](CfgWorlds_Config_Reference#cluttercoloringfarcoef-cfgworlds-config-reference) when we start to interpolate to [clutterColoringFarCoef](CfgWorlds_Config_Reference#cluttercoloringfarcoef-cfgworlds-config-reference)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Distance (in m) when [clutterColoringFarCoef](offline_stub) when we start to interpolate to [clutterColoringFarCoef](offline_stub)
 
 ```
 clutterColoringFarStart = "20.0f"; //value used by Tanoa
@@ -1333,7 +1333,7 @@ shoreWetMaterial = "#shoreWet"; //value used by Tanoa
 
 #### skyColorInfluencesFogColor
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 [Integer](TokenNameValueTypes#integers-tokennamevaluetypes): If sky color influences fog color. (0 = false, 1 = true) [More information](Arma_3__Visual_Upgrade#lighting-setup-arma-3-visual-upgrade)
 
 ```

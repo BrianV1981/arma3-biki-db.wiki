@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 DLC Restrictions](index "Arma 3 DLC Restrictions"))  
+(Redirected from [Arma 3 DLC Restrictions](offline_stub "Arma 3 DLC Restrictions"))  
 
 Category: [Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
@@ -14,7 +14,7 @@ Some DLC assets are *not* covered by this limitation and are added to the base g
 
 ⓘ
 
-[![arma3 spex logo ca.png](_wikidata_images_thumb_d_d7_arma3_spex_logo_ca.png_25px-arma3_spex_logo_ca.png)](SPEX_-_Spearhead_Extended "SPEX - Spearhead Extended") For the restrictions of the [Spearhead 1944](Spearhead_1944 "Spearhead 1944") CDLC and its companion modification [SPEX - Spearhead Extended](offline_stub "Category:SPEX - Spearhead Extended") visit [Spearhead Extended Asset Restrictions](Spearhead_Extended_Asset_Restrictions "Spearhead Extended Asset Restrictions").
+[![arma3 spex logo ca.png](offline_stub)](SPEX_-_Spearhead_Extended "SPEX - Spearhead Extended") For the restrictions of the [Spearhead 1944](Spearhead_1944 "Spearhead 1944") CDLC and its companion modification [SPEX - Spearhead Extended](offline_stub "Category:SPEX - Spearhead Extended") visit [Spearhead Extended Asset Restrictions](Spearhead_Extended_Asset_Restrictions "Spearhead Extended Asset Restrictions").
 
 ## Different Restrictions
 

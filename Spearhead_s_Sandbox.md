@@ -1,4 +1,4 @@
-< [Spearhead](offline_stub "User:Spearhead")(Redirected from [Spearhead's Sandbox](index "Spearhead's Sandbox"))  
+< [Spearhead](offline_stub "User:Spearhead")(Redirected from [Spearhead's Sandbox](offline_stub "Spearhead's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

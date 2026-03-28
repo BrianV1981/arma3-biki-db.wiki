@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
 
 Hover & click on the images for description
 
@@ -25,7 +25,7 @@ Return Value:
 :   [Array](Array "Array") - vector [x, y, z]
       
       
-    [![crossProduct.jpg](_wikidata_images_thumb_4_49_crossProduct.jpg_300px-crossProduct.jpg)](offline_stub)
+    [![crossProduct.jpg](offline_stub)](offline_stub)
 
 ### Examples
 
@@ -51,7 +51,7 @@ See also:
 
 [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5") - [c](offline_stub "Special:Contributions/ffur2007slx2 5")
 :   Posted on Jun 28, 2014 - 09:12 (UTC)
-:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")Algorithm:
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")Algorithm:
 
     Vector1 [=](a___b) [x1,y1,z1]; Vector2 [=](a___b) [x2,y2,z2];
     Result [=](a___b) [(y1 [*](a___b) z2) <-> (z1 [*](a___b) y2),(z1 [*](a___b) x2) <-> (x1 [*](a___b) z2),(x1 [*](a___b) y2) <-> (y1 [*](a___b) x2)];

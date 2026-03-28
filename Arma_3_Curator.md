@@ -1,15 +1,15 @@
-(Redirected from [Arma 3 Curator](index "Arma 3 Curator"))  
+(Redirected from [Arma 3 Curator](offline_stub "Arma 3 Curator"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![arma3 curator eye.png](_wikidata_images_thumb_2_26_arma3_curator_eye.png_128px-arma3_curator_eye.png)](offline_stub)
+[![arma3 curator eye.png](offline_stub)](offline_stub)
 
 **Curator** is a technical name for [Arma 3 Zeus](Arma_3_Zeus "Arma 3 Zeus") game master system. Every involved scripting command, event handler or class name contains the name.
 The reason for it is to have a generic name which can be passed from project to project without any associations.
 
 ## Setup
 
-[![a3 iconCurator ca.png](_wikidata_images_e_eb_a3_iconCurator_ca.png)](offline_stub)
+[![a3 iconCurator ca.png](offline_stub)](offline_stub)
 
 The central piece of every curator is Game Master module, otherwise referred to as Curator Logic. It stores every setting, like editing areas, available objects or their costs.
 
@@ -35,7 +35,7 @@ It affects curator's resources - **points** - which are in range from 0 (no poin
 The cost can be both negative and positive, so some actions can actually add points (e.g., deleting).
 Points can be adjusted by [addCuratorPoints](addCuratorPoints "addCuratorPoints") and returned using [curatorPoints](curatorPoints "curatorPoints"), or you can use *Manage Resources* module.
 
-[![](_wikidata_images_thumb_6_6b_arma3_curator_points.jpg_800px-arma3_curator_points.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Points visualized in the curator interface
 
@@ -105,7 +105,7 @@ Alternatively, you can set cost of specific objects by [BIS_fnc_curatorObjectReg
 
 #### Using Cost Tables
 
-[![](_wikidata_images_thumb_3_31_arma3_curator_table.jpg_300px-arma3_curator_table.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Cost table preview
 
@@ -229,7 +229,7 @@ Curator can press `Space` to quickly move the camera to their location.
 
 ## Editing Areas
 
-[![](_wikidata_images_thumb_f_f3_arma3_dlc_zeus_screenshot_1.jpg_300px-arma3_dlc_zeus_screenshot_1.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Blue editing area border visible in the background
 
@@ -291,7 +291,7 @@ You can also call [BIS_fnc_setCuratorCamera](BIS_fnc_setCuratorCamera "BIS fnc s
 
 ## Attributes
 
-[![](_wikidata_images_thumb_1_1d_arma3_dlc_zeus_screenshot_2.jpg_300px-arma3_dlc_zeus_screenshot_2.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Attribute window of Custom Objective module
 

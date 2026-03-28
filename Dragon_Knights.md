@@ -1,6 +1,6 @@
 Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
-[![Dk logo.gif](_wikidata_images_7_7f_Dk_logo.gif)](offline_stub)
+[![Dk logo.gif](offline_stub)](offline_stub)
 
 **Dragon Knights**
 

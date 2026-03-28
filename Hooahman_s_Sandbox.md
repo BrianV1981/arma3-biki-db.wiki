@@ -1,4 +1,4 @@
-< [Hooahman](offline_stub "User:Hooahman")(Redirected from [Hooahman's Sandbox](index "Hooahman's Sandbox"))  
+< [Hooahman](offline_stub "User:Hooahman")(Redirected from [Hooahman's Sandbox](offline_stub "Hooahman's Sandbox"))  
 
 Categories: [Sandbox](offline_stub "Category:Sandbox")[Pages with math errors](offline_stub "Category:Pages with math errors (page does not exist)")[Pages with math render errors](offline_stub "Category:Pages with math render errors (page does not exist)")
 

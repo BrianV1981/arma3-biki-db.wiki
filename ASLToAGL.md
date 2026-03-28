@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_1.50 "Category:Introduced with Arma 3 version 1.50") [1.50](Category_Introduced_with_Arma_3_version_1.50 "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_1.50 "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 Hover & click on the images for description
 
@@ -8,7 +8,7 @@ Description:
 :   Converts position from [PositionASL](Position#positionasl-position) to [PositionAGL](Position#positionagl-position)
 
 Groups:
-:   [Positions](Category_Command_Group__Positions "Category:Command Group: Positions")
+:   [Positions](offline_stub "Category:Command Group: Positions")
 
 ### Syntax
 
@@ -39,14 +39,14 @@ See also:
 
 Retrieved from "<https://community.bistudio.com/wiki?title=ASLToAGL&oldid=377463>"
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [Scripting Commands](Category_Scripting_Commands "Category:Scripting Commands")
-* [Introduced with Arma 3 version 1.50](Category_Introduced_with_Arma_3_version_1.50 "Category:Introduced with Arma 3 version 1.50")
-* [Arma 3: New Scripting Commands](Category_Arma_3__New_Scripting_Commands "Category:Arma 3: New Scripting Commands")
-* [Arma 3: Scripting Commands](Category_Arma_3__Scripting_Commands "Category:Arma 3: Scripting Commands")
-* [Command Group: Positions](Category_Command_Group__Positions "Category:Command Group: Positions")
+* [Scripting Commands](offline_stub "Category:Scripting Commands")
+* [Introduced with Arma 3 version 1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+* [Arma 3: New Scripting Commands](offline_stub "Category:Arma 3: New Scripting Commands")
+* [Arma 3: Scripting Commands](offline_stub "Category:Arma 3: Scripting Commands")
+* [Command Group: Positions](offline_stub "Category:Command Group: Positions")
 
 Hidden category:
 
-* [Maintenance/RV](Category_Maintenance_RV "Category:Maintenance/RV")
+* [Maintenance/RV](offline_stub "Category:Maintenance/RV")

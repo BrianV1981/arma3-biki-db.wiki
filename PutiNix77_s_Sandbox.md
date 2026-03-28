@@ -1,4 +1,4 @@
-< [PutiNix77](offline_stub "User:PutiNix77")(Redirected from [PutiNix77's Sandbox](index "PutiNix77's Sandbox"))  
+< [PutiNix77](offline_stub "User:PutiNix77")(Redirected from [PutiNix77's Sandbox](offline_stub "PutiNix77's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

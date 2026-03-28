@@ -1,4 +1,4 @@
-< [GeoStar](offline_stub "User:GeoStar")(Redirected from [GeoStar's Sandbox](index "GeoStar's Sandbox"))  
+< [GeoStar](offline_stub "User:GeoStar")(Redirected from [GeoStar's Sandbox](offline_stub "GeoStar's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -7,7 +7,7 @@ Once you have finished creating your scenario, there are several options for sha
 To share the scenario online directly, expand **Scenario** option in the menu bar and pick the **Publish to Steam Workshop** option. A window with upload settings will appear. Make sure to add either **Singleplayer** or **Multiplayer** tag; it is important for filtering.
 After agreeing with the Workshop license, you are free to publish the scenario and share the link with others.
 
-[![3den publish.gif](_wikidata_images_b_b7_3den_publish.gif)](offline_stub)
+[![3den publish.gif](offline_stub)](offline_stub)
 
 Note that you can also [publish custom compositions to Steam Workshop](Eden_Editor__Custom_Composition "Eden Editor: Custom Composition").
 

@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Missile flight profiles](index "Arma 3 Missile flight profiles"))  
+(Redirected from [Arma 3 Missile flight profiles](offline_stub "Arma 3 Missile flight profiles"))  
 
 Category: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")
 

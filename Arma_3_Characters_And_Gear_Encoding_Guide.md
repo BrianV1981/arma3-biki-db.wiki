@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Characters And Gear Encoding Guide](index "Arma 3 Characters And Gear Encoding Guide"))  
+(Redirected from [Arma 3 Characters And Gear Encoding Guide](offline_stub "Arma 3 Characters And Gear Encoding Guide"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 

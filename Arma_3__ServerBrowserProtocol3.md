@@ -2,7 +2,7 @@ Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
 [STEAMWORKSquery](Arma_3__STEAMWORKSquery "Arma 3: STEAMWORKSquery") Server Browser Protocol
 
-[![WMSBPv3 02.png](/wikidata/images/c/c7/WMSBPv3_02.png)](offline_stub)
+[![WMSBPv3 02.png](offline_stub)](offline_stub)
 
 ### DLC Flags
 

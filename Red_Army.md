@@ -1,4 +1,4 @@
-(Redirected from [Red Army](index "Red Army"))  
+(Redirected from [Red Army](offline_stub "Red Army"))  
 
 Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")[Armaverse](offline_stub "Category:Armaverse")
 
@@ -75,13 +75,13 @@ The soldiers are dressed with the KLMK camo suit who was introduced in 1969.
 
 ### Cold War Crisis
 
-* [![General Guba](/wikidata/images/thumb/8/84/Ofp_guba.jpg/120px-Ofp_guba.jpg)](offline_stub "General Guba")
+* [![General Guba](offline_stub)](offline_stub "General Guba")
 
   [General Guba](Operation_Flashpoint__Main_Characters#general-guba-operation-flashpoint-main-characters)
-* [![Angelina](/wikidata/images/thumb/9/9d/Ofp_angelina.jpg/120px-Ofp_angelina.jpg)](offline_stub "Angelina")
+* [![Angelina](offline_stub)](offline_stub "Angelina")
 
   [Angelina](Operation_Flashpoint__Main_Characters#angelina-operation-flashpoint-main-characters)
-* [![Col. Eusev](/wikidata/images/thumb/c/c5/Ofp_eusev.jpg/120px-Ofp_eusev.jpg)](offline_stub "Col. Eusev")
+* [![Col. Eusev](offline_stub)](offline_stub "Col. Eusev")
 
   Col. Eusev
 
@@ -89,13 +89,13 @@ General Guba is also seen in the Resistance Campaign as Colonel Guba the command
 
 ### Red Hammer
 
-* [![Dimitri Lukin](/wikidata/images/thumb/b/b7/Ofp_lukin.jpg/120px-Ofp_lukin.jpg)](offline_stub "Dimitri Lukin")
+* [![Dimitri Lukin](offline_stub)](offline_stub "Dimitri Lukin")
 
   [Dimitri Lukin](Operation_Flashpoint__Main_Characters#dimitri-lukin-operation-flashpoint-main-characters)
-* [![Bad Drill Sergant](/wikidata/images/thumb/6/61/Ofp_badofficer.jpg/120px-Ofp_badofficer.jpg)](offline_stub "Bad Drill Sergant")
+* [![Bad Drill Sergant](offline_stub)](offline_stub "Bad Drill Sergant")
 
   Bad Drill Sergant
-* [![Yevgeni](/wikidata/images/thumb/b/ba/Ofp_yevgeni.jpg/120px-Ofp_yevgeni.jpg)](offline_stub "Yevgeni")
+* [![Yevgeni](offline_stub)](offline_stub "Yevgeni")
 
   Yevgeni
 

@@ -1,6 +1,6 @@
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
-[![Logo arma white demo layers.jpg](_wikidata_images_thumb_7_76_Logo_arma_white_demo_layers.jpg_320px-Logo_arma_white_demo_layers.jpg)](offline_stub)
+[![Logo arma white demo layers.jpg](offline_stub)](offline_stub)
 
 **ArmA** is a first person tactical military shooter with large elements of realism and simulation spread over large areas with fully simulated environment and modern military vehicles and equipment.
 

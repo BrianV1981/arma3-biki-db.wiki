@@ -1,11 +1,11 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![BIS fnc codePerformance.png](/wikidata/images/thumb/7/70/BIS_fnc_codePerformance.png/300px-BIS_fnc_codePerformance.png)](offline_stub)
+:   [![BIS fnc codePerformance.png](offline_stub)](offline_stub)
 
     Measures how much time it takes to execute given expression.
     Results may vary based on overall performance; use this function to compare alternative scripting approaches rather than to measure specific values.

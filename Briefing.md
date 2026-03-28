@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Briefing](index "Briefing"))
+(Redirected from [Briefing](offline_stub "Briefing"))
 
 This category lists the different briefing types according to games.
 

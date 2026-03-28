@@ -1,4 +1,4 @@
-(Redirected from [Arma CfgVehicles Other](index "Arma CfgVehicles Other"))
+(Redirected from [Arma CfgVehicles Other](offline_stub "Arma CfgVehicles Other"))
 
 | Arma 3 Assets | |
 | --- | --- |
@@ -1736,7 +1736,7 @@
 | [arma3-spaceshipcapsule 01 container f.jpg](offline_stub) | **SpaceshipCapsule_01_container_F** | *Space Capsule Container* | Civilian | Things | Space | Public | Decade | [A3_Props_F_Decade_Spaceship](Arma_3_CfgPatches_CfgVehicles#a3-props-f-decade-spaceship-arma-3-cfgpatches-cfgvehicles) | * **Randomization:** No * **Camo selections:** 1 * **Slingloadable:** No |
 | [arma3-spaceshipcapsule 01 f.jpg](offline_stub) | **SpaceshipCapsule_01_F** | *Space Capsule* | Civilian | Things | Space | Public | Decade | [A3_Props_F_Decade_Spaceship](Arma_3_CfgPatches_CfgVehicles#a3-props-f-decade-spaceship-arma-3-cfgpatches-cfgvehicles) | * **Randomization:** No * **Camo selections:** 2 * **Slingloadable:** Yes |
 
-Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 18:54, 8 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 18:54, 8 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

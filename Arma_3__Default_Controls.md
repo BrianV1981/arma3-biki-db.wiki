@@ -1,4 +1,4 @@
-(Redirected from [Arma 3: Default Controls](index "Arma 3: Default Controls"))  
+(Redirected from [Arma 3: Default Controls](offline_stub "Arma 3: Default Controls"))  
 
 Category: [Arma 3: Controls](offline_stub "Category:Arma 3: Controls")
 

@@ -1,4 +1,4 @@
-(Redirected from [Block](index "Block"))  
+(Redirected from [Block](offline_stub "Block"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")
 

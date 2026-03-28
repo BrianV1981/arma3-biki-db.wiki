@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 Hover & click on the images for description
 
@@ -17,7 +17,7 @@ Syntax:
 
 Parameters:
 :   vehicle: [Object](Object "Object")
-:   pylon: [Number](Number "Number") or [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94") [String](String "String") - pylon index (index starts from 1) or pylon name (see [getCompatiblePylonMagazines - Example 3](getCompatiblePylonMagazines#example-3-getcompatiblepylonmagazines))
+:   pylon: [Number](Number "Number") or [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94") [String](String "String") - pylon index (index starts from 1) or pylon name (see [getCompatiblePylonMagazines - Example 3](getCompatiblePylonMagazines#example-3-getcompatiblepylonmagazines))
 :   animphase: [Number](Number "Number") - animation phase in range 0..1
 :   instant: [Boolean](Boolean "Boolean") - (Optional) animate immediately
 

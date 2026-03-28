@@ -1,4 +1,4 @@
-< [Benargee](offline_stub "User:Benargee")(Redirected from [Benargee's Sandbox](index "Benargee's Sandbox"))  
+< [Benargee](offline_stub "User:Benargee")(Redirected from [Benargee's Sandbox](offline_stub "Benargee's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

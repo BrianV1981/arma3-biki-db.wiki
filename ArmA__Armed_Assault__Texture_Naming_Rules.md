@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Armed Assault: Texture Naming Rules](index "ArmA: Armed Assault: Texture Naming Rules"))  
+(Redirected from [ArmA: Armed Assault: Texture Naming Rules](offline_stub "ArmA: Armed Assault: Texture Naming Rules"))  
 
 Category: [ArmA: Armed Assault: Texturing](offline_stub "Category:ArmA: Armed Assault: Texturing")
 

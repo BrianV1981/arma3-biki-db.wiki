@@ -50,21 +50,21 @@ It was published by [Bohemia Interactive](Bohemia_Interactive "Bohemia Interacti
 
 ## Gallery
 
-* [![vn screenshot01.jpg](/wikidata/images/thumb/5/59/vn_screenshot01.jpg/120px-vn_screenshot01.jpg)](offline_stub)
-* [![vn screenshot02.jpg](/wikidata/images/thumb/8/85/vn_screenshot02.jpg/120px-vn_screenshot02.jpg)](offline_stub)
-* [![vn screenshot03.jpg](/wikidata/images/thumb/1/18/vn_screenshot03.jpg/120px-vn_screenshot03.jpg)](offline_stub)
-* [![vn screenshot05.jpg](/wikidata/images/thumb/8/88/vn_screenshot05.jpg/120px-vn_screenshot05.jpg)](offline_stub)
-* [![vn screenshot06.jpg](/wikidata/images/thumb/8/84/vn_screenshot06.jpg/120px-vn_screenshot06.jpg)](offline_stub)
-* [![vn screenshot07.jpg](/wikidata/images/thumb/e/e1/vn_screenshot07.jpg/120px-vn_screenshot07.jpg)](offline_stub)
-* [![vn screenshot08.jpg](/wikidata/images/thumb/d/db/vn_screenshot08.jpg/120px-vn_screenshot08.jpg)](offline_stub)
-* [![vn screenshot09.jpg](/wikidata/images/thumb/e/eb/vn_screenshot09.jpg/120px-vn_screenshot09.jpg)](offline_stub)
-* [![vn screenshot10.jpg](/wikidata/images/thumb/a/ab/vn_screenshot10.jpg/120px-vn_screenshot10.jpg)](offline_stub)
-* [![vn screenshot11.jpg](/wikidata/images/thumb/5/55/vn_screenshot11.jpg/120px-vn_screenshot11.jpg)](offline_stub)
-* [![vn screenshot12.jpg](/wikidata/images/thumb/2/23/vn_screenshot12.jpg/120px-vn_screenshot12.jpg)](offline_stub)
-* [![vn screenshot13.jpg](/wikidata/images/thumb/a/af/vn_screenshot13.jpg/120px-vn_screenshot13.jpg)](offline_stub)
-* [![vn screenshot14.jpg](/wikidata/images/thumb/8/83/vn_screenshot14.jpg/120px-vn_screenshot14.jpg)](offline_stub)
-* [![vn screenshot15.jpg](/wikidata/images/thumb/9/95/vn_screenshot15.jpg/120px-vn_screenshot15.jpg)](offline_stub)
-* [![vn screenshot16.jpg](/wikidata/images/thumb/0/06/vn_screenshot16.jpg/120px-vn_screenshot16.jpg)](offline_stub)
+* [![vn screenshot01.jpg](offline_stub)](offline_stub)
+* [![vn screenshot02.jpg](offline_stub)](offline_stub)
+* [![vn screenshot03.jpg](offline_stub)](offline_stub)
+* [![vn screenshot05.jpg](offline_stub)](offline_stub)
+* [![vn screenshot06.jpg](offline_stub)](offline_stub)
+* [![vn screenshot07.jpg](offline_stub)](offline_stub)
+* [![vn screenshot08.jpg](offline_stub)](offline_stub)
+* [![vn screenshot09.jpg](offline_stub)](offline_stub)
+* [![vn screenshot10.jpg](offline_stub)](offline_stub)
+* [![vn screenshot11.jpg](offline_stub)](offline_stub)
+* [![vn screenshot12.jpg](offline_stub)](offline_stub)
+* [![vn screenshot13.jpg](offline_stub)](offline_stub)
+* [![vn screenshot14.jpg](offline_stub)](offline_stub)
+* [![vn screenshot15.jpg](offline_stub)](offline_stub)
+* [![vn screenshot16.jpg](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=S.O.G._Prairie_Fire&oldid=370281>"
 

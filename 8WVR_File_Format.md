@@ -1,8 +1,8 @@
-(Redirected from [8WVR File Format](index "8WVR File Format"))  
+(Redirected from [8WVR File Format](offline_stub "8WVR File Format"))  
 
-Categories: [Real Virtuality File Formats](Category_Real_Virtuality_File_Formats "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](Category_ArmA__Armed_Assault__File_Formats "Category:ArmA: Armed Assault: File Formats")
+Categories: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")
 
-[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -174,7 +174,7 @@ WZD files exported from DayZ Terrain Builder are almost identical to 8WVR. The e
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Wrp_File_Format_-_8WVR&oldid=376782>"
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [Real Virtuality File Formats](Category_Real_Virtuality_File_Formats "Category:Real Virtuality File Formats")
-* [ArmA: Armed Assault: File Formats](Category_ArmA__Armed_Assault__File_Formats "Category:ArmA: Armed Assault: File Formats")
+* [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
+* [ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")

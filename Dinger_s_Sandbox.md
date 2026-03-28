@@ -1,4 +1,4 @@
-< [Dinger](offline_stub "User:Dinger")(Redirected from [Dinger's Sandbox](index "Dinger's Sandbox"))  
+< [Dinger](offline_stub "User:Dinger")(Redirected from [Dinger's Sandbox](offline_stub "Dinger's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

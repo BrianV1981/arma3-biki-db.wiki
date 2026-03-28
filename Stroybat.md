@@ -47,15 +47,15 @@ The name **Stroybat** means **Stroitelny Batalion** - **Engineering Battalion**.
 
 **PVP League Season 1 winner 2009**
 
-[![Kubok finalwinner2007.png](/wikidata/images/1/16/Kubok_finalwinner2007.png)](offline_stub)
+[![Kubok finalwinner2007.png](offline_stub)](offline_stub)
 
-[![Kubok divwinner2007.png](/wikidata/images/d/d2/Kubok_divwinner2007.png)](offline_stub)
+[![Kubok divwinner2007.png](offline_stub)](offline_stub)
 
-[![BL winter 2008.png](/wikidata/images/e/e3/BL_winter_2008.png)](offline_stub)
+[![BL winter 2008.png](offline_stub)](offline_stub)
 
-[![FAsupercup.png](/wikidata/images/c/c2/FAsupercup.png)](offline_stub)
+[![FAsupercup.png](offline_stub)](offline_stub)
 
-[![BL winter 2008 supercup.png](/wikidata/images/7/7e/BL_winter_2008_supercup.png)](offline_stub)
+[![BL winter 2008 supercup.png](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Stroybat&oldid=349861>"
 

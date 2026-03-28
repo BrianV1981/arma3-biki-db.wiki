@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Weapon Config Guidelines](index "Arma 3 Weapon Config Guidelines"))  
+(Redirected from [Arma 3 Weapon Config Guidelines](offline_stub "Arma 3 Weapon Config Guidelines"))  
 
 Categories: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
@@ -509,7 +509,7 @@ class CfgAmmo
 * simulation **shotSubmunitions** allows to deploy multiple ammo from the parent one upon meeting certain conditions
   + parameter **submunitionAmmo** defines class of newly created ammo and this could be used multiple times
     - you could set the inherited ammo and it would spread in cone according to **submunitionConeAngle** and **submunitionConeAngleHorizontal** (in degrees)
-    - [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") you can also define multiple sub-munition projectiles and their probability: submunitionAmmo[] = {"MySubammo1",0.8,"MySubammo2",0.2}; (80% of sub-munition will be MySubammo1 and 20% will be MySubammo2)
+    - [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") you can also define multiple sub-munition projectiles and their probability: submunitionAmmo[] = {"MySubammo1",0.8,"MySubammo2",0.2}; (80% of sub-munition will be MySubammo1 and 20% will be MySubammo2)
   + **submunitionConeType[]** describes pattern of ammo in detail, first part is a distribution function ("random", "randomcenter", "poissondisc", "poissondisccenter", "custom"), second parameter is number of ammo except of custom one, where it is another array of pairs for specific locations
 
 ```
@@ -530,7 +530,7 @@ submunitionConeType[] = { "custom", { { 0, 0 }, { -1, 0 }, { 1, 0 }, { 0, -1 }, 
   + parameter **submunitionInitialOffset** (array) sets spawning offset of submunition. i.e. {0,0,-0.2}; will spawn projectile 20 cm before impact position if it is coupled with SubmunitionModelDirection for example.
   + parameter **submunitionInitSpeed** sets the submunition init speed directly (in m/s)
   + parameter **triggerSpeedCoef** is a coefficient of speed of inherited ammo relative to speed of parent ammo
-    - [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") you can also define the speed as range, with the actual coefficient being selected randomly from within the range: triggerSpeedCoef[] = {0.5,1.0};
+    - [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") you can also define the speed as range, with the actual coefficient being selected randomly from within the range: triggerSpeedCoef[] = {0.5,1.0};
   + parameter **submunitionParentSpeedCoef** is a coefficient of how much speed of the parent munition is retained in the submunition - i.e. submunitionParentSpeedCoef = 0; will spawn submunition exactly at its own submunitionInitSpeed regardless of how fast was the parent munition flying
   + for Artillery computer use array **aimAboveTarget[]** and **aimAboveDefault** as a index of the array to set different heights to change the ammo to something different (eg. flare)
 

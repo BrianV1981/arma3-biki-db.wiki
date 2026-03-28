@@ -1,4 +1,4 @@
-< [Exec](offline_stub "User:Exec")(Redirected from [Exec's Sandbox](index "Exec's Sandbox"))  
+< [Exec](offline_stub "User:Exec")(Redirected from [Exec's Sandbox](offline_stub "Exec's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

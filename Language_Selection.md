@@ -6,7 +6,7 @@ This article applies **only** to windows systems that use the so-called WinAnsi 
 
 ## Intro
 
-[![](/wikidata/images/0/0a/GotyPreferences.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Language Selection
 

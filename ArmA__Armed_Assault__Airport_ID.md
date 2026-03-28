@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Armed Assault: Airport ID](index "ArmA: Armed Assault: Airport ID"))  
+(Redirected from [ArmA: Armed Assault: Airport ID](offline_stub "ArmA: Armed Assault: Airport ID"))  
 
 Categories: [ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 

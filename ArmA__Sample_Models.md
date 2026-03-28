@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Sample Models](index "ArmA: Sample Models"))  
+(Redirected from [ArmA: Sample Models](offline_stub "ArmA: Sample Models"))  
 
 Category: [Public Data](offline_stub "Category:Public Data")
 

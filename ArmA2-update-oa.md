@@ -1,4 +1,4 @@
-(Redirected from [ArmA2-update-oa](index "ArmA2-update-oa"))  
+(Redirected from [ArmA2-update-oa](offline_stub "ArmA2-update-oa"))  
 
 Category: [Arma 2: Windows Error Reporting](offline_stub "Category:Arma 2: Windows Error Reporting")
 

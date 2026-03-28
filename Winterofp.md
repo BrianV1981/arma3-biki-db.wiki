@@ -1,6 +1,6 @@
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
-[![winterofp banner.gif](_wikidata_images_6_65_winterofp_banner.gif)](offline_stub)
+[![winterofp banner.gif](offline_stub)](offline_stub)
 
 ## Introduction
 

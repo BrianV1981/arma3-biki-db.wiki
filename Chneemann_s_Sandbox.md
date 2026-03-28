@@ -1,4 +1,4 @@
-< [Chneemann](offline_stub "User:Chneemann")(Redirected from [Chneemann's Sandbox](index "Chneemann's Sandbox"))  
+< [Chneemann](offline_stub "User:Chneemann")(Redirected from [Chneemann's Sandbox](offline_stub "Chneemann's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

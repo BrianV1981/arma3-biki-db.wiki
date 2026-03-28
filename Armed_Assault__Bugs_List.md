@@ -1,4 +1,4 @@
-(Redirected from [Armed Assault: Bugs List](index "Armed Assault: Bugs List"))
+(Redirected from [Armed Assault: Bugs List](offline_stub "Armed Assault: Bugs List"))
 
 ⚠
 

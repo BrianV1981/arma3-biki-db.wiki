@@ -1,4 +1,4 @@
-(Redirected from [DayZ Error Codes](index "DayZ Error Codes"))  
+(Redirected from [DayZ Error Codes](offline_stub "DayZ Error Codes"))  
 
 Category: [DayZ](offline_stub "Category:DayZ")
 

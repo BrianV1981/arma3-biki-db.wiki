@@ -1,8 +1,8 @@
-(Redirected from [Mission Editor User Interface (OFP)](index "Mission Editor User Interface (OFP)"))  
+(Redirected from [Mission Editor User Interface (OFP)](offline_stub "Mission Editor User Interface (OFP)"))  
 
 Category: [Disambiguation Pages](offline_stub "Category:Disambiguation Pages")
 
-![Disambiguation](_wikidata_images_6_69_Disambig.png "Disambiguation")
+![Disambiguation](offline_stub "Disambiguation")
 
 This [disambiguation page](offline_stub "Category:Disambiguation Pages") lists articles associated with the same title.
 

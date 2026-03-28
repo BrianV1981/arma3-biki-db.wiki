@@ -1,4 +1,4 @@
-(Redirected from [Spectator Mode](index "Spectator Mode"))  
+(Redirected from [Spectator Mode](offline_stub "Spectator Mode"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -25,7 +25,7 @@ Point lights are created at the camera location and at the cursor location in wo
 
 A custom map designed for the spectator mode, allowing for fast but precise map navigation and changing focused unit.
 
-[![BIS Arma3 EDEN VirtualSpectator 4.jpg](_wikidata_images_thumb_8_85_BIS_Arma3_EDEN_VirtualSpectator_4.jpg_400px-BIS_Arma3_EDEN_VirtualSpectator_4.jpg)](offline_stub)
+[![BIS Arma3 EDEN VirtualSpectator 4.jpg](offline_stub)](offline_stub)
 
 ## Controls
 
@@ -62,7 +62,7 @@ A custom map designed for the spectator mode, allowing for fast but precise map 
 
 It is possible to access the Spectator Mode while previewing in the Editor / EDEN Editor by pressing Esc and clicking Spectator, to close you can repeat previous step.
 
-[![BIS Arma3 EDEN VirtualSpectator 3.jpg](_wikidata_images_thumb_a_ae_BIS_Arma3_EDEN_VirtualSpectator_3.jpg_400px-BIS_Arma3_EDEN_VirtualSpectator_3.jpg)](offline_stub)
+[![BIS Arma3 EDEN VirtualSpectator 3.jpg](offline_stub)](offline_stub)
 
 ### Respawn Type
 
@@ -103,8 +103,8 @@ respawnDelay = 60;
 The new Spectator mode also brings a new special object that can be controlled by a player and will give the controlling player the Spectator Mode control, just drop it in a scenario and start spectating that easily.
 If you are accessing the Virtual Spectator from EDEN Editor, you will see custom attributes to control certain parts of the Virtual Spectator functionality within EDEN.
 
-[![BIS Arma3 EDEN VirtualSpectator 1.jpg](_wikidata_images_thumb_f_f2_BIS_Arma3_EDEN_VirtualSpectator_1.jpg_400px-BIS_Arma3_EDEN_VirtualSpectator_1.jpg)](offline_stub)
-[![BIS Arma3 EDEN VirtualSpectator 2.jpg](_wikidata_images_thumb_b_bc_BIS_Arma3_EDEN_VirtualSpectator_2.jpg_400px-BIS_Arma3_EDEN_VirtualSpectator_2.jpg)](offline_stub)
+[![BIS Arma3 EDEN VirtualSpectator 1.jpg](offline_stub)](offline_stub)
+[![BIS Arma3 EDEN VirtualSpectator 2.jpg](offline_stub)](offline_stub)
 
 ### Mission Configuration
 
@@ -122,7 +122,7 @@ Set the following variables in the [player](player "player")'s namespace, prefer
 
 #### Overwriting Random Insignias
 
-[![arma3 spectator insignia.png](_wikidata_images_thumb_7_77_arma3_spectator_insignia.png_350px-arma3_spectator_insignia.png)](offline_stub)
+[![arma3 spectator insignia.png](offline_stub)](offline_stub)
 
 By default, spectator assigns a random insignia for each group. This leads to issues where western forces have eastern insignias and so on.
 With the following script one can force a certain insignia per side. Of course, this script can be adjusted to your needs. The script needs to be executed for every [player](player "player") preferably in [initPlayerLocal.sqf](Event_Scripts "Event Scripts").

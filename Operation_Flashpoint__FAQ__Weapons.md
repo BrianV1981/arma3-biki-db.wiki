@@ -11,7 +11,7 @@ While the original OFP version offers neither pistols nor knives or bayonets, OF
 
 ## How do I use the scope on the Dragunov sniper rifle?
 
-[![Dragunov howto.jpg](/wikidata/images/thumb/1/18/Dragunov_howto.jpg/400px-Dragunov_howto.jpg)](offline_stub)
+[![Dragunov howto.jpg](offline_stub)](offline_stub)
 
 Use the illustrations below along with these instruction to master using the Dragunov sniper rifle:
 

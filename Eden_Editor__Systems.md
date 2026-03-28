@@ -1,4 +1,4 @@
-(Redirected from [Eden Editor: Systems](index "Eden Editor: Systems"))  
+(Redirected from [Eden Editor: Systems](offline_stub "Eden Editor: Systems"))  
 
 Category: [Eden Editor: Asset Types](offline_stub "Category:Eden Editor: Asset Types")
 

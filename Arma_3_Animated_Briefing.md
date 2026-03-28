@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Animated Briefing](index "Arma 3 Animated Briefing"))  
+(Redirected from [Arma 3 Animated Briefing](offline_stub "Arma 3 Animated Briefing"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Briefing](offline_stub "Category:Briefing")
 
@@ -89,7 +89,7 @@ A few things need to be prepared before calling the Animated Briefing function:
   + Array of markers that will be shown at the end of the briefing.
   + Markers that are manually shown during timeline events should also be included, as skipping the briefing before those events occur won't show them if they are not.
   + Markers can be organized into layers to facilitate the usage of the Animated Briefing function.   
-    [![A3 animBrief layers.JPG](_wikidata_images_c_ca_A3_animBrief_layers.JPG)](offline_stub)
+    [![A3 animBrief layers.JPG](offline_stub)](offline_stub)
     - To show the contents of the "showAtEnd" layers at the end of the Briefing, you can use the following code when calling the Animated Briefing function:
 
 [_timeline, 0, <nil>, <allMapMarkers>, (<getMissionLayerEntities> "showAtEnd") <select> 1, "BIS_markerh_Zoom_final"] <spawn> <BIS_fnc_animatedBriefing>;

@@ -1,4 +1,4 @@
-< [Sethian](offline_stub "User:Sethian")(Redirected from [Sethian's Sandbox](index "Sethian's Sandbox"))  
+< [Sethian](offline_stub "User:Sethian")(Redirected from [Sethian's Sandbox](offline_stub "Sethian's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
@@ -8,7 +8,7 @@ It is your personal place to experiment with wiki code, keep notes, and to store
 
 Feel free to change, replace, or delete whatever is in here.
 
-Please keep in mind to follow the rules you can find in the  [Guidelines](Bohemia_Interactive_Community_Guidelines "Bohemia Interactive Community:Guidelines"), especially sign your comments with --[[User:Kronzky|Kronzky]] 18:06, 18 August 2006 (CEST) and write in English only.
+Please keep in mind to follow the rules you can find in the  [Guidelines](offline_stub "Bohemia Interactive Community:Guidelines"), especially sign your comments with --[[User:Kronzky|Kronzky]] 18:06, 18 August 2006 (CEST) and write in English only.
 
 ---
 

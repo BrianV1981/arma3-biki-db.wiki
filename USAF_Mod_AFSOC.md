@@ -16,7 +16,7 @@ Saul & Topas - PSD Character Templates
 
 ## Combat Control Teams (CCT)
 
-[![a3 usaf mod cct units.jpg](/wikidata/images/d/d7/a3_usaf_mod_cct_units.jpg)](offline_stub)
+[![a3 usaf mod cct units.jpg](offline_stub)](offline_stub)
 
 :   shy_afsoc_cct_mc - Combat Controller (Multicam)
 
@@ -26,7 +26,7 @@ Saul & Topas - PSD Character Templates
 
 ## Combat Rescue Officer (CRO)
 
-[![a3 usaf mod cro units.jpg](/wikidata/images/3/3c/a3_usaf_mod_cro_units.jpg)](offline_stub)
+[![a3 usaf mod cro units.jpg](offline_stub)](offline_stub)
 
 :   shy_afsoc_cro_mc - Combat Rescue Officer (Multicam)
 
@@ -36,7 +36,7 @@ Saul & Topas - PSD Character Templates
 
 ## Pararescue (PJ)
 
-[![a3 usaf mod pj units.jpg](/wikidata/images/1/19/a3_usaf_mod_pj_units.jpg)](offline_stub)
+[![a3 usaf mod pj units.jpg](offline_stub)](offline_stub)
 
 :   shy_afsoc_pj_mc - Pararescue Jumper (Multicam)
 
@@ -46,7 +46,7 @@ Saul & Topas - PSD Character Templates
 
 ## Special Tactics Officer (STO)
 
-[![a3 usaf mod sto units.jpg](/wikidata/images/c/c3/a3_usaf_mod_sto_units.jpg)](offline_stub)
+[![a3 usaf mod sto units.jpg](offline_stub)](offline_stub)
 
 :   shy_afsoc_sto_mc - Special Tactics Officer (Multicam)
 
@@ -56,7 +56,7 @@ Saul & Topas - PSD Character Templates
 
 ## Special Operations Weather Technician (SOWT)
 
-[![a3 usaf mod sowt units.jpg](/wikidata/images/0/09/a3_usaf_mod_sowt_units.jpg)](offline_stub)
+[![a3 usaf mod sowt units.jpg](offline_stub)](offline_stub)
 
 :   shy_afsoc_sowt_mc - Special Operations Weather Technician (Multicam)
 
@@ -66,7 +66,7 @@ Saul & Topas - PSD Character Templates
 
 ## TACP / Joint Terminal Attack Controller (JTAC)
 
-[![a3 usaf mod jtac units.jpg](/wikidata/images/d/d3/a3_usaf_mod_jtac_units.jpg)](offline_stub)
+[![a3 usaf mod jtac units.jpg](offline_stub)](offline_stub)
 
 :   shy_afsoc_jtac_mc - Joint Terminal Attack Controller (Multicam)
 

@@ -104,7 +104,7 @@ I personally have managed to pass the stage of the mission by slowing the choppe
 
 If these suggestions fails to help, you may need to resort to using the [ENDMISSION cheat](#can-i-skip-to-the-next-campaign-mission-without-completing-the-current-one) to skip "Grounded" altogether and move on to the next mission. However, some players report that the ENDMISSION cheat causes mission failure when used at certain points in the "Grounded" mission.
 
-Please remember that Red Hammer is a Codemasters product. BIS had nothing to do with Red Hammer's development. Requests for correcting this mission to function reasonably with the latest updated versions of OFP should be addressed to [Codemasters customer service](mailto_custservice_codemasters.com_subject_Red_Hammer).
+Please remember that Red Hammer is a Codemasters product. BIS had nothing to do with Red Hammer's development. Requests for correcting this mission to function reasonably with the latest updated versions of OFP should be addressed to [Codemasters customer service](offline_stub).
 
 ## I seem to be getting nowhere in Red Hammer's Babysitting mission!
 
@@ -130,6 +130,6 @@ Users who installed OFP from the OFP GOTY edition CD, should *not* install any o
 
 Users who upgraded to OFP version 1.90 or 1.91 and nevertheless tried to install the newest Red Hammer compatibility patch when they had previously installed an earlier version of the patch, found that they could not install the newer Red Hammer compatibility patch. Worse, the patch's execution error resulted in the corruption of the Red Hammer's campaign's PBO file.
 
-To resolve this problem, simply restore the original copy of the REDHAMMER.PBO file you hopefully made a backup copy of. You will then be able to install the Red Hammer compatibility patch without a problem. Didn't make a backup copy of file REDHAMMER.PBO? Tsk, tsk! You better contact [Codemasters support](mailto_custservice_codemasters.com) and see what they can do about it.
+To resolve this problem, simply restore the original copy of the REDHAMMER.PBO file you hopefully made a backup copy of. You will then be able to install the Red Hammer compatibility patch without a problem. Didn't make a backup copy of file REDHAMMER.PBO? Tsk, tsk! You better contact [Codemasters support](offline_stub) and see what they can do about it.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Operation_Flashpoint:_FAQ:_Campaigns:_Red_Hammer&oldid=339455>"

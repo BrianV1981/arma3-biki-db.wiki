@@ -1,6 +1,6 @@
 Category: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
-[![Operation Northstar](/wikidata/images/f/fd/onslogo.png)](offline_stub "Operation Northstar")
+[![Operation Northstar](offline_stub)](offline_stub "Operation Northstar")
 
 | Operation Northstar | |
 | --- | --- |
@@ -23,7 +23,7 @@ Previous Operation Flashpoint Releases: [ofpr.info link](https://ofp-faguss.com/
 
 ## Screenshots
 
-* [![Coyote](/wikidata/images/thumb/3/38/ONS_Coyote.jpg/120px-ONS_Coyote.jpg)](offline_stub "Coyote")
+* [![Coyote](offline_stub)](offline_stub "Coyote")
 
   Coyote
 

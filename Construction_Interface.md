@@ -1,4 +1,4 @@
-(Redirected from [Construction Interface](index "Construction Interface"))  
+(Redirected from [Construction Interface](offline_stub "Construction Interface"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 

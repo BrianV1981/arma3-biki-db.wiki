@@ -16,7 +16,7 @@ Apart from the obvious addition of the 3D view, many new features were introduce
 
 To place an entity in the 2D editor, you first had to select an editing mode (e.g., Objects), then double-click in the map and select type in the attributes window.
 
-In Eden Editor, the order is different. You first pick a type from the Asset Browser (e.g., Rifleman in Objects) and then simply click ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") in the view to place the new entity.
+In Eden Editor, the order is different. You first pick a type from the Asset Browser (e.g., Rifleman in Objects) and then simply click ![Left Mouse Button](offline_stub "Left Mouse Button") in the view to place the new entity.
 Holding `Ctrl` while clicking will let you place multiple entities of the same type in a row.
 
 ## Logics and Modules
@@ -35,7 +35,7 @@ To place a vehicle without default crew, find it under its side (e.g., BLUFOR Hu
 
 ## Vehicle Crew
 
-[![3den crewBox.jpg](/wikidata/images/thumb/1/12/3den_crewBox.jpg/300px-3den_crewBox.jpg)](offline_stub)
+[![3den crewBox.jpg](offline_stub)](offline_stub)
 
 You can now edit vehicle crew individually. When you hover the cursor over a vehicle, an interactive list of all crew members inside will be expanded next to the vehicle icon.
 
@@ -43,7 +43,7 @@ When the vehicle has visible crew positions (e.g., soldiers sitting inside a car
 
 ## Placing Waypoints
 
-While placing waypoints from the Waypoints (F4) list is still possible, you can also hold `Ctrl` and press ![Right Mouse Button](/wikidata/images/thumb/8/84/mouse-button-right.png/32px-mouse-button-right.png "Right Mouse Button") to quickly add a waypoint.
+While placing waypoints from the Waypoints (F4) list is still possible, you can also hold `Ctrl` and press ![Right Mouse Button](offline_stub "Right Mouse Button") to quickly add a waypoint.
 
 ## Attaching Waypoints
 
@@ -52,9 +52,9 @@ Dragging the waypoint back onto the object will attach it again.
 
 ## Synchronisation
 
-[![3den entityMenuConnect.jpg](/wikidata/images/thumb/9/97/3den_entityMenuConnect.jpg/300px-3den_entityMenuConnect.jpg)](offline_stub)
+[![3den entityMenuConnect.jpg](offline_stub)](offline_stub)
 
-Synchronisation mode is gone. Instead, you can pick a specific connection type from the entity context menu (press ![Right Mouse Button](/wikidata/images/thumb/8/84/mouse-button-right.png/32px-mouse-button-right.png "Right Mouse Button") on it).
+Synchronisation mode is gone. Instead, you can pick a specific connection type from the entity context menu (press ![Right Mouse Button](offline_stub "Right Mouse Button") on it).
 
 Grouping characters together can also be achieved by holding `Ctrl` and dragging a line from one character to another.
 
@@ -66,10 +66,10 @@ To avoid scene cluttering, group icons are not drawn above a lone unit unless it
 
 ## Editing Multiple Entities
 
-[![3den attributesMulti.jpg](/wikidata/images/thumb/7/75/3den_attributesMulti.jpg/300px-3den_attributesMulti.jpg)](offline_stub)
+[![3den attributesMulti.jpg](offline_stub)](offline_stub)
 
 Double-clicking on an entity will open its attributes.
-When you have multiple entities selected, you can edit their attributes together by opening the context menu ![Right Mouse Button](/wikidata/images/thumb/8/84/mouse-button-right.png/32px-mouse-button-right.png "Right Mouse Button") and picking the **Attributes** option.
+When you have multiple entities selected, you can edit their attributes together by opening the context menu ![Right Mouse Button](offline_stub "Right Mouse Button") and picking the **Attributes** option.
 
 If the attribute value is not shared by all selected entities, the attribute will be disabled in the window. To apply its value to all selected entities, you have to manually enable it using a check box on the right.
 

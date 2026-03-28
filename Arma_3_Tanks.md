@@ -1,8 +1,8 @@
 Categories: [Introduced with Arma 3 version 1.82](offline_stub "Category:Introduced with Arma 3 version 1.82")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 tanks logo.png](_wikidata_images_thumb_0_05_arma3_tanks_logo.png_250px-arma3_tanks_logo.png)](offline_stub)
+[![arma3 tanks logo.png](offline_stub)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82")  
+Introduced with: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82")  
 Released: Apr 11, 2018
 
 ### Introduction
@@ -39,10 +39,10 @@ Released: Apr 11, 2018
 
 ### Gallery
 
-* [![a3 tanks 1.jpg](_wikidata_images_thumb_5_54_a3_tanks_1.jpg_214px-a3_tanks_1.jpg)](offline_stub)
-* [![a3 tanks 2.jpg](_wikidata_images_thumb_9_9b_a3_tanks_2.jpg_214px-a3_tanks_2.jpg)](offline_stub)
-* [![a3 tanks 3.jpg](_wikidata_images_thumb_2_28_a3_tanks_3.jpg_214px-a3_tanks_3.jpg)](offline_stub)
-* [![a3 tanks 4.jpg](_wikidata_images_thumb_e_e2_a3_tanks_4.jpg_214px-a3_tanks_4.jpg)](offline_stub)
+* [![a3 tanks 1.jpg](offline_stub)](offline_stub)
+* [![a3 tanks 2.jpg](offline_stub)](offline_stub)
+* [![a3 tanks 3.jpg](offline_stub)](offline_stub)
+* [![a3 tanks 4.jpg](offline_stub)](offline_stub)
 
 Trailer
 

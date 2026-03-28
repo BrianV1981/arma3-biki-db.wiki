@@ -51,19 +51,19 @@ In OFP, the BMP was first included in two versions: the bmp-1 (ob'yect765sp3 wit
 
 ## Gallery
 
-* [![BMP Ambulance (OFP)](_wikidata_images_thumb_0_0c_Ofp_bmp_ambul.jpg_120px-Ofp_bmp_ambul.jpg)](offline_stub "BMP Ambulance (OFP)")
+* [![BMP Ambulance (OFP)](offline_stub)](offline_stub "BMP Ambulance (OFP)")
 
   BMP Ambulance (OFP)
-* [![BMP-2 (Armed Assault)](_wikidata_images_thumb_5_51_Bmp2.jpg_120px-Bmp2.jpg)](offline_stub "BMP-2 (Armed Assault)")
+* [![BMP-2 (Armed Assault)](offline_stub)](offline_stub "BMP-2 (Armed Assault)")
 
   BMP-2 (Armed Assault)
-* [![BMP 2 Ambulance (Armed Assault)](_wikidata_images_thumb_2_2d_Bmp2ambul.jpg_120px-Bmp2ambul.jpg)](offline_stub "BMP 2 Ambulance (Armed Assault)")
+* [![BMP 2 Ambulance (Armed Assault)](offline_stub)](offline_stub "BMP 2 Ambulance (Armed Assault)")
 
   BMP 2 Ambulance (Armed Assault)
 
 ## Mods
 
-[![](_wikidata_images_thumb_2_29_csla3_scr5.jpg_200px-csla3_scr5.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 BMP 2 (CSLA)
 

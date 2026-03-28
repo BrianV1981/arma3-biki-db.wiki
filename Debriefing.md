@@ -1,16 +1,16 @@
-(Redirected from [Debriefing](index "Debriefing"))  
+(Redirected from [Debriefing](offline_stub "Debriefing"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
 Arma 3 introduces new debriefing screen style. It completely replaces the old [Briefing.html](Briefing "Briefing.html") system which is no longer supported.
 
-* [![Closing Shot](/wikidata/images/thumb/1/19/A3_closingShot.jpg/534px-A3_closingShot.jpg)](offline_stub "Closing Shot")
+* [![Closing Shot](offline_stub)](offline_stub "Closing Shot")
 
   Closing Shot
-* [![Debriefing - Summary](/wikidata/images/thumb/b/b7/A3_debriefing.jpg/534px-A3_debriefing.jpg)](offline_stub "Debriefing - Summary")
+* [![Debriefing - Summary](offline_stub)](offline_stub "Debriefing - Summary")
 
   Debriefing - Summary
-* [![Debriefing - Statistics](/wikidata/images/thumb/6/6c/A3_debriefing_stats.jpg/534px-A3_debriefing_stats.jpg)](offline_stub "Debriefing - Statistics")
+* [![Debriefing - Statistics](offline_stub)](offline_stub "Debriefing - Statistics")
 
   Debriefing - Statistics
 

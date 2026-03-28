@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -26,8 +26,8 @@ Parameters:
 
     * musicClassName: [String](String "String") - [CfgMusic](Description.ext#music-descriptionext) class name of the music that started
     * eventHandlerId: [Number](Number "Number") - event handler id (same as returned by addMusicEventHandler usage)
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0..1 range (see [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0..1 range (see [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
 
 Return Value:
 :   [Number](Number "Number") - event handler id

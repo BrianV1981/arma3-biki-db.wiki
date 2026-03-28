@@ -1,4 +1,4 @@
-(Redirected from [Take On Mars - Beta Patches](index "Take On Mars - Beta Patches"))  
+(Redirected from [Take On Mars - Beta Patches](offline_stub "Take On Mars - Beta Patches"))  
 
 Category: [Take On Mars](offline_stub "Category:Take On Mars")
 

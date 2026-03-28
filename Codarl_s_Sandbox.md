@@ -1,4 +1,4 @@
-< [Codarl](offline_stub "User:Codarl")(Redirected from [Codarl's Sandbox](index "Codarl's Sandbox"))  
+< [Codarl](offline_stub "User:Codarl")(Redirected from [Codarl's Sandbox](offline_stub "Codarl's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,4 +1,4 @@
-(Redirected from [CfgMovesFatigue](index "CfgMovesFatigue"))  
+(Redirected from [CfgMovesFatigue](offline_stub "CfgMovesFatigue"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 

@@ -1,6 +1,6 @@
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 
 The Spectrum Device is a tool / feature introduced in [Arma 3 Contact](Arma_3_Contact "Arma 3 Contact"). It's *fully* integrated only in the optionally loaded expansion data, relying on systems that cannot exist outside of Contact.
 
@@ -34,7 +34,7 @@ Certain aspects are not supported at all:
 
 The device can be configured using global variables. Since the device is calculated locally, it is possible to set different values on each client in multiplayer.
 
-[![contact spectrumAnalyzer.jpg](_wikidata_images_thumb_6_6f_contact_spectrumAnalyzer.jpg_512px-contact_spectrumAnalyzer.jpg)](offline_stub) [![contact spectrumAnalyzerTransmit.jpg](_wikidata_images_thumb_9_96_contact_spectrumAnalyzerTransmit.jpg_512px-contact_spectrumAnalyzerTransmit.jpg)](offline_stub)  
+[![contact spectrumAnalyzer.jpg](offline_stub)](offline_stub) [![contact spectrumAnalyzerTransmit.jpg](offline_stub)](offline_stub)  
 The images display values set by the following code examples.
 
 ## Display the UI

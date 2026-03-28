@@ -1,4 +1,4 @@
-(Redirected from [Java Scripting](index "Java Scripting"))  
+(Redirected from [Java Scripting](offline_stub "Java Scripting"))  
 
 Categories: [Scripting Topics](offline_stub "Category:Scripting Topics")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 

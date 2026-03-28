@@ -1,4 +1,4 @@
-< [DarkPhantom](offline_stub "User:DarkPhantom")(Redirected from [DarkPhantom's Sandbox](index "DarkPhantom's Sandbox"))  
+< [DarkPhantom](offline_stub "User:DarkPhantom")(Redirected from [DarkPhantom's Sandbox](offline_stub "DarkPhantom's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

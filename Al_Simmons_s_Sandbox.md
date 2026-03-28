@@ -1,4 +1,4 @@
-< [Al Simmons](offline_stub "User:Al Simmons")(Redirected from [Al Simmons's Sandbox](index "Al Simmons's Sandbox"))  
+< [Al Simmons](offline_stub "User:Al Simmons")(Redirected from [Al Simmons's Sandbox](offline_stub "Al Simmons's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

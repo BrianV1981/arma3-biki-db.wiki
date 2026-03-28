@@ -1,4 +1,4 @@
-(Redirected from [ArmA-crash-0x3caf4](index "ArmA-crash-0x3caf4"))  
+(Redirected from [ArmA-crash-0x3caf4](offline_stub "ArmA-crash-0x3caf4"))  
 
 Category: [ArmA: Armed Assault: Windows Error Reporting](offline_stub "Category:ArmA: Armed Assault: Windows Error Reporting")
 

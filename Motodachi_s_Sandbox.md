@@ -1,4 +1,4 @@
-< [Motodachi](offline_stub "User:Motodachi")(Redirected from [Motodachi's Sandbox](index "Motodachi's Sandbox"))  
+< [Motodachi](offline_stub "User:Motodachi")(Redirected from [Motodachi's Sandbox](offline_stub "Motodachi's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

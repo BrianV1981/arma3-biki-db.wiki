@@ -4,7 +4,7 @@ Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 
 ### Peripheral Vision
 
-Peripheral vision indicators [![a3 fm cuetexture.png](_wikidata_images_6_65_a3_fm_cuetexture.png)](offline_stub) represent units outside of your current view. These transparent dots change with the direction and distance of the units.
+Peripheral vision indicators [![a3 fm cuetexture.png](offline_stub)](offline_stub) represent units outside of your current view. These transparent dots change with the direction and distance of the units.
 
 *On lower difficulties, dots will stick to their units anywhere on the screen, making it easier to distinguish between friends and foes.*
 

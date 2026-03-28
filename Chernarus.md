@@ -1,6 +1,6 @@
 Category: [Arma 2: Terrains](offline_stub "Category:Arma 2: Terrains")
 
-[![](_wikidata_images_thumb_8_8a_Chernarus_flag.jpg_300px-Chernarus_flag.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Flag of Chernarus
 

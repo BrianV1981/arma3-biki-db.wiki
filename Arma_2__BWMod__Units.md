@@ -1,4 +1,4 @@
-(Redirected from [Arma 2: BWMod: Units](index "Arma 2: BWMod: Units"))  
+(Redirected from [Arma 2: BWMod: Units](offline_stub "Arma 2: BWMod: Units"))  
 
 Category: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 

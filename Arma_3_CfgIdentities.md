@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgIdentities](index "Arma 3 CfgIdentities"))  
+(Redirected from [Arma 3 CfgIdentities](offline_stub "Arma 3 CfgIdentities"))  
 
 Category: [CfgIdentities](offline_stub "Category:CfgIdentities")
 

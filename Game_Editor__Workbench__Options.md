@@ -4,13 +4,13 @@ There are two main bookmarks:
 
 ## Common Options
 
-[![CommonOptions.jpg](_wikidata_images_thumb_e_ef_CommonOptions.jpg_300px-CommonOptions.jpg)](offline_stub)
+[![CommonOptions.jpg](offline_stub)](offline_stub)
 
 Here you can change the default paths for all editors included in WB. But it is recomended to not to use it ( this option will be removed in near future). Also you can switch here if WB will show you distance in units or meters (units are basic engine distance unit **1m = 32 units** )
 
 ## GameEditor Options
 
-[![GameEditorOptions.jpg](_wikidata_images_thumb_1_11_GameEditorOptions.jpg_300px-GameEditorOptions.jpg)](offline_stub)
+[![GameEditorOptions.jpg](offline_stub)](offline_stub)
 
 As the game editor is the main editor for editing game levels, here is the option to load it on WB starup. Also you can change how the main views in Content Window will be shown.
 

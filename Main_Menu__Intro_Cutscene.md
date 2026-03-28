@@ -1,4 +1,4 @@
-(Redirected from [Main Menu: Intro Cutscene](index "Main Menu: Intro Cutscene"))  
+(Redirected from [Main Menu: Intro Cutscene](offline_stub "Main Menu: Intro Cutscene"))  
 
 Category: [ArmA: Armed Assault: Terrain Editing](offline_stub "Category:ArmA: Armed Assault: Terrain Editing")
 

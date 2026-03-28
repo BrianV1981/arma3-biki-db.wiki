@@ -9,7 +9,7 @@ Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:Arm
 | Website |
 | <http://www.funfrancais.com> |
 
-[![Banniere3.png](/wikidata/images/1/17/Banniere3.png)](offline_stub)
+[![Banniere3.png](offline_stub)](offline_stub)
 
 ---
 
@@ -39,7 +39,7 @@ We have a teamspeak server of 70 places to facilitate the communication in team.
 
 ## Contact
 
-You can contact us at this address: [[1]](mailto:funfrancais@gmail.com)
+You can contact us at this address: [[1]](offline_stub)
 
 ## Friends
 

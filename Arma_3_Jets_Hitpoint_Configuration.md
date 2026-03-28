@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Jets Hitpoint Configuration](index "Arma 3 Jets Hitpoint Configuration"))  
+(Redirected from [Arma 3 Jets Hitpoint Configuration](offline_stub "Arma 3 Jets Hitpoint Configuration"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 

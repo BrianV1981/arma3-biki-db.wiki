@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 
 Hover & click on the images for description
 
@@ -25,8 +25,8 @@ Return Value:
       + length: [Number](Number "Number") - total sound duration in seconds
       + time: [Number](Number "Number") - time passed since the start of playback
       + volume: [Number](Number "Number") - playback volume
-      + [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") loop: [Boolean](Boolean "Boolean") - [true](true "true") if the sound is looping
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") *id* == -1: [Array](Array "Array") with [sid1, sid2, sid3..., sidn], where sid is sound id returned by [playSoundUI](playSoundUI "playSoundUI") and [playSound3D](playSound3D "playSound3D")
+      + [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") loop: [Boolean](Boolean "Boolean") - [true](true "true") if the sound is looping
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") *id* == -1: [Array](Array "Array") with [sid1, sid2, sid3..., sidn], where sid is sound id returned by [playSoundUI](playSoundUI "playSoundUI") and [playSound3D](playSound3D "playSound3D")
 
 ### Examples
 

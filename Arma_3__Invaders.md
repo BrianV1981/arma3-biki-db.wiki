@@ -1,14 +1,14 @@
 Category: [Arma 3](offline_stub "Category:Arma 3")
 
-[![](_wikidata_images_thumb_c_cc_arma3_main-menu-invaders.jpg_300px-arma3_main-menu-invaders.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The first level of Invaders
 
 **Invaders** is a minigame in the Arma 3 main menu. By default, it is only available during [Arma 3 Steam sales](https://store.steampowered.com/app/107410/Arma_3/). Completing the minigame unlocks the *Arma Invaders* achievement and turns the Arma 3 logo in the main menu golden.
 
-Invaders first appeared during the [Bohemia Interactive Publisher Sale 2022](https://store.steampowered.com/news/group/32984825/view/3400798954869678243) ([![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")).
+Invaders first appeared during the [Bohemia Interactive Publisher Sale 2022](https://store.steampowered.com/news/group/32984825/view/3400798954869678243) ([![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")).
 
-A New Game+ mode and player vehicle swap to the T-100X railgun tank were added in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14").
+A New Game+ mode and player vehicle swap to the T-100X railgun tank were added in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14").
 
 ## Controls
 

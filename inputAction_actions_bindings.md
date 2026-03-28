@@ -1,4 +1,4 @@
-(Redirected from [inputAction/actions/bindings](index "inputAction/actions/bindings"))  
+(Redirected from [inputAction/actions/bindings](offline_stub "inputAction/actions/bindings"))  
 
 Category: [Arma 3: Controls](offline_stub "Category:Arma 3: Controls")
 

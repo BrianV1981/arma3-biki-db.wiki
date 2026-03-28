@@ -1,4 +1,4 @@
-(Redirected from [Ylands Radial Menu](index "Ylands Radial Menu"))
+(Redirected from [Ylands Radial Menu](offline_stub "Ylands Radial Menu"))
 
 Radial menu is used to execute quick actions.
 

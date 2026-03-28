@@ -1,4 +1,4 @@
-(Redirected from [utw](index "utw"))  
+(Redirected from [utw](offline_stub "utw"))  
 
 Category: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
@@ -15,7 +15,7 @@ Category: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Oper
 | Website |
 | <http://www.utw-squad.net/> |
 
-[![-[uTw]- Logo](_wikidata_images_b_be_Utw_logo_big.jpg)](offline_stub "-[uTw]- Logo")
+[![-[uTw]- Logo](offline_stub)](offline_stub "-[uTw]- Logo")
 
 ## About
 
@@ -35,7 +35,7 @@ The clan's English motto is "Team works."
 
 Members of the squad can be identified in Operation Flashpoint by their clantag and logo stored in the squad.xml file.
 
-[![Squad XML logo](_wikidata_images_5_50_Utw_squadxml.jpg)](offline_stub "Squad XML logo")
+[![Squad XML logo](offline_stub)](offline_stub "Squad XML logo")
 
 ## Squad Events
 
@@ -60,7 +60,7 @@ The server might be passworded
 
 ## Links
 
-[![-[uTw]- Logo](_wikidata_images_3_3d_Utw_small_banner.gif)](offline_stub "-[uTw]- Logo")
+[![-[uTw]- Logo](offline_stub)](offline_stub "-[uTw]- Logo")
 
 [[1]](http://www.utw-squad.net)
 

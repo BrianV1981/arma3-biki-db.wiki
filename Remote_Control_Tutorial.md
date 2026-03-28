@@ -22,7 +22,7 @@ In some cases [remoteControl](remoteControl "remoteControl") is enough and the [
 otherUnit <switchCamera> "INTERNAL";
 <player> <remoteControl> otherUnit;
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### Obtain Remote Control Information
 
@@ -30,7 +30,7 @@ The [remoteControlled](remoteControlled "remoteControlled") command works for bo
 
 ⓘ
 
-Before [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") and [remoteControlled](remoteControlled "remoteControlled"), see [remoteControl](remoteControl "remoteControl") examples for a workaround.
+Before [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") and [remoteControlled](remoteControlled "remoteControlled"), see [remoteControl](remoteControl "remoteControl") examples for a workaround.
 
 #### Get the Remote Controller
 

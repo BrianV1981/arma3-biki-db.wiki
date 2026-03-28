@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Returns the target of the object airplane or helicopter [pilotCamera](Arma_3__Targeting_config_reference#class-pilotcamera-arma-3-targeting-config-reference) tracking.
+:   Returns the target of the object airplane or helicopter [pilotCamera](offline_stub) tracking.
 
 Groups:
 :   [Pilot Camera](offline_stub "Category:Command Group: Pilot Camera")
@@ -27,7 +27,7 @@ Return Value:
     * targetPosition: [PositionASL](Position#positionasl-position) - returns the position of the tracked area or object
     * targetObject: [Object](Object "Object") - returns the tracked object, [objNull](objNull "objNull") if camera is only tracking an area
 
-    returns [<false>, [0,0,0], <objNull>] if camera is not in a tracking mode or if object has no [pilotCamera](Arma_3__Targeting_config_reference#class-pilotcamera-arma-3-targeting-config-reference).
+    returns [<false>, [0,0,0], <objNull>] if camera is not in a tracking mode or if object has no [pilotCamera](offline_stub).
 
 ### Examples
 

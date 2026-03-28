@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [arma2 editing](index "arma2 editing"))
+(Redirected from [arma2 editing](offline_stub "arma2 editing"))
 
 Editing category for **Arma 2** and its expansion **Arma 2: Operation Arrowhead**.
 

@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -7,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Returns the optics mode index (zoom) for the [pilotCamera](Arma_3__Targeting_config_reference#class-pilotcamera-arma-3-targeting-config-reference)
+:   Returns the optics mode index (zoom) for the [pilotCamera](offline_stub)
 
 Groups:
 :   [Pilot Camera](offline_stub "Category:Command Group: Pilot Camera")

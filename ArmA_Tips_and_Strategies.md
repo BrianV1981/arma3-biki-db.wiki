@@ -1,4 +1,4 @@
-(Redirected from [ArmA Tips and Strategies](index "ArmA Tips and Strategies"))  
+(Redirected from [ArmA Tips and Strategies](offline_stub "ArmA Tips and Strategies"))  
 
 Category: [Hints & Tips](offline_stub "Category:Hints & Tips")
 

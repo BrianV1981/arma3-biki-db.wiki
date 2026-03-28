@@ -1,4 +1,4 @@
-< [SoldierIsNotHistory](offline_stub "User:SoldierIsNotHistory")(Redirected from [SoldierIsNotHistory's Sandbox](index "SoldierIsNotHistory's Sandbox"))  
+< [SoldierIsNotHistory](offline_stub "User:SoldierIsNotHistory")(Redirected from [SoldierIsNotHistory's Sandbox](offline_stub "SoldierIsNotHistory's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -2,7 +2,7 @@ Categories: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modul
 
 ## [Arma 2: Operation Arrowhead](Arma_2__Operation_Arrowhead "Arma 2: Operation Arrowhead")
 
-[![arma2oa 1.51.gif](_wikidata_images_6_6b_arma2oa_1.51.gif)](offline_stub)
+[![arma2oa 1.51.gif](offline_stub)](offline_stub)
 
 Module changes colors and brightness with [ppEffectCreate](ppEffectCreate "ppEffectCreate") depending on [overcast](overcast "overcast") and  [time of day](dayTime "dayTime"). Colors will be desaturated during the night.
 
@@ -23,7 +23,7 @@ Module changes colors and brightness with [ppEffectCreate](ppEffectCreate "ppEff
 
 ## [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
 
-[![TKOH 1.00.gif](_wikidata_images_e_ec_TKOH_1.00.gif)](offline_stub)
+[![TKOH 1.00.gif](offline_stub)](offline_stub)
 
 Initializes default world specific post-process effects.
 

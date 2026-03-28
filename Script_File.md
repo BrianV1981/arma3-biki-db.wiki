@@ -16,7 +16,7 @@ The already existing (since Operation Flashpoint v1.85) [SQF Syntax](SQF_Syntax 
 
 * See [execVM](execVM "execVM"), [spawn](spawn "spawn")
 
-[![](/wikidata/images/a/a9/Script_Execution.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Script Execution Diagram  
 **Executing Instance:** script, [function](Function "Function") or game engine

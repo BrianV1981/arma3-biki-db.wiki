@@ -1,4 +1,4 @@
-(Redirected from [Mission Editor: Markers](index "Mission Editor: Markers"))  
+(Redirected from [Mission Editor: Markers](offline_stub "Mission Editor: Markers"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
@@ -14,19 +14,19 @@ This offers another way to create some randomness in a mission, with more precis
 Note that any marker used in this way will still be drawn on the mission map (although setting the axis sizes to 0 can be used to hide a marker).
 Markers can not be attached to objects. To create a map marker, double left click in empty space.
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_7_7d_OFP_editor_markers.jpg_120px-OFP_editor_markers.jpg)](offline_stub "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](offline_stub "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![ArmA](_wikidata_images_thumb_e_e8_ArmA_editor_marker.jpg_120px-ArmA_editor_marker.jpg)](offline_stub "ArmA")
+* [![ArmA](offline_stub)](offline_stub "ArmA")
 
   [ArmA](offline_stub "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_c_cb_Arma2_editor_marker.jpg_120px-Arma2_editor_marker.jpg)](offline_stub "Arma 2")
+* [![Arma 2](offline_stub)](offline_stub "Arma 2")
 
   [Arma 2](offline_stub "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_0_05_tkoh_editor_markers.jpg_120px-tkoh_editor_markers.jpg)](offline_stub "Take On Helicopters")
+* [![Take On Helicopters](offline_stub)](offline_stub "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_e_ef_Arma3_editor_marker.jpg_120px-Arma3_editor_marker.jpg)](offline_stub "Arma 3")
+* [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
   [Arma 3](offline_stub "Category:Arma 3")
 
@@ -76,7 +76,7 @@ A marker can be rotated as with any object or trigger.
 Only *Icon* markers will use this text.
 It will be displayed in small colored font directly east of the marker, irrespective of the marker's angle.
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ### Preview
 

@@ -67,7 +67,7 @@ Triggered every time an animation state changes. Triggered for all animation sta
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * anim: [String](String "String") - name of the anim that has been started
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### Assembled
 
@@ -83,7 +83,7 @@ Triggers when weapon that is moved out of the world is assembled again. EH shoul
 * primaryBag: [Object](Object "Object") - first backpack object which was entity disassembled into (just before it is deleted)
 * secondaryBag: [Object](Object "Object") - second backpack object which was entity disassembled into (just before it is deleted)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### Attached
 
@@ -100,7 +100,7 @@ Triggered after an object has been attached to another object (see [attachTo](at
 * memoryPointIndex: [Number](Number "Number")
 * followBoneRotation: [Boolean](Boolean "Boolean")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### CargoLoaded
 
@@ -115,7 +115,7 @@ It can be added to either the transport vehicle, or the cargo vehicle, and will 
 * parentVehicle: [Object](Object "Object") - the transport (parent) vehicle
 * cargoVehicle: [Object](Object "Object") - the cargo (child) vehicle
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### CargoUnloaded
 
@@ -130,7 +130,7 @@ It can be added to either the transport vehicle, or the cargo vehicle, and will 
 * parentVehicle: [Object](Object "Object") - the transport (parent) vehicle
 * cargoVehicle: [Object](Object "Object") - the cargo (child) vehicle
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 ### ContainerClosed
 
@@ -146,7 +146,7 @@ This event handler is similar to [InventoryClosed](#inventoryclosed) EH, but nee
 * container: [Object](Object "Object") - cargo container.
 * unit: [Object](Object "Object") - unit who accessed the container
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 ### ContainerOpened
 
@@ -162,7 +162,7 @@ This event handler is similar to [InventoryOpened](#inventoryopened) EH, but nee
 * container: [Object](Object "Object") - cargo container
 * unit: [Object](Object "Object") - unit who accessed the container
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ### ControlsShifted
 
@@ -196,12 +196,12 @@ Triggered when the unit is damaged. In ArmA works with all vehicles not only men
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * hitSelection: [String](String "String") - name of the selection where the unit was damaged
 * damage: [Number](Number "Number") - resulting level of damage
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPartIndex: [Number](Number "Number") - hit index of the hit selection
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPoint: [String](String "String") - hit point Cfg name
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70") shooter: [Object](Object "Object") - shooter reference (to get instigator use [getShotParents](getShotParents "getShotParents") on projectile)
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70") projectile: [Object](Object "Object") - the projectile that caused damage
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPartIndex: [Number](Number "Number") - hit index of the hit selection
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPoint: [String](String "String") - hit point Cfg name
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70") shooter: [Object](Object "Object") - shooter reference (to get instigator use [getShotParents](getShotParents "getShotParents") on projectile)
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70") projectile: [Object](Object "Object") - the projectile that caused damage
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
 
 ### Deleted (Entity)
 
@@ -214,7 +214,7 @@ Triggered just before the assigned entity is deleted.
 
 * entity: [Object](Object "Object") - object the event handler is assigned to
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### Detached
 
@@ -227,7 +227,7 @@ Triggered after an object has been detached from its parent object (see [detach]
 * attachedObj: [Object](Object "Object")
 * parentObj: [Object](Object "Object")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 ### Disassembled
 
@@ -241,7 +241,7 @@ Triggers when entity such as weapon/backpack gets disassembled. EH should be att
 * entity: [Object](Object "Object") - weapon this event is assigned to (just before is is moved out of the world)
 * primaryBag: [Object](Object "Object") - first backpack object which was entity disassembled into
 * secondaryBag: [Object](Object "Object") - second backpack object which was entity disassembled into
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") unit: [Object](Object "Object") - person who disassembled the weapon
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") unit: [Object](Object "Object") - person who disassembled the weapon
 
 ### Engine
 
@@ -260,7 +260,7 @@ Should the vehicle be far away, it will fire as soon as the camera and vehicle a
 * vehicle: [Object](Object "Object") - vehicle the event handler is assigned to
 * engineState: [Boolean](Boolean "Boolean") - true when the engine is turned on, false when turned off
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ### EpeContact
 
@@ -276,10 +276,10 @@ Triggered when object collision (PhysX) is in progress.
 * selection1: [String](String "String") - selection of object1 which is colliding - not in use at this moment, empty string is always returned
 * selection2: [String](String "String") - selection of object2 which is colliding - not in use at this moment, empty string is always returned
 * force: [Number](Number "Number") - force of collision
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") reactVect: [Array](Array "Array") - impact reaction force vector
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") worldPos: [PositionWorld](PositionWorld "PositionWorld") - point of impact in world coordinates
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") reactVect: [Array](Array "Array") - impact reaction force vector
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") worldPos: [PositionWorld](PositionWorld "PositionWorld") - point of impact in world coordinates
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ### EpeContactEnd
 
@@ -296,7 +296,7 @@ Triggered when object collision (PhysX) ends.
 * selection2: [String](String "String") - selection of object2 which is colliding - not in use at this moment, empty string is always returned
 * force: [Number](Number "Number") - force of collision
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ### EpeContactStart
 
@@ -312,10 +312,10 @@ Triggered when object collision (PhysX) starts.
 * select1: [String](String "String") - selection of object1 which is colliding - not in use at this moment, empty string is always returned
 * select2: [String](String "String") - selection of object2 which is colliding - not in use at this moment, empty string is always returned
 * force: [Number](Number "Number") - force of collision
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") reactForce: [Array](Array "Array") - impact reaction force vector
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") worldPos: [PositionWorld](PositionWorld "PositionWorld") - point of impact in world coordinates
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") reactForce: [Array](Array "Array") - impact reaction force vector
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") worldPos: [PositionWorld](PositionWorld "PositionWorld") - point of impact in world coordinates
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76")
 
 ### Explosion
 
@@ -329,7 +329,7 @@ It can be assigned to a remote unit or vehicle but will only fire on the PC wher
 
 * vehicle: [Object](Object "Object") - object the event handler is assigned to
 * damage: [Number](Number "Number") - damage inflicted to the object
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") explosionSource: [Object](Object "Object") - the exploding object (NOT the shooter) - may be [objNull](objNull "objNull") in some cases
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") explosionSource: [Object](Object "Object") - the exploding object (NOT the shooter) - may be [objNull](objNull "objNull") in some cases
 
 ⓘ
 
@@ -366,9 +366,9 @@ In case of units, muzzle attachment coefficients are applied too.
 * ammo: [String](String "String") - ammo used
 * magazine: [String](String "String") - magazine name which was used
 * projectile: [Object](Object "Object") - object of the projectile that was shot out
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") gunner: [Object](Object "Object") - gunner whose weapons are firing.
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") gunner: [Object](Object "Object") - gunner whose weapons are firing.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 
 ### FiredMan
 
@@ -403,7 +403,7 @@ In case of units, muzzle attachment coefficients are applied too.
 Triggered when a weapon is fired somewhere *near* the unit or vehicle. It is also triggered if the unit itself is firing.  
 When "Manual Fire" is used, the *gunner* is [objNull](objNull "objNull") if gunner is not present or the *gunner* is not the one who fires.
 To check if "Manual Fire" is on, use [isManualFire](isManualFire "isManualFire"). The actual shot instigator can be retrieved with [getShotParents](getShotParents "getShotParents") command.  
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.30") [1.30](offline_stub "Category:Introduced with Arma 3 version 1.30 (page does not exist)") Works with thrown weapons (using the "Throw" weapon) like grenades.
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.30") [1.30](offline_stub "Category:Introduced with Arma 3 version 1.30 (page does not exist)") Works with thrown weapons (using the "Throw" weapon) like grenades.
 
 [this](Magic_Variables#this-2) <addEventHandler> ["FiredNear", {
 <params> ["_unit", "_firer", "_distance", "_weapon", "_muzzle", "_mode", "_ammo", "_gunner"];
@@ -416,7 +416,7 @@ To check if "Manual Fire" is on, use [isManualFire](isManualFire "isManualFire")
 * muzzle: [String](String "String") - muzzle that was used
 * mode: [String](String "String") - current mode of the fired weapon
 * ammo: [String](String "String") - ammo used
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") gunner: [Object](Object "Object") - gunner, whose weapons are fired
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") gunner: [Object](Object "Object") - gunner, whose weapons are fired
 
 ### Fuel
 
@@ -447,7 +447,7 @@ Not to be confused with *[InventoryOpened](Arma_3__Event_Handlers#inventoryopene
 * vehicle: [Object](Object "Object") - vehicle the event handler is assigned to
 * gearState: [Boolean](Boolean "Boolean") - true when the gear is lowered, false when retracted
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### GestureChanged
 
@@ -461,7 +461,7 @@ Triggered every time a new gesture is played.
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * gesture: [String](String "String") - name of the gesture that has started playing
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### GestureDone
 
@@ -489,9 +489,9 @@ In vehicles with multi-turret setup, entering any turret will show "gunner" for 
 * vehicle: [Object](Object "Object") - vehicle the event handler is assigned to
 * role: [String](String "String") - can be either "driver", "gunner", "commander" or "cargo"
 * unit: [Object](Object "Object") - unit that entered the vehicle
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") turret: [Array](Array "Array") - turret path
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") turret: [Array](Array "Array") - turret path
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 ### GetInMan
 
@@ -521,10 +521,10 @@ This EH is triggered by [moveOut](moveOut "moveOut"), "GetOut" & "Eject" [action
 * vehicle: [Object](Object "Object") - vehicle the event handler is assigned to
 * role: [String](String "String") - can be either "driver", "gunner", "commander" or "cargo"
 * unit: [Object](Object "Object") - unit that left the vehicle
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") turret: [Array](Array "Array") - turret path
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") isEject: [Boolean](Boolean "Boolean") - [true](true "true") if unit used 'Eject' action
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") turret: [Array](Array "Array") - turret path
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") isEject: [Boolean](Boolean "Boolean") - [true](true "true") if unit used 'Eject' action
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 ### GetOutMan
 
@@ -540,7 +540,7 @@ Persistent on respawn if assigned where unit was [local](Multiplayer_Scripting#l
 * role: [String](String "String") - can be either "driver", "gunner", "commander" or "cargo"
 * vehicle: [Object](Object "Object") - vehicle that the unit left
 * turret: [Array](Array "Array") - turret path
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") isEject: [Boolean](Boolean "Boolean") - [true](true "true") if unit used 'Eject' action
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") isEject: [Boolean](Boolean "Boolean") - [true](true "true") if unit used 'Eject' action
 
 ### HandleDamage
 
@@ -585,11 +585,11 @@ Additional [Celery's explanation (Updated by ShadowRanger for Arma 3)](https://f
 * damage: [Number](Number "Number") - resulting level of damage for the selection
 * source: [Object](Object "Object") - the source unit that caused the damage
 * projectile: [String](String "String") - classname of the projectile that caused inflicted the damage. ("" for unknown, such as fall damage)
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") hitPartIndex: [Number](Number "Number") - hit part index of the hit point, -1 otherwise
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPoint: [String](String "String") - hit point Cfg name
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") directHit: [Boolean](Boolean "Boolean") - [true](true "true") for direct projectile damage, [false](false "false") for explosion splash damage and all other kinds of damage like fall damage, fire damage, collision damage, etc.
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") context: [Number](Number "Number") - some additional context for the event:
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") hitPartIndex: [Number](Number "Number") - hit part index of the hit point, -1 otherwise
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPoint: [String](String "String") - hit point Cfg name
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") directHit: [Boolean](Boolean "Boolean") - [true](true "true") for direct projectile damage, [false](false "false") for explosion splash damage and all other kinds of damage like fall damage, fire damage, collision damage, etc.
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") context: [Number](Number "Number") - some additional context for the event:
 
 0 : TotalDamage - total damage adjusted before iteration through hitpoints
   
@@ -639,8 +639,8 @@ _injured <setDamage> 0;
 * injured: [Object](Object "Object") - unit EH is attached to
 * healer: [Object](Object "Object") - unit that does the healing (could be the same unit as 'injured')
 * isMedic: [Boolean](Boolean "Boolean") - true when healer is 'Medic'
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") atVehicle: [Object](Object "Object") - when healing at medical vehicle, this is the vehicle
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") action: [String](String "String") - the action that triggered the event handler, for example "SoldierHealSelf"
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") atVehicle: [Object](Object "Object") - when healing at medical vehicle, this is the vehicle
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") action: [String](String "String") - the action that triggered the event handler, for example "SoldierHealSelf"
 
 ### HandleIdentity
 
@@ -656,7 +656,7 @@ bob <addEventHandler> ["HandleIdentity", {
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 ### HandleRating
 
@@ -671,7 +671,7 @@ If EH code returns [Number](Number "Number"), this will override default engine 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * rating: [Number](Number "Number") - rating to be added
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 ### HandleScore
 
@@ -706,7 +706,7 @@ Does not fire when a unit is set to allowDamage false.
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * source: [Object](Object "Object") - object that caused the damage – contains *unit* in case of collisions
 * damage: [Number](Number "Number") - level of damage caused by the hit
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
 
 ### HitPart (Entity)
 
@@ -744,7 +744,7 @@ This EH returns an array of arrays. Each sub-array contains data for the part th
 * radius: [Number](Number "Number") - radius (size) of component hit
 * surfaceType: [String](String "String") - surface type struck
 * isDirect: [Boolean](Boolean "Boolean") - [true](true "true") if object was directly hit, [false](false "false") if it was hit by indirect / splash damage
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
 
 ⓘ
 
@@ -765,9 +765,9 @@ Triggered when a unit fires a missile or rocket at the target. For projectiles f
 
 * target: [Object](Object "Object") - object the event handler is assigned to
 * ammo: [String](String "String") - ammo type that was fired on the target
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42") vehicle: [Object](Object "Object") - vehicle that fired the weapon. In case of soldier, unit is returned
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") missile: [Object](Object "Object") - the incoming missile
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42") vehicle: [Object](Object "Object") - vehicle that fired the weapon. In case of soldier, unit is returned
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") missile: [Object](Object "Object") - the incoming missile
 
 ### Init (Entity)
 
@@ -788,7 +788,7 @@ init = "params ['_entity'];";
 
 * entity: [Object](Object "Object") - object the event handler is assigned to
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
 
 ### InventoryClosed
 
@@ -811,7 +811,7 @@ Triggered when the unit closes inventory. Said unit can be non-local when adding
 };
 }];
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
 
 ### InventoryOpened
 
@@ -835,7 +835,7 @@ To return all nearby containers use [nearSupplies](nearSupplies "nearSupplies") 
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * primaryContainer: [Object](Object "Object") - connected container or weaponholder
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") secondaryContainer: [Object](Object "Object") - second connected container or weaponholder or [objNull](objNull "objNull")
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") secondaryContainer: [Object](Object "Object") - second connected container or weaponholder or [objNull](objNull "objNull")
 
 ### Killed
 
@@ -848,8 +848,8 @@ Triggered when the unit is killed.
 
 * unit: [Object](Object "Object") - the object the event handler is assigned to
 * killer: [Object](Object "Object") - the object that killed the unit. Contains the unit itself in case of collisions.
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - the person who pulled the trigger
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") useEffects: [Boolean](Boolean "Boolean") - same as *useEffects* in [setDamage](setDamage "setDamage") alt syntax
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - the person who pulled the trigger
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") useEffects: [Boolean](Boolean "Boolean") - same as *useEffects* in [setDamage](setDamage "setDamage") alt syntax
 
 ### LandedStopped
 
@@ -862,7 +862,7 @@ Triggered when an AI pilot would get out usually. Not executed for player.
 
 * plane: [Object](Object "Object") - object the event handler is assigned to
 * airportID: [Number](Number "Number") - ID of the airport (-1 for anything else)
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") airportObject: [Object](Object "Object") - airport object in the event of a [Dynamic Airport](Arma_3__Dynamic_Airport_Configuration "Arma 3: Dynamic Airport Configuration"), otherwise [objNull](objNull "objNull")
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") airportObject: [Object](Object "Object") - airport object in the event of a [Dynamic Airport](Arma_3__Dynamic_Airport_Configuration "Arma 3: Dynamic Airport Configuration"), otherwise [objNull](objNull "objNull")
 
 ### LandedTouchDown
 
@@ -875,9 +875,9 @@ Triggered when a plane (AI or player) touches the ground.
 
 * plane: [Object](Object "Object") - object the event handler is assigned to
 * airportID: [Number](Number "Number") - ID of the airport (-1 for anything else)
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") airportObject: [Object](Object "Object") - airport object in the event of a [Dynamic Airport](Arma_3__Dynamic_Airport_Configuration "Arma 3: Dynamic Airport Configuration"), otherwise [objNull](objNull "objNull")
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") airportObject: [Object](Object "Object") - airport object in the event of a [Dynamic Airport](Arma_3__Dynamic_Airport_Configuration "Arma 3: Dynamic Airport Configuration"), otherwise [objNull](objNull "objNull")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 ### Landing
 
@@ -892,7 +892,7 @@ Triggered when an AI pilot (or auto-pilot) is preparing for landing. The exact m
 * airportID: [Number](Number "Number") or [Object](Object "Object") - ID of the airport or aircraft carrier object
 * isCarrier: [Boolean](Boolean "Boolean") - true if landing on aircraft carrier
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 ### LandingCanceled
 
@@ -909,7 +909,7 @@ The exact moment of triggering coincides with retracting of the gear ("Gear" EH)
 * airportID: [Number](Number "Number") or [Object](Object "Object") - ID of the airport or aircraft carrier object (-1 no airport)
 * isCarrier: [Boolean](Boolean "Boolean") - [true](true "true") if landing on aircraft carrier
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### LeaningChanged
 
@@ -938,7 +938,7 @@ and on the computer from which ownership is transferred (old owner), in which ca
 * entity: [Object](Object "Object") - the object that changed locality
 * isLocal: [Boolean](Boolean "Boolean") - if the object is local on given computer
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### MagazineReloading
 
@@ -958,7 +958,7 @@ Triggers when a magazine is removed from a weapon manually or via script. Does N
   + magazineID: [Number](Number "Number") - global magazine id
   + magazineCreator: [Number](Number "Number") - owner of the magazine creator
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### MagazineUnloaded
 
@@ -978,12 +978,12 @@ Triggers when a magazine is removed from a weapon manually or via script. Does N
   + magazineID: [Number](Number "Number") - global magazine id
   + magazineCreator: [Number](Number "Number") - owner of the magazine creator
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ### OpticsModeChanged
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
-Triggers everytime a local unit changes optic mode. This could be either through the [setOpticsMode](setOpticsMode "setOpticsMode") command or by the player switching to the next optic mode using e.g `NUM /` or `Ctrl` + ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button").
+Triggers everytime a local unit changes optic mode. This could be either through the [setOpticsMode](setOpticsMode "setOpticsMode") command or by the player switching to the next optic mode using e.g `NUM /` or `Ctrl` + ![Right Mouse Button](offline_stub "Right Mouse Button").
 
 [this](Magic_Variables#this-2) <addEventHandler> ["OpticsModeChanged", {
 <params> ["_unit", "_opticsClass", "_newMode", "_oldMode", "_isADS"];
@@ -995,7 +995,7 @@ Triggers everytime a local unit changes optic mode. This could be either through
 * oldMode: [String](String "String")
 * isADS: [Boolean](Boolean "Boolean") - if the new view is GUNNER
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ### OpticsSwitch
 
@@ -1011,7 +1011,7 @@ Works in vehicles and FFV as well. See also [cameraView](cameraView "cameraView"
 * unit: [Object](Object "Object") - the unit
 * isADS: [Boolean](Boolean "Boolean") - if the new view is GUNNER
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
 ### PathCalculated
 
@@ -1027,7 +1027,7 @@ When the unit completes a segment, a new path is calculated and this is continue
 * unit: [Object](Object "Object") - the unit/agent for which the path was calculated
 * path: [Array](Array "Array") - the array of positions representing the path (PositionASL)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 ### PeriscopeElevationChanged
 
@@ -1043,7 +1043,7 @@ Fires every frame during periscope elevation animation.
 * direction: [Number](Number "Number") - 1: moves up, 0: stopped, -1: moves down; when direction returns 0, this also means the event handler fired for the last time for this elevation.
 * userIsBlocked: [Boolean](Boolean "Boolean") - whether or not the user ability to override is blocked. See also [periscopeElevation](periscopeElevation "periscopeElevation"), [elevatePeriscope](elevatePeriscope "elevatePeriscope")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### PostInit
 
@@ -1072,14 +1072,14 @@ postinit = "params ['_entity']; if (local _entity) then { [_entity, '', [], fals
 
 **Obsolete** - triggers after PP effects have been reset by the engine.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
 
 ### Put
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a unit puts an item in a container.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") This event handler can be added to a container.
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") This event handler can be added to a container.
 
 [this](Magic_Variables#this-2) <addEventHandler> ["Put", {
 <params> ["_unit", "_container", "_item"];
@@ -1093,7 +1093,7 @@ Triggers when a unit puts an item in a container.
 
 This EH could also trigger when unit replaces magazine in weapon with another magazine from unit containers (uniform, vest, backpack) during reload.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 ### PylonChanged
 
@@ -1116,7 +1116,7 @@ This event generally triggers **twice** for a swap, first unload then load, e.g:
 // [myVehicle, 1, "oldMagClass", ""]
 // [myVehicle, 1, "", "newMagClass"]
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 ### Reloaded
 
@@ -1145,7 +1145,7 @@ Triggered when a unit respawns.
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * corpse: [Object](Object "Object") - object the event handler was assigned to, aka the corpse/unit player was previously controlling
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 ### RopeAttach
 
@@ -1160,7 +1160,7 @@ In the case of sling loading, this event handler must be assigned to the helicop
 * rope: [Object](Object "Object") - the rope being attached between object 1 and object 2.
 * object2: [Object](Object "Object") - the object that is being attached to object 1 via rope.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 ### RopeBreak
 
@@ -1175,7 +1175,7 @@ In the case of sling loading, this event handler must be assigned to the helicop
 * rope: [Object](Object "Object") - the rope that connected object 1 and object 2.
 * object2: [Object](Object "Object") - the object that was connected to object 1 with a rope.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 ### SeatSwitched
 
@@ -1193,7 +1193,7 @@ This EH must be assigned to a vehicle.
 * unit1: [Object](Object "Object") - unit switching seat.
 * unit2: [Object](Object "Object") - unit switching seat.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 ### SeatSwitchedMan
 
@@ -1268,7 +1268,7 @@ It fires with or without Advanced Flight Model enabled. The enum number returned
 * 4: WheelsBrakeOn
 * 5: WheelsBrakeOff
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### SlotItemChanged
 
@@ -1283,9 +1283,9 @@ Triggered when any of the following slots get assigned or unassigned: *Items* - 
 * name: [String](String "String") - name of the item/weapon/container (see [getSlotItemName](getSlotItemName "getSlotItemName")).
 * slot: [Number](Number "Number") - slot id (see [getSlotItemName](getSlotItemName "getSlotItemName")).
 * assigned: [Boolean](Boolean "Boolean") - [true](true "true") assign action, [false](false "false") unassign action.
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") weapon: [String](String "String") - name of weapon in event that slot changed is a weapon attachment slot
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") weapon: [String](String "String") - name of weapon in event that slot changed is a weapon attachment slot
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
 
 ### SoundPlayed
 
@@ -1317,9 +1317,9 @@ Triggered when player is making noises when injured or fatigued for example. The
 
 ⓘ
 
-Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") returning a [Number](Number "Number") from last added EH in range from 0 to 5 will alter the volume of played sound from mute to max volume.
+Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") returning a [Number](Number "Number") from last added EH in range from 0 to 5 will alter the volume of played sound from mute to max volume.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 ### Suppressed
 
@@ -1339,14 +1339,14 @@ Can be made to trigger for the same side if the side is set as enemy to itself (
 * ammoClassName: [String](String "String") - the ammunition's classname
 * ammoConfig: [Config](Config "Config") - the ammunition's [CfgAmmo](CfgAmmo_Config_Reference "CfgAmmo Config Reference") config path
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
 
 ### Take
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a unit takes an item from a container.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") This event handler can be added to a container.
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") This event handler can be added to a container.
 
 [this](Magic_Variables#this-2) <addEventHandler> ["Take", {
 <params> ["_unit", "_container", "_item"];
@@ -1360,7 +1360,7 @@ Triggers when a unit takes an item from a container.
 
 This EH could also trigger when unit replaces magazine in weapon with another magazine from unit containers (uniform, vest, backpack) during reload.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 ### TaskSetAsCurrent
 
@@ -1373,7 +1373,7 @@ Triggers when player's current task changes
 * unit: [Object](Object "Object") - the player to whom the event handler is assigned
 * task: [Task](Task "Task") - the new current task
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 
 ### TurnIn
 
@@ -1387,7 +1387,7 @@ Triggers when member of crew in a vehicle uses Turn In [action](action "action")
 * unit: [Object](Object "Object") - the unit performing the Turn In action
 * turret: [Array](Array "Array") - turret path
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 
 ### TurnOut
 
@@ -1401,7 +1401,7 @@ Triggers when member of crew in a vehicle uses Turn Out [action](action "action"
 * unit: [Object](Object "Object") - the unit performing the Turn Out action
 * turret: [Array](Array "Array") - turret path
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
 
 ### VisionModeChanged
 
@@ -1430,16 +1430,16 @@ Triggers when a weapon gets assembled. EH must be attached to the unit and not t
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * weapon: [Object](Object "Object") - object of the assembled weapon
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") primaryBag: [Object](Object "Object") - primary bag (just before it is deleted)
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") secondaryBag: [Object](Object "Object") - secondary bag (just before it is deleted)
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") primaryBag: [Object](Object "Object") - primary bag (just before it is deleted)
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") secondaryBag: [Object](Object "Object") - secondary bag (just before it is deleted)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### WeaponChanged
 
 Fires on weapon switch and firemode switch. Does not fire for player units inside vehicles (but does fire for vehicles with players in them).  
 The locality is unknown, but it is known that this EH behaves like [currentWeapon](currentWeapon "currentWeapon"), [currentWeaponMode](currentWeaponMode "currentWeaponMode") and [currentMuzzle](currentMuzzle "currentMuzzle") in terms of locality.  
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Fires for "Throw" muzzle changes too.
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Fires for "Throw" muzzle changes too.
 
 [this](Magic_Variables#this-2) <addEventHandler> ["WeaponChanged", {
 <params> ["_object", "_oldWeapon", "_newWeapon", "_oldMode", "_newMode", "_oldMuzzle", "_newMuzzle", "_turretIndex"];
@@ -1454,7 +1454,7 @@ The locality is unknown, but it is known that this EH behaves like [currentWeapo
 * newMuzzle: [String](String "String") - the new weapon muzzle (same as [currentMuzzle](currentMuzzle "currentMuzzle"))
 * turretIndex: [Array](Array "Array") format [Turret Path](Turret_Path "Turret Path") - the turret path, or empty array if object is not a transport vehicle
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
 
 ### WeaponDeployed
 
@@ -1482,9 +1482,9 @@ Triggers when a weapon gets disassembled. EH must be attached to the unit and no
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * primaryBag: [Object](Object "Object") - first backpack object which was weapon disassembled into
 * secondaryBag: [Object](Object "Object") - second backpack object which was weapon disassembled into
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") weapon: [Object](Object "Object") - disassembled weapon (just before it is moved out of the world)
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") weapon: [Object](Object "Object") - disassembled weapon (just before it is moved out of the world)
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
 
 ### WeaponRested
 
@@ -1536,7 +1536,7 @@ The reason is the code space will be transferred over network on each event acti
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * causedBy: [Object](Object "Object") - object that caused the damage. Contains the unit itself in case of collisions.
 * damage: [Number](Number "Number") - level of damage caused by the hit
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
 
 ### MPKilled
 
@@ -1550,8 +1550,8 @@ This EH has a safeguard measure so that even if it's added on all clients or a s
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * killer: [Object](Object "Object") - object that killed the unit. Contains the unit itself in case of collisions
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") useEffects: [Boolean](Boolean "Boolean") - same as *useEffects* in [setDamage](setDamage "setDamage") alt syntax
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") useEffects: [Boolean](Boolean "Boolean") - same as *useEffects* in [setDamage](setDamage "setDamage") alt syntax
 
 ### MPRespawn
 
@@ -1583,7 +1583,7 @@ Commands:
 
 See [Arma 3: Mission Event Handlers](Arma_3__Mission_Event_Handlers "Arma 3: Mission Event Handlers").
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
 
 ## Curator Event Handlers
 
@@ -1826,7 +1826,7 @@ Triggered when a player pings his curator(s) by pressing the *Zeus* key.
 * curator: [Object](Object "Object")
 * player: [Object](Object "Object")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### CuratorSelectionPresetLoaded
 
@@ -1840,7 +1840,7 @@ Triggered when a selection preset is loaded using the respective number key or t
 * curator: [Object](Object "Object")
 * numkey: [Number](Number "Number")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### CuratorSelectionPresetSaved
 
@@ -1915,7 +1915,7 @@ Triggered when a waypoint is selected in curator interface.
 * curator: [Object](Object "Object")
 * waypoint: [Array](Array "Array")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ## UserAction Event Handlers
 
@@ -1954,7 +1954,7 @@ See [Arma 3: Modded Keybinding](Arma_3__Modded_Keybinding "Arma 3: Modded Keybin
 
 * value: [Number](Number "Number") - input device's analog value
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ## Projectile Event Handlers
 
@@ -2010,7 +2010,7 @@ _projectile <addEventHandler> ["HitExplosion", {
   + selection: [String](String "String") - named selection of the object that was hit, in the FireGeometry LOD.
   + radius: [Number](Number "Number") - radius (size) of component hit
   + surface: [String](String "String") - surface type struck
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
 
 ### HitPart (Projectile)
 
@@ -2029,7 +2029,7 @@ _projectile <addEventHandler> ["HitPart", {
 * components: [Array](Array "Array") of [Strings](String "String") - the selections that were hit, in the FireGeometry LOD.
 * radius: [Number](Number "Number") - radius (size) of the hitPoint
 * surfaceType: [String](String "String")
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
 
 ⚠
 
@@ -2047,7 +2047,7 @@ init = "params ['_projectile'];";
 
 * projectile: [Object](Object "Object") - object the event handler is assigned to
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### MineActivated
 
@@ -2089,7 +2089,7 @@ _projectile <addEventHandler> ["SubmunitionCreated", {
 * position: [Array](Array "Array") format [PositionASL](Position#positionasl-position)
 * velocity: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ## Group Event Handlers
 
@@ -2284,7 +2284,7 @@ _group <addEventHandler> ["UnitJoined", {
 * group: [Group](Group "Group")
 * newUnit: [Object](Object "Object")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### UnitKilled
 
@@ -2388,7 +2388,7 @@ Commands:
 * [removeMusicEventHandler](removeMusicEventHandler "removeMusicEventHandler")
 * [removeAllMusicEventHandlers](removeAllMusicEventHandlers "removeAllMusicEventHandlers")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 ### MusicStart
 
@@ -2400,15 +2400,15 @@ Triggers when [CfgMusic](Description.ext#cfgmusic-descriptionext) sound starts p
 
 * musicClassName: [String](String "String") - [CfgMusic](Description.ext#music-descriptionext) class name of the music that started
 * eventHandlerID: [Number](Number "Number") - EH id returned by [addMusicEventHandler](addMusicEventHandler "addMusicEventHandler")
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0...1 range (see also: [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0...1 range (see also: [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 ### MusicStop
 
 Triggers when [CfgMusic](Description.ext#cfgmusic-descriptionext) sound finished playing, after being executed with [playMusic](playMusic "playMusic") command.  
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") <playMusic> "" triggers this event if a music is currently playing.
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") <playMusic> "" triggers this event if a music is currently playing.
 
 <addMusicEventHandler> ["MusicStop", {
 <params> ["_musicClassname", "_eventHandlerID", "_currentPosition", "_totalLength"];
@@ -2416,8 +2416,8 @@ Triggers when [CfgMusic](Description.ext#cfgmusic-descriptionext) sound finished
 
 * musicClassName: [String](String "String") - [CfgMusic](Description.ext#music-descriptionext) class name of the music that stopped
 * eventHandlerID: [Number](Number "Number") - EH id returned by [addMusicEventHandler](addMusicEventHandler "addMusicEventHandler")
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0...1 range (see also: [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
-* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0...1 range (see also: [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
+* [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
 
 ## Eden Editor
 

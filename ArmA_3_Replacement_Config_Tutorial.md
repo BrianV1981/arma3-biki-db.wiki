@@ -1,4 +1,4 @@
-(Redirected from [ArmA 3 Replacement Config Tutorial](index "ArmA 3 Replacement Config Tutorial"))  
+(Redirected from [ArmA 3 Replacement Config Tutorial](offline_stub "ArmA 3 Replacement Config Tutorial"))  
 
 Category: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 

@@ -1,6 +1,6 @@
 Categories: [Data Types](offline_stub "Category:Data Types")[Introduced with Arma 2 version 1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
 
-[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
+[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
 
 A Namespace is a container for [Variables](Variables "Variables").
 Any [global](Variables#scopes-variables) variable is always part of exactly one namespace - another namespace may contain a variable with the same [Identifier](Identifier "Identifier"), but they remain two distinct independent variables.

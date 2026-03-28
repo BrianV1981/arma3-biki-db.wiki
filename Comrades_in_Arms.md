@@ -1,6 +1,6 @@
 Category: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
-[![OFP squad.jpg](_wikidata_images_5_5a_OFP_squad.jpg)](offline_stub)
+[![OFP squad.jpg](offline_stub)](offline_stub)
 
 ---
 

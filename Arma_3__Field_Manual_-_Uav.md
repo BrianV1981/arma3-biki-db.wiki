@@ -83,7 +83,7 @@ In ground vehicles
 
 ### Targets
 
-Guided missiles are only useful when a target is locked. Press **[R]** to lock the target. Normal targets have a square sign [![a3 fm known target.png](_wikidata_images_thumb_6_65_a3_fm_known_target.png_24px-a3_fm_known_target.png)](offline_stub), the locked target has an additional diamond mark [![a3 fm lock target.png](_wikidata_images_thumb_4_44_a3_fm_lock_target.png_24px-a3_fm_lock_target.png)](offline_stub). To switch to the next target, press **[R]** again.
+Guided missiles are only useful when a target is locked. Press **[R]** to lock the target. Normal targets have a square sign [![a3 fm known target.png](offline_stub)](offline_stub), the locked target has an additional diamond mark [![a3 fm lock target.png](offline_stub)](offline_stub). To switch to the next target, press **[R]** again.
 
 *Guided missiles are best fired from a distance. Flying over the target is not necessary.*
 

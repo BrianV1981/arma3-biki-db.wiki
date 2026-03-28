@@ -1,4 +1,4 @@
-[![Banner biki.jpg](/wikidata/images/2/25/Banner_biki.jpg)](offline_stub)
+[![Banner biki.jpg](offline_stub)](offline_stub)
 
 by the [OAC Project Team](OAC_Project#oac-project-team-oacproject)
 
@@ -108,7 +108,7 @@ No download needed.
 by EvEnLeaSe44  
 *Download EVEN A10 from Armaholic.com* (dead link)
 
-[![OAC R A10 EVEN A10.jpg](/wikidata/images/0/07/OAC_R_A10_EVEN_A10.jpg)](offline_stub)
+[![OAC R A10 EVEN A10.jpg](offline_stub)](offline_stub)
 
 ### OAC R A10 RKSL A10
 

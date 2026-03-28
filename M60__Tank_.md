@@ -19,7 +19,7 @@ The M60 Patton was the second-line tank for the US Forces in OFP. In reality, it
 
 ## Mods
 
-[![](_wikidata_images_thumb_0_05_P85_m60_tank.jpg_300px-P85_m60_tank.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 M60 (Project 1985)
 

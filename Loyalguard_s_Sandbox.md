@@ -1,4 +1,4 @@
-< [Loyalguard](offline_stub "User:Loyalguard")(Redirected from [Loyalguard's Sandbox](index "Loyalguard's Sandbox"))  
+< [Loyalguard](offline_stub "User:Loyalguard")(Redirected from [Loyalguard's Sandbox](offline_stub "Loyalguard's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

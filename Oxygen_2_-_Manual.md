@@ -127,7 +127,7 @@ You can use PIN mode also for **simple snap**.
 
 ⓘ
 
-Select ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") part of the mesh you want to snap to another. Keep the LMB pressed and move with pointer to desired snap location.
+Select ![Left Mouse Button](offline_stub "Left Mouse Button") part of the mesh you want to snap to another. Keep the LMB pressed and move with pointer to desired snap location.
 
 ## Creating and selecting objects
 
@@ -355,9 +355,9 @@ Use menu Edit -> Copy / Paste or hotkey `Ctrl` + `⇧ Shift` + `C` and `Ctrl` + 
 
 Copy of color/stage settings:
 
-1. ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") on any small window with color value number or texture name
+1. ![Left Mouse Button](offline_stub "Left Mouse Button") on any small window with color value number or texture name
 2. use menu Edit -> Copy, or `Ctrl` + `⇧ Shift` + `C`
-3. choose other color panel, ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") on any slider, value or texture name
+3. choose other color panel, ![Left Mouse Button](offline_stub "Left Mouse Button") on any slider, value or texture name
 4. use menu Edit -> Paste, or `Ctrl` + `⇧ Shift` + `V`
 
 ## Named Selections
@@ -490,7 +490,7 @@ select from animated context menu "From Matrices" and open RTM file.
 
 ### User animations
 
-[![](/wikidata/images/thumb/9/93/O2_Animation.jpg/200px-O2_Animation.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Animation Preview
 
@@ -499,7 +499,7 @@ Part of model that will move must be in named selection also axis points and han
 There are two types of animation - discrete and continuous. Discrete animations use named selections with all vertices with 100% weight.
 In case you want to use continuous animation (skinned surfaces) you cannot have one animated part as a sub-selection of another (skeleton hierarchy, for example gun/turret/vehicle)
 
-To preview an animation, put the focus on the Bulldozer window, press either `Return ↵`, `⟵` or ![Middle Mouse Button](/wikidata/images/thumb/e/e1/mouse-button-middle.png/32px-mouse-button-middle.png "Middle Mouse Button") to select the desired animation source (indicated in the upper left corner), and then rotate the mouse wheel to step through the animation.
+To preview an animation, put the focus on the Bulldozer window, press either `Return ↵`, `⟵` or ![Middle Mouse Button](offline_stub "Middle Mouse Button") to select the desired animation source (indicated in the upper left corner), and then rotate the mouse wheel to step through the animation.
 
 ## LODs
 

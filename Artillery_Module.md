@@ -1,8 +1,8 @@
-(Redirected from [Artillery Module](index "Artillery Module"))  
+(Redirected from [Artillery Module](offline_stub "Artillery Module"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
-[![Arma 2](_wikidata_images_thumb_9_97_Logo_A2.png_48px-Logo_A2.png)](offline_stub "Arma 2")
+[![Arma 2](offline_stub)](offline_stub "Arma 2")
 
 This guide is about **Arma 2**. For Arma 3, see [this Youtube video](https://www.youtube.com/watch?v=uTVhTWPdg1M).
 
@@ -40,7 +40,7 @@ The first step to using the ARTY module with the AI is to set up a battery. You 
 
 Setting up a battery involves laying down a few artillery units in the editor and setting them up as a group. In order to "ARTY enable" this group, create an Artillery System game logic and Synchronize it to one of the units using the Synchronize (F5) function of the editor.
 
-[![Creating an ARTY battery](_wikidata_images_d_d6_ARTY_battery_creation.png)](offline_stub "Creating an ARTY battery")
+[![Creating an ARTY battery](offline_stub)](offline_stub "Creating an ARTY battery")
 
 Note that the Artillery System will consider the unit that is synced to be the "lead" unit. What this means is that this unit's position will be considered to be the canonical position of the Artillery battery, and firing solutions will be calculated accordingly.
 
@@ -105,7 +105,7 @@ Non-Spawn mode is enabled by default, but it can be reactivated thusly:
 
 ## Virtual Artillery
 
-[![Artillery with Virtual Pieces](_wikidata_images_b_b9_ArmA2_Modules_Arty_virtual.png)](offline_stub "Artillery with Virtual Pieces")
+[![Artillery with Virtual Pieces](offline_stub)](offline_stub "Artillery with Virtual Pieces")
 
 The virtual artillery feature is used to simulate an artillery battery somewhere on the map, but where none actually exists. To use virtual artillery, set up a battery as you usually would, but instead of an actual artillery piece, lay down a Virtual Artillery Piece gamelogic.
 
@@ -121,7 +121,7 @@ Keep in mind that virtual artillery will operate in spawn and non-spawn mode as 
 
 ## Using ARTY with the Secop Manager
 
-[![Artillery with SOM](_wikidata_images_4_46_Arty_somlink.png)](offline_stub "Artillery with SOM")
+[![Artillery with SOM](offline_stub)](offline_stub "Artillery with SOM")
 
 The SecOp Manager (or SOM) is currently the simplest way to take advantage of the artillery system. To use this, you must have a SecOp Manager gamelogic synced to the player. If you want to use SOM with a real artillery battery, you must have constructed a battery using either real or virtual artillery.
 

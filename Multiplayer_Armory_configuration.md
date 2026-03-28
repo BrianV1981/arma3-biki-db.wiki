@@ -1,8 +1,8 @@
-(Redirected from [Multiplayer Armory configuration](index "Multiplayer Armory configuration"))  
+(Redirected from [Multiplayer Armory configuration](offline_stub "Multiplayer Armory configuration"))  
 
 Category: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")
 
-[![ARMEX TANK.jpg](/wikidata/images/thumb/b/b0/ARMEX_TANK.jpg/250px-ARMEX_TANK.jpg)](offline_stub)
+[![ARMEX TANK.jpg](offline_stub)](offline_stub)
 
 The **Multiplayer Armory** (ARMEX) enables you to try out all weapons and every single vehicle model from Arma 2 in procedurally generated missions with up to eight friends online or over LAN!
 The system allows it to be used on user-made worlds. See the configuration guide below.

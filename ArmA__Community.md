@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Community](index "ArmA: Community"))  
+(Redirected from [ArmA: Community](offline_stub "ArmA: Community"))  
 
 Category: [ArmA: Armed Assault: Community](offline_stub "Category:ArmA: Armed Assault: Community")
 

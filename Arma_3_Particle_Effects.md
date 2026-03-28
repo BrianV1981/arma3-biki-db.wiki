@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Particle Effects](index "Arma 3 Particle Effects"))  
+(Redirected from [Arma 3 Particle Effects](offline_stub "Arma 3 Particle Effects"))  
 
 Category: [Particle System](offline_stub "Category:Particle System")
 

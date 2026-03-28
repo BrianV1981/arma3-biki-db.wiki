@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -8,7 +8,7 @@ Description:
 :   Returns clouds occlusion between two given points.
 
 Problems:
-:   [![Eden Editor](/wikidata/images/thumb/0/0a/edenEditor_logo.png/48px-edenEditor_logo.png)](offline_stub "Eden Editor")
+:   [![Eden Editor](offline_stub)](offline_stub "Eden Editor")
 
     SimulWeather seems to be disabled in [Eden Editor](offline_stub "Category:Eden Editor") and scenario preview.
 

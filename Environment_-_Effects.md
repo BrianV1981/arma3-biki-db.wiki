@@ -1,8 +1,8 @@
-(Redirected from [Environment - Effects](index "Environment - Effects"))  
+(Redirected from [Environment - Effects](offline_stub "Environment - Effects"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
-[![Arma 2: Operation Arrowhead](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/48px-A2_OA_Logo.png)](offline_stub "Arma 2: Operation Arrowhead")
+[![Arma 2: Operation Arrowhead](offline_stub)](offline_stub "Arma 2: Operation Arrowhead")
 
 Only available in Arma 2: Operation Arrowhead.
 

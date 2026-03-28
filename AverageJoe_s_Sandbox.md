@@ -1,4 +1,4 @@
-< [AverageJoe](offline_stub "User:AverageJoe")(Redirected from [AverageJoe's Sandbox](index "AverageJoe's Sandbox"))  
+< [AverageJoe](offline_stub "User:AverageJoe")(Redirected from [AverageJoe's Sandbox](offline_stub "AverageJoe's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

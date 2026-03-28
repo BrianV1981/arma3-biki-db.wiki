@@ -1,8 +1,8 @@
-(Redirected from [CBT](index "CBT"))  
+(Redirected from [CBT](offline_stub "CBT"))  
 
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![COMBAT!](/wikidata/images/8/85/COMBAT_header.jpg)](offline_stub "COMBAT!")
+[![COMBAT!](offline_stub)](offline_stub "COMBAT!")
 
 | Combat! | |
 | --- | --- |

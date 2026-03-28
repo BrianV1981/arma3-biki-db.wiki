@@ -1,8 +1,8 @@
-(Redirected from [Jukebox](index "Jukebox"))  
+(Redirected from [Jukebox](offline_stub "Jukebox"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
-[![Arma 2: Operation Arrowhead](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_48px-A2_OA_Logo.png)](offline_stub "Arma 2: Operation Arrowhead")
+[![Arma 2: Operation Arrowhead](offline_stub)](offline_stub "Arma 2: Operation Arrowhead")
 
 Only available in Arma 2: Operation Arrowhead.
 

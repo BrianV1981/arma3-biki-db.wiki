@@ -73,13 +73,13 @@ The soldiers are dressed with the KLMK camo suit who was introduced in 1969.
 
 ### Cold War Crisis
 
-* [![General Guba](_wikidata_images_thumb_8_84_Ofp_guba.jpg_120px-Ofp_guba.jpg)](offline_stub "General Guba")
+* [![General Guba](offline_stub)](offline_stub "General Guba")
 
   [General Guba](Operation_Flashpoint__Main_Characters#general-guba-operation-flashpoint-main-characters)
-* [![Angelina](_wikidata_images_thumb_9_9d_Ofp_angelina.jpg_120px-Ofp_angelina.jpg)](offline_stub "Angelina")
+* [![Angelina](offline_stub)](offline_stub "Angelina")
 
   [Angelina](Operation_Flashpoint__Main_Characters#angelina-operation-flashpoint-main-characters)
-* [![Col. Eusev](_wikidata_images_thumb_c_c5_Ofp_eusev.jpg_120px-Ofp_eusev.jpg)](offline_stub "Col. Eusev")
+* [![Col. Eusev](offline_stub)](offline_stub "Col. Eusev")
 
   Col. Eusev
 
@@ -87,13 +87,13 @@ General Guba is also seen in the Resistance Campaign as Colonel Guba the command
 
 ### Red Hammer
 
-* [![Dimitri Lukin](_wikidata_images_thumb_b_b7_Ofp_lukin.jpg_120px-Ofp_lukin.jpg)](offline_stub "Dimitri Lukin")
+* [![Dimitri Lukin](offline_stub)](offline_stub "Dimitri Lukin")
 
   [Dimitri Lukin](Operation_Flashpoint__Main_Characters#dimitri-lukin-operation-flashpoint-main-characters)
-* [![Bad Drill Sergant](_wikidata_images_thumb_6_61_Ofp_badofficer.jpg_120px-Ofp_badofficer.jpg)](offline_stub "Bad Drill Sergant")
+* [![Bad Drill Sergant](offline_stub)](offline_stub "Bad Drill Sergant")
 
   Bad Drill Sergant
-* [![Yevgeni](_wikidata_images_thumb_b_ba_Ofp_yevgeni.jpg_120px-Ofp_yevgeni.jpg)](offline_stub "Yevgeni")
+* [![Yevgeni](offline_stub)](offline_stub "Yevgeni")
 
   Yevgeni
 

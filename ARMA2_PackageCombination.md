@@ -1,6 +1,6 @@
-(Redirected from [ARMA2 PackageCombination](index "ARMA2 PackageCombination"))  
+(Redirected from [ARMA2 PackageCombination](offline_stub "ARMA2 PackageCombination"))  
 
-Categories: [Arma 2](Category_Arma_2 "Category:Arma 2")[Arma 2: Operation Arrowhead](Category_Arma_2__Operation_Arrowhead "Category:Arma 2: Operation Arrowhead")
+Categories: [Arma 2](offline_stub "Category:Arma 2")[Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")
 
 This page explains differences & combinations of various Arma 2 distributions (both content and MP compatibility).
 
@@ -96,7 +96,7 @@ Table of Arma 2 distributions and their MP compatibility (default content)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_2_Package_Combinations&oldid=376922>"
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [Arma 2: Operation Arrowhead](Category_Arma_2__Operation_Arrowhead "Category:Arma 2: Operation Arrowhead")
+* [Arma 2](offline_stub "Category:Arma 2")
+* [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")

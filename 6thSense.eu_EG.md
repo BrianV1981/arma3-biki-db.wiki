@@ -1,6 +1,6 @@
 Sponsored by [6thSense.eu](6thSense.eu "6thSense.eu")
 
-A view on (Multiplayer) Scripting, by [Sickboy](User_Sickboy "User:Sickboy")
+A view on (Multiplayer) Scripting, by [Sickboy](offline_stub "User:Sickboy")
 
 # General
 
@@ -86,7 +86,7 @@ The Basics:
   + Because the trigger is created on each machine, changing the trigger properties (statements, onActivation, etc. etc) has only local effects.
     - Unconfirmed: Is the effect of moving or deleting triggers global or local. One would believe local.
 * Triggers created in scripts are local and only exist/run on the machine where they got created.
-* Most eventHandlers are local. This means that the eventHandler only executes on the machine where the unit who triggered the eventHandler, is local. Some events are global, like getIn, getOut, Fired and Init. A complete list you can find here: [EventHandlers list](Category_Event_Handlers "Category:Event Handlers")
+* Most eventHandlers are local. This means that the eventHandler only executes on the machine where the unit who triggered the eventHandler, is local. Some events are global, like getIn, getOut, Fired and Init. A complete list you can find here: [EventHandlers list](offline_stub "Category:Event Handlers")
 
 ## SQF vs SQS
 
@@ -379,7 +379,7 @@ waitUntil { T_INIT };
 
 etc. etc.
 
-Since **Arma 3**, it is possible to figure out what each machine is, using [isDedicated](isDedicated "isDedicated"), [IsServer](index "IsServer (page does not exist)"), [didJIP](didJIP "didJIP") and [isPlayer](isPlayer "isPlayer")
+Since **Arma 3**, it is possible to figure out what each machine is, using [isDedicated](isDedicated "isDedicated"), [IsServer](offline_stub "IsServer (page does not exist)"), [didJIP](didJIP "didJIP") and [isPlayer](isPlayer "isPlayer")
 
 ## PublicVariableEventHandler Demo
 
@@ -466,7 +466,7 @@ _enabled = getNumber(configFile/"CfgVehicles"/typeOf _vehicle/"T_ENABLED");
 # Interesting Links
 
 * ["ArmA (MP) Scripting" BIS Forums Thread](http://forums.bistudio.com/showthread.php?t=65604)
-* [Category:Syntax](Category_Syntax "Category:Syntax")
+* [Category:Syntax](offline_stub "Category:Syntax")
 * [Scripting](Scripting "Scripting")
 * Scripting Languages: [SQF](SQF_Syntax "SQF Syntax"), [SQS](SQS_Syntax "SQS Syntax")
 

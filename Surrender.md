@@ -1,4 +1,4 @@
-(Redirected from [Surrender](index "Surrender"))  
+(Redirected from [Surrender](offline_stub "Surrender"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 

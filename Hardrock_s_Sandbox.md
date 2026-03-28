@@ -1,4 +1,4 @@
-< [Hardrock](offline_stub "User:Hardrock")(Redirected from [Hardrock's Sandbox](index "Hardrock's Sandbox"))  
+< [Hardrock](offline_stub "User:Hardrock")(Redirected from [Hardrock's Sandbox](offline_stub "Hardrock's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

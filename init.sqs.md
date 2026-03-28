@@ -1,4 +1,4 @@
-(Redirected from [init.sqs](index "init.sqs"))  
+(Redirected from [init.sqs](offline_stub "init.sqs"))  
 
 Categories: [Event Handlers](offline_stub "Category:Event Handlers")[Scripting Topics](offline_stub "Category:Scripting Topics")[Mission Editing](offline_stub "Category:Mission Editing")
 

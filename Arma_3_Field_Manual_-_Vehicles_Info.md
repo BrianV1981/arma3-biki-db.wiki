@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Field Manual - Vehicles Info](index "Arma 3 Field Manual - Vehicles Info"))  
+(Redirected from [Arma 3 Field Manual - Vehicles Info](offline_stub "Arma 3 Field Manual - Vehicles Info"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 

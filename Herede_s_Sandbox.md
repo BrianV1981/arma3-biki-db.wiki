@@ -1,4 +1,4 @@
-< [Herede](offline_stub "User:Herede")(Redirected from [Herede's Sandbox](index "Herede's Sandbox"))  
+< [Herede](offline_stub "User:Herede")(Redirected from [Herede's Sandbox](offline_stub "Herede's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

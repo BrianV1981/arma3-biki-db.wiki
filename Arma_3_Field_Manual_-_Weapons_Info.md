@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Field Manual - Weapons Info](index "Arma 3 Field Manual - Weapons Info"))  
+(Redirected from [Arma 3 Field Manual - Weapons Info](offline_stub "Arma 3 Field Manual - Weapons Info"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 

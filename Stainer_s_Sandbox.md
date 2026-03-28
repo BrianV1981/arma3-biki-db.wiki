@@ -1,4 +1,4 @@
-< [Stainer](offline_stub "User:Stainer")(Redirected from [Stainer's Sandbox](index "Stainer's Sandbox"))  
+< [Stainer](offline_stub "User:Stainer")(Redirected from [Stainer's Sandbox](offline_stub "Stainer's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

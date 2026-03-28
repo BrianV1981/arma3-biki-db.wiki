@@ -4,7 +4,7 @@ The civilians are the unarmed people of countries in conflict. Many of them can 
 
 ## Chernarus
 
-[![](_wikidata_images_thumb_8_8a_Chernarus_flag.jpg_150px-Chernarus_flag.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Chernarussian Flag
 
@@ -42,7 +42,7 @@ Chernarussian Flag
 
 ## Russia
 
-[![](_wikidata_images_thumb_8_8f_Russia_colors.gif_150px-Russia_colors.gif)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Russian Flag
 
@@ -61,7 +61,7 @@ Russian Flag
 
 ## Takistan
 
-[![Sign-takloc.png](_wikidata_images_6_61_Sign-takloc.png)](offline_stub)
+[![Sign-takloc.png](offline_stub)](offline_stub)
 
 ### Characters
 
@@ -136,22 +136,22 @@ Russian Flag
 
 ### Harvest Red
 
-* [![Valentina](_wikidata_images_thumb_4_43_Arma2_valentina.jpg_120px-Arma2_valentina.jpg)](offline_stub "Valentina")
+* [![Valentina](offline_stub)](offline_stub "Valentina")
 
   Valentina
 
 ### Operation Arrowhead, Crimson Lance
 
-* [![Joe Harris](_wikidata_images_thumb_7_73_Arma2_oa_harris.jpg_120px-Arma2_oa_harris.jpg)](offline_stub "Joe Harris")
+* [![Joe Harris](offline_stub)](offline_stub "Joe Harris")
 
   Joe Harris
-* [![Dr. Anita Baker](_wikidata_images_thumb_9_99_Arma2_oa_baker.jpg_120px-Arma2_oa_baker.jpg)](offline_stub "Dr. Anita Baker")
+* [![Dr. Anita Baker](offline_stub)](offline_stub "Dr. Anita Baker")
 
   Dr. Anita Baker
-* [![Dr. Hladik](_wikidata_images_thumb_2_25_Arma2_oa_hladlik.jpg_120px-Arma2_oa_hladlik.jpg)](offline_stub "Dr. Hladik")
+* [![Dr. Hladik](offline_stub)](offline_stub "Dr. Hladik")
 
   Dr. Hladik
-* [![Rita Ensler](_wikidata_images_thumb_4_48_Arma2_oa_ensler.jpg_120px-Arma2_oa_ensler.jpg)](offline_stub "Rita Ensler")
+* [![Rita Ensler](offline_stub)](offline_stub "Rita Ensler")
 
   Rita Ensler
 

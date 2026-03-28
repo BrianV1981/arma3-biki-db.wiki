@@ -376,7 +376,7 @@ Fresnel calculation with help of coefficients N and K is not suitable for intgra
 **point light attenuation** - coefficient for intensity decline with distance (more precisely reverse value - the higher value, the bigger afterglow)
 
 *Picture with interface of super-shader material inside Maya:*  
-[![SuperShaderMaya1.jpg](/wikidata/images/8/8d/SuperShaderMaya1.jpg)](offline_stub)
+[![SuperShaderMaya1.jpg](offline_stub)](offline_stub)
 
 ---
 
@@ -394,7 +394,7 @@ Then is needed set path to file "SuperShader.fx" inside tab "DirectX 9 Shader".
 When file is loaded it will show material parameters within tab "SuperShader.fx Parameters" (see appended picture).
 
 *Picture with interface of super-shader material inside 3DS Max:*  
-[![SuperShaderFX01.jpg](/wikidata/images/3/31/SuperShaderFX01.jpg)](offline_stub)
+[![SuperShaderFX01.jpg](offline_stub)](offline_stub)
 
 #### "Technique"
 
@@ -422,7 +422,7 @@ For example: function with parameters N = 1.0 and K = 0.6 should be entered with
 When we realize that such texture is generated for every material with fresnel inside scene, then saving of memory and performance is indispensable!
 
 *Picture with visual representation of obtaining fresnel value from procedural texture:*  
-[![FresnelLUT.jpg](/wikidata/images/5/5f/FresnelLUT.jpg)](offline_stub)
+[![FresnelLUT.jpg](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Super_shader&oldid=352176>"
 

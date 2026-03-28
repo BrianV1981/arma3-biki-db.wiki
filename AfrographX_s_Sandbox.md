@@ -1,4 +1,4 @@
-< [AfrographX](offline_stub "User:AfrographX")(Redirected from [AfrographX's Sandbox](index "AfrographX's Sandbox"))  
+< [AfrographX](offline_stub "User:AfrographX")(Redirected from [AfrographX's Sandbox](offline_stub "AfrographX's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

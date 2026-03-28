@@ -1,4 +1,4 @@
-(Redirected from [ArmA: ParticleShape](index "ArmA: ParticleShape"))  
+(Redirected from [ArmA: ParticleShape](offline_stub "ArmA: ParticleShape"))  
 
 Categories: [ArmA: Armed Assault: Addon Editing](offline_stub "Category:ArmA: Armed Assault: Addon Editing")[Particle System](offline_stub "Category:Particle System")
 

@@ -1,4 +1,4 @@
-< [Wildgoose](offline_stub "User:Wildgoose")(Redirected from [Wildgoose's Sandbox](index "Wildgoose's Sandbox"))  
+< [Wildgoose](offline_stub "User:Wildgoose")(Redirected from [Wildgoose's Sandbox](offline_stub "Wildgoose's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

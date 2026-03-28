@@ -1,4 +1,4 @@
-(Redirected from [Operation Flashpoint: Elite and the Xbox 360](index "Operation Flashpoint: Elite and the Xbox 360"))  
+(Redirected from [Operation Flashpoint: Elite and the Xbox 360](offline_stub "Operation Flashpoint: Elite and the Xbox 360"))  
 
 Category: [Operation Flashpoint: Elite](offline_stub "Category:Operation Flashpoint: Elite")
 

@@ -1,6 +1,6 @@
-Category: [Operation Flashpoint: Multiplayer Squads](Category_Operation_Flashpoint__Multiplayer_Squads "Category:Operation Flashpoint: Multiplayer Squads")
+Category: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
-[![](_wikidata_images_b_b7_Fianoglach.jpg)](File_Fianoglach.jpg)
+[![](offline_stub)](File_Fianoglach.jpg)
 
 Fianóglach tag of the ARW
 
@@ -15,7 +15,7 @@ The 1st. Irish Rangers were founded back in 2001, bit after the release of Opera
 Originally for Irish members, the clan now includes members from all over Europe.
 The ball was rolling when more members from Czech Rep, England, Germany, Sweden, Poland, Netherlands and Denmark joined.
 
-[![](_wikidata_images_3_3d_IstIR.jpg)](File_IstIR.jpg)
+[![](offline_stub)](File_IstIR.jpg)
 
 1st. Irish Rangers logo
 
@@ -80,7 +80,7 @@ Preferred admins are all members of the 1st. Irish Rangers and 451st Sniperteam.
 
 Anyone who is interested in joining the 1st. Irish Rangers should submit the following:
 
-[![](_wikidata_images_thumb_c_c9_Arw_AT1.jpg_300px-Arw_AT1.jpg)](File_Arw_AT1.jpg)
+[![](offline_stub)](File_Arw_AT1.jpg)
 
 ARW members training CQB for antiterroristical operations
 
@@ -131,6 +131,6 @@ The members of the 1st. Irish Rangers go by the name of "operators". This design
 
 Retrieved from "<https://community.bistudio.com/wiki?title=1st.Irish_Rangers&oldid=349796>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Operation Flashpoint: Multiplayer Squads](Category_Operation_Flashpoint__Multiplayer_Squads "Category:Operation Flashpoint: Multiplayer Squads")
+* [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")

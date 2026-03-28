@@ -1,4 +1,4 @@
-Category: [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
+Category: [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")
 
 ### ARMA 2: Combined Operations / Operation Arrowhead / Reinforcements Update 1.64
 
@@ -32,6 +32,6 @@ See [Steam Changelog](https://steamcommunity.com/games/arma2oa/announcements/det
 
 Retrieved from "<https://community.bistudio.com/wiki?title=A2OA:_Patch_v1.64&oldid=370881>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
+* [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")

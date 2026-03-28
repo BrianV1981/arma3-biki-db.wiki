@@ -38,11 +38,11 @@ winW=1280;
 winH=960;
 ```
 
-[![](_wikidata_images_thumb_b_b4_CMB_SF_NoTopWindowBar.jpg_280px-CMB_SF_NoTopWindowBar.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 No top window bar
 
-[![](_wikidata_images_thumb_2_23_CMB_SF_WindowModeWithReduceScreenSize.jpg_280px-CMB_SF_WindowModeWithReduceScreenSize.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Window mode with reduced screen size
 

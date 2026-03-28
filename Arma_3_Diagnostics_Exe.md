@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Diagnostics Exe](index "Arma 3 Diagnostics Exe"))  
+(Redirected from [Arma 3 Diagnostics Exe](offline_stub "Arma 3 Diagnostics Exe"))  
 
 Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")
 

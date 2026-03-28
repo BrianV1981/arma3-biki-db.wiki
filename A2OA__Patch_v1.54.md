@@ -1,4 +1,4 @@
-Category: [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
+Category: [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")
 
 ### ARMA 2 Operation Arrowhead Patch 1.50-1.52 to 1.54
 
@@ -169,6 +169,6 @@ When finished, download the file missions_e.pbo separately [here](http://www.arm
 
 Retrieved from "<https://community.bistudio.com/wiki?title=A2OA:_Patch_v1.54&oldid=347348>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
+* [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")

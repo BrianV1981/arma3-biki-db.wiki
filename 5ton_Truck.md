@@ -1,8 +1,8 @@
-Categories: [Operation Flashpoint: Vehicles](Category_Operation_Flashpoint__Vehicles "Category:Operation Flashpoint: Vehicles")[ArmA: Armed Assault: Vehicles](Category_ArmA__Armed_Assault__Vehicles "Category:ArmA: Armed Assault: Vehicles")[Arma 2: Addon Groups](Category_Arma_2__Addon_Groups "Category:Arma 2: Addon Groups")
+Categories: [Operation Flashpoint: Vehicles](offline_stub "Category:Operation Flashpoint: Vehicles")[ArmA: Armed Assault: Vehicles](offline_stub "Category:ArmA: Armed Assault: Vehicles")[Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
 | **5ton Truck** | |
 | --- | --- |
-| [Ofp 5t truck.jpg](File_Ofp_5t_truck.jpg) | |
+| [Ofp 5t truck.jpg](offline_stub) | |
 | BI Studios | |
 | Crew | 3 [soldiers](Soldier "Soldier") (transport 12 soldiers) |
 | Armor | 20 |
@@ -16,58 +16,58 @@ The 5t truck was the standard transport vehicle for the Western side in Operatio
 
 | Game | name | config name |
 | --- | --- | --- |
-| [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint"),[Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault") | 5t Truck | Truck5t |
-| [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint"),[Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault") | 5t Truck open | Truck5tOpen |
-| [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint") | 5t Truck | Truck5tRich |
-| [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint"),[Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault") | 5t Truck Repair | Truck5tRepair |
-| [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint"),[Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault") | 5t Truck Reammo | Truck5tReammo |
-| [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint"),[Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault") | 5t Truck Refuel | Truck5tRefuel |
+| [Operation Flashpoint](offline_stub "Category:Operation Flashpoint"),[Armed Assault](offline_stub "Category:ArmA: Armed Assault") | 5t Truck | Truck5t |
+| [Operation Flashpoint](offline_stub "Category:Operation Flashpoint"),[Armed Assault](offline_stub "Category:ArmA: Armed Assault") | 5t Truck open | Truck5tOpen |
+| [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") | 5t Truck | Truck5tRich |
+| [Operation Flashpoint](offline_stub "Category:Operation Flashpoint"),[Armed Assault](offline_stub "Category:ArmA: Armed Assault") | 5t Truck Repair | Truck5tRepair |
+| [Operation Flashpoint](offline_stub "Category:Operation Flashpoint"),[Armed Assault](offline_stub "Category:ArmA: Armed Assault") | 5t Truck Reammo | Truck5tReammo |
+| [Operation Flashpoint](offline_stub "Category:Operation Flashpoint"),[Armed Assault](offline_stub "Category:ArmA: Armed Assault") | 5t Truck Refuel | Truck5tRefuel |
 
 ## Gallery
 
-* [![5ton Truck (Armed Assault)](_wikidata_images_thumb_7_76_Truck5t.jpg_120px-Truck5t.jpg)](File_Truck5t.jpg "5ton Truck (Armed Assault)")
+* [![5ton Truck (Armed Assault)](offline_stub)](File_Truck5t.jpg "5ton Truck (Armed Assault)")
 
   5ton Truck (Armed Assault)
-* [![Repair Truck (Armed Assault)](_wikidata_images_thumb_c_c0_Truck5trepair.jpg_120px-Truck5trepair.jpg)](File_Truck5trepair.jpg "Repair Truck (Armed Assault)")
+* [![Repair Truck (Armed Assault)](offline_stub)](File_Truck5trepair.jpg "Repair Truck (Armed Assault)")
 
   Repair Truck (Armed Assault)
-* [![Refuel Truck (Armed Assault)](_wikidata_images_thumb_4_40_Truck5trefuel.jpg_120px-Truck5trefuel.jpg)](File_Truck5trefuel.jpg "Refuel Truck (Armed Assault)")
+* [![Refuel Truck (Armed Assault)](offline_stub)](File_Truck5trefuel.jpg "Refuel Truck (Armed Assault)")
 
   Refuel Truck (Armed Assault)
-* [![Reammo Truck (Armed Assault)](_wikidata_images_thumb_b_bc_Truck5treammo.jpg_120px-Truck5treammo.jpg)](File_Truck5treammo.jpg "Reammo Truck (Armed Assault)")
+* [![Reammo Truck (Armed Assault)](offline_stub)](File_Truck5treammo.jpg "Reammo Truck (Armed Assault)")
 
   Reammo Truck (Armed Assault)
 
 ## Mods
 
-[![](_wikidata_images_thumb_1_14_Arma_5t_truck.jpg_300px-Arma_5t_truck.jpg)](File_Arma_5t_truck.jpg)
+[![](offline_stub)](File_Arma_5t_truck.jpg)
 
 5ton Truck (Project 1985)
 
 * Marfy repaint (Operation Flashpoint)
-* [Cold War Rearmed](Cold_War_Rearmed "Cold War Rearmed") ([Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault"))
-* [Project 1985](Project_1985 "Project 1985") ([Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault"), [Arma 2](Category_Arma_2 "Category:Arma 2"))
+* [Cold War Rearmed](Cold_War_Rearmed "Cold War Rearmed") ([Armed Assault](offline_stub "Category:ArmA: Armed Assault"))
+* [Project 1985](Project_1985 "Project 1985") ([Armed Assault](offline_stub "Category:ArmA: Armed Assault"), [Arma 2](offline_stub "Category:Arma 2"))
 
-## MTVR Truck ([Arma 2](Category_Arma_2 "Category:Arma 2"))
+## MTVR Truck ([Arma 2](offline_stub "Category:Arma 2"))
 
-[![](_wikidata_images_thumb_4_40_Arma2_5t_truck.jpg_290px-Arma2_5t_truck.jpg)](File_Arma2_5t_truck.jpg)
+[![](offline_stub)](File_Arma2_5t_truck.jpg)
 
-MTVR Truck ([Arma 2](Category_Arma_2 "Category:Arma 2"))
+MTVR Truck ([Arma 2](offline_stub "Category:Arma 2"))
 
 | Game | name | config name |
 | --- | --- | --- |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | MTVR [USMC] | MTVR |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | MTVR (Ammunition) [USMC] | MtvrReammo |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | MTVR (Fuel)[USMC] | MtvrRefuel |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | MTVR (Repair)[USMC] | MtvrRepair |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | MTVR [USA] | MTVR_DES_EP1 |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | MTVR (Ammunition)[USA] | MtvrReammo_DES_EP1 |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | MTVR (Fuel)[USA] | MtvrRefuel_DES_EP1 |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | MTVR (Repair)[USA] | MtvrRepair_DES_EP1 |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | Supply Truck [USA] | MtvrSupply_DES_EP1 |
-| [Arma 2](Category_Arma_2 "Category:Arma 2") | Salvage Truck [USA] | MtvrSalvage_DES_EP1 |
+| [Arma 2](offline_stub "Category:Arma 2") | MTVR [USMC] | MTVR |
+| [Arma 2](offline_stub "Category:Arma 2") | MTVR (Ammunition) [USMC] | MtvrReammo |
+| [Arma 2](offline_stub "Category:Arma 2") | MTVR (Fuel)[USMC] | MtvrRefuel |
+| [Arma 2](offline_stub "Category:Arma 2") | MTVR (Repair)[USMC] | MtvrRepair |
+| [Arma 2](offline_stub "Category:Arma 2") | MTVR [USA] | MTVR_DES_EP1 |
+| [Arma 2](offline_stub "Category:Arma 2") | MTVR (Ammunition)[USA] | MtvrReammo_DES_EP1 |
+| [Arma 2](offline_stub "Category:Arma 2") | MTVR (Fuel)[USA] | MtvrRefuel_DES_EP1 |
+| [Arma 2](offline_stub "Category:Arma 2") | MTVR (Repair)[USA] | MtvrRepair_DES_EP1 |
+| [Arma 2](offline_stub "Category:Arma 2") | Supply Truck [USA] | MtvrSupply_DES_EP1 |
+| [Arma 2](offline_stub "Category:Arma 2") | Salvage Truck [USA] | MtvrSalvage_DES_EP1 |
 
-| [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint") sides | |
+| [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") sides | |
 | --- | --- |
 | Sides | [USA](Operation_Flashpoint__USA "Operation Flashpoint: USA") |  [Red Army](Operation_Flashpoint__Red_Army "Operation Flashpoint: Red Army") |  [FIA](Operation_Flashpoint__FIA "Operation Flashpoint: FIA") | *Civilians* |
 | Men | [Soldier](Soldier "Soldier") | [Grenadier](Grenadier "Grenadier") | *Medic* | *Machinegunner* | *LAW Soldier* | *AT Soldier |* Sniper *|* Saboteur *|* Officer *| [Crew](Crew "Crew") |* Special |
@@ -78,8 +78,8 @@ MTVR Truck ([Arma 2](Category_Arma_2 "Category:Arma 2"))
 
 Retrieved from "<https://community.bistudio.com/wiki?title=5ton_Truck&oldid=353543>"
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [Operation Flashpoint: Vehicles](Category_Operation_Flashpoint__Vehicles "Category:Operation Flashpoint: Vehicles")
-* [ArmA: Armed Assault: Vehicles](Category_ArmA__Armed_Assault__Vehicles "Category:ArmA: Armed Assault: Vehicles")
-* [Arma 2: Addon Groups](Category_Arma_2__Addon_Groups "Category:Arma 2: Addon Groups")
+* [Operation Flashpoint: Vehicles](offline_stub "Category:Operation Flashpoint: Vehicles")
+* [ArmA: Armed Assault: Vehicles](offline_stub "Category:ArmA: Armed Assault: Vehicles")
+* [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")

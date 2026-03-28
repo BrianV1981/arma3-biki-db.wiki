@@ -279,7 +279,7 @@ Make sure you see this ticket before you waste your time with it: *-dead link-* 
 Runs when the object, it was added to, gets injured/damaged.
 It returns the position and component that was hit on the object within a nested array, this is because the model may have more than selection name for the hit component.
 
-[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[[target, shooter, bullet, position, velocity, selection, ammo, direction, radius, surface, direct]]**
 
@@ -376,7 +376,7 @@ Passed array: **[unit, corpse, ...]**
 
 Triggers when weapon gets assembled.
 
-[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, weapon]**
 
@@ -387,7 +387,7 @@ Passed array: **[unit, weapon]**
 
 Triggers when weapon gets disassembled.
 
-[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, primaryBag, secondarybag]**
 
@@ -421,7 +421,7 @@ The hit EH will not necessarily fire if only minor damage occurred (e.g. firing 
 
 Does not fire when a unit is set to allowDamage false.
 
-[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, causedBy, damage]**
 
@@ -434,7 +434,7 @@ Passed array: **[unit, causedBy, damage]**
 
 Triggered when the unit is killed. This event handler is triggered for a disconnecting player, if "playableAI" are disabled (by admin or [Description.ext](Description.ext "Description.ext")), so that the playable unit dies on disconnect.
 
-[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, killer]**
 
@@ -456,7 +456,7 @@ _unit <addMPEventHandler> ["MPKilled",{ /* complete script code directly in here
 
 Triggered when a unit respawns.
 
-[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, corpse, ...]**
 

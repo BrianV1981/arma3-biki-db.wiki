@@ -1,8 +1,8 @@
-(Redirected from [Notification](index "Notification"))  
+(Redirected from [Notification](offline_stub "Notification"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![](/wikidata/images/thumb/9/9d/A3_notification.jpg/300px-A3_notification.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Notification preview
 
@@ -62,7 +62,7 @@ class CfgNotifications
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") Default version:
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") Default version:
 
 ```
 color[] = {

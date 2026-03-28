@@ -1,4 +1,4 @@
-< [Kavoven](offline_stub "User:Kavoven")(Redirected from [Kavoven's Sandbox](index "Kavoven's Sandbox"))  
+< [Kavoven](offline_stub "User:Kavoven")(Redirected from [Kavoven's Sandbox](offline_stub "Kavoven's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

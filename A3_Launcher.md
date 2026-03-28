@@ -1,15 +1,15 @@
-Category: [Arma 3: Official Tools](Category_Arma_3__Official_Tools "Category:Arma 3: Official Tools")
+Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")
 
 ### Basic information
 
 Author:
-:   [Bohemia Interactive](Category_Projects "Category:Projects")
+:   [Bohemia Interactive](offline_stub "Category:Projects")
 
 Version:
 :   1.3
 
 Compatibility:
-:   [Arma 3](Category_Arma_3 "Category:Arma 3")
+:   [Arma 3](offline_stub "Category:Arma 3")
 
 Download:
 :   Part of Arma 3 package on Steam
@@ -38,6 +38,6 @@ See also:
 
 Retrieved from "<https://community.bistudio.com/wiki?title=A3_Launcher&oldid=364284>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Arma 3: Official Tools](Category_Arma_3__Official_Tools "Category:Arma 3: Official Tools")
+* [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")

@@ -1,4 +1,4 @@
-[![European Combat League](_wikidata_images_b_b6_eclbanner.jpg)](offline_stub "European Combat League")
+[![European Combat League](offline_stub)](offline_stub "European Combat League")
 
 ### Our mission
 

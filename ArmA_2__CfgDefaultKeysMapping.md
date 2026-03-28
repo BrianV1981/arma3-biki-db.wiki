@@ -1,4 +1,4 @@
-(Redirected from [ArmA 2: CfgDefaultKeysMapping](index "ArmA 2: CfgDefaultKeysMapping"))  
+(Redirected from [ArmA 2: CfgDefaultKeysMapping](offline_stub "ArmA 2: CfgDefaultKeysMapping"))  
 
 Category: [Key Actions](offline_stub "Category:Key Actions")
 

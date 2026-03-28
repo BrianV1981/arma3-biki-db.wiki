@@ -10,7 +10,7 @@ An entity is defined by its attributes. Each entity type has a different set of 
 
 Entity attributes can be tweaked in the **Edit Attributes** window. To open it, **double-click** on the entity.
 
-[![3den attributesDblClick.gif](/wikidata/images/e/e0/3den_attributesDblClick.gif)](offline_stub)
+[![3den attributesDblClick.gif](offline_stub)](offline_stub)
 
 Alternatively, you can click the **right mouse button** on an entity and pick **Attributes** option from the context menu.
 
@@ -18,13 +18,13 @@ Alternatively, you can click the **right mouse button** on an entity and pick **
 
 When multiple entities are selected, attributes will be modified for all of them. This is useful for batch changes, e.g., making multiple characters playable in multiplayer.
 
-[![3den attributesMenu.gif](/wikidata/images/3/38/3den_attributesMenu.gif)](offline_stub)
+[![3den attributesMenu.gif](offline_stub)](offline_stub)
 
 ## Attribute Categories
 
 Attributes in the **Edit Attributes** window are sorted into categories, each of which can be expanded and collapsed by clicking on their titles. Their state is remembered and restored after returning.
 
-[![3den attributesCategories.gif](/wikidata/images/4/49/3den_attributesCategories.gif)](offline_stub)
+[![3den attributesCategories.gif](offline_stub)](offline_stub)
 
 The description for each attribute is available in a tooltip when hovering over the attribute's title.
 The modified values are only saved after pressing **OK**; clicking on **Cancel** will discard all changes.
@@ -34,7 +34,7 @@ The modified values are only saved after pressing **OK**; clicking on **Cancel**
 When multiple entities are being edited, an attribute can only be edited if its value is shared by all of them. When it is not, the attribute is disabled and the original values will not be overwritten.
 If you wish to edit the attribute, enable it using the checkbox on its right. The modified value will be applied to all the selected entities.
 
-[![3den attributesMulti.gif](/wikidata/images/5/5a/3den_attributesMulti.gif)](offline_stub)
+[![3den attributesMulti.gif](offline_stub)](offline_stub)
 
 ## Entity Specific Attributes
 

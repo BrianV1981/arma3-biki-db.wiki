@@ -1,4 +1,4 @@
-(Redirected from [CfgRemoteExecCommands](index "CfgRemoteExecCommands"))  
+(Redirected from [CfgRemoteExecCommands](offline_stub "CfgRemoteExecCommands"))  
 
 Category: [Arma 3: Remote Execution](offline_stub "Category:Arma 3: Remote Execution")
 

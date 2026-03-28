@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Vehicle Loadouts](index "Arma 3 Vehicle Loadouts"))  
+(Redirected from [Arma 3 Vehicle Loadouts](offline_stub "Arma 3 Vehicle Loadouts"))  
 
 Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 

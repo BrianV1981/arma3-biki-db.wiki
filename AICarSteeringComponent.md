@@ -1,6 +1,6 @@
-(Redirected from [AICarSteeringComponent](index "AICarSteeringComponent"))  
+(Redirected from [AICarSteeringComponent](offline_stub "AICarSteeringComponent"))  
 
-Category: [Arma 3: Vehicle Configuration](Category_Arma_3__Vehicle_Configuration "Category:Arma 3: Vehicle Configuration")
+Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
 ### Config
 
@@ -73,6 +73,6 @@ vehicle [setDriveOnPath](setDriveOnPath "setDriveOnPath") [[1000,10,1000],[1100,
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_AICarSteeringComponent&oldid=352456>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [Arma 3: Vehicle Configuration](Category_Arma_3__Vehicle_Configuration "Category:Arma 3: Vehicle Configuration")
+* [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")

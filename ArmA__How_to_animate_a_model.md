@@ -1,4 +1,4 @@
-(Redirected from [ArmA: How to animate a model](index "ArmA: How to animate a model"))  
+(Redirected from [ArmA: How to animate a model](offline_stub "ArmA: How to animate a model"))  
 
 Category: [ArmA: Armed Assault: Editing Tutorials](offline_stub "Category:ArmA: Armed Assault: Editing Tutorials")
 

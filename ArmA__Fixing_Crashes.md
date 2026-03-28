@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Fixing Crashes](index "ArmA: Fixing Crashes"))  
+(Redirected from [ArmA: Fixing Crashes](offline_stub "ArmA: Fixing Crashes"))  
 
 Category: [ArmA: Armed Assault: Windows Error Reporting](offline_stub "Category:ArmA: Armed Assault: Windows Error Reporting")
 

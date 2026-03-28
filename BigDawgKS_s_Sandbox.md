@@ -1,4 +1,4 @@
-< [BigDawgKS](offline_stub "User:BigDawgKS")(Redirected from [BigDawgKS's Sandbox](index "BigDawgKS's Sandbox"))  
+< [BigDawgKS](offline_stub "User:BigDawgKS")(Redirected from [BigDawgKS's Sandbox](offline_stub "BigDawgKS's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

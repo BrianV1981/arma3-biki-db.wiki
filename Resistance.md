@@ -1,4 +1,4 @@
-(Redirected from [Resistance](index "Resistance"))  
+(Redirected from [Resistance](offline_stub "Resistance"))  
 
 Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")[Armaverse](offline_stub "Category:Armaverse")
 
@@ -64,31 +64,31 @@ The soldiers are dressed with the Swiss camo suit or the German *Flecktarn* camo
 
 This gallery shows the famous Resistance main characters of the campaigns in Operation Flashpoint.
 
-* [![Resistance Leader](_wikidata_images_thumb_c_c2_Ofp_resistance_leader.jpg_120px-Ofp_resistance_leader.jpg)](offline_stub "Resistance Leader")
+* [![Resistance Leader](offline_stub)](offline_stub "Resistance Leader")
 
   Resistance Leader
-* [![Slava](_wikidata_images_thumb_c_cb_Ofp_slava.jpg_120px-Ofp_slava.jpg)](offline_stub "Slava")
+* [![Slava](offline_stub)](offline_stub "Slava")
 
   Slava
 
 ### Red Hammer
 
-* [![Ex-Spetznaz](_wikidata_images_thumb_c_cf_Ofp_expspecnaz.jpg_120px-Ofp_expspecnaz.jpg)](offline_stub "Ex-Spetznaz")
+* [![Ex-Spetznaz](offline_stub)](offline_stub "Ex-Spetznaz")
 
   Ex-Spetznaz
 
 ### Resistance
 
-* [![Viktor Troska](_wikidata_images_thumb_2_2f_Ofp_troska.jpg_120px-Ofp_troska.jpg)](offline_stub "Viktor Troska")
+* [![Viktor Troska](offline_stub)](offline_stub "Viktor Troska")
 
   Viktor Troska
-* [![Gabriel](_wikidata_images_thumb_8_89_Ofp_gabe.jpg_120px-Ofp_gabe.jpg)](offline_stub "Gabriel")
+* [![Gabriel](offline_stub)](offline_stub "Gabriel")
 
   Gabriel
-* [![Geronimo](_wikidata_images_thumb_4_4e_Ofp_geronimo.jpg_120px-Ofp_geronimo.jpg)](offline_stub "Geronimo")
+* [![Geronimo](offline_stub)](offline_stub "Geronimo")
 
   Geronimo
-* [![Stoyan](_wikidata_images_thumb_1_17_Ofp_stoyan.jpg_120px-Ofp_stoyan.jpg)](offline_stub "Stoyan")
+* [![Stoyan](offline_stub)](offline_stub "Stoyan")
 
   Stoyan
 

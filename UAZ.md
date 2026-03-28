@@ -38,16 +38,16 @@ The UAZ 469 is the standard command car for east forces. In Arma 2 this car is a
 
 ## Gallery
 
-* [![UAZ Res (OFP)](/wikidata/images/thumb/f/f7/Ofp_uazg.jpg/120px-Ofp_uazg.jpg)](offline_stub "UAZ Res (OFP)")
+* [![UAZ Res (OFP)](offline_stub)](offline_stub "UAZ Res (OFP)")
 
   UAZ Res (OFP)
-* [![UAZ (Armed Assault)](/wikidata/images/thumb/e/e7/Uaz.jpg/120px-Uaz.jpg)](offline_stub "UAZ (Armed Assault)")
+* [![UAZ (Armed Assault)](offline_stub)](offline_stub "UAZ (Armed Assault)")
 
   UAZ (Armed Assault)
-* [![UAZ MG(Armed Assault)](/wikidata/images/thumb/4/48/Uazmg.jpg/120px-Uazmg.jpg)](offline_stub "UAZ MG(Armed Assault)")
+* [![UAZ MG(Armed Assault)](offline_stub)](offline_stub "UAZ MG(Armed Assault)")
 
   UAZ MG(Armed Assault)
-* [![UAZ AGS30(Armed Assault)](/wikidata/images/thumb/c/ce/Uaz_ags30.jpg/120px-Uaz_ags30.jpg)](offline_stub "UAZ AGS30(Armed Assault)")
+* [![UAZ AGS30(Armed Assault)](offline_stub)](offline_stub "UAZ AGS30(Armed Assault)")
 
   UAZ AGS30(Armed Assault)
 

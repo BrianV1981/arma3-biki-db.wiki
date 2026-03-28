@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 Hover & click on the images for description
 
@@ -20,7 +20,7 @@ Syntax:
 :   addonFiles [prefix, fileExtension]
 
 Parameters:
-:   prefix: [String](String "String") - addon prefix available from [allAddonsInfo](allAddonsInfo "allAddonsInfo"). Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") it is possible to also return all files present in a scenario folder from within [Eden Editor](Eden_Editor "Eden Editor") or Eden preview with the special prefix $mission
+:   prefix: [String](String "String") - addon prefix available from [allAddonsInfo](allAddonsInfo "allAddonsInfo"). Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") it is possible to also return all files present in a scenario folder from within [Eden Editor](Eden_Editor "Eden Editor") or Eden preview with the special prefix $mission
 :   fileExtension: [String](String "String") - (Optional) file extension to filter results, for example ".paa"
 
 Return Value:

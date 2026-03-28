@@ -72,12 +72,12 @@ The CWR2 Addon **The Sahrani Conflict** was released in January 2016. The DLC ad
 
 ## Gallery
 
-* [![cwr2 racs troops.jpg](_wikidata_images_thumb_4_49_cwr2_racs_troops.jpg_120px-cwr2_racs_troops.jpg)](offline_stub)
-* [![cwr2 sla commandos.jpg](_wikidata_images_thumb_1_1b_cwr2_sla_commandos.jpg_120px-cwr2_sla_commandos.jpg)](offline_stub)
-* [![cwr2 racs tankers.jpg](_wikidata_images_thumb_7_75_cwr2_racs_tankers.jpg_120px-cwr2_racs_tankers.jpg)](offline_stub)
-* [![cwr2 sla pilot.jpg](_wikidata_images_thumb_1_1f_cwr2_sla_pilot.jpg_120px-cwr2_sla_pilot.jpg)](offline_stub)
-* [![cwr2 racs vulcan.jpg](_wikidata_images_thumb_b_b3_cwr2_racs_vulcan.jpg_120px-cwr2_racs_vulcan.jpg)](offline_stub)
-* [![cwr2 sla troops.jpg](_wikidata_images_thumb_8_8a_cwr2_sla_troops.jpg_120px-cwr2_sla_troops.jpg)](offline_stub)
+* [![cwr2 racs troops.jpg](offline_stub)](offline_stub)
+* [![cwr2 sla commandos.jpg](offline_stub)](offline_stub)
+* [![cwr2 racs tankers.jpg](offline_stub)](offline_stub)
+* [![cwr2 sla pilot.jpg](offline_stub)](offline_stub)
+* [![cwr2 racs vulcan.jpg](offline_stub)](offline_stub)
+* [![cwr2 sla troops.jpg](offline_stub)](offline_stub)
 
 | [Addons for CWR2](Cold_War_Rearmed_2 "Cold War Rearmed 2") | |
 | --- | --- |

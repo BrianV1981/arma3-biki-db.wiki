@@ -1,4 +1,4 @@
-< [RKSL-Rockape](offline_stub "User:RKSL-Rockape")(Redirected from [RKSL-Rockape's Sandbox](index "RKSL-Rockape's Sandbox"))  
+< [RKSL-Rockape](offline_stub "User:RKSL-Rockape")(Redirected from [RKSL-Rockape's Sandbox](offline_stub "RKSL-Rockape's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

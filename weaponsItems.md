@@ -1,11 +1,11 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![Weaponsitems.jpg](/wikidata/images/thumb/6/6a/Weaponsitems.jpg/150px-Weaponsitems.jpg)](offline_stub)
+:   [![Weaponsitems.jpg](offline_stub)](offline_stub)
 
     Returns an array with subarrays contains class names and also names of connected items of all the vehicle's weapons.
 
@@ -13,11 +13,11 @@ Description:
 
     This command can return weapon magazine(s) if any are present. Or an empty array if weapon is stored without a magazine in it.
 
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22") it is possible to query weapon holders and ammo crates with this command.  
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22") it is possible to query weapon holders and ammo crates with this command.  
       If the argument is a vehicle, the command will return vehicle's weapons.  
       If the argument is a container, the command will act identical to [weaponsItemsCargo](weaponsItemsCargo "weaponsItemsCargo").
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") the returned array always contains secondary muzzle magazine info and consistent with [getUnitLoadout](getUnitLoadout "getUnitLoadout") format for weapon items.
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") the returned array can contains binocular weapon items.
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") the returned array always contains secondary muzzle magazine info and consistent with [getUnitLoadout](getUnitLoadout "getUnitLoadout") format for weapon items.
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") the returned array can contains binocular weapon items.
 
 Groups:
 :   [Unit Inventory](offline_stub "Category:Command Group: Unit Inventory")[Vehicle Inventory](offline_stub "Category:Command Group: Vehicle Inventory")
@@ -45,7 +45,7 @@ Return Value:
 
     The weapons are listed in the order they were taken by the unit, with the most recent at the bottom of the array, e.g do **not** assume the first item is always the primary weapon.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### Alternative Syntax
 

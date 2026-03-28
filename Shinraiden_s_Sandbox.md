@@ -1,4 +1,4 @@
-< [Shinraiden](offline_stub "User:Shinraiden")(Redirected from [Shinraiden's Sandbox](index "Shinraiden's Sandbox"))  
+< [Shinraiden](offline_stub "User:Shinraiden")(Redirected from [Shinraiden's Sandbox](offline_stub "Shinraiden's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
@@ -20,7 +20,7 @@ Your license to other users is subject to the terms of the users’ valid licens
 * Any offensive material is prohibited
 * Be nice and use good common sense and etiquette
 * Don't help hackers or cheaters here
-* Follow all other guidelines as described in [Bohemia Interactive Community:Guidelines](Bohemia_Interactive_Community_Guidelines "Bohemia Interactive Community:Guidelines").
+* Follow all other guidelines as described in [Bohemia Interactive Community:Guidelines](offline_stub "Bohemia Interactive Community:Guidelines").
 * ~~Information about development, content, or documentation specific to *Virtual Battle Space* products should not be contributed to this site beyond the basic overview and references provided at the VBS product overview page.~~ **(Information and documentation about Virtual Battlespace and related products is still being sorted out by Bohemia Interactive at this time. It is anticipated that the documentation will be added to the Community wiki content under the direction of Bohemia Interactive in the near future.)**
 
 ## Copyright Infringement.

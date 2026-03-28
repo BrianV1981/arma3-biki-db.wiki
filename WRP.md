@@ -1,4 +1,4 @@
-(Redirected from [WRP](index "WRP"))  
+(Redirected from [WRP](offline_stub "WRP"))  
 Redirect page
 
 Redirect to:

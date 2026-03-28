@@ -4,7 +4,7 @@ Category: [Arma 2: Patches & Updates](offline_stub "Category:Arma 2: Patches & U
 
 Filesize: 23.7MB
 
-[BIStudio.com](ftp___downloads.bistudio.com_arma2.com_update_beta_ARMA2_Build_58834.zip)
+[BIStudio.com](offline_stub)
   
  [The Patches Scrolls](http://www.patches-scrolls.de/armed_assault_2.php#103beta2)
 

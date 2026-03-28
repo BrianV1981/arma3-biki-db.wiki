@@ -1,4 +1,4 @@
-< [MaHuJa](offline_stub "User:MaHuJa")(Redirected from [MaHuJa's Sandbox](index "MaHuJa's Sandbox"))  
+< [MaHuJa](offline_stub "User:MaHuJa")(Redirected from [MaHuJa's Sandbox](offline_stub "MaHuJa's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,4 +1,4 @@
-< [Jimboob](offline_stub "User:Jimboob")(Redirected from [Jimboob's Sandbox](index "Jimboob's Sandbox"))  
+< [Jimboob](offline_stub "User:Jimboob")(Redirected from [Jimboob's Sandbox](offline_stub "Jimboob's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

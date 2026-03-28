@@ -1,4 +1,4 @@
-(Redirected from [missions directory](index "missions directory"))  
+(Redirected from [missions directory](offline_stub "missions directory"))  
 
 Categories: [ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 

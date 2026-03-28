@@ -1,4 +1,4 @@
-(Redirected from [Arma 2OA: Patch v1.52](index "Arma 2OA: Patch v1.52"))  
+(Redirected from [Arma 2OA: Patch v1.52](offline_stub "Arma 2OA: Patch v1.52"))  
 
 Category: [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")
 

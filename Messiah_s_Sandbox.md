@@ -1,4 +1,4 @@
-< [Messiah](offline_stub "User:Messiah")(Redirected from [Messiah's Sandbox](index "Messiah's Sandbox"))  
+< [Messiah](offline_stub "User:Messiah")(Redirected from [Messiah's Sandbox](offline_stub "Messiah's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

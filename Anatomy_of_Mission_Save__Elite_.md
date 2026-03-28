@@ -1,4 +1,4 @@
-(Redirected from [Anatomy of Mission Save (Elite)](index "Anatomy of Mission Save (Elite)"))  
+(Redirected from [Anatomy of Mission Save (Elite)](offline_stub "Anatomy of Mission Save (Elite)"))  
 
 Category: [Operation Flashpoint: Elite](offline_stub "Category:Operation Flashpoint: Elite")
 

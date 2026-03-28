@@ -2,7 +2,7 @@ Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 
 A **Hull-Down** is an armor tactic that uses terrain to provide cover for a tank. During this period only the tank turret is visible protruding from a hilltop. Minimizing the silhouette of the vehicle and giving significant concealment. Especially when done before high brush, trees, forestry, and other forms of concealment or cover.
 
-[![](_wikidata_images_e_ef_HD01.JPG)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 An M1A1 demonstrating a hull-down; notice the cover behind the turret
 

@@ -1,4 +1,4 @@
-(Redirected from [Arma 3: Module Framework](index "Arma 3: Module Framework"))  
+(Redirected from [Arma 3: Module Framework](offline_stub "Arma 3: Module Framework"))  
 
 Categories: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
@@ -14,7 +14,7 @@ Here you will find everything you need to know when it comes to creating modules
 ## Create a Module by Script
 
 A module can be created using [createUnit](createUnit "createUnit") (do **not** use [createVehicle](createVehicle "createVehicle") or [createAgent](createAgent "createAgent")). Same as normal units, a [Group](Group "Group") must be created first.  
-Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.86") [1.86](offline_stub "Category:Introduced with Arma 3 version 1.86") the variable [BIS_fnc_initModules](BIS_fnc_initModules "BIS fnc initModules")_disableAutoActivation must be set to [false](false "false") in its init to allow its init code to run.
+Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.86") [1.86](offline_stub "Category:Introduced with Arma 3 version 1.86") the variable [BIS_fnc_initModules](BIS_fnc_initModules "BIS fnc initModules")_disableAutoActivation must be set to [false](false "false") in its init to allow its init code to run.
 
 **Example:**
 
@@ -215,11 +215,11 @@ class CfgVehicles
 
 [↑ Back to spoiler's top](#bikisp69c190dc03fcd)
 
-[![](_wikidata_images_thumb_3_3c_A3_modules_info.jpg_230px-A3_modules_info.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 [2D Editor](2D_Editor "2D Editor"): The description is available after clicking on "Show Info" button when editing the module
 
-[![](_wikidata_images_thumb_d_d8_A3_3den_ModuleDescription.jpg_230px-A3_3den_ModuleDescription.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 [Eden Editor](offline_stub "Category:Eden Editor"): The description is available after opening the modules' attributes window
 
@@ -350,7 +350,7 @@ Zeus place-able modules are local to the client that placed the module.
 
 ## Module Properties
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 If you use the [Eden Editor](offline_stub "Category:Eden Editor") please visit [Eden Editor: System](Eden_Editor__System "Eden Editor: System").
 
@@ -376,7 +376,7 @@ Here you can find links to modules which are documented on this wiki.
 
 ### Arma 3
 
-Last updated: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+Last updated: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 | Module Name | Category | Addon | Function | Description |
 | --- | --- | --- | --- | --- |

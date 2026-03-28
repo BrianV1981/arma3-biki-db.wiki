@@ -1,4 +1,4 @@
-< [Cyclone](offline_stub "User:Cyclone")(Redirected from [Cyclone's Sandbox](index "Cyclone's Sandbox"))  
+< [Cyclone](offline_stub "User:Cyclone")(Redirected from [Cyclone's Sandbox](offline_stub "Cyclone's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Padlocks](index "Ylands Codex Padlocks"))
+(Redirected from [Ylands Codex Padlocks](offline_stub "Ylands Codex Padlocks"))
 
 When playing with other players be sure to protect your valuables. Use padlocks with combinations and password.
 

@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sound: SoundControllers](index "Arma 3 Sound: SoundControllers"))  
+(Redirected from [Arma 3 Sound: SoundControllers](offline_stub "Arma 3 Sound: SoundControllers"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

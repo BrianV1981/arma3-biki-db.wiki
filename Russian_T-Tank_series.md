@@ -26,7 +26,7 @@ The Russian T-Tank series was introduced before the Second World War began. The 
 
 ### T-55
 
-[![](_wikidata_images_thumb_f_f6_Ofp_t55g.jpg_200px-Ofp_t55g.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 T-55G (OFP)
 
@@ -38,7 +38,7 @@ T-55G (OFP)
 
 ### T-72
 
-[![](_wikidata_images_thumb_1_1e_T72.jpg_200px-T72.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 T-72 (Armed Assault)
 
@@ -56,7 +56,7 @@ T-72 (Armed Assault)
 
 ### T-80
 
-[![](_wikidata_images_thumb_0_08_Ofp_t80.jpg_200px-Ofp_t80.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 T-80 (OFP)
 
@@ -74,7 +74,7 @@ T-80 (OFP)
 
 ## Mods
 
-[![](_wikidata_images_thumb_2_2c_Arma_t72.jpg_200px-Arma_t72.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 T-72 (Project 1985)
 

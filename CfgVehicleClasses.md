@@ -161,7 +161,7 @@ Second example shows safer and easier way to describe parent class in vehicle co
 
 The end result would appear somewhat like this:
 
-[![](_wikidata_images_thumb_4_41_Cfgvehicleclasses_result.jpg_400px-Cfgvehicleclasses_result.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 CfgVehicleClasses result
 

@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Moves](index "ArmA: Moves"))  
+(Redirected from [ArmA: Moves](offline_stub "ArmA: Moves"))  
 
 Category: [Moves](offline_stub "Category:Moves")
 

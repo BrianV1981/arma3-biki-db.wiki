@@ -11,7 +11,7 @@ See also [Arma 3: Points of Interest](Arma_3__Points_of_Interest "Arma 3: Points
 The **["Land_Laptop_02_unfolded_F"](Arma_3_CfgVehicles_EMPTY#land-laptop-02-unfolded-f-arma-3-cfgvehicles-empty)** Old Laptop has an action to "Get Back to Main Menu" when the mission date is set to 2001-06-22 ([Operation Flashpoint](offline_stub "Category:Operation Flashpoint") release date).
 Completing the action causes the Old Laptop to display a video showcasing the [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")'s main menu. The [BIS_fnc_laptopInit](BIS_fnc_laptopInit "BIS fnc laptopInit") function can be used to apply this Easter Egg on other computers.
 
-[![](_wikidata_images_thumb_2_24_A3_Tanoa_Galaxy.jpg_200px-A3_Tanoa_Galaxy.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Galaxy in chimney
 
@@ -19,7 +19,7 @@ Galaxy in chimney
 
 Some Arma 3 performance issues can be explained by the fact the [Real Virtuality](Real_Virtuality "Real Virtuality") engine has to render **a whole galaxy** in **["Land_SCF_01_chimney_F"](Arma_3_CfgVehicles_Structures#land-scf-01-chimney-f-arma-3-cfgvehicles-structures)** Sugar Cane Factory chimney tower.
 
-[![](_wikidata_images_thumb_6_6e_arma3-predator_easter_egg_ancient_head.jpg_200px-arma3-predator_easter_egg_ancient_head.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 *There's something out there waiting for you, and it ain't no man...*
 
@@ -27,7 +27,7 @@ Some Arma 3 performance issues can be explained by the fact the [Real Virtuality
 
 An ancient statue makes the sound of the [Predator](https://en.wikipedia.org/wiki/Predator_(film)) - stay on your toes.
 
-[![](_wikidata_images_thumb_a_a6_livonian_christmas_trees.jpg_300px-livonian_christmas_trees.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 An LDF soldier looking up trees with Christmas ornaments.
 

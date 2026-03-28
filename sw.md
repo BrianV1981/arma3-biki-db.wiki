@@ -1,8 +1,8 @@
-(Redirected from [sw](index "sw"))  
+(Redirected from [sw](offline_stub "sw"))  
 
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
-[![silentwar mini1.png](/wikidata/images/c/c8/silentwar_mini1.png)](offline_stub)
+[![silentwar mini1.png](offline_stub)](offline_stub)
 
 SILENT WAR is a successor of [Silent War Mod](Silent_War_Mod "Silent War Mod") - a modification for [Operation Flashpoint (ARMA:CWA)](Operation_Flashpoint "Operation Flashpoint") which was under development in 2001 - 2006. The mod was never finished.
 
@@ -12,7 +12,7 @@ The project was revived by [RozekPoland](offline_stub "User:RozekPoland") in 201
 
 ## SILENT WAR UNIVERSE
 
-[![silentwar u mini1.png](/wikidata/images/3/3d/silentwar_u_mini1.png)](offline_stub)
+[![silentwar u mini1.png](offline_stub)](offline_stub)
 
 The new idea behind SILENT WAR has evolved into a universe (SILENT WAR UNIVERSE) of military conflicts that take place in different parts of the world. SILENT WAR consists of a number of projects that focus on a specific conflict. The conflicts will be shown with high fidelity by taking into account such elements as history, politics and culture. The base of the projects is the same - [OFP / ARMA:CWA](Operation_Flashpoint "Operation Flashpoint").
 
@@ -20,7 +20,7 @@ The new idea behind SILENT WAR has evolved into a universe (SILENT WAR UNIVERSE)
 
 ### Call of Bug River
 
-[![silentwar cobr mini1.png](/wikidata/images/8/8a/silentwar_cobr_mini1.png)](offline_stub)
+[![silentwar cobr mini1.png](offline_stub)](offline_stub)
 
 The first project of SILENT WAR is titled *Call of Bug River*. It is the successor of Silent War Mod revival project from 2010. The story sticks to [the original one](Silent_War_Mod#introduction-silent-war-mod) (moved to 2005) from the unreleased mod. The story has been explained in [this video](https://www.youtube.com/watch?v=lCMSF_AWtZo) .
 

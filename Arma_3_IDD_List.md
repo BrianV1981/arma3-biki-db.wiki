@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 IDD List](index "Arma 3 IDD List"))  
+(Redirected from [Arma 3 IDD List](offline_stub "Arma 3 IDD List"))  
 
 Category: [GUI Topics](offline_stub "Category:GUI Topics")
 

@@ -1,4 +1,4 @@
-(Redirected from [Ylands New UI](index "Ylands New UI"))
+(Redirected from [Ylands New UI](offline_stub "Ylands New UI"))
 
 Now UI now is more convenient and less confusing.
 

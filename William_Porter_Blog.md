@@ -1,6 +1,6 @@
 Category: [ArmA: Armed Assault: Websites](offline_stub "Category:ArmA: Armed Assault: Websites")
 
-[![](/wikidata/images/thumb/a/a2/porterblog_title.jpg/500px-porterblog_title.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 William Porter's blog page banner
 

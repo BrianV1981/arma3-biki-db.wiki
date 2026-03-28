@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 User Interface Editor](index "Arma 3 User Interface Editor"))  
+(Redirected from [Arma 3 User Interface Editor](offline_stub "Arma 3 User Interface Editor"))  
 
 Category: [GUI Topics](offline_stub "Category:GUI Topics")
 
@@ -364,8 +364,8 @@ class Group : RscControlsGroup
 
 **Example**
 
-[![Arma3 UI Editor Import Config.jpg](_wikidata_images_thumb_7_7a_Arma3_UI_Editor_Import_Config.jpg_250px-Arma3_UI_Editor_Import_Config.jpg)](offline_stub)
-[![Arm3 UI Editor Import Config Result.jpg](_wikidata_images_thumb_c_c3_Arm3_UI_Editor_Import_Config_Result.jpg_250px-Arm3_UI_Editor_Import_Config_Result.jpg)](offline_stub)
+[![Arma3 UI Editor Import Config.jpg](offline_stub)](offline_stub)
+[![Arm3 UI Editor Import Config Result.jpg](offline_stub)](offline_stub)
 
 ## Known Issues
 

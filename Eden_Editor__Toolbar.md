@@ -1,7 +1,7 @@
 Category: [Eden Editor: Interface](offline_stub "Category:Eden Editor: Interface")
 
 The **Toolbar** is displayed at the top of the Workspace. It provided quick access to commonly used actions and tools.
-[![3den toolbar.jpg](_wikidata_images_3_33_3den_toolbar.jpg)](offline_stub)
+[![3den toolbar.jpg](offline_stub)](offline_stub)
 
 ## Toolbar Buttons
 

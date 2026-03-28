@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Bug or Feature](index "ArmA: Bug or Feature"))  
+(Redirected from [ArmA: Bug or Feature](offline_stub "ArmA: Bug or Feature"))  
 
 Category: [ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")
 

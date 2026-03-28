@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Extensions](index "ArmA: Extensions"))  
+(Redirected from [ArmA: Extensions](offline_stub "ArmA: Extensions"))  
 
 Category: [ArmA: Armed Assault: Extensions](offline_stub "Category:ArmA: Armed Assault: Extensions")
 

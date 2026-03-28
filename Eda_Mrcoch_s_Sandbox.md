@@ -1,4 +1,4 @@
-< [Eda Mrcoch](offline_stub "User:Eda Mrcoch")(Redirected from [Eda Mrcoch's Sandbox](index "Eda Mrcoch's Sandbox"))  
+< [Eda Mrcoch](offline_stub "User:Eda Mrcoch")(Redirected from [Eda Mrcoch's Sandbox](offline_stub "Eda Mrcoch's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -6,7 +6,7 @@ If variables don't exist, their value as string is generally a "scalar bool arra
 
 Version [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") **1.96**
 
-[![Armed Assault](_wikidata_images_thumb_e_ef_Logo_A1_black.png_48px-Logo_A1_black.png)](offline_stub "Armed Assault")
+[![Armed Assault](offline_stub)](offline_stub "Armed Assault")
 
 For [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault") version, see [scalar bool array string 0xe0ffffef](scalar_bool_array_string_0xe0ffffef "scalar bool array string 0xe0ffffef").
 

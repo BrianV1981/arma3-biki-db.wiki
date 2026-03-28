@@ -114,7 +114,7 @@ In Arma 2 you have to use <waitUntil> { <not> <isNil> "BIS_fnc_init" };..
 
 ## Marker list
 
-[![APP-6.jpg](_wikidata_images_a_a3_APP-6.jpg)](offline_stub)
+[![APP-6.jpg](offline_stub)](offline_stub)
 
 Icon name consists of **prefix** and **name**. Prefix is used to define side and can be one of following:
 

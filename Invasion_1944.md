@@ -20,7 +20,7 @@ ArmA1 version
 
 ##### Download Links
 
-* [link](ftp___ftp.armedassault.info_armad_addons_Invasion1944-ArmA_Mod_v1.0setup.exe)*
+* [link](offline_stub)*
 
 #### Release 2.0
 

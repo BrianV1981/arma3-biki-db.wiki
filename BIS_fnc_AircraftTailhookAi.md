@@ -1,6 +1,6 @@
-(Redirected from [BIS fnc AircraftTailhookAi](index "BIS fnc AircraftTailhookAi"))
+(Redirected from [BIS fnc AircraftTailhookAi](offline_stub "BIS fnc AircraftTailhookAi"))
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 Hover & click on the images for description
 

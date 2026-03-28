@@ -5,7 +5,7 @@ Categories: [Arma Reforger](offline_stub "Category:Arma Reforger")/[Modding](off
 ⓘ
 
 * The official Doxygen format documentation can be found here: <https://www.doxygen.nl/manual/>
-* See also [SCR_ExampleDoxygen](enfusion://ScriptEditor/scripts/Game/Examples/SCR_ExampleDoxygen.c;52) for "live" examples.
+* See also [SCR_ExampleDoxygen](offline_stub) for "live" examples.
 
 ⚠
 
@@ -52,8 +52,8 @@ Grouping is usually done in a different comment block than class comment.
 //! Member variables are public for that purpose. It holds info X and Y related to Z.
 class TAG_MyDataClass
 {
-[bool](enfusion://ScriptEditor/scripts/Core/generated/Types/bool.c;12) m_bIsValid;
-[int](enfusion://ScriptEditor/scripts/Core/generated/Types/int.c;12) m_iNumber;
+[bool](offline_stub) m_bIsValid;
+[int](offline_stub) m_iNumber;
 ref TAG_MyOtherDataClass m_OtherData;
 }
 
@@ -77,7 +77,7 @@ class Example
 {
 //------------------------------------------------------------------------------------------------
 //! Documentation goes here with the same indent
-[int](enfusion://ScriptEditor/scripts/Core/generated/Types/int.c;12) GetIntMethod1([bool](enfusion://ScriptEditor/scripts/Core/generated/Types/bool.c;12) returnPositive)
+[int](offline_stub) GetIntMethod1([bool](offline_stub) returnPositive)
 {
 // method content
 }
@@ -86,7 +86,7 @@ class Example
 Alternative syntax - not recommended in Arma Reforger
 Note that indentation is on the same level as the comment start
 */
-[int](enfusion://ScriptEditor/scripts/Core/generated/Types/int.c;12) GetIntMethod2([bool](enfusion://ScriptEditor/scripts/Core/generated/Types/bool.c;12) returnPositive)
+[int](offline_stub) GetIntMethod2([bool](offline_stub) returnPositive)
 {
 // method content
 }
@@ -107,21 +107,21 @@ To be used when a signature other than void is used.
 ### Variable
 
 //! a member variable can be documented like this
-protected [float](enfusion://ScriptEditor/scripts/Core/generated/Types/float.c;12) m_fVar1;
-protected [float](enfusion://ScriptEditor/scripts/Core/generated/Types/float.c;12) m_fVar2; //!< or like this - the '<' symbol means "document what just precedes"
+protected [float](offline_stub) m_fVar1;
+protected [float](offline_stub) m_fVar2; //!< or like this - the '<' symbol means "document what just precedes"
 
 ## Examples
 
 ### Do
 
-This example is taken from [SCR_ObstacleDetector](enfusion://ScriptEditor/scripts/Game/Generators/Common/SCR_ObstacleDetector.c;7):
+This example is taken from [SCR_ObstacleDetector](offline_stub):
 
 //------------------------------------------------------------------------------------------------
 //! Detects obstacles based on current settings - a SCR_ObstacleDetector.RefreshObstaclesBy*() method must have been called earlier
 //! \param[in] worldPos the location to check - only the 2D position will be checked
 //! \param[in] exclusionList list of entities that should not be considered as obstacles
 //! \return true if an obstacle has been detected or on error, false otherwise
-[bool](enfusion://ScriptEditor/scripts/Core/generated/Types/bool.c;12) HasObstacle([vector](enfusion://ScriptEditor/scripts/Core/generated/Types/vector.c;12) worldPos, [array](enfusion://ScriptEditor/scripts/Core/proto/Types.c;153)<[IEntity](enfusion://ScriptEditor/scripts/Core/generated/Entities/IEntity.c;12)> exclusionList = null)
+[bool](offline_stub) HasObstacle([vector](offline_stub) worldPos, [array](offline_stub)<[IEntity](offline_stub)> exclusionList = null)
 
 This comment is fine for multiple reasons:
 
@@ -134,9 +134,9 @@ This comment is fine for multiple reasons:
 
 | Example | Explanation |
 | --- | --- |
-| //------------------------------------------------------------------------------------------------ //! Returns true if has obstacle [bool](enfusion://ScriptEditor/scripts/Core/generated/Types/bool.c;12) HasObstacle([vector](enfusion://ScriptEditor/scripts/Core/generated/Types/vector.c;12) worldPos, [array](enfusion://ScriptEditor/scripts/Core/proto/Types.c;153)<[IEntity](enfusion://ScriptEditor/scripts/Core/generated/Entities/IEntity.c;12)> exclusionList = null) | * the description is straightforward but does not provide context * parameters are not described * return value is included in the description and only covers one case (when everything works) |
-| //------------------------------------------------------------------------------------------------ //! Returns true if has obstacle //! \param[in] worldPos the world position //! \param[in] exclusionList the exclusion list //! \return true or false [bool](enfusion://ScriptEditor/scripts/Core/generated/Types/bool.c;12) HasObstacle([vector](enfusion://ScriptEditor/scripts/Core/generated/Types/vector.c;12) worldPos, [array](enfusion://ScriptEditor/scripts/Core/proto/Types.c;153)<[IEntity](enfusion://ScriptEditor/scripts/Core/generated/Entities/IEntity.c;12)> exclusionList = null) | * the description is still straightforward without context * parameter descriptions are based on their name and do not help understanding further * the return value's description describes the value itself and not the added value |
-| //------------------------------------------------------------------------------------------------ //! Returns false when an obstacle is detected [bool](enfusion://ScriptEditor/scripts/Core/generated/Types/bool.c;12) HasObstacle([vector](enfusion://ScriptEditor/scripts/Core/generated/Types/vector.c;12) worldPos, [array](enfusion://ScriptEditor/scripts/Core/proto/Types.c;153)<[IEntity](enfusion://ScriptEditor/scripts/Core/generated/Entities/IEntity.c;12)> exclusionList = null) | This one is one of the worst possible cases: **no comment is better than a wrong comment**.  Prefer leaving it undocumented (ideally with a // TODO) if you do not have the time to document your code at the moment. |
+| //------------------------------------------------------------------------------------------------ //! Returns true if has obstacle [bool](offline_stub) HasObstacle([vector](offline_stub) worldPos, [array](offline_stub)<[IEntity](offline_stub)> exclusionList = null) | * the description is straightforward but does not provide context * parameters are not described * return value is included in the description and only covers one case (when everything works) |
+| //------------------------------------------------------------------------------------------------ //! Returns true if has obstacle //! \param[in] worldPos the world position //! \param[in] exclusionList the exclusion list //! \return true or false [bool](offline_stub) HasObstacle([vector](offline_stub) worldPos, [array](offline_stub)<[IEntity](offline_stub)> exclusionList = null) | * the description is still straightforward without context * parameter descriptions are based on their name and do not help understanding further * the return value's description describes the value itself and not the added value |
+| //------------------------------------------------------------------------------------------------ //! Returns false when an obstacle is detected [bool](offline_stub) HasObstacle([vector](offline_stub) worldPos, [array](offline_stub)<[IEntity](offline_stub)> exclusionList = null) | This one is one of the worst possible cases: **no comment is better than a wrong comment**.  Prefer leaving it undocumented (ideally with a // TODO) if you do not have the time to document your code at the moment. |
 
 ## See Also
 

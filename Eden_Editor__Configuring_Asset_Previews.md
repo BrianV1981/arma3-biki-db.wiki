@@ -1,6 +1,6 @@
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
-[![3den editorPreview.gif](_wikidata_images_f_f8_3den_editorPreview.gif)](offline_stub)
+[![3den editorPreview.gif](offline_stub)](offline_stub)
 
 ### Picture Production
 

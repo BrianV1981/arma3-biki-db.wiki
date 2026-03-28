@@ -1,4 +1,4 @@
-< [ZioN](offline_stub "User:ZioN")(Redirected from [ZioN's Sandbox](index "ZioN's Sandbox"))  
+< [ZioN](offline_stub "User:ZioN")(Redirected from [ZioN's Sandbox](offline_stub "ZioN's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

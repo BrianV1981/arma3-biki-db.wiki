@@ -1,4 +1,4 @@
-(Redirected from [Operation Flashpoint:Dedicated Server](index "Operation Flashpoint:Dedicated Server"))  
+(Redirected from [Operation Flashpoint:Dedicated Server](offline_stub "Operation Flashpoint:Dedicated Server"))  
 
 Category: [Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")
 

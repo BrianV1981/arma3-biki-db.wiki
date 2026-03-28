@@ -1,4 +1,4 @@
-< [Acci](offline_stub "User:Acci")(Redirected from [Acci's Sandbox](index "Acci's Sandbox"))  
+< [Acci](offline_stub "User:Acci")(Redirected from [Acci's Sandbox](offline_stub "Acci's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

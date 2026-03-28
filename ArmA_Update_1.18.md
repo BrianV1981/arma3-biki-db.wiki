@@ -1,4 +1,4 @@
-(Redirected from [ArmA Update 1.18](index "ArmA Update 1.18"))  
+(Redirected from [ArmA Update 1.18](offline_stub "ArmA Update 1.18"))  
 
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 

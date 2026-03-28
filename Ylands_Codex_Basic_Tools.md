@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Basic Tools](index "Ylands Codex Basic Tools"))
+(Redirected from [Ylands Codex Basic Tools](offline_stub "Ylands Codex Basic Tools"))
 
 There are several tools that are a must-have in your inventory. Some tools will allow you to perform a particular action that cannot be done otherwise, or some other tool might unlock crafting recipes that other tools don't.
 

@@ -1,8 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Eden](index "Eden"))
+(Redirected from [Eden](offline_stub "Eden"))
 
-[![edenEditor logo.png](_wikidata_images_thumb_0_0a_edenEditor_logo.png_256px-edenEditor_logo.png)](offline_stub)
+[![edenEditor logo.png](offline_stub)](offline_stub)
 
 ## [Getting Started](offline_stub "Category:Eden Editor: Getting Started")
 
@@ -60,11 +60,11 @@
 | --- | --- | --- | --- | --- | --- |
 | **See Also**: | [Commands](offline_stub "Category:Scripting Commands Arma 3") | [Functions](offline_stub "Category:Arma 3: Functions") | [Event Handlers](Arma_3__Event_Handlers "Arma 3: Event Handlers") | [Waypoints](Waypoints "Waypoints") | [Modules](Modules "Modules") |
 
-[![3den promo 1.jpg](_wikidata_images_thumb_8_8a_3den_promo_1.jpg_280px-3den_promo_1.jpg)](offline_stub)
+[![3den promo 1.jpg](offline_stub)](offline_stub)
 
-[![3den promo 2.jpg](_wikidata_images_thumb_0_06_3den_promo_2.jpg_280px-3den_promo_2.jpg)](offline_stub)
+[![3den promo 2.jpg](offline_stub)](offline_stub)
 
-[![3den promo 3.jpg](_wikidata_images_thumb_9_9b_3den_promo_3.jpg_280px-3den_promo_3.jpg)](offline_stub)
+[![3den promo 3.jpg](offline_stub)](offline_stub)
 
 ## Subcategories
 

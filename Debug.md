@@ -1,4 +1,4 @@
-(Redirected from [Debug](index "Debug"))  
+(Redirected from [Debug](offline_stub "Debug"))  
 
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
@@ -41,7 +41,7 @@ Make sure you enable *Show Script Errors* in the Launcher (for Arma 3) or set th
 
 A script error will greet you with this box:
 
-[![](_wikidata_images_thumb_e_eb_A3_ScriptErrorMsg.jpg_500px-A3_ScriptErrorMsg.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Script error message
 

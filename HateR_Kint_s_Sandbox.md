@@ -1,4 +1,4 @@
-< [HateR Kint](offline_stub "User:HateR Kint")(Redirected from [HateR Kint's Sandbox](index "HateR Kint's Sandbox"))  
+< [HateR Kint](offline_stub "User:HateR Kint")(Redirected from [HateR Kint's Sandbox](offline_stub "HateR Kint's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

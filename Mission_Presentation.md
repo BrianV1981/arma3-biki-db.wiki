@@ -1,4 +1,4 @@
-(Redirected from [Mission Presentation](index "Mission Presentation"))  
+(Redirected from [Mission Presentation](offline_stub "Mission Presentation"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 

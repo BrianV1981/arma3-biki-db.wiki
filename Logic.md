@@ -1,4 +1,4 @@
-(Redirected from [Logic](index "Logic"))  
+(Redirected from [Logic](offline_stub "Logic"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")
 

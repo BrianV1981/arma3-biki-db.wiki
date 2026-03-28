@@ -1,4 +1,4 @@
-(Redirected from [HUD in Vehicles](index "HUD in Vehicles"))  
+(Redirected from [HUD in Vehicles](offline_stub "HUD in Vehicles"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")
 

@@ -1,4 +1,4 @@
-< [Phaeden](offline_stub "User:Phaeden")(Redirected from [Phaeden's Sandbox](index "Phaeden's Sandbox"))  
+< [Phaeden](offline_stub "User:Phaeden")(Redirected from [Phaeden's Sandbox](offline_stub "Phaeden's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

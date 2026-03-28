@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 Hover & click on the images for description
 
@@ -29,7 +29,7 @@ Return Value:
     * side: [Side](Side "Side") - target side
     * errorMargin: [Number](Number "Number") - position error
     * position: [Position](Position "Position") - target position
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") ignoreTarget: [Boolean](Boolean "Boolean") - target is ignored ([ignoreTarget](ignoreTarget "ignoreTarget"))
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") ignoreTarget: [Boolean](Boolean "Boolean") - target is ignored ([ignoreTarget](ignoreTarget "ignoreTarget"))
 
 ### Examples
 

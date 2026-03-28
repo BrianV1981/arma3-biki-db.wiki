@@ -1,6 +1,6 @@
-Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
+Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[Take On Helicopters](Category_Take_On_Helicopters "Category:Take On Helicopters") presents the players with a powerful - and sometimes overwhelming - Editor.
+[Take On Helicopters](offline_stub "Category:Take On Helicopters") presents the players with a powerful - and sometimes overwhelming - Editor.
 
 The goal of this section is to introduce new players to the basics, and show some veteran users a little of the new features introduced by this project.
 
@@ -20,7 +20,7 @@ The goal of this section is to introduce new players to the basics, and show som
 2. **Editor interface**
    * We've updated the community wiki page, which explains the basic principles, icons, etc: [Mission Editor](Mission_Editor "Mission Editor")
 
-* [![Seattle Terrain in the Editor menu](_wikidata_images_thumb_2_2c_tkoh_FIG_Started.jpg_120px-tkoh_FIG_Started.jpg)](File_tkoh_FIG_Started.jpg "Seattle Terrain in the Editor menu")
+* [![Seattle Terrain in the Editor menu](offline_stub)](File_tkoh_FIG_Started.jpg "Seattle Terrain in the Editor menu")
 
   Seattle Terrain in the Editor menu
 
@@ -60,22 +60,22 @@ The goal of this section is to introduce new players to the basics, and show som
    * You should start, at the heliport, in a heavy helicopter, and might be able to see the ship you placed.
    * If you don't, something is wrong, and you should check to see if you've made an error!
 
-* [![Modules interface with heliport selected](_wikidata_images_thumb_9_93_tkoh_FIG_Modules.jpg_120px-tkoh_FIG_Modules.jpg)](File_tkoh_FIG_Modules.jpg "Modules interface with heliport selected")
+* [![Modules interface with heliport selected](offline_stub)](File_tkoh_FIG_Modules.jpg "Modules interface with heliport selected")
 
   Modules interface with heliport selected
-* [![Unit interface with Player selected](_wikidata_images_thumb_3_38_tkoh_FIG_Player.jpg_120px-tkoh_FIG_Player.jpg)](File_tkoh_FIG_Player.jpg "Unit interface with Player selected")
+* [![Unit interface with Player selected](offline_stub)](File_tkoh_FIG_Player.jpg "Unit interface with Player selected")
 
   Unit interface with Player selected
-* [![Unit interface with heavy heli selected](_wikidata_images_thumb_2_2c_tkoh_FIG_HeavyHeli.jpg_120px-tkoh_FIG_HeavyHeli.jpg)](File_tkoh_FIG_HeavyHeli.jpg "Unit interface with heavy heli selected")
+* [![Unit interface with heavy heli selected](offline_stub)](File_tkoh_FIG_HeavyHeli.jpg "Unit interface with heavy heli selected")
 
   Unit interface with heavy heli selected
-* [![Unit interface with Player selected](_wikidata_images_thumb_b_ba_tkoh_FIG_Sync.jpg_120px-tkoh_FIG_Sync.jpg)](File_tkoh_FIG_Sync.jpg "Unit interface with Player selected")
+* [![Unit interface with Player selected](offline_stub)](File_tkoh_FIG_Sync.jpg "Unit interface with Player selected")
 
   Unit interface with Player selected
-* [![Unit interface with a ship selected](_wikidata_images_thumb_2_29_tkoh_FIG_Ship.jpg_120px-tkoh_FIG_Ship.jpg)](File_tkoh_FIG_Ship.jpg "Unit interface with a ship selected")
+* [![Unit interface with a ship selected](offline_stub)](File_tkoh_FIG_Ship.jpg "Unit interface with a ship selected")
 
   Unit interface with a ship selected
-* [![A heavy helicopter facing Seattle](_wikidata_images_thumb_6_68_tkoh_FIG_Preview1.jpg_120px-tkoh_FIG_Preview1.jpg)](File_tkoh_FIG_Preview1.jpg "A heavy helicopter facing Seattle")
+* [![A heavy helicopter facing Seattle](offline_stub)](File_tkoh_FIG_Preview1.jpg "A heavy helicopter facing Seattle")
 
   A heavy helicopter facing Seattle
 
@@ -102,7 +102,7 @@ The goal of this section is to introduce new players to the basics, and show som
      <setWind> [10,10,<true>];
 
      and click OK.
-     + *note, here, we're triggering a [scripting command](Category_Scripting_Commands_Take_On_Helicopters "Category:Scripting Commands Take On Helicopters") that forces the wind to blow, which will make picking up the cargo a bit more of a challenge!*
+     + *note, here, we're triggering a [scripting command](offline_stub "Category:Scripting Commands Take On Helicopters") that forces the wind to blow, which will make picking up the cargo a bit more of a challenge!*
 5. **Create a Waypoint**
    * Select the "Waypoint" Icon (or press F4), and then click on the Player unit, Tom Larkin.
    * Scroll back over to the "Container in Net" object, and double click to select it, and open the "Insert Waypoint" interface.
@@ -125,22 +125,22 @@ The goal of this section is to introduce new players to the basics, and show som
    * You should then be prompted to fly back and drop off the cargo.
    * If you don't, something is wrong, and you should check to see if you've made an error!
 
-* [![Screenshot of the Edit Unit interface with a cargo and init script](_wikidata_images_thumb_5_57_tkoh_FIG_Script1.jpg_120px-tkoh_FIG_Script1.jpg)](File_tkoh_FIG_Script1.jpg "Screenshot of the Edit Unit interface with a cargo and init script")
+* [![Screenshot of the Edit Unit interface with a cargo and init script](offline_stub)](File_tkoh_FIG_Script1.jpg "Screenshot of the Edit Unit interface with a cargo and init script")
 
   Screenshot of the Edit Unit interface with a cargo and init script
-* [![Insert Trigger Interface edited axis variables](_wikidata_images_thumb_7_7e_tkoh_FIG_Trigger1.jpg_120px-tkoh_FIG_Trigger1.jpg)](File_tkoh_FIG_Trigger1.jpg "Insert Trigger Interface edited axis variables")
+* [![Insert Trigger Interface edited axis variables](offline_stub)](File_tkoh_FIG_Trigger1.jpg "Insert Trigger Interface edited axis variables")
 
   Insert Trigger Interface edited axis variables
-* [![Connecting the unit to the trigger](_wikidata_images_thumb_6_6d_tkoh_FIG_Group1.jpg_120px-tkoh_FIG_Group1.jpg)](File_tkoh_FIG_Group1.jpg "Connecting the unit to the trigger")
+* [![Connecting the unit to the trigger](offline_stub)](File_tkoh_FIG_Group1.jpg "Connecting the unit to the trigger")
 
   Connecting the unit to the trigger
-* [![Insert Trigger Interface with edited On Act. variables](_wikidata_images_thumb_2_24_tkoh_FIG_Trigger2.jpg_120px-tkoh_FIG_Trigger2.jpg)](File_tkoh_FIG_Trigger2.jpg "Insert Trigger Interface with edited On Act. variables")
+* [![Insert Trigger Interface with edited On Act. variables](offline_stub)](File_tkoh_FIG_Trigger2.jpg "Insert Trigger Interface with edited On Act. variables")
 
   Insert Trigger Interface with edited On Act. variables
-* [![Insert Waypoint Interface with scripted slingload attach](_wikidata_images_thumb_c_cd_tkoh_FIG_Waypoint1.jpg_120px-tkoh_FIG_Waypoint1.jpg)](File_tkoh_FIG_Waypoint1.jpg "Insert Waypoint Interface with scripted slingload attach")
+* [![Insert Waypoint Interface with scripted slingload attach](offline_stub)](File_tkoh_FIG_Waypoint1.jpg "Insert Waypoint Interface with scripted slingload attach")
 
   Insert Waypoint Interface with scripted slingload attach
-* [![Insert Waypoint Interface with scripted slingload detach](_wikidata_images_thumb_4_4a_tkoh_FIG_Waypoint2.jpg_120px-tkoh_FIG_Waypoint2.jpg)](File_tkoh_FIG_Waypoint2.jpg "Insert Waypoint Interface with scripted slingload detach")
+* [![Insert Waypoint Interface with scripted slingload detach](offline_stub)](File_tkoh_FIG_Waypoint2.jpg "Insert Waypoint Interface with scripted slingload detach")
 
   Insert Waypoint Interface with scripted slingload detach
 
@@ -164,13 +164,13 @@ The goal of this section is to introduce new players to the basics, and show som
    * Enter a Name for your mission and, if you like, a description.
      + *note, the description is only visible in Multiplayer, the single-player overview is defined elsewhere*
 
-* [![Insert Waypoint Interface with scripted land](_wikidata_images_thumb_1_11_tkoh_FIG_Waypoint3.jpg_120px-tkoh_FIG_Waypoint3.jpg)](File_tkoh_FIG_Waypoint3.jpg "Insert Waypoint Interface with scripted land")
+* [![Insert Waypoint Interface with scripted land](offline_stub)](File_tkoh_FIG_Waypoint3.jpg "Insert Waypoint Interface with scripted land")
 
   Insert Waypoint Interface with scripted land
-* [![Insert Marker Interface](_wikidata_images_thumb_5_5b_tkoh_FIG_Markers.jpg_120px-tkoh_FIG_Markers.jpg)](File_tkoh_FIG_Markers.jpg "Insert Marker Interface")
+* [![Insert Marker Interface](offline_stub)](File_tkoh_FIG_Markers.jpg "Insert Marker Interface")
 
   Insert Marker Interface
-* [![Intel interface](_wikidata_images_thumb_1_18_tkoh_FIG_Intel.jpg_120px-tkoh_FIG_Intel.jpg)](File_tkoh_FIG_Intel.jpg "Intel interface")
+* [![Intel interface](offline_stub)](File_tkoh_FIG_Intel.jpg "Intel interface")
 
   Intel interface
 
@@ -178,6 +178,6 @@ The goal of this section is to introduce new players to the basics, and show som
 
 Retrieved from "<https://community.bistudio.com/wiki?title=2D_Editor:_Take_On_Helicopters_Sample_Mission&oldid=347373>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [2D Editor](Category_2D_Editor "Category:2D Editor")
+* [2D Editor](offline_stub "Category:2D Editor")

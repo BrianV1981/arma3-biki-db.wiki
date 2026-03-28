@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 Hover & click on the images for description
 
@@ -24,8 +24,8 @@ Return Value:
     * modelName: [String](String "String") - For example "car.p3d"
     * modelPath: [String](String "String") - Full path to model. For example: "a3\data\models\car.p3d"
     * hasSkeleton: [Boolean](Boolean "Boolean") - Returns whether the model has a skeleton (which usually means it's also animated)
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08") placingPoint: [Vector3D](Vector3D "Vector3D") - Placing point of the model in model coordinates. Placing point is always in format [0,0,z].
-    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") mass: [Number](Number "Number") - Mass defined in the p3d model
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08") placingPoint: [Vector3D](Vector3D "Vector3D") - Placing point of the model in model coordinates. Placing point is always in format [0,0,z].
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") mass: [Number](Number "Number") - Mass defined in the p3d model
 
 ### Examples
 

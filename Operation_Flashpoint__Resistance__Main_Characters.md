@@ -2,7 +2,7 @@ Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
 
 # Resistance
 
-[![](_wikidata_images_f_f0_Troska.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Victor Troska
 
@@ -28,7 +28,7 @@ In [Resistance](Operation_Flashpoint__Resistance "Operation Flashpoint: Resistan
 
 # West
 
-[![](_wikidata_images_9_96_Gastovski.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Major James Gastovski
 
@@ -46,7 +46,7 @@ When NATO heard of  [Guba's](Operation_Flashpoint__Main_Characters#general-guba-
 
 # East
 
-[![](_wikidata_images_b_b3_Guba.JPG)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 General Aleksei Vasilii Guba
 

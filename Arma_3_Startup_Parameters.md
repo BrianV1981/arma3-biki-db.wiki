@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Startup Parameters](index "Arma 3 Startup Parameters"))  
+(Redirected from [Arma 3 Startup Parameters](offline_stub "Arma 3 Startup Parameters"))  
 
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 
@@ -74,7 +74,7 @@ Example
 arma3_x64.exe -window
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 ### noWindowBorder
 
@@ -562,7 +562,7 @@ arma3_x64.exe -bandwidthAlg=2
 
 ## Performance
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 ### limitFPS
 
@@ -576,7 +576,7 @@ Higher FPS for a DS/HC network messages sent out more frequently, entities (unit
 
 The practical impact of a higher fps limit for the DS/HC may or may not noticeable.
 
-Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20"):
+Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20"):
 
 * servers with no players now limit their FPS to 30 (regardless of the -limitFPS parameter setting)
 * this setting also works on clients.
@@ -592,7 +592,7 @@ Overrides memory allocation limit to a certain amount (in megabytes).
 
 ⚠
 
-Until [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") there was a bug on the Linux server binary where it parses the maxMem value as a signed integer, therefore making 4096 interpreted as a negative value;
+Until [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") there was a bug on the Linux server binary where it parses the maxMem value as a signed integer, therefore making 4096 interpreted as a negative value;
 in order to avoid this issue, use values like 2047, 4095, 8191, 16383, 32767 (2048 -1, 4096 -1 etc).
 
 1024 MiB is a hard-coded minimum (anything lower falls back to 1024). The maximum is influenced by your operating system (any value over the maximum will be reverted to this value):
@@ -629,7 +629,7 @@ arma3_x64.exe -maxVRAM=4096
 
 ### maxFileCacheSize
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") Sets the default filecache size (when files are loaded from disk, they are cached in RAM. If the cache is full, the oldest file is thrown out).
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") Sets the default filecache size (when files are loaded from disk, they are cached in RAM. If the cache is full, the oldest file is thrown out).
 
 ⓘ
 
@@ -660,7 +660,7 @@ Change to a number less or equal than numbers of available cores. This will over
 The best way to simulate dual core on quad core is to use -cpuCount=2 when you run the game and then change the affinity to 2 cores to make sure additional cores can never be used when some over-scheduling happens.
 It might also be possible to set the affinity in the OS before the process is launched.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 The minimum value is 2.
 
@@ -670,7 +670,7 @@ Example
 arma3_x64.exe -cpuCount=8
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ### cpuAffinity
 
@@ -686,7 +686,7 @@ Example
 arma3_x64.exe -cpuAffinity=0xFF
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ### cpuMainThreadAffinity
 
@@ -764,7 +764,7 @@ Example
 arma3_x64.exe -hugePages
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ### setThreadCharacteristics
 
@@ -792,7 +792,7 @@ Example
 arma3_x64.exe -noPause
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ### noPauseAudio
 
@@ -852,7 +852,7 @@ Ensures that only PBOs are loaded and NO unpacked data.
 
 ⓘ
 
-Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") this was replaced in favor of the -filePatching parameter.
+Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") this was replaced in favor of the -filePatching parameter.
 
 Example
 
@@ -860,7 +860,7 @@ Example
 arma3_x64.exe -noFilePatching
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 ### filePatching
 
@@ -946,7 +946,7 @@ Loads the specified beta sub-folders. This allows use of beta build w/o disablin
 * Absolute path and multiple stacked folders are possible
 * **In Linux** multiple folders arguments need the following separation syntax: arma3_x64.exe "-mod=betamod1\;betamod2\;betamod3"
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 ### cfgDependenciesDebugPrint
 
@@ -996,7 +996,7 @@ arma3_x64.exe -d3dNoMultiCB
 
 ### debugCallExtension
 
-Logs extension calls in the rpt log like this: [![arma3-startup parameter debugCallExtension output.png](_wikidata_images_1_1d_arma3-startup_parameter_debugCallExtension_output.png)](offline_stub)
+Logs extension calls in the rpt log like this: [![arma3-startup parameter debugCallExtension output.png](offline_stub)](offline_stub)
 
 Example
 
@@ -1014,7 +1014,7 @@ Example
 arma3_x64.exe -command=MyFancyPipeName
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 ### language
 
@@ -1022,7 +1022,7 @@ Starts client with preferred language. See [Stringtable.xml - Supported Language
 
 ⓘ
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") made the parameter work properly.
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") made the parameter work properly.
 
 Example
 
@@ -1030,7 +1030,7 @@ Example
 arma3_x64.exe -language=German
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### preprocDefine
 
@@ -1050,7 +1050,7 @@ arma3_x64.exe -preprocDefine=MACRO
 
 The macro name **will** start with CMD__, the engine automatically adds the prefix if it is not present (CMD__MACRO).
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### dumpAddonDependencyGraph
 
@@ -1062,11 +1062,11 @@ Example
 arma3_x64.exe -dumpAddonDependencyGraph
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.30") [1.30](offline_stub "Category:Introduced with Arma 3 version 1.30 (page does not exist)") [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version prof") [PROF](offline_stub "Category:Introduced with Arma 3 version prof (page does not exist)")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.30") [1.30](offline_stub "Category:Introduced with Arma 3 version 1.30 (page does not exist)") [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version prof") [PROF](offline_stub "Category:Introduced with Arma 3 version prof (page does not exist)")
 
 ### networkDiagInterval
 
-Polls the status of bandwidth, traffic and similar data every X seconds. Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") it also logs size and count of [public variables](publicVariable "publicVariable") when using the *Profiling binary*.
+Polls the status of bandwidth, traffic and similar data every X seconds. Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") it also logs size and count of [public variables](publicVariable "publicVariable") when using the *Profiling binary*.
 
 Tells you what type of packages are sent to which clients. Network types are obfuscated, so you can just make out who uses how much bandwidth.
 

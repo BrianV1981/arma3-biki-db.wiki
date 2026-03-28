@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgVehicles Equipment](index "Arma 3 CfgVehicles Equipment"))
+(Redirected from [Arma 3 CfgVehicles Equipment](offline_stub "Arma 3 CfgVehicles Equipment"))
 
 | Arma 3 Assets | |
 | --- | --- |
@@ -1323,7 +1323,7 @@
 |  | **Headgear_H_Cap_Lyfe** | *Cap (Lyfe)* | Civilian | Equipment | Hats | Public |  | [A3_Characters_F_Decade_Headgear](Arma_3_CfgPatches_CfgVehicles#a3-characters-f-decade-headgear-arma-3-cfgpatches-cfgvehicles) | * **Randomization:** No * **Camo selections:** 0 * **Slingloadable:** No |
 |  | **Headgear_H_Cap_MaldenTours** | *Cap (Malden Tours)* | Civilian | Equipment | Hats | Public |  | [A3_Characters_F_Decade_Headgear](Arma_3_CfgPatches_CfgVehicles#a3-characters-f-decade-headgear-arma-3-cfgpatches-cfgvehicles) | * **Randomization:** No * **Camo selections:** 0 * **Slingloadable:** No |
 
-Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 19:01, 8 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 19:01, 8 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

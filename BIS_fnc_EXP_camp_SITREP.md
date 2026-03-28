@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -8,7 +8,7 @@ Hover & click on the images for description
 
 Description:
 :   Displays multiple lines of text in given order.  
-    [![BIS fnc EXP camp SITREP.gif](_wikidata_images_1_13_BIS_fnc_EXP_camp_SITREP.gif)](offline_stub)
+    [![BIS fnc EXP camp SITREP.gif](offline_stub)](offline_stub)
 
 Execution:
 :   **[spawn](spawn "spawn")**

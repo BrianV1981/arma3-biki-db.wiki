@@ -1,4 +1,4 @@
-(Redirected from [Arma 3: Visual Studio Code](index "Arma 3: Visual Studio Code"))  
+(Redirected from [Arma 3: Visual Studio Code](offline_stub "Arma 3: Visual Studio Code"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Community Tools](offline_stub "Category:Community Tools")
 

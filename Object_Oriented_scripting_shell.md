@@ -1,6 +1,6 @@
 Category: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")
 
-[![Arma 2: Operation Arrowhead](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_48px-A2_OA_Logo.png)](offline_stub "Arma 2: Operation Arrowhead")
+[![Arma 2: Operation Arrowhead](offline_stub)](offline_stub "Arma 2: Operation Arrowhead")
 
 This documentation applies to Arma 2: Operation Arrowhead **only**.
 

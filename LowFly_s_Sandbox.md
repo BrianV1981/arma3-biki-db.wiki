@@ -1,4 +1,4 @@
-< [LowFly](offline_stub "User:LowFly")(Redirected from [LowFly's Sandbox](index "LowFly's Sandbox"))  
+< [LowFly](offline_stub "User:LowFly")(Redirected from [LowFly's Sandbox](offline_stub "LowFly's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -8,7 +8,7 @@ Advantage of using MultiMaterial is similar like with landscape (technology is s
 There is no Fresnel for specularity so it is not that valuable for glossy surfaces.
 Name of this new shader (vertex as well as pixel) is "Multi".
 
-[![Multishader](/wikidata/images/e/e3/multi.jpg)](offline_stub "Multishader")
+[![Multishader](offline_stub)](offline_stub "Multishader")
 
 ### Definition of individual stages in material
 
@@ -268,7 +268,7 @@ along this setting You can create other shaders for another programs
 
 * with help of "Render To Texture" -> render resulting Diffuse channel
 
-[![](/wikidata/images/thumb/7/7c/Multishader_001.jpg/200px-Multishader_001.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 SCRIPT CONTROL PANEL PREVIEW
 
@@ -276,7 +276,7 @@ SCRIPT CONTROL PANEL PREVIEW
 * non-filled or incorrectly-filled texturs are not created (default settings will be used)
   + then there is no problem with entering procedural textures
 
-[![](/wikidata/images/thumb/3/3b/Multishader_002.jpg/200px-Multishader_002.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Material settings preview through script
 

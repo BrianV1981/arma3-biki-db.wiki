@@ -1,4 +1,4 @@
-< [Redkid](offline_stub "User:Redkid")(Redirected from [Redkid's Sandbox](index "Redkid's Sandbox"))  
+< [Redkid](offline_stub "User:Redkid")(Redirected from [Redkid's Sandbox](offline_stub "Redkid's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

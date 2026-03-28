@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Getting Started](index "Arma 3 Getting Started"))  
+(Redirected from [Arma 3 Getting Started](offline_stub "Arma 3 Getting Started"))  
 
 Categories: [Arma 3](offline_stub "Category:Arma 3")[Hints & Tips](offline_stub "Category:Hints & Tips")
 
@@ -17,7 +17,7 @@ Arma 3 has some Editions and bundles to purchase. Bundles are always cheaper tha
 * **Arma 3 Ground Edition** ([Steam page](https://store.steampowered.com/app/107410/Arma_3/)) contains all Deluxe content but the digital artworks, along Arma 3 Apex and Arma 3 Contact DLCs
 * **Arma 3 Ultimate Edition** ([Steam page](https://store.steampowered.com/bundle/11256/Arma_3_Ultimate_Edition/)) has the base game and every DLCs and expansions by Bohemia Interactive.
 
-[![](_wikidata_images_thumb_5_52_arma3-special-editions.png_350px-arma3-special-editions.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Various editions allow you to enjoy Arma 3.
 
@@ -82,7 +82,7 @@ then…
 
 ## Playing in Single Player
 
-[![](_wikidata_images_thumb_3_38_Arma_3_TUTORIALS_-_VIRTUAL_ARSENAL_location.png_500px-Arma_3_TUTORIALS_-_VIRTUAL_ARSENAL_location.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The Virtual Arsenal allows to try even non-owned DLC content.
 
@@ -130,7 +130,7 @@ To add and install Workshop items, follow these steps:
 
 1. Open the [Arma 3 Steam Workshop](http://steamcommunity.com/workshop/browse/?appid=107410) and select the **Scenario** tag.
 2. Find a scenario you like.
-3. Click subscribe on [![Steam SubscribeButton.png](_wikidata_images_8_8e_Steam_SubscribeButton.png)](offline_stub) to subscribe to a scenario. It will automatically download when the game is started.
+3. Click subscribe on [![Steam SubscribeButton.png](offline_stub)](offline_stub) to subscribe to a scenario. It will automatically download when the game is started.
 4. Open the game and navigate to **SINGLEPLAYER > SCENARIOS**. If the mission has a **Multiplayer/Co-Op** tag on the workshop, you have to go to **MULTIPLAYER > QUICK PLAY > HOST SERVER** to see it.
 5. The subscribed mission will be downloaded and found under the Steam Subscribed Content.
 
@@ -138,7 +138,7 @@ To add and install Workshop items, follow these steps:
 
 1. Open the [Arma 3 Steam Workshop](http://steamcommunity.com/workshop/browse/?appid=107410) and select the **Mod** tag.
 2. Find a mod you like.
-3. Click subscribe on [![Steam SubscribeButton.png](_wikidata_images_8_8e_Steam_SubscribeButton.png)](offline_stub) to subscribe to a mod.
+3. Click subscribe on [![Steam SubscribeButton.png](offline_stub)](offline_stub) to subscribe to a mod.
 4. Start Arma 3 from your Steam Library, that will open [Arma 3: Launcher](Arma_3__Launcher "Arma 3: Launcher").
 5. Subscribed mods will be downloaded automatically.
 6. Click the **[MODS](Arma_3__Launcher#mods-arma-3-launcher)** tab.

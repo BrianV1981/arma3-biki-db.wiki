@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Task Framework Tutorial](index "Arma 3 Task Framework Tutorial"))  
+(Redirected from [Arma 3 Task Framework Tutorial](offline_stub "Arma 3 Task Framework Tutorial"))  
 
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 

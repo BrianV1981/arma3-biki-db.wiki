@@ -1,6 +1,6 @@
 Category: [Briefing](offline_stub "Category:Briefing")
 
-[![](_wikidata_images_thumb_7_74_A3_CreateTaskModule_Attributes.jpg_400px-A3_CreateTaskModule_Attributes.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The create task module has many options to customize tasks
 
@@ -39,7 +39,7 @@ There are many formatting tags that can be incorporated in the strings for tasks
 
 #### Example
 
-[![A3 Briefing Formatting Example.jpg](_wikidata_images_thumb_8_87_A3_Briefing_Formatting_Example.jpg_150px-A3_Briefing_Formatting_Example.jpg)](offline_stub)
+[![A3 Briefing Formatting Example.jpg](offline_stub)](offline_stub)
 
 ```
 <img image='\A3\weapons_F\Rifles\Khaybar\Data\UI\gear_Khaybar_GL_X_CA.paa' width='300' height='200'/>

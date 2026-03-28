@@ -1,4 +1,4 @@
-< [Jprtech](offline_stub "User:Jprtech")(Redirected from [Jprtech's Sandbox](index "Jprtech's Sandbox"))  
+< [Jprtech](offline_stub "User:Jprtech")(Redirected from [Jprtech's Sandbox](offline_stub "Jprtech's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

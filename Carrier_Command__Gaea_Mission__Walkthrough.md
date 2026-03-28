@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Carrier Command: Gaea Mission: Walkthrough](index "Carrier Command: Gaea Mission: Walkthrough"))
+(Redirected from [Carrier Command: Gaea Mission: Walkthrough](offline_stub "Carrier Command: Gaea Mission: Walkthrough"))
 
 The campaign is divided into four chapters. This page allows to see what happens in each of those on a high level overview.
 

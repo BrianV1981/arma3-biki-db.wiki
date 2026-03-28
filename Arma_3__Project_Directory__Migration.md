@@ -8,7 +8,7 @@ Since the update 0.984, unlike the previous behavior (using the install director
 
 If you don't want to use the default directory, you need to find a suitable place and if needed, create the final directory. Once created, from the [Arma 3: Tools Launcher](Arma_3__Tools_Launcher "Arma 3: Tools Launcher"), navigate to Preferences, Settings (CTRL+E), Un-check "Use default" and click on the folder icon to select where you want to setup your project drive and set your custom path. [Work Drive](Work_Drive "Work Drive") will use this path to perform operations such as the install of [Buldozer](Buldozer "Buldozer") or the extraction of the game data.
 
-[![a3ct settings.jpg](_wikidata_images_f_fb_a3ct_settings.jpg)](offline_stub)
+[![a3ct settings.jpg](offline_stub)](offline_stub)
 
 ## Prepare the sources
 
@@ -16,7 +16,7 @@ You first need to identify which directories and/or files belong to your project
 
 In the following picture, A3 and CWR3 are the project folders.
 
-[![workdrive migration 0.jpg](_wikidata_images_8_8c_workdrive_migration_0.jpg)](offline_stub)
+[![workdrive migration 0.jpg](offline_stub)](offline_stub)
 
 ## Let's move...
 

@@ -20,23 +20,23 @@ This application will update your *Armed Assault / Combat Operations* (dead link
 
 **This patch is now obsolete and replaced by [ArmA Update 1.14](ArmA_Update_1.14 "ArmA Update 1.14")**
 
-[SquadServer.com (USA - Chicago FTP)](ftp___ch1.squadserver.com_patch_ARMAPatch_109beta.zip)
+[SquadServer.com (USA - Chicago FTP)](offline_stub)
 
-[SquadServer.com (USA - NewYork 1 FTP)](ftp___ny1.squadserver.com_patch_ARMAPatch_109beta.zip)
+[SquadServer.com (USA - NewYork 1 FTP)](offline_stub)
 
-[SquadServer.com (USA - NewYork 2 FTP)](ftp___ny2.squadserver.com_patch_ARMAPatch_109beta.zip)
+[SquadServer.com (USA - NewYork 2 FTP)](offline_stub)
 
-[SquadServer.co.uk (UK 1 FTP)](ftp___uk1.squadserver.com_patch_ARMAPatch_109beta.zip)
+[SquadServer.co.uk (UK 1 FTP)](offline_stub)
 
-[SquadServer.co.uk (UK 2 FTP)](ftp___uk2.squadserver.com_patch_ARMAPatch_109beta.zip)
+[SquadServer.co.uk (UK 2 FTP)](offline_stub)
 
 *armedassault.com (Czech Republic)* (dead link)
 
 [Ofpec.com (United Kingdom)](http://www.ofpec.com/ed_depot/index_new.php?action=details&id=474)
 
-[Armedassault.info No1 mirror (France)](ftp___ftp.armedassault.info_armad_patches_ARMAPatch_109beta.zip)
+[Armedassault.info No1 mirror (France)](offline_stub)
 
-[Armedassault.info No2 mirror (France)](ftp___www.armedassault.info_ARMAPatch_109beta.zip)
+[Armedassault.info No2 mirror (France)](offline_stub)
 
 [GOL-Clan.net Mirror (United Kingdom)](http://www.gol-clan.net/downloads/ARMAPatch_109beta.zip)
 
@@ -50,7 +50,7 @@ This application will update your *Armed Assault / Combat Operations* (dead link
 
 [Got Flashpoint? (UK)](http://www.gotf.net/index.php?option=com_remository&Itemid=26&func=select&id=27)
 
-[BIS.4Players.de (Germany)](ftp___ftp.freenet.de__pub_4players_hosted_ofp_arma_patches_ARMAPatch_109beta.zip)
+[BIS.4Players.de (Germany)](offline_stub)
 
 [BIS-inGame.de (Europe)](http://www.bis-ingame.net/downloads,id46,arma-patch-1-09-beta)
 

@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Community Configuration Project](index "ArmA: Community Configuration Project"))  
+(Redirected from [ArmA: Community Configuration Project](offline_stub "ArmA: Community Configuration Project"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 

@@ -1,24 +1,24 @@
-Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
+Category: [2D Editor](offline_stub "Category:2D Editor")
 
 The Intel box is the dark grey box with a weather icon, the time and date. It allows you to name your mission, give it a brief description, set the mission starting date and time, the current and forecast weather and which sides [resistance](resistance "resistance") forces are friendly to. Clicking on the Intel box will bring up the Intel menu.
 
 ## Menu
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_0_0b_OFP_editor_intel.jpg_107px-OFP_editor_intel.jpg)](File_OFP_editor_intel.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](File_OFP_editor_intel.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![ArmA](_wikidata_images_thumb_c_cc_ArmA_editor_intel.jpg_97px-ArmA_editor_intel.jpg)](File_ArmA_editor_intel.jpg "ArmA")
+* [![ArmA](offline_stub)](File_ArmA_editor_intel.jpg "ArmA")
 
-  [ArmA](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_3_35_Arma2_editor_intel.jpg_120px-Arma2_editor_intel.jpg)](File_Arma2_editor_intel.jpg "Arma 2")
+  [ArmA](offline_stub "Category:ArmA: Armed Assault")
+* [![Arma 2](offline_stub)](File_Arma2_editor_intel.jpg "Arma 2")
 
-  [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_9_9d_tkoh_editor_intel.jpg_120px-tkoh_editor_intel.jpg)](File_tkoh_editor_intel.jpg "Take On Helicopters")
+  [Arma 2](offline_stub "Category:Arma 2")
+* [![Take On Helicopters](offline_stub)](File_tkoh_editor_intel.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_5_5a_arma_3_editor_intel.jpg_120px-arma_3_editor_intel.jpg)](File_arma_3_editor_intel.jpg "Arma 3")
+* [![Arma 3](offline_stub)](File_arma_3_editor_intel.jpg "Arma 3")
 
-  [Arma 3](Category_Arma_3 "Category:Arma 3")
+  [Arma 3](offline_stub "Category:Arma 3")
 
 ### Name
 
@@ -46,10 +46,10 @@ Choose which side(s) the resistance side will be friendly to at the start of the
 
 ## Scripting
 
-See [Command Group: Environment](Category_Command_Group__Environment "Category:Command Group: Environment") for list of all marker-related commands.
+See [Command Group: Environment](offline_stub "Category:Command Group: Environment") for list of all marker-related commands.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=2D_Editor:_Intel&oldid=353564>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [2D Editor](Category_2D_Editor "Category:2D Editor")
+* [2D Editor](offline_stub "Category:2D Editor")

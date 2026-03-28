@@ -3,7 +3,7 @@ Categories: [Carrier Command: Gaea Mission: Official Tools](offline_stub "Catego
 Terrain material editing is very similar to the HeightMap editing. Tools are the same, but they don't edit the heigtmap, but the alpha channel of the alpha layer texture.  
 **The texture can be found in: ApplicationFolder/Worlds/TerrainFolderName/TerrainName_X_Y_layer.dds**  
   
-Actually only 5 detail layers can be placed on one block. One layer is a basic (primary) one which covering whole block and doesn't need any channel. After terrain creating is in the channel "default material", which will be replaced by first user editing (![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button")). With the first click the "Terrain Manager" window will appears and there you have to choose the size of the layer texture per tile (can be changed later).
+Actually only 5 detail layers can be placed on one block. One layer is a basic (primary) one which covering whole block and doesn't need any channel. After terrain creating is in the channel "default material", which will be replaced by first user editing (![Left Mouse Button](offline_stub "Left Mouse Button")). With the first click the "Terrain Manager" window will appears and there you have to choose the size of the layer texture per tile (can be changed later).
 
 Other layers is saved in each channel of layer texture B, G, R and as last A. When you paint a layer placed under another layer, it is used but you maybe will not notice, because you will not see it (it is overlaped with that layer above).
 
@@ -14,7 +14,7 @@ This means you have to recalculate super texture (shortcut is `B`) after you dra
 
 ## Available Materials
 
-[![Available Materials.jpg](_wikidata_images_b_b8_Available_Materials.jpg)](offline_stub)
+[![Available Materials.jpg](offline_stub)](offline_stub)
 
 The materials for terrain is defined in global materials in class "TerrainMaterial". To use these materials on current terrain you have to add each material into the current terrain. All usable materials can be found in listbox "Available materials".
 
@@ -23,7 +23,7 @@ The materials for terrain is defined in global materials in class "TerrainMateri
 
 ## Materials Selection
 
-[![Used Materials.jpg](_wikidata_images_3_35_Used_Materials.jpg)](offline_stub)
+[![Used Materials.jpg](offline_stub)](offline_stub)
 
 To draw a material on terrain you have to select material in "Used layers" listbox (you will see "Material MaterialNameWithPath" in header).
 
@@ -36,7 +36,7 @@ While painting with material the current material is automatically added into th
 
 ## Tool Parameters
 
-[![Tools Parameters.jpg](_wikidata_images_2_2e_Tools_Parameters.jpg)](offline_stub)
+[![Tools Parameters.jpg](offline_stub)](offline_stub)
 
 Is same as in height map tool, but there is one more button:
 
@@ -44,7 +44,7 @@ Is same as in height map tool, but there is one more button:
 
 ## Layers Operation
 
-[![Material Context Menu.jpg](_wikidata_images_thumb_1_1c_Material_Context_Menu.jpg_300px-Material_Context_Menu.jpg)](offline_stub)
+[![Material Context Menu.jpg](offline_stub)](offline_stub)
 
 Can be found in material context menu -> double click on material in "Used materials" listbox.
 When starting with new terrain is usually good to generate basic coverage with materials.
@@ -52,7 +52,7 @@ Example: We want to have sand on the beach, rock on big slopes of terrain and al
 
 ### Layer Generator
 
-[![Layer Generator.jpg](_wikidata_images_thumb_0_03_Layer_Generator.jpg_300px-Layer_Generator.jpg)](offline_stub)
+[![Layer Generator.jpg](offline_stub)](offline_stub)
 
 #### Select height properties
 

@@ -1,6 +1,6 @@
-Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
+Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](_wikidata_images_9_9b_icon_map_trigger.jpg)](File_icon_map_trigger.jpg)
+[![](offline_stub)](File_icon_map_trigger.jpg)
 
 Trigger with ellipse shape
 
@@ -8,21 +8,21 @@ A trigger is an abstract game entity that will wait until it is [condition](#con
 
 ## Menu
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_3_30_OFP_editor_triggers.jpg_104px-OFP_editor_triggers.jpg)](File_OFP_editor_triggers.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](File_OFP_editor_triggers.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![Armed Assault](_wikidata_images_thumb_0_01_ArmA_editor_trigger.jpg_110px-ArmA_editor_trigger.jpg)](File_ArmA_editor_trigger.jpg "Armed Assault")
+* [![Armed Assault](offline_stub)](File_ArmA_editor_trigger.jpg "Armed Assault")
 
-  [Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_8_8f_Arma2_editor_trigger.jpg_120px-Arma2_editor_trigger.jpg)](File_Arma2_editor_trigger.jpg "Arma 2")
+  [Armed Assault](offline_stub "Category:ArmA: Armed Assault")
+* [![Arma 2](offline_stub)](File_Arma2_editor_trigger.jpg "Arma 2")
 
-  [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_3_3d_tkoh_editor_triggers.jpg_120px-tkoh_editor_triggers.jpg)](File_tkoh_editor_triggers.jpg "Take On Helicopters")
+  [Arma 2](offline_stub "Category:Arma 2")
+* [![Take On Helicopters](offline_stub)](File_tkoh_editor_triggers.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](_wikidata_images_thumb_5_5d_Arma3_editor_trigger.jpg_120px-Arma3_editor_trigger.jpg)](File_Arma3_editor_trigger.jpg "Arma 3")
+* [![Arma 3](offline_stub)](File_Arma3_editor_trigger.jpg "Arma 3")
 
-  [Arma 3](Category_Arma_3 "Category:Arma 3")
+  [Arma 3](offline_stub "Category:Arma 3")
 
 ### Axis a/Axis b
 
@@ -123,16 +123,16 @@ Any [expressions](Expression "Expression") in the On Dea field must return [noth
 Click on this button to open the Trigger Effects menu. It allows for the easy creation of some audio and visual effects that will be carried out immediately after the trigger's *On Activation* code block.
 More than one effect may be used at once. Note that most if not all of the effects in this menu could be created using script code in the *On Activation* block.
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_d_dd_Trigger_Effects_Window.jpg_120px-Trigger_Effects_Window.jpg)](File_Trigger_Effects_Window.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](File_Trigger_Effects_Window.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![Armed Assault](_wikidata_images_thumb_6_6c_ArmA_editor_trigger_effects.jpg_110px-ArmA_editor_trigger_effects.jpg)](File_ArmA_editor_trigger_effects.jpg "Armed Assault")
+* [![Armed Assault](offline_stub)](File_ArmA_editor_trigger_effects.jpg "Armed Assault")
 
-  [Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_0_04_Arma2_editor_effects.jpg_109px-Arma2_editor_effects.jpg)](File_Arma2_editor_effects.jpg "Arma 2")
+  [Armed Assault](offline_stub "Category:ArmA: Armed Assault")
+* [![Arma 2](offline_stub)](File_Arma2_editor_effects.jpg "Arma 2")
 
-  [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_9_91_tkoh_editor_effects.jpg_120px-tkoh_editor_effects.jpg)](File_tkoh_editor_effects.jpg "Take On Helicopters")
+  [Arma 2](offline_stub "Category:Arma 2")
+* [![Take On Helicopters](offline_stub)](File_tkoh_editor_effects.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
 
@@ -181,10 +181,10 @@ This option will only be available if *Type* is not set to "None". It will eithe
 
 ## Scripting
 
-See [Command Group: Triggers](Category_Command_Group__Triggers "Category:Command Group: Triggers") for list of all triggers-related commands.
+See [Command Group: Triggers](offline_stub "Category:Command Group: Triggers") for list of all triggers-related commands.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=2D_Editor:_Triggers&oldid=353555>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [2D Editor](Category_2D_Editor "Category:2D Editor")
+* [2D Editor](offline_stub "Category:2D Editor")

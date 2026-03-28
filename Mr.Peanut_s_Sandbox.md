@@ -1,4 +1,4 @@
-< [Mr.Peanut](offline_stub "User:Mr.Peanut")(Redirected from [Mr.Peanut's Sandbox](index "Mr.Peanut's Sandbox"))  
+< [Mr.Peanut](offline_stub "User:Mr.Peanut")(Redirected from [Mr.Peanut's Sandbox](offline_stub "Mr.Peanut's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

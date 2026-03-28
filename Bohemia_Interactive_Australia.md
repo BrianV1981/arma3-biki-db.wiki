@@ -1,4 +1,4 @@
-(Redirected from [Bohemia Interactive Australia](index "Bohemia Interactive Australia"))  
+(Redirected from [Bohemia Interactive Australia](offline_stub "Bohemia Interactive Australia"))  
 
 Category: [Bohemia Interactive](offline_stub "Category:Bohemia Interactive")
 

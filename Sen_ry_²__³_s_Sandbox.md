@@ -1,4 +1,4 @@
-(Redirected from [Sen†ry ²°°³'s Sandbox](index "Sen†ry ²°°³'s Sandbox"))  
+(Redirected from [Sen†ry ²°°³'s Sandbox](offline_stub "Sen†ry ²°°³'s Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

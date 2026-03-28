@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Ship Management](index "Ylands Codex Ship Management"))
+(Redirected from [Ylands Codex Ship Management](offline_stub "Ylands Codex Ship Management"))
 
 To use your ship to its full potential, you'll need to pledge yourself to it. You need to claim ownership of it so it can always stay with you on your travels. After you've claimed ownership of your ship you can summon and unsummon it at will. Also it will be able to carry you even to the most distant worlds.
 

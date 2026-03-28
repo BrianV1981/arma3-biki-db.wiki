@@ -1,4 +1,4 @@
-Category: [AI](Category_AI "Category:AI")
+Category: [AI](offline_stub "Category:AI")
 
 In addition to [behaviour](AI_Behaviour "AI Behaviour") and [combat modes](Combat_Modes "Combat Modes"), there are other factors they may affect the overall activity of AI.
 
@@ -8,6 +8,6 @@ In addition to [behaviour](AI_Behaviour "AI Behaviour") and [combat modes](Comba
 
 Retrieved from "<https://community.bistudio.com/wiki?title=AI_Morale&oldid=226044>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [AI](Category_AI "Category:AI")
+* [AI](offline_stub "Category:AI")

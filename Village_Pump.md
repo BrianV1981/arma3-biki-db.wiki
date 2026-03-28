@@ -1,4 +1,4 @@
-[![StaffMeeting.jpg](_wikidata_images_f_f6_StaffMeeting.jpg)](offline_stub)
+[![StaffMeeting.jpg](offline_stub)](offline_stub)
 
 **Welcome** to the **Village Pump**. This is the place for editors and sysops to meet, and talk about technical issues, policies, as well as ongoing and upcoming projects. Please use the table below to find the most appropriate section to post in, or use the miscellaneous section.  
 If you want a quick overview, you can also view [all sections at once](Village_Pump__all_ "Village Pump (all)").

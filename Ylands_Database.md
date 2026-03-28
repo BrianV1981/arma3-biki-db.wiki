@@ -1,4 +1,4 @@
-(Redirected from [Ylands Database](index "Ylands Database"))  
+(Redirected from [Ylands Database](offline_stub "Ylands Database"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")
 

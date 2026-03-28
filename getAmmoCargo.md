@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -22,8 +22,8 @@ Parameters:
 
 Return Value:
 :   [Number](Number "Number") - ammo cargo value between 0 (empty, [destroyed](alive "alive") or [null](isNull "isNull") [Object](Object "Object")) and 1 (full), -1 if ammo cargo is not supported  
-    before [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") -[inf](finite "finite") was be returned if *vehicle* did not support ammo cargo  
-    before [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94") [Nothing](Nothing "Nothing") was be returned if *vehicle* was not [alive](alive "alive")
+    before [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") -[inf](finite "finite") was be returned if *vehicle* did not support ammo cargo  
+    before [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94") [Nothing](Nothing "Nothing") was be returned if *vehicle* was not [alive](alive "alive")
 
 ### Examples
 

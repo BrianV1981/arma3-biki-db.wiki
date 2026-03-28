@@ -1,4 +1,4 @@
-(Redirected from [ArmA: CfgMusic](index "ArmA: CfgMusic"))  
+(Redirected from [ArmA: CfgMusic](offline_stub "ArmA: CfgMusic"))  
 
 Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")
 

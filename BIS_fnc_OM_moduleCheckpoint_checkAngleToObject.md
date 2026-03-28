@@ -1,11 +1,11 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![arma3apex oldman logo simplyfied white.png](_wikidata_images_thumb_1_1b_arma3apex_oldman_logo_simplyfied_white.png_48px-arma3apex_oldman_logo_simplyfied_white.png)](Arma_3_Apex__Old_Man "Arma 3 Apex: Old Man")
+:   [![arma3apex oldman logo simplyfied white.png](offline_stub)](Arma_3_Apex__Old_Man "Arma 3 Apex: Old Man")
 
     This function is used by the [Arma 3 Apex: Old Man](Arma_3_Apex__Old_Man "Arma 3 Apex: Old Man") content. It might only work properly inside this scenario.
 

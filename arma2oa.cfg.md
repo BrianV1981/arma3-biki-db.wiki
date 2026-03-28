@@ -1,4 +1,4 @@
-(Redirected from [arma2oa.cfg](index "arma2oa.cfg"))  
+(Redirected from [arma2oa.cfg](offline_stub "arma2oa.cfg"))  
 
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 

@@ -22,7 +22,7 @@ Recommended tools for recording:
 
 ### Summary
 
-With the permission of each original author you find the most popular community created islands of Operation Flashpoint as well the [Operation Flashpoint](Category_Operation_Flashpoint "Category:Operation Flashpoint") islands [Everon](Everon "Everon"), [Malden](Malden "Malden"), [Kolgujev](Kolgujev "Kolgujev") and [Nogova](Nogova "Nogova") of [Operation Flashpoint: Resistance](Operation_Flashpoint__Resistance "Operation Flashpoint: Resistance") playable in [ArmA](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault").
+With the permission of each original author you find the most popular community created islands of Operation Flashpoint as well the [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") islands [Everon](Everon "Everon"), [Malden](Malden "Malden"), [Kolgujev](Kolgujev "Kolgujev") and [Nogova](Nogova "Nogova") of [Operation Flashpoint: Resistance](Operation_Flashpoint__Resistance "Operation Flashpoint: Resistance") playable in [ArmA](offline_stub "Category:ArmA: Armed Assault").
 
 ### Features
 
@@ -162,11 +162,11 @@ All islands have 50 terrain cell size.
 * OFP World
 * Uwar Desert
 
-[![](_wikidata_images_thumb_c_ce_ACE_IslandPack_OFPWorld.JPG_300px-ACE_IslandPack_OFPWorld.JPG)](File_ACE_IslandPack_OFPWorld.JPG)
+[![](offline_stub)](File_ACE_IslandPack_OFPWorld.JPG)
 
 OFP World layout
 
-[![](_wikidata_images_thumb_2_27_Aceip_singletree_forest.jpg_320px-Aceip_singletree_forest.jpg)](File_Aceip_singletree_forest.jpg)
+[![](offline_stub)](File_Aceip_singletree_forest.jpg)
 
 Woods drawn on the map
 
@@ -382,7 +382,7 @@ A client has to do points 3 and 4 in able to play.
 
 #### Standard setup - files overview
 
-[![](_wikidata_images_a_a5_Aceip_overview_1.12.jpg)](File_Aceip_overview_1.12.jpg)
+[![](offline_stub)](File_Aceip_overview_1.12.jpg)
 
 Install overview
 

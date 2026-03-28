@@ -1,4 +1,4 @@
-< [Sgt Eversmann](offline_stub "User:Sgt Eversmann")(Redirected from [Sgt Eversmann's Sandbox](index "Sgt Eversmann's Sandbox"))  
+< [Sgt Eversmann](offline_stub "User:Sgt Eversmann")(Redirected from [Sgt Eversmann's Sandbox](offline_stub "Sgt Eversmann's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

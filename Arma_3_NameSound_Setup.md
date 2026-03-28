@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 NameSound Setup](index "Arma 3 NameSound Setup"))  
+(Redirected from [Arma 3 NameSound Setup](offline_stub "Arma 3 NameSound Setup"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 

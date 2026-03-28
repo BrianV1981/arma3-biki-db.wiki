@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgVehicles GUER](index "Arma 3 CfgVehicles GUER"))
+(Redirected from [Arma 3 CfgVehicles GUER](offline_stub "Arma 3 CfgVehicles GUER"))
 
 | Arma 3 Assets | |
 | --- | --- |
@@ -288,7 +288,7 @@
 | [arma3-i e officer parade f.jpg](offline_stub) | **I_E_Officer_Parade_F** | *Officer (Parade Dress)* | Independent | LDF | Men | Public | AoW |  |  | [U_I_E_ParadeUniform_01_LDF_F](Arma_3_CfgWeapons_Equipment#u-i-e-paradeuniform-01-ldf-f-arma-3-cfgweapons-equipment)  [H_ParadeDressCap_01_LDF_F](Arma_3_CfgWeapons_Equipment#h-paradedresscap-01-ldf-f-arma-3-cfgweapons-equipment)  [ItemMap](Arma_3_CfgWeapons_Items#itemmap-arma-3-cfgweapons-items)  [ItemCompass](Arma_3_CfgWeapons_Items#itemcompass-arma-3-cfgweapons-items)  [ItemWatch](Arma_3_CfgWeapons_Items#itemwatch-arma-3-cfgweapons-items)  [ItemRadio](Arma_3_CfgWeapons_Items#itemradio-arma-3-cfgweapons-items) | [A3_Characters_F_AoW](Arma_3_CfgPatches_CfgVehicles#a3-characters-f-aow-arma-3-cfgpatches-cfgvehicles) | * **Randomization:** No * **Camo selections:** 4 * **Roles:** None |
 | [arma3-i e officer parade veteran f.jpg](offline_stub) | **I_E_Officer_Parade_Veteran_F** | *Officer (Veteran, Parade Dress)* | Independent | LDF | Men | Public | AoW |  |  | [U_I_E_ParadeUniform_01_LDF_decorated_F](Arma_3_CfgWeapons_Equipment#u-i-e-paradeuniform-01-ldf-decorated-f-arma-3-cfgweapons-equipment)  [H_ParadeDressCap_01_LDF_F](Arma_3_CfgWeapons_Equipment#h-paradedresscap-01-ldf-f-arma-3-cfgweapons-equipment)  [ItemMap](Arma_3_CfgWeapons_Items#itemmap-arma-3-cfgweapons-items)  [ItemCompass](Arma_3_CfgWeapons_Items#itemcompass-arma-3-cfgweapons-items)  [ItemWatch](Arma_3_CfgWeapons_Items#itemwatch-arma-3-cfgweapons-items)  [ItemRadio](Arma_3_CfgWeapons_Items#itemradio-arma-3-cfgweapons-items) | [A3_Characters_F_AoW](Arma_3_CfgPatches_CfgVehicles#a3-characters-f-aow-arma-3-cfgpatches-cfgvehicles) | * **Randomization:** No * **Camo selections:** 4 * **Roles:** None |
 
-Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 18:50, 8 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") by [R3vo](offline_stub "User:R3vo") ([talk](offline_stub "User talk:R3vo")) 18:50, 8 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

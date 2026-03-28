@@ -1,4 +1,4 @@
-(Redirected from [ArmA Beta Patch 1.07.5154](index "ArmA Beta Patch 1.07.5154"))  
+(Redirected from [ArmA Beta Patch 1.07.5154](offline_stub "ArmA Beta Patch 1.07.5154"))  
 
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 

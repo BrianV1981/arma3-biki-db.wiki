@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Functions by Functionality](index "Functions by Functionality"))
+(Redirected from [Functions by Functionality](offline_stub "Functions by Functionality"))
 
 | Function Group | Description | Examples | Only for | #Functions / #Subcategories |
 | --- | --- | --- | --- | --- |

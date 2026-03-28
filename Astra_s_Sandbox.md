@@ -1,4 +1,4 @@
-< [Astra](offline_stub "User:Astra")(Redirected from [Astra's Sandbox](index "Astra's Sandbox"))  
+< [Astra](offline_stub "User:Astra")(Redirected from [Astra's Sandbox](offline_stub "Astra's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

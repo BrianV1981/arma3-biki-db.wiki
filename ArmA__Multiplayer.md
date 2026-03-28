@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Multiplayer](index "ArmA: Multiplayer"))  
+(Redirected from [ArmA: Multiplayer](offline_stub "ArmA: Multiplayer"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")
 

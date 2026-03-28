@@ -1,4 +1,4 @@
-< [AUS Twisted](offline_stub "User:AUS Twisted")(Redirected from [AUS Twisted's Sandbox](index "AUS Twisted's Sandbox"))  
+< [AUS Twisted](offline_stub "User:AUS Twisted")(Redirected from [AUS Twisted's Sandbox](offline_stub "AUS Twisted's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

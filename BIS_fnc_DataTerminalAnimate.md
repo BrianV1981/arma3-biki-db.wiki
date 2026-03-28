@@ -1,6 +1,6 @@
-(Redirected from [BIS fnc DataTerminalAnimate](index "BIS fnc DataTerminalAnimate"))
+(Redirected from [BIS fnc DataTerminalAnimate](offline_stub "BIS fnc DataTerminalAnimate"))
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 Hover & click on the images for description
 

@@ -4,7 +4,7 @@ This page provides some insights into what it means to try and write code in a p
 
 ## Overview
 
-Code negation is (usually) using [not](not "not") (in [SQF](SQF_Syntax "SQF Syntax")/[SQS](SQS_Syntax "SQS Syntax")) or ! (in both [SQF](SQF_Syntax "SQF Syntax")/[SQS](SQS_Syntax "SQS Syntax") and [Enforce](DayZ_Enforce_Script_Syntax "DayZ:Enforce Script Syntax") [Script](offline_stub "Category:Arma Reforger/Modding/Scripting/Guidelines")); all in all, it is about searching for the opposite of what one wants. Examples:
+Code negation is (usually) using [not](not "not") (in [SQF](SQF_Syntax "SQF Syntax")/[SQS](SQS_Syntax "SQS Syntax")) or ! (in both [SQF](SQF_Syntax "SQF Syntax")/[SQS](SQS_Syntax "SQS Syntax") and [Enforce](offline_stub "DayZ:Enforce Script Syntax") [Script](offline_stub "Category:Arma Reforger/Modding/Scripting/Guidelines")); all in all, it is about searching for the opposite of what one wants. Examples:
 
 | SQF | Enforce Script |
 | --- | --- |

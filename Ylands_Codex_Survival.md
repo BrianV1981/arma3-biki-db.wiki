@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Survival](index "Ylands Codex Survival"))
+(Redirected from [Ylands Codex Survival](offline_stub "Ylands Codex Survival"))
 
 When it comes to surviving on an yland there are several factors to consider. First of all, each biome has its own climatic conditions, so adapting to those will be crucial.
 

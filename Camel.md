@@ -24,13 +24,13 @@ The famous (or infamous) Sopwith Camel was a British fighter aircraft during the
 
 ## Gallery
 
-* [![Camel v1 (OFP)](_wikidata_images_thumb_6_6b_Ofp_camel2.jpg_120px-Ofp_camel2.jpg)](offline_stub "Camel v1 (OFP)")
+* [![Camel v1 (OFP)](offline_stub)](offline_stub "Camel v1 (OFP)")
 
   Camel v1 (OFP)
-* [![Camel v1 (Armed Assault)](_wikidata_images_thumb_1_13_CamelE_sla_01.jpg_120px-CamelE_sla_01.jpg)](offline_stub "Camel v1 (Armed Assault)")
+* [![Camel v1 (Armed Assault)](offline_stub)](offline_stub "Camel v1 (Armed Assault)")
 
   Camel v1 (Armed Assault)
-* [![Camel (Armed Assault)](_wikidata_images_thumb_9_9d_Camel.jpg_120px-Camel.jpg)](offline_stub "Camel (Armed Assault)")
+* [![Camel (Armed Assault)](offline_stub)](offline_stub "Camel (Armed Assault)")
 
   Camel (Armed Assault)
 

@@ -1,4 +1,4 @@
-(Redirected from [HowTo](index "HowTo"))  
+(Redirected from [HowTo](offline_stub "HowTo"))  
 
 Category: [Community Wiki](offline_stub "Category:Community Wiki")
 

@@ -28,12 +28,12 @@ Gabreta map
 
 ## Gallery
 
-* [![CSLA CDLC GABRETA 13.jpg](_wikidata_images_thumb_8_8c_CSLA_CDLC_GABRETA_13.jpg_120px-CSLA_CDLC_GABRETA_13.jpg)](offline_stub)
-* [![CSLA CDLC GABRETA 23.jpg](_wikidata_images_thumb_8_86_CSLA_CDLC_GABRETA_23.jpg_120px-CSLA_CDLC_GABRETA_23.jpg)](offline_stub)
-* [![CSLA CDLC GABRETA 38.jpg](_wikidata_images_thumb_b_b7_CSLA_CDLC_GABRETA_38.jpg_120px-CSLA_CDLC_GABRETA_38.jpg)](offline_stub)
-* [![CSLA CDLC screen 007.jpg](_wikidata_images_thumb_5_5f_CSLA_CDLC_screen_007.jpg_120px-CSLA_CDLC_screen_007.jpg)](offline_stub)
-* [![CSLA CDLC screen 016.jpg](_wikidata_images_thumb_6_6e_CSLA_CDLC_screen_016.jpg_120px-CSLA_CDLC_screen_016.jpg)](offline_stub)
-* [![CSLA CDLC screen 030.jpg](_wikidata_images_thumb_c_cd_CSLA_CDLC_screen_030.jpg_120px-CSLA_CDLC_screen_030.jpg)](offline_stub)
+* [![CSLA CDLC GABRETA 13.jpg](offline_stub)](offline_stub)
+* [![CSLA CDLC GABRETA 23.jpg](offline_stub)](offline_stub)
+* [![CSLA CDLC GABRETA 38.jpg](offline_stub)](offline_stub)
+* [![CSLA CDLC screen 007.jpg](offline_stub)](offline_stub)
+* [![CSLA CDLC screen 016.jpg](offline_stub)](offline_stub)
+* [![CSLA CDLC screen 030.jpg](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=CSLA_Iron_Curtain_Gabreta&oldid=341227>"
 

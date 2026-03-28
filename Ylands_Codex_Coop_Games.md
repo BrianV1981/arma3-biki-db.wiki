@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Coop Games](index "Ylands Codex Coop Games"))
+(Redirected from [Ylands Codex Coop Games](offline_stub "Ylands Codex Coop Games"))
 
 ## Co-op mode
 

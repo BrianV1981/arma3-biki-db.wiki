@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Default Files](index "ArmA: Default Files"))  
+(Redirected from [ArmA: Default Files](offline_stub "ArmA: Default Files"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 

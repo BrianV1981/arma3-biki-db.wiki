@@ -1,4 +1,4 @@
-(Redirected from [Arma 2 OA: Vehicles](index "Arma 2 OA: Vehicles"))  
+(Redirected from [Arma 2 OA: Vehicles](offline_stub "Arma 2 OA: Vehicles"))  
 
 Category: [Arma 2: Operation Arrowhead: Reference Lists](offline_stub "Category:Arma 2: Operation Arrowhead: Reference Lists")
 

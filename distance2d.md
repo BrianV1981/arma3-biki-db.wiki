@@ -1,6 +1,6 @@
-(Redirected from [distance2d](index "distance2d"))
+(Redirected from [distance2d](offline_stub "distance2d"))
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -11,7 +11,7 @@ Hover & click on the images for description
 Description:
 :   Returns a 2D distance ([distance](distance "distance") projected to X,Y plane) in meters between [Objects](Object "Object") and/or [Positions](Position "Position").
 
-    [![distance2D.jpg](_wikidata_images_thumb_b_b5_distance2D.jpg_250px-distance2D.jpg)](offline_stub)
+    [![distance2D.jpg](offline_stub)](offline_stub)
 
 Groups:
 :   [Math - Geometry](offline_stub "Category:Command Group: Math - Geometry")

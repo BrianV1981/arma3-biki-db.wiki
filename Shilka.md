@@ -28,14 +28,14 @@ In the Arma games, its guns are not radar-guided and must be shot manually. Howe
 
 ## Gallery
 
-* [![ZSU Shilka (Armed Assault)](/wikidata/images/thumb/4/49/ZSU_01.jpg/120px-ZSU_01.jpg)](offline_stub "ZSU Shilka (Armed Assault)")
+* [![ZSU Shilka (Armed Assault)](offline_stub)](offline_stub "ZSU Shilka (Armed Assault)")
 
   ZSU Shilka  
   (Armed Assault)
 
 ## Mods
 
-[![](/wikidata/images/thumb/e/ef/Arma_shilka.jpg/300px-Arma_shilka.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Shilka (Project 1985)
 

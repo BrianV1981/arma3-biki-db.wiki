@@ -1,4 +1,4 @@
-(Redirected from [SQF syntax](index "SQF syntax"))  
+(Redirected from [SQF syntax](offline_stub "SQF syntax"))  
 
 Category: [Syntax](offline_stub "Category:Syntax")
 

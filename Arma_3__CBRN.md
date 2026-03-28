@@ -1,6 +1,6 @@
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
 There are no engine nor scripted features to simulate Chemical Biological Radiological Nuclear (CBRN) threats, contamination, or decontamination in [Arma 3](offline_stub "Category:Arma 3").
 However, the [Arma 3 Contact](Arma_3_Contact "Arma 3 Contact") expansion has added a range of gear and props to utilize in custom content as desired. This page documents a few scripted methods to set them up.
@@ -71,10 +71,10 @@ There are simply 2D IGUI overlays available for the various relevant Facewear it
 While ultimately not used in the Contact campaign, there is a Chemical Detector variant (uncovered - ChemicalDetector_01_watch_F) that can occupy the watch inventory slot, and use scripted hooks to display a threat value and time.
 When in the player's watch slot, the "Show watch" key (`O` by default) can be used to show or toggle it on-screen.
 
-* [![Chemical Detector](_wikidata_images_thumb_5_5b_Contact_Chemical_Detector.jpg_120px-Contact_Chemical_Detector.jpg)](offline_stub "Chemical Detector")
+* [![Chemical Detector](offline_stub)](offline_stub "Chemical Detector")
 
   Chemical Detector
-* [![Chemical Detector IGUI](_wikidata_images_thumb_1_15_Contact_Chemical_Detector_IGUI.jpg_120px-Contact_Chemical_Detector_IGUI.jpg)](offline_stub "Chemical Detector IGUI")
+* [![Chemical Detector IGUI](offline_stub)](offline_stub "Chemical Detector IGUI")
 
   Chemical Detector IGUI
 

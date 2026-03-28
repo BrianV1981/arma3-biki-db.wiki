@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")
 
 Hover & click on the images for description
 
@@ -8,7 +8,7 @@ Description:
 :   Get group from the provided unique ID. For objects, use [objectFromNetId](objectFromNetId "objectFromNetId").
 
 Multiplayer:
-:   * In singleplayer: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") works as described (returned [grpNull](grpNull "grpNull") before v2.18 - see [BIS_fnc_groupFromNetId](BIS_fnc_groupFromNetId "BIS fnc groupFromNetId"))
+:   * In singleplayer: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") works as described (returned [grpNull](grpNull "grpNull") before v2.18 - see [BIS_fnc_groupFromNetId](BIS_fnc_groupFromNetId "BIS fnc groupFromNetId"))
     * In multiplayer: works as described
 
 Groups:

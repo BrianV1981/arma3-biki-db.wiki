@@ -1,6 +1,6 @@
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![](_wikidata_images_thumb_9_9d_A3_notification.jpg_300px-A3_notification.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Notification preview
 
@@ -60,7 +60,7 @@ class CfgNotifications
 };
 ```
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") Default version:
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") Default version:
 
 ```
 color[] = {

@@ -13,7 +13,7 @@ Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:Arm
 | Website |
 | <http://swaf.eu> |
 
-[![SabreWolvesArmedForcesBanner.jpg](/wikidata/images/4/49/SabreWolvesArmedForcesBanner.jpg)](offline_stub)
+[![SabreWolvesArmedForcesBanner.jpg](offline_stub)](offline_stub)
 
 ## History
 
@@ -57,7 +57,7 @@ There is no current requirements as long as you can speak English [good or bad] 
 
 ## Trophy
 
-[![](/wikidata/images/thumb/b/bd/Wg_trophy_summer_2003.jpg/200px-Wg_trophy_summer_2003.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Wargames Summer 2003 Trophy
 

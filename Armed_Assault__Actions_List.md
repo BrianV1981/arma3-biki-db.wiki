@@ -1,4 +1,4 @@
-(Redirected from [Armed Assault: Actions List](index "Armed Assault: Actions List"))  
+(Redirected from [Armed Assault: Actions List](offline_stub "Armed Assault: Actions List"))  
 
 Category: [Actions](offline_stub "Category:Actions")
 

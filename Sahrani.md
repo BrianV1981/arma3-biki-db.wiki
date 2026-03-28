@@ -1,6 +1,6 @@
 Category: [ArmA: Armed Assault: Terrains](offline_stub "Category:ArmA: Armed Assault: Terrains")
 
-[![](_wikidata_images_thumb_1_1e_PARAISO_postcard_01.jpg_300px-PARAISO_postcard_01.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Paraiso, capital of South Sahrani
 

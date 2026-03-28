@@ -2,7 +2,7 @@ Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 [Arma 3 Apex](Arma_3_Apex "Arma 3 Apex") introduces a new main menu defined in the RscDisplayMain ressource.
 
-[![a3 mainMenu.jpg](_wikidata_images_thumb_6_68_a3_mainMenu.jpg_512px-a3_mainMenu.jpg)](offline_stub)
+[![a3 mainMenu.jpg](offline_stub)](offline_stub)
 
 ## World Scene
 

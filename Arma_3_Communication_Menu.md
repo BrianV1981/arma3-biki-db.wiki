@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Communication Menu](index "Arma 3 Communication Menu"))  
+(Redirected from [Arma 3 Communication Menu](offline_stub "Arma 3 Communication Menu"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -9,12 +9,12 @@ The player can access it using following means:
 * Open the **quick command menu** `~` and select "Communication" item
 * Press `8` then `1` (Reply - Communication)
 
-[![Arma 2](_wikidata_images_thumb_9_97_Logo_A2.png_48px-Logo_A2.png)](offline_stub "Arma 2")
+[![Arma 2](offline_stub)](offline_stub "Arma 2")
 
 For Arma 2 and additional information, see [Arma 2: Custom Command Menu](Arma_2__Custom_Command_Menu "Arma 2: Custom Command Menu").
 
 Available items are announced upon adding by a [notification](Arma_3__Notification "Arma 3: Notification") and remain visualized as icons next to the commanding menu.  
-[![Communication menu and icons](_wikidata_images_thumb_e_e4_A3_commMenu.jpg_500px-A3_commMenu.jpg)](offline_stub "Communication menu and icons")
+[![Communication menu and icons](offline_stub)](offline_stub "Communication menu and icons")
 
 ## Configuration
 
@@ -26,7 +26,7 @@ Communication menu items can be defined in config - global [Config.cpp](Config.c
 
 'CfgCommunicationMenu' is purely scripted config which requires the use of scripted function [BIS_fnc_addCommMenuItem](BIS_fnc_addCommMenuItem "BIS fnc addCommMenuItem"). It will not work with [showCommandingMenu](showCommandingMenu "showCommandingMenu") script command.
 
-[![](_wikidata_images_thumb_a_ad_CommunicationMenuIconsA3Beta.jpg_300px-CommunicationMenuIconsA3Beta.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Preview and path for icons
 

@@ -1,4 +1,4 @@
-< [Akella must die](offline_stub "User:Akella must die")(Redirected from [Akella must die's Sandbox](index "Akella must die's Sandbox"))  
+< [Akella must die](offline_stub "User:Akella must die")(Redirected from [Akella must die's Sandbox](offline_stub "Akella must die's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
@@ -8,7 +8,7 @@ It is your personal place to experiment with wiki code, keep notes, and to store
 
 Feel free to change, replace, or delete whatever is in here.
 
-Please keep in mind to follow the rules you can find in the  [Guidelines](Bohemia_Interactive_Community_Guidelines "Bohemia Interactive Community:Guidelines"), especially to sign your comments with --~~~~, and to write in English only.
+Please keep in mind to follow the rules you can find in the  [Guidelines](offline_stub "Bohemia Interactive Community:Guidelines"), especially to sign your comments with --~~~~, and to write in English only.
 
 ---
 

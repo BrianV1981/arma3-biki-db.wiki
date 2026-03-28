@@ -37,7 +37,7 @@ The geographic data can be subsequently processed in the Terrain Processor: DEM 
 
 Rest is the common TB map-making work and publishing. :)
 
-[![TerrainProcessor tutorial workflow.jpg](/wikidata/images/thumb/3/3c/TerrainProcessor_tutorial_workflow.jpg/800px-TerrainProcessor_tutorial_workflow.jpg)](offline_stub)
+[![TerrainProcessor tutorial workflow.jpg](offline_stub)](offline_stub)
 
 ## Defining Area of Interest
 

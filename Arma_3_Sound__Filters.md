@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sound: Filters](index "Arma 3 Sound: Filters"))  
+(Redirected from [Arma 3 Sound: Filters](offline_stub "Arma 3 Sound: Filters"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

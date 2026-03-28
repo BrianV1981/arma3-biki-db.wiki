@@ -1,4 +1,4 @@
-(Redirected from [ArmA-known-crash](index "ArmA-known-crash"))  
+(Redirected from [ArmA-known-crash](offline_stub "ArmA-known-crash"))  
 
 Category: [ArmA: Armed Assault: Windows Error Reporting](offline_stub "Category:ArmA: Armed Assault: Windows Error Reporting")
 

@@ -1,4 +1,4 @@
-< [USMCRP](offline_stub "User:USMCRP")(Redirected from [USMCRP's Sandbox](index "USMCRP's Sandbox"))  
+< [USMCRP](offline_stub "User:USMCRP")(Redirected from [USMCRP's Sandbox](offline_stub "USMCRP's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

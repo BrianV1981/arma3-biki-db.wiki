@@ -1,8 +1,8 @@
 Categories: [Introduced with Arma 3 version 1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 helicopters logo.png](_wikidata_images_thumb_c_c4_arma3_helicopters_logo.png_250px-arma3_helicopters_logo.png)](offline_stub)
+[![arma3 helicopters logo.png](offline_stub)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")  
+Introduced with: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")  
 Released: Nov 04, 2026
 
 ### Introduction
@@ -28,10 +28,10 @@ Arma 3 Helicopters is a paid DLC that was first announced on May 1st, 2014. The 
 
 ### Gallery
 
-* [![arma3 dlc helicopters screenshot 01.jpg](_wikidata_images_thumb_0_02_arma3_dlc_helicopters_screenshot_01.jpg_192px-arma3_dlc_helicopters_screenshot_01.jpg)](offline_stub)
-* [![arma3 dlc helicopters screenshot 02.jpg](_wikidata_images_thumb_6_6d_arma3_dlc_helicopters_screenshot_02.jpg_192px-arma3_dlc_helicopters_screenshot_02.jpg)](offline_stub)
-* [![arma3 dlc helicopters screenshot 03.jpg](_wikidata_images_thumb_8_81_arma3_dlc_helicopters_screenshot_03.jpg_192px-arma3_dlc_helicopters_screenshot_03.jpg)](offline_stub)
-* [![arma3 dlc helicopters screenshot 04.jpg](_wikidata_images_thumb_4_43_arma3_dlc_helicopters_screenshot_04.jpg_192px-arma3_dlc_helicopters_screenshot_04.jpg)](offline_stub)
+* [![arma3 dlc helicopters screenshot 01.jpg](offline_stub)](offline_stub)
+* [![arma3 dlc helicopters screenshot 02.jpg](offline_stub)](offline_stub)
+* [![arma3 dlc helicopters screenshot 03.jpg](offline_stub)](offline_stub)
+* [![arma3 dlc helicopters screenshot 04.jpg](offline_stub)](offline_stub)
 
 Trailer
 

@@ -1,6 +1,6 @@
 Categories: [Introduced with Arma 3 version 2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 Arma 3 supports the [Steam Timeline](https://partner.steamgames.com/doc/features/timeline) feature as part of [Steam Game Recording](https://store.steampowered.com/gamerecording).
 

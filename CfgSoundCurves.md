@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [CfgSoundCurves](index "CfgSoundCurves"))
+(Redirected from [CfgSoundCurves](offline_stub "CfgSoundCurves"))
 
 ## Pages in category "Arma 3: Sound"
 

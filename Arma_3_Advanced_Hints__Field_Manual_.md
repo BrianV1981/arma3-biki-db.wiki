@@ -1,8 +1,8 @@
-(Redirected from [Arma 3 Advanced Hints (Field Manual)](index "Arma 3 Advanced Hints (Field Manual)"))  
+(Redirected from [Arma 3 Advanced Hints (Field Manual)](offline_stub "Arma 3 Advanced Hints (Field Manual)"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![example](_wikidata_images_thumb_1_15_Arma_3_advHint_1.PNG_180px-Arma_3_advHint_1.PNG)](offline_stub "example")
+[![example](offline_stub)](offline_stub "example")
 
 Advanced hints are system of educative/informative hints. There are two place where you can see these hints:
 

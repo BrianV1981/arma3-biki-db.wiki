@@ -1,8 +1,8 @@
 Categories: [Multiplayer Hints and Tips](offline_stub "Category:Multiplayer Hints and Tips")[Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")[ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")[Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")[Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
-[![Arma Reforger](_wikidata_images_thumb_6_69_armareforger-symbol_black.png_48px-armareforger-symbol_black.png)](offline_stub "Arma Reforger")
+[![Arma Reforger](offline_stub)](offline_stub "Arma Reforger")
 
-For Arma Reforger see [Arma Reforger:Server Management](Arma_Reforger_Server_Management "Arma Reforger:Server Management").
+For Arma Reforger see [Arma Reforger:Server Management](offline_stub "Arma Reforger:Server Management").
 
 ⚠
 
@@ -55,7 +55,7 @@ The following commands are available to you once you have connected to a server:
 | #restartserveraftermission |  | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72") Shuts down and restarts the server after mission ends |
 | #init |  | Reload server config file loaded by [-config](offline_stub "Category:Startup Parameters") option. |
 
-[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 #### Player Punishment
 
@@ -224,7 +224,7 @@ AddInitAndRemoveOverridden  statistics ... total messages = 2543
 
 ### Arma 3 #exec Notes
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 See [Arma 3: Server Side Scripting](Arma_3__Server_Side_Scripting "Arma 3: Server Side Scripting").
 

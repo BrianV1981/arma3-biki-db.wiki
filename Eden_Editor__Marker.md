@@ -6,7 +6,7 @@ A marker is an image shown on the player's map. It is visible to every player, a
 
 A marker can be an **icon**. It is a single image which has a constant size on the screen when zooming the map in and out. When you set its text, it will be shown on its right side. It is used to mark points of interest, like an enemy base or an insertion point.
 
-[![3den marker icon.jpg](_wikidata_images_7_75_3den_marker_icon.jpg)](offline_stub)
+[![3den marker icon.jpg](offline_stub)](offline_stub)
 
 ## Area Markers
 
@@ -15,7 +15,7 @@ Similarly to trigger areas, the marker area can also be edited using the [area s
 
 The area is always shown, but by default you cannot interact with it. However, when the marker is selected, you can drag it by its area as well.
 
-[![3den marker area.gif](_wikidata_images_2_23_3den_marker_area.gif)](offline_stub)
+[![3den marker area.gif](offline_stub)](offline_stub)
 
 Markers are a powerful tool for explaining your intentions to the player with little or no text. Do not forget to use them while designing your scenario.
 

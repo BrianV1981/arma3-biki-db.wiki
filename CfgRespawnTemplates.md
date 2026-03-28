@@ -1,11 +1,11 @@
-(Redirected from [CfgRespawnTemplates](index "CfgRespawnTemplates"))  
+(Redirected from [CfgRespawnTemplates](offline_stub "CfgRespawnTemplates"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-* [![Respawn screen](_wikidata_images_thumb_4_46_A3_RespawnScreen.jpg_534px-A3_RespawnScreen.jpg)](offline_stub "Respawn screen")
+* [![Respawn screen](offline_stub)](offline_stub "Respawn screen")
 
   Respawn screen
-* [![Respawn settings in Eden Editor](_wikidata_images_thumb_9_9a_A3_EdenEditor_Respawn.jpg_534px-A3_EdenEditor_Respawn.jpg)](offline_stub "Respawn settings in Eden Editor")
+* [![Respawn settings in Eden Editor](offline_stub)](offline_stub "Respawn settings in Eden Editor")
 
   Respawn settings in [Eden Editor](offline_stub "Category:Eden Editor")
 

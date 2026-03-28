@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Armed Assault: Moves List](index "ArmA: Armed Assault: Moves List"))  
+(Redirected from [ArmA: Armed Assault: Moves List](offline_stub "ArmA: Armed Assault: Moves List"))  
 
 Category: [Moves](offline_stub "Category:Moves")
 

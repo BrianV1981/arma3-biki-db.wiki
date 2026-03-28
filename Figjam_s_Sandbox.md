@@ -1,4 +1,4 @@
-< [Figjam](offline_stub "User:Figjam")(Redirected from [Figjam's Sandbox](index "Figjam's Sandbox"))  
+< [Figjam](offline_stub "User:Figjam")(Redirected from [Figjam's Sandbox](offline_stub "Figjam's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

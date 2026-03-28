@@ -1,4 +1,4 @@
-< [SniperAndy](offline_stub "User:SniperAndy")(Redirected from [SniperAndy's Sandbox](index "SniperAndy's Sandbox"))  
+< [SniperAndy](offline_stub "User:SniperAndy")(Redirected from [SniperAndy's Sandbox](offline_stub "SniperAndy's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
@@ -6,7 +6,7 @@ Category: [Sandbox](offline_stub "Category:Sandbox")
 
 It is my personal place to experiment with wiki code, keep notes, and to store unfinished articles I'm working on.
 
-[BIS Guidelines to keep me save](Bohemia_Interactive_Community_Guidelines "Bohemia Interactive Community:Guidelines") :)
+[BIS Guidelines to keep me save](offline_stub "Bohemia Interactive Community:Guidelines") :)
 
 ---
 

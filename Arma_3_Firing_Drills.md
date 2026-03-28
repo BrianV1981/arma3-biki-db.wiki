@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Firing Drills](index "Arma 3 Firing Drills"))  
+(Redirected from [Arma 3 Firing Drills](offline_stub "Arma 3 Firing Drills"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
@@ -42,7 +42,7 @@ See also:
 4. Insert a NPC *Range Master* character of type *B_RangeMaster_F* named BIS_rangeOfficer *(Fixed system name / place in a separate group)*
 5. Insert a *Firing Drill* module (*ModuleFiringDrill_F*).
 
-   [![](_wikidata_images_thumb_7_76_arma3_fd_cp_start.jpg_250px-arma3_fd_cp_start.jpg)](offline_stub)
+   [![](offline_stub)](offline_stub)
 
    Start CP setup
 6. Insert an ellipse trigger with default properties named f.e. BIS_FD_COF *(Referenced later)*
@@ -50,7 +50,7 @@ See also:
 7. For each CP (including start and finish), insert a trigger with default properties named f.e. BIS_FD_CP1 *(Referenced later)*
    1. Re-size the trigger to meet your CP activation expectations.
 
-      [![](_wikidata_images_thumb_7_7b_arma3_fd_cp_finish.jpg_250px-arma3_fd_cp_finish.jpg)](offline_stub)
+      [![](offline_stub)](offline_stub)
 
       Finish CP setup
    2. For each optional shooting box within the CP, insert a trigger with default properties named f.e. BIS_FD_CP2_Box *(Referenced later)*
@@ -66,7 +66,7 @@ See also:
 9. Copy and paste the first rule target and name it BIS_FD_ruleSelector2 *(Referenced later)*
    1. Position it near the first rule target, typically right from it.
 
-      [![](_wikidata_images_thumb_9_93_arma3_fd_cp.jpg_250px-arma3_fd_cp.jpg)](offline_stub)
+      [![](offline_stub)](offline_stub)
 
       CP setup with some targets and a shooting box
    2. In the target's *Texture #0* field, enter: A3\modules_f_beta\data\FiringDrills\competitive_red_ca *(Other colors have corresponding textures - see below)*
@@ -599,7 +599,7 @@ These colors are used for: object recoloring, HUD, frangible target hit VFX, map
 * While designing a drill, you may wish to use function *BIS_fnc_moduleFDAutoTraining*, which let's you quickly go to a specific CP.
   + [5, <true>] <spawn> BIS_fnc_moduleFDAutoTraining *(Skip instantly to CP with index 5 (using false will teleport between CPs until reaching the specified one))*
 
-[![](_wikidata_images_thumb_5_5f_arma3_fd_target_no-shoot.jpg_150px-arma3_fd_target_no-shoot.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Typical no-shoot target
 

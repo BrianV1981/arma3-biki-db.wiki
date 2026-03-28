@@ -1,4 +1,4 @@
-(Redirected from [Kyllikki](index "Kyllikki"))  
+(Redirected from [Kyllikki](offline_stub "Kyllikki"))  
 
 Categories: [Arma 2: Multiplayer Squads](offline_stub "Category:Arma 2: Multiplayer Squads")[ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 

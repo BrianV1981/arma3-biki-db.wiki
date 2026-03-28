@@ -1,4 +1,4 @@
-(Redirected from [Arma 2:Task Tutorial](index "Arma 2:Task Tutorial"))  
+(Redirected from [Arma 2:Task Tutorial](offline_stub "Arma 2:Task Tutorial"))  
 
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 
@@ -6,7 +6,7 @@ Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutor
 
 Tasks were introduced in [Arma 2](offline_stub "Category:Arma 2") and improved in [Arma 3](Arma_3__Task_Framework "Arma 3: Task Framework"). They replaced the [old objective system](Briefing "Briefing.html") used in [Armed Assault](offline_stub "Category:ArmA: Armed Assault") and [Operation Flashpoint](offline_stub "Category:Operation Flashpoint").
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 For **Arma 3**'s Task Tutorial, see [Arma 3: Task Framework Tutorial](Arma_3__Task_Framework_Tutorial "Arma 3: Task Framework Tutorial").
 

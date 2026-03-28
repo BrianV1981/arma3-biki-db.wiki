@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
@@ -6,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Highlights given control by drawing a border around it and letting it pulsate. The effect is visible until explicitly removed.   
-    [![A3 BIS fnc highlightControl.jpg](_wikidata_images_5_59_A3_BIS_fnc_highlightControl.jpg)](offline_stub)
+    [![A3 BIS fnc highlightControl.jpg](offline_stub)](offline_stub)
 
 Execution:
 :   [call](call "call")

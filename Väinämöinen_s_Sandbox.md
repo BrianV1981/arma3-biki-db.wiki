@@ -1,4 +1,4 @@
-< [Väinämöinen](offline_stub "User:Väinämöinen")(Redirected from [Väinämöinen's Sandbox](index "Väinämöinen's Sandbox"))  
+< [Väinämöinen](offline_stub "User:Väinämöinen")(Redirected from [Väinämöinen's Sandbox](offline_stub "Väinämöinen's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

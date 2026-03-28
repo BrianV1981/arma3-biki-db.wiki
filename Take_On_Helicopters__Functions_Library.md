@@ -41,13 +41,13 @@ _fnc [=](a___b) [<params>] <spawn> (<uiNamespace> <getVariable> "functionName");
 
 ## In-Game Functions Viewer
 
-[![Take On Helicopters Functions Viewer.jpg](/wikidata/images/thumb/3/3c/Take_On_Helicopters_Functions_Viewer.jpg/300px-Take_On_Helicopters_Functions_Viewer.jpg)](offline_stub)
+[![Take On Helicopters Functions Viewer.jpg](offline_stub)](offline_stub)
 
 Use the following code to display function library anywhere in game:
 
 [] <call> <BIS_fnc_help>;
 
-In the 3D Editor, you can find the Function Viewer in the Tools category of the menustrip [![icon editor functions.png](/wikidata/images/thumb/d/d0/icon_editor_functions.png/20px-icon_editor_functions.png)](offline_stub)
+In the 3D Editor, you can find the Function Viewer in the Tools category of the menustrip [![icon editor functions.png](offline_stub)](offline_stub)
 
 Features:
 

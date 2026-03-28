@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Editing](index "ArmA: Editing"))  
+(Redirected from [ArmA: Editing](offline_stub "ArmA: Editing"))  
 
 Category: [ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")
 

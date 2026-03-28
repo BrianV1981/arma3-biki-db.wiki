@@ -78,27 +78,27 @@ The USMC is allied with the [Chernarussian Defence Forces](Chernarussian_Defence
 
 ## Main characters
 
-* [![First Sergeant Patrick "8-Ball/Baller" Miles](_wikidata_images_thumb_1_1e_Arma2_miles.jpg_120px-Arma2_miles.jpg)](offline_stub "First Sergeant Patrick \"8-Ball/Baller\" Miles")
+* [![First Sergeant Patrick "8-Ball/Baller" Miles](offline_stub)](offline_stub "First Sergeant Patrick \"8-Ball/Baller\" Miles")
 
   First Sergeant Patrick   
   "8-Ball/Baller" Miles
-* [![Master Sergeant Matthew "Coops" Cooper](_wikidata_images_thumb_d_d1_Arma2_cooper.jpg_120px-Arma2_cooper.jpg)](offline_stub "Master Sergeant Matthew \"Coops\" Cooper")
+* [![Master Sergeant Matthew "Coops" Cooper](offline_stub)](offline_stub "Master Sergeant Matthew \"Coops\" Cooper")
 
   Master Sergeant Matthew   
   "Coops" Cooper
-* [![Sergeant Chad "Robo" Rodriguez](_wikidata_images_thumb_2_2a_Arma2_rodriguez.jpg_120px-Arma2_rodriguez.jpg)](offline_stub "Sergeant Chad \"Robo\" Rodriguez")
+* [![Sergeant Chad "Robo" Rodriguez](offline_stub)](offline_stub "Sergeant Chad \"Robo\" Rodriguez")
 
   Sergeant Chad   
   "Robo" Rodriguez
-* [![Staff Sergeant Randolph "Ice Cold" Sykes](_wikidata_images_thumb_0_0a_Arma2_sykes.jpg_120px-Arma2_sykes.jpg)](offline_stub "Staff Sergeant Randolph \"Ice Cold\" Sykes")
+* [![Staff Sergeant Randolph "Ice Cold" Sykes](offline_stub)](offline_stub "Staff Sergeant Randolph \"Ice Cold\" Sykes")
 
   Staff Sergeant Randolph   
   "Ice Cold" Sykes
-* [![Staff Sergeant Brian "Scarlet" O‘Hara](_wikidata_images_thumb_3_35_Arma2_ohara.jpg_120px-Arma2_ohara.jpg)](offline_stub "Staff Sergeant Brian \"Scarlet\" O‘Hara")
+* [![Staff Sergeant Brian "Scarlet" O‘Hara](offline_stub)](offline_stub "Staff Sergeant Brian \"Scarlet\" O‘Hara")
 
   Staff Sergeant Brian   
   "Scarlet" O‘Hara
-* [![Captain Shaftoe](_wikidata_images_thumb_a_a7_Arma2_shaftoe.jpg_120px-Arma2_shaftoe.jpg)](offline_stub "Captain Shaftoe")
+* [![Captain Shaftoe](offline_stub)](offline_stub "Captain Shaftoe")
 
   Captain Shaftoe
 

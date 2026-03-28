@@ -1,6 +1,6 @@
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![gm module boltcutter.jpg](_wikidata_images_thumb_a_ab_gm_module_boltcutter.jpg_300px-gm_module_boltcutter.jpg)](offline_stub)
+[![gm module boltcutter.jpg](offline_stub)](offline_stub)
 
 **[Global Mobilization](Global_Mobilization "Global Mobilization")** introduces Bolt Cutters. These work straight out of the box and do not need any special enabling.
 

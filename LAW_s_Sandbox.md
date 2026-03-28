@@ -1,4 +1,4 @@
-< [LAW](offline_stub "User:LAW")(Redirected from [LAW's Sandbox](index "LAW's Sandbox"))  
+< [LAW](offline_stub "User:LAW")(Redirected from [LAW's Sandbox](offline_stub "LAW's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

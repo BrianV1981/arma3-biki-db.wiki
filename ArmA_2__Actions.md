@@ -1,10 +1,10 @@
-(Redirected from [ArmA 2: Actions](index "ArmA 2: Actions"))  
+(Redirected from [ArmA 2: Actions](offline_stub "ArmA 2: Actions"))  
 
 Category: [Actions](offline_stub "Category:Actions")
 
 See [ArmA Actions - Introduction](ArmA__Actions#introduction-arma-actions).
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 For Arma 3 actions see [Arma 3: Actions](Arma_3__Actions "Arma 3: Actions").
 

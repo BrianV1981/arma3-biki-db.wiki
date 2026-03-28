@@ -1,4 +1,4 @@
-(Redirected from [Ylands Tile - Spawn entity prototype](index "Ylands Tile - Spawn entity prototype"))
+(Redirected from [Ylands Tile - Spawn entity prototype](offline_stub "Ylands Tile - Spawn entity prototype"))
 
 -obsolete-
 

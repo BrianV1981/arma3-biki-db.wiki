@@ -1,4 +1,4 @@
-(Redirected from [Strategic Reference Layer](index "Strategic Reference Layer"))  
+(Redirected from [Strategic Reference Layer](offline_stub "Strategic Reference Layer"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 

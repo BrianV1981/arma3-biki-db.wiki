@@ -1,4 +1,4 @@
-(Redirected from [ArmA: shortcuts and buldozers](index "ArmA: shortcuts and buldozers"))  
+(Redirected from [ArmA: shortcuts and buldozers](offline_stub "ArmA: shortcuts and buldozers"))  
 
 Category: [ArmA: Armed Assault: Editing Tutorials](offline_stub "Category:ArmA: Armed Assault: Editing Tutorials")
 

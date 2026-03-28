@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Vehicles](index "ArmA: Vehicles"))  
+(Redirected from [ArmA: Vehicles](offline_stub "ArmA: Vehicles"))  
 
 Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")
 

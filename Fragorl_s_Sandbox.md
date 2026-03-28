@@ -1,4 +1,4 @@
-< [Fragorl](offline_stub "User:Fragorl")(Redirected from [Fragorl's Sandbox](index "Fragorl's Sandbox"))  
+< [Fragorl](offline_stub "User:Fragorl")(Redirected from [Fragorl's Sandbox](offline_stub "Fragorl's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

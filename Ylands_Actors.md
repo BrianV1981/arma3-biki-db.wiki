@@ -1,4 +1,4 @@
-(Redirected from [Ylands Actors](index "Ylands Actors"))  
+(Redirected from [Ylands Actors](offline_stub "Ylands Actors"))  
 
 Category: [Entity Tools](offline_stub "Category:Entity Tools")
 

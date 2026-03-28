@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -13,8 +13,8 @@ Description:
     * IgnoreNoDamage: [Boolean](Boolean "Boolean") - (default [false](false "false")) [true](true "true") to filter out no change in damage from [HandleDamage](Arma_3__Event_Handlers#handledamage-arma-3-event-handlers) calls
     * IgnoreFakeHeadHit: [Boolean](Boolean "Boolean") - (default [false](false "false")) [true](true "true") to filter out FakeHeadHit context from [HandleDamage](Arma_3__Event_Handlers#handledamage-arma-3-event-handlers) calls
     * IgnoreUpsideDownDamage: [Boolean](Boolean "Boolean") - (default [false](false "false")) [true](true "true") to ignore some minor upside down damage accumulation for a helicopter
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") SnakesCanOpenDoors: [Boolean](Boolean "Boolean") - (default [false](false "false")) [true](true "true") to revert to legacy behaviour when snakes would open doors when entering houses
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") AIThinkOnlyLocal: [Boolean](Boolean "Boolean") - (default [false](false "false")) [true](true "true") to disable processing targetting data for remote AI units, [knowsAbout](knowsAbout "knowsAbout"), [targets](targets "targets") and similar commands will cease to work on remote units. For a gain in client performance because they no longer have to calculate all AI units.
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") SnakesCanOpenDoors: [Boolean](Boolean "Boolean") - (default [false](false "false")) [true](true "true") to revert to legacy behaviour when snakes would open doors when entering houses
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") AIThinkOnlyLocal: [Boolean](Boolean "Boolean") - (default [false](false "false")) [true](true "true") to disable processing targetting data for remote AI units, [knowsAbout](knowsAbout "knowsAbout"), [targets](targets "targets") and similar commands will cease to work on remote units. For a gain in client performance because they no longer have to calculate all AI units.
 
     Providing a empty HashMap will reset all options to defaults.
 

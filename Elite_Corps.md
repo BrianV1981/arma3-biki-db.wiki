@@ -13,15 +13,15 @@ Categories: [Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multipla
 | Website |
 | [elitecorps.pl](http://elitecorps.pl) |
 
-[![](_wikidata_images_4_4e_pfl.gif)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 2nd place - PFL 2 (2004/2005)
 
-[![](_wikidata_images_3_3f_wintercup_ec.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 3rd place - ESL Winter Cup (2007/2008)
 
-[![](_wikidata_images_6_68_29165683.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 2nd place - ECL Season 1 (2010/2011)
 

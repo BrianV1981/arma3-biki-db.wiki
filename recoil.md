@@ -1,4 +1,4 @@
-(Redirected from [recoil](index "recoil"))  
+(Redirected from [recoil](offline_stub "recoil"))  
 
 Category: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")
 

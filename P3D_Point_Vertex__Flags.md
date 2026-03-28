@@ -1,8 +1,8 @@
-(Redirected from [P3D Point(Vertex) Flags](index "P3D Point(Vertex) Flags"))  
+(Redirected from [P3D Point(Vertex) Flags](offline_stub "P3D Point(Vertex) Flags"))  
 
 Categories: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")[Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
-[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](offline_stub)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -19,7 +19,7 @@ These 'flags' (or attributes) are present in the following p3d's
 
 ## Point Flags
 
-[![O2L points.JPG](_wikidata_images_5_55_O2L_points.JPG)](offline_stub)
+[![O2L points.JPG](offline_stub)](offline_stub)
 These correspond to O2L 'Point Properties'
 
 ```
@@ -54,7 +54,7 @@ Normals
 
 ## Face Flags
 
-[![O2L Face.JPG](_wikidata_images_0_08_O2L_Face.JPG)](offline_stub)
+[![O2L Face.JPG](offline_stub)](offline_stub)
 Corresponding to O2L 'face properties'.
 
 Enable shadow

@@ -82,21 +82,21 @@ Audio Feature Showcase
 
 ## Gallery
 
-* [![spe screenshot01.jpg](_wikidata_images_thumb_2_24_spe_screenshot01.jpg_120px-spe_screenshot01.jpg)](offline_stub)
-* [![spe screenshot02.jpg](_wikidata_images_thumb_4_4b_spe_screenshot02.jpg_120px-spe_screenshot02.jpg)](offline_stub)
-* [![spe screenshot03.jpg](_wikidata_images_thumb_3_32_spe_screenshot03.jpg_120px-spe_screenshot03.jpg)](offline_stub)
-* [![spe screenshot05.jpg](_wikidata_images_thumb_3_34_spe_screenshot05.jpg_120px-spe_screenshot05.jpg)](offline_stub)
-* [![spe screenshot06.jpg](_wikidata_images_thumb_7_76_spe_screenshot06.jpg_120px-spe_screenshot06.jpg)](offline_stub)
-* [![spe screenshot07.jpg](_wikidata_images_thumb_b_b8_spe_screenshot07.jpg_120px-spe_screenshot07.jpg)](offline_stub)
-* [![spe screenshot08.jpg](_wikidata_images_thumb_7_72_spe_screenshot08.jpg_120px-spe_screenshot08.jpg)](offline_stub)
-* [![spe screenshot09.jpg](_wikidata_images_thumb_9_91_spe_screenshot09.jpg_120px-spe_screenshot09.jpg)](offline_stub)
-* [![spe screenshot10.jpg](_wikidata_images_thumb_e_eb_spe_screenshot10.jpg_120px-spe_screenshot10.jpg)](offline_stub)
-* [![spe screenshot11.jpg](_wikidata_images_thumb_2_21_spe_screenshot11.jpg_120px-spe_screenshot11.jpg)](offline_stub)
-* [![spe screenshot12.jpg](_wikidata_images_thumb_e_eb_spe_screenshot12.jpg_120px-spe_screenshot12.jpg)](offline_stub)
-* [![spe screenshot13.jpg](_wikidata_images_thumb_5_59_spe_screenshot13.jpg_120px-spe_screenshot13.jpg)](offline_stub)
-* [![spe screenshot14.jpg](_wikidata_images_thumb_8_87_spe_screenshot14.jpg_120px-spe_screenshot14.jpg)](offline_stub)
-* [![spe screenshot15.jpg](_wikidata_images_thumb_3_3c_spe_screenshot15.jpg_120px-spe_screenshot15.jpg)](offline_stub)
-* [![spe screenshot16.jpg](_wikidata_images_thumb_a_a9_spe_screenshot16.jpg_120px-spe_screenshot16.jpg)](offline_stub)
+* [![spe screenshot01.jpg](offline_stub)](offline_stub)
+* [![spe screenshot02.jpg](offline_stub)](offline_stub)
+* [![spe screenshot03.jpg](offline_stub)](offline_stub)
+* [![spe screenshot05.jpg](offline_stub)](offline_stub)
+* [![spe screenshot06.jpg](offline_stub)](offline_stub)
+* [![spe screenshot07.jpg](offline_stub)](offline_stub)
+* [![spe screenshot08.jpg](offline_stub)](offline_stub)
+* [![spe screenshot09.jpg](offline_stub)](offline_stub)
+* [![spe screenshot10.jpg](offline_stub)](offline_stub)
+* [![spe screenshot11.jpg](offline_stub)](offline_stub)
+* [![spe screenshot12.jpg](offline_stub)](offline_stub)
+* [![spe screenshot13.jpg](offline_stub)](offline_stub)
+* [![spe screenshot14.jpg](offline_stub)](offline_stub)
+* [![spe screenshot15.jpg](offline_stub)](offline_stub)
+* [![spe screenshot16.jpg](offline_stub)](offline_stub)
 
 ## Compatibility Data for Non-Owners
 

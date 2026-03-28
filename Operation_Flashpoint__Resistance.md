@@ -1,6 +1,6 @@
 Category: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
 
-[![OFP RES Cover.jpg](_wikidata_images_thumb_e_ed_OFP_RES_Cover.jpg_250px-OFP_RES_Cover.jpg)](offline_stub)
+[![OFP RES Cover.jpg](offline_stub)](offline_stub)
 
 ### Introduction
 
@@ -14,10 +14,10 @@ The character of James Gastovski makes a return in this story. He and Troska ser
 
 ### Gallery
 
-* [![ofpr screenshot 1.jpg](_wikidata_images_thumb_1_18_ofpr_screenshot_1.jpg_160px-ofpr_screenshot_1.jpg)](offline_stub)
-* [![ofpr screenshot 2.jpg](_wikidata_images_thumb_a_ac_ofpr_screenshot_2.jpg_160px-ofpr_screenshot_2.jpg)](offline_stub)
-* [![ofpr screenshot 3.jpg](_wikidata_images_thumb_a_ae_ofpr_screenshot_3.jpg_160px-ofpr_screenshot_3.jpg)](offline_stub)
-* [![ofpr screenshot 4.jpg](_wikidata_images_thumb_8_87_ofpr_screenshot_4.jpg_160px-ofpr_screenshot_4.jpg)](offline_stub)
+* [![ofpr screenshot 1.jpg](offline_stub)](offline_stub)
+* [![ofpr screenshot 2.jpg](offline_stub)](offline_stub)
+* [![ofpr screenshot 3.jpg](offline_stub)](offline_stub)
+* [![ofpr screenshot 4.jpg](offline_stub)](offline_stub)
 
 ### Getting Started
 

@@ -1,4 +1,4 @@
-(Redirected from [ArmA2-update-generic](index "ArmA2-update-generic"))  
+(Redirected from [ArmA2-update-generic](offline_stub "ArmA2-update-generic"))  
 
 Category: [Arma 2: Windows Error Reporting](offline_stub "Category:Arma 2: Windows Error Reporting")
 

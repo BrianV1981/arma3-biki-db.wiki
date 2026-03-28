@@ -1,4 +1,4 @@
-(Redirected from [User Interface Editor (Arma 2)](index "User Interface Editor (Arma 2)"))  
+(Redirected from [User Interface Editor (Arma 2)](offline_stub "User Interface Editor (Arma 2)"))  
 
 Category: [GUI Topics](offline_stub "Category:GUI Topics")
 
@@ -24,7 +24,7 @@ Place the Functions module in editor and during game, execute the following code
 * GUI Editor is transferring data to and from game by copying to clipboard. To load some interface, simply copy it (`Ctrl` + `C`) and import it in game (`Ctrl` + `L`).
 * Same way, when exporting, result is again copied to clipboard and you can paste it (`Ctrl` + `V`) anywhere you need.
 * When GUI Editor is started, it automatically tries to load content from clipboard.
-* Custom params (`Ctrl` + ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button")) are params which are exported, but their effects cannot be seen in editor itself.
+* Custom params (`Ctrl` + ![Right Mouse Button](offline_stub "Right Mouse Button")) are params which are exported, but their effects cannot be seen in editor itself.
   + If you define some param which is already set by classic editing (idc, text, position ...), custom param will have larger priority.
 
 ## Controls
@@ -76,16 +76,16 @@ Following variants determine in what format the element position will be saved
 
 ## Control Panels
 
-* [![Workspace](_wikidata_images_thumb_e_e5_gui_workspace.jpg_120px-gui_workspace.jpg)](offline_stub "Workspace")
+* [![Workspace](offline_stub)](offline_stub "Workspace")
 
   Workspace
-* [![Edit Element](_wikidata_images_thumb_4_42_gui_element_edit.jpg_120px-gui_element_edit.jpg)](offline_stub "Edit Element")
+* [![Edit Element](offline_stub)](offline_stub "Edit Element")
 
   Edit Element
-* [![Edit Element Custom Params](_wikidata_images_thumb_b_bc_gui_element_edit_custom.jpg_120px-gui_element_edit_custom.jpg)](offline_stub "Edit Element Custom Params")
+* [![Edit Element Custom Params](offline_stub)](offline_stub "Edit Element Custom Params")
 
   Edit Element Custom Params
-* [![Exported Dialog](_wikidata_images_thumb_1_13_gui_export.jpg_120px-gui_export.jpg)](offline_stub "Exported Dialog")
+* [![Exported Dialog](offline_stub)](offline_stub "Exported Dialog")
 
   Exported Dialog
 

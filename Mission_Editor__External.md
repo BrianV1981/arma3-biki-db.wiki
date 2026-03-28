@@ -1,4 +1,4 @@
-(Redirected from [Mission Editor: External](index "Mission Editor: External"))  
+(Redirected from [Mission Editor: External](offline_stub "Mission Editor: External"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
@@ -6,7 +6,7 @@ Category: [2D Editor](offline_stub "Category:2D Editor")
 
 ## Mission Folder
 
-[![](_wikidata_images_thumb_2_24_editor_folder.jpg_300px-editor_folder.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Mission folder with the most common files
 
@@ -45,7 +45,7 @@ Within the mission folder, you can create as many subfolders as desired. As path
 
 ## Files
 
-[![](_wikidata_images_thumb_0_04_editor_folder_mission.jpg_300px-editor_folder_mission.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Example of mission.sqm
 
@@ -53,7 +53,7 @@ Example of mission.sqm
 
 *Main article: [Mission.sqm](Mission.sqm "Mission.sqm")*
 
-[![](_wikidata_images_thumb_3_3d_editor_folder_description.jpg_300px-editor_folder_description.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Example of Description.ext
 
@@ -61,7 +61,7 @@ Example of Description.ext
 
 *Main article: [Description.ext](Description.ext "Description.ext")*
 
-[![](_wikidata_images_thumb_a_a9_editor_folder_init.jpg_300px-editor_folder_init.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Example of an *.sqf file
 
@@ -71,7 +71,7 @@ Example of an *.sqf file
 
 External script files are executed by filename, so they can have any filename the author chooses. There are however several special [Event Scripts](Event_Scripts "Event Scripts") that are automatically executed by the game engine at certain times during the mission.
 
-[![](_wikidata_images_thumb_5_52_editor_folder_fsm.jpg_300px-editor_folder_fsm.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Example of an *.fsm file
 
@@ -79,7 +79,7 @@ Example of an *.fsm file
 
 *Main article: [FSM](FSM "FSM")*
 
-[![](_wikidata_images_thumb_c_c4_editor_folder_overview.jpg_300px-editor_folder_overview.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Example of overview.html
 

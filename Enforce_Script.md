@@ -1,8 +1,8 @@
-(Redirected from [Enforce Script](index "Enforce Script"))  
+(Redirected from [Enforce Script](offline_stub "Enforce Script"))  
 
 Category: [Projects](offline_stub "Category:Projects")
 
-[![enfusion symbol.png](/wikidata/images/thumb/b/bc/enfusion_symbol.png/400px-enfusion_symbol.png)](offline_stub)
+[![enfusion symbol.png](offline_stub)](offline_stub)
 
 Enfusion is an engine currently (2023) in development by [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") in order to replace [Real Virtuality](Real_Virtuality "Real Virtuality") as their common base for future games.
 As of 2019, Bohemia Interactive assigned most of its development teams to this project[[1]](#cite-note-devblog-1).
@@ -45,7 +45,7 @@ The Enforce Script language is used by the following games:
 
 #### Documentation
 
-* DayZ: [DayZ:Enforce Script Syntax](DayZ_Enforce_Script_Syntax "DayZ:Enforce Script Syntax")
+* DayZ: [DayZ:Enforce Script Syntax](offline_stub "DayZ:Enforce Script Syntax")
 * Arma Reforger: [Scripting](offline_stub "Category:Arma Reforger/Modding/Scripting")
 
 ## Images
@@ -55,22 +55,22 @@ The Enforce Script language is used by the following games:
 The below images were taken on January 22nd 2021 and released as puzzle pieces among various official communications.
 Reddit user [Kadava](https://www.reddit.com/user/Kadava/) (amongst [others](https://www.reddit.com/r/arma/comments/mi16ed/enfusion_puzzle_with_the_new_image_from_the_april/)) collected them and assembled them on Reddit over time[[7]](#cite-note-7)[[8]](#cite-note-8).
 
-* [![First puzzle](/wikidata/images/thumb/3/3a/enfusion_puzzle-result-1.png/200px-enfusion_puzzle-result-1.png)](offline_stub "First puzzle")
+* [![First puzzle](offline_stub)](offline_stub "First puzzle")
 
   First puzzle
-* [![Second puzzle](/wikidata/images/thumb/1/1a/enfusion_puzzle-result-2.png/200px-enfusion_puzzle-result-2.png)](offline_stub "Second puzzle")
+* [![Second puzzle](offline_stub)](offline_stub "Second puzzle")
 
   Second puzzle
-* [![Third puzzle](/wikidata/images/thumb/0/04/enfusion_puzzle-result-3.png/200px-enfusion_puzzle-result-3.png)](offline_stub "Third puzzle")
+* [![Third puzzle](offline_stub)](offline_stub "Third puzzle")
 
   Third puzzle
-* [![Fourth puzzle](/wikidata/images/thumb/8/8a/enfusion_puzzle-result-4.png/200px-enfusion_puzzle-result-4.png)](offline_stub "Fourth puzzle")
+* [![Fourth puzzle](offline_stub)](offline_stub "Fourth puzzle")
 
   Fourth puzzle
-* [![Fifth puzzle](/wikidata/images/thumb/d/d6/enfusion_puzzle-result-5.png/200px-enfusion_puzzle-result-5.png)](offline_stub "Fifth puzzle")
+* [![Fifth puzzle](offline_stub)](offline_stub "Fifth puzzle")
 
   Fifth puzzle
-* [![Sixth puzzle](/wikidata/images/thumb/7/78/enfusion_puzzle-result-6.png/200px-enfusion_puzzle-result-6.png)](offline_stub "Sixth puzzle")
+* [![Sixth puzzle](offline_stub)](offline_stub "Sixth puzzle")
 
   Sixth puzzle
 
@@ -78,12 +78,12 @@ Reddit user [Kadava](https://www.reddit.com/user/Kadava/) (amongst [others](http
 
 From <https://enfusionengine.com/>
 
-* [![enfusion website-wip-5.png](/wikidata/images/thumb/6/68/enfusion_website-wip-5.png/120px-enfusion_website-wip-5.png)](offline_stub)
-* [![enfusion website-wip-6.png](/wikidata/images/thumb/1/15/enfusion_website-wip-6.png/120px-enfusion_website-wip-6.png)](offline_stub)
-* [![enfusion website-wip-8.png](/wikidata/images/thumb/b/b2/enfusion_website-wip-8.png/120px-enfusion_website-wip-8.png)](offline_stub)
-* [![enfusion website-wip-7.png](/wikidata/images/thumb/0/01/enfusion_website-wip-7.png/120px-enfusion_website-wip-7.png)](offline_stub)
-* [![enfusion website-wip-10.png](/wikidata/images/thumb/2/2e/enfusion_website-wip-10.png/120px-enfusion_website-wip-10.png)](offline_stub)
-* [![enfusion website-wip-11.png](/wikidata/images/thumb/b/b9/enfusion_website-wip-11.png/120px-enfusion_website-wip-11.png)](offline_stub)
+* [![enfusion website-wip-5.png](offline_stub)](offline_stub)
+* [![enfusion website-wip-6.png](offline_stub)](offline_stub)
+* [![enfusion website-wip-8.png](offline_stub)](offline_stub)
+* [![enfusion website-wip-7.png](offline_stub)](offline_stub)
+* [![enfusion website-wip-10.png](offline_stub)](offline_stub)
+* [![enfusion website-wip-11.png](offline_stub)](offline_stub)
 
 ## Videos
 

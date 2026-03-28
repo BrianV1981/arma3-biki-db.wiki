@@ -1,6 +1,6 @@
 Category: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
-[![hotshotslogo.png](/wikidata/images/8/8e/hotshotslogo.png)](offline_stub)
+[![hotshotslogo.png](offline_stub)](offline_stub)
 
 | Hotshots  [hotshotslogo.png](offline_stub) |
 | --- |

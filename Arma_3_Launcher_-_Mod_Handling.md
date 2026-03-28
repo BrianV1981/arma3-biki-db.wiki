@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Launcher - Mod Handling](index "Arma 3 Launcher - Mod Handling"))
+(Redirected from [Arma 3 Launcher - Mod Handling](offline_stub "Arma 3 Launcher - Mod Handling"))
 
 This page presents description of mod handling by [Arma 3 Launcher](Arma_3_Launcher "Arma 3 Launcher").
 
@@ -26,7 +26,7 @@ All downloads are handled by the Steam Client. When downloading updates for mult
 
 **Mods Tab**
 
-[![Arma3LauncherModsTab.png](_wikidata_images_thumb_3_31_Arma3LauncherModsTab.png_250px-Arma3LauncherModsTab.png)](offline_stub)
+[![Arma3LauncherModsTab.png](offline_stub)](offline_stub)
 
 The Mods tab is together with News, Parameters and Battleye one of the main tabs in Launcher.
 
@@ -44,7 +44,7 @@ The Mods tab is together with News, Parameters and Battleye one of the main tabs
 
 **Mod Info**
 
-[![Arma3LauncherModInfo.png](_wikidata_images_thumb_d_d5_Arma3LauncherModInfo.png_250px-Arma3LauncherModInfo.png)](offline_stub)
+[![Arma3LauncherModInfo.png](offline_stub)](offline_stub)
 
 The Mod Info presents detailed info about a mod and is opened after click on any mod in the list of mods.
 

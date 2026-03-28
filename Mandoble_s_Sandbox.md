@@ -1,4 +1,4 @@
-< [Mandoble](offline_stub "User:Mandoble")(Redirected from [Mandoble's Sandbox](index "Mandoble's Sandbox"))  
+< [Mandoble](offline_stub "User:Mandoble")(Redirected from [Mandoble's Sandbox](offline_stub "Mandoble's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

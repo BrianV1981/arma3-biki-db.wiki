@@ -1,4 +1,4 @@
-[![Banner biki.jpg](_wikidata_images_2_25_Banner_biki.jpg)](offline_stub)
+[![Banner biki.jpg](offline_stub)](offline_stub)
 
 # VI. How to convert missions and share
 
@@ -18,7 +18,7 @@ In your OAC folder you find a folder called powerGREP configs:
    (**arma_convert_description_2._removeSemicolonAtTheEndOfLine_in_everyLineNonMeantToBe.pga**).
 9. Test your mission/campaign ingame and fix any remaining errors.
 
-   [![](_wikidata_images_thumb_1_15_Oac_powergrep_tut.jpg_600px-Oac_powergrep_tut.jpg)](offline_stub)
+   [![](offline_stub)](offline_stub)
 
    OAC powerGREP tutorial
 

@@ -125,7 +125,7 @@ specularPower = 40;
 
 Also called **Glossiness**. Defines how sharp the hot-spot will be. Some shaders use IRRADIANCE TABLE instead of this value.
 
-[![MaterialSettings.jpg](_wikidata_images_b_b1_MaterialSettings.jpg)](offline_stub)
+[![MaterialSettings.jpg](offline_stub)](offline_stub)
 
 ⓘ
 

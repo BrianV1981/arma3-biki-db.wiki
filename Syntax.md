@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [Syntax](index "Syntax"))
+(Redirected from [Syntax](offline_stub "Syntax"))
 
 A **syntax** is a set of rules for the layout of scripting code. It ensures that the game engine can read and understand the code by defining its rules and [Control Structures](Control_Structures "Control Structures").
 
@@ -10,7 +10,7 @@ Syntax game support
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [SQF Syntax](SQF_Syntax "SQF Syntax") | Unchecked | Checked | | | | | | Unchecked | | |
 | [SQS Syntax](SQS_Syntax "SQS Syntax") | Checked | | | | | | | Unchecked | | |
-| [Enforce](DayZ_Enforce_Script_Syntax "DayZ:Enforce Script Syntax") [Script](Arma_Reforger_Enforce_Script_Syntax "Arma Reforger:Enforce Script Syntax") | Unchecked | | | | | | | Checked | | |
+| [Enforce](offline_stub "DayZ:Enforce Script Syntax") [Script](offline_stub "Arma Reforger:Enforce Script Syntax") | Unchecked | | | | | | | Checked | | |
 
 ## Pages in category "Syntax"
 
@@ -26,8 +26,8 @@ The following 14 pages are in this category, out of 14 total.
 
 ### E
 
-* [DayZ:Enforce Script Syntax](DayZ_Enforce_Script_Syntax "DayZ:Enforce Script Syntax")
-* [Arma Reforger:Enforce Script Syntax](Arma_Reforger_Enforce_Script_Syntax "Arma Reforger:Enforce Script Syntax")
+* [DayZ:Enforce Script Syntax](offline_stub "DayZ:Enforce Script Syntax")
+* [Arma Reforger:Enforce Script Syntax](offline_stub "Arma Reforger:Enforce Script Syntax")
 * [Expression](Expression "Expression")
 
 ### I

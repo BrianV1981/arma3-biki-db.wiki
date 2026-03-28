@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -22,7 +22,7 @@ Parameters:
 
     ⚠
 
-    Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") the file name can start with a leading backslash **\**a3\....  
+    Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") the file name can start with a leading backslash **\**a3\....  
     However a leading backslash must **not** be used for an **addon** sound file.
 :   soundSource: [Object](Object "Object") - the object emitting the sound. If *soundPosition* below is specified this parameter is ignored
 :   isInside: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) - [true](true "true") to simulate a sound played inside a building or similar
@@ -43,17 +43,17 @@ Parameters:
     * 2.0 → Chipmunks
 :   distance: [Number](Number "Number") - (Optional, default 0) how far the sound is audible, in meters. 0 means no maximum distance
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 :   offset: [Number](Number "Number") - (Optional, default 0) offset in seconds. Same as with [playMusic](playMusic "playMusic") (ignored if sound is set to play repeatedly, see 'loop')
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 :   local: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) if [true](true "true") the sound will not be broadcast over network
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 :   loop: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) if [true](true "true") the sound will repeat indefinitely. In MP, requires 'local' to be set to [true](true "true"). Use [stopSound](stopSound "stopSound") to stop.
 
 Return Value:
-:   [Number](Number "Number") - id of the sound (0..65535) (was [Nothing](Nothing "Nothing") before [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12"))
+:   [Number](Number "Number") - id of the sound (0..65535) (was [Nothing](Nothing "Nothing") before [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12"))
 
 ### Examples
 

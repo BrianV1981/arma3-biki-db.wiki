@@ -350,7 +350,7 @@ To eliminate even the slightest trace of these problems, download the version 1.
 
 ## 3D Spotlight's OFP Tweak Guide.
 
-[3D Spotlight](http://www.3dspotlight.com/), a PC hardware resource WEB site, has introduced a fantastic [OFP Tweak Guide](http://www.3dspotlight.com/tweaks/opflashpoint/index.shtml), by [Thomas McGuire](mailto:thomas@3dspotlight.com). The guide will give you a detailed rundown on all of the regular and advanced settings available in the OFP preferences program and the OPTIONS settings, accessed from OFP's main menu. If you've always wanted to know what the GEOMETRY PERFORMANCE, AUTO DROP-DOWN and OBJECTS LOD settings were for, this is the place to go!
+[3D Spotlight](http://www.3dspotlight.com/), a PC hardware resource WEB site, has introduced a fantastic [OFP Tweak Guide](http://www.3dspotlight.com/tweaks/opflashpoint/index.shtml), by [Thomas McGuire](offline_stub). The guide will give you a detailed rundown on all of the regular and advanced settings available in the OFP preferences program and the OPTIONS settings, accessed from OFP's main menu. If you've always wanted to know what the GEOMETRY PERFORMANCE, AUTO DROP-DOWN and OBJECTS LOD settings were for, this is the place to go!
 
 OFP player Mister Frag does, however, have quite a few notes about the tweak guide:
 

@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [All Arma Commands Pages](index "All Arma Commands Pages"))
+(Redirected from [All Arma Commands Pages](offline_stub "All Arma Commands Pages"))
 
 | [Real Virtuality](Real_Virtuality "Real Virtuality") Scripting Commands | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

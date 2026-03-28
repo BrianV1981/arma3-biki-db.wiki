@@ -1,4 +1,4 @@
-< [Donnervogel](offline_stub "User:Donnervogel")(Redirected from [Donnervogel's Sandbox](index "Donnervogel's Sandbox"))  
+< [Donnervogel](offline_stub "User:Donnervogel")(Redirected from [Donnervogel's Sandbox](offline_stub "Donnervogel's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
@@ -8,7 +8,7 @@ It is your personal place to experiment with wiki code, keep notes, and to store
 
 Feel free to change, replace, or delete whatever is in here.
 
-Please keep in mind to follow the rules you can find in the  [Guidelines](Bohemia_Interactive_Community_Guidelines "Bohemia Interactive Community:Guidelines"), especially sign your comments with ~~~~ and write in English only. [Donnervogel](offline_stub "User:Donnervogel") 05:24, 2 March 2007 (CET)
+Please keep in mind to follow the rules you can find in the  [Guidelines](offline_stub "Bohemia Interactive Community:Guidelines"), especially sign your comments with ~~~~ and write in English only. [Donnervogel](offline_stub "User:Donnervogel") 05:24, 2 March 2007 (CET)
 
 Testitest:
 

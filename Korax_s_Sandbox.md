@@ -1,4 +1,4 @@
-< [Korax](offline_stub "User:Korax")(Redirected from [Korax's Sandbox](index "Korax's Sandbox"))  
+< [Korax](offline_stub "User:Korax")(Redirected from [Korax's Sandbox](offline_stub "Korax's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

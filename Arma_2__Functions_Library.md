@@ -2,7 +2,7 @@ Categories: [Functions Library](offline_stub "Category:Functions Library")[Arma 
 
 **Function Library** is pack of script functions available from anywhere in game.
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](offline_stub)](offline_stub "Arma 3")
 
 This page is mainly **Arma 2** related, for **Arma 3** visit [Arma 3: Functions Library](Arma_3__Functions_Library "Arma 3: Functions Library")
 

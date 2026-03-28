@@ -1,8 +1,8 @@
-(Redirected from [Arma 3 Sound](index "Arma 3 Sound"))  
+(Redirected from [Arma 3 Sound](offline_stub "Arma 3 Sound"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 
-[![A3 SoundMainScheme.jpg](_wikidata_images_4_4c_A3_SoundMainScheme.jpg)](offline_stub)
+[![A3 SoundMainScheme.jpg](offline_stub)](offline_stub)
 
 ## General Sound Configuration
 

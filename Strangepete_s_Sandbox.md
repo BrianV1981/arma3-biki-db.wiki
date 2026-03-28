@@ -1,10 +1,10 @@
-< [Strangepete](offline_stub "User:Strangepete")(Redirected from [Strangepete's Sandbox](index "Strangepete's Sandbox"))  
+< [Strangepete](offline_stub "User:Strangepete")(Redirected from [Strangepete's Sandbox](offline_stub "Strangepete's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
 ⓘ
 
-Some years later… we have our very own [SQFHighlighter](Extension_SQFHighlighter "Extension:SQFHighlighter") :-) - [Lou Montana](offline_stub "User:Lou Montana") ([talk](User_talk_Lou_Montana "User talk:Lou Montana")) 22:24, 9 July 2023 (CEST)
+Some years later… we have our very own [SQFHighlighter](offline_stub "Extension:SQFHighlighter") :-) - [Lou Montana](offline_stub "User:Lou Montana") ([talk](offline_stub "User talk:Lou Montana")) 22:24, 9 July 2023 (CEST)
 
 just learned about <syntaxhighlight> and geSHi Extension: <http://www.mediawiki.org/wiki/Extension:SyntaxHighlight_GeSHi>
 
@@ -36,7 +36,7 @@ based off submission on mediaWiki: <http://www.mediawiki.org/wiki/Extension_talk
 
 some Template ideas (using language 'c'):
 
-[![Best Practice](/wikidata/images/thumb/c/c0/Ico_ok.png/22px-Ico_ok.png)](offline_stub "Best Practice")
+[![Best Practice](offline_stub)](offline_stub "Best Practice")
 
 Good Practice:
 
@@ -49,7 +49,7 @@ if ( [[isServer]] ) then {
 };
 ```
 
-[![Bad Practice](/wikidata/images/thumb/f/f6/Ico_none.png/22px-Ico_none.png)](offline_stub "Bad Practice")
+[![Bad Practice](offline_stub)](offline_stub "Bad Practice")
 
 Bad Practice:
 
@@ -64,7 +64,7 @@ if ( [[isServer]] ) then {
 
 I think i prefer this:
 
-[![Best Practice](/wikidata/images/thumb/c/c0/Ico_ok.png/22px-Ico_ok.png)](offline_stub "Best Practice")
+[![Best Practice](offline_stub)](offline_stub "Best Practice")
 
 Good Practice:
 
@@ -77,7 +77,7 @@ if ( [[isServer]] ) then {
 };
 ```
 
-[![Bad Practice](/wikidata/images/thumb/f/f6/Ico_none.png/22px-Ico_none.png)](offline_stub "Bad Practice")
+[![Bad Practice](offline_stub)](offline_stub "Bad Practice")
 
 Bad Practice:
 
@@ -90,7 +90,7 @@ if ( [[isServer]] ) then {
 };
 ```
 
-[![Best Practice](/wikidata/images/thumb/c/c0/Ico_ok.png/22px-Ico_ok.png)](offline_stub "Best Practice")
+[![Best Practice](offline_stub)](offline_stub "Best Practice")
 
 Best Practice:
 
@@ -105,7 +105,7 @@ Maybe an explanation why, or a reference
 // or more code
 ```
 
-[![Bad Practice](/wikidata/images/thumb/f/ff/Stop_hand.png/25px-Stop_hand.png)](offline_stub "Bad Practice")
+[![Bad Practice](offline_stub)](offline_stub "Bad Practice")
 
 **Catastrophically Stupid:**
 

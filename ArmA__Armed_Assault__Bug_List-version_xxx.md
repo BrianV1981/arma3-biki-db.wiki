@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Armed Assault: Bug List-version xxx](index "ArmA: Armed Assault: Bug List-version xxx"))
+(Redirected from [ArmA: Armed Assault: Bug List-version xxx](offline_stub "ArmA: Armed Assault: Bug List-version xxx"))
 
 ⚠
 

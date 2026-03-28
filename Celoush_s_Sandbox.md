@@ -1,4 +1,4 @@
-< [Celoush](offline_stub "User:Celoush")(Redirected from [Celoush's Sandbox](index "Celoush's Sandbox"))  
+< [Celoush](offline_stub "User:Celoush")(Redirected from [Celoush's Sandbox](offline_stub "Celoush's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

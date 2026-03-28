@@ -131,7 +131,7 @@ Once you know what is what, you can understand your code better.
 
 ⚠
 
-**Please note:** Tests and benchmarks were done with the latest Arma 3 version at the time [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82") with **Tank DLC**. Game engine performance may have changed since.  
+**Please note:** Tests and benchmarks were done with the latest Arma 3 version at the time [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82") with **Tank DLC**. Game engine performance may have changed since.  
 Benchmark result in milliseconds (ms) is an average for **10000** iterations.
 
 ⓘ
@@ -503,7 +503,7 @@ _a [=](a___b) 1; _b [=](a___b) 2; _c [=](a___b) 3; _d [=](a___b) 4;
 <isNull> <objectParent> <player>; // 0.0013 ms
 <vehicle> <player> [==](a____b) <player>; // 0.0022 ms
 
-[![](_wikidata_images_thumb_9_9b_nearEntities_vs_nearestObjects.png_150px-nearEntities_vs_nearestObjects.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 nearEntities vs nearestObjects
 

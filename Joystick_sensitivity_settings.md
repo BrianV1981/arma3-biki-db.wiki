@@ -1,4 +1,4 @@
-(Redirected from [Joystick sensitivity settings](index "Joystick sensitivity settings"))  
+(Redirected from [Joystick sensitivity settings](offline_stub "Joystick sensitivity settings"))  
 
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 

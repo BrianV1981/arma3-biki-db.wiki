@@ -1,6 +1,6 @@
 Category: [ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![ArmA SAF Mod.jpg](_wikidata_images_8_8d_ArmA_SAF_Mod.jpg)](offline_stub)
+[![ArmA SAF Mod.jpg](offline_stub)](offline_stub)
 
 | Serbian Armed Forces Mod | |
 | --- | --- |
@@ -21,7 +21,7 @@ Category: [ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed
 
 * *Digitalni Maskirni Dezen Uniforme 03 / Digital Camouflage Pattern 03*
 
-[![](_wikidata_images_thumb_c_c1_Arma_SRB_units11.jpg_150px-Arma_SRB_units11.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 DMDU-03
 
@@ -33,7 +33,7 @@ DMDU-03
 
 * *Maskirni Dezen Uniforme 03 / Camouflage Pattern 03*
 
-[![](_wikidata_images_thumb_7_75_Arma_SRB_units3.jpg_150px-Arma_SRB_units3.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 MDU-03
 
@@ -45,7 +45,7 @@ MDU-03
 
 * *Maskirna Uniforma 93 / Camouflage Pattern 93*
 
-[![](_wikidata_images_thumb_a_ae_Arma_srb_units4.jpg_150px-Arma_srb_units4.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 M-93
 
@@ -67,11 +67,11 @@ M-93
 
 * *M-84*
 
-[![](_wikidata_images_thumb_2_28_ArmA_m84_srb.jpg_300px-ArmA_m84_srb.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 M-84
 
-[![](_wikidata_images_thumb_1_10_Arma_m84_srb2.jpg_300px-Arma_m84_srb2.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 M-84
 
@@ -99,7 +99,7 @@ M-84
 
 * *Vojska Republike Srpske / Bosnian Serbs Army*
 
-[![](_wikidata_images_thumb_0_01_Arma_srb_units3.jpg_300px-Arma_srb_units3.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 VRS
 
@@ -113,7 +113,7 @@ VRS
 
 * *Srpske Snage Bezbednosti / Serbian Security Forces*
 
-[![](_wikidata_images_thumb_4_4d_Arma_SRB_units5.jpg_300px-Arma_SRB_units5.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 SSB
 

@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.04") [1.04](offline_stub "Category:Introduced with Arma 3 version 1.04")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.04") [1.04](offline_stub "Category:Introduced with Arma 3 version 1.04")
 
 Hover & click on the images for description
 
@@ -11,7 +11,7 @@ Description:
 
     Avoid passing an empty string "" to this command as it will create a warning dialog:
 
-    [![Warning Message: Bad vehicle type](_wikidata_images_a_a5_a3_warning_badvehicletype.jpg)](offline_stub "Warning Message: Bad vehicle type")
+    [![Warning Message: Bad vehicle type](offline_stub)](offline_stub "Warning Message: Bad vehicle type")
 
     This message will show once per mission restart.
 
@@ -30,7 +30,7 @@ Parameters:
 Return Value:
 :   [Boolean](Boolean "Boolean")
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 ### Alternative Syntax
 
@@ -42,7 +42,7 @@ Parameters:
 :   item: [String](String "String")
 :   count: [Number](Number "Number")
 
-since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 :   ignoreSoldierMaxLoad: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to ignore 'soldierMaxLoad' param, container [maxLoad](maxLoad "maxLoad") is still counted.
 
 Return Value:

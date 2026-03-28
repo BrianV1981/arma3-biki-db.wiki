@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Vegetation P3D](index "Arma 3 Vegetation P3D"))  
+(Redirected from [Arma 3 Vegetation P3D](offline_stub "Arma 3 Vegetation P3D"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
@@ -154,7 +154,7 @@ model must contain:
 
 ### [ViewGeometry]
 
-[![Arma 3 Vegetation P3D geom.png](_wikidata_images_thumb_0_0d_Arma_3_Vegetation_P3D_geom.png_300px-Arma_3_Vegetation_P3D_geom.png)](offline_stub)
+[![Arma 3 Vegetation P3D geom.png](offline_stub)](offline_stub)
 
 Model which covers the view for AI. Is more complex than Geometry, but less than FireGeometry.
 

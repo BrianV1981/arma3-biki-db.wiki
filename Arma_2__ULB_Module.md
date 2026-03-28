@@ -5,28 +5,28 @@ Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules
 ### Usage
 
 1. Switch to ULB using **"ULB"** item in action menu
-2. ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") to 'fire' the laser
-3. When conditions are good (HUD in top left corner - AMMO > 0, ACC > 0), press `Ctrl` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") or action from menu to fire a missile from player's vehicle
+2. ![Left Mouse Button](offline_stub "Left Mouse Button") to 'fire' the laser
+3. When conditions are good (HUD in top left corner - AMMO > 0, ACC > 0), press `Ctrl` + ![Left Mouse Button](offline_stub "Left Mouse Button") or action from menu to fire a missile from player's vehicle
 
 ### Default Controls
 
 * "ULB" option in action menu - switch to ULB view
 * `NUM Enter ↵` - exit the ULB view
-* `Ctrl` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") - fire weapon from original helicopter
+* `Ctrl` + ![Left Mouse Button](offline_stub "Left Mouse Button") - fire weapon from original helicopter
 * `Q` - Up
 * `Y` - Down
 * `X` - Turn left
 * `C` - Turn right
 * `B` - Mark position
 
-* ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") in map - place new waypoint
-* `Ctrl` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") in map - add new waypoint to currently existing ones
+* ![Left Mouse Button](offline_stub "Left Mouse Button") in map - place new waypoint
+* `Ctrl` + ![Left Mouse Button](offline_stub "Left Mouse Button") in map - add new waypoint to currently existing ones
 
 ## Startup
 
 ### Editor Setup
 
-[![ULB.jpg](_wikidata_images_b_bf_ULB.jpg)](offline_stub)
+[![ULB.jpg](offline_stub)](offline_stub)
 
 1. **ULB manager** - module manager, can be found in *Modules (F7) -> ULB*.
 2. **ULB** - unit with parent `isULB = 1`. Multiple ULBs can be assigned to one manager, the latest has the greatest priority.

@@ -179,16 +179,16 @@ Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 | SPECIAL THANKS | |
 | Everybody at Bohemia Interactive Open Group Management All Internal and Closed Beta Testers The Arma 3 Modders and the whole amazing Community | |
 
-* [![french army liberation.jpg](_wikidata_images_thumb_8_89_french_army_liberation.jpg_120px-french_army_liberation.jpg)](offline_stub)
-* [![fw formation.jpg](_wikidata_images_thumb_e_e5_fw_formation.jpg_120px-fw_formation.jpg)](offline_stub)
-* [![german soldiers standing in formation.jpg](_wikidata_images_thumb_9_9a_german_soldiers_standing_in_formation.jpg_120px-german_soldiers_standing_in_formation.jpg)](offline_stub)
-* [![german soldiers surrendering.jpg](_wikidata_images_thumb_5_5e_german_soldiers_surrendering.jpg_120px-german_soldiers_surrendering.jpg)](offline_stub)
-* [![m4 76 final.jpg](_wikidata_images_thumb_6_61_m4_76_final.jpg_120px-m4_76_final.jpg)](offline_stub)
-* [![p47 prepartion.jpg](_wikidata_images_thumb_5_50_p47_prepartion.jpg_120px-p47_prepartion.jpg)](offline_stub)
-* [![plane dogfight.jpg](_wikidata_images_thumb_c_ce_plane_dogfight.jpg_120px-plane_dogfight.jpg)](offline_stub)
-* [![sherman on the move.jpg](_wikidata_images_thumb_e_e1_sherman_on_the_move.jpg_120px-sherman_on_the_move.jpg)](offline_stub)
-* [![us soldiers clearing trenches.jpg](_wikidata_images_thumb_2_27_us_soldiers_clearing_trenches.jpg_120px-us_soldiers_clearing_trenches.jpg)](offline_stub)
-* [![us soldiers relaxing.jpg](_wikidata_images_thumb_6_69_us_soldiers_relaxing.jpg_120px-us_soldiers_relaxing.jpg)](offline_stub)
+* [![french army liberation.jpg](offline_stub)](offline_stub)
+* [![fw formation.jpg](offline_stub)](offline_stub)
+* [![german soldiers standing in formation.jpg](offline_stub)](offline_stub)
+* [![german soldiers surrendering.jpg](offline_stub)](offline_stub)
+* [![m4 76 final.jpg](offline_stub)](offline_stub)
+* [![p47 prepartion.jpg](offline_stub)](offline_stub)
+* [![plane dogfight.jpg](offline_stub)](offline_stub)
+* [![sherman on the move.jpg](offline_stub)](offline_stub)
+* [![us soldiers clearing trenches.jpg](offline_stub)](offline_stub)
+* [![us soldiers relaxing.jpg](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Spearhead_1944_Credits&oldid=365191>"
 

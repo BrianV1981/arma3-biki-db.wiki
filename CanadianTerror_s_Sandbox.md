@@ -1,4 +1,4 @@
-< [CanadianTerror](offline_stub "User:CanadianTerror")(Redirected from [CanadianTerror's Sandbox](index "CanadianTerror's Sandbox"))  
+< [CanadianTerror](offline_stub "User:CanadianTerror")(Redirected from [CanadianTerror's Sandbox](offline_stub "CanadianTerror's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

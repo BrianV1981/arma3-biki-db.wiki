@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Multiplayer Squads](index "ArmA: Multiplayer Squads"))  
+(Redirected from [ArmA: Multiplayer Squads](offline_stub "ArmA: Multiplayer Squads"))  
 
 Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
 

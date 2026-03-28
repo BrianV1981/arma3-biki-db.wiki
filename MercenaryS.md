@@ -1,6 +1,6 @@
 Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
-[![MCY bannerS.png](_wikidata_images_1_16_MCY_bannerS.png)](offline_stub)
+[![MCY bannerS.png](offline_stub)](offline_stub)
 
 | MercenaryS [MCY]  [MCYlogo6clean pinkstars texture.png](offline_stub) |
 | --- |
@@ -27,11 +27,11 @@ The logo symbolises MCY in many ways. The inner section is formed by the letters
 
 ## [MCYlogo6clean pinkstars texture.png](offline_stub) Members
 
-[![](_wikidata_images_6_6b_MCY_ArmA_EU_map.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 MCY's members are spread across the European region. The map takes the present residences of all Armed Assault members into account.
 
-[![](_wikidata_images_2_25_Mcy_ranktree.png)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 The rank structure of MCY holds enlisted and officer ranks as equal, but with different tasks.
 
@@ -45,14 +45,14 @@ MCY has members from all over the European region: UK, Germany, Czech Republic, 
 The list will be updated soon, when we have our ARMA2 server up and running and see who of [MCY] is enjoying ARMA2!
 
 ***Officers***  
-[![UK](_wikidata_images_b_be_flag_uk.gif)](offline_stub "UK") BECKBOND (General)  
-[![Germany](_wikidata_images_3_3d_flag_germany.gif)](offline_stub "Germany") Frantic.bay (Colonel)  
-[![UK](_wikidata_images_b_be_flag_uk.gif)](offline_stub "UK") Jim Gun (Captain)
+[![UK](offline_stub)](offline_stub "UK") BECKBOND (General)  
+[![Germany](offline_stub)](offline_stub "Germany") Frantic.bay (Colonel)  
+[![UK](offline_stub)](offline_stub "UK") Jim Gun (Captain)
 
 ***Enlisted***  
-[![Norway](_wikidata_images_3_3e_flag_norway.gif)](offline_stub "Norway") Richard (Specialist)  
-[![Netherlands](_wikidata_images_4_46_flag_netherlands.gif)](offline_stub "Netherlands") alfa101 (Soldier)  
-[![Switzerland](_wikidata_images_2_2e_flag_switzerland.gif)](offline_stub "Switzerland") guerilla (Specialist)
+[![Norway](offline_stub)](offline_stub "Norway") Richard (Specialist)  
+[![Netherlands](offline_stub)](offline_stub "Netherlands") alfa101 (Soldier)  
+[![Switzerland](offline_stub)](offline_stub "Switzerland") guerilla (Specialist)
 
 The complete list of all mercenaries can be found [here.](http://www.mercenarys.co.uk)
 
@@ -84,7 +84,7 @@ The **[MCY] Map Making Team** started with its own mission projects back in the 
 
 ## [MCYlogo6clean pinkstars texture.png](offline_stub) Links
 
-[![](_wikidata_images_4_41_Mcy-banner-arma.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 MCY is one of the oldest clans in the community and has established a unique atmosphere and tradition. Only certain kinds of people have a chance of becoming MCY members.
 

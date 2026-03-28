@@ -81,7 +81,7 @@ Pressing `V` will cancel the camera view and return back to normal control.
 
 ### Using in Script
 
-Finally, once you have framed your shot, press the Fire key (`Ctrl` key in Operation Flashpoint or ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") in Arma).
+Finally, once you have framed your shot, press the Fire key (`Ctrl` key in Operation Flashpoint or ![Left Mouse Button](offline_stub "Left Mouse Button") in Arma).
 This stores the camera information in the clipboard. You can then press `Alt` + `↹ Tab` to return to the desktop, and paste the camera information into a text-editor such as Notepad using `Ctrl` + `V`.
 Text is also saved into the **clipboard.txt** file in OFP main directory.
 

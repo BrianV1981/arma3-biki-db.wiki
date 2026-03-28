@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [CfgGroups](index "CfgGroups"))
+(Redirected from [CfgGroups](offline_stub "CfgGroups"))
 
 ## Pages in category "CfgGroups"
 

@@ -1,4 +1,4 @@
-< [Lou Montana](offline_stub "User:Lou Montana")(Redirected from [Lou Montana's Sandbox](index "Lou Montana's Sandbox"))  
+< [Lou Montana](offline_stub "User:Lou Montana")(Redirected from [Lou Montana's Sandbox](offline_stub "Lou Montana's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

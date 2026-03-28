@@ -1,4 +1,4 @@
-(Redirected from [Ylands Codex Placing](index "Ylands Codex Placing"))
+(Redirected from [Ylands Codex Placing](offline_stub "Ylands Codex Placing"))
 
 Everything that you can put into your hotbar and activate can be placed into the world.
 

@@ -1,19 +1,19 @@
-(Redirected from [Lightpoint Tutorial](index "Lightpoint Tutorial"))  
+(Redirected from [Lightpoint Tutorial](offline_stub "Lightpoint Tutorial"))  
 
 Categories: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")[ArmA: Armed Assault: Tutorials](offline_stub "Category:ArmA: Armed Assault: Tutorials")[Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
-[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 ## Basics
 
 A **light source** is a non-physical object that shines a light. Its light does not cast shadows (only the sun or the moon can) and can go through walls. It can be of one of these two types:
 
 * A **light point** (glowing light source) is an all-directional light source, like a floating lightbulb, that emits light all around it.
-* A **light reflector**, much like projectors or vehicle headlights, is a beam-shaped light that was introduced in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") (see [this example below](#heli-spotlight)).
+* A **light reflector**, much like projectors or vehicle headlights, is a beam-shaped light that was introduced in [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") (see [this example below](#heli-spotlight)).
 
 Such light source is **[local](Multiplayer_Scripting#locality-multiplayer-scripting)** to the computer where the script has been called; one player could see a light in the dark while another would not have such light "object" created.
 
-[![](_wikidata_images_thumb_f_fa_lightpoint_redColor_blueAmbient.jpg_200px-lightpoint_redColor_blueAmbient.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Lightpoint with red colour, and blue ambient. Note how the red and blue hues mix to create purple.
 
@@ -67,19 +67,19 @@ _lightSource <setLightAmbient> [1, 1, 1]; // sets the colour applied to the surr
 
 For the flare to be visible, all the following values (use flare, size, visibility) must be defined and light colour [set by](#colour-2) [setLightColor](setLightColor "setLightColor") must not be [0,0,0].
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### Enable Flare
 
 _lightSource <setLightUseFlare> <true>;
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### Set Flare Size
 
 _lightSource <setLightFlareSize> 1; // in metre
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### Set Flare Visibility
 
@@ -95,13 +95,13 @@ _lightSource <setLightBrightness> 8;
 
 Does **not** work with #lightreflector - use [setLightIntensity](#set-intensity) instead.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### Set Intensity
 
 _lightSource <setLightIntensity> 3000;
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### Set Attenuation
 
@@ -111,19 +111,19 @@ _lightSource <setLightAttenuation> [0, 2, 4, 4, 0, 9, 10]; // [start, constant, 
 
 Formula is 1 / (constant + linear × dist + quadratic × dist × dist) - see [setLightAttenuation](setLightAttenuation "setLightAttenuation") for more information.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 ### Make Light Visible by Day
 
 _lightSource <setLightDayLight> <true>; // only for the light itself, not the flare
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### Set IR
 
 _lightSource <setLightIR> <true>;
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### Set Reflector Angles
 

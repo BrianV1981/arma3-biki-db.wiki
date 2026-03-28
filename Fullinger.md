@@ -9,7 +9,7 @@ Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:Arm
 | Website |
 | <http://www.fullinger.net> |
 
-[![Fullinger.png](_wikidata_images_a_a8_Fullinger.png)](offline_stub)
+[![Fullinger.png](offline_stub)](offline_stub)
 
 **Fullinger**
 is a crew which consists of two freaky OFP fans which already were there since the old OFP days under the name of *Nuova Famiglia* (in short NF). Fun is our middle of the BI univers!

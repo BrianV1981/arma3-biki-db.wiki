@@ -4,7 +4,7 @@ Eden Editor offers in-game tutorial system. By default, it contains tutorials fo
 
 Modders can add new tutorials and categories to describe their custom features. Whenever new tutorial is added, icon in top right will show red notification for player.
 
-[![3den tutorial.gif](_wikidata_images_b_b3_3den_tutorial.gif)](offline_stub)
+[![3den tutorial.gif](offline_stub)](offline_stub)
 
 ## Config
 

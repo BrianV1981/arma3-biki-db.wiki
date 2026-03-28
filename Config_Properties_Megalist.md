@@ -925,7 +925,7 @@ the blurCoef (default 0.5) specifies how blurry the result image is.
 
 If you leave this array empty or undefined, engine will use default values.
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ### thermalResolution[]
 
@@ -1421,7 +1421,7 @@ This array helps define Wheel (tire) traction when turning.
 
 This array creates a simple 3-point virtual graph of friction (2nd ) at different levels of longitudinal slip (1st ). The friction values are applied as a coefficient on ground friction values--values below 1 make the vehicle more slippery, while values over 1 give it extra traction. Typically a tire would have a friction peak somewhere in the middle of the slip axis with lower values on either side. (You will often find this not to be the case in BI configs, however, where they tend to set friction quite high at all slip levels--at least with tracked vehicles).
 
-[![PhysX-slip-graph.JPG](_wikidata_images_thumb_f_fb_PhysX-slip-graph.JPG_300px-PhysX-slip-graph.JPG)](offline_stub)
+[![PhysX-slip-graph.JPG](offline_stub)](offline_stub)
 
 [A](Arma_3_Cars_Config_Guidelines#tire-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicletiredata)
 
@@ -1433,7 +1433,7 @@ These two properties help define Wheel traction when turning.
 
 "latStiffX" & "latStiffY" describe "tire lateral stiffness". They create a simple virtual graph describing the tire's lateral (side-to-side) stiffness. Roughly speaking, higher values are supposed to create better turning ability.
 
-[![PhysX-stiffness-graph.JPG](_wikidata_images_thumb_8_87_PhysX-stiffness-graph.JPG_300px-PhysX-stiffness-graph.JPG)](offline_stub)
+[![PhysX-stiffness-graph.JPG](offline_stub)](offline_stub)
 
 [A](Arma_3__Cars_Config_Guidelines#tire-parameters-arma-3-cars-config-guidelines), [B](http://forums.bistudio.com/showthread.php?149027-Primer-for-new-vehicle-simulation&p=2493741&viewfull=1#post2493741), [C](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicletiredata)
 

@@ -1,8 +1,8 @@
-(Redirected from [Arma 3: AI Behavior](index "Arma 3: AI Behavior"))  
+(Redirected from [Arma 3: AI Behavior](offline_stub "Arma 3: AI Behavior"))  
 
 Category: [AI](offline_stub "Category:AI")
 
-[![](_wikidata_images_thumb_0_01_Behaviour_paths.gif_600px-Behaviour_paths.gif)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Difference in path between different behaviours
 

@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [BIS File Formats](index "BIS File Formats"))
+(Redirected from [BIS File Formats](offline_stub "BIS File Formats"))
 
 This category lists the different files one can encounter scripting or modding a [Real Virtuality](Real_Virtuality "Real Virtuality") game.
 

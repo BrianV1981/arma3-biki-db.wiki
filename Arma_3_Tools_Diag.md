@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Tools Diag](index "Arma 3 Tools Diag"))  
+(Redirected from [Arma 3 Tools Diag](offline_stub "Arma 3 Tools Diag"))  
 
 Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")
 

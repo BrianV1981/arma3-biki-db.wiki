@@ -1,4 +1,4 @@
-< [My Shortcoming](offline_stub "User:My Shortcoming")(Redirected from [My Shortcoming's Sandbox](index "My Shortcoming's Sandbox"))  
+< [My Shortcoming](offline_stub "User:My Shortcoming")(Redirected from [My Shortcoming's Sandbox](offline_stub "My Shortcoming's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

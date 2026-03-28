@@ -1,6 +1,6 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-(Redirected from [ArmA: Armed Assault: The AI](index "ArmA: Armed Assault: The AI"))
+(Redirected from [ArmA: Armed Assault: The AI](offline_stub "ArmA: Armed Assault: The AI"))
 
 ## Pages in category "AI"
 

@@ -1,4 +1,4 @@
-(Redirected from [Ylands Playground](index "Ylands Playground"))
+(Redirected from [Ylands Playground](offline_stub "Ylands Playground"))
 
 In the Playground you can play funny mini games with your friends and people from your country.
 

@@ -92,7 +92,7 @@ class Stage2
 };
 ```
 
-[![](_wikidata_images_b_bb_Arma_3_Trees_crown_selfshad.jpeg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Picture of parameters setup for values (0.3, 0.7) and (0.1, 0.6)
 
@@ -102,13 +102,13 @@ The effect simulates self-shadowing of the tree crown. Is important when shadow 
 
 ### Parameters per-pixel bleed LEVEL and SHIFT
 
-[![](_wikidata_images_b_b8_Arma_3_Trees_crown_soft.jpeg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Picture of parameters setup for values (0.0, 0.0) and (0.15, 0.15)
 
 Parameters are causing softening of the main light – shadows are softer. Effect is none for values (0.0, 0.0).
 
-[![](_wikidata_images_c_cb_Arma_3_Trees_crown_translucency.jpeg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Picture of the influence on the main light for parameters values (0.5, 0.5) a (0.45, 0.35)
 
@@ -116,7 +116,7 @@ Picture of the influence on the main light for parameters values (0.5, 0.5) a (0
 
 Translucency effect of the material by face normals.
 
-[![](_wikidata_images_d_d8_Arma_3_Trees_crown_AO.jpeg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Picture of parameters setup for values (0.3, 0.4) a (1.0, 0.5)
 
@@ -124,7 +124,7 @@ Picture of parameters setup for values (0.3, 0.4) a (1.0, 0.5)
 
 Parameters for tuning of the ambient occlusion map (alpha cahnnel in MCA texture). Values (0.1, 0.5) means ambient occlusion with no tuning.
 
-[![](_wikidata_images_a_af_Arma_3_Trees_crown_specular.jpeg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Specular from the main light and hemispheric light (sky) (specular color MUL factor for ambient 5x in the right picture)
 

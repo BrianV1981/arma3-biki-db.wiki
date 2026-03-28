@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 CfgVehicles Plane class config reference](index "Arma 3 CfgVehicles Plane class config reference"))  
+(Redirected from [Arma 3 CfgVehicles Plane class config reference](offline_stub "Arma 3 CfgVehicles Plane class config reference"))  
 
 Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 

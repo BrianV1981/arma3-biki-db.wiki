@@ -1,6 +1,6 @@
 Categories: [Arrays](offline_stub "Category:Arrays")[Introduced with Arma 3 version 0.74](offline_stub "Category:Introduced with Arma 3 version 0.74")
 
-[![](_wikidata_images_7_7a_treeview.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Tree View arrays in action
 

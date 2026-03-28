@@ -1,4 +1,4 @@
-< [Anno65](offline_stub "User:Anno65")(Redirected from [Anno65's Sandbox](index "Anno65's Sandbox"))  
+< [Anno65](offline_stub "User:Anno65")(Redirected from [Anno65's Sandbox](offline_stub "Anno65's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

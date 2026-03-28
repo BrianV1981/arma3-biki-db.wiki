@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -11,7 +11,7 @@ Description:
 
     ⓘ
 
-    This function is somewhat deprecated for custom endings since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") as [remote-executing](remoteExec "remoteExec") [BIS_fnc_endMission](BIS_fnc_endMission "BIS fnc endMission") allows for more options:
+    This function is somewhat deprecated for custom endings since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") as [remote-executing](remoteExec "remoteExec") [BIS_fnc_endMission](BIS_fnc_endMission "BIS fnc endMission") allows for more options:
 
     ["MyEnding", <true>, 3] <remoteExec> ["BIS_fnc_endMission", 0, <true>];
 

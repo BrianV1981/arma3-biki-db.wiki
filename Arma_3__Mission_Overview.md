@@ -14,9 +14,9 @@ The overview is visible in the following menus:
 
 ## Displayed Information
 
-[![A3 missionOverview.jpg](_wikidata_images_thumb_a_a9_A3_missionOverview.jpg_400px-A3_missionOverview.jpg)](offline_stub)
+[![A3 missionOverview.jpg](offline_stub)](offline_stub)
 
-[![A3 customMissionOverview.jpg](_wikidata_images_thumb_4_42_A3_customMissionOverview.jpg_400px-A3_customMissionOverview.jpg)](offline_stub)
+[![A3 customMissionOverview.jpg](offline_stub)](offline_stub)
 
 The overview consists of:
 

@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Dedicated Server v1.08.5169](index "ArmA: Dedicated Server v1.08.5169"))  
+(Redirected from [ArmA: Dedicated Server v1.08.5169](offline_stub "ArmA: Dedicated Server v1.08.5169"))  
 
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 

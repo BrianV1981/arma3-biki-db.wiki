@@ -1,4 +1,4 @@
-(Redirected from [Heliport](index "Heliport"))  
+(Redirected from [Heliport](offline_stub "Heliport"))  
 
 Category: [Take On Helicopters: Editor Modules](offline_stub "Category:Take On Helicopters: Editor Modules")
 

@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Tournaments](index "ArmA: Tournaments"))  
+(Redirected from [ArmA: Tournaments](offline_stub "ArmA: Tournaments"))  
 
 Category: [ArmA: Armed Assault: Tournaments](offline_stub "Category:ArmA: Armed Assault: Tournaments")
 

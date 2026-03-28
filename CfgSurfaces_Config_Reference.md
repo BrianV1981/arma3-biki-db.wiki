@@ -1,4 +1,4 @@
-(Redirected from [CfgSurfaces Config Reference](index "CfgSurfaces Config Reference"))  
+(Redirected from [CfgSurfaces Config Reference](offline_stub "CfgSurfaces Config Reference"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
@@ -27,7 +27,7 @@ access = 2; // ReadOnly
 
 #### AIAvoidStance
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 [Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Allows restricting the AI from entering prone with two levels of emphasis
 
 | Value | Description |

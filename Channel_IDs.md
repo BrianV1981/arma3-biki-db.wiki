@@ -22,7 +22,7 @@ In Arma 3, chat, radio, VON and markers all use the same channel ID system. Howe
 
 ## Colours
 
-[![xChat.jpg](_wikidata_images_1_13_xChat.jpg)](offline_stub)
+[![xChat.jpg](offline_stub)](offline_stub)
 
 <driver> <vehicle> <player> <sideChat> "sideChat";
 <driver> <vehicle> <player> <globalChat> "globalChat";

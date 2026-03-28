@@ -1,4 +1,4 @@
-[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.75") [1.75](offline_stub "Category:Introduced with Operation Flashpoint version 1.75")[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.75") [1.75](offline_stub "Category:Introduced with Operation Flashpoint version 1.75")[![ofpe logo.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 Hover & click on the images for description
 
@@ -43,9 +43,9 @@ See also:
 
 [Hoz](offline_stub "User:Hoz") - [c](offline_stub "Special:Contributions/Hoz")
 :   Posted on Aug 01, 2006 - 22:10 (UTC)
-:   [![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.75") [1.75](offline_stub "Category:Introduced with Operation Flashpoint version 1.75") To check object's id in the Mission Editor click on "Show IDs" and zoom in closely.  
-    [![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") You cannot _object <setPos> [-10000, 0 ,0]; terrain objects to get them out of the way, but you can use _object <setDamage> 1; to get trees or other flora out of the way.  
-    [![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08") This command is no longer available due to terrain data streaming, you need to use extended variant of [nearestObject](nearestObject "nearestObject") instead.
+:   [![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.75") [1.75](offline_stub "Category:Introduced with Operation Flashpoint version 1.75") To check object's id in the Mission Editor click on "Show IDs" and zoom in closely.  
+    [![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") You cannot _object <setPos> [-10000, 0 ,0]; terrain objects to get them out of the way, but you can use _object <setDamage> 1; to get trees or other flora out of the way.  
+    [![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08") This command is no longer available due to terrain data streaming, you need to use extended variant of [nearestObject](nearestObject "nearestObject") instead.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=object&oldid=325171>"
 

@@ -1,4 +1,4 @@
-(Redirected from [Resistance Rearmed](index "Resistance Rearmed"))  
+(Redirected from [Resistance Rearmed](offline_stub "Resistance Rearmed"))  
 
 Category: [ArmA: Armed Assault: Extensions](offline_stub "Category:ArmA: Armed Assault: Extensions")
 

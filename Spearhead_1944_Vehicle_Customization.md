@@ -14,13 +14,13 @@ In addition to that, each vehicle can have a custom *Vehicle Description* displa
 
 Lastly, each vehicle will have a *Vehicle Strength*. This value is calculated from the vehicles config *cost* property and set into relation of all vehicles that can be selected.
 
-* [![spe vehicle customization 0.jpg](_wikidata_images_thumb_8_8a_spe_vehicle_customization_0.jpg_120px-spe_vehicle_customization_0.jpg)](offline_stub)
-* [![spe vehicle customization 1.jpg](_wikidata_images_thumb_7_7c_spe_vehicle_customization_1.jpg_120px-spe_vehicle_customization_1.jpg)](offline_stub)
-* [![spe vehicle customization 2.jpg](_wikidata_images_thumb_3_3a_spe_vehicle_customization_2.jpg_120px-spe_vehicle_customization_2.jpg)](offline_stub)
-* [![spe vehicle customization 3.jpg](_wikidata_images_thumb_f_f7_spe_vehicle_customization_3.jpg_120px-spe_vehicle_customization_3.jpg)](offline_stub)
-* [![spe vehicle customization 4.jpg](_wikidata_images_thumb_4_4a_spe_vehicle_customization_4.jpg_120px-spe_vehicle_customization_4.jpg)](offline_stub)
-* [![spe vehicle customization 5.jpg](_wikidata_images_thumb_2_28_spe_vehicle_customization_5.jpg_120px-spe_vehicle_customization_5.jpg)](offline_stub)
-* [![spe vehicle customization 6.jpg](_wikidata_images_thumb_b_b4_spe_vehicle_customization_6.jpg_120px-spe_vehicle_customization_6.jpg)](offline_stub)
+* [![spe vehicle customization 0.jpg](offline_stub)](offline_stub)
+* [![spe vehicle customization 1.jpg](offline_stub)](offline_stub)
+* [![spe vehicle customization 2.jpg](offline_stub)](offline_stub)
+* [![spe vehicle customization 3.jpg](offline_stub)](offline_stub)
+* [![spe vehicle customization 4.jpg](offline_stub)](offline_stub)
+* [![spe vehicle customization 5.jpg](offline_stub)](offline_stub)
+* [![spe vehicle customization 6.jpg](offline_stub)](offline_stub)
 
 ## Setup
 

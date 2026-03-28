@@ -1,4 +1,4 @@
-< [Planck](offline_stub "User:Planck")(Redirected from [Planck's Sandbox](index "Planck's Sandbox"))  
+< [Planck](offline_stub "User:Planck")(Redirected from [Planck's Sandbox](offline_stub "Planck's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

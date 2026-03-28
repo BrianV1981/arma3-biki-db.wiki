@@ -1,4 +1,4 @@
-< [T80](offline_stub "User:T80")(Redirected from [T80's Sandbox](index "T80's Sandbox"))  
+< [T80](offline_stub "User:T80")(Redirected from [T80's Sandbox](offline_stub "T80's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

@@ -82,19 +82,19 @@ The National People’s Army was created on March 1 1956, six months after the f
 
 ## Gallery
 
-* [![Soldiers](_wikidata_images_thumb_e_e5_cwr2_nva_soldiers.jpg_120px-cwr2_nva_soldiers.jpg)](offline_stub "Soldiers")
+* [![Soldiers](offline_stub)](offline_stub "Soldiers")
 
   Soldiers
-* [![UAZ](_wikidata_images_thumb_6_62_cwr2_nva_uaz.jpg_120px-cwr2_nva_uaz.jpg)](offline_stub "UAZ")
+* [![UAZ](offline_stub)](offline_stub "UAZ")
 
   UAZ
-* [![T55](_wikidata_images_thumb_5_59_cwr2_nva_t55.jpg_120px-cwr2_nva_t55.jpg)](offline_stub "T55")
+* [![T55](offline_stub)](offline_stub "T55")
 
   T55
-* [![Soldiers in action](_wikidata_images_thumb_6_6f_cwr2_nva_soldier_field.jpg_120px-cwr2_nva_soldier_field.jpg)](offline_stub "Soldiers in action")
+* [![Soldiers in action](offline_stub)](offline_stub "Soldiers in action")
 
   Soldiers in action
-* [![T-72 attacks](_wikidata_images_thumb_0_0c_cwr2_nva_t72.jpg_120px-cwr2_nva_t72.jpg)](offline_stub "T-72 attacks")
+* [![T-72 attacks](offline_stub)](offline_stub "T-72 attacks")
 
   T-72 attacks
 

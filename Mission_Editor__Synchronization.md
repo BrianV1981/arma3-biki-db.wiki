@@ -1,8 +1,8 @@
-(Redirected from [Mission Editor: Synchronization](index "Mission Editor: Synchronization"))  
+(Redirected from [Mission Editor: Synchronization](offline_stub "Mission Editor: Synchronization"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](/wikidata/images/b/bb/icon_map_synchro.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Trigger synchronised to waypoint
 

@@ -1,8 +1,8 @@
-(Redirected from [Dialog Control Map](index "Dialog Control Map"))  
+(Redirected from [Dialog Control Map](offline_stub "Dialog Control Map"))  
 
 Category: [Disambiguation Pages](offline_stub "Category:Disambiguation Pages")
 
-![Disambiguation](_wikidata_images_6_69_Disambig.png "Disambiguation")
+![Disambiguation](offline_stub "Disambiguation")
 
 This [disambiguation page](offline_stub "Category:Disambiguation Pages") lists articles associated with the same title.
 

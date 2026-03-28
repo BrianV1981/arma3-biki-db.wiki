@@ -4,7 +4,7 @@ Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
 
 ## James Gastovski
 
-[![](_wikidata_images_9_96_Gastovski.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Major James Gastovski
 
@@ -12,7 +12,7 @@ After the loss of his friend [Victor Troska](Operation_Flashpoint__Resistance__M
 
 ## David Armstrong
 
-[![](_wikidata_images_c_c3_David_Armstrong.jpeg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 David Armstrong
 
@@ -38,7 +38,7 @@ He is the commanding officer of the U.S. forces in the Malden island chain and a
 
 ## General Guba
 
-[![](_wikidata_images_b_b3_Guba.JPG)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 General Aleksei Vasilii Guba
 

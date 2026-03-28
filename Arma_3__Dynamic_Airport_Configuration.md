@@ -24,7 +24,7 @@ Seeing that dynamic airport is a set of nodes, it is often difficult to determin
 Placing the airport in 3DEN allows to see its shape in the map view (2D map), as well it is rotation. However, in 3D it is basically invisible.
 This is an example of the airport shape with the configuration above (not rotated in 3DEN):
 
-[![ils old.jpg](_wikidata_images_4_42_ils_old.jpg)](offline_stub)
+[![ils old.jpg](offline_stub)](offline_stub)
 
 ## Airfield Parameters
 
@@ -58,7 +58,7 @@ ilsDirection [] = {sin(opposite of desired landing direction in degrees), sin(de
 * A series of X, Y co-ordinates (waypoints) used by AI to taxi on to the start of the runway.
 * Represented by red set of dots on the picture below
 
-[![airstripsmall.png](_wikidata_images_3_32_airstripsmall.png)](offline_stub)
+[![airstripsmall.png](offline_stub)](offline_stub)
 
 ## Aircraft Carrier Landing
 
@@ -111,7 +111,7 @@ class CfgVehicles
 };
 ```
 
-[![ils new.jpg](_wikidata_images_5_5a_ils_new.jpg)](offline_stub)
+[![ils new.jpg](offline_stub)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Dynamic_Airport_Configuration&oldid=363297>"
 

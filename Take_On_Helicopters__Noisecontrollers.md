@@ -1,6 +1,6 @@
 Category: [Take On Helicopters](offline_stub "Category:Take On Helicopters")
 
-[![tkoh noisecontrollers cover.jpg](_wikidata_images_thumb_2_28_tkoh_noisecontrollers_cover.jpg_250px-tkoh_noisecontrollers_cover.jpg)](offline_stub)
+[![tkoh noisecontrollers cover.jpg](offline_stub)](offline_stub)
 
 ### Introduction
 

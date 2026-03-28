@@ -1,4 +1,4 @@
-[![Cf-logo-text.png](_wikidata_images_a_a0_Cf-logo-text.png)](offline_stub)
+[![Cf-logo-text.png](offline_stub)](offline_stub)
 
 # Charlie Foxtrot: Virtual War
 

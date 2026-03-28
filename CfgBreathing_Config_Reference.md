@@ -1,4 +1,4 @@
-(Redirected from [CfgBreathing Config Reference](index "CfgBreathing Config Reference"))  
+(Redirected from [CfgBreathing Config Reference](offline_stub "CfgBreathing Config Reference"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 

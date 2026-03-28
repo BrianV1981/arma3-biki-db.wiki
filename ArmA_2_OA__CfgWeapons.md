@@ -1,4 +1,4 @@
-(Redirected from [ArmA 2 OA: CfgWeapons](index "ArmA 2 OA: CfgWeapons"))
+(Redirected from [ArmA 2 OA: CfgWeapons](offline_stub "ArmA 2 OA: CfgWeapons"))
 
 * See [Arma 2:OA and DLC Weapons](Arma_2_OA_and_DLC_Weapons "Arma 2:OA and DLC Weapons")
 * See [Arma 2: Weapons](Arma_2__Weapons "Arma 2: Weapons")

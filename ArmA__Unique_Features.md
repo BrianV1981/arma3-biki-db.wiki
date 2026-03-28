@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Unique Features](index "ArmA: Unique Features"))  
+(Redirected from [ArmA: Unique Features](offline_stub "ArmA: Unique Features"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 

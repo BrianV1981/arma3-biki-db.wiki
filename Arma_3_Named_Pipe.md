@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Named Pipe](index "Arma 3 Named Pipe"))  
+(Redirected from [Arma 3 Named Pipe](offline_stub "Arma 3 Named Pipe"))  
 
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 

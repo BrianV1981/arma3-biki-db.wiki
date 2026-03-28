@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Sound: ExampleConfig](index "Arma 3 Sound: ExampleConfig"))  
+(Redirected from [Arma 3 Sound: ExampleConfig](offline_stub "Arma 3 Sound: ExampleConfig"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 

@@ -2,7 +2,7 @@ Categories: [Carrier Command: Gaea Mission: Official Tools](offline_stub "Catego
 
 ## Basis of Terrain
 
-[![](_wikidata_images_6_63_TerrainBasics1.jpg)](offline_stub)
+[![](offline_stub)](offline_stub)
 
 Block, Tile and Terrain.
 
@@ -30,7 +30,7 @@ The total resolution of texture in terrain is (4x4)x(2048x2048) texels, so it is
 
 There are three Global Textures
 
-[![TerrainBasics2.jpg](_wikidata_images_thumb_9_91_TerrainBasics2.jpg_256px-TerrainBasics2.jpg)](offline_stub)
+[![TerrainBasics2.jpg](offline_stub)](offline_stub)
 
 ### Normal Texture
 

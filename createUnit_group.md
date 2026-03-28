@@ -1,6 +1,6 @@
-(Redirected from [createUnit group](index "createUnit group"))
+(Redirected from [createUnit group](offline_stub "createUnit group"))
 
-[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.34") [1.34](offline_stub "Category:Introduced with Operation Flashpoint version 1.34")[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.34") [1.34](offline_stub "Category:Introduced with Operation Flashpoint version 1.34")[![ofpe logo.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](offline_stub)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
@@ -22,9 +22,9 @@ Description:
     | Unit's [side](side "side") | using a classname from a different side than the provided group will result in the unit itself being of a (config-defined) side inside a group of another side - see [Example 6](#example-6) for more information | using a classname from a different side than the provided group will result in the unit being of the same side as the provided group |
     | Other | the unit's init code will execute after a slight delay if the provided group is not local | this syntax does **not** return a reference to the created unit (see [Example 7](#example-7)) |
 
-    [![Armed Assault](_wikidata_images_thumb_e_ef_Logo_A1_black.png_48px-Logo_A1_black.png)](offline_stub "Armed Assault")
+    [![Armed Assault](offline_stub)](offline_stub "Armed Assault")
 
-    [![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.34") [1.34](offline_stub "Category:Introduced with Operation Flashpoint version 1.34") [![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00") This command was sometimes bugged in Operation Flashpoint or Armed Assault; an additional [join](join "join") may solve the problem.  
+    [![Logo A0.png](offline_stub)](offline_stub "Category:Introduced with Operation Flashpoint version 1.34") [1.34](offline_stub "Category:Introduced with Operation Flashpoint version 1.34") [![Logo A1 black.png](offline_stub)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00") This command was sometimes bugged in Operation Flashpoint or Armed Assault; an additional [join](join "join") may solve the problem.  
     However, some commands such as [setUnitPos](setUnitPos "setUnitPos") only work if run before the [join](join "join").
 
 Multiplayer:
@@ -138,7 +138,7 @@ See also:
 
 [oOKexOo](offline_stub "User:OOKexOo") - [c](offline_stub "Special:Contributions/oOKexOo")
 :   Posted on Dec 08, 2018 - 21:57 (UTC)
-:   Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.86") [1.86](offline_stub "Category:Introduced with Arma 3 version 1.86"): If you want to place a module with createUnit, you have to ensure that the module gets activated automatically by setting **[BIS_fnc_initModules](BIS_fnc_initModules "BIS fnc initModules")_disableAutoActivation** to [false](false "false"), *e.g*:
+:   Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.86") [1.86](offline_stub "Category:Introduced with Arma 3 version 1.86"): If you want to place a module with createUnit, you have to ensure that the module gets activated automatically by setting **[BIS_fnc_initModules](BIS_fnc_initModules "BIS fnc initModules")_disableAutoActivation** to [false](false "false"), *e.g*:
 
     <private> _grp [=](a___b) <createGroup> <sideLogic>;
     "ModuleSmokeWhite_F" createUnit [
@@ -170,7 +170,7 @@ See also:
 
 [fusselwurm](offline_stub "User:Fusselwurm") - [c](offline_stub "Special:Contributions/fusselwurm")
 :   Posted on Jun 19, 2020 - 10:13 (UTC)
-:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98") note that even when setting the *placement special* parameter to "NONE", 3DEN-placed objects are being ignored when looking for a free position.
+:   [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98") note that even when setting the *placement special* parameter to "NONE", 3DEN-placed objects are being ignored when looking for a free position.
     In other words: units will spawn within editor-placed rocks or under houses.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=createUnit&oldid=377516>"

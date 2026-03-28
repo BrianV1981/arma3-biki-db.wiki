@@ -30,7 +30,7 @@ Regular placement of multiple objects on linear shapes specified in the given sh
 * **RANDROT** - Random rotation ?
 * **ROTATION** - Rotation offset in °
 
-[![TerrainProcessor LinearRegular.png](_wikidata_images_thumb_9_9d_TerrainProcessor_LinearRegular.png_500px-TerrainProcessor_LinearRegular.png)](offline_stub)
+[![TerrainProcessor LinearRegular.png](offline_stub)](offline_stub)
 
 ### Usage
 

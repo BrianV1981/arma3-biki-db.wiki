@@ -1,11 +1,11 @@
-(Redirected from [A3 MFD config reference](index "A3 MFD config reference"))  
+(Redirected from [A3 MFD config reference](offline_stub "A3 MFD config reference"))  
 
-Categories: [Stubs](Category_Stubs "Category:Stubs")[Arma 3: Editing](Category_Arma_3__Editing "Category:Arma 3: Editing")
+Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 **M**ulti-**F**unction **D**isplay (MFD) is implementation of **HUD** (Head-Up Displays) in Arma 3.
 Display can be fixed on helmet (move with player head) or cockpit (static position).
 
-*This article is a [Stub](Category_Stubs "Category:Stubs"). You can help BI Community Wiki by [expanding it](https://community.bistudio.com/wiki?title=Arma_3:_Multi-Function_Display_(MFD)_config_reference&action=edit).*
+*This article is a [Stub](offline_stub "Category:Stubs"). You can help BI Community Wiki by [expanding it](https://community.bistudio.com/wiki?title=Arma_3:_Multi-Function_Display_(MFD)_config_reference&action=edit).*
 
 # Technical Basics
 
@@ -92,7 +92,7 @@ A bone defines the position of a graphic element's points. The modification appl
 Bones have no hierarchy, hierarchical geometry is available by using a [Transformation Chain](#transformation-chain).
 A bone's type is defined by the type property in bone class (e.g.: `type = fixed;`).
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 Note, Rotational and Linear both inherit from the same base, which adds min/max/sourceScale/sourceIndex.
 
@@ -528,7 +528,7 @@ Allows for the creation of a HUD-Elements hierarchy. It can change attributes fo
   + **weaponX**: returns true if X entry from vehicle weapons[] array is selected
   + **pilotcameralock**: returns targeting pod lock mode - 0 disabled, 1 locked to terrain, 2 locked to objects
   + **autohover**: returns 1 when auto hover in helicopter is engaged
-  + **user0** : (up to user50): custom condition which can be changed by scripting command [setUserMFDValue](setUserMFDValue "setUserMFDValue") ([![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
+  + **user0** : (up to user50): custom condition which can be changed by scripting command [setUserMFDValue](setUserMFDValue "setUserMFDValue") ([![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
   + **pylonSelected**: returns 1 if pylon is selected. add number at the end when using outside of magazine mfd (i.e. pylonSelected1)
   + **pylonEmpty**: returns 1 if there is nothing mounted on designated pylon
   + **pylonMagazineEmpty:**: returns 1 if magazine is empty on designated pylon
@@ -590,12 +590,12 @@ Available values:
 * **weaponHeading**: heading of turret in degrees (goes from 0 to 360)
 * **laserDist**: distance to target read from laser range finder
 * **turretworld**: direction of turret in [x,y] format - x is equal to body parameter in turret config while y is equivalent of gun property. Example usage: source = "[y]turretworld";
-* **user**: custom value which can be changed by scripting command [setUserMFDValue](setUserMFDValue "setUserMFDValue"). Index is set using sourceIndex, and can be any index from 0 to 49. ([![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
-* **engineTemp**: Temperature state of the vehicle engine [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14")
-* **wheelsTemp**: Temperature state of the vehicle wheels [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14")
-* **turretGunTemp** : Temperature state of the vehicle turret [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14")
-* **ClockSecondSmooth**: Like ClockSecond, but not rounded to full seconds [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20")
-* **SidePanelRadarRange**: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") Radar range in meters, of the left/right HUD panel display in sensor mode. The greater of the two ranges. sourceIndex can be set to select which radar. sourceIndex==-1 (max of both), sourceIndex==0 (only left panel), sourceIndex==1 (only right panel)
+* **user**: custom value which can be changed by scripting command [setUserMFDValue](setUserMFDValue "setUserMFDValue"). Index is set using sourceIndex, and can be any index from 0 to 49. ([![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
+* **engineTemp**: Temperature state of the vehicle engine [![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+* **wheelsTemp**: Temperature state of the vehicle wheels [![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+* **turretGunTemp** : Temperature state of the vehicle turret [![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+* **ClockSecondSmooth**: Like ClockSecond, but not rounded to full seconds [![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+* **SidePanelRadarRange**: [![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") Radar range in meters, of the left/right HUD panel display in sensor mode. The greater of the two ranges. sourceIndex can be set to select which radar. sourceIndex==-1 (max of both), sourceIndex==0 (only left panel), sourceIndex==1 (only right panel)
 
 ## 3D Vector
 
@@ -656,7 +656,7 @@ These sources represent numeric values (extended float values) that are converte
 * **visionMode**: current optics vision mode
 * **flirMode**: current optics FLIR mode
 * **ammoFormat**: reading ammo from displayNameMFDFormat cfgMagazines property "displayNameMFDFormat"
-* **userText**: custom text which can be changed by scripting command [SetUserMFDText](index "SetUserMFDText (page does not exist)"). Available indexes from 0 to 49, use sourceIndex to pick correct value. Example : source = "userText";sourceIndex = 1; ([![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
+* **userText**: custom text which can be changed by scripting command [SetUserMFDText](offline_stub "SetUserMFDText (page does not exist)"). Available indexes from 0 to 49, use sourceIndex to pick correct value. Example : source = "userText";sourceIndex = 1; ([![Arma 3 logo black.png](offline_stub)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
 
 # Scene To HUD Transformation
 
@@ -666,7 +666,7 @@ Transformation of 3D vector from scene to 2D vector on HUD plane is implemented 
 * **pos10**: 2D position on HUD plane of ray, which have angle to previous ray 10 degrees in axes X and Y
 * **pos3**: the same as pos10, but angle is 3 degrees only. It is used in ILS.
 
-[![MFD pos0 pos10.jpeg](_wikidata_images_thumb_4_4c_MFD_pos0_pos10.jpeg_400px-MFD_pos0_pos10.jpeg)](File_MFD_pos0_pos10.jpeg)
+[![MFD pos0 pos10.jpeg](offline_stub)](File_MFD_pos0_pos10.jpeg)
 
 Example:
 
@@ -723,7 +723,7 @@ points[] =
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Multi-Function_Display_(MFD)_config_reference&oldid=373235>"
 
-[Categories](Special_Categories "Special:Categories"):
+[Categories](offline_stub "Special:Categories"):
 
-* [Stubs](Category_Stubs "Category:Stubs")
-* [Arma 3: Editing](Category_Arma_3__Editing "Category:Arma 3: Editing")
+* [Stubs](offline_stub "Category:Stubs")
+* [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")

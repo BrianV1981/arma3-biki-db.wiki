@@ -1,4 +1,4 @@
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 Hover & click on the images for description
 
@@ -11,7 +11,7 @@ Only available in [Diagnostic](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe"
 Description:
 :   Changes the terrain height of the cell in which given position lies. This command is only available with [Arma 3: Diagnostics Exe](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe").
 
-    [![](/wikidata/images/thumb/3/33/A3_diag_setTerrainHeight.png/350px-A3_diag_setTerrainHeight.png)](offline_stub)
+    [![](offline_stub)](offline_stub)
 
     See [Example 1](#example-1) for the code
 

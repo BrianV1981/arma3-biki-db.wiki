@@ -1,4 +1,4 @@
-(Redirected from [CFG](index "CFG"))  
+(Redirected from [CFG](offline_stub "CFG"))  
 
 Categories: [ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")
 
@@ -19,7 +19,7 @@ Most models will be able to inherit definitions from basic definitions on higher
 * p:\ofp2\vehicles\land\wheeled\landrover\lr6x6_3 - In the model is a property config = LandRover (this feature is not implemented and may never be).
 * p:\ofp2\vehicles\land\wheeled\landrover\lr6x6_mg240 - Has a LR6x6_MG240.cfg, which inherits from class LandRover and adds definitions for a turret.
 
-[![Sample tree hierarchy](_wikidata_images_a_a8_ModelCfg1.jpg)](offline_stub "Sample tree hierarchy")
+[![Sample tree hierarchy](offline_stub)](offline_stub "Sample tree hierarchy")
 
 ### Notes
 
@@ -149,7 +149,7 @@ See also [type](#animation-types), [controller](#animation-sources).
 
 *Controller names marked by * are freely defined by vehicle turret configs. The values here show the names commonly used for Arma vehicles.*
 
-[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") brought a new way how to handle multiple muzzle animation sources for weapons:
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") brought a new way how to handle multiple muzzle animation sources for weapons:
 
 * The following may be used with indexes ranging from -1 to (number of muzzles - 1) in format "name.x" (e.g. reload.0):
   + Weapons:

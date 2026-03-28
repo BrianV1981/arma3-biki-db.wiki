@@ -1,4 +1,4 @@
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![A2 OA Logo.png](offline_stub)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60")[![tkoh logo small.png](offline_stub)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -8,7 +8,7 @@ Description:
 :   Returns the given or currently selected weapon state for unit or vehicle.
     With [Syntax 2](#syntax-2), if no optional arguments are present, currently selected weapon is queried.
 
-    [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](offline_stub)](offline_stub "Arma 3")
 
     Since Arma 3 v1.70 this command has been improved and extended:
 
@@ -36,8 +36,8 @@ Return Value:
     * firemode: [String](String "String")
     * magazine: [String](String "String")
     * ammoCount: [Number](Number "Number")
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") roundReloadPhase: [Number](Number "Number") in range 0..1 - current ammo round reload phase (see [weaponReloadingTime](weaponReloadingTime "weaponReloadingTime"))
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") magazineReloadPhase: [Number](Number "Number") in range 0..1 - current magazine reload phase, 0 - reload complete. > 0 - reload in progress
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") roundReloadPhase: [Number](Number "Number") in range 0..1 - current ammo round reload phase (see [weaponReloadingTime](weaponReloadingTime "weaponReloadingTime"))
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") magazineReloadPhase: [Number](Number "Number") in range 0..1 - current magazine reload phase, 0 - reload complete. > 0 - reload in progress
 
 ### Syntax 2
 
@@ -48,13 +48,13 @@ Parameters:
 :   vehicle: [Object](Object "Object")
 :   turretPath: [Turret Path](Turret_Path "Turret Path")
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 :   weapon: [String](String "String") - (Optional, default "") weapon or muzzle name
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
 :   muzzle: [String](String "String") - (Optional, default "") muzzle name
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
+since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
 :   firemode: [String](String "String") - (Optional, default "") firemode name
 
 Return Value:
@@ -65,10 +65,10 @@ Return Value:
     * firemode: [String](String "String")
     * magazine: [String](String "String")
     * ammoCount: [Number](Number "Number")
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") roundReloadPhase: [Number](Number "Number") - current ammo round reload phase (see [weaponReloadingTime](weaponReloadingTime "weaponReloadingTime"))
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") magazineReloadPhase: [Number](Number "Number") - current magazine reload phase from 1 to 0, 0 - reload complete. > 0 - reload in progress
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") roundReloadPhase: [Number](Number "Number") - current ammo round reload phase (see [weaponReloadingTime](weaponReloadingTime "weaponReloadingTime"))
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") magazineReloadPhase: [Number](Number "Number") - current magazine reload phase from 1 to 0, 0 - reload complete. > 0 - reload in progress
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### Syntax 3
 
@@ -87,8 +87,8 @@ Return Value:
     * firemode: [String](String "String")
     * magazine: [String](String "String")
     * ammoCount: [Number](Number "Number")
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") roundReloadPhase: [Number](Number "Number") - current ammo round reload phase (see [weaponReloadingTime](weaponReloadingTime "weaponReloadingTime"))
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") magazineReloadPhase: [Number](Number "Number") - current magazine reload phase from 1 to 0, 0 - reload complete. > 0 - reload in progress
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") roundReloadPhase: [Number](Number "Number") - current ammo round reload phase (see [weaponReloadingTime](weaponReloadingTime "weaponReloadingTime"))
+    * [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06") magazineReloadPhase: [Number](Number "Number") - current magazine reload phase from 1 to 0, 0 - reload complete. > 0 - reload in progress
 
 ### Examples
 

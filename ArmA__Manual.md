@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Manual](index "ArmA: Manual"))  
+(Redirected from [ArmA: Manual](offline_stub "ArmA: Manual"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
@@ -543,10 +543,10 @@ Note: In order to be able to switch to tactical view, 3rd person view should not
 * `Alt` + `Ctrl` command toggles **cease/open fire**. Open fire is set as default, so gunner shoots instantly on any given target, even a friendly.
 * Commander can use arrows to order **movement direction**.
 * Mouse, Space Bar and command menu are than used for more complex commands.
-  + `Space` + ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") over a place calls **Move to**
-  + `Alt` + `Space` + ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") calls **Watch at**
-  + `Space` + ![Right Mouse Button](/wikidata/images/thumb/8/84/mouse-button-right.png/32px-mouse-button-right.png "Right Mouse Button") over an object calls **select target**
-  + `Space` + ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") then orders **fire**.
+  + `Space` + ![Left Mouse Button](offline_stub "Left Mouse Button") over a place calls **Move to**
+  + `Alt` + `Space` + ![Left Mouse Button](offline_stub "Left Mouse Button") calls **Watch at**
+  + `Space` + ![Right Mouse Button](offline_stub "Right Mouse Button") over an object calls **select target**
+  + `Space` + ![Left Mouse Button](offline_stub "Left Mouse Button") then orders **fire**.
 * Commander can order gunner to **switch main weapon** by pressing Space+F.
 * Commander of a single tank can command gunner to **change cannon amunition** by switching main weapon to cannon and than selecting the gunner with F2 key and calling Action "reload to HE/SABOT" from command menu.
 * Commander of subordinate tank (does not have commanding menu) can switch ammo type by holding Space bar, selecting main gun and than from action menu in lower right corner switch ammo type with middle mouse.

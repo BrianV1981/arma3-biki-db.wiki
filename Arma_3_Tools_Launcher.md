@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Tools Launcher](index "Arma 3 Tools Launcher"))  
+(Redirected from [Arma 3 Tools Launcher](offline_stub "Arma 3 Tools Launcher"))  
 
 Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")
 

@@ -207,7 +207,7 @@ There is no need to create a new key with every version of an addon. That would 
 
 **Main interface**
 
-[![Folder Setup in Addon Builder](_wikidata_images_thumb_4_4a_Addon_Builder_Folder_Setup.png_300px-Addon_Builder_Folder_Setup.png)](offline_stub "Folder Setup in Addon Builder")
+[![Folder Setup in Addon Builder](offline_stub)](offline_stub "Folder Setup in Addon Builder")
 
 * **Addon source directory:** Should be the path to the Addon folder
 * **Destination directory or filename:** The output folder which will contain the PBO file, as well as the signature (if "Sign output PBO" is checked)

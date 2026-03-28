@@ -1,6 +1,6 @@
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 Arma 3 v2.18 improved and extended the vehicle respawn functionality. The new options can be found on [respawnVehicle](respawnVehicle "respawnVehicle") and [getRespawnVehicleInfo](getRespawnVehicleInfo "getRespawnVehicleInfo") pages.
 
@@ -20,7 +20,7 @@ Any mode set for vehicle that is invalid (e.g 4/"GROUP") will be treated as 0/"N
 | 4 | "GROUP" | Checked | Unchecked |
 | 5 | "SIDE" | Checked | Unchecked |
 
-The 'respawn' mode parameter is applied to both units and vehicles. Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") there is a new [respawnVehicle](respawnVehicle "respawnVehicle") parameter that can set individual respawn mode for vehicles:
+The 'respawn' mode parameter is applied to both units and vehicles. Since [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") there is a new [respawnVehicle](respawnVehicle "respawnVehicle") parameter that can set individual respawn mode for vehicles:
 
 | Before [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") | Since [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") |
 | --- | --- |

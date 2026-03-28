@@ -1,4 +1,4 @@
-(Redirected from [Arma2: Startup Parameters](index "Arma2: Startup Parameters"))  
+(Redirected from [Arma2: Startup Parameters](offline_stub "Arma2: Startup Parameters"))  
 
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 

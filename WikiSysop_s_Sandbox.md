@@ -1,4 +1,4 @@
-< [WikiSysop](offline_stub "User:WikiSysop")(Redirected from [WikiSysop's Sandbox](index "WikiSysop's Sandbox"))  
+< [WikiSysop](offline_stub "User:WikiSysop")(Redirected from [WikiSysop's Sandbox](offline_stub "WikiSysop's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

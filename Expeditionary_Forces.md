@@ -77,16 +77,16 @@ Hop in a Hunter FSV or Hunter AT with your friends in this multiplayer co-op sce
 
 ## Gallery
 
-* [![arma3 expeditionary forces screenshot 01.jpg](_wikidata_images_thumb_d_da_arma3_expeditionary_forces_screenshot_01.jpg_120px-arma3_expeditionary_forces_screenshot_01.jpg)](offline_stub)
-* [![arma3 expeditionary forces screenshot 02.jpg](_wikidata_images_thumb_4_44_arma3_expeditionary_forces_screenshot_02.jpg_120px-arma3_expeditionary_forces_screenshot_02.jpg)](offline_stub)
-* [![arma3 expeditionary forces screenshot 03.jpg](_wikidata_images_thumb_e_ed_arma3_expeditionary_forces_screenshot_03.jpg_120px-arma3_expeditionary_forces_screenshot_03.jpg)](offline_stub)
-* [![arma3 expeditionary forces screenshot 04.jpg](_wikidata_images_thumb_3_39_arma3_expeditionary_forces_screenshot_04.jpg_120px-arma3_expeditionary_forces_screenshot_04.jpg)](offline_stub)
-* [![arma3 expeditionary forces screenshot 05.jpg](_wikidata_images_thumb_f_f9_arma3_expeditionary_forces_screenshot_05.jpg_120px-arma3_expeditionary_forces_screenshot_05.jpg)](offline_stub)
-* [![arma3 expeditionary forces screenshot 06.jpg](_wikidata_images_thumb_c_c1_arma3_expeditionary_forces_screenshot_06.jpg_120px-arma3_expeditionary_forces_screenshot_06.jpg)](offline_stub)
-* [![arma3 expeditionary forces screenshot 07.jpg](_wikidata_images_thumb_0_09_arma3_expeditionary_forces_screenshot_07.jpg_120px-arma3_expeditionary_forces_screenshot_07.jpg)](offline_stub)
-* [![arma3 expeditionary forces screenshot 08.jpg](_wikidata_images_thumb_c_c6_arma3_expeditionary_forces_screenshot_08.jpg_120px-arma3_expeditionary_forces_screenshot_08.jpg)](offline_stub)
-* [![arma3 expeditionary forces screenshot 09.jpg](_wikidata_images_thumb_6_64_arma3_expeditionary_forces_screenshot_09.jpg_120px-arma3_expeditionary_forces_screenshot_09.jpg)](offline_stub)
-* [![arma3 expeditionary forces screenshot 10.jpg](_wikidata_images_thumb_6_6f_arma3_expeditionary_forces_screenshot_10.jpg_120px-arma3_expeditionary_forces_screenshot_10.jpg)](offline_stub)
+* [![arma3 expeditionary forces screenshot 01.jpg](offline_stub)](offline_stub)
+* [![arma3 expeditionary forces screenshot 02.jpg](offline_stub)](offline_stub)
+* [![arma3 expeditionary forces screenshot 03.jpg](offline_stub)](offline_stub)
+* [![arma3 expeditionary forces screenshot 04.jpg](offline_stub)](offline_stub)
+* [![arma3 expeditionary forces screenshot 05.jpg](offline_stub)](offline_stub)
+* [![arma3 expeditionary forces screenshot 06.jpg](offline_stub)](offline_stub)
+* [![arma3 expeditionary forces screenshot 07.jpg](offline_stub)](offline_stub)
+* [![arma3 expeditionary forces screenshot 08.jpg](offline_stub)](offline_stub)
+* [![arma3 expeditionary forces screenshot 09.jpg](offline_stub)](offline_stub)
+* [![arma3 expeditionary forces screenshot 10.jpg](offline_stub)](offline_stub)
 
 ## About the Developers
 

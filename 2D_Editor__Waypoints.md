@@ -1,6 +1,6 @@
-Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
+Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](_wikidata_images_b_b4_icon_map_waypoint.jpg)](File_icon_map_waypoint.jpg)
+[![](offline_stub)](File_icon_map_waypoint.jpg)
 
 Waypoints
 
@@ -22,24 +22,24 @@ To create a waypoint, first select any unit of the group you wish to create wayp
 Multiple waypoints can be attached to the same object by holding down shift and double left clicking on the object.
 Once a waypoint has been created, it is placement can not be swapped between a spatial waypoint and an attached waypoint (unless the attached object is deleted).
 
-[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](Category_Arma_3 "Arma 3")
+[![Arma 3](offline_stub)](Category_Arma_3 "Arma 3")
 
-For information regarding [Arma 3](Category_Arma_3 "Category:Arma 3") and [Eden Editor](Category_Eden_Editor "Category:Eden Editor"), refer to [Eden Editor - Waypoints](Eden_Editor__Waypoint "Eden Editor: Waypoint")
+For information regarding [Arma 3](offline_stub "Category:Arma 3") and [Eden Editor](offline_stub "Category:Eden Editor"), refer to [Eden Editor - Waypoints](Eden_Editor__Waypoint "Eden Editor: Waypoint")
 
-* [![Arma: Cold War Assault](_wikidata_images_thumb_c_c8_OFP_editor_waypoints.jpg_120px-OFP_editor_waypoints.jpg)](File_OFP_editor_waypoints.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](offline_stub)](File_OFP_editor_waypoints.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![ArmA](_wikidata_images_thumb_a_ad_ArmA_editor_waypoint.jpg_110px-ArmA_editor_waypoint.jpg)](File_ArmA_editor_waypoint.jpg "ArmA")
+* [![ArmA](offline_stub)](File_ArmA_editor_waypoint.jpg "ArmA")
 
-  [ArmA](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](_wikidata_images_thumb_8_83_Arma2_editor_waypoint.jpg_120px-Arma2_editor_waypoint.jpg)](File_Arma2_editor_waypoint.jpg "Arma 2")
+  [ArmA](offline_stub "Category:ArmA: Armed Assault")
+* [![Arma 2](offline_stub)](File_Arma2_editor_waypoint.jpg "Arma 2")
 
-  [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [![Take On Helicopters](_wikidata_images_thumb_9_91_tkoh_editor_waypoints.jpg_120px-tkoh_editor_waypoints.jpg)](File_tkoh_editor_waypoints.jpg "Take On Helicopters")
+  [Arma 2](offline_stub "Category:Arma 2")
+* [![Take On Helicopters](offline_stub)](File_tkoh_editor_waypoints.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ## Category
 
@@ -52,7 +52,7 @@ Defines what happens when a waypoint's conditions was fullfilled. See [Waypoints
 
 ## Waypoint Attributes
 
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](offline_stub)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ### Height
 
@@ -87,28 +87,28 @@ This will specify which formation the group should enter as the waypoint becomes
 
 #### Formation preview pictures (Arma 3)
 
-* [![Column](_wikidata_images_thumb_4_44_A3_Formation_Column.jpg_120px-A3_Formation_Column.jpg)](File_A3_Formation_Column.jpg "Column")
+* [![Column](offline_stub)](File_A3_Formation_Column.jpg "Column")
 
   Column
-* [![Staggered Column](_wikidata_images_thumb_4_43_A3_Formation_StaggColumn.jpg_120px-A3_Formation_StaggColumn.jpg)](File_A3_Formation_StaggColumn.jpg "Staggered Column")
+* [![Staggered Column](offline_stub)](File_A3_Formation_StaggColumn.jpg "Staggered Column")
 
   Staggered Column
-* [![Wedge](_wikidata_images_thumb_6_63_A3_Formation_Wedge.jpg_120px-A3_Formation_Wedge.jpg)](File_A3_Formation_Wedge.jpg "Wedge")
+* [![Wedge](offline_stub)](File_A3_Formation_Wedge.jpg "Wedge")
 
   Wedge
-* [![Echelon L.](_wikidata_images_thumb_4_43_A3_Formation_EchelonL.jpg_120px-A3_Formation_EchelonL.jpg)](File_A3_Formation_EchelonL.jpg "Echelon L.")
+* [![Echelon L.](offline_stub)](File_A3_Formation_EchelonL.jpg "Echelon L.")
 
   Echelon L.
-* [![Echelon R.](_wikidata_images_thumb_0_02_A3_Formation_EchelonR.jpg_120px-A3_Formation_EchelonR.jpg)](File_A3_Formation_EchelonR.jpg "Echelon R.")
+* [![Echelon R.](offline_stub)](File_A3_Formation_EchelonR.jpg "Echelon R.")
 
   Echelon R.
-* [![Vee](_wikidata_images_thumb_4_40_A3_Formation_Vee.jpg_120px-A3_Formation_Vee.jpg)](File_A3_Formation_Vee.jpg "Vee")
+* [![Vee](offline_stub)](File_A3_Formation_Vee.jpg "Vee")
 
   Vee
-* [![Line](_wikidata_images_thumb_0_0c_A3_Formation_Line.jpg_120px-A3_Formation_Line.jpg)](File_A3_Formation_Line.jpg "Line")
+* [![Line](offline_stub)](File_A3_Formation_Line.jpg "Line")
 
   Line
-* [![File](_wikidata_images_thumb_4_49_A3_Formation_File.jpg_120px-A3_Formation_File.jpg)](File_A3_Formation_File.jpg "File")
+* [![File](offline_stub)](File_A3_Formation_File.jpg "File")
 
   File
 
@@ -133,9 +133,9 @@ This option works in a similar way to a objects placement radius. The waypoint w
 Note that the waypoint's position is set during mission initialization, so a group that uses a *Cycle* loop to go to a waypoint with a placement radius more than once will always move to the same location. If the waypoint is attached to an object, the waypoint HUD marker will appear at a random location for players, until they know of the object it is attached to, when the HUD marker will reposition itself onto the object.
 AI leaders will always move directly to the object.
 
-[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](Category_Introduced_with_Arma_2_version_1.00 "Category:Introduced with Arma 2 version 1.00") [1.00](Category_Introduced_with_Arma_2_version_1.00 "Category:Introduced with Arma 2 version 1.00")
-[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](Category_Introduced_with_Arma_2__Operation_Arrowhead_version_1.50 "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](Category_Introduced_with_Arma_2__Operation_Arrowhead_version_1.50 "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")
-[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")
+[![Logo A2.png](offline_stub)](Category_Introduced_with_Arma_2_version_1.00 "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
+[![A2 OA Logo.png](offline_stub)](Category_Introduced_with_Arma_2__Operation_Arrowhead_version_1.50 "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")
+[![tkoh logo small.png](offline_stub)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ### Completion Radius
 
@@ -151,7 +151,7 @@ Path LODs allow units to ignore clipping, allowing them to walk through anything
 If you send a multi-unit group to a position, they will all move to that position, standing inside each other!
 A move type waypoint set to a building position will never be considered complete without scripting. More than one waypoint can be set on the same building.
 
-As of the introduction of [Eden](Category_Eden_Editor "Category:Eden Editor") in **Arma 3** this waypoint type is only available via scripting. see [waypointAttachObject](waypointAttachObject "waypointAttachObject") and [setWaypointHousePosition](setWaypointHousePosition "setWaypointHousePosition")
+As of the introduction of [Eden](offline_stub "Category:Eden Editor") in **Arma 3** this waypoint type is only available via scripting. see [waypointAttachObject](waypointAttachObject "waypointAttachObject") and [setWaypointHousePosition](setWaypointHousePosition "setWaypointHousePosition")
 
 ### Timeout Counters
 
@@ -191,7 +191,7 @@ The menu is almost identical to the [Trigger Effects](Mission_Editor__Triggers#e
 
 ### Scripting
 
-See [Command Group: Waypoints](Category_Command_Group__Waypoints "Category:Command Group: Waypoints") for list of all waypoints-related commands.
+See [Command Group: Waypoints](offline_stub "Category:Command Group: Waypoints") for list of all waypoints-related commands.
 
 ## See Also
 
@@ -200,6 +200,6 @@ See [Command Group: Waypoints](Category_Command_Group__Waypoints "Category:Comma
 
 Retrieved from "<https://community.bistudio.com/wiki?title=2D_Editor:_Waypoints&oldid=353561>"
 
-[Category](Special_Categories "Special:Categories"):
+[Category](offline_stub "Special:Categories"):
 
-* [2D Editor](Category_2D_Editor "Category:2D Editor")
+* [2D Editor](offline_stub "Category:2D Editor")

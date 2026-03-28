@@ -1,4 +1,4 @@
-(Redirected from [Eden Editor: Modding Attributes: Controls](index "Eden Editor: Modding Attributes: Controls"))  
+(Redirected from [Eden Editor: Modding Attributes: Controls](offline_stub "Eden Editor: Modding Attributes: Controls"))  
 
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 

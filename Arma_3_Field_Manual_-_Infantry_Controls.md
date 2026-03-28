@@ -1,4 +1,4 @@
-(Redirected from [Arma 3 Field Manual - Infantry Controls](index "Arma 3 Field Manual - Infantry Controls"))  
+(Redirected from [Arma 3 Field Manual - Infantry Controls](offline_stub "Arma 3 Field Manual - Infantry Controls"))  
 
 Categories: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")[Arma 3: Controls](offline_stub "Category:Arma 3: Controls")
 

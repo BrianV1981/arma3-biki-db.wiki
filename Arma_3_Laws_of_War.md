@@ -1,8 +1,8 @@
 Categories: [Introduced with Arma 3 version 1.76](offline_stub "Category:Introduced with Arma 3 version 1.76")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 lawsofwar logo.png](_wikidata_images_thumb_6_6d_arma3_lawsofwar_logo.png_250px-arma3_lawsofwar_logo.png)](offline_stub)
+[![arma3 lawsofwar logo.png](offline_stub)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.76") [1.76](offline_stub "Category:Introduced with Arma 3 version 1.76")  
+Introduced with: [![Arma 3 logo black.png](offline_stub)](offline_stub "Category:Introduced with Arma 3 version 1.76") [1.76](offline_stub "Category:Introduced with Arma 3 version 1.76")  
 Released: Sep 07, 2017
 
 ### Introduction
@@ -42,10 +42,10 @@ Half of Bohemia Interactive's net revenue from direct sales (not as part of bund
 
 ### Gallery
 
-* [![A3 LawsOfWar 1.jpg](_wikidata_images_thumb_1_1b_A3_LawsOfWar_1.jpg_214px-A3_LawsOfWar_1.jpg)](offline_stub)
-* [![A3 LawsOfWar 2.jpg](_wikidata_images_thumb_9_98_A3_LawsOfWar_2.jpg_214px-A3_LawsOfWar_2.jpg)](offline_stub)
-* [![A3 LawsOfWar 3.jpg](_wikidata_images_thumb_9_90_A3_LawsOfWar_3.jpg_214px-A3_LawsOfWar_3.jpg)](offline_stub)
-* [![A3 LawsOfWar 4.jpg](_wikidata_images_thumb_e_e2_A3_LawsOfWar_4.jpg_214px-A3_LawsOfWar_4.jpg)](offline_stub)
+* [![A3 LawsOfWar 1.jpg](offline_stub)](offline_stub)
+* [![A3 LawsOfWar 2.jpg](offline_stub)](offline_stub)
+* [![A3 LawsOfWar 3.jpg](offline_stub)](offline_stub)
+* [![A3 LawsOfWar 4.jpg](offline_stub)](offline_stub)
 
 Trailer
 

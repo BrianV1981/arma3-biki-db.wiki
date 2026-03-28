@@ -1,4 +1,4 @@
-(Redirected from [ArmA 2: Vehicle Capacity](index "ArmA 2: Vehicle Capacity"))  
+(Redirected from [ArmA 2: Vehicle Capacity](offline_stub "ArmA 2: Vehicle Capacity"))  
 
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 

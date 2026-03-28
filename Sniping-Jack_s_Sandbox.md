@@ -1,4 +1,4 @@
-< [Sniping-Jack](offline_stub "User:Sniping-Jack")(Redirected from [Sniping-Jack's Sandbox](index "Sniping-Jack's Sandbox"))  
+< [Sniping-Jack](offline_stub "User:Sniping-Jack")(Redirected from [Sniping-Jack's Sandbox](offline_stub "Sniping-Jack's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 

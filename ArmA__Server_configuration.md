@@ -1,4 +1,4 @@
-(Redirected from [ArmA: Server configuration](index "ArmA: Server configuration"))  
+(Redirected from [ArmA: Server configuration](offline_stub "ArmA: Server configuration"))  
 
 Categories: [ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")[Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")
 
