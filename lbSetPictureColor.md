@@ -1,0 +1,76 @@
+From Bohemia Interactive Community
+
+[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
+
+Hover & click on the images for description
+
+### Description
+
+Description:
+:   Sets the color of item's picture (left) with the given index of the listbox with id idc of the topmost user dialog to the given color. Color is in format [Color (RGBA)](Color "Color"). Color which consists from only zeros means disable this override.
+
+Groups:
+:   [GUI Control - ListBox](offline_stub "Category:Command Group: GUI Control - ListBox")
+
+### Syntax
+
+Syntax:
+:   lbSetPictureColor [idc, index, color]
+
+Parameters:
+:   idc: [Number](Number "Number")
+:   index: [Number](Number "Number")
+:   color: [Color (RGBA)](Color "Color")
+
+Return Value:
+:   [Nothing](Nothing "Nothing")
+
+### Alternative Syntax
+
+Syntax:
+:   control lbSetPictureColor [index, color]
+
+Parameters:
+:   control: [Control](Control "Control")
+:   index: [Number](Number "Number")
+:   color: [Color (RGBA)](Color "Color")
+
+Return Value:
+:   [Nothing](Nothing "Nothing")
+
+### Examples
+
+Example 1:
+:   lbSetPictureColor [101, 0, [0, 1, 0, 0.5]];
+
+Example 2:
+:   _ctrl lbSetPictureColor [0, [1, 1, 1, 1]];
+
+### Additional Information
+
+See also:
+:   [lbSetPictureColorSelected](lbSetPictureColorSelected "lbSetPictureColorSelected") [lbPicture](lbPicture "lbPicture") [lbSetColor](lbSetColor "lbSetColor") [lbSetPicture](lbSetPicture "lbSetPicture") [lbSetPictureRightColor](lbSetPictureRightColor "lbSetPictureRightColor") [lbSetPictureRight](lbSetPictureRight "lbSetPictureRight")
+
+### Notes
+
+:   Report bugs on the [Feedback Tracker](http://feedback.arma3.com/) and/or discuss them on the [Arma Discord](https://discord.gg/arma).  
+    **Only post proven facts here!**
+    [Add Note](https://community.bistudio.com/wiki?title=lbSetPictureColor&action=edit&section=new&preload=Template:Preload/Base&preloadparams%5B%5D=%7B%7Bsubst%3APreload%2FNote%7C1%3D%0D%0A%3C%21--%0D%0A%2A%20Write%20your%20comment%20here%20%28remove%20both%20%22arrows%22%20top%20and%20bottom%29%0D%0A%2A%20Pipe%20signs%20%22%7C%22%20MUST%20be%20written%20%7B%7B%21%7D%7D%0D%0A%2A%20New%20lines%20can%20be%20forced%20with%20%3Cbr%3E%0D%0A%2A%20Please%20-PREVIEW%20YOUR%20ADDITION%20BEFORE%20SAVING-%0D%0A%0D%0A%2A%20Video%20Tutorial%3A%20https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DNtOl1gLz3Fo%0D%0A--%3E%0D%0A%7D%7D&preloadtitle=&summary=New+note&nosummary=true)
+
+[ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5") - [c](offline_stub "Special:Contributions/ffur2007slx2 5")
+:   Posted on Sep 10, 2014 - 16:30 (UTC)
+:   More information on the [CT_LISTBOX](CT_LISTBOX "CT LISTBOX") command family can be found [here](CT_LISTBOX#Scripting_Example "CT LISTBOX").
+
+Retrieved from "<https://community.bistudio.com/wiki?title=lbSetPictureColor&oldid=377805>"
+
+[Categories](offline_stub "Special:Categories"):
+
+* [Scripting Commands](offline_stub "Category:Scripting Commands")
+* [Introduced with Arma 3 version 1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
+* [Arma 3: New Scripting Commands](offline_stub "Category:Arma 3: New Scripting Commands")
+* [Arma 3: Scripting Commands](offline_stub "Category:Arma 3: Scripting Commands")
+* [Command Group: GUI Control - ListBox](offline_stub "Category:Command Group: GUI Control - ListBox")
+
+Hidden category:
+
+* [Maintenance/RV](offline_stub "Category:Maintenance/RV")

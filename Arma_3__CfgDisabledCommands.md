@@ -1,0 +1,151 @@
+From Bohemia Interactive Community
+
+Categories: [Introduced with Arma 3 version 1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")[Arma 3: Remote Execution](offline_stub "Category:Arma 3: Remote Execution")
+
+[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") The **CfgDisabledCommands** is a [Description.ext](Description.ext#CfgDisabledCommands "Description.ext") class which allows to disable selected scripting commands in a mission.
+
+⚠
+
+It is a powerful tool and can **make or break** your game, since some of the default in-game mechanics also uses scripting.
+The use of CfgDisabledCommands feature requires advanced knowledge of scripting and should not be attempted unless the mission maker is confident in his abilities and is aware of potential dangers.
+
+## Motivation
+
+This powerful feature was developed in an attempt to give mission maker a tool, which allows him to increase security of multiplayer missions against possible hacking and exploits.
+Many mission makers choose to move important code to server side, however some script commands left on client side may prove it difficult to achieve desired security goal.
+Disabling them altogether while mission is running could be the answer to some of the common issues.
+
+## Mechanics
+
+Commands listed in CfgDisabledCommands are disabled on mission start.
+This means that they are fully available in pre-init phase, therefore allowing mission maker to initialise the mission properly.
+Commands could be disabled on server, clients and HCs separately, giving even more flexibility to mission maker.
+
+ⓘ
+
+If the command is disabled on client:
+
+* **In singleplayer:** using Local Exec in debug console throws a Generic error in expression.
+* **In multiplayer:** if the command is [remote executed](remoteExec "remoteExec") from the server (or a headless client), the command executes normally. Using Local Exec makes the command run normally, since it uses [remoteExec](remoteExec "remoteExec") to call the script.
+
+Any attempt of using disabled command after mission start will result in error message in .[rpt](rpt "rpt") file, while command itself will be ignored as if it didn't exist.
+The disabling is final and cannot be overridden during mission.
+Some commands have alternative syntaxes, therefore in order to disable command, the desired syntax has to be indicated (about this [later](#Selecting_Correct_Syntax)).
+
+⚠
+
+CfgDisabledCommands impacts both Singleplayer **and** Multiplayer. In Singleplayer, the **client** setting is used.
+
+## Indication
+
+If the [mission config](missionConfigFile "missionConfigFile") contains CfgDisabledCommands class and it is not empty, the warning icon will be shown on the title bar of the debug console:
+
+[![cdc icon.jpg](/wikidata/images/thumb/6/61/cdc_icon.jpg/600px-cdc_icon.jpg)](offline_stub)
+
+## Structure
+
+Here is an example config, which disables [createUnit](createUnit "createUnit"), the one with remote exec ability, and [createVehicleLocal](createVehicleLocal "createVehicleLocal") on clients:
+
+```
+class CfgDisabledCommands
+{
+	class CREATEUNIT
+	{
+		class SYNTAX1
+		{
+			targets[] = { 1, 0, 1 };
+			args[] = { { "STRING" }, { "ARRAY" } };
+		};
+	};
+
+	class CREATEVEHICLELOCAL
+	{
+		class SYNTAX1
+		{
+			targets[] = { 1, 0, 1 };
+			args[] = { { "STRING" }, { "ARRAY" } };
+		};
+	};
+};
+```
+
+As you can see, the structure consists of definition of commands (CREATEUNIT, CREATEVEHICLELOCAL), definition of syntax (args[]) and target locality (targets[]):
+
+* **targets[]** - the format is `{ enableServer, enableClient ,enableHC }`. 1 means enable, 0 means disable. From the above example `targets[] = { 1, 0, 1 };` means: enable server, disable client, enable HC.
+* **args[]** - (Optional) the format is **{{leftArgumentType},{rightArgumentType}}**. The information about argument types could be retrieved with [supportInfo](supportInfo "supportInfo") command.
+
+[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
+
+### CfgDisabledCommands Utility
+
+CfgDisabledCommand Utility can be used to generate [CfgDisabledCommands template](Arma_3__Utilities#CfgDisabledCommands_Template_Generator "Arma 3: Utilities").
+In order to do so, open debug console and type utils 1 then click on LOCAL EXEC:
+
+[![CfgDisabledCommands.jpg](/wikidata/images/thumb/6/6e/CfgDisabledCommands.jpg/400px-CfgDisabledCommands.jpg)](offline_stub)
+
+## Selecting Correct Syntax
+
+While [createVehicleLocal](createVehicleLocal "createVehicleLocal") has only 1 syntax, [createUnit](createUnit "createUnit") has 2 syntaxes:
+
+```
+// ...
+class CREATEUNIT
+{
+	class SYNTAX1
+	{
+		targets[] = { 1, 1, 1 };
+		args[] = { { "STRING" }, { "ARRAY" } };
+	};
+
+	class SYNTAX2
+	{
+		targets[] = { 1, 1, 1 };
+		args[] = { { "GROUP" }, { "ARRAY" } };
+	};
+};
+// ...
+```
+
+From the [createUnit](createUnit "createUnit") command page it is obvious that `args[] = { { "STRING" }, { "ARRAY" } };` is the syntax we want to keep as it is the syntax we want to disable since it allows for passed code to be remote executed everywhere, and thus presenting a security issue, so we leave it and delete the other syntax which is harmless in comparison.
+For other commands also refer to the respectful command pages. For example, [setViewDistance](setViewDistance "setViewDistance"):
+
+```
+class CfgDisabledCommands
+{
+	class SETVIEWDISTANCE
+	{
+		class SYNTAX1
+		{
+			targets[] = { 1, 1, 1 };
+			args[] = { {}, { "SCALAR" } };
+		};
+	};
+};
+```
+
+Note that the command doesn't have left argument, so it is simply replaced with `{}`.
+After the correct syntax is selected and other syntaxes are removed, the targets could be configured according to mission design (by default enabled everywhere).
+
+If a command doesn't have left arguments, or right arguments the correct syntax is:
+
+```
+class CfgDisabledCommands
+{
+	class ALLPLAYERS
+	{
+		targets[] = { 1, 1, 1 };
+	};
+};
+```
+
+## Reminder
+
+Once again, consider carefully what commands you want to disable and verify that disabling is not interfering with default functionality of the game.
+Don't forget to check [.rpt](rpt "rpt") file to avoid any confusion in the future.
+
+Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_CfgDisabledCommands&oldid=378044>"
+
+[Categories](offline_stub "Special:Categories"):
+
+* [Introduced with Arma 3 version 1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+* [Arma 3: Remote Execution](offline_stub "Category:Arma 3: Remote Execution")

@@ -1,0 +1,34 @@
+From Bohemia Interactive Community
+
+Category: [Common Scripting Errors](offline_stub "Category:Common Scripting Errors")
+
+This error occurs when the game engine has attempted to parse something as an operator, but could not successfully find the given symbol.
+
+**Examples:**
+
+_myBits = 1002 | 43  
+_myVariable = "hello " concat "world!"
+
+There are several reasons why this might happen. If a script intended for a new version of OFP makes use of a new operator, and is run on an old copy of the game, this error will show up. Another common cause is when executing a formatted String as an instruction, where a variable inside the instruction is undefined.
+
+**Example:**
+
+["a = %1", b]
+
+*Outputted instruction:*
+
+a = scalar bool array string 0xfcfffef
+
+**Result:**
+
+The engine interprets 'scalar' as an uninitialised variable (similar to 'b' in the above example), and the parser expects an operator as the next token. 'bool' cannot be found in the list of operators (since it isn't one), and so an Unknown Operator message is given.
+
+**Compatibility:**
+
+Version **1.96**
+
+Retrieved from "<https://community.bistudio.com/wiki?title=Error_Unknown_Operator&oldid=8353>"
+
+[Category](offline_stub "Special:Categories"):
+
+* [Common Scripting Errors](offline_stub "Category:Common Scripting Errors")
