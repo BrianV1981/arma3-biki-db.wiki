@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Terrain Processor Manual](offline_stub "Category:Terrain Processor Manual")
 
 ### Task details

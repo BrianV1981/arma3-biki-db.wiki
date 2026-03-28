@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")
 
 Each hit in a single player game will affect the player's [rating](rating "rating").

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Clarification needed](offline_stub "Category:Clarification needed")[CfgWeapons](offline_stub "Category:CfgWeapons")
 
 ## Introduction
@@ -94,7 +92,7 @@ Some weapons do not have a *modes* class specified, nor do they inherit a specif
 
 ### Muzzles
 
-Exact same comments as per [Modes](#Modes). By default the inherited muzzle for a weapon is:
+Exact same comments as per [Modes](#modes). By default the inherited muzzle for a weapon is:
 
 ```
 muzzles[] = {"this"};
@@ -158,7 +156,7 @@ Note also the 'convention' of naming weapon images with w_ and magazine images w
 
 #### weaponType=WeaponHardMounted (OfpOnly)
 
-[Integers](TokenNameValueTypes#Integers "TokenNameValueTypes") (Note this value is often held as a math [String](TokenNameValueTypes#Strings "TokenNameValueTypes"))
+[Integers](TokenNameValueTypes#integers-tokennamevaluetypes) (Note this value is often held as a math [String](TokenNameValueTypes#strings-tokennamevaluetypes))
 
 Gear (equipment) selection consists of *SlotTypes* and one or more *slot positions* **of that type**.
 
@@ -201,7 +199,7 @@ In practical terms magazines are the only *item* (**warning:** *currently*) to h
 
 *Shell weapons* such as the *RPG* require three slots to hold the *magazine*. OFP presented this by filling those slots with the image. Arma makes a mess of it with a somewhat ugly blank between slots. You are supposed to guess why it is blank.
 
-No handgun magazine (*currently*) has a size > 1. This could change on *e.g.* a remote controlled explosive. The bit-field is larger for reasons explained in [Joining the dots](#CfgVehicles:_Joining_the_dots) (below).
+No handgun magazine (*currently*) has a size > 1. This could change on *e.g.* a remote controlled explosive. The bit-field is larger for reasons explained in [Joining the dots](#cfgvehicles-joining-the-dots) (below).
 
 For *MainWeapon Magazines*, specific bit-field identities between 256 and 4096 are frequently represented textually as:
 
@@ -257,7 +255,7 @@ Magazine carrying ability altered markedly for Arma 2 vs OFP; it is the reason f
 #### access=3
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 #define ReadAndWrite 0		// any modifications enabled
@@ -272,7 +270,7 @@ Class
 :   ModeClass
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   AI firemode parameter, when true, AI will terminate burst when target is dead or out of sight
@@ -294,7 +292,7 @@ class CfgWeapons
 #### aiDispersionCoefX=1.0
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Dispersion multiplier for *AI* units (axis X - left to right).
@@ -302,7 +300,7 @@ Description
 #### aiDispersionCoefY=1.0
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Dispersion multiplier for *AI* units (axis Y - top-down).
@@ -310,7 +308,7 @@ Description
 #### aimTransitionSpeed=1.0
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Speed for switching between normal mode and iron sights/optics.
@@ -321,7 +319,7 @@ Class
 :   ModeClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Delay between shots at given *aiRateOfFireDistance*.
@@ -332,7 +330,7 @@ Class
 :   ModeClass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   At shorter distance delay (*aiRateOfFire*) goes linearly to zero.
@@ -343,7 +341,7 @@ Class
 :   ModeClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Property that affects the randomness of delay between shots. Value sets the maximum of the range in which a random number influencing the delay between shots is generated. 0 means the delay between shots will be the same (with given actual distance). The bigger the value the longer delay can be generated.
@@ -359,7 +357,7 @@ Class
 :   Arma3
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   allowedSlots[] is an array of slot numbers where you may put the handweapon. 701 stands for vest, 801 stands for uniform, 901 stands for backpack
@@ -374,7 +372,7 @@ Class
 :   OFPModeClass
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   *cfgAmmo* class that this weapon fires. Moved to [cfgMagazines](CfgMagazines_Config_Reference "CfgMagazines Config Reference") in Arma.
@@ -386,7 +384,7 @@ ammo = "TimeBomb";
 #### autoAimEnabled=true
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   false for all standard weapons.
@@ -397,7 +395,7 @@ Class
 :   ModeClass
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   If true, weapon will fire repeatedly all the while you hold the fire button down.
@@ -407,7 +405,7 @@ And if true the gunner can use the weapon on his own discretion (no *commander* 
 #### autoReload=true
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   If true weapon will be reloaded automatically once magazine is empty.
@@ -417,7 +415,7 @@ Description
 #### backgroundReload=false
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Weapon automatically reloads magazines without player intervention or animation.
@@ -428,7 +426,7 @@ Class
 :   Arma
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Weapon attempts to calculate and shift the *aim-point* to hit a locked target based on range, target movement, own movement, and ballistics of selected ammo type. New updated information for A3: [Targeting reference](A3_Targeting_config_reference "A3 Targeting config reference")
@@ -439,7 +437,7 @@ Class
 :   ModeClass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Number of shots actually fired each time the weapon is fired.
@@ -450,7 +448,7 @@ Class
 :   ModeClass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Randomized number of shots actually fired each time the weapon is fired. When > 0 number of shots will be randomize in range{burst, burstRangeMax};
@@ -463,7 +461,7 @@ Class
 :   MuzzleClass
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 cameraDir = "GL look";
@@ -472,7 +470,7 @@ cameraDir = "GL look";
 #### canDrop=true
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Weapon can/not be dropped from Inventory Menu.
@@ -482,7 +480,7 @@ Description
 #### canLock=2
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Defines if weapon can be locked on the target (white box appears).
@@ -496,12 +494,12 @@ Description
 #### cartridgePos="nabojnicestart"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### cartridgeVel="nabojniceend"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### count=0
 
@@ -509,7 +507,7 @@ Class
 :   OFP
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Number of shots weapon starts with. Moved to *cfgMagazines* in Arma.
@@ -520,7 +518,7 @@ Class
 :   Arma
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### cursor="w_weapon"
 
@@ -528,7 +526,7 @@ Class
 :   OFP
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### cursorAim=""
 
@@ -536,7 +534,7 @@ Class
 :   Arma
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 cursorAim = "\ca\Weapons\Data\cursor_target_locked_ca.paa";
@@ -548,7 +546,7 @@ Class
 :   OFP
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### cursorAimOn=""
 
@@ -556,7 +554,7 @@ Class
 :   Arma
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### cursorSize=1.0
 
@@ -564,14 +562,14 @@ Class
 :   Arma
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ### D
 
 #### dexterity=3.1
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   In-game weapon handling value, lower value = takes more time to traverse a weapon.
@@ -586,7 +584,7 @@ Class
 :   ModeClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   In-game weapon dispersion in radians. Bigger value = more dispersion.
@@ -597,7 +595,7 @@ Class
 :   MainBody
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Name of the WEAPON. Declared in the main body. This string is shown in gear selection as the rifle's name.
@@ -630,28 +628,28 @@ Class
 :   OFP
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   *displayname* of the magazine in gear selection. Replaced in Arma via the *[cfgMagazines Class](CfgMagazines_Config_Reference "CfgMagazines Config Reference")*.
 
-See also [shortNameMagazine](#shortNameMagazine) and [descriptionShort](#descriptionShort)
+See also [shortNameMagazine](#shortnamemagazine) and [descriptionShort](#descriptionshort)
 
 #### distanceZoomMax=400
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
-:   Zeroing distance at [opticsZoomMax](#opticsZoomMax).
+:   Zeroing distance at [opticsZoomMax](#opticszoommax).
 
 #### distanceZoomMin=400
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
-:   Zeroing distance at [opticsZoomMin](#opticsZoomMin).
+:   Zeroing distance at [opticsZoomMin](#opticszoommin).
 
 #### descriptionShort=""
 
@@ -659,7 +657,7 @@ Class
 :   Arma
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   A paragraph or two describing the rifle in bottom left panel of in-game gear selection.
@@ -669,7 +667,7 @@ This is NOT equivalent of OFP's short label (*shortNameMagazine*). ***THAT*** *d
 #### drySound[]={"",1,1}
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Click sound when empty weapon fired.
@@ -683,7 +681,7 @@ drySound[] = {"\ca\Weapons\Data\Sound\XMS_dry_v2", 0.000316228, 1};
 #### enableAttack=true
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 #### emptySound[]={"",1,1}
 
@@ -691,7 +689,7 @@ Class
 :   Arma
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ### F
 
@@ -701,7 +699,7 @@ Class
 :   ModeClass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Force feedback.
@@ -712,7 +710,7 @@ Class
 :   ModeClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Force feedback.
@@ -723,7 +721,7 @@ Class
 :   ModeClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Force feedback.
@@ -734,7 +732,7 @@ Class
 :   Arma
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Duration of light from muzzle flash.
@@ -745,7 +743,7 @@ Class
 :   Arma
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Intensity of light from muzzle flash.
@@ -753,7 +751,7 @@ Description
 #### flash=""
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 flash = "gunfire";
@@ -765,7 +763,7 @@ Class
 :   ModeClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   OFP only?
@@ -773,7 +771,7 @@ Description
 #### forceOptics=0
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Valid values: 0, 1, 2 as per *canLock*.
@@ -786,14 +784,14 @@ Class
 :   Arma
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ### I
 
 #### initSpeed=0
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Initial speed of shot in meters per second. Also present in *cfgMagazines*.
@@ -819,7 +817,7 @@ Class
 :   Arma
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   If the weapon is a laser designator, this should be true.
@@ -830,7 +828,7 @@ Class
 :   ArmaClass
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 class Library {
@@ -846,7 +844,7 @@ Class
 :   MuzzleClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Time delay when reloading the weapon (changing magazines).
@@ -881,7 +879,7 @@ Class
 :   OFP
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Maximum speed of the target that can be shot with this weapon by *AI*. Moved to *cfgMagazines* in Arma.
@@ -892,7 +890,7 @@ Class
 :   ArmaModeClass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Together with *range* and *rangeProbab* values, defines probability to use this weapon for *AI* units at given distance.
@@ -902,32 +900,32 @@ For OFP these parameters were specified in *cfgAmmo*, rendering all rifles the s
 ##### minRange=1
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ##### minRangeProbab=0.3
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ##### midRange=150
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ##### midRangeProbab= 0.58
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ##### maxRange=500
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ##### maxRangeProbab=0.04
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 #### magazineType=0
 
@@ -935,7 +933,7 @@ Class
 :   OFP
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   See Types below.
@@ -946,7 +944,7 @@ Class
 :   Arma
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   MuzzleClass
@@ -958,7 +956,7 @@ memoryPointCamera = "GL eye";
 #### model="[.p3d]"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 model = "\ca\a10\AGM65";
@@ -970,7 +968,7 @@ Class
 :   Arma
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### modelMagazine="\misc\mag_univ"
 
@@ -978,7 +976,7 @@ Class
 :   OFP
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### modelOptics="[.p3d]"
 
@@ -986,7 +984,7 @@ Class
 :   MuzzleClass
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Optic model used in game. "-" defines 3d view from the model (point "eye").
@@ -999,7 +997,7 @@ modelOptics = "-";
 #### modelSpecial=[.p3d]""
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Model used when the weapon is loaded. This is typically only used for rocket launchers.
@@ -1007,7 +1005,7 @@ Description
 #### modes[]= {"this"}
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes"); Type: [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes); Type: [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Anything you care to claim as a class *xxx*.
@@ -1024,7 +1022,7 @@ Class
 :   ModeClass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Ammunition used per shot.
@@ -1032,17 +1030,17 @@ Description
 #### muzzleEnd="konec hlavne"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### muzzlePos="usti hlavne"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### muzzles[]={"this"}
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Similarly to *modes*, if not declared, the assumed muzzle is "this".
@@ -1057,7 +1055,7 @@ muzzles[]+={"my_custom_muzzle"}; // When you want to add something to an already
 #### nameSound=""
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Sound *classname* played when *vehicle commander* switches to this weapon?
@@ -1072,7 +1070,7 @@ Class
 :   OFP
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### nFovLimit=0.05
 
@@ -1080,7 +1078,7 @@ Class
 :   Arma2
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Defines when UI indicator switches from WFOV to NFOV. See Titan/Javelin UI
@@ -1090,7 +1088,7 @@ Description
 #### optics=true
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 #### opticsDisablePeripherialVision=0.67
 
@@ -1098,7 +1096,7 @@ Class
 :   Arma
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Factor by which peripheral vision is reduced while using this optic. 0 has no effect and 1 disables it completely.
@@ -1106,7 +1104,7 @@ Description
 #### opticsFlare=false
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Decides if lens flare should be shown while using this optic.
@@ -1117,7 +1115,7 @@ Class
 :   Arma
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Post-process effects applied while using this optic.
@@ -1128,7 +1126,7 @@ Class
 :   MuzzleClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Optics field of view at default zoom in radians.
@@ -1139,10 +1137,10 @@ Class
 :   MuzzleClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
-:   FOV in radians. This and [opticsZoomMin](#opticsZoomMin) are counterintuitively named. opticsZoomMax is the *maximum FOV*, which actually makes it the **minimum zoom.**
+:   FOV in radians. This and [opticsZoomMin](#opticszoommin) are counterintuitively named. opticsZoomMax is the *maximum FOV*, which actually makes it the **minimum zoom.**
 
 #### opticsZoomMin=0.375
 
@@ -1150,14 +1148,14 @@ Class
 :   MuzzleClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ### P
 
 #### picture="[\][.pac]"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Defines *weapon* **and** *magazine*. See below.
@@ -1165,7 +1163,7 @@ Description
 #### primary=10
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ### R
 
@@ -1175,7 +1173,7 @@ Class
 :   ModeClass
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Selects recoil defined in *cfgRecoils* class. Arma differs substantially in Recoil ability; much more of them, and very different names.
@@ -1190,7 +1188,7 @@ Class
 :   ArmaModeClass
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   When prone, recoil can be set to slower values.
@@ -1205,7 +1203,7 @@ Class
 :   Arma
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Enumerated list.
@@ -1216,7 +1214,7 @@ Class
 :   OFP
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### reloadMagazineSound[]={"",1,1}
 
@@ -1224,7 +1222,7 @@ Class
 :   MuzzleClass
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Sound played while changing magazines.
@@ -1236,7 +1234,7 @@ reloadMagazineSound[] = {"\ca\Weapons\Data\Sound\flare_reload", 0.000316228, 1};
 #### reloadSound[]={"",1,1}
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Sound played after each shot.
@@ -1251,7 +1249,7 @@ Class
 :   ModeClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Delay (in seconds) between each individual shot.
@@ -1262,10 +1260,10 @@ Class
 :   ModeClass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
-:   Required [opticType](Arma_3_ItemInfo_Config_Reference#opticType "Arma 3 ItemInfo Config Reference") for AI to be able to use this fire mode. It is mainly use to increase maximum engagement distance of AI depending on the optics it has mount on its rifle
+:   Required [opticType](Arma_3_ItemInfo_Config_Reference#optictype-arma-3-iteminfo-config-reference) for AI to be able to use this fire mode. It is mainly use to increase maximum engagement distance of AI depending on the optics it has mount on its rifle
 
 ```
 		class single_close_optics1 : Single // This optic mode will be used if AI unit has optic mounted on this weapon with opticType >= 1. AI will engage between 
@@ -1314,7 +1312,7 @@ Class
 :   Arma
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   OFP had no scope token. Instead, it used *scopeWeapon* and *scopeMagazine* to distinguish who was what and when used.
@@ -1327,7 +1325,7 @@ Class
 :   OFP
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 #### scopeMagazine=0
 
@@ -1335,7 +1333,7 @@ Class
 :   OFP
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Used as couplets instead of scope.
@@ -1346,7 +1344,7 @@ Class
 :   Arma
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   This defines the selection name for muzzleflash proxy. In czech the word "zasleh" is muzzleflash.
@@ -1357,7 +1355,7 @@ Class
 :   OFP
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   The descriptive magazine paragraph. Replaced in Arma by *descriptionShort* in the [cfgMagazines Class](CfgMagazines_Config_Reference "CfgMagazines Config Reference").
@@ -1368,7 +1366,7 @@ Class
 :   OFP
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   If true, it disables the muzzle flash completely ("*zasleh*" animation), and only smoke puffs are used. It also disables the lighting effects when firing the weapon at night. It only works with weapons defined as vehicle weapons. This value also dictates whether to use the legacy turret gunBeg/gunEnd settings (when shotFromTurret = 1), or the memoryPointGun[] array for tracer paths (when shotFromTurret = 0).
@@ -1379,12 +1377,12 @@ Class
 :   Arma
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 #### showEmpty=true
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   If false weapon gets hidden from the player once there's no ammo left for it.
@@ -1394,7 +1392,7 @@ Description
 #### showHandgunMagProxy
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   **Vest config**. Default 1. Renders magazine proxy when gun is in its holster.
@@ -1404,7 +1402,7 @@ Description
 #### showHolsterMagazineProxy
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   **Weapon config**. Default 1. Renders magazine proxy when gun is in its holster.
@@ -1415,7 +1413,7 @@ Class
 :   Arma
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Show an option to switch to this weapon in the action menu.
@@ -1426,7 +1424,7 @@ Class
 :   ModeClass
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Some modes defined for *AI* usage (*e.g.* burst modes for full auto weapons) can be hidden from player with this parameter.
@@ -1437,7 +1435,7 @@ Class
 :   Arma
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### sound[]={"",1,1}
 
@@ -1445,7 +1443,7 @@ Class
 :   ModeClass
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   There are several sound *types*. Most are relevant to the weapon overall and specified in the main body, whilst sound[]= is specific to each mode.
@@ -1462,7 +1460,7 @@ Class
 :   ArmaModeClass
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   When set to false, the single shot sound can be used with burst mode - it will be played several times.
@@ -1473,7 +1471,7 @@ Class
 :   ModeClass
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   If true, the sound for the next shot won't start before previous one ends. Thus you can prevent sound overlapping.
@@ -1484,7 +1482,7 @@ Class
 :   ArmaModeClass
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   The weapon's "firing" sound. An array of sounds and probabilities.
@@ -1502,7 +1500,7 @@ Class
 :   ArmaModeClass
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   The sound made when spent cases hit the ground
@@ -1520,7 +1518,7 @@ Class
 :   ArmaModeClass
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 #### soundLoop[]={"sound",1}
 
@@ -1528,7 +1526,7 @@ Class
 :   ArmaModeClass
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Note that there is extensive use of *soundloops* in Arma. Most weapons elaborate on this basic, essentially OFP, structure with begin 1, 2, 3 loops etc.
@@ -1536,7 +1534,7 @@ Description
 #### soundFly[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 soundFly[] = {"\ca\Weapons\Data\Sound\rocket_fly1", 25.1189, 0.8};
@@ -1545,7 +1543,7 @@ soundFly[] = {"\ca\Weapons\Data\Sound\rocket_fly1", 25.1189, 0.8};
 #### soundServo[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") of [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) of [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 soundServo[] = {"", 0.0001, 1};
@@ -1559,10 +1557,10 @@ Class
 :   Arma
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
-:   See [WeaponHardMounted](#weaponType.3DWeaponHardMounted_.28OfpOnly.29)
+:   See [WeaponHardMounted](#weapontype3dweaponhardmounted-28ofponly29)
 
 ### U
 
@@ -1572,7 +1570,7 @@ Class
 :   Arma
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Image used in the commander's interface to indicate weapon loadout of a unit.
@@ -1589,7 +1587,7 @@ Class
 #### uiModel="[.p3d]"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Works only with watch & compass items (simulationWatch/simulationWatch). Replaces model which is visible in inventory with custom one.
@@ -1611,7 +1609,7 @@ Class
 :   ModeClass
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Allows this mode to be activated with the action menu
@@ -1622,10 +1620,10 @@ Class
 :   ModeClass
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   Action title if [useAction](#useAction) is true
+:   Action title if [useAction](#useaction) is true
 
 ```
 useActionTitle = "$STR_ACTION_PUTBOMB";
@@ -1634,7 +1632,7 @@ useActionTitle = "$STR_ACTION_PUTBOMB";
 #### useAsBinocular=false
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ### V
 
@@ -1644,7 +1642,7 @@ Class
 :   Arma
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 #### valueMagazine=2
 
@@ -1652,7 +1650,7 @@ Class
 :   OFP
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 #### valueWeapon=2
 
@@ -1660,7 +1658,7 @@ Class
 :   OFP
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ### W
 
@@ -1670,7 +1668,7 @@ Class
 :   OFP
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=CfgWeapons_Config_Reference&oldid=373257>"
 

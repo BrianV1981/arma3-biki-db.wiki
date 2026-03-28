@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 <http://www.turkishunion.com/img/tu_banner_001.jpg>
 
 Turkish Union Mod was found as non-profit game modification group in 2004.

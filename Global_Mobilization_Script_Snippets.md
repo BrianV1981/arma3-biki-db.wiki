@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![borderless](/wikidata/images/thumb/6/6c/gm_picture_ca.png/60px-gm_picture_ca.png)](Global_Mobilization "borderless")
+[![borderless](_wikidata_images_thumb_6_6c_gm_picture_ca.png_60px-gm_picture_ca.png)](Global_Mobilization "borderless")
 
 This page serves as a place to collect all smaller known script snippets (and other tricks) related to using the content of [Global Mobilization](Global_Mobilization "Global Mobilization").
 
@@ -10,7 +8,7 @@ This page serves as a place to collect all smaller known script snippets (and ot
 
 Use this code on an invisible object nearby the house. chunk_01_hp to chunk_11_hp. But most homes only have 3-4 chunks.
 
-(<nearestBuilding> [this](Magic_Variables#this_2)) <setHit> ["chunk_03_hp", 1, <false>];
+(<nearestBuilding> [this](Magic_Variables#this-2)) <setHit> ["chunk_03_hp", 1, <false>];
 
 ## Extend a vehicle's large antenna
 
@@ -71,7 +69,7 @@ The array is in format [preIconNumber, preIconNumberFont, tacticalSymbol, postIc
 
 Place an existing flagpole, and write the following into the init-field of this object:
 
-[this](Magic_Variables#this_2) <setFlagTexture> "\gm\gm_core\data\flags\gm_flag_gc_co.paa";
+[this](Magic_Variables#this-2) <setFlagTexture> "\gm\gm_core\data\flags\gm_flag_gc_co.paa";
 
 The following flags are available from within GM:
 
@@ -115,9 +113,9 @@ GC = East Germany
 
 ## Toggle vehicle beacons and sirens
 
-[[this](Magic_Variables#this_2), "gm_beacons_org", <true>] <call> gm_core_vehicles_fnc_beaconSwitch;
+[[this](Magic_Variables#this-2), "gm_beacons_org", <true>] <call> gm_core_vehicles_fnc_beaconSwitch;
 
-[[this](Magic_Variables#this_2), "", <true>] <call> gm_core_vehicles_fnc_beaconSwitch;
+[[this](Magic_Variables#this-2), "", <true>] <call> gm_core_vehicles_fnc_beaconSwitch;
 
 <true> for on, <false> for off.
 
@@ -126,16 +124,16 @@ gm_beacons_org for the orange one, and gm_beacons_blu for blue. Leave it empty "
 To toggle beacons on a car via script: (also possible gm_beacons_orn on vehicles with orange beacon lights).
 
 Toggle on:
-[[this](Magic_Variables#this_2), "gm_beacons_blu", <true>] <call> gm_core_vehicles_fnc_beaconSwitch;
+[[this](Magic_Variables#this-2), "gm_beacons_blu", <true>] <call> gm_core_vehicles_fnc_beaconSwitch;
 
 Toggle off:
-[[this](Magic_Variables#this_2), "gm_beacons_blu", <false>] <call> gm_core_vehicles_fnc_beaconSwitch;
+[[this](Magic_Variables#this-2), "gm_beacons_blu", <false>] <call> gm_core_vehicles_fnc_beaconSwitch;
 
 Sirens on:
-[[this](Magic_Variables#this_2), "CustomSoundController1", 1, 0.2] <remoteExec> ["BIS_fnc_setCustomSoundController"];
+[[this](Magic_Variables#this-2), "CustomSoundController1", 1, 0.2] <remoteExec> ["BIS_fnc_setCustomSoundController"];
 
 Sirens off:
-[[this](Magic_Variables#this_2), "CustomSoundController1", 0, 0.4] <remoteExec> ["BIS_fnc_setCustomSoundController"];
+[[this](Magic_Variables#this-2), "CustomSoundController1", 0, 0.4] <remoteExec> ["BIS_fnc_setCustomSoundController"];
 
 ## Use the teletype effect from the Campaign Intro
 
@@ -147,7 +145,7 @@ Include this in your description.ext in class RscTitles
 ```
 
 2)
-Include this in [CfgSounds](Description.ext#CfgSounds "Description.ext"):
+Include this in [CfgSounds](Description.ext#cfgsounds-descriptionext):
 
 ```
 class gm_teletype_stroke_01
@@ -251,7 +249,7 @@ You can use these types:
 
 Inside "On Activation" of a waypoint for the plane (not the squad to jump out!)
 
-temp [=](a___b) [this](Magic_Variables#this_2) <spawn>
+temp [=](a___b) [this](Magic_Variables#this-2) <spawn>
 {
 {
 <private> _d [=](a___b) [_x](Magic_Variables#x) <select> 0;
@@ -264,10 +262,10 @@ temp [=](a___b) [this](Magic_Variables#this_2) <spawn>
 ## Mi-2Ch Smoke Generator control
 
 Turn On:
-[[this](Magic_Variables#this_2)] <call> gm_countermeasures_fnc_engine_smoke_toggle;
+[[this](Magic_Variables#this-2)] <call> gm_countermeasures_fnc_engine_smoke_toggle;
 
 Turn Off:
-[[this](Magic_Variables#this_2), <true>] <call> gm_countermeasures_fnc_engine_smoke_toggle;
+[[this](Magic_Variables#this-2), <true>] <call> gm_countermeasures_fnc_engine_smoke_toggle;
 
 ## Override Bridge Laying Restrictions
 
@@ -291,17 +289,17 @@ There may be side effects from forcing the deployment in an unsuitable location.
 
 ## Spawn a bridgelayer without bridge
 
-[this](Magic_Variables#this_2) <setVariable> ["GM_BRIDGE_BRIDGELOADED", <false>, <true>];
-[this](Magic_Variables#this_2) <setVariable> ["GM_BRIDGE_STATUS", <false>, <true>];
-[this](Magic_Variables#this_2) <animateSource> ["gm_bridgePrepare_source", 1, <true>];
-[this](Magic_Variables#this_2) <animateSource> ["gm_bridgeDetach_source", 1, <true>];
-[this](Magic_Variables#this_2) <animateSource> ["gm_bridgeReady_source", 1, <true>];
+[this](Magic_Variables#this-2) <setVariable> ["GM_BRIDGE_BRIDGELOADED", <false>, <true>];
+[this](Magic_Variables#this-2) <setVariable> ["GM_BRIDGE_STATUS", <false>, <true>];
+[this](Magic_Variables#this-2) <animateSource> ["gm_bridgePrepare_source", 1, <true>];
+[this](Magic_Variables#this-2) <animateSource> ["gm_bridgeDetach_source", 1, <true>];
+[this](Magic_Variables#this-2) <animateSource> ["gm_bridgeReady_source", 1, <true>];
 
 ## Nuclear Warhead for the 2P16 Luna
 
 To quickly change the 2P16 over to the nuclear missile use the following code to circumvent the long reload time the missile otherwise would have:
 
-myLuna is the given variable name of the vehicle. You can use [this](Magic_Variables#this_2) instead when pasting this into the vehicle's init line.
+myLuna is the given variable name of the vehicle. You can use [this](Magic_Variables#this-2) instead when pasting this into the vehicle's init line.
 
 myLuna <removeMagazinesTurret> ["gm_1Rnd_luna_he_3r9", [0]];
 myLuna <removeWeaponTurret> ["gm_luna_launcher", [0]];
@@ -312,7 +310,7 @@ myLuna <addWeaponTurret> ["gm_luna_launcher", [0]];
 
 To easily turn the BT-6 and BT-11 guard towers in functioning towers that scan with search lights, raise alarm and shoot flares:
 
-Paste this code into your [init.sqf](Event_Scripts#init.sqf "Event Scripts"):
+Paste this code into your [init.sqf](Event_Scripts#initsqf-event-scripts):
 
 <if> <isServer> <then>
 {

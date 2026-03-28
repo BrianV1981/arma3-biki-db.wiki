@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -37,7 +35,7 @@ Description:
     * expCond: "this"
     * expActiv: ""
     * expDesactiv: ""
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98") interval: 0.5
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98") interval: 0.5
 
 Groups:
 :   [Triggers](offline_stub "Category:Command Group: Triggers")
@@ -49,13 +47,13 @@ Syntax:
 
 Parameters:
 :   type: [String](String "String") - usually "EmptyDetector"
-:   position: [Position2D](Position#Introduction "Position"), [Position3D](Position#Introduction "Position") or [Object](Object "Object") (see the note in description)
+:   position: [Position2D](Position#introduction-position), [Position3D](Position#introduction-position) or [Object](Object "Object") (see the note in description)
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
 :   makeGlobal: [Boolean](Boolean "Boolean") - (Optional - default [true](true "true")) locality flag
 
-    * [true](true "true") - trigger is global [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
-    * [false](false "false") - trigger is local [LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+    * [true](true "true") - trigger is global [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
+    * [false](false "false") - trigger is local [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Return Value:
 :   [Object](Object "Object") - created trigger
@@ -74,10 +72,10 @@ Example 2:
     //--- init of the Bar Gate
     <if> (<isServer>) <then>
     {
-    _gateTrigger [=](a___b) createTrigger ["EmptyDetector", <getPosWorld> [this](Magic_Variables#this_2), <false>];
-    _gateTrigger <setVariable> ["BarGateObj", [this](Magic_Variables#this_2)];
+    _gateTrigger [=](a___b) createTrigger ["EmptyDetector", <getPosWorld> [this](Magic_Variables#this-2), <false>];
+    _gateTrigger <setVariable> ["BarGateObj", [this](Magic_Variables#this-2)];
     _gateTrigger <setTriggerActivation> ["ANYPLAYER", "PRESENT", <true>];
-    _gateTrigger <setTriggerArea> [5, 25, <getDir> [this](Magic_Variables#this_2), <true>];
+    _gateTrigger <setTriggerArea> [5, 25, <getDir> [this](Magic_Variables#this-2), <true>];
     _gateTrigger <setTriggerStatements>
     [
     "this",

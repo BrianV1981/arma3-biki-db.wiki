@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Return value of [scenario attribute](Eden_Editor__Scenario_Atttributes "Eden Editor: Scenario Atttributes"). For a list of all available mission attributes see [Mission Attributes](Eden_Editor__Setting_Attributes#Scenario "Eden Editor: Setting Attributes").
+:   Return value of [scenario attribute](Eden_Editor__Scenario_Atttributes "Eden Editor: Scenario Atttributes"). For a list of all available mission attributes see [Mission Attributes](Eden_Editor__Setting_Attributes#scenario-eden-editor-setting-attributes).
 
     ⚠
 
@@ -22,7 +20,7 @@ Syntax:
 :   section get3DENMissionAttribute class
 
 Parameters:
-:   section: [String](String "String") - attribute section. See [Sections & Properties](Eden_Editor__Setting_Attributes#Sections_.26_Properties "Eden Editor: Setting Attributes")
+:   section: [String](String "String") - attribute section. See [Sections & Properties](Eden_Editor__Setting_Attributes#sections-26-properties-eden-editor-setting-attributes)
 :   class: [String](String "String") - attribute name
 
 Return Value:
@@ -59,7 +57,7 @@ See also:
 :   Posted on 2020-11-02 - 16:57 (UTC)
 
 [R3vo](offline_stub "User:R3vo")
-:   It seems that [Preferences](Eden_Editor__Configuring_Attributes#Preferences "Eden Editor: Configuring Attributes") can be returned just fine during preview.
+:   It seems that [Preferences](Eden_Editor__Configuring_Attributes#preferences-eden-editor-configuring-attributes) can be returned just fine during preview.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=get3DENMissionAttribute&oldid=341146>"
 

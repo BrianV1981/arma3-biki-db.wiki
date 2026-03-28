@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
 ## Available Functionality
@@ -77,8 +75,8 @@ first character of each tag defines it is type, rest is a value.
 | h281d1fec | h | 281d1fec | LoadedContentHash | 13 |
 | oDE | o | Germany | Country | 14 |
 | e15 | e | 15 minutes | timeLeft | 15 |
-| j0 | j | ? | [param1](Description.ext#Mission_parameters "Description.ext") | 16 |
-| k0 | k | ? | [param2](Description.ext#Mission_parameters "Description.ext") | 17 |
+| j0 | j | ? | [param1](Description.ext#mission-parameters-descriptionext) | 16 |
+| k0 | k | ? | [param2](Description.ext#mission-parameters-descriptionext) | 17 |
 | f1 | f | true | allowedFilePatching | 18 |
 | y? | y | ? | island? (unimplemented) | 19 |
 
@@ -168,7 +166,7 @@ Another example of GameTags returned by API for an official server: bt,r192,n145
 
 ### Server
 
-Read details about (customizable) [STEAM ports](Arma_3__Server_Config_File#Arma_2:_Operation_Arrowhead_.26_Arma_3_-_STEAM_ports_configuration "Arma 3: Server Config File") on server.
+Read details about (customizable) [STEAM ports](Arma_3__Server_Config_File#arma-2-operation-arrowhead-26-arma-3---steam-ports-configuration-arma-3-server-config-file) on server.
 
 ⓘ
 
@@ -176,7 +174,7 @@ reportingIP is obsolete and deprecated option in server.cfg, STEAM ports will be
 
 ### Client
 
-For hosting MP game locally (so called listen server) behind NAT please ensure the default [STEAM ports](Arma_3__Server_Config_File#Arma_2:_Operation_Arrowhead_.26_Arma_3_-_STEAM_ports_configuration "Arma 3: Server Config File") are forwarded and open!
+For hosting MP game locally (so called listen server) behind NAT please ensure the default [STEAM ports](Arma_3__Server_Config_File#arma-2-operation-arrowhead-26-arma-3---steam-ports-configuration-arma-3-server-config-file) are forwarded and open!
 
 When you have issues with the in-game server browser then try to **use the STEAM client server browser** instead.  
 **STEAM > menu View > Servers > at bottom in filters choose game "Arma 3" > pick server and play**   

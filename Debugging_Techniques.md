@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
 Debugging Techniques are ways for a developers to debug (narrow down/determine the root source), or to learn and understand where and why errors or unexpected outcomes are occurring within their code.
@@ -22,7 +20,7 @@ Syntax errors are a frequent occurrence when developing scripts. **Syntax highli
 
 An **I**ntegrated **D**evelopment **E**nvironment (short **IDE**) is a development environment software that provides among other things **code analysis**, **code completion** and **syntax highlight** to help you write better, more error free code.
 
-See further [Debugging Tools](#Debugging_Tools) page section for download links.
+See further [Debugging Tools](#debugging-tools) page section for download links.
 
 ### Errors
 
@@ -54,9 +52,9 @@ This information can also be found in the [RPT log](arma.RPT "arma.RPT").
 
 To solve an issue, you must first to became aware that of it. Aside from your script not having the desired result/effect (if any), an error message can tell you about the problem.
 
-* Be sure to use [-showScriptErrors startup parameter](Arma_3__Startup_Parameters#Developer_Options "Arma 3: Startup Parameters") to display the error on-screen when it happens
+* Be sure to use [-showScriptErrors startup parameter](Arma_3__Startup_Parameters#developer-options-arma-3-startup-parameters) to display the error on-screen when it happens
 * To learn about the location in your script use [preprocessFileLineNumbers](preprocessFileLineNumbers "preprocessFileLineNumbers") to [preprocessFile](preprocessFile "preprocessFile")
-* Read [RPT files](Crash_Files "Crash Files") for more information (make sure [-noLogs startup parameter](Arma_3__Startup_Parameters#Performance "Arma 3: Startup Parameters") is **not** active - otherwise the log will empty)
+* Read [RPT files](Crash_Files "Crash Files") for more information (make sure [-noLogs startup parameter](Arma_3__Startup_Parameters#performance-arma-3-startup-parameters) is **not** active - otherwise the log will empty)
   + Scripts running on a server use the **Arma*X*Server.RPT** file which has varying location depending upon the type of server being run.
   + Scripts running on a client use the **Arma*X*.RPT** file.
 
@@ -106,7 +104,7 @@ Doing so will save you dealing with other scripts' potential side effects!
 | Error Zero divisor | Pretty self-explanatory, somewhere in the code is a division by zero.   <private> _number [=](a___b) 0; <private> _result [=](a___b) 100[/](a___b)_number; | * Make sure to check that your divisor is different from zero before dividing.     <private> _result [=](a___b) <if> (_number [!=](a____b) 0) <then> { 100 [/](a___b) _number } <else> { 100 }; |
 | Also happens when using an invalid [select](select "select") index.   ["a", "b", "c"] <select> 20; // index can only be 0, 1 or 2 | * Ensure your [select](select "select") happens within the array boundaries. * Use [selectRandom](selectRandom "selectRandom") to pick a random item in an array. |
 | Local variable in global space | An attempt to [private](private "private") a public variable happened   <private> "myVar"; // should be "_myVar" | * Replace public variable usage with private variables. |
-| Error Generic error in expression | A [sleep](sleep "sleep")/[uiSleep](uiSleep "uiSleep")/[waitUntil](waitUntil "waitUntil") command has been used in an [unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler").   <player> <addEventHandler> ["Fired", { <sleep> 1; <hint> "bang"; }]; | * Do **not** use such suspending commands in unscheduled environment. * For an **FSM** condition, a common workaround would be:     <private> _t [=](a___b) <time> [+](_) 5; // code - having to wait for 5 seconds  <time> [>](a_greater_b) _t // condition     * [spawn](spawn "spawn") code: <player> <addEventHandler> ["Fired", { 0 <spawn> { <sleep> 1; <hint> "bang"; }; }]; |
+| Error Generic error in expression | A [sleep](sleep "sleep")/[uiSleep](uiSleep "uiSleep")/[waitUntil](waitUntil "waitUntil") command has been used in an [unscheduled environment](Scheduler#unscheduled-environment-scheduler).   <player> <addEventHandler> ["Fired", { <sleep> 1; <hint> "bang"; }]; | * Do **not** use such suspending commands in unscheduled environment. * For an **FSM** condition, a common workaround would be:     <private> _t [=](a___b) <time> [+](_) 5; // code - having to wait for 5 seconds  <time> [>](a_greater_b) _t // condition     * [spawn](spawn "spawn") code: <player> <addEventHandler> ["Fired", { 0 <spawn> { <sleep> 1; <hint> "bang"; }; }]; |
 | Further code reading is required. | * Cut your code in smaller pieces and locate the concerned line(s). |
 
 ### Working with Addons

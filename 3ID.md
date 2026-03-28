@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [3ID](index "3ID"))  
 
 Category: [ArmA: Armed Assault: Multiplayer Squads](Category_ArmA__Armed_Assault__Multiplayer_Squads "Category:ArmA: Armed Assault: Multiplayer Squads")
@@ -17,13 +15,13 @@ Category: [ArmA: Armed Assault: Multiplayer Squads](Category_ArmA__Armed_Assault
 | Website |
 | [http://www.3rdinf-hq.com/](http://armed-assault.top100arena.com/go_out.asp?id=16275) <http://www.learntoflyahc.com/> |
 
-[![3idbanner.JPG](/wikidata/images/a/a0/3idbanner.JPG)](File_3idbanner.JPG)
+[![3idbanner.JPG](_wikidata_images_a_a0_3idbanner.JPG)](File_3idbanner.JPG)
 
 ## Greetings
 
 At Regiment Hq we aim to bring you the most realistic military simulation unit that you might ever come across when playing games online today. Approximately 90% of our group is active or former military. We strive for 100 % realism and our team work is something that other clans and squads try to replicate.
 
-[![3idtraining.JPG](/wikidata/images/6/6e/3idtraining.JPG)](File_3idtraining.JPG)
+[![3idtraining.JPG](_wikidata_images_6_6e_3idtraining.JPG)](File_3idtraining.JPG)
 
 ## About
 

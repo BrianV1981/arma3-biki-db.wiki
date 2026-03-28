@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -11,7 +9,7 @@ Only available in [Diagnostic](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe"
 ### Description
 
 Description:
-:   [![CaptureSlowFrame.jpg](/wikidata/images/thumb/6/67/CaptureSlowFrame.jpg/200px-CaptureSlowFrame.jpg)](offline_stub)
+:   [![CaptureSlowFrame.jpg](_wikidata_images_thumb_6_67_CaptureSlowFrame.jpg_200px-CaptureSlowFrame.jpg)](offline_stub)
 
     Opens "capture frame" dialog if current frame exceeds set threshold in seconds. One can indicate to either capture duration of a specific profiling selection or the total duration of the frame.
     The selection names can be obtained by expanding the profiling tree. Clicking on a tree item will highlight the item on the graph and vice versa.
@@ -40,7 +38,7 @@ Parameters:
         | --- | --- | --- | --- |
         | * bgD3D | * total * sLoop (for dedicated server) * cLoop (for headless client) * memAl | * visul | * Mjob |
 
-:   threshold: [Number](Number "Number") or [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [String](String "String")
+:   threshold: [Number](Number "Number") or [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [String](String "String")
 
     * [Number](Number "Number"): section duration in seconds. 0 captures always **IF** the section you gave as section filter appears inside the given frame. "total" always appears, while "callExt" might not always appear for example.
     * [String](String "String"): number with unit (s / ms / us / ns / fps, e.g "30fps" - see [SI prefixes](https://en.wikipedia.org/wiki/Second#SI_multiples) for more unit information)
@@ -49,13 +47,13 @@ Parameters:
 
       The capture happens "when the section/scope duration is larger/longer than this", except with "fps" where it is "when smaller/lower".
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.18") [1.18](offline_stub "Category:Introduced with Arma 3 version 1.18")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.18") [1.18](offline_stub "Category:Introduced with Arma 3 version 1.18")
 :   frameSkip: [Number](Number "Number") - (Optional, default 0) number of frames to ignore before measuring
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 :   toFile: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) if true, doesn't open UI and writes straight to file. If logging to file, it automatically also outputs a .trace file. Note: even if false it might still force to file if it doesn't have a UI, like a server or HC
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 :   continuousCounter: [Number](Number "Number") - (Optional, default 0) captures N slow frames. 0 or 1 will only capture one frame - do **not** set it to negative! Can be aborted by running [diag_captureFrame](diag_captureFrame "diag captureFrame") or another diag_captureSlowFrame usage
 
 Return Value:
@@ -84,7 +82,7 @@ Example 6:
 ### Additional Information
 
 See also:
-:   [Arma 3: Diagnostics Exe](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe") [Performance Profiling](Performance_Profiling "Performance Profiling") [Arma 3: Cheats](Arma_3__Cheats "Arma 3: Cheats") [Admin chat commands](Multiplayer_Server_Commands#Performance_Profiling "Multiplayer Server Commands") [diag_captureFrameToFile](diag_captureFrameToFile "diag captureFrameToFile") [diag_captureFrame](diag_captureFrame "diag captureFrame") [diag_logSlowFrame](diag_logSlowFrame "diag logSlowFrame") [logEntities](logEntities "logEntities") [exportJIPMessages](exportJIPMessages "exportJIPMessages")
+:   [Arma 3: Diagnostics Exe](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe") [Performance Profiling](Performance_Profiling "Performance Profiling") [Arma 3: Cheats](Arma_3__Cheats "Arma 3: Cheats") [Admin chat commands](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands) [diag_captureFrameToFile](diag_captureFrameToFile "diag captureFrameToFile") [diag_captureFrame](diag_captureFrame "diag captureFrame") [diag_logSlowFrame](diag_logSlowFrame "diag logSlowFrame") [logEntities](logEntities "logEntities") [exportJIPMessages](exportJIPMessages "exportJIPMessages")
 
 ### Notes
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [NeMeSiS ofpforum](offline_stub "User:NeMeSiS ofpforum")(Redirected from [NeMeSiS ofpforum's Sandbox](index "NeMeSiS ofpforum's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

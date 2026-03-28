@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 *List areas of the Biki that are in need of attention.*
 
 |  |  |  |  |  |  |  |

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
 This lists all the p3d filenames and their associated classnames under *class Thing* in cfgVehicles that are configured in the game config files.

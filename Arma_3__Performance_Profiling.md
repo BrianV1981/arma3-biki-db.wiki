@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [WIP](offline_stub "Category:WIP")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 🏗

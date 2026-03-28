@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Hints & Tips](offline_stub "Category:Hints & Tips")
 
 Harrier (AV8B) can perform Short takeoff and vertical landing (STOVL).

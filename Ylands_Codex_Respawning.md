@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Respawning](index "Ylands Codex Respawning"))
 
 What happens in case you die depends on the rules of each specific scenario.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [CfgVehicles](offline_stub "Category:CfgVehicles")
 
 List of all objects available in game

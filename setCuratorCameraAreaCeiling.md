@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
 
-[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Sets maximal ([ATL](Position#PositionATL "Position")) height to which curator camera can move.
+:   Sets maximal ([ATL](Position#positionatl-position)) height to which curator camera can move.
 
 Groups:
 :   [Curator](offline_stub "Category:Command Group: Curator")
@@ -21,7 +19,7 @@ Syntax:
 
 Parameters:
 :   curatorObj: [Object](Object "Object") - [Curator](Arma_3_Curator "Arma 3 Curator") module
-:   height: [Number](Number "Number") - [ATL](Position#PositionATL "Position"), in metres
+:   height: [Number](Number "Number") - [ATL](Position#positionatl-position), in metres
 
 Return Value:
 :   [Nothing](Nothing "Nothing")

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Description:
 
     ⓘ
 
-    * When a waypoint is deleted, all other [group](group "group") [waypoints](waypoints "waypoints") are immediately re-indexed. See [Example 2](#Example_2) for a deletion of all group's waypoints.
+    * When a waypoint is deleted, all other [group](group "group") [waypoints](waypoints "waypoints") are immediately re-indexed. See [Example 2](#example-2) for a deletion of all group's waypoints.
     * Deleting a group's [current waypoint](currentWaypoint "currentWaypoint") will *not* stop the group on its tracks.
 
 Groups:

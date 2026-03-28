@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [DayZ](index "DayZ"))
 
 [![dayz store logo.jpg](/wikidata/images/thumb/f/fc/dayz_store_logo.jpg/400px-dayz_store_logo.jpg)](offline_stub)

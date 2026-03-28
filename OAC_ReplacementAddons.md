@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Banner biki.jpg](/wikidata/images/2/25/Banner_biki.jpg)](offline_stub)
 
-by the [OAC Project Team](OAC_Project#OAC_Project_Team "OAC:Project")
+by the [OAC Project Team](OAC_Project#oac-project-team-oacproject)
 
 ## Project info
 

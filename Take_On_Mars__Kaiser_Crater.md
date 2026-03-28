@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Mars Craters](offline_stub "Category:Take On Mars Craters")
 
 ## Game Description
@@ -10,9 +8,9 @@ Kaiser Crater located in the Noachis quadrangle of Mars is with its 270 km in di
 
 | Mission | Priority | Major Worth | Minor Worth | Location |
 | --- | --- | --- | --- | --- |
-| [Dunes of dark sand](Take_On_Mars__Victoria_Crater#Dunes_of_dark_sand "Take On Mars: Victoria Crater") | Major | $2000k | $1250k | Rim of dark sand |
-| [5076](Take_On_Mars__Victoria_Crater#5076 "Take On Mars: Victoria Crater") | Minor | $6750k | $4250k |  |
-| [5884](Take_On_Mars__Victoria_Crater#5884 "Take On Mars: Victoria Crater") | Minor | $3500k | $2000k |  |
+| [Dunes of dark sand](Take_On_Mars__Victoria_Crater#dunes-of-dark-sand-take-on-mars-victoria-crater) | Major | $2000k | $1250k | Rim of dark sand |
+| [5076](Take_On_Mars__Victoria_Crater#5076-take-on-mars-victoria-crater) | Minor | $6750k | $4250k |  |
+| [5884](Take_On_Mars__Victoria_Crater#5884-take-on-mars-victoria-crater) | Minor | $3500k | $2000k |  |
 
 ## Missions
 

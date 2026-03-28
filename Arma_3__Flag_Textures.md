@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")[Flag Textures](offline_stub "Category:Flag Textures")
 
 Textures available for use with [setFlagTexture](setFlagTexture "setFlagTexture")/[forceFlagTexture](forceFlagTexture "forceFlagTexture"). See [Command Group: Flags](offline_stub "Category:Command Group: Flags") for all flag commands.

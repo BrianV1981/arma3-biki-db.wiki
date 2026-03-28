@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Data Types](offline_stub "Category:Data Types")
 
 An **Array** is a list of items of varying [variable types](offline_stub "Category:Data Types") (including other arrays). Different types can coexist within the same array.
@@ -117,7 +115,7 @@ _myArray <pushBack> "d"; // _myArray is ["a", "b", "c", "d"] - pushback = add th
 _myArray <append> ["e", "f"]; // _myArray is ["a", "b", "c", "d", "e", "f"] - append = pushback for each provided items
 
 You could also use the [plus (+)](_ "+") operator to add arrays.
-The difference is that addition returns a copy of array and thus [a little slower](Code_Optimisation#Adding_elements "Code Optimisation") than [append](append "append") and [pushBack](pushBack "pushBack"), which modify the target array.
+The difference is that addition returns a copy of array and thus [a little slower](Code_Optimisation#adding-elements-code-optimisation) than [append](append "append") and [pushBack](pushBack "pushBack"), which modify the target array.
 
 <private> _myArray [=](a___b) ["a", "b", "c"];
 _myArray [=](a___b) _myArray [+](_) ["d"]; // _myArray is ["a", "b", "c", "d"]
@@ -134,7 +132,7 @@ _myArray <deleteAt> 0; // _myArray is ["b", "c", "d", "e"]
 _myArray <deleteRange> [1, 2]; // _myArray is ["a", "d", "e"]
 
 You can also use the [minus (-)](- "-") operator to subtract arrays.
-The subtraction returns array copy, just like addition, and is [not as fast](Code_Optimisation#Removing_elements "Code Optimisation") as [deleteAt](deleteAt "deleteAt") and [deleteRange](deleteRange "deleteRange") which modify target arrays.
+The subtraction returns array copy, just like addition, and is [not as fast](Code_Optimisation#removing-elements-code-optimisation) as [deleteAt](deleteAt "deleteAt") and [deleteRange](deleteRange "deleteRange") which modify target arrays.
 
 <private> _myArray [=](a___b) ["a", "b", "c", "d", "e"];
 _myArray [=](a___b) _myArray <-> ["a"]; // _myArray is ["b", "c", "d", "e"]
@@ -209,7 +207,7 @@ The [findIf](findIf "findIf") command was introduced in Arma 3 and allows you to
 _myArray <findIf> { [_x](Magic_Variables#x) [==](a____b) 3 } [>](a_greater_b) -1; // returns true, meaning there is an element that equals 3
 _myArray <findIf> { [_x](Magic_Variables#x) [==](a____b) 6 } [>](a_greater_b) -1; // returns false, meaning there is no element that is equal to 6
 
-You could use [count](count "count") to achieve the same result, however [count](count "count") won't stop until it iterated through the whole array, so it might take [longer](Code_Optimisation#findIf "Code Optimisation").
+You could use [count](count "count") to achieve the same result, however [count](count "count") won't stop until it iterated through the whole array, so it might take [longer](Code_Optimisation#findif-code-optimisation).
 
 <private> _myArray [=](a___b) [1, 2, 3, 4, 5];
 { [_x](Magic_Variables#x) [==](a____b) 3 } <count> _myArray [>](a_greater_b) 0; // returns true, meaning there is an element that equals 3
@@ -353,11 +351,11 @@ This error originates from a bad syntax:
 
 ### Reserved variable in expression
 
-This issue arises when trying to modify a read-only array (such as [select](select "select") arrays that are returned from an addon, or eventually a trigger's [thisList](Magic_Variables#thisList "Magic Variables")).
+This issue arises when trying to modify a read-only array (such as [select](select "select") arrays that are returned from an addon, or eventually a trigger's [thisList](Magic_Variables#thislist-magic-variables)).
 
 To combat this, *copy* said array with the [plus (+)](_ "+") command before modifying:
 
-<private> _readOnlyArray [=](a___b) [thisList](Magic_Variables#thisList); // assuming the code is called from within a trigger
+<private> _readOnlyArray [=](a___b) [thisList](Magic_Variables#thislist); // assuming the code is called from within a trigger
 _readOnlyArray <set> [1, "test"]; // Error: Reserved variable in expression - thisList return value is read-only
 // No Error
 <private> _normalArray [=](a___b) [+](_)_readOnlyArray; // shallow-copy the array instead of using a reference

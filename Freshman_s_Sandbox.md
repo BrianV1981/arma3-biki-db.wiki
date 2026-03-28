@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Freshman](offline_stub "User:Freshman")(Redirected from [Freshman's Sandbox](index "Freshman's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

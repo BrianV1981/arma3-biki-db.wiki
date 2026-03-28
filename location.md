@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [location](index "location"))  
 
 Categories: [Data Types](offline_stub "Category:Data Types")[Introduced with Armed Assault version 1.08](offline_stub "Category:Introduced with Armed Assault version 1.08")
@@ -13,24 +11,24 @@ Location notion was introduced in [![Logo A1 black.png](/wikidata/images/thumb/e
 Locations:
 
 * are defined in bin\Config.bin\CfgLocationTypes / <configFile> [>>](config_greater_greater_name) "CfgLocationTypes"
-* have a name, a side, a [3D position](Position#Position3D "Position"), a 2D area, and an [orientation](direction "direction")
+* have a name, a side, a [3D position](Position#position3d-position), a 2D area, and an [orientation](direction "direction")
 * have a non-scaling map representation (icon and/or text, depending on their class)
 * can be attached to objects, with all of the location's relevant properties inherited from the object
-* are [local](Multiplayer_Scripting#Locality "Multiplayer Scripting"), their properties are not synchronised over the network
+* are [local](Multiplayer_Scripting#locality-multiplayer-scripting), their properties are not synchronised over the network
 
 Terrain built-in locations:
 
 * provide a way to find nearby high points, towns, etc.
-* are defined in an island's .pew file. When the island is exported to .wrp its .hpp file is also produced, containing the location names used in the .pew file. This .hpp file is then incorporated into the config for the island using an [#include](PreProcessor_Commands#.23include "PreProcessor Commands") statement.  
+* are defined in an island's .pew file. When the island is exported to .wrp its .hpp file is also produced, containing the location names used in the .pew file. This .hpp file is then incorporated into the config for the island using an [#include](PreProcessor_Commands#23include-preprocessor-commands) statement.  
   This section included in the island config ensures any locations set in the .pew file are included in the island during packing.
 
-| Modification | Terrain Location | Scripted Terrain Location using [createLocation - Syntax 2](createLocation#Syntax_2 "createLocation") | Scripted Location |
+| Modification | Terrain Location | Scripted Terrain Location using [createLocation - Syntax 2](createLocation#syntax-2-createlocation) | Scripted Location |
 | --- | --- | --- | --- |
 | [Side](Side "Side") | Checked | Checked | Checked |
 | [Size](setSize "setSize") | Unchecked | Checked | Checked |
 | [Direction](direction "direction") | Unchecked | Checked | Checked |
 | [setVariable](setVariable "setVariable")/[getVariable](getVariable "getVariable") | Unchecked | Checked | Checked |
-| [3D Position](Position#Position3D "Position") | Unchecked | Unchecked | Checked |
+| [3D Position](Position#position3d-position) | Unchecked | Unchecked | Checked |
 | [Attach to](attachTo "attachTo") an object | Unchecked | Unchecked | Checked |
 | [Deletion](deleteLocation "deleteLocation") | Unchecked | Unchecked | Checked |
 

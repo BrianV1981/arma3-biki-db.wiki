@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Terrains](offline_stub "Category:Arma 2: Terrains")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Unofficial content**  
 This terrain is a user-created content and **not** an official [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") terrain.
 
-[![](/wikidata/images/8/8c/tup_mod.png)](offline_stub)
+[![](_wikidata_images_8_8c_tup_mod.png)](offline_stub)
 
 Arma 2: Qom Province is a terrain addon by [Tupolov](offline_stub "User:Tupolov")
 

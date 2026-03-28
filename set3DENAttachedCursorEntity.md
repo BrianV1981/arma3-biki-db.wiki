@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 Hover & click on the images for description
@@ -23,7 +21,7 @@ Parameters:
     | type | options case-sensitive! |
     | --- | --- |
     | "object" | * "classname": [String](String "String") - object classname; see [Arma 3: Assets](Arma_3__Assets "Arma 3: Assets") |
-    | "marker" | * "classname": [String](String "String") - see [marker classes](Arma_3__CfgMarkers#Marker_Classes "Arma 3: CfgMarkers") * "markershape": [String](String "String") - can be one of:   + "icon"   + "rectangle"   + "ellipse" ⚠  "polyline" is **not** supported. |
+    | "marker" | * "classname": [String](String "String") - see [marker classes](Arma_3__CfgMarkers#marker-classes-arma-3-cfgmarkers) * "markershape": [String](String "String") - can be one of:   + "icon"   + "rectangle"   + "ellipse" ⚠  "polyline" is **not** supported. |
     | "trigger" | * "classname": [String](String "String") - object classname; from CfgNonAIVehicles with simulation="detector". Usually "EmptyDetector" |
     | "module" | * "classname": [String](String "String") - object classname; |
     | "waypoint" | * "classname": [String](String "String") - classname; from CfgWaypoints |

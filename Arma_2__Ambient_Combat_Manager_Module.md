@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 The **Ambient Combat Manager** (ACM) is a scripted module for Arma 2 which can dynamically generate a war around a unit.
@@ -12,7 +10,7 @@ After starting a mission with an ACM it may take some time for the patrols to ap
 
 ## Quickstart
 
-[![ACM Quickstart1.jpg](/wikidata/images/9/9f/ACM_Quickstart1.jpg)](offline_stub)
+[![ACM Quickstart1.jpg](_wikidata_images_9_9f_ACM_Quickstart1.jpg)](offline_stub)
 
 1. Place at least one unit in your mission.
 2. Place an ACM near this unit (*Modules (F7)* > *Ambient Combat*).

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Recoill](offline_stub "User:Recoill")(Redirected from [Recoill's Sandbox](index "Recoill's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

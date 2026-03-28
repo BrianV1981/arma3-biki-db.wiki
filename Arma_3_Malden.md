@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Categories: [Introduced with Arma 3 version 1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![A3 Malden DLC.png](/wikidata/images/thumb/6/66/A3_Malden_DLC.png/250px-A3_Malden_DLC.png)](offline_stub)
+[![A3 Malden DLC.png](_wikidata_images_thumb_6_66_A3_Malden_DLC.png_250px-A3_Malden_DLC.png)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")  
+Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")  
 Released: Jun 22, 2017
 
 ### Introduction
@@ -21,10 +19,10 @@ Arma 3 Malden is a free DLC. [Malden 2035](Malden_2035 "Malden 2035") is a fresh
 
 ### Gallery
 
-* [![A3 Malden DLC 1.jpg](/wikidata/images/thumb/2/2c/A3_Malden_DLC_1.jpg/214px-A3_Malden_DLC_1.jpg)](offline_stub)
-* [![A3 Malden DLC 2.jpg](/wikidata/images/thumb/0/06/A3_Malden_DLC_2.jpg/214px-A3_Malden_DLC_2.jpg)](offline_stub)
-* [![A3 Malden DLC 3.jpg](/wikidata/images/thumb/9/9d/A3_Malden_DLC_3.jpg/214px-A3_Malden_DLC_3.jpg)](offline_stub)
-* [![A3 Malden DLC 4.jpg](/wikidata/images/thumb/1/1a/A3_Malden_DLC_4.jpg/214px-A3_Malden_DLC_4.jpg)](offline_stub)
+* [![A3 Malden DLC 1.jpg](_wikidata_images_thumb_2_2c_A3_Malden_DLC_1.jpg_214px-A3_Malden_DLC_1.jpg)](offline_stub)
+* [![A3 Malden DLC 2.jpg](_wikidata_images_thumb_0_06_A3_Malden_DLC_2.jpg_214px-A3_Malden_DLC_2.jpg)](offline_stub)
+* [![A3 Malden DLC 3.jpg](_wikidata_images_thumb_9_9d_A3_Malden_DLC_3.jpg_214px-A3_Malden_DLC_3.jpg)](offline_stub)
+* [![A3 Malden DLC 4.jpg](_wikidata_images_thumb_1_1a_A3_Malden_DLC_4.jpg_214px-A3_Malden_DLC_4.jpg)](offline_stub)
 
 Trailer
 

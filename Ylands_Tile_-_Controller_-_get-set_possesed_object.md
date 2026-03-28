@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller - get-set possesed object](index "Ylands Tile - Controller - get-set possesed object"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Possessed Object(Player, Target)
 
-[![YlandsTile-1094.png](/wikidata/images/6/68/YlandsTile-1094.png)](offline_stub)
+[![YlandsTile-1094.png](_wikidata_images_6_68_YlandsTile-1094.png)](offline_stub)
 
 ```
 static setPossessedObject(player: YCharacter, value: YEntity | YLogic | YGroup): void;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity name](index "Ylands Tile - Entity name"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 Hover & click on the images for description
 
@@ -20,7 +18,7 @@ Syntax:
 Parameters:
 :   map: [Control](Control "Control")
 :   n: [Number](Number "Number") - number of sides 3..720
-:   centre: [Object](Object "Object") or [Position2D](Position#Introduction "Position"), [Position3D](Position#Introduction "Position") - ellipse's centre
+:   centre: [Object](Object "Object") or [Position2D](Position#introduction-position), [Position3D](Position#introduction-position) - ellipse's centre
 :   a: [Number](Number "Number") - horizontal (x) radius
 :   b: [Number](Number "Number") - vertical (y) radius
 :   angle: [Number](Number "Number") - angle of rotation in degrees

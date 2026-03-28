@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set post process color filter](index "Ylands Tile - Get-set post process color filter"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

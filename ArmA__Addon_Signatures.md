@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Addon Signatures](index "ArmA: Addon Signatures"))  
 
 Categories: [ArmA: Armed Assault: Addon Editing](offline_stub "Category:ArmA: Armed Assault: Addon Editing")[ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")

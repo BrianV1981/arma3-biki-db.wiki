@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Texturing](offline_stub "Category:ArmA: Armed Assault: Texturing")
 
 # Types of texture

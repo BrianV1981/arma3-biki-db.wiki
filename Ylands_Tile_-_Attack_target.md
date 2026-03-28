@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Attack target](index "Ylands Tile - Attack target"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

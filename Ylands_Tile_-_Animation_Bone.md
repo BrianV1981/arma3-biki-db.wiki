@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Animation Bone](index "Ylands Tile - Animation Bone"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Literals](offline_stub "Category:Literals")[Ylands 1.4](offline_stub "Category:Ylands 1.4")

@@ -1,24 +1,22 @@
-From Bohemia Interactive Community
-
 Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
 
 The Intel box is the dark grey box with a weather icon, the time and date. It allows you to name your mission, give it a brief description, set the mission starting date and time, the current and forecast weather and which sides [resistance](resistance "resistance") forces are friendly to. Clicking on the Intel box will bring up the Intel menu.
 
 ## Menu
 
-* [![Arma: Cold War Assault](/wikidata/images/thumb/0/0b/OFP_editor_intel.jpg/107px-OFP_editor_intel.jpg)](File_OFP_editor_intel.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](_wikidata_images_thumb_0_0b_OFP_editor_intel.jpg_107px-OFP_editor_intel.jpg)](File_OFP_editor_intel.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![ArmA](/wikidata/images/thumb/c/cc/ArmA_editor_intel.jpg/97px-ArmA_editor_intel.jpg)](File_ArmA_editor_intel.jpg "ArmA")
+* [![ArmA](_wikidata_images_thumb_c_cc_ArmA_editor_intel.jpg_97px-ArmA_editor_intel.jpg)](File_ArmA_editor_intel.jpg "ArmA")
 
   [ArmA](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](/wikidata/images/thumb/3/35/Arma2_editor_intel.jpg/120px-Arma2_editor_intel.jpg)](File_Arma2_editor_intel.jpg "Arma 2")
+* [![Arma 2](_wikidata_images_thumb_3_35_Arma2_editor_intel.jpg_120px-Arma2_editor_intel.jpg)](File_Arma2_editor_intel.jpg "Arma 2")
 
   [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [![Take On Helicopters](/wikidata/images/thumb/9/9d/tkoh_editor_intel.jpg/120px-tkoh_editor_intel.jpg)](File_tkoh_editor_intel.jpg "Take On Helicopters")
+* [![Take On Helicopters](_wikidata_images_thumb_9_9d_tkoh_editor_intel.jpg_120px-tkoh_editor_intel.jpg)](File_tkoh_editor_intel.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](/wikidata/images/thumb/5/5a/arma_3_editor_intel.jpg/120px-arma_3_editor_intel.jpg)](File_arma_3_editor_intel.jpg "Arma 3")
+* [![Arma 3](_wikidata_images_thumb_5_5a_arma_3_editor_intel.jpg_120px-arma_3_editor_intel.jpg)](File_arma_3_editor_intel.jpg "Arma 3")
 
   [Arma 3](Category_Arma_3 "Category:Arma 3")
 

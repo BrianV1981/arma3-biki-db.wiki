@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA2: CfgVehicles](index "ArmA2: CfgVehicles"))  
 
 Category: [CfgVehicles](offline_stub "Category:CfgVehicles")
@@ -51,7 +49,7 @@ All
   + Warfare
   + ZoraManager
 
-Jump to  [top of page](Arma_2__CfgVehicles#top "Arma 2: CfgVehicles")
+Jump to  [top of page](Arma_2__CfgVehicles#top-arma-2-cfgvehicles)
 
 # Land Class Vehicles
 
@@ -292,7 +290,7 @@ All
           - ZSU_CDF
           - ZSU_INS
 
-Jump to  [top of page](Arma_2__CfgVehicles#top "Arma 2: CfgVehicles")
+Jump to  [top of page](Arma_2__CfgVehicles#top-arma-2-cfgvehicles)
 
 # Man Class Vehicles
 
@@ -647,7 +645,7 @@ All
               + WorkWoman5
                 - RU_WorkWoman5
 
-Jump to  [top of page](Arma_2__CfgVehicles#top "Arma 2: CfgVehicles")
+Jump to  [top of page](Arma_2__CfgVehicles#top-arma-2-cfgvehicles)
 
 # Air Class Vehicles
 
@@ -728,7 +726,7 @@ All
           - CruiseMissile2
         + Pchela1T
 
-Jump to  [top of page](Arma_2__CfgVehicles#top "Arma 2: CfgVehicles")
+Jump to  [top of page](Arma_2__CfgVehicles#top-arma-2-cfgvehicles)
 
 # Ship Class Vehicles
 
@@ -752,7 +750,7 @@ All
     - SmallShip
     - BigShip
 
-Jump to  [top of page](Arma_2__CfgVehicles#top "Arma 2: CfgVehicles")
+Jump to  [top of page](Arma_2__CfgVehicles#top-arma-2-cfgvehicles)
 
 # LaserTarget Class
 
@@ -770,7 +768,7 @@ All
         + LaserTargetEStatic
 * FireSectorTarget
 
-Jump to  [top of page](Arma_2__CfgVehicles#top "Arma 2: CfgVehicles")
+Jump to  [top of page](Arma_2__CfgVehicles#top-arma-2-cfgvehicles)
 
 # Static Class Vehicles
 
@@ -1790,7 +1788,7 @@ All
           - TargetFakeTank
     - TargetPopUpTarget
 
-Jump to  [top of page](Arma_2__CfgVehicles#top "Arma 2: CfgVehicles")
+Jump to  [top of page](Arma_2__CfgVehicles#top-arma-2-cfgvehicles)
 
 # Thing Class Vehicles
 
@@ -1910,7 +1908,7 @@ All
     - TruckWreck
     - ShipWreck
 
-Jump to  [top of page](Arma_2__CfgVehicles#top "Arma 2: CfgVehicles")
+Jump to  [top of page](Arma_2__CfgVehicles#top-arma-2-cfgvehicles)
 
 # Sound Class
 
@@ -1958,7 +1956,7 @@ Sound
 * Sound_Music
 * Sound_Flies
 
-Jump to  [top of page](Arma_2__CfgVehicles#top "Arma 2: CfgVehicles")
+Jump to  [top of page](Arma_2__CfgVehicles#top-arma-2-cfgvehicles)
 
 # MineGeneric Class
 

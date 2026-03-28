@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Alexander Ivashkin](offline_stub "User:Alexander Ivashkin")(Redirected from [Alexander Ivashkin's Sandbox](index "Alexander Ivashkin's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 Overview of the radio protocol technology.
@@ -104,7 +102,7 @@ class CfgVoiceTypes
     - *sentences* - class of other sentence.
     - *variants* - class of version within current sentence.
   + **probability**
-    - Classes within array are selected randomly, taking into account probability weights. See [Simple Expressions](#Simple_Expressions) section for more info about supported expressions.
+    - Classes within array are selected randomly, taking into account probability weights. See [Simple Expressions](#simple-expressions) section for more info about supported expressions.
 * Sound files are combination of following values:
   + *[CfgVoice >> myVoice >> directories]* + *[RadioProtocolENG >> Words >> myWord]*
   + e.g. *\ca\Dubbing_Radio_F\RADIO\myVoiceFolder\**stealth\myWord1.ogg*** (based on examples above and below)
@@ -370,7 +368,7 @@ class RadioProtocolENG
 
 ### Full list of words
 
-As of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98"):
+As of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98"):
 
 | Word | Category | Description |
 | --- | --- | --- |

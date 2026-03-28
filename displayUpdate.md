@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Set the provided display to update its [UI On Texture](Procedural_Textures#UI_On_Texture "Procedural Textures") render.
+:   Set the provided display to update its [UI On Texture](Procedural_Textures#ui-on-texture-procedural-textures) render.
 
 Groups:
 :   [GUI Control](offline_stub "Category:Command Group: GUI Control")
@@ -31,7 +29,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [displayUniqueName](displayUniqueName "displayUniqueName") [Procedural Textures - UI On Texture](Procedural_Textures#UI_On_Texture "Procedural Textures")
+:   [displayUniqueName](displayUniqueName "displayUniqueName") [Procedural Textures - UI On Texture](Procedural_Textures#ui-on-texture-procedural-textures)
 
 ### Notes
 

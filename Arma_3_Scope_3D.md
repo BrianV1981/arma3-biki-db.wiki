@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Scope 3D](index "Arma 3 Scope 3D"))  
 
 Categories: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")[Stubs](offline_stub "Category:Stubs")
@@ -10,7 +8,7 @@ This page will show you how to make a 3D scope, step by step.
 
 ## The black tunnel
 
-[![arma3 scope3d 01.jpg](/wikidata/images/thumb/8/8f/arma3_scope3d_01.jpg/700px-arma3_scope3d_01.jpg)](offline_stub)
+[![arma3 scope3d 01.jpg](_wikidata_images_thumb_8_8f_arma3_scope3d_01.jpg_700px-arma3_scope3d_01.jpg)](offline_stub)
 
 Cut a black tunnel through the LOD *ViewPilot*, so it is see-through from aiming point of view. (*Take advantage of one-sided polygons*)
 
@@ -20,7 +18,7 @@ If the shape is unsuitable, don't be afraid to deform it - it will be visible on
 
 Add inside alpha planes, as described on the picture:
 
-[![arma3 scope3d 02.jpg](/wikidata/images/thumb/2/2e/arma3_scope3d_02.jpg/350px-arma3_scope3d_02.jpg)](offline_stub)
+[![arma3 scope3d 02.jpg](_wikidata_images_thumb_2_2e_arma3_scope3d_02.jpg_350px-arma3_scope3d_02.jpg)](offline_stub)
 
 * Front scope shadow
 * Scope reticle

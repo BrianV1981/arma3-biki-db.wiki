@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [PositionConfig](index "PositionConfig"))  
 
 Category: [Arrays](offline_stub "Category:Arrays")
@@ -10,9 +8,9 @@ Positions in Arma games are always represented as [arrays](Array "Array"). There
 * 3D position: [X, Y, Z]
 
 On the map and on the terrain, the X-axis runs from west to east and the Y-axis runs from south to north. The origin [0, 0] is (usually) located in the bottom left corner.  
-While the Z-coordinate is always the height/altitude, the point relative to which that height is measured depends on the specific position format (see [Types](#Types) below).
+While the Z-coordinate is always the height/altitude, the point relative to which that height is measured depends on the specific position format (see [Types](#types) below).
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 Since Arma 3 v1.94: X, Y and Z are limited to values between -50km and +500km. Using any **setPos*** command with values greater than that will [clamp](https://en.wikipedia.org/wiki/Clamping_(graphics)) the value to within these boundaries, not throwing any errors. e.g:
 
@@ -27,7 +25,7 @@ See:
 
 ## Types
 
-[![](/wikidata/images/thumb/2/23/position.jpg/400px-position.jpg)](offline_stub)
+[![](_wikidata_images_thumb_2_23_position.jpg_400px-position.jpg)](offline_stub)
 
 A comparison of most common formats, where each curve shows the reference height (Z = 0) for that format. Notice that the ASL format is absolute, i.e. its reference height doesn't change from one place to another, unlike other formats. For example, an object on a mountain and an object at the bottom of the sea both have an ATL height equal to 0.
 
@@ -43,7 +41,7 @@ There are a number of formats available in [Real Virtuality](Real_Virtuality "Re
 | **World:** | Raw world coordinate system |
 | **Relative:** | Position relative to an object within its model space |
 | **Config:** | Position used in configs |
-| **Object:** | When object is used for position, [PositionWorld](Position#PositionWorld "Position") of the object is used |
+| **Object:** | When object is used for position, [PositionWorld](Position#positionworld-position) of the object is used |
 | **Visual:** | Used for rendering objects on the screen. Useful for per-frame applications, such as [drawIcon3D](drawIcon3D "drawIcon3D") - see [Command Group: Render Time Scope](offline_stub "Category:Command Group: Render Time Scope") and [Simulation vs Render Time Scope](Simulation_vs_Render_Time_Scope "Simulation vs Render Time Scope"). |
 
 ⚠
@@ -90,7 +88,7 @@ Z is measured from the terrain level which varies across the map.
 
 ### PositionAGL
 
-Z is the same as in [PositionASLW](Position#PositionASLW "Position") when over sea and is the same as in [PositionATL](Position#PositionATL "Position") when over land. Most commands either take or return [PositionAGL](Position#PositionAGL "Position").
+Z is the same as in [PositionASLW](Position#positionaslw-position) when over sea and is the same as in [PositionATL](Position#positionatl-position) when over land. Most commands either take or return [PositionAGL](Position#positionagl-position).
 
 **See also:**
 [modelToWorld](modelToWorld "modelToWorld"), [worldToModel](worldToModel "worldToModel"), [modelToWorldVisual](modelToWorldVisual "modelToWorldVisual"), [worldToModelVisual](worldToModelVisual "worldToModelVisual"), [positionCameraToWorld](positionCameraToWorld "positionCameraToWorld"), [intersect](intersect "intersect"), [terrainIntersect](terrainIntersect "terrainIntersect"), [isOnRoad](isOnRoad "isOnRoad"), [drawIcon3D](drawIcon3D "drawIcon3D"), [drawLine3D](drawLine3D "drawLine3D"), [distance](distance "distance"), [moveTo](moveTo "moveTo"), [doMove](doMove "doMove"), [move](move "move"), [setDestination](setDestination "setDestination"), [buildingPos](buildingPos "buildingPos"), [screenToWorld](screenToWorld "screenToWorld"), [worldToScreen](worldToScreen "worldToScreen"), [AGLToASL](AGLToASL "AGLToASL"), [ASLToAGL](ASLToAGL "ASLToAGL"), [unitAimPosition](unitAimPosition "unitAimPosition"), [unitAimPositionVisual](unitAimPositionVisual "unitAimPositionVisual")
@@ -99,11 +97,11 @@ Z is the same as in [PositionASLW](Position#PositionASLW "Position") when over s
 
 Over land, Z is measured as height over terrain level minus the height of surface over terrain level underneath. If such surface exists and is counted in, the resulting Z becomes 0.
 
-[![](/wikidata/images/7/78/z.jpg)](offline_stub)
+[![](_wikidata_images_7_78_z.jpg)](offline_stub)
 
 Obtaining Z for a unit standing on a rock
 
-Over sea it gets even more complicated as instead of [PositionATL](Position#PositionATL "Position"), [PositionASLW](Position#PositionASLW "Position") is used minus the offset for the surface height, presumably over waves too, as Z seems static. As there is currently no way to obtain Hsurface, it becomes impossible to convert given [PositionAGLS](Position#PositionAGLS "Position") into other formats, unlike with other position formats.
+Over sea it gets even more complicated as instead of [PositionATL](Position#positionatl-position), [PositionASLW](Position#positionaslw-position) is used minus the offset for the surface height, presumably over waves too, as Z seems static. As there is currently no way to obtain Hsurface, it becomes impossible to convert given [PositionAGLS](Position#positionagls-position) into other formats, unlike with other position formats.
 
 **See also:**
 [position](position "position"), [visiblePosition](visiblePosition "visiblePosition"), [getPos](getPos "getPos"), [getPosVisual](getPosVisual "getPosVisual")
@@ -138,7 +136,7 @@ Alternatively, [setVehiclePosition](setVehiclePosition "setVehiclePosition") can
 
 ### PositionWorld
 
-Similar to [PositionASL](Position#PositionASL "Position"), however Z is measured from the sea level to the the model centre [0, 0, 0] of the object, rather than transformed [boundingCenter](boundingCenter "boundingCenter") or land contact vertices.
+Similar to [PositionASL](Position#positionasl-position), however Z is measured from the sea level to the the model centre [0, 0, 0] of the object, rather than transformed [boundingCenter](boundingCenter "boundingCenter") or land contact vertices.
 
 _identical [=](a___b) <getPosWorld> _obj <isEqualTo> <AGLToASL> (_obj <modelToWorld> [0,0,0]); // should be true
 

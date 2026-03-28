@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 The **CfgSFX** class is used to configure repeating and random sound effects with range of parameters.
 Sounds from CfgSFX can be played either directly with [setSoundEffect](setSoundEffect "setSoundEffect") or indirectly with [createSoundSource](createSoundSource "createSoundSource").
 The config class can be used in [mission config](Description.ext "Description.ext"), campaign config or main config. Sound is searched in mission config first, then in campaign config and then in main config.

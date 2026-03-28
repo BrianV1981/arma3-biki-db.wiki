@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Finds a display by its IDD which can either be defined in [missionConfigFile](missionConfigFile "missionConfigFile") ([description.ext](Description.ext "Description.ext")) or [configFile](configFile "configFile") ([config.cpp](config.cpp "config.cpp")) or by its [UI On Texture](Procedural_Textures#UI_On_Texture "Procedural Textures")'s unique name (see [displayUniqueName](displayUniqueName "displayUniqueName")).  
+:   Finds a display by its IDD which can either be defined in [missionConfigFile](missionConfigFile "missionConfigFile") ([description.ext](Description.ext "Description.ext")) or [configFile](configFile "configFile") ([config.cpp](config.cpp "config.cpp")) or by its [UI On Texture](Procedural_Textures#ui-on-texture-procedural-textures)'s unique name (see [displayUniqueName](displayUniqueName "displayUniqueName")).  
     If the specified display cannot be found, [displayNull](displayNull "displayNull") is returned.
 
     ⚠
@@ -88,7 +86,7 @@ See also:
 [Kronzky](offline_stub "User:Kronzky") - [c](offline_stub "Special:Contributions/Kronzky")
 :   Posted on Jun 15, 2009 - 19:10 (UTC)
 :   findDisplay does *not* find displays defined under RscTitles (even when they are visible).  
-    To access those types of displays, either assign the resource to a global variable, or pass its [this](Magic_Variables#this_2 "Magic Variables") value to a script, during the onLoad event:
+    To access those types of displays, either assign the resource to a global variable, or pass its [this](Magic_Variables#this-2-magic-variables) value to a script, during the onLoad event:
     e.g.
 
     ```
@@ -110,7 +108,7 @@ See also:
 
 [Nelis75733126](offline_stub "User:Nelis75733126") - [c](offline_stub "Special:Contributions/Nelis75733126")
 :   Posted on Jun 25, 2017 - 09:32 (UTC)
-:   I have tested the behavior of this command and I found out that findDisplay appears to only return the display AFTER any [onLoad](User_Interface_Event_Handlers#onLoad "User Interface Event Handlers") event handler of that display is done.  
+:   I have tested the behavior of this command and I found out that findDisplay appears to only return the display AFTER any [onLoad](User_Interface_Event_Handlers#onload-user-interface-event-handlers) event handler of that display is done.  
     Meaning: using findDisplay inside the code of an onLoad event handler is useless.
 
 [Demellion](offline_stub "User:Demellion") - [c](offline_stub "Special:Contributions/Demellion")
@@ -164,7 +162,7 @@ See also:
 
 [AVespade](offline_stub "User:AVespade") - [c](offline_stub "Special:Contributions/AVespade")
 :   Posted on May 07, 2023 - 02:55 (UTC)
-:   Since findDisplay is case-sensitive, and any [UI On Texture](Procedural_Textures#UI_On_Texture "Procedural Textures") unique names defined inside a p3d file will always be forced to lowercase, the unique name you search for with findDisplay will need to be lowercase.
+:   Since findDisplay is case-sensitive, and any [UI On Texture](Procedural_Textures#ui-on-texture-procedural-textures) unique names defined inside a p3d file will always be forced to lowercase, the unique name you search for with findDisplay will need to be lowercase.
 
     <private> _display [=](a___b) findDisplay "rscdisplayrendertest";
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Armaverse](offline_stub "Category:Armaverse")
 
 This article covers Arma series/military-related words as well as common lingo.
@@ -91,7 +89,7 @@ For Arma-related Czech words, see the [translation table](ArmA__Armed_Assault__S
 | A2OA | Abbreviation | [**A**rma **2**: **O**peration **A**rrowhead](Arma_2__Operation_Arrowhead "Arma 2: Operation Arrowhead") | Or simply **OA** | Arma 2 |
 | Arma 2 OA | Abbreviation | [**A**rma **2**: **O**peration **A**rrowhead](Arma_2__Operation_Arrowhead "Arma 2: Operation Arrowhead") | Or simply **OA** | Arma 2 |
 | A3 | Abbreviation | [**A**rma **3**](Arma_3 "Arma 3") |  | Arma 3 |
-| 3DEN | Alias | [**Eden** Editor](offline_stub "Category:Eden Editor") | New editor introduced with the [Eden Update](Arma_3__Main_Updates#1.56_-_Eden_Update "Arma 3: Main Updates") | Arma 3 |
+| 3DEN | Alias | [**Eden** Editor](offline_stub "Category:Eden Editor") | New editor introduced with the [Eden Update](Arma_3__Main_Updates#156---eden-update-arma-3-main-updates) | Arma 3 |
 | AAR | Military Term | **A**fter **A**ction **R**eview | Reviewing past actions to understand potential mistakes and ways of improvement | IRL |
 | ASAP | Abbreviation | **A**s **S**oon **A**s **P**ossible | Quickly, in emergency | IRL |
 | klick | Military Term | Kilometer | e.g "enemy, one klick, North", "half a klick East” | IRL |

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [FXY](index "FXY"))  
 
 Categories: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")

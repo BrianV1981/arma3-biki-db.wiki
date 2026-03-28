@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 (Redirected from [ATLtoASL](index "ATLtoASL"))
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](Category_Introduced_with_Arma_2__Operation_Arrowhead_version_1.62 "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](Category_Introduced_with_Arma_2__Operation_Arrowhead_version_1.62 "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_0.50 "Category:Introduced with Arma 3 version 0.50") [0.50](Category_Introduced_with_Arma_3_version_0.50 "Category:Introduced with Arma 3 version 0.50")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](Category_Introduced_with_Arma_2__Operation_Arrowhead_version_1.62 "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](Category_Introduced_with_Arma_2__Operation_Arrowhead_version_1.62 "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_0.50 "Category:Introduced with Arma 3 version 0.50") [0.50](Category_Introduced_with_Arma_3_version_0.50 "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Converts a position from [PositionATL](Position#PositionATL "Position") to [PositionASL](Position#PositionASL "Position")
+:   Converts a position from [PositionATL](Position#positionatl-position) to [PositionASL](Position#positionasl-position)
 
 Groups:
 :   [Positions](Category_Command_Group__Positions "Category:Command Group: Positions")
@@ -20,10 +18,10 @@ Syntax:
 :   ATLToASL pos
 
 Parameters:
-:   pos: [PositionATL](Position#PositionATL "Position") - position to convert
+:   pos: [PositionATL](Position#positionatl-position) - position to convert
 
 Return Value:
-:   [PositionASL](Position#PositionASL "Position")
+:   [PositionASL](Position#positionasl-position)
 
 ### Examples
 

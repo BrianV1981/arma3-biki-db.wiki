@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")
 
 [![NamedSelection.gif](/wikidata/images/d/d4/NamedSelection.gif)](offline_stub)

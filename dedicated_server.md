@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [dedicated server](index "dedicated server"))  
 
 Category: [ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")
@@ -24,11 +22,11 @@ We recommend using 2 GHz machine, with 512 MB RAM and a 1 Mbps upload network ba
 
 You need either a Microsoft Windows 2000/XP or Linux computer to run an Armed Assault dedicated server.
 
-The rest of this section covers installation on a Windows computer. For installation on a Linux computer see the [Linux section](ArmA__Dedicated_Server#Linux "ArmA: Dedicated Server").
+The rest of this section covers installation on a Windows computer. For installation on a Linux computer see the [Linux section](ArmA__Dedicated_Server#linux-arma-dedicated-server).
 
 There are two possible ways to install the dedicated server. When you have installed the Arma game, you can use the main executable (ArmA.exe) with the command line argument [–server](ArmA__Startup_Parameters "ArmA: Startup Parameters") to start a dedicated server. While this is easy, it requires the ArmA DVD to be present in the drive during server operation and also original serial number. (However with the latest patch version 1.05 the DVD is no longer needed.).If you want to run a server without the DVD and serial number, you have to use the standalone dedicated server executable.
 
-The latest version of this executable is always available from the [Downloads section](ArmA__Dedicated_Server#Downloads "ArmA: Dedicated Server").
+The latest version of this executable is always available from the [Downloads section](ArmA__Dedicated_Server#downloads-arma-dedicated-server).
 
 To install a standalone server
 
@@ -95,7 +93,7 @@ There are several settings you might want to consider which improve the security
 
 ## Server Administration
 
-You can administer the server as a player through various [Multiplayer Server Commands](Multiplayer_Server_Commands "Multiplayer Server Commands"). It is also possible to remotely administer the server through [BattlEye's RCon](BattlEye#RCon "BattlEye") administration tool
+You can administer the server as a player through various [Multiplayer Server Commands](Multiplayer_Server_Commands "Multiplayer Server Commands"). It is also possible to remotely administer the server through [BattlEye's RCon](BattlEye#rcon-battleye) administration tool
 
 ## Banning
 
@@ -222,7 +220,7 @@ To raise this limit for every user put the following in at the bottom and save:
 
 * [ArmA Server Configuration](ArmA__Server_configuration "ArmA: Server configuration")
 * [Multiplayer Server Commands](Multiplayer_Server_Commands "Multiplayer Server Commands")
-* [ArmA Community Tools](ArmA__Community_Tools#Multi_Player "ArmA: Community Tools")
+* [ArmA Community Tools](ArmA__Community_Tools#multi-player-arma-community-tools)
 * [ArmA Version History](ArmA__Version_History "ArmA: Version History")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=ArmA:_Armed_Assault:_Dedicated_Server&oldid=365115>"

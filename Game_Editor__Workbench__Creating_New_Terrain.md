@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Carrier Command: Gaea Mission: Official Tools](offline_stub "Category:Carrier Command: Gaea Mission: Official Tools")[Take On Mars](offline_stub "Category:Take On Mars")
 
 ## Create the World

@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![BIS fnc error.png](/wikidata/images/thumb/5/5b/BIS_fnc_error.png/300px-BIS_fnc_error.png)](offline_stub)
+:   [![BIS fnc error.png](_wikidata_images_thumb_5_5b_BIS_fnc_error.png_300px-BIS_fnc_error.png)](offline_stub)
 
     Logs an error message and shows an ingame error message. The message is shown when either of the following is true:
 
@@ -20,11 +18,11 @@ Description:
 
     * In multiplayer ([isMultiplayer](isMultiplayer "isMultiplayer")) the function will add the [profileName](profileName "profileName") in front of the message
     * If _fnc_error_exit is set to <true> before the function call, the log message will display HALT: instead of ERROR:
-    * If function is called from within another function, the name of the parent function will be displayed. This can be overwritten by setting [_fnc_scriptName](Magic_Variables#fnc_scriptName) to a custom value
+    * If function is called from within another function, the name of the parent function will be displayed. This can be overwritten by setting [_fnc_scriptName](Magic_Variables#fnc-scriptname) to a custom value
 
     ⓘ
 
-    [allowFunctionsLog](Description.ext#allowFunctionsLog "Description.ext") has to be set to **1** in [Description.ext](Description.ext "Description.ext") for this function to have any effect.
+    [allowFunctionsLog](Description.ext#allowfunctionslog-descriptionext) has to be set to **1** in [Description.ext](Description.ext "Description.ext") for this function to have any effect.
 
 Execution:
 :   [call](call "call")
@@ -64,7 +62,7 @@ Example 3:
     };
 
 Example 4:
-:   <private> [_fnc_scriptName](Magic_Variables#fnc_scriptName) [=](a___b) "My_Awesome_Custom_Function";
+:   <private> [_fnc_scriptName](Magic_Variables#fnc-scriptname) [=](a___b) "My_Awesome_Custom_Function";
     "Some error message!" <call> BIS_fnc_error; // Output in rpt: "log: ERROR: [My_Awesome_Custom_Function] Some error message!"
 
 ### Additional Information

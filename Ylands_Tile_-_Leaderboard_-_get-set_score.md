@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Leaderboard - get-set score](index "Ylands Tile - Leaderboard - get-set score"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

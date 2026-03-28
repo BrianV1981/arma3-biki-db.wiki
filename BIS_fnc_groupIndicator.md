@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Displays Group Indicator (to the right of the screen in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82"))
+:   Displays Group Indicator (to the right of the screen in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82"))
 
 Execution:
 :   [call](call "call")
@@ -42,7 +40,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   [Description.ext showGroupIndicator](Description.ext#showGroupIndicator "Description.ext") [Description.ext showSquadRadar](Description.ext#showSquadRadar "Description.ext")
+:   [Description.ext showGroupIndicator](Description.ext#showgroupindicator-descriptionext) [Description.ext showSquadRadar](Description.ext#showsquadradar-descriptionext)
 
 ### Notes
 

@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity damage modifier](index "Ylands Tile - Entity damage modifier"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.12](offline_stub "Category:Ylands 0.12")
 
-[![Entity damage modifier.png](/wikidata/images/9/9d/Entity_damage_modifier.png)](offline_stub)
+[![Entity damage modifier.png](_wikidata_images_9_9d_Entity_damage_modifier.png)](offline_stub)
 
 * Set/gets **damage** output multiplier of target **entity**.
 

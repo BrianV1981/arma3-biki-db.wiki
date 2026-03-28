@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")[GUI Topics](offline_stub "Category:GUI Topics")
 
 Ancillary sub-page of [ctrlMapCursor](ctrlMapCursor "ctrlMapCursor"), listing cursor classes available in Arma 3.

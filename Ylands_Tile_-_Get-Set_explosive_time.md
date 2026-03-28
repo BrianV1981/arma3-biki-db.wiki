@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set explosive time](index "Ylands Tile - Get-Set explosive time"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Explosive Seconds To Explode(Entity, Value)
 
-[![YlandsTile-1065.png](/wikidata/images/4/47/YlandsTile-1065.png)](offline_stub)
+[![YlandsTile-1065.png](_wikidata_images_4_47_YlandsTile-1065.png)](offline_stub)
 
 ```
 static setSecondsToExplode(target: YEntity, value: number): void;

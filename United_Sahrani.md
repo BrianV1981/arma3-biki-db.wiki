@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Terrains](offline_stub "Category:ArmA: Armed Assault: Terrains")
 
 United Sahrani is a slightly modified [Sahrani](Sahrani "Sahrani") island introduced in the official [Queen's Gambit](Queen_s_Gambit "Queen's Gambit") expansion.

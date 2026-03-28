@@ -1,18 +1,16 @@
-From Bohemia Interactive Community
-
 (Redirected from [Mission Editor: Layout Customization](index "Mission Editor: Layout Customization"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](/wikidata/images/thumb/0/00/MissionEditor_LayoutButton.jpg/300px-MissionEditor_LayoutButton.jpg)](offline_stub)
+[![](_wikidata_images_thumb_0_00_MissionEditor_LayoutButton.jpg_300px-MissionEditor_LayoutButton.jpg)](offline_stub)
 
 Layout button
 
-[![](/wikidata/images/thumb/5/5f/MissionEditor_ChooseLayout.jpg/300px-MissionEditor_ChooseLayout.jpg)](offline_stub)
+[![](_wikidata_images_thumb_5_5f_MissionEditor_ChooseLayout.jpg_300px-MissionEditor_ChooseLayout.jpg)](offline_stub)
 
 RscDisplayChooseEditorLayout
 
-[![](/wikidata/images/thumb/f/fc/MissionEditor_LayoutMessageBox.jpg/300px-MissionEditor_LayoutMessageBox.jpg)](offline_stub)
+[![](_wikidata_images_thumb_f_fc_MissionEditor_LayoutMessageBox.jpg_300px-MissionEditor_LayoutMessageBox.jpg)](offline_stub)
 
 MessageBox that appears after clicking OK button in RscDisplayChooseEditorLayout.
 

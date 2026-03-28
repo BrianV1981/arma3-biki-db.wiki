@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
 ⚠
@@ -12,7 +10,7 @@ Message [R3vo](offline_stub "User:R3vo") in case something is wrong with the lin
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_Sound_Files "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-sound-files-biki-export-scripts) page.
 
 ### 3den
 

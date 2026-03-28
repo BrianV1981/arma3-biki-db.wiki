@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: CfgVehicles](index "ArmA: CfgVehicles"))  
 
 Categories: [CfgVehicles](offline_stub "Category:CfgVehicles")[ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")

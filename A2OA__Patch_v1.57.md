@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
 
 ### ARMA 2 Operation Arrowhead UPDATE 1.57

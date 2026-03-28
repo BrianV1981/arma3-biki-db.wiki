@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Disable Hud UI](index "Ylands Tile - Disable Hud UI"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

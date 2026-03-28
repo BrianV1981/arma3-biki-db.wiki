@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Arokh](offline_stub "User:Arokh")(Redirected from [Arokh's Sandbox](index "Arokh's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

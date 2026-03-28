@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Remote Control](index "Remote Control"))
 
 Remote control [UAVs](Arma_3_Field_Manual_-_Uav "Arma 3 Field Manual - Uav") or units. See also [Remote Control Tutorial](Remote_Control_Tutorial "Remote Control Tutorial").

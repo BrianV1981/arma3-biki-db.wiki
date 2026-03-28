@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2: Vehicles](index "ArmA 2: Vehicles"))  
 
 Category: [Arma 2: Reference Lists](offline_stub "Category:Arma 2: Reference Lists")
@@ -8,7 +6,7 @@ Category: [Arma 2: Reference Lists](offline_stub "Category:Arma 2: Reference Lis
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** | **Commander** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** | **Commander** |
 | M1A1 | M1A1 [USMC] | [Arma2 m1a1.jpg](offline_stub) | 850 | 3 | 0 | 1 | Y |
 | M1A2_TUSK_MG | M1A2 TUSK [USMC] |
 | AAV | AAVP7A1 [USMC] | [Arma2 aav.jpg](offline_stub) | 210 | 22 | 19 | 1 | Y |
@@ -34,7 +32,7 @@ Category: [Arma 2: Reference Lists](offline_stub "Category:Arma 2: Reference Lis
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | HMMWV | HMMWV | [Arma2 hmmwv.jpg](offline_stub) | 70 | 4 | 3 | 0 |
 | HMMWV_Ambulance | HMMWV (Ambulance) | [Arma2 hmmwv ambul.jpg](offline_stub) | 70 | 6 | 5 | 0 |
 | HMMWV_TOW | HMMWV (TOW) | [Arma2 hmmwv tow.jpg](offline_stub) | 70 | 4 | 3 | 1 |
@@ -128,7 +126,7 @@ Category: [Arma 2: Reference Lists](offline_stub "Category:Arma 2: Reference Lis
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | AH1Z | AH-1Z [USMC] | [Arma2 ah1.jpg](offline_stub) | 60 | 1 | 0 | 1 |
 | A10 | A-10 [USMC] | [Arma2 a10.jpg](offline_stub) | 75 | 1 | 0 | 0 |
 | AH64D | AH-64D [USMC] | [Arma2 ah64.jpg](offline_stub) | 60 | 2 | 0 | 1 |
@@ -174,7 +172,7 @@ Category: [Arma 2: Reference Lists](offline_stub "Category:Arma 2: Reference Lis
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | Fishing_Boat | Fishing Boat | [Arma2 fishingboat.jpg](offline_stub) | 20 | 8 | 7 | 0 |
 | PBX | PBX | [Arma2 pbx.jpg](offline_stub) | 20 | 4 | 3 | 0 |
 | RHIB | RHIB | [Arma2 rhib.jpg](offline_stub) | 20 | 12 | 10 | 1 |

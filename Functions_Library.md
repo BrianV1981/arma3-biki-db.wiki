@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Functions Library](index "Functions Library"))  
 
 Categories: [Functions Library](offline_stub "Category:Functions Library")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 **Function Library** is pack of script functions available from anywhere in game.
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 This page is mainly **Arma 2** related, for **Arma 3** visit [Arma 3: Functions Library](Arma_3__Functions_Library "Arma 3: Functions Library")
 

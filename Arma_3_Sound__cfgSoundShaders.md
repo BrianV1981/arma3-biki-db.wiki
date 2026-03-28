@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Sound: cfgSoundShaders](index "Arma 3 Sound: cfgSoundShaders"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Banner biki.jpg](/wikidata/images/2/25/Banner_biki.jpg)](offline_stub)
+[![Banner biki.jpg](_wikidata_images_2_25_Banner_biki.jpg)](offline_stub)
 
 # VI. How to convert missions and share
 
@@ -20,7 +18,7 @@ In your OAC folder you find a folder called powerGREP configs:
    (**arma_convert_description_2._removeSemicolonAtTheEndOfLine_in_everyLineNonMeantToBe.pga**).
 9. Test your mission/campaign ingame and fix any remaining errors.
 
-   [![](/wikidata/images/thumb/1/15/Oac_powergrep_tut.jpg/600px-Oac_powergrep_tut.jpg)](offline_stub)
+   [![](_wikidata_images_thumb_1_15_Oac_powergrep_tut.jpg_600px-Oac_powergrep_tut.jpg)](offline_stub)
 
    OAC powerGREP tutorial
 
@@ -54,6 +52,6 @@ See [Git: Source control system](OAC_HowToImproveTheCompatibilityAddon "OAC:HowT
 
 # Back to OAC Home
 
-[The seven roads to OAC - subpage link overview](OAC_Project#Subpage_link_overview "OAC:Project")
+[The seven roads to OAC - subpage link overview](OAC_Project#subpage-link-overview-oacproject)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=OAC:HowToConvertMissionsAndShare&oldid=363752>"

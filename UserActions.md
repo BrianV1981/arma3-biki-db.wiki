@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 Defines an action to be associated with the current object class. Commonly used for operating doors on vehicles.
@@ -15,8 +13,8 @@ Defines an action to be associated with the current object class. Commonly used 
 * **hideOnUse**: [Number](Number "Number") or [Boolean](Boolean "Boolean") - if set to 1 or [true](true "true"), it will hide the action menu after selecting that action. If set to 0 or "false", it will leave the action menu open and visible after selecting that action, leaving the same action highlighted, for the purpose of allowing you to reselect that same action quickly, or to select another action.
 * **onlyForPlayer**: [Number](Number "Number") or [Boolean](Boolean "Boolean") - prevents the action from appearing in the commanding menu's action list (`` ` `` → `6`) for an AI.
 * **shortcut**: [String](String "String") - one of the [key mapping names](offline_stub "Category:Key Actions") defined in class CfgDefaultKeysMapping in bin.pbo (e.g. "moveForward").
-* **condition**: [String](String "String") - code that must return true for the action to be available. Some standard variables can be used in the evaluation. Variable [this](Magic_Variables#this_2 "Magic Variables") references the object to which action is attached to.
-* **statement**: [String](String "String") - code that is executed when the action is activated. Some standard variables can be used in the evaluation. Variable [this](Magic_Variables#this_2 "Magic Variables") references object to which action is attached to.
+* **condition**: [String](String "String") - code that must return true for the action to be available. Some standard variables can be used in the evaluation. Variable [this](Magic_Variables#this-2-magic-variables) references the object to which action is attached to.
+* **statement**: [String](String "String") - code that is executed when the action is activated. Some standard variables can be used in the evaluation. Variable [this](Magic_Variables#this-2-magic-variables) references object to which action is attached to.
 * **aiMaxRange**: [Number](Number "Number") radius at which an AI can see the action (in the commanding menu)
 
 ## Examples

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 **Zone Restriction (Zora)** module defines a kill zone around the playable one to avoid player(s) to flee from the battlefield.
@@ -34,22 +32,22 @@ Set variables in init of Zone Restriction module with desired values:
 
 * **bordersize = <number>;** - set the border size, between the "normal" area and the immediate death area
 
-:   :   Example: [this](Magic_Variables#this_2) setvariable ["bordersize", 250];
+:   :   Example: [this](Magic_Variables#this-2) setvariable ["bordersize", 250];
     :   Default value: 1000m
 
 * **factionlist = <array>;** - list of factions that can patrol in the border
 
-:   :   Example: [this](Magic_Variables#this_2) setvariable ["factionlist", ["USMC", "CDF", "GUE"]];
+:   :   Example: [this](Magic_Variables#this-2) setvariable ["factionlist", ["USMC", "CDF", "GUE"]];
     :   Default value: ["GUE"]
 
 * **maxgroups = <number>;** - maximum number of groups at once chasing players in the border
 
-:   :   Example: [this](Magic_Variables#this_2) setvariable ["maxgroups", 8];
+:   :   Example: [this](Magic_Variables#this-2) setvariable ["maxgroups", 8];
     :   Default value: 3 ; minimum 1, else, will be reset to default
 
 * **debug = <bool>;** - show restricted zone by markers on map, and patrols going after players in the border
 
-:   :   Example: [this](Magic_Variables#this_2) <setVariable> ["debug", <true>];
+:   :   Example: [this](Magic_Variables#this-2) <setVariable> ["debug", <true>];
     :   Default value: false
 
 Set global variables with desired values:

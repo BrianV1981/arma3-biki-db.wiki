@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Carrier Command: Gaea Mission](offline_stub "Category:Carrier Command: Gaea Mission")
 
 ## Carrier

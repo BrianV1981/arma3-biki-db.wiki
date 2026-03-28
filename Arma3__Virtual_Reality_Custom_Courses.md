@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma3: Virtual Reality Custom Courses](index "Arma3: Virtual Reality Custom Courses"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
@@ -42,7 +40,7 @@ class CfgVRCourses
 
 **title:** Text that will be shown ingame during Course selection or when loading a Stage.
 
-**function:** Function to run for each Stage. Must be defined in cfgFunctions (see [the Arma 3 functions library](Arma_3__Functions_Library#Adding_a_Function "Arma 3: Functions Library"), VR functions are usually defined in category "VR").
+**function:** Function to run for each Stage. Must be defined in cfgFunctions (see [the Arma 3 functions library](Arma_3__Functions_Library#adding-a-function-arma-3-functions-library), VR functions are usually defined in category "VR").
 
 ### Functions
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Database](index "Ylands Database"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

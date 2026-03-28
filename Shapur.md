@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 2: Operation Arrowhead: Terrains](offline_stub "Category:Arma 2: Operation Arrowhead: Terrains")
 
 Was introduced with the [Arma 2: British Armed Forces](Arma_2__British_Armed_Forces "Arma 2: British Armed Forces") DLC.

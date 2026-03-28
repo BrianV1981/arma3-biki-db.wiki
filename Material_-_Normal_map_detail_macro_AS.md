@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 **NO+DT+MC+AS**
 
 ```

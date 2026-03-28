@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [WIP](offline_stub "Category:WIP")[Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 🏗
@@ -26,7 +24,7 @@ Features
 
 ### Usage
 
-The system is enabled by default for all scenarios and can be deactivated through scripting. See [Mission maker setup and use](Spearhead_1944_Custom_Difficulty_Adjustment_System__CDA_#Mission_maker_setup_and_use "Spearhead 1944 Custom Difficulty Adjustment System (CDA)").
+The system is enabled by default for all scenarios and can be deactivated through scripting. See [Mission maker setup and use](Spearhead_1944_Custom_Difficulty_Adjustment_System__CDA_#mission-maker-setup-and-use-spearhead-1944-custom-difficulty-adjustment-system-cda)").
 
 ### Detailed information
 
@@ -54,7 +52,7 @@ The function **SPE_MISSIONUTILITYFUNCTIONS_fnc_DifficultyInitialization** is use
 
 #### Disabling the System
 
-In order to disable the system put the following code into [Init.sqf](Event_Scripts#Init.sqf "Event Scripts")
+In order to disable the system put the following code into [Init.sqf](Event_Scripts#initsqf-event-scripts)
 
 SPE_ForceDeactivateDifficultyAdjustmentSystem [=](a___b) <true>;
 

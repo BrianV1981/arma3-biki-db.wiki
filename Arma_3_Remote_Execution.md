@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Remote Execution](index "Arma 3 Remote Execution"))  
 
 Categories: [Arma 3: Remote Execution](offline_stub "Category:Arma 3: Remote Execution")[Introduced with Arma 3 version 1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
-Remote Execution is one of the cornerstones of [Multiplayer Scripting](Multiplayer_Scripting "Multiplayer Scripting") in Arma 3. It is primarily needed to properly use commands that have *local effect* ([LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")) or only take *local arguments* ([LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")) in multiplayer.
+Remote Execution is one of the cornerstones of [Multiplayer Scripting](Multiplayer_Scripting "Multiplayer Scripting") in Arma 3. It is primarily needed to properly use commands that have *local effect* ([LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)) or only take *local arguments* ([LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)) in multiplayer.
 
 ## Remote Execution Framework
 
@@ -42,7 +40,7 @@ Now all machines that are taking part in our multiplayer session will execute <h
 
 ⓘ
 
-If it is available, information about the multiplayer behaviour of a function / command can be found at the top of the documentation page of that function / command. Look for these icons: [LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting"), [GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting"), [LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting"), [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting") and [SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting"). Hover above the icons to view a tooltip explaining what each icon means.
+If it is available, information about the multiplayer behaviour of a function / command can be found at the top of the documentation page of that function / command. Look for these icons: [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting), [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting), [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting), [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting) and [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting). Hover above the icons to view a tooltip explaining what each icon means.
 
 ## Environment
 
@@ -50,16 +48,16 @@ If it is available, information about the multiplayer behaviour of a function / 
 
 |  | [Commands](offline_stub "Category:Scripting Commands") | [Functions](offline_stub "Category:Functions") |
 | --- | --- | --- |
-| [remoteExec](remoteExec "remoteExec") | [Unchecked](Scheduler#Unscheduled_Environment "Unchecked") | [Checked](Scheduler#Scheduled_Environment "Checked") |
-| [remoteExecCall](remoteExecCall "remoteExecCall") | [Unchecked](Scheduler#Unscheduled_Environment "Unchecked") | [Unchecked](Scheduler#Unscheduled_Environment "Unchecked") |
+| [remoteExec](remoteExec "remoteExec") | [Unchecked](Scheduler#unscheduled-environment-unchecked) | [Checked](Scheduler#scheduled-environment-checked) |
+| [remoteExecCall](remoteExecCall "remoteExecCall") | [Unchecked](Scheduler#unscheduled-environment-unchecked) | [Unchecked](Scheduler#unscheduled-environment-unchecked) |
 
 ## History
 
-Prior to [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") there was no engine based remote execution. The only officially supported way to execute code on a non-local machine was provided in the form of [BIS_fnc_MP](BIS_fnc_MP "BIS fnc MP"). This scripted framework suffered from several issues, mainly poor network traffic optimization and insufficient security control. The network traffic was optimized in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.46") [1.46](offline_stub "Category:Introduced with Arma 3 version 1.46"), but the security issues of the scripted framework could not be fixed properly.
+Prior to [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") there was no engine based remote execution. The only officially supported way to execute code on a non-local machine was provided in the form of [BIS_fnc_MP](BIS_fnc_MP "BIS fnc MP"). This scripted framework suffered from several issues, mainly poor network traffic optimization and insufficient security control. The network traffic was optimized in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.46") [1.46](offline_stub "Category:Introduced with Arma 3 version 1.46"), but the security issues of the scripted framework could not be fixed properly.
 
-To fully address these issues, remote execution was implemented directly into the game engine, with [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") introducing two new script commands - [remoteExec](remoteExec "remoteExec") and [remoteExecCall](remoteExecCall "remoteExecCall") - as well as a new [CfgRemoteExec](Arma_3__CfgRemoteExec "Arma 3: CfgRemoteExec"), finally allowing for proper and secure remote execution from all machines.
+To fully address these issues, remote execution was implemented directly into the game engine, with [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") introducing two new script commands - [remoteExec](remoteExec "remoteExec") and [remoteExecCall](remoteExecCall "remoteExecCall") - as well as a new [CfgRemoteExec](Arma_3__CfgRemoteExec "Arma 3: CfgRemoteExec"), finally allowing for proper and secure remote execution from all machines.
 
-As of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54"), [BIS_fnc_MP](BIS_fnc_MP "BIS fnc MP") has been rewritten to internally use [remoteExec](remoteExec "remoteExec") and [remoteExecCall](remoteExecCall "remoteExecCall"), retaining full backwards compatibility and enabling it to work with the updated [CfgRemoteExec](Arma_3__CfgRemoteExec "Arma 3: CfgRemoteExec"). **Despite this, [BIS_fnc_MP](BIS_fnc_MP "BIS fnc MP") is now deprecated and should no longer be used!**
+As of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54"), [BIS_fnc_MP](BIS_fnc_MP "BIS fnc MP") has been rewritten to internally use [remoteExec](remoteExec "remoteExec") and [remoteExecCall](remoteExecCall "remoteExecCall"), retaining full backwards compatibility and enabling it to work with the updated [CfgRemoteExec](Arma_3__CfgRemoteExec "Arma 3: CfgRemoteExec"). **Despite this, [BIS_fnc_MP](BIS_fnc_MP "BIS fnc MP") is now deprecated and should no longer be used!**
 
 ## Advanced Techniques & Functionality Insight
 

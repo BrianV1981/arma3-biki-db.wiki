@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 Hover & click on the images for description
@@ -11,7 +9,7 @@ Description:
 
     ⓘ
 
-    *length* can be negative if text selection is made from right to left. Use [abs](abs "abs") with *length* or [count](count "count") with selectedText if string length is required. *start* always indicates at what position in text the selection is started. The cursor position will always be at the end of the selection. So if selection is made from right to left the cursor position will be at the left end of the selection. In order to find cursor position add *start* and *length* together (see [Example 3](#Example_3)).
+    *length* can be negative if text selection is made from right to left. Use [abs](abs "abs") with *length* or [count](count "count") with selectedText if string length is required. *start* always indicates at what position in text the selection is started. The cursor position will always be at the end of the selection. So if selection is made from right to left the cursor position will be at the left end of the selection. In order to find cursor position add *start* and *length* together (see [Example 3](#example-3)).
 
 Groups:
 :   [GUI Control](offline_stub "Category:Command Group: GUI Control")

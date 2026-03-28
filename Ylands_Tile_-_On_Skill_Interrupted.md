@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Skill Interrupted](index "Ylands Tile - On Skill Interrupted"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Skill Interrupted
 
-[![YlandsTile-880.png](/wikidata/images/5/5c/YlandsTile-880.png)](offline_stub)
+[![YlandsTile-880.png](_wikidata_images_5_5c_YlandsTile-880.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when the currently casted **skill** of the **player** is **interrupted**.
 
 ## On Skill Interrupted
 
-[![YlandsTile-881.png](/wikidata/images/c/ca/YlandsTile-881.png)](offline_stub)
+[![YlandsTile-881.png](_wikidata_images_c_ca_YlandsTile-881.png)](offline_stub)
 
 ### Availability
 

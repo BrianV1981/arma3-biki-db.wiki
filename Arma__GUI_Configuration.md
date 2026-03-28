@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[GUI Topics](offline_stub "Category:GUI Topics")
 
 Dialogs are one way to provide custom graphical user interface in your missions and allow interaction with the player as well as they are able to run [code](Code "Code"). They are defined as classes in the [missionConfigFile](Description.ext "Description.ext") ([description.ext](Description.ext "Description.ext")), [campaignConfigFile](campaignConfigFile "campaignConfigFile") ([Campaign Description.ext](Campaign_Description.ext "Campaign Description.ext")) or [configFile](configFile "configFile") ([config.cpp](config.cpp "config.cpp")).
 
-* [![Custom Briefing Editor](/wikidata/images/thumb/e/ef/A3_GUI_Example_1.jpg/150px-A3_GUI_Example_1.jpg)](offline_stub "Custom Briefing Editor")
+* [![Custom Briefing Editor](_wikidata_images_thumb_e_ef_A3_GUI_Example_1.jpg_150px-A3_GUI_Example_1.jpg)](offline_stub "Custom Briefing Editor")
 
   Custom Briefing Editor
-* [![Teamswitch GUI](/wikidata/images/thumb/b/b8/A3_GUI_Example_2.jpg/150px-A3_GUI_Example_2.jpg)](offline_stub "Teamswitch GUI")
+* [![Teamswitch GUI](_wikidata_images_thumb_b_b8_A3_GUI_Example_2.jpg_150px-A3_GUI_Example_2.jpg)](offline_stub "Teamswitch GUI")
 
   Teamswitch GUI
-* [![Dynamic Groups GUI](/wikidata/images/thumb/0/0a/A3_GUI_Example_3.jpg/150px-A3_GUI_Example_3.jpg)](offline_stub "Dynamic Groups GUI")
+* [![Dynamic Groups GUI](_wikidata_images_thumb_0_0a_A3_GUI_Example_3.jpg_150px-A3_GUI_Example_3.jpg)](offline_stub "Dynamic Groups GUI")
 
   Dynamic Groups GUI
 
@@ -27,7 +25,7 @@ IGUI
 
 ## User Interface Types
 
-**Additional Information:** [GUI Tutorial - createDialog vs createDisplay vs cutRsc](GUI_Tutorial#createDialog_vs_createDisplay_vs_cutRsc "GUI Tutorial")
+**Additional Information:** [GUI Tutorial - createDialog vs createDisplay vs cutRsc](GUI_Tutorial#createdialog-vs-createdisplay-vs-cutrsc-gui-tutorial)
 
 ### Dialog
 
@@ -63,8 +61,8 @@ Displays and dialogs are defined in the config file. They are usually used to si
 | **access** | Integer | * 0 - ReadAndWrite - this is the default case where properties can still be added or overridden. * 1 - ReadAndCreate - this only allows creating new properties. * 2 - ReadOnly - this does not allow to do anything in deriving classes. * 3 - ReadOnlyVerified - this does not allow to do anything either in deriving classes, and a CRC check will be performed. |
 | **movingEnable** | [Boolean](Boolean "Boolean") | Specifies whether the dialog can be moved or not (if enabled one of the dialogs controls should have the *moving* property set to 1 so it becomes the "handle" the dialog can be moved with). Doesn't seem to matter in Arma 3 |
 | **enableSimulation** | [Boolean](Boolean "Boolean") | Specifies whether the game continues while the dialog is shown or not. |
-| **onLoad** | [String](String "String") | Expression executed when the dialog is opened. See [User Interface Event Handlers](User_Interface_Event_Handlers#onLoad "User Interface Event Handlers") |
-| **onUnload** | [String](String "String") | Expression executed when the dialog is closed. See [User Interface Event Handlers](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers") |
+| **onLoad** | [String](String "String") | Expression executed when the dialog is opened. See [User Interface Event Handlers](User_Interface_Event_Handlers#onload-user-interface-event-handlers) |
+| **onUnload** | [String](String "String") | Expression executed when the dialog is closed. See [User Interface Event Handlers](User_Interface_Event_Handlers#onunload-user-interface-event-handlers) |
 | **controlsBackground** | [Array](Array "Array") or class | Contains class names of all background controls associated to this dialog.  The sequence in which the controls are listed will decide their z-index (i.e. the last ones will on top of the first ones). |
 | **controls** | [Array](Array "Array") or class | Contains class names of all foreground controls associated to this dialog. |
 | **objects** | [Array](Array "Array") or class | List of all [DialogControls-Objects](DialogControls-Objects "DialogControls-Objects") type controls |
@@ -112,7 +110,7 @@ There are several ways to close a dialog:
 
 #### Exit Codes
 
-Exit codes are a way to determine in what way a display was closed. The [onUnload UIEH](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers") has the exit code as one of its parameters. This way you can handle different user decisions, eg. save a value if the user confirms it or discard changes when the user pressed a cancel button. Macros for the different exit codes can be found in \a3\ui_f\hpp\defineResincl.inc:
+Exit codes are a way to determine in what way a display was closed. The [onUnload UIEH](User_Interface_Event_Handlers#onunload-user-interface-event-handlers) has the exit code as one of its parameters. This way you can handle different user decisions, eg. save a value if the user confirms it or discard changes when the user pressed a cancel button. Macros for the different exit codes can be found in \a3\ui_f\hpp\defineResincl.inc:
 
 ```
 // Predefined controls
@@ -147,8 +145,8 @@ HUDs are defined in the class RscTitles, unlike displays or dialogs which are ro
 | **fadeIn** | Integer | Duration of fade in effect when opening in seconds. |
 | **fadeOut** | Integer | Duration of fade out effect when closing in seconds. |
 | **duration** | Integer | Duration the HUD is displayed after opening in seconds. Use a very large number to have it always open. |
-| **onLoad** | [String](String "String") | Expression executed when the dialog is opened. See [User Interface Event Handlers](User_Interface_Event_Handlers#onLoad "User Interface Event Handlers") |
-| **onUnload** | [String](String "String") | Expression executed when the dialog is closed. See [User Interface Event Handlers](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers") |
+| **onLoad** | [String](String "String") | Expression executed when the dialog is opened. See [User Interface Event Handlers](User_Interface_Event_Handlers#onload-user-interface-event-handlers) |
+| **onUnload** | [String](String "String") | Expression executed when the dialog is closed. See [User Interface Event Handlers](User_Interface_Event_Handlers#onunload-user-interface-event-handlers) |
 | **controls** | [Array](Array "Array") | Contains class names of all foreground controls associated to this dialog. |
 
 ### Example Config
@@ -214,13 +212,13 @@ For control specific properties visit the corresponding pages.
 
 | Name | Type | Remark |
 | --- | --- | --- |
-| **idc** | Integer | The unique ID number of this control. Can be -1 if you don't require access to the control itself from within a script.  Special (button) IDCs (according to \a3\ui_f\hpp\defineResincl.inc):   * 1: OK (closes display when clicked upon, raises exit code 1 in the [onUnload UIEH](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers")) * 2: Cancel (closes display when clicked upon, raises exit code 2 in the [onUnload UIEH](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers")) * 3: Auto cancel * 4: Abort * 5: Restart * 6: User button * 7: Exit to main   While the purposes of idcs 3 to 7 remain unknown, it is advisable to give all of your controls larger numbers, eg. 100. |
+| **idc** | Integer | The unique ID number of this control. Can be -1 if you don't require access to the control itself from within a script.  Special (button) IDCs (according to \a3\ui_f\hpp\defineResincl.inc):   * 1: OK (closes display when clicked upon, raises exit code 1 in the [onUnload UIEH](User_Interface_Event_Handlers#onunload-user-interface-event-handlers)) * 2: Cancel (closes display when clicked upon, raises exit code 2 in the [onUnload UIEH](User_Interface_Event_Handlers#onunload-user-interface-event-handlers)) * 3: Auto cancel * 4: Abort * 5: Restart * 6: User button * 7: Exit to main   While the purposes of idcs 3 to 7 remain unknown, it is advisable to give all of your controls larger numbers, eg. 100. |
 | **moving** | [Boolean](Boolean "Boolean") | Whether the dialog will be moved if this control is dragged (may require "movingEnable" to be 1 in the dialog. In Arma 3 works regardless). Another way of allowing moving of the dialog is to have control of style ST_TITLE_BAR |
-| **type** | Integer | See [Control Types](#Control_Types) |
-| **style** | Integer | See [Control Styles](#Control_Styles). `style = "0x400+0x02+0x10";` |
+| **type** | Integer | See [Control Types](#control-types) |
+| **style** | Integer | See [Control Styles](#control-styles). `style = "0x400+0x02+0x10";` |
 | **x/y/w/h** | [Number](Number "Number") | The position and size of the control in fractions of screen size. |
 | **sizeEx** | [Number](Number "Number") | The font size of text in fractions of screen size. Behaves similar to **h** property. For some controls it is named **size**. |
-| **font** | [String](String "String") | The font to use. See the list of [available fonts](Fonts#Available_Fonts "Fonts") for possible values. |
+| **font** | [String](String "String") | The font to use. See the list of [available fonts](Fonts#available-fonts-fonts) for possible values. |
 | **colorText** | [Array](Array "Array") | Text color |
 | **colorBackground** | [Array](Array "Array") | Background color |
 | **text** | [String](String "String") | The text **or picture** to display. |
@@ -233,7 +231,7 @@ For control specific properties visit the corresponding pages.
 | **url** | [String](String "String") | (where applicable) URL which will be opened when clicking on the control. Used on e.g. a button control. Does not utilize the Steam Overlay browser if enabled by default, opens the link in the default browser set by the OS. |
 | **overlayMode** | [Number](Number "Number") | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") (where applicable) 0 - opens URL in default browser; 1 - opens URL in Steam overlay id enabled, otherwise in default browser; 2 - opens URL in Steam overlay, shows error message box (with button to use default browser) if Steam overlay is disabled. |
 
-A property to enable or disable a control does not exist (because of implementation issues). However, there is a simple workaround based on the [onLoad](User_Interface_Event_Handlers#onLoad "User Interface Event Handlers") UI Event Handler that can be used to disable a control in the config:
+A property to enable or disable a control does not exist (because of implementation issues). However, there is a simple workaround based on the [onLoad](User_Interface_Event_Handlers#onload-user-interface-event-handlers) UI Event Handler that can be used to disable a control in the config:
 
 ```
 onLoad = "(_this # 0) ctrlEnable false;";
@@ -243,7 +241,7 @@ onLoad = "(_this # 0) ctrlEnable false;";
 
 | Name | Type | Remark |
 | --- | --- | --- |
-| **font** | [String](String "String") | [Available Fonts](FXY_File_Format#Available_Fonts "FXY File Format") |
+| **font** | [String](String "String") | [Available Fonts](FXY_File_Format#available-fonts-fxy-file-format) |
 | **color** | HTML color | [HTML Color Codes](https://html-color-codes.info/) |
 | **align** | [String](String "String") | "center", "left", "right" |
 | **shadow** | Integer | 0 = no shadow, 1 = drop shadow with soft edges, 2 = stroke |
@@ -252,7 +250,7 @@ onLoad = "(_this # 0) ctrlEnable false;";
 
 | Name | Type | Remark |
 | --- | --- | --- |
-| **font** | [String](String "String") | [Available Fonts](FXY_File_Format#Available_Fonts "FXY File Format") (Optional) |
+| **font** | [String](String "String") | [Available Fonts](FXY_File_Format#available-fonts-fxy-file-format) (Optional) |
 | **color** | HTML color | [HTML Color Codes](https://html-color-codes.info/) |
 | **align** | [String](String "String") | "center", "left", "Right" (optional) |
 

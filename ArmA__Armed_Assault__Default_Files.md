@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
 The following files are part of the standard ArmA installation (V1.08):

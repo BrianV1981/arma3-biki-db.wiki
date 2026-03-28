@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
@@ -43,12 +41,12 @@ Syntax:
 :   collect3DENHistory code
 
 Parameters:
-:   code: [Code](Code "Code") - code that is executed in **[Unscheduled Environment](Scheduler#Unscheduled_Environment "Scheduler")**
+:   code: [Code](Code "Code") - code that is executed in **[Unscheduled Environment](Scheduler#unscheduled-environment-scheduler)**
 
 Return Value:
 :   [Nothing](Nothing "Nothing")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### Alternative Syntax
 
@@ -59,7 +57,7 @@ Parameters:
 :   text: [String](String "String") or [Nothing](Nothing "Nothing") - text of the entry that is added to the history list
 :   tooltip: [String](String "String") - (Optional, default "Batch Change" ([localized](isLocalized "isLocalized"))) - tooltip of the entry
 :   icon: [String](String "String") - (Optional, default "a3\3den\data\cfg3den\history\multipleoperations_ca.paa") - path to the icon that is displayed left of the *text*. **Must not start with a \!**
-:   code: [Code](Code "Code") - code that is executed in **[Unscheduled Environment](Scheduler#Unscheduled_Environment "Scheduler")**
+:   code: [Code](Code "Code") - code that is executed in **[Unscheduled Environment](Scheduler#unscheduled-environment-scheduler)**
 
 Return Value:
 :   [Nothing](Nothing "Nothing")

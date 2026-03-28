@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Best practices](index "Ylands Best practices"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")

@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Arsenal](index "Arma 3 Arsenal"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![a3 arsenal.png](/wikidata/images/thumb/9/94/a3_arsenal.png/400px-a3_arsenal.png)](offline_stub)
+[![a3 arsenal.png](_wikidata_images_thumb_9_94_a3_arsenal.png_400px-a3_arsenal.png)](offline_stub)
 
 Arsenal is, essentially, a character, equipment and weapon viewer which has been added to [Arma 3](offline_stub "Category:Arma 3") in the Bootcamp update.
 This tool offers an overview of the available content, and enables customized loadouts to be exported to script, which can be used in the editor, other game modes, such as [Zeus](Arma_3_Zeus "Arma 3 Zeus"), and by community scenarios/mods.
@@ -26,43 +24,43 @@ Show text
 
 <comment> "Exported from Arsenal by DavidArmstrong85";
 <comment> "Remove existing items";
-<removeAllWeapons> [this](Magic_Variables#this_2);
-<removeAllItems> [this](Magic_Variables#this_2);
-<removeAllAssignedItems> [this](Magic_Variables#this_2);
-<removeUniform> [this](Magic_Variables#this_2);
-<removeVest> [this](Magic_Variables#this_2);
-<removeBackpack> [this](Magic_Variables#this_2);
-<removeHeadgear> [this](Magic_Variables#this_2);
-<removeGoggles> [this](Magic_Variables#this_2);
+<removeAllWeapons> [this](Magic_Variables#this-2);
+<removeAllItems> [this](Magic_Variables#this-2);
+<removeAllAssignedItems> [this](Magic_Variables#this-2);
+<removeUniform> [this](Magic_Variables#this-2);
+<removeVest> [this](Magic_Variables#this-2);
+<removeBackpack> [this](Magic_Variables#this-2);
+<removeHeadgear> [this](Magic_Variables#this-2);
+<removeGoggles> [this](Magic_Variables#this-2);
 <comment> "Add containers";
-[this](Magic_Variables#this_2) <forceAddUniform> "U_I_CombatUniform";
-<for> "_i" <from> 1 <to> 4 <do> {[this](Magic_Variables#this_2) <addItemToUniform> "30Rnd_556x45_Stanag";};
-[this](Magic_Variables#this_2) <addItemToUniform> "16Rnd_9x21_Mag";
-[this](Magic_Variables#this_2) <addVest> "V_PlateCarrierIA2_dgtl";
-<for> "_i" <from> 1 <to> 4 <do> {[this](Magic_Variables#this_2) <addItemToVest> "FirstAidKit";};
-<for> "_i" <from> 1 <to> 6 <do> {[this](Magic_Variables#this_2) <addItemToVest> "HandGrenade";};
-<for> "_i" <from> 1 <to> 3 <do> {[this](Magic_Variables#this_2) <addItemToVest> "16Rnd_9x21_Mag";};
-[this](Magic_Variables#this_2) <addBackpack> "B_TacticalPack_oli";
-<for> "_i" <from> 1 <to> 2 <do> {[this](Magic_Variables#this_2) <addItemToBackpack> "SatchelCharge_Remote_Mag";};
-<for> "_i" <from> 1 <to> 4 <do> {[this](Magic_Variables#this_2) <addItemToBackpack> "DemoCharge_Remote_Mag";};
-[this](Magic_Variables#this_2) <addHeadgear> "H_Cap_headphones";
-[this](Magic_Variables#this_2) <addGoggles> "G_Bandanna_oli";
+[this](Magic_Variables#this-2) <forceAddUniform> "U_I_CombatUniform";
+<for> "_i" <from> 1 <to> 4 <do> {[this](Magic_Variables#this-2) <addItemToUniform> "30Rnd_556x45_Stanag";};
+[this](Magic_Variables#this-2) <addItemToUniform> "16Rnd_9x21_Mag";
+[this](Magic_Variables#this-2) <addVest> "V_PlateCarrierIA2_dgtl";
+<for> "_i" <from> 1 <to> 4 <do> {[this](Magic_Variables#this-2) <addItemToVest> "FirstAidKit";};
+<for> "_i" <from> 1 <to> 6 <do> {[this](Magic_Variables#this-2) <addItemToVest> "HandGrenade";};
+<for> "_i" <from> 1 <to> 3 <do> {[this](Magic_Variables#this-2) <addItemToVest> "16Rnd_9x21_Mag";};
+[this](Magic_Variables#this-2) <addBackpack> "B_TacticalPack_oli";
+<for> "_i" <from> 1 <to> 2 <do> {[this](Magic_Variables#this-2) <addItemToBackpack> "SatchelCharge_Remote_Mag";};
+<for> "_i" <from> 1 <to> 4 <do> {[this](Magic_Variables#this-2) <addItemToBackpack> "DemoCharge_Remote_Mag";};
+[this](Magic_Variables#this-2) <addHeadgear> "H_Cap_headphones";
+[this](Magic_Variables#this-2) <addGoggles> "G_Bandanna_oli";
 <comment> "Add weapons";
-[this](Magic_Variables#this_2) <addWeapon> "arifle_Mk20C_F";
-[this](Magic_Variables#this_2) <addPrimaryWeaponItem> "muzzle_snds_M";
-[this](Magic_Variables#this_2) <addPrimaryWeaponItem> "acc_flashlight";
-[this](Magic_Variables#this_2) <addPrimaryWeaponItem> "optic_MRCO";
-[this](Magic_Variables#this_2) <addWeapon> "hgun_P07_F";
+[this](Magic_Variables#this-2) <addWeapon> "arifle_Mk20C_F";
+[this](Magic_Variables#this-2) <addPrimaryWeaponItem> "muzzle_snds_M";
+[this](Magic_Variables#this-2) <addPrimaryWeaponItem> "acc_flashlight";
+[this](Magic_Variables#this-2) <addPrimaryWeaponItem> "optic_MRCO";
+[this](Magic_Variables#this-2) <addWeapon> "hgun_P07_F";
 <comment> "Add items";
-[this](Magic_Variables#this_2) <linkItem> "ItemMap";
-[this](Magic_Variables#this_2) <linkItem> "ItemCompass";
-[this](Magic_Variables#this_2) <linkItem> "ItemWatch";
-[this](Magic_Variables#this_2) <linkItem> "ItemRadio";
-[this](Magic_Variables#this_2) <linkItem> "ItemGPS";
+[this](Magic_Variables#this-2) <linkItem> "ItemMap";
+[this](Magic_Variables#this-2) <linkItem> "ItemCompass";
+[this](Magic_Variables#this-2) <linkItem> "ItemWatch";
+[this](Magic_Variables#this-2) <linkItem> "ItemRadio";
+[this](Magic_Variables#this-2) <linkItem> "ItemGPS";
 <comment> "Set identity";
-[this](Magic_Variables#this_2) <setFace> "GreekHead_A3_03";
-[this](Magic_Variables#this_2) <setSpeaker> "Male03GRE";
-[[this](Magic_Variables#this_2), "TFAegis"] <call> <BIS_fnc_setUnitInsignia>;
+[this](Magic_Variables#this-2) <setFace> "GreekHead_A3_03";
+[this](Magic_Variables#this-2) <setSpeaker> "Male03GRE";
+[[this](Magic_Variables#this-2), "TFAegis"] <call> <BIS_fnc_setUnitInsignia>;
 
 [↑ Back to spoiler's top](#bikisp69c0bb11f3dac)
 
@@ -85,7 +83,7 @@ linkedItems[] = { "V_PlateCarrierSpec_rgr", "H_HelmetB_light_desert", "G_Combat"
 
 ### Zeus Ammo Box
 
-[![a3 ammobox infinite.jpg](/wikidata/images/thumb/1/10/a3_ammobox_infinite.jpg/200px-a3_ammobox_infinite.jpg)](offline_stub)
+[![a3 ammobox infinite.jpg](_wikidata_images_thumb_1_10_a3_ammobox_infinite.jpg_200px-a3_ammobox_infinite.jpg)](offline_stub)
 
 As Zeus, you can create virtual ammo box where players can endlessly resupply. Instead going through the classic inventory screen, they'll be able to access Arsenal and select any item you'll give them.
 
@@ -98,7 +96,7 @@ As Zeus, you can create virtual ammo box where players can endlessly resupply. I
 
 ### Zeus Unit Arsenal
 
-[![a3 arsenal module.png](/wikidata/images/thumb/6/63/a3_arsenal_module.png/200px-a3_arsenal_module.png)](offline_stub)
+[![a3 arsenal module.png](_wikidata_images_thumb_6_63_a3_arsenal_module.png_200px-a3_arsenal_module.png)](offline_stub)
 
 Zeus can use **Arsenal** module to quickly customize gear of any AI soldier. It doesn't work on players, dead units or vehicles.
 
@@ -110,11 +108,11 @@ Zeus can use **Arsenal** module to quickly customize gear of any AI soldier. It 
 
 ### Zeus Respawn Loadouts
 
-[![a3 arsenal loadout save.png](/wikidata/images/thumb/e/e2/a3_arsenal_loadout_save.png/200px-a3_arsenal_loadout_save.png)](offline_stub)
+[![a3 arsenal loadout save.png](_wikidata_images_thumb_e_e2_a3_arsenal_loadout_save.png_200px-a3_arsenal_loadout_save.png)](offline_stub)
 
-[![a3 arsenal loadout load.png](/wikidata/images/thumb/1/15/a3_arsenal_loadout_load.png/200px-a3_arsenal_loadout_load.png)](offline_stub)
+[![a3 arsenal loadout load.png](_wikidata_images_thumb_1_15_a3_arsenal_loadout_load.png_200px-a3_arsenal_loadout_load.png)](offline_stub)
 
-Saved loadout can be given to players as respawn loadouts by Zeus. Works only in scenarios with [MenuInventory](Arma_3__Respawn#Respawn_Templates "Arma 3: Respawn") respawn template enabled.
+Saved loadout can be given to players as respawn loadouts by Zeus. Works only in scenarios with [MenuInventory](Arma_3__Respawn#respawn-templates-arma-3-respawn) respawn template enabled.
 
 1. Save your loadout
 2. Play a scenario as Zeus
@@ -143,7 +141,7 @@ Saved loadout can be given to players as respawn loadouts by Zeus. Works only in
 
 ### Blacklisting Items
 
-You can prevent players from loading saved loadouts that contain unwanted items by blacklisting. This is possible by defining the [arsenalRestrictedItems](Description.ext#arsenalRestrictedItems "Description.ext") property in [Description.ext](Description.ext "Description.ext").
+You can prevent players from loading saved loadouts that contain unwanted items by blacklisting. This is possible by defining the [arsenalRestrictedItems](Description.ext#arsenalrestricteditems-descriptionext) property in [Description.ext](Description.ext "Description.ext").
 
 `arsenalRestrictedItems[] = { /* unwanted classes */ };`
 
@@ -184,7 +182,7 @@ or
 
 **Example** (paste it into init field of a box)
 
-["AmmoboxInit", [[this](Magic_Variables#this_2), <true>]] <spawn> <BIS_fnc_arsenal>;
+["AmmoboxInit", [[this](Magic_Variables#this-2), <true>]] <spawn> <BIS_fnc_arsenal>;
 
 To set which specific items should be available, use functions mentioned below.
 

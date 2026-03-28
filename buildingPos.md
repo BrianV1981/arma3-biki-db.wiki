@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns position of a given indexed position in a [building](Object#Building "Object").
+:   Returns position of a given indexed position in a [building](Object#building-object).
 
 Groups:
 :   [Positions](offline_stub "Category:Command Group: Positions")
@@ -28,11 +26,11 @@ Parameters:
     Since v1.56 index -1 will return all available building positions.
 
 Return Value:
-:   [PositionAGL](Position#PositionAGL "Position") - a single building position. If building position with given index does not exist, [0, 0, 0] is returned
+:   [PositionAGL](Position#positionagl-position) - a single building position. If building position with given index does not exist, [0, 0, 0] is returned
 
     [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
-    Since v1.56 it can also return an [array](Array "Array") of all building positions in format [PositionAGL](Position#PositionAGL "Position") if index that was given is -1.
+    Since v1.56 it can also return an [array](Array "Array") of all building positions in format [PositionAGL](Position#positionagl-position) if index that was given is -1.
 
 ### Examples
 
@@ -59,12 +57,12 @@ See also:
 :   *Notes from before the conversion:*
     These examples will move a unit to the 1st position specified in a buildings model, in the second example - bunker1.
 
-    [this](Magic_Variables#this_2) <move> (building buildingPos 1);
-    [this](Magic_Variables#this_2) <move> (bunker1 buildingPos 1);
+    [this](Magic_Variables#this-2) <move> (building buildingPos 1);
+    [this](Magic_Variables#this-2) <move> (bunker1 buildingPos 1);
 
     In the default game buildings, the buildingPos is usually right behind a window. This can make it easy to place units in the windows of buildings, by putting the unit near a building and putting this in its init field:
 
-    [this](Magic_Variables#this_2) <setPosATL> ((<nearestBuilding> [this](Magic_Variables#this_2)) buildingPos 1);
+    [this](Magic_Variables#this-2) <setPosATL> ((<nearestBuilding> [this](Magic_Variables#this-2)) buildingPos 1);
 
     The location returned by buildingPos is not reliable after the player has exited and then resumed the mission. For code that is executed immediately after the mission starts there is no problem.
     If buildingPos locations are to be accessed during the mission when the player may have exited and then resumed, save the locations you require at the start of the mission and use these saved locations in your subsequent scripts.

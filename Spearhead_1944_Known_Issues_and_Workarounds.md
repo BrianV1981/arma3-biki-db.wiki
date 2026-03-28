@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 ## Vehicle class SPE_Module_Indirect_Fire_Support no longer exists
@@ -36,7 +34,7 @@ See one above.
 
 ## IFS module is not fully working
 
-Add the following code in the [init.sqf](Event_Scripts#init.sqf "Event Scripts")
+Add the following code in the [init.sqf](Event_Scripts#initsqf-event-scripts)
 
 0 <spawn>
 {
@@ -66,7 +64,7 @@ SPE_IFS_AmountMultiplier [=](a___b) [[0.33,0.5,1], [0.33,0.5,1]];
 
 To disable headgear randomization, insert the following code in the unit's init field:
 
-[this](Magic_Variables#this_2) <setVariable> ["BIS_enableRandomization", <false>];
+[this](Magic_Variables#this-2) <setVariable> ["BIS_enableRandomization", <false>];
 
 ## AI gets spawned inside bocage objects
 
@@ -100,7 +98,7 @@ or
 
 ## Recruited or spawned AI won't revive others / cannot get revived
 
-Visit [Spearhead 1944 Enhanced Revive](Spearhead_1944_Enhanced_Revive__ER_#Handle_recruited_AI "Spearhead 1944 Enhanced Revive (ER)") for detailed information.
+Visit [Spearhead 1944 Enhanced Revive](Spearhead_1944_Enhanced_Revive__ER_#handle-recruited-ai-spearhead-1944-enhanced-revive-er)") for detailed information.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Spearhead_1944_Known_Issues_and_Workarounds&oldid=370198>"
 

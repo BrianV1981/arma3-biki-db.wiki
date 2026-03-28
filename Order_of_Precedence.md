@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntax](offline_stub "Category:Syntax")
 
 Order of operations, also called operator precedence, is a set of rules specifying which procedures should be performed first in a mathematical expression.

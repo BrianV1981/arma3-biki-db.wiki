@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 Hover & click on the images for description
@@ -31,7 +29,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [setSimpleTaskType](setSimpleTaskType "setSimpleTaskType") [taskName](taskName "taskName") [currentTask](currentTask "currentTask") [setSimpleTaskCustomData](setSimpleTaskCustomData "setSimpleTaskCustomData") [taskCustomData](taskCustomData "taskCustomData") [Tasks Overhaul](Arma_3__Task_Framework#Task_Overhaul "Arma 3: Task Framework")
+:   [setSimpleTaskType](setSimpleTaskType "setSimpleTaskType") [taskName](taskName "taskName") [currentTask](currentTask "currentTask") [setSimpleTaskCustomData](setSimpleTaskCustomData "setSimpleTaskCustomData") [taskCustomData](taskCustomData "taskCustomData") [Tasks Overhaul](Arma_3__Task_Framework#task-overhaul-arma-3-task-framework)
 
 ### Notes
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Heliport](index "Heliport"))  
 
 Category: [Take On Helicopters: Editor Modules](offline_stub "Category:Take On Helicopters: Editor Modules")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Painting](index "Ylands Codex Painting"))
 
 All items in the world around you can be painted by Paintgun, include flora.

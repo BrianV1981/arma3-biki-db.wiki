@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Jump Event](index "Ylands Tile - On Jump Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Jump
 
-[![YlandsTile-412.png](/wikidata/images/9/90/YlandsTile-412.png)](offline_stub)
+[![YlandsTile-412.png](_wikidata_images_9_90_YlandsTile-412.png)](offline_stub)
 
 ### Availability
 

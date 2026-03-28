@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Time Trials](index "Arma 3 Time Trials"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
@@ -30,24 +28,24 @@ See also:
 2. Place a player character named BIS_TT_Competitor (this is a fixed system name).
 3. Save the scenario with a name that is safe to reference as a config class (i.e. no spaces) - for example *MyFirstTimeTrial*.
 4. Place an empty vehicle named BIS_TT_Vehicle (this is a fixed system name; not all types of vehicles have been tested, but cars, helicopters and tanks should work).
-5. If the competitor character is not placed inside the vehicle from the start, ensure that this is done upon trial start, for example via competitor init: [this](Magic_Variables#this_2) <moveInDriver> BIS_TT_Vehicle;.
+5. If the competitor character is not placed inside the vehicle from the start, ensure that this is done upon trial start, for example via competitor init: [this](Magic_Variables#this-2) <moveInDriver> BIS_TT_Vehicle;.
 6. Place a unit of type C_Marshal_F named BIS_rangeOfficer (this is a fixed system name; place the unit in a separate group and at a reasonable distance in order to see the starter pistol firing).
    Enter the following in BIS_rangeOfficer's init field:
 
-   [this](Magic_Variables#this_2) <disableAI> "ANIM";
-   BIS_TT_handle [=](a___b) [this](Magic_Variables#this_2) <spawn> {
+   [this](Magic_Variables#this-2) <disableAI> "ANIM";
+   BIS_TT_handle [=](a___b) [this](Magic_Variables#this-2) <spawn> {
    <waitUntil> {<time> [>](a_greater_b) 0};
    [_this](Magic_Variables#this) <switchMove> "Acts_starterPistol_loop";
    };
 7. Place a *Time Trial* module (ModuleTimeTrial_F).
 
-   [![](/wikidata/images/thumb/0/04/arma3_tt_cp_start.jpg/250px-arma3_tt_cp_start.jpg)](offline_stub)
+   [![](_wikidata_images_thumb_0_04_arma3_tt_cp_start.jpg_250px-arma3_tt_cp_start.jpg)](offline_stub)
 
    Start CP setup
 8. Insert an ellipse trigger with default properties named BIS_TT (this will be referenced later).
    Resize the trigger to encompass the entire trial and a little extra buffer area (make sure to resize it later as the scenario grows).
 
-   [![](/wikidata/images/thumb/0/0b/arma3_tt_cp.jpg/250px-arma3_tt_cp.jpg)](offline_stub)
+   [![](_wikidata_images_thumb_0_0b_arma3_tt_cp.jpg_250px-arma3_tt_cp.jpg)](offline_stub)
 
    CP setup
 9. Place a *Target - Oval (Ground)* prop.
@@ -58,7 +56,7 @@ See also:
    5. Save the SQM.
    6. Reopen the scenario in the Eden Editor.
    7. Position the target near the finish CP (so that it is visible and accessible to drive to after finishing).
-   8. Enter the following in the target's *Texture #0* field: A3\modules_f_beta\data\FiringDrills\restart_orange_ca (other colors have corresponding textures - see [Colors](#Colors)).
+   8. Enter the following in the target's *Texture #0* field: A3\modules_f_beta\data\FiringDrills\restart_orange_ca (other colors have corresponding textures - see [Colors](#colors)).
 10. Place a trigger with default properties named BIS_TT_restartSelector1 (this will be referenced later).
     Resize and orient the trigger so that it encompasses the target from the step above and forms a suitable parking spot for BIS_TT_Vehicle.
 11. Copy and paste the restart target.
@@ -67,21 +65,21 @@ See also:
 12. Place a trigger with default properties named BIS_TT_quitSelector1 (this will be referenced later).
     Resize and orient the trigger so that it encompasses the target from the step above and forms a suitable parking spot for BIS_TT_Vehicle.
 
-    [![](/wikidata/images/thumb/a/a2/arma3_tt_cp_finish.jpg/250px-arma3_tt_cp_finish.jpg)](offline_stub)
+    [![](_wikidata_images_thumb_a_a2_arma3_tt_cp_finish.jpg_250px-arma3_tt_cp_finish.jpg)](offline_stub)
 
     Finish CP setup
 13. For each CP (including start and finish), insert a trigger with default properties named BIS_TT_CP1 (this will be referenced later; remember to adjust the index at the end of the name).
 
 * Resizing the trigger does not influence actual CP detection (unlike in Firing Drills), but it can still be resized as a visual aid (see radius configuration below - default 5 meters).
-* It is important to orient most CPs well to determine the valid entry angles (i.e. by rotating it in the direction of the next CP with `⇧ Shift` + ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button")).
+* It is important to orient most CPs well to determine the valid entry angles (i.e. by rotating it in the direction of the next CP with `⇧ Shift` + ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button")).
 * Alternatively, 3D helpers can be used as CP objects (circles are commonly used for aerial trials).
 
 ⓘ
 
 BIS_TT_Vehicle needs to start inside BIS_TT_CP1 in order for the time trial to work properly.
 
-14. Set up trial properties via [description.ext](Description.ext "Description.ext") (see [Configuration](#Configuration)).
-15. Configure the trial via [description.ext](Description.ext "Description.ext") or via CfgTimeTrials and CfgMissions (see [Configuration](#Configuration)).
+14. Set up trial properties via [description.ext](Description.ext "Description.ext") (see [Configuration](#configuration)).
+15. Configure the trial via [description.ext](Description.ext "Description.ext") or via CfgTimeTrials and CfgMissions (see [Configuration](#configuration)).
 
 ## Drones
 
@@ -326,14 +324,14 @@ Some things are exposed and possible to change or use run-time, f.e. to make spe
 
 # Colors
 
-Please see the [Firing Drills documentation](Arma_3_Firing_Drills#Colors "Arma 3 Firing Drills") for this information.
+Please see the [Firing Drills documentation](Arma_3_Firing_Drills#colors-arma-3-firing-drills) for this information.
 
 * Vanilla tanks trials use a different shade of green *color*: `__EVAL(173/255), __EVAL(191/255), __EVAL(131/255), 1`
 * Vanilla IDAP trials use a different shade of orange *color*: `__EVAL(229/255), __EVAL(103/255), __EVAL( 34/255), 1`
 
 # Decals
 
-Please see the [Firing Drills documentation](Arma_3_Firing_Drills#Decals "Arma 3 Firing Drills") for this information.
+Please see the [Firing Drills documentation](Arma_3_Firing_Drills#decals-arma-3-firing-drills) for this information.
 
 # Tips
 

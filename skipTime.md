@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,8 +11,8 @@ Description:
     The time of day and tides are adjusted, but no changes are made to any units. If present, the lower level of clouds instantly jump to the position they would be in if time had passed normally.
 
 Multiplayer:
-:   In Arma 3 (around v1.14) skipTime executed on the server will get synced in 5 seconds or so with all the clients. It will also be [JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") compatible. skipTime executed on a client will change time on client for about 5 seconds after which it will sync back to server time.  
-    For other games' behaviour, see [Multiplayer Scripting - Join In Progress](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting").
+:   In Arma 3 (around v1.14) skipTime executed on the server will get synced in 5 seconds or so with all the clients. It will also be [JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) compatible. skipTime executed on a client will change time on client for about 5 seconds after which it will sync back to server time.  
+    For other games' behaviour, see [Multiplayer Scripting - Join In Progress](Multiplayer_Scripting#join-in-progress-multiplayer-scripting).
 
     ⚠
 

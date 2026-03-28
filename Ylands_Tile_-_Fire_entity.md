@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Fire entity](index "Ylands Tile - Fire entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Fire(Entity)
 
-[![YlandsTile-138.png](/wikidata/images/f/f1/YlandsTile-138.png)](offline_stub)
+[![YlandsTile-138.png](_wikidata_images_f_f1_YlandsTile-138.png)](offline_stub)
 
 ```
 static fire(target: YEntity): void;

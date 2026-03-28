@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # AI Developer Insights
 
 ## Intention

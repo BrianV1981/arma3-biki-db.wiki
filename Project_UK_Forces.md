@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
 [![P:UKF Logo](/wikidata/images/6/6e/Ukflogo.gif)](offline_stub "P:UKF Logo")
@@ -15,7 +13,7 @@ Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:O
 | External | Huey (aka Tankieboy), PE4, Jonny_LI, [da12thMonkey](offline_stub "User:Da12thMonkey") |
 | Released | N/A |
 | Version | N/A |
-| Link | [See below](Project_UK_Forces#Operation_Flashpoint:_Resistance "Project UK Forces") |
+| Link | [See below](Project_UK_Forces#operation-flashpoint-resistance-project-uk-forces) |
 
 ## Introduction
 

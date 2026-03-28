@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")
 
 ## Purpose
@@ -200,7 +198,7 @@ For example, you can create custom radio names for your squads.
 
 Create your group and give them a normal radio name with the following command in the init line of the commander.
 
-[this](Magic_Variables#this_2) <setGroupId> ["Alpha", "GroupColor0"];
+[this](Magic_Variables#this-2) <setGroupId> ["Alpha", "GroupColor0"];
 
 Now, add in your Stringtable.csv:
 
@@ -254,7 +252,7 @@ class CfgRadio
 How does it work? During loading, [Description.ext](Description.ext "Description.ext") exactly, all string values preceded with *$* (dollar) are changed on right entires from *stringtable.csv*.
 So when a player run game under English language, they will have English texts and sounds. The same think with Polish and other specified languages.
 
-This solution you can use for [CfgIdentities](Description.ext#Identities "Description.ext") class to create personages with translated names or even native faces.
+This solution you can use for [CfgIdentities](Description.ext#identities-descriptionext) class to create personages with translated names or even native faces.
 
 **Notes:**  
 There are instances where the radio name will revert to the default after a reload of the mission.

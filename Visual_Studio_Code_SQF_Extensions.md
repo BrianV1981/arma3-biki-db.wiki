@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Community Tools](offline_stub "Category:Community Tools")
 
 This page contains information about [Microsoft's Visual Studio Code editor](https://code.visualstudio.com/) and how it can be used for content creation in Arma.
@@ -100,7 +98,7 @@ This task launches Arma 3 and opens a mission that is located inside of your wor
 ### Track RPT
 
 Changes to the [RPT files](Crash_Files "Crash Files") will be written to the Terminal window.
-You might need to adjust the path $env:USERPROFILE\\AppData\\Local\\Arma` 3 (` is required before a space) to your needs if you are using the [-profiles startup parameter](Arma_3__Startup_Parameters#-profiles "Arma 3: Startup Parameters").
+You might need to adjust the path $env:USERPROFILE\\AppData\\Local\\Arma` 3 (` is required before a space) to your needs if you are using the [-profiles startup parameter](Arma_3__Startup_Parameters#-profiles-arma-3-startup-parameters).
 
 ```
 {

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 **What were your first impressions when you came to this Wiki?**
 
 **What were the hardest parts?**

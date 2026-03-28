@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Sluganda](offline_stub "User:Sluganda")(Redirected from [Sluganda's Sandbox](index "Sluganda's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

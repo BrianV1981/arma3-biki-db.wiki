@@ -1,17 +1,15 @@
-From Bohemia Interactive Community
-
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Randomly play provided tracks defined in [CfgMusic](Description.ext#CfgMusic "Description.ext") and does a 3 seconds [fade out](fadeMusic "fadeMusic"). This function takes [accTime](accTime "accTime") into account. See also [BIS_fnc_jukebox](BIS_fnc_jukebox "BIS fnc jukebox").
+:   Randomly play provided tracks defined in [CfgMusic](Description.ext#cfgmusic-descriptionext) and does a 3 seconds [fade out](fadeMusic "fadeMusic"). This function takes [accTime](accTime "accTime") into account. See also [BIS_fnc_jukebox](BIS_fnc_jukebox "BIS fnc jukebox").
 
     ⓘ
 
-    The function stores the script handle in the BIS_fnc_music_spawn variable that can be used to stop the function; see [Example 3](#Example_3) for its usage example.
+    The function stores the script handle in the BIS_fnc_music_spawn variable that can be used to stop the function; see [Example 3](#example-3) for its usage example.
 
 Execution:
 :   [call](call "call")
@@ -25,7 +23,7 @@ Syntax:
 :   [tracklist, delay] call BIS_fnc_music
 
 Parameters:
-:   tracklist: [Array](Array "Array") of [Strings](String "String") - (Optional, default all game musics) a list of [CfgMusic](Description.ext#CfgMusic "Description.ext") classes
+:   tracklist: [Array](Array "Array") of [Strings](String "String") - (Optional, default all game musics) a list of [CfgMusic](Description.ext#cfgmusic-descriptionext) classes
 :   delay: [Number](Number "Number") - (Optional, default 3) delay in seconds between tracks
 
 Return Value:

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Widget ID literal](index "Ylands Tile - Widget ID literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Ui Widget Id
 
-[![YlandsTile-649.png](/wikidata/images/3/3b/YlandsTile-649.png)](offline_stub)
+[![YlandsTile-649.png](_wikidata_images_3_3b_YlandsTile-649.png)](offline_stub)
 
 ### Availability
 

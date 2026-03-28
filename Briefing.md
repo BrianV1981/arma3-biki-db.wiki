@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Briefing](index "Briefing"))
 
 This category lists the different briefing types according to games.

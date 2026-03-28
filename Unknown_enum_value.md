@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Common Scripting Errors](offline_stub "Category:Common Scripting Errors")
 
 This error occurs when an incorrect enum(erated) value is provided.

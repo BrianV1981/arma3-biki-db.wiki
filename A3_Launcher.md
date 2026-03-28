@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Official Tools](Category_Arma_3__Official_Tools "Category:Arma 3: Official Tools")
 
 ### Basic information

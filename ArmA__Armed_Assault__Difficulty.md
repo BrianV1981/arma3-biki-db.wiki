@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [AI](offline_stub "Category:AI")
 
 Armed Assault is not an easy game; there are several ways of tuning it to suit your own abilities and preferences.

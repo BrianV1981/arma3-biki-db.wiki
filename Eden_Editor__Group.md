@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Asset Types](offline_stub "Category:Eden Editor: Asset Types")
 
 A group is a composition of characters which are linked together in a command structure.
@@ -26,7 +24,7 @@ A group is represented by an icon hovering above the leader's position. Lone uni
 Clicking on the icon will select all group members.
 When zoomed out, the icons of nearby group members are stacked together with the group icon.
 
-[![3den group icon.gif](/wikidata/images/2/27/3den_group_icon.gif)](offline_stub)
+[![3den group icon.gif](_wikidata_images_2_27_3den_group_icon.gif)](offline_stub)
 
 In the **entity list**, a group is represented as a folder with all its members and waypoints placed inside.
 Only a whole group can be moved between layers, not its individual members. Dragging one member will move the rest of the group as well.

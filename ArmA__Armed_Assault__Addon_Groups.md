@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
 **Addon Groups** are formations of people who [create new content](ArmA__Editing "ArmA: Editing") for [Armed Assault](offline_stub "Category:ArmA: Armed Assault"). Mostly these groups focus on a specific topic like the military of a country or a war in history. The contributions of these groups consist of [single addons](ArmA__Addon_Editing "ArmA: Addon Editing"), [missions or campaigns](ArmA__Mission_Editing "ArmA: Mission Editing") or a mix of both. Some groups are working on [total conversions](ArmA__Total_Conversions "ArmA: Total Conversions") (modifications, mods) which bring new addons together with a campaign, missions and GUIs into the game. A popular total conversion for [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") was the [Finnish Defence Forces](Finnish_Defence_Forces "Finnish Defence Forces") mod.

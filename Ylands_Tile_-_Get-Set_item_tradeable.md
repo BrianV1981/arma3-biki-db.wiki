@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set item tradeable](index "Ylands Tile - Get-Set item tradeable"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Tradeable(Entity, Value)
 
-[![YlandsTile-1085.png](/wikidata/images/a/ad/YlandsTile-1085.png)](offline_stub)
+[![YlandsTile-1085.png](_wikidata_images_a_ad_YlandsTile-1085.png)](offline_stub)
 
 ```
 static setTradeable(target: YEntity, value: boolean): void;

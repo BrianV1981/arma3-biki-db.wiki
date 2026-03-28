@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Mission Overview](index "Mission Overview"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
@@ -18,9 +16,9 @@ The overview is visible in the following menus:
 
 ## Displayed Information
 
-[![A3 missionOverview.jpg](/wikidata/images/thumb/a/a9/A3_missionOverview.jpg/400px-A3_missionOverview.jpg)](offline_stub)
+[![A3 missionOverview.jpg](_wikidata_images_thumb_a_a9_A3_missionOverview.jpg_400px-A3_missionOverview.jpg)](offline_stub)
 
-[![A3 customMissionOverview.jpg](/wikidata/images/thumb/4/42/A3_customMissionOverview.jpg/400px-A3_customMissionOverview.jpg)](offline_stub)
+[![A3 customMissionOverview.jpg](_wikidata_images_thumb_4_42_A3_customMissionOverview.jpg_400px-A3_customMissionOverview.jpg)](offline_stub)
 
 The overview consists of:
 
@@ -46,7 +44,7 @@ Two ways how to [export a mission](Mission_Export "Mission Export") exists - eit
 
 Entries defined in mission Description.ext have the largest priority and will overwrite those in Config.cpp / Campaign Description.ext
 
-Single missions can be locked using [keys](Description.ext#keys "Description.ext"). In such cases, overview image is transparent and *overviewTextLocked* is used instead of *overviewText*. This applies only to single missions, not to mission folders, campaigns or campaign missions.
+Single missions can be locked using [keys](Description.ext#keys-descriptionext). In such cases, overview image is transparent and *overviewTextLocked* is used instead of *overviewText*. This applies only to single missions, not to mission folders, campaigns or campaign missions.
 
 ### [Description.ext](Description.ext "Description.ext")
 

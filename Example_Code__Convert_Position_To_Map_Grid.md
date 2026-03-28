@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Example Code](offline_stub "Category:Example Code")
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.04") [1.04](offline_stub "Category:Introduced with Arma 2 version 1.04")

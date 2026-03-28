@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns the position on the unit other units can aim at. Same as [aimPos](aimPos "aimPos") only returns position in [PositionAGL](Position#PositionAGL "Position") format and has render scope alternative [unitAimPositionVisual](unitAimPositionVisual "unitAimPositionVisual").
+:   Returns the position on the unit other units can aim at. Same as [aimPos](aimPos "aimPos") only returns position in [PositionAGL](Position#positionagl-position) format and has render scope alternative [unitAimPositionVisual](unitAimPositionVisual "unitAimPositionVisual").
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")[Positions](offline_stub "Category:Command Group: Positions")
@@ -23,7 +21,7 @@ Parameters:
 :   unit: [Object](Object "Object")
 
 Return Value:
-:   [PositionAGL](Position#PositionAGL "Position")
+:   [PositionAGL](Position#positionagl-position)
 
 ### Examples
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Prof-Branch Change Logs](offline_stub "Category:Arma 3: Prof-Branch Change Logs")
 
 # 19-03-2026

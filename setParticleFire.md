@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.08") [1.08](offline_stub "Category:Introduced with Arma 3 version 1.08")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -56,7 +54,7 @@ See also:
 
 [AgentRev](offline_stub "User:AgentRev") - [c](offline_stub "Special:Contributions/AgentRev")
 :   Posted on Apr 09, 2018 - 20:44 (UTC)
-:   Using this command on a dedicated server or headless client seems to have no effect on [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") AI units, they will walk thru the fire unscathed.
+:   Using this command on a dedicated server or headless client seems to have no effect on [local](Multiplayer_Scripting#locality-multiplayer-scripting) AI units, they will walk thru the fire unscathed.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=setParticleFire&oldid=330030>"
 

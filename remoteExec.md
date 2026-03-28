@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 Hover & click on the images for description
 
@@ -9,8 +7,8 @@ Hover & click on the images for description
 Description:
 :   Asks the server to execute the given function or script command on the given target machine(s).
 
-    * Functions are executed in the [scheduled environment](Scheduler#Scheduled_Environment "Scheduler"); suspension is allowed.
-    * Script commands are executed in the [unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler"); suspension is not allowed (see [Example 7](#Example_7)).
+    * Functions are executed in the [scheduled environment](Scheduler#scheduled-environment-scheduler); suspension is allowed.
+    * Script commands are executed in the [unscheduled environment](Scheduler#unscheduled-environment-scheduler); suspension is not allowed (see [Example 7](#example-7)).
 
     Read [Arma 3: Remote Execution](Arma_3__Remote_Execution "Arma 3: Remote Execution") for more information about remote execution, security features and JIP techniques.
 
@@ -27,7 +25,7 @@ Description:
     The order of persistent remote execution for JIP players is not guaranteed, i.e. the order in which multiple calls are added is not necessarily the order they will be executed for joining player.
 
 Multiplayer:
-:   Remote executions are queued and are therefore executed in the same order on remote clients (see [Example 8](#Example_8)).
+:   Remote executions are queued and are therefore executed in the same order on remote clients (see [Example 8](#example-8)).
 
 Groups:
 :   [Multiplayer](offline_stub "Category:Command Group: Multiplayer")
@@ -46,13 +44,13 @@ Parameters:
 :   **order**: [String](String "String") - function or command name; while any function or command can be used here, only those allowed by [CfgRemoteExec](Arma_3__CfgRemoteExec "Arma 3: CfgRemoteExec") will actually be executed
 :   **targets** - (Optional, default 0):
 
-    * [Number](Number "Number") (See also [Machine network ID](Multiplayer_Scripting#Machine_network_ID "Multiplayer Scripting")):
+    * [Number](Number "Number") (See also [Machine network ID](Multiplayer_Scripting#machine-network-id-multiplayer-scripting)):
       + **0:** the order will be executed globally, i.e. on the server and every connected client, including the machine where remoteExec originated
-      + **2:** the order will only be executed on the server - is both dedicated and hosted server. See [for more info](Multiplayer_Scripting#Different_machines_and_how_to_target_them "Multiplayer Scripting")
+      + **2:** the order will only be executed on the server - is both dedicated and hosted server. See [for more info](Multiplayer_Scripting#different-machines-and-how-to-target-them-multiplayer-scripting)
       + **Other number:** the order will be executed on the machine where [clientOwner](clientOwner "clientOwner") matches the given number
       + **Negative number:** the effect is inverted: **-2** means every client but not the server, **-12** means the server and every client, except for the client where [clientOwner](clientOwner "clientOwner") returns 12
-    * [Object](Object "Object") - the order will be executed where the given object is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting")
-    * [String](String "String") - interpreted as an [Identifier](Identifier "Identifier") (variable name); the function / command will be executed where the object or group identified by the variable with the provided name is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+    * [Object](Object "Object") - the order will be executed where the given object is [local](Multiplayer_Scripting#locality-multiplayer-scripting)
+    * [String](String "String") - interpreted as an [Identifier](Identifier "Identifier") (variable name); the function / command will be executed where the object or group identified by the variable with the provided name is [local](Multiplayer_Scripting#locality-multiplayer-scripting)
     * [Side](Side "Side") - the order will be executed on machines where the player is on the specified side
     * [Group](Group "Group") - the order will be executed on machines **where the player is in the specified group** (**not** where said group is local!)
     * [Array](Array "Array") - array of any combination of the types listed above
@@ -67,7 +65,7 @@ Parameters:
       When the object / group is deleted, the remoteExec statement is automatically removed from the JIP queue
 
     The **JIP** parameter can only be used if the **targets** parameter is 0 or a negative number.  
-    See also [Example 3](#Example_3) on how to remove statements from the JIP queue.
+    See also [Example 3](#example-3) on how to remove statements from the JIP queue.
 
 Return Value:
 :   * [nil](nil "nil") - In case of error.
@@ -148,7 +146,7 @@ Example 5:
 
 Example 6:
 :   **[Multiplayer Scripting](Multiplayer_Scripting "Multiplayer Scripting") "performance trick"**  
-    This [0, -2] <select> <isDedicated> check is worth it to avoid **function** server-side calculations only. See also [Example 9](#Example_9) for an advanced solution.
+    This [0, -2] <select> <isDedicated> check is worth it to avoid **function** server-side calculations only. See also [Example 9](#example-9) for an advanced solution.
 
     ["message"] remoteExec ["BIS_fnc_infoText"]; // not ideal - the function will still run on the dedicated server for nothing
     ["message"] remoteExec ["BIS_fnc_infoText", [0, -2] <select> <isDedicated>]; // ideal - the dedicated server will not run the code, a player-hosted server will
@@ -160,10 +158,10 @@ Example 6:
 
     ⓘ
 
-    See [Example 9](#Example_9) below for an advanced example.
+    See [Example 9](#example-9) below for an advanced example.
 
 Example 7:
-:   As said in the description: **commands** will be executed in an [unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler")
+:   As said in the description: **commands** will be executed in an [unscheduled environment](Scheduler#unscheduled-environment-scheduler)
 
     [{ <sleep> 1 }] remoteExec ["call"]; // will throw an error: it is forbidden to use sleep (or waitUntil, etc) in unscheduled environment
 

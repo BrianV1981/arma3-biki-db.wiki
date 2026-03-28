@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Item drop](index "Ylands Tile - Item drop"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

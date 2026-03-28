@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 ## General cases
@@ -12,7 +10,7 @@ There are three ways to create animations:
 
 The difference between the three methods is that the config model permits simple animations (like rotations around axes), while the other methods permits more complex animations (with actions & states) described in a  [RTM](Rtm__Animation__File_Format "Rtm (Animation) File Format") file. The three methods must be declared in an adddon file.
 
-[![](/wikidata/images/e/e3/animatedoors2arma3.jpg)](offline_stub)
+[![](_wikidata_images_e_e3_animatedoors2arma3.jpg)](offline_stub)
 
 Animated Sliding Doors
 
@@ -22,10 +20,10 @@ This example talks about simple, single-p3d animations, where parts of a model r
 
 To create a model animations, there are requirements:
 
-1. Create the movable object in the  [ResolutionLOD](LOD#.3CResolution.3E "LOD") and give it a name.
-2. If the animation would affect the ( [Fire](LOD#Fire_Geometry "LOD")) [GeometryLOD](LOD#Geometry "LOD"), copy the selection into those LODs as well.
-3. In the  [MemoryLOD](LOD#Memory "LOD") define the rotational axis via two vertexes. Select both of those points and give them a name.
-4. Still in the  [MemoryLOD](LOD#Memory "LOD") create a single vertex (this will be the 'action point') and give it a name.
+1. Create the movable object in the  [ResolutionLOD](LOD#3cresolution3e-lod) and give it a name.
+2. If the animation would affect the ( [Fire](LOD#fire-geometry-lod)) [GeometryLOD](LOD#geometry-lod), copy the selection into those LODs as well.
+3. In the  [MemoryLOD](LOD#memory-lod) define the rotational axis via two vertexes. Select both of those points and give them a name.
+4. Still in the  [MemoryLOD](LOD#memory-lod) create a single vertex (this will be the 'action point') and give it a name.
 
 The following example is for an object that has been named 'door', which turns around an axis named 'door axis'. The 'action point' (the position the player has to be close to, in order to be able to activate this animation) is called 'doorbell'. In the [Config.cpp](Config.cpp "Config.cpp") for your model you need to define two classes: Animations & UserActions. The Animations class defines *how* the object moves, and the UserActions class defines *when* it moves.
 

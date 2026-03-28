@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
-
 (Redirected from [EXT](index "EXT"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
 The Description.ext file is a [missionConfigFile](missionConfigFile "missionConfigFile") and is used to set the overall mission attributes or to define global properties that will be available for other scripts.
-It is placed in the [mission root folder](Mission_Editor__External#Mission_Folder "Mission Editor: External") and uses the same syntax as the config.cpp file, but supports only a limited number of config classes.
+It is placed in the [mission root folder](Mission_Editor__External#mission-folder-mission-editor-external) and uses the same syntax as the config.cpp file, but supports only a limited number of config classes.
 
 Additionally, many attributes can also be set via the [Eden Editor](offline_stub "Category:Eden Editor"), where changes are automatically refreshed upon scenario preview.
 In the [2D Editor](2D_Editor "2D Editor") the mission has to be reloaded for changes to be applied.
 
-[![Operation Flashpoint: Elite](/wikidata/images/thumb/b/b3/ofpe_logo.png/48px-ofpe_logo.png)](offline_stub "Operation Flashpoint: Elite")
+[![Operation Flashpoint: Elite](_wikidata_images_thumb_b_b3_ofpe_logo.png_48px-ofpe_logo.png)](offline_stub "Operation Flashpoint: Elite")
 
 This file is required in [Operation Flashpoint: Elite](offline_stub "Category:Operation Flashpoint: Elite") for MP missions to work, otherwise a **-1 error** is shown.
 
@@ -25,9 +23,9 @@ The keyword class for class definitions **must** be lowercase, otherwise a parsi
 ⚠
 
 Accidentally creating this file with a wrong file extension is a frequent cause of issues.
-If you are unfamiliar with script file creation, read [Introduction to Arma Scripting - File Creation](Introduction_to_Arma_Scripting#File_Creation "Introduction to Arma Scripting") for a step-by-step tutorial.
+If you are unfamiliar with script file creation, read [Introduction to Arma Scripting - File Creation](Introduction_to_Arma_Scripting#file-creation-introduction-to-arma-scripting) for a step-by-step tutorial.
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 Since Arma 3 v2.02, it is possible to import a class from main config and inherit from it in mission config:
 
@@ -47,7 +45,7 @@ This section helps you find out how to customise Mission overall external appear
 
 **Loading screen parameters**
 
-[![](/wikidata/images/thumb/5/5d/2013-03-08_00004.jpg/250px-2013-03-08_00004.jpg)](offline_stub)
+[![](_wikidata_images_thumb_5_5d_2013-03-08_00004.jpg_250px-2013-03-08_00004.jpg)](offline_stub)
 
 Loading screen example
 
@@ -69,18 +67,18 @@ class Header
 
 Header's playerCountMultipleOf entry is available in earlier titles (from Operation Flashpoint: Elite to Arma 3 1.30), allowing to setup the auto-assign team balancing factor: 1 for Coop, 2 for Versus.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### author
 
-Mission author's name. The default loading screen shows this string below the [onLoadName](#onLoadName) in a smaller font prefixed by "by ".
+Mission author's name. The default loading screen shows this string below the [onLoadName](#onloadname) in a smaller font prefixed by "by ".
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### onLoadName
 
 String (usually mission name) shown during [mission loading](Loading_Screens "Loading Screens"). The string is shown in a slightly larger font above the loadScreen.
-The [onLoadMission](#onLoadMission) text is placed below the load screen and the [header gameType](#header) determines the game type on top of the box.
+The [onLoadMission](#onloadmission) text is placed below the load screen and the [header gameType](#header) determines the game type on top of the box.
 
 #### onLoadMission
 
@@ -91,7 +89,7 @@ In **OFP** this is the name you see when selecting a mission in MP and also the 
 onLoadMission = "YourMissionName";
 ```
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")
 
 #### loadScreen
 
@@ -103,7 +101,7 @@ Ideally 1024x512 pixels.
 loadScreen = "pictures\intro.paa";
 ```
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 #### header
 
@@ -144,7 +142,7 @@ Define whether you will see the time and date displayed while the intro loads.
 onLoadIntroTime = 1; // 0: disabled - 1: enabled. Default: 0
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 #### briefingName
 
@@ -158,23 +156,23 @@ briefingName = "TAG 1-5 CO My super mission";
 
 Please note that the same parameter can be defined in 3DEN in Attributes->General->Presentation->Title, but 'briefingName' from 'description.ext' has a priority. To use [localized](localize "localize") string either in 3DEN field or in 'description.ext', prefix stringtable ID with @.
 
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 #### CfgLoadingTexts
 
-Define mission specific [loading texts](Loading_Screens#Texts "Loading Screens").
+Define mission specific [loading texts](Loading_Screens#texts-loading-screens).
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### overviewPicture
 
 Path to image which will be displayed when the mission is highlighted on the mission selection screen. Image should be .paa format and in 2:1 aspect ratio – ideally 1024×512 (Arma 3).
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### overviewText
 
-Text to be displayed below the [overviewPicture](#overviewPicture) on the mission selection screen when the mission is available to play.
+Text to be displayed below the [overviewPicture](#overviewpicture) on the mission selection screen when the mission is available to play.
 
 ⚠
 
@@ -197,11 +195,11 @@ class Mission
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### overviewTextLocked
 
-Text to be displayed below the [overviewPicture](#overviewPicture) on the mission selection screen when the mission is locked from play.
+Text to be displayed below the [overviewPicture](#overviewpicture) on the mission selection screen when the mission is locked from play.
 
 ⚠
 
@@ -209,41 +207,41 @@ Please note that to use [localized](localize "localize") string prefix stringtab
 
 #### onBriefingGear
 
-Defines a sound (defined in [CfgSounds](#CfgSounds)) that will play when accessing the gear part of the briefing. See [Briefing.html](Briefing#Advanced_Briefings "Briefing.html").
+Defines a sound (defined in [CfgSounds](#cfgsounds)) that will play when accessing the gear part of the briefing. See [Briefing.html](Briefing#advanced-briefings-briefinghtml).
 
 ```
 onBriefingGear = "SoundName";
 ```
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 Has no effect in Arma 3.
 
 #### onBriefingGroup
 
-Defines a sound (defined in [CfgSounds](#CfgSounds)) that will play when accessing the group part of the briefing. See [Briefing.html](Briefing#Advanced_Briefings "Briefing.html").
+Defines a sound (defined in [CfgSounds](#cfgsounds)) that will play when accessing the group part of the briefing. See [Briefing.html](Briefing#advanced-briefings-briefinghtml).
 
 ```
 onBriefingGroup = "SoundName";
 ```
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 Has no effect in Arma 3.
 
 #### onBriefingPlan
 
-Defines a sound (defined in [CfgSounds](#CfgSounds)) that will play when accessing the plan part of the briefing. See [Briefing.html](Briefing#Advanced_Briefings "Briefing.html").
+Defines a sound (defined in [CfgSounds](#cfgsounds)) that will play when accessing the plan part of the briefing. See [Briefing.html](Briefing#advanced-briefings-briefinghtml).
 
 ```
 onBriefingPlan = "SoundName";
 ```
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 Has no effect in Arma 3.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 #### CfgWorlds
 
@@ -291,7 +289,7 @@ respawn = 0;		// Default: 0 for SP, 1 for MP
 respawn = "SIDE";	// text version works too
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### respawnVehicle
 
@@ -348,7 +346,7 @@ respawnOnStart = 1; // Default: 0
 
 #### respawnTemplates
 
-Respawn templates from [CfgRespawnTemplates](Arma_3__Respawn#Respawn_Templates "Arma 3: Respawn"). You can combine any number of them together.
+Respawn templates from [CfgRespawnTemplates](Arma_3__Respawn#respawn-templates-arma-3-respawn). You can combine any number of them together.
 
 ```
 respawnTemplates[] = { "Counter", "Wave" };
@@ -359,11 +357,11 @@ respawnTemplates[] = { "Counter", "Wave" };
 Side specific respawn templates can be specified with *respawnTemplates***SIDE***[]* where **SIDE** can be any playable side (West, East, Guer, Civ).  
 When such is undefined, general respawnTemplates are used instead.
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 #### respawnWeapons
 
-Set weapons players will receive upon respawn. [respawnMagazines](#respawnMagazines) has to be defined as well.
+Set weapons players will receive upon respawn. [respawnMagazines](#respawnmagazines) has to be defined as well.
 
 ```
 respawnWeapons[] = { "arifle_Katiba_GL_F" };
@@ -374,11 +372,11 @@ respawnWeapons[] = { "arifle_Katiba_GL_F" };
 Side specific respawn weapons can be specified with *respawnWeapons***SIDE***[]* where **SIDE** can be any playable side (West, East, Guer, Civ).  
 Corresponding *respawnMagazines***SIDE***[]* has to be defined as well.
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 #### respawnMagazines
 
-Set magazines players will receive upon respawn. [respawnWeapons](#respawnWeapons) has to be defined as well.
+Set magazines players will receive upon respawn. [respawnWeapons](#respawnweapons) has to be defined as well.
 
 ```
 respawnMagazines[] = { "30Rnd_65x39_caseless_green", "30Rnd_65x39_caseless_green" };
@@ -389,7 +387,7 @@ respawnMagazines[] = { "30Rnd_65x39_caseless_green", "30Rnd_65x39_caseless_green
 Side specific respawn weapons can be specified with *respawnMagazines***SIDE***[]* where **SIDE** can be any playable side (West, East, Guer, Civ).  
 Corresponding *respawnWeapons***SIDE***[]* has to be defined as well.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### reviveMode
 
@@ -403,7 +401,7 @@ reviveMode = 1; // Default: 0
 * 1 - enabled
 * 2 - controlled by player attributes
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### reviveUnconsciousStateMode
 
@@ -417,9 +415,9 @@ reviveUnconsciousStateMode = 0; // Default: 0
 * 1 - advanced mode
 * 2 - realistic
 
-See [damage model](Arma_3__Revive#Damage_Modeling "Arma 3: Revive") for more detailed information.
+See [damage model](Arma_3__Revive#damage-modeling-arma-3-revive) for more detailed information.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### reviveRequiredTrait
 
@@ -429,7 +427,7 @@ Define if only a medic (or unit with medic [trait](setUnitTrait "setUnitTrait"))
 reviveRequiredTrait = 0; // 0: disabled - 1: enabled. Default: 0
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### reviveRequiredItems
 
@@ -443,7 +441,7 @@ reviveRequiredItems = 2; // Default: ?
 * 1 - medkit
 * 2 - medkit or first aid kit
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### reviveRequiredItemsFakConsumed
 
@@ -453,7 +451,7 @@ Define if a first aid kit is consumed on reviving a teammate
 reviveRequiredItemsFakConsumed = 1; // 0: disabled - 1: enabled. Default: ?
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### reviveMedicSpeedMultiplier
 
@@ -463,7 +461,7 @@ Speed multiplier for revive performed by medic
 reviveMedicSpeedMultiplier = 2; // medic revive will be two times faster compared to another soldier
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### reviveDelay
 
@@ -473,7 +471,7 @@ The time in seconds it takes to revive an incapacitated unit. Having a Medikit w
 reviveDelay = 10; // Default: 6
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### reviveForceRespawnDelay
 
@@ -483,7 +481,7 @@ The time in seconds it takes for an incapacitated unit to force their respawn.
 reviveForceRespawnDelay = 5; // Default: 3
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### reviveBleedOutDelay
 
@@ -493,21 +491,21 @@ The time in seconds it takes for a unit to bleed out.
 reviveBleedOutDelay = 300; // Default: 120
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### enablePlayerAddRespawn
 
-Usage unsure, may be related to [respawn template](#respawnTemplates) **MenuPosition**.
+Usage unsure, may be related to [respawn template](#respawntemplates) **MenuPosition**.
 
 ```
 enablePlayerAddRespawn = 0; // Disable framework respawn
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### CfgRespawnInventory
 
-This class defines a respawn inventory, used with **MenuInventory** [respawn template](#respawnTemplates).
+This class defines a respawn inventory, used with **MenuInventory** [respawn template](#respawntemplates).
 Loadouts with no assigned role are automatically assigned to the "Default" role.  
 See also [BIS_fnc_addRespawnInventory](BIS_fnc_addRespawnInventory "BIS fnc addRespawnInventory"), [BIS_fnc_removeRespawnInventory](BIS_fnc_removeRespawnInventory "BIS fnc removeRespawnInventory")
 
@@ -563,11 +561,11 @@ class CfgRespawnInventory
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### CfgRespawnTemplates
 
-This class defines new respawn templates to be used with [respawn templates](#respawnTemplates).
+This class defines new respawn templates to be used with [respawn templates](#respawntemplates).
 
 ```
 class CfgRespawnTemplates
@@ -599,7 +597,7 @@ class CfgRespawnTemplates
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 #### CfgRoles
 
@@ -640,17 +638,17 @@ See also commands [activateKey](activateKey "activateKey"), [isKeyActive](isKeyA
 
 Please note that unlike other text items, [stringtable](Stringtable.xml "Stringtable.xml") translations ($STR_*) cannot be used.
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 #### keys
 
-List of keys from which [keysLimit](#keysLimit) counts the *done* ones.
+List of keys from which [keysLimit](#keyslimit) counts the *done* ones.
 
 ```
 keys[] = { "key1", "key2", "key3" };
 ```
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 #### keysLimit
 
@@ -660,7 +658,7 @@ Number of keys from the [keys](#keys) list needed *done* to unlock (and be able 
 keysLimit = 2;
 ```
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 #### doneKeys
 
@@ -679,10 +677,10 @@ See also commands:
 * [showGPS](showGPS "showGPS"), [shownGPS](shownGPS "shownGPS"), [visibleGPS](visibleGPS "visibleGPS")
 * [showHUD](showHUD "showHUD"), [shownHUD](shownHUD "shownHUD")
 * [showWatch](showWatch "showWatch"), [shownWatch](shownWatch "shownWatch"), [visibleWatch](visibleWatch "visibleWatch")
-* [showUAVFeed](showUAVFeed "showUAVFeed"), [shownUAVFeed](shownUAVFeed "shownUAVFeed") [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
-* [showPad](showPad "showPad"), [shownPad](shownPad "shownPad") [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+* [showUAVFeed](showUAVFeed "showUAVFeed"), [shownUAVFeed](shownUAVFeed "shownUAVFeed") [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
+* [showPad](showPad "showPad"), [shownPad](shownPad "shownPad") [![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")
 
 #### overrideFeedback
 
@@ -755,7 +753,7 @@ showGPS = 0; // 0: disabled - 1: enabled. Default: 1
 
 In [Armed Assault](offline_stub "Category:ArmA: Armed Assault") *1.04* toggle this option to disable the mini map attached to the GPS.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### showGroupIndicator
 
@@ -777,7 +775,7 @@ Defines if the map is shown after the mission starts.
 showMap = 0; // 0: disabled - 1: enabled. Default: 1
 ```
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 #### showNotePad
 
@@ -787,7 +785,7 @@ In Armed Assault, defines if the NotePad is shown after the mission starts.
 showNotePad = 0; // 0: disabled - 1: enabled. Default: 1
 ```
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
 #### showPad
 
@@ -805,7 +803,7 @@ Defines if the watch is visible.
 showWatch = 0; // 0: disabled - 1: enabled. Default: 1
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
 
 #### showUAVFeed
 
@@ -815,7 +813,7 @@ Enables/Disables the UAV Feed.
 showUAVFeed = 0; // 0: disabled - 1: enabled. Default: 1
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 
 #### showSquadRadar
 
@@ -829,7 +827,7 @@ showSquadRadar = 0; // 0: disabled - 1: enabled. Default: 0
 
 Has no effect since custom panels were introduced in Arma 3.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16")
 
 #### overrideHazeQuality
 
@@ -841,7 +839,7 @@ overrideHazeQuality = 1; // Low
 
 ## Starting Gear
 
-Starting gear points to briefing-available equipment. For respawn equipment, see [Respawn/Revive](#Respawn/Revive).  
+Starting gear points to briefing-available equipment. For respawn equipment, see [Respawn/Revive](#respawnrevive).  
 See also [Weapon Pool Commands](offline_stub "Category:Command Group: Weapon Pool") for more detailed information about weapon pool system.
 
 #### weapons
@@ -870,7 +868,7 @@ class Magazines
 };
 ```
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")
 
 #### backpacks
 
@@ -884,7 +882,7 @@ class Backpacks
 };
 ```
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56") [1.56](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56") [1.56](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56")
 
 #### allowSubordinatesTakeWeapons
 
@@ -894,7 +892,7 @@ Allows subordinates (i.e., not leaders) to equip items defined in [weapons](#wea
 allowSubordinatesTakeWeapons = 1; // 0: disabled - 1: enabled. Default: ?
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")
 
 #### arsenalRestrictedItems
 
@@ -904,7 +902,7 @@ Used to blacklist undesired [Arsenal](Arma_3__Arsenal "Arma 3: Arsenal") equipme
 arsenalRestrictedItems[] = { "U_B_Soldier_VR" };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 #### allowProfileGlasses
 
@@ -923,7 +921,7 @@ The Remains Collector, if enabled, runs at background on every client and clears
 Individual objects can be added or removed from collector monitoring. Items in remains collector are sorted depending on how valuable they are.
 The most valuable items are pushed to the end of remains array and will be deleted last if possible; for example, the flag carrier is never deleted while it has the flag.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 #### corpseManagerMode
 
@@ -938,37 +936,37 @@ corpseManagerMode = 0; // Default: 0
 * 2 = None_But_Respawned - Only units that can respawn are automatically managed by the manager
 * 3 = All_But_Respawned - All units are automatically managed by the manager with the exception of respawned ones (opposite to mode 2)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### corpseLimit
 
-If the total number of monitored corpses is higher than **corpseLimit**, the corpses that have been dead for longer than [corpseRemovalMinTime](#corpseRemovalMinTime) will be considered for removal.
+If the total number of monitored corpses is higher than **corpseLimit**, the corpses that have been dead for longer than [corpseRemovalMinTime](#corpseremovalmintime) will be considered for removal.
 
 ```
 corpseLimit = 1; // Default: 15
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### corpseRemovalMinTime
 
-See [corpseLimit](#corpseLimit) above.
+See [corpseLimit](#corpselimit) above.
 
 ```
 corpseRemovalMinTime = 60; // seconds. Default: 10
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### corpseRemovalMaxTime
 
-Monitored corpses that are dead for longer than **corpseRemovalMaxTime** will be considered for removal regardless of the [corpseLimit](#corpseLimit).
+Monitored corpses that are dead for longer than **corpseRemovalMaxTime** will be considered for removal regardless of the [corpseLimit](#corpselimit).
 
 ```
 corpseRemovalMaxTime = 1200; // seconds. Default: 3600
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### disposalCheckPeriod
 
@@ -978,7 +976,7 @@ How often the remains collector checks monitored remains for removal. The value 
 disposalCheckPeriod = 30; // seconds. Default: 10
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 
 #### minPlayerDistance
 
@@ -989,16 +987,16 @@ The remains closer than minimum distance to nearest player will not be removed u
 minPlayerDistance = 50; // meters. Default: 0
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") The array variant allows setting individual minPlayerDistance for corpses, wrecks and weaponholders:
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") The array variant allows setting individual minPlayerDistance for corpses, wrecks and weaponholders:
 
 ```
 minPlayerDistance[] = { 50, 60, 70 }; // metres. Default: { 0, 0, 0 }
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") The array supports override times now, format `{ corpsesMinDist, wrecksMinDist, weaponholdersMinDist, corpsesOverrideTime, wrecksOverrideTime, weaponholdersOverrideTime }`
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") The array supports override times now, format `{ corpsesMinDist, wrecksMinDist, weaponholdersMinDist, corpsesOverrideTime, wrecksOverrideTime, weaponholdersOverrideTime }`
 Override times are "force-remove after" times. For example a corpse is scheduled for deletion but cannot be deleted because a player is nearby.
 If override time is set, the corpse will be deleted regardless of player proximity.
-So if for example [removalMaxTime](#removalMaxTime) is 3600 and override time is 300, the remains will be definitely deleted within 3600 + 300 = 3900 seconds even if a player is close by.
+So if for example [removalMaxTime](#removalmaxtime) is 3600 and override time is 300, the remains will be definitely deleted within 3600 + 300 = 3900 seconds even if a player is close by.
 
 ```
 minPlayerDistance[] = { // metres. Default: { 0, 0, 0, -1, -1, -1 }
@@ -1007,7 +1005,7 @@ minPlayerDistance[] = { // metres. Default: { 0, 0, 0, -1, -1, -1 }
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### weaponholderManagerMode
 
@@ -1026,37 +1024,37 @@ weaponholderManagerMode = 0; // Default: 0
 
 WeaponHolderSimulated which is created after unit is dead and contains unit's weapon is not managed by the collector, but linked to the corpse and will be deleted when corpse is deleted. WeaponHolderSimulated that is created manually is managed by the collector just like GroundWeaponHolder
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### weaponholderLimit
 
-If the total number of monitored weapon holders is higher than **weaponholderLimit**, the weapon holders that exist for longer than [weaponholderRemovalMinTime](#weaponholderRemovalMinTime) will be considered for removal.
+If the total number of monitored weapon holders is higher than **weaponholderLimit**, the weapon holders that exist for longer than [weaponholderRemovalMinTime](#weaponholderremovalmintime) will be considered for removal.
 
 ```
 weaponholderLimit = 1; // Default: 50
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### weaponholderRemovalMinTime
 
-See [weaponholderLimit](#weaponholderLimit) above.
+See [weaponholderLimit](#weaponholderlimit) above.
 
 ```
 weaponholderRemovalMinTime = 60; // seconds. Default: 3600
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### weaponholderRemovalMaxTime
 
-Monitored weapon holders that exist for longer than **weaponholderRemovalMaxTime** will be considered for removal regardless of the [weaponholderLimit](#weaponholderLimit).
+Monitored weapon holders that exist for longer than **weaponholderRemovalMaxTime** will be considered for removal regardless of the [weaponholderLimit](#weaponholderlimit).
 
 ```
 weaponholderRemovalMaxTime = 1200; // seconds. Default: 36000
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 #### wreckManagerMode
 
@@ -1071,31 +1069,31 @@ wreckManagerMode = 0; // Default: 0
 * 2 = None_But_Respawned - Only vehicles that can respawn are automatically managed by the manager
 * 3 = All_But_Respawned - All vehicles are automatically managed by the manager with exception of respawned (opposite to mode 2)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### wreckLimit
 
-If the total number of monitored wrecks is higher than **wreckLimit**, the wrecks that existed for longer than [wreckRemovalMinTime](#wreckRemovalMinTime) will be considered for removal.
+If the total number of monitored wrecks is higher than **wreckLimit**, the wrecks that existed for longer than [wreckRemovalMinTime](#wreckremovalmintime) will be considered for removal.
 
 ```
 wreckLimit = 1; // seconds. Default: 15
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### wreckRemovalMinTime
 
-See [wreckLimit](#wreckLimit) above.
+See [wreckLimit](#wrecklimit) above.
 
 ```
 wreckRemovalMinTime = 60; // seconds. Default: 10
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### wreckRemovalMaxTime
 
-Monitored wrecks that existed for longer than **wreckRemovalMaxTime** will be considered for removal regardless of the [wreckLimit](#wreckLimit).
+Monitored wrecks that existed for longer than **wreckRemovalMaxTime** will be considered for removal regardless of the [wreckLimit](#wrecklimit).
 
 ```
 wreckRemovalMaxTime = 1800; // seconds. Default: 36000 (10 hours)
@@ -1106,7 +1104,7 @@ wreckRemovalMaxTime = 1800; // seconds. Default: 36000 (10 hours)
 Mission parameters allow you to add settings to your creation. These settings are in-game accessible only in Multiplayer mode, but can also be accessed by commands for a scripted use in Singleplayer mode.  
 See [Mission Parameters](Mission_Parameters "Mission Parameters"), along with [BIS_fnc_getParamValue](BIS_fnc_getParamValue "BIS fnc getParamValue") function ([paramsArray](paramsArray "paramsArray") usage is **not** recommended).
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
 #### param1/param2
 
@@ -1118,7 +1116,7 @@ In the mission, variables **param1** and **param2** have the corresponding value
 
 ⚠
 
-* While **param1**/**param2** were introduced in **OFP** and can still be used in later titles, it is **highly recommended** to use config class [Params](#Params), available since Arma 2 v1.03.
+* While **param1**/**param2** were introduced in **OFP** and can still be used in later titles, it is **highly recommended** to use config class [Params](#params), available since Arma 2 v1.03.
 * **param1**/**param2** variables can be overridden during the mission as they are **not** read-only.
 
 ```
@@ -1137,12 +1135,12 @@ Example:
 
 <hint> <format> ["param1 = %1\nparam2 = %2", param1, param2];
 
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.03") [1.03](offline_stub "Category:Introduced with Arma 2 version 1.03")
+[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.03") [1.03](offline_stub "Category:Introduced with Arma 2 version 1.03")
 
 #### Params
 
 These are Multiplayer parameters, available in the lobby by the server administrator.
-They are intended as a replacement for [param1/param2](#param1/param2).
+They are intended as a replacement for [param1/param2](#param1param2).
 
 ```
 class Params
@@ -1202,7 +1200,7 @@ Defines if the debriefing is shown or not at the end of the mission.
 debriefing = 0; // 0: disabled - 1: enabled. Default: 1
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### CfgDebriefing
 
@@ -1223,7 +1221,7 @@ class CfgDebriefing
 
 **For a detailed description, see [Arma 3: Debriefing](Arma_3__Debriefing "Arma 3: Debriefing").**
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### CfgDebriefingSections
 
@@ -1246,7 +1244,7 @@ class CfgDebriefingSections
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16")
 
 #### DifficultyOverride
 
@@ -1273,7 +1271,7 @@ class DifficultyOverride
 | Direct | 5 | [directSay](directSay "directSay") | N/A |
 | System | 6 [A2 OA Logo.png](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") 16 [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") | N/A | [systemChat](systemChat "systemChat") |
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")
 
 #### disableChannels
 
@@ -1284,17 +1282,17 @@ Disable global, side, command or system chat. MOTD and admin say have exception 
 * This setting is not considered when hosting from  [Eden Editor](offline_stub "Category:Eden Editor").
 * A mission using **disableChannels** will override any `disableChannels[]` value in [server config](Arma_3__Server_Config_File "Arma 3: Server Config File").
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 See [enableChannel](enableChannel "enableChannel").
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") **basic syntax**:
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") **basic syntax**:
 
 ```
 disableChannels[] = { 0, 3 }; // simple channel ID list
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") **advanced syntax**:
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") **advanced syntax**:
 
 ```
 disableChannels[] =
@@ -1317,13 +1315,13 @@ When AI is disabled, a player logging out will **not** have AI take control of h
 
 ⚠
 
-Disabling AI units will prevent [JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") into playable units if **respawn** is disabled.
+Disabling AI units will prevent [JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) into playable units if **respawn** is disabled.
 
 ```
 disabledAI = 1; // 0: AIs fill empty slots - 1: AIs are disabled, only players can spawn. Default: 0
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 #### disableRandomization
 
@@ -1337,13 +1335,13 @@ Note: This takes higher priority and will override the following:
 
 _vehicle <setVariable> ["BIS_enableRandomization", <true>]; // cannot enable for all or specific vehicles once disabled in description.ext
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### enableDebugConsole
 
 Allows access to the [Debug Console](Arma_3__Debug_Console "Arma 3: Debug Console") in multiplayer scenarios outside of the editor. This has no effect for singleplayer scenarios.
 
-Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") also makes the console available in singleplayer scenarios.
+Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") also makes the console available in singleplayer scenarios.
 
 ```
 enableDebugConsole = 2; // dangerous in MP
@@ -1353,13 +1351,13 @@ enableDebugConsole = 2; // dangerous in MP
 * 1 - Available in SP and for hosts / logged in admins
 * 2 - Available for everyone
 
-Alternative since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")
+Alternative since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")
 
 ```
 enableDebugConsole[] = { "76561198XXXXXXXXX", "76561198YYYYYYYYY", }; // admins and players with their UID in this list have access
 ```
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")
 
 #### enableItemsDropping
 
@@ -1377,7 +1375,7 @@ Enables or disables [Team Switch](Team_Switch "Team Switch") functionality in MP
 enableTeamSwitch = 0; // 0: disabled - 1: enabled. Default: 1
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 #### forceRotorLibSimulation
 
@@ -1391,7 +1389,7 @@ forceRotorLibSimulation = 1; // Default: 0
 * 1 - enabled (advanced mode)
 * 2 - disabled (default flight mode)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 #### hostDoesNotSkipLobby
 
@@ -1401,7 +1399,7 @@ Stops hosting player from skipping the lobby if skipLobby = 1; is used
 hostDoesNotSkipLobby = 1;
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### joinUnassigned
 
@@ -1428,7 +1426,7 @@ maxScore = 75000;
 
 Values have to follow this formula: **minScore < avgScore < maxScore**. Any other combinations can lead to game freeze upon mission end.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 #### missionGroup
 
@@ -1438,21 +1436,21 @@ Shared mission group name to override default [missionName](missionName "mission
 missionGroup = "SomeNameDescribingCommonMissions";
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### onCheat
 
-Executes custom statement when player enters the GETALLGEAR cheat (see: [GETALLGEAR](Arma_3__Cheats#GETALLGEAR "Arma 3: Cheats")).
+Executes custom statement when player enters the GETALLGEAR cheat (see: [GETALLGEAR](Arma_3__Cheats#getallgear-arma-3-cheats)).
 
 ```
 onCheat = "hint str _this";
 ```
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")
 
 #### onPauseScript
 
-Executes a custom SQF script or function in [scheduled environment](Scheduler#Scheduled_Environment "Scheduler") ([execVM](execVM "execVM")) when player brings up Game Pause screen (presses 'Esc' button).
+Executes a custom SQF script or function in [scheduled environment](Scheduler#scheduled-environment-scheduler) ([execVM](execVM "execVM")) when player brings up Game Pause screen (presses 'Esc' button).
 [Display](Display "Display") parameter of the resulting [dialog](dialog "dialog") is available via [_this](Magic_Variables#this) <select> 0 inside the script.
 
 ```
@@ -1474,7 +1472,7 @@ Get
 // hint str myVar; // will raise an undefined variable myVar error
 <hint> <str> (<missionNamespace> <getVariable> "myVar"); // will access the global variable properly
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 #### saving
 
@@ -1484,7 +1482,7 @@ Toggle saving possibility.
 saving = 0; // 0: disabled - 1: enabled. Default: 1
 ```
 
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 #### scriptedPlayer
 
@@ -1494,12 +1492,12 @@ When scripted player is enabled, game no longer shows "No player select" error m
 scriptedPlayer = 1; // 0: disabled - 1: enabled. Default: 0
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 
 #### skipLobby
 
 When enabled, joining player will join the mission bypassing role selection screen.
-The [joinUnassigned](#joinUnassigned) param will be set to 1 automatically, so that player receives first available role from mission template. When leaving such mission, player will go straight back to server browser.
+The [joinUnassigned](#joinunassigned) param will be set to 1 automatically, so that player receives first available role from mission template. When leaving such mission, player will go straight back to server browser.
 
 ```
 skipLobby = 1; // 0: disabled - 1: enabled. Default: 0
@@ -1509,7 +1507,7 @@ skipLobby = 1; // 0: disabled - 1: enabled. Default: 0
 
 This section underlines mission security settings for server. They can secure or break your mission, so be sure to use them wisely.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### allowFunctionsLog
 
@@ -1519,7 +1517,7 @@ Allows functions to log to the RPT file.
 allowFunctionsLog = 1; // 0: disabled - 1: enabled. Default: ?
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### allowFunctionsRecompile
 
@@ -1530,7 +1528,7 @@ This restriction does not apply in missions previewed from the editor.
 allowFunctionsRecompile = 1; // 0: disabled - 1: enabled. Default: 0
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 #### zeusCompositionScriptLevel
 
@@ -1541,13 +1539,13 @@ zeusCompositionScriptLevel = 0;	// 0: all scripts are forbidden
 								// Default: 1
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 
 #### CfgDisabledCommands
 
 Define disabled script commands. See [CfgDisabledCommands](CfgDisabledCommands "CfgDisabledCommands") for more detailed explanations.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 #### CfgRemoteExec
 
@@ -1556,9 +1554,9 @@ Define [remoteExec](remoteExec "remoteExec") and [remoteExecCall](remoteExecCall
 ## Tasks
 
 Tasks are part of the mission. This section deals with the settings for them.  
-See also [Arma 3: Task Framework - Task Overhaul](Arma_3__Task_Framework#Task_Overhaul "Arma 3: Task Framework")
+See also [Arma 3: Task Framework - Task Overhaul](Arma_3__Task_Framework#task-overhaul-arma-3-task-framework)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 #### taskManagement_markers2D
 
@@ -1568,7 +1566,7 @@ Use new 2D markers.
 taskManagement_markers2D = 1; // 0: disabled - 1: enabled. Default: 0
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 #### taskManagement_markers3D
 
@@ -1578,7 +1576,7 @@ Use new 3D markers.
 taskManagement_markers3D = 1; // 0: disabled - 1: enabled. Default: 0
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 #### taskManagement_propagate
 
@@ -1588,7 +1586,7 @@ Propagate shared tasks to subordinates.
 taskManagement_propagate = 1; // 0: disabled - 1: enabled. Default: 0
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 #### taskManagement_drawDist
 
@@ -1598,7 +1596,7 @@ taskManagement_propagate = 1; // 0: disabled - 1: enabled. Default: 0
 taskManagement_drawDist = 2500; // in meters. Default: 2000
 ```
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 #### CfgTasks
 
@@ -1619,7 +1617,7 @@ class CfgTasks
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
 
 #### CfgTaskTypes
 
@@ -1642,7 +1640,7 @@ class CfgTaskTypes
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.12") [1.12](offline_stub "Category:Introduced with Arma 3 version 1.12")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.12") [1.12](offline_stub "Category:Introduced with Arma 3 version 1.12")
 
 #### CfgTaskDescriptions
 
@@ -1667,7 +1665,7 @@ class CfgTaskDescriptions
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 #### CfgTaskEnhancements
 
@@ -1725,13 +1723,13 @@ _cam <cameraEffect> ["AutoTerminate", "Back"];
 <waitUntil> { <camCommitted> _cam };
 <camDestroy> _cam;
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### CfgCommunicationMenu
 
 This entry allows to add commanding menu option in the communication menu. See [Arma 3: Communication Menu](Arma_3__Communication_Menu "Arma 3: Communication Menu") for more information.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 #### CfgCommands
 
@@ -1760,7 +1758,7 @@ Defines a list of URIs that can be used with [htmlLoad](htmlLoad "htmlLoad"), [c
 * HTTPS (e.g. https://example.com/)
 * FTP (e.g. ftp://ftp.example.com/)
 * Gopher (e.g. gopher://gopher.example.com/)
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") TeamSpeak 3 (e.g. ts3server://ts3.example.com)
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") TeamSpeak 3 (e.g. ts3server://ts3.example.com)
 
 The URIs support wildcards:
 
@@ -1771,7 +1769,7 @@ The URIs support wildcards:
 
 Some domains are automatically whitelisted, such as "arma3.com" or "bistudio.com".
 
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
+[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
 
 #### CfgFunctions
 
@@ -1783,11 +1781,11 @@ Define functions for your mission. For a detailed explanation, see:
 | * [Logo A2.png](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00") [A2 OA Logo.png](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.00 (page does not exist)") | [Arma 2: Functions Library](Arma_2__Functions_Library "Arma 2: Functions Library") |
 | * [tkoh logo small.png](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00") | [Take On Helicopters: Functions Library](Take_On_Helicopters__Functions_Library "Take On Helicopters: Functions Library") |
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### CfgHints
 
-Define [Advanced Hints](Arma_3__Advanced_Hints__Field_Manual_ "Arma 3: Advanced Hints (Field Manual)") (similar to the Field Manual ones). See [Advanced Hints](Arma_3__Advanced_Hints__Field_Manual_#Config "Arma 3: Advanced Hints (Field Manual)") for more information.
+Define [Advanced Hints](Arma_3__Advanced_Hints__Field_Manual_ "Arma 3: Advanced Hints (Field Manual)") (similar to the Field Manual ones). See [Advanced Hints](Arma_3__Advanced_Hints__Field_Manual_#config-arma-3-advanced-hints-field-manual)") for more information.
 
 #### CfgIdentities
 
@@ -1819,7 +1817,7 @@ Example:
 
 See [CfgIdentities](offline_stub "Category:CfgIdentities") for more detailed information and valid options for face, glasses, speaker etc.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.76") [1.76](offline_stub "Category:Introduced with Arma 3 version 1.76")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.76") [1.76](offline_stub "Category:Introduced with Arma 3 version 1.76")
 
 #### CfgLeaflets
 
@@ -1857,13 +1855,13 @@ Example:
 
 Setting volume (db) of music far from zero will disable [fadeMusic](fadeMusic "fadeMusic") command. Optimal values are from -10 to 10.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.12") [1.12](offline_stub "Category:Introduced with Arma 3 version 1.12")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.12") [1.12](offline_stub "Category:Introduced with Arma 3 version 1.12")
 
 #### CfgNotifications
 
 Define custom notifications to be shown with [BIS_fnc_showNotification](BIS_fnc_showNotification "BIS fnc showNotification"). See [Notification](Notification "Notification") for more detailed information and examples.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### CfgPostprocessTemplates
 
@@ -1917,7 +1915,7 @@ unit <sideRadio> "RadioMsg2";
 
 #### CfgSentences
 
-See [Conversations](Conversations#.bikb_BIS_fnc_kbTell_Example "Conversations") for more information.
+See [Conversations](Conversations#bikb-bis-fnc-kbtell-example-conversations) for more information.
 
 #### CfgSFX
 
@@ -1968,7 +1966,7 @@ Example:
 
 See [OFP ToadLife's tutorial](http://ofp.toadlife.net/downloads/tutorials/tutorial_sound/tutorial_sound) for a sound advice.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
 
 #### CfgUnitInsignia
 
@@ -1987,7 +1985,7 @@ class CfgUnitInsignia
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 #### CfgUnitTemplates
 
@@ -2039,12 +2037,12 @@ Example:
 [myUnit, "MyFirstTemplate"] <call> <BIS_fnc_unitHeadgear>;
 [myUnit, "MySecondTemplate"] <call> <BIS_fnc_unitHeadgear>;
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 #### CfgVehicles
 
 This class can only be used to [create sound sources](createSoundSource "createSoundSource").  
-See also [CfgSFX](#CfgSFX) for more detailed information.
+See also [CfgSFX](#cfgsfx) for more detailed information.
 
 ```
 class CfgVehicles
@@ -2056,7 +2054,7 @@ class CfgVehicles
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 #### CfgVehicleTemplates
 

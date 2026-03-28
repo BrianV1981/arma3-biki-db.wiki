@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Deusrexmachina](offline_stub "User:Deusrexmachina")(Redirected from [Deusrexmachina's Sandbox](index "Deusrexmachina's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

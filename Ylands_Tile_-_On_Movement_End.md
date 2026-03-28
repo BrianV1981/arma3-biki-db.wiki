@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Movement End](index "Ylands Tile - On Movement End"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

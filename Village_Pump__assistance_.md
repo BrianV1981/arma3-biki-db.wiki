@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 *Need some help creation or filling up new sections? This is the place to look for volunteers for Wiki projects.*
 
 |  |  |  |  |  |  |  |

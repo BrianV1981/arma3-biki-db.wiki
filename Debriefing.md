@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Debriefing](index "Debriefing"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
@@ -18,7 +16,7 @@ Arma 3 introduces new debriefing screen style. It completely replaces the old [B
 
 ## Execution
 
-**Mission debriefing** is displayed automatically upon mission end, unless the [debriefing](Description.ext#debriefing "Description.ext") entry is set to 0 in *[Description.ext](Description.ext "Description.ext")*.
+**Mission debriefing** is displayed automatically upon mission end, unless the [debriefing](Description.ext#debriefing-descriptionext) entry is set to 0 in *[Description.ext](Description.ext "Description.ext")*.
 
 In order to show a **closing shot**, you have to use [BIS_fnc_endMission](BIS_fnc_endMission "BIS fnc endMission") / [BIS_fnc_endMissionServer](BIS_fnc_endMissionServer "BIS fnc endMissionServer") instead of calling scripting commands [endMission](endMission "endMission") / [failMission](failMission "failMission") directly:
 
@@ -55,7 +53,7 @@ Most of the params are shared both by the closing shot and by debriefing screen,
 * **title**: Ending main title. Default text (MISSION ACCOMPLISHED or MISSION FAILED, based on the ending type) is displayed when the param is missing.
 * **subtitle**: Ending subtitle, further explaining the ending. Optional, no subtitle is displayed when the param is missing.
 * **description**: Detailed description of the ending. Not available in closing shot. Optional, no description is displayed when the param is missing.
-* **pictureBackground**: 2:1 picture displayed in the background. When undefined, [loading screen](Description.ext#loadScreen "Description.ext") is used instead (can be disabled by defining as empty string).
+* **pictureBackground**: 2:1 picture displayed in the background. When undefined, [loading screen](Description.ext#loadscreen-descriptionext) is used instead (can be disabled by defining as empty string).
 * **picture**: 1:1 icon, used mainly in multiplayer missions. Optional, no picture is displayed when the param is missing. Can be either link to a texture, or CfgMarkers class.
 * **pictureColor**: Picture color. Optional, white is used when the param is missing.
 

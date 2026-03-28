@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Parvus](offline_stub "User:Parvus")(Redirected from [Parvus's Sandbox](index "Parvus's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")[Easter Eggs](offline_stub "Category:Easter Eggs")
 
 In Operation Flashpoint and Operation Flashpoint: Resistance there are quite a few [Easter Eggs](offline_stub "Category:Easter Eggs") to be found.
 
 ## Christmas Trees
 
-[![](/wikidata/images/thumb/6/6a/EveronEj53.jpg/150px-EveronEj53.jpg)](offline_stub)
+[![](_wikidata_images_thumb_6_6a_EveronEj53.jpg_150px-EveronEj53.jpg)](offline_stub)
 
 Christmas Tree Easter Egg
 
@@ -45,7 +43,7 @@ class CfgVehicles
 
 ## Lenin photo in guardpost
 
-[![](/wikidata/images/thumb/d/d2/MaldenFi17.jpg/150px-MaldenFi17.jpg)](offline_stub)
+[![](_wikidata_images_thumb_d_d2_MaldenFi17.jpg_150px-MaldenFi17.jpg)](offline_stub)
 
 Lenin Easter Egg
 
@@ -53,7 +51,7 @@ In the guardpost building you can see through a small opening, a photo of [Lenin
 
 ## Poster of Stalin
 
-[![](/wikidata/images/thumb/b/be/Stalin.jpg/150px-Stalin.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_be_Stalin.jpg_150px-Stalin.jpg)](offline_stub)
 
 Stalin Easter Egg
 
@@ -61,7 +59,7 @@ In the barracks buildings found on [Kolgujev](Kolgujev "Kolgujev"), in the hallw
 
 ## Static Artillery
 
-[![](/wikidata/images/thumb/b/ba/arty.jpg/150px-arty.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_ba_arty.jpg_150px-arty.jpg)](offline_stub)
 
 Artillery Easter Egg
 
@@ -69,7 +67,7 @@ Perhaps this object is just decoration or did **BI** plan to have it in OFP but 
 
 ## Man with Briefcase?
 
-[![](/wikidata/images/thumb/e/e3/Bistudio_egg.jpeg/150px-Bistudio_egg.jpeg)](offline_stub)
+[![](_wikidata_images_thumb_e_e3_Bistudio_egg.jpeg_150px-Bistudio_egg.jpeg)](offline_stub)
 
 Special BIS page
 
@@ -82,7 +80,7 @@ Above the wheels of the Hummer you can see **"DnA"**, **"Sith"**, **"AnG"** & **
 
 ## Mysterious Stonehenge
 
-[![](/wikidata/images/thumb/1/14/ofp.egg.stonehenge.jpg/150px-ofp.egg.stonehenge.jpg)](offline_stub)
+[![](_wikidata_images_thumb_1_14_ofp.egg.stonehenge.jpg_150px-ofp.egg.stonehenge.jpg)](offline_stub)
 
 Malden Stonehenge
 
@@ -95,7 +93,7 @@ This one is quite scary, you can see an evil smiling face on the poster between 
 
 ## Elevator Shaft Text
 
-[![](/wikidata/images/thumb/a/a1/OFP-R_Easter_Egg_Nogova_elevator_shaft_1.jpg/150px-OFP-R_Easter_Egg_Nogova_elevator_shaft_1.jpg)](offline_stub)
+[![](_wikidata_images_thumb_a_a1_OFP-R_Easter_Egg_Nogova_elevator_shaft_1.jpg_150px-OFP-R_Easter_Egg_Nogova_elevator_shaft_1.jpg)](offline_stub)
 
 Graffiti
 

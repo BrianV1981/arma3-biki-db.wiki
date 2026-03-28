@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Stainer](offline_stub "User:Stainer")(Redirected from [Stainer's Sandbox](index "Stainer's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

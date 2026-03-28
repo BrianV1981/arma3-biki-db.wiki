@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")[Hints & Tips](offline_stub "Category:Hints & Tips")
 
 :   *Original author: Zovirl (zovirl@hotmail.com), Dec. 19, 2001*

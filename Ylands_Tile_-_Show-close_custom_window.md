@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Show-close custom window](index "Ylands Tile - Show-close custom window"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

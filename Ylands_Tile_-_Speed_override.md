@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Speed override](index "Ylands Tile - Speed override"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Literals](offline_stub "Category:Literals")[Ylands 1.3](offline_stub "Category:Ylands 1.3")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
 Here is a template with some descriptions:

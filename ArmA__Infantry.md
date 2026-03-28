@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Infantry](index "ArmA: Infantry"))  
 
 Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")

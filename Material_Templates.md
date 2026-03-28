@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## Air
 
 | Metal - Helicopter | Glass | Metal - Fighter | Rubber |

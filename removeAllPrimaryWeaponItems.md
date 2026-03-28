@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.70") [0.70](offline_stub "Category:Introduced with Arma 3 version 0.70")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 

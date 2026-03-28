@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Controls](offline_stub "Category:Arma 3: Controls")
 
 Ancillary sub-page of [inputAction](inputAction "inputAction"), listing input actions (keybinds) available in Arma 3.
@@ -456,7 +454,7 @@ Ancillary sub-page of [inputAction](inputAction "inputAction"), listing input ac
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#inputAction/actions "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#inputactionactions-biki-export-scripts) page.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=inputAction/actions&oldid=352476>"
 

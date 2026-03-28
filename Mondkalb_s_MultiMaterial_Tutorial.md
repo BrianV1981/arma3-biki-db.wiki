@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[ArmA: Armed Assault: Texturing](offline_stub "Category:ArmA: Armed Assault: Texturing")[Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")
 
 # MultiMaterial Tutorial
@@ -10,7 +8,7 @@ This tutorial will show you how to make use of the multi-material shader.
 
 [![MBG Tut Unwrap.png](/wikidata/images/thumb/0/07/MBG_Tut_Unwrap.png/150px-MBG_Tut_Unwrap.png)](offline_stub)
 
-First on we need to create a proper [UV-Map](Mondkalb_s_Addon_Tutorial#Step_Four:_Creating_the_UV-Map "Mondkalb's Addon Tutorial").
+First on we need to create a proper [UV-Map](Mondkalb_s_Addon_Tutorial#step-four-creating-the-uv-map-mondkalbs-addon-tutorial).
 This will give us a basis on which you can then later on "paint" where you want to have specified textures.
 
 ## Step Two: Creating textures

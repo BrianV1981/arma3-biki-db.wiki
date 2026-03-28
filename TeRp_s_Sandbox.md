@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [TeRp](offline_stub "User:TeRp")(Redirected from [TeRp's Sandbox](index "TeRp's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

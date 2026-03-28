@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
-[![](/wikidata/images/thumb/4/4b/spe_normandy_picturemap_ca.jpg/400px-spe_normandy_picturemap_ca.jpg)](offline_stub)
+[![](_wikidata_images_thumb_4_4b_spe_normandy_picturemap_ca.jpg_400px-spe_normandy_picturemap_ca.jpg)](offline_stub)
 
 Satellite Image
 
@@ -44,17 +42,17 @@ Complete with labyrinthine hedgerows and branching rivers, quiet farmsteads, dug
 
 # Gallery
 
-* [![spe normandy preview 6.jpg](/wikidata/images/thumb/7/7c/spe_normandy_preview_6.jpg/120px-spe_normandy_preview_6.jpg)](offline_stub)
-* [![spe normandy preview 0.jpg](/wikidata/images/thumb/4/46/spe_normandy_preview_0.jpg/120px-spe_normandy_preview_0.jpg)](offline_stub)
-* [![spe normandy preview 1.jpg](/wikidata/images/thumb/a/a8/spe_normandy_preview_1.jpg/120px-spe_normandy_preview_1.jpg)](offline_stub)
-* [![spe normandy preview 2.jpg](/wikidata/images/thumb/8/84/spe_normandy_preview_2.jpg/120px-spe_normandy_preview_2.jpg)](offline_stub)
-* [![spe normandy preview 3.jpg](/wikidata/images/thumb/8/86/spe_normandy_preview_3.jpg/120px-spe_normandy_preview_3.jpg)](offline_stub)
-* [![spe normandy preview 4.jpg](/wikidata/images/thumb/f/fc/spe_normandy_preview_4.jpg/120px-spe_normandy_preview_4.jpg)](offline_stub)
-* [![spe normandy preview 5.jpg](/wikidata/images/thumb/6/6e/spe_normandy_preview_5.jpg/120px-spe_normandy_preview_5.jpg)](offline_stub)
-* [![spe normandy preview 7.jpg](/wikidata/images/thumb/d/dc/spe_normandy_preview_7.jpg/120px-spe_normandy_preview_7.jpg)](offline_stub)
-* [![spe normandy preview 8.jpg](/wikidata/images/thumb/4/47/spe_normandy_preview_8.jpg/120px-spe_normandy_preview_8.jpg)](offline_stub)
-* [![spe normandy preview 9.jpg](/wikidata/images/thumb/7/7f/spe_normandy_preview_9.jpg/120px-spe_normandy_preview_9.jpg)](offline_stub)
-* [![spe normandy preview 10.jpg](/wikidata/images/thumb/2/20/spe_normandy_preview_10.jpg/120px-spe_normandy_preview_10.jpg)](offline_stub)
+* [![spe normandy preview 6.jpg](_wikidata_images_thumb_7_7c_spe_normandy_preview_6.jpg_120px-spe_normandy_preview_6.jpg)](offline_stub)
+* [![spe normandy preview 0.jpg](_wikidata_images_thumb_4_46_spe_normandy_preview_0.jpg_120px-spe_normandy_preview_0.jpg)](offline_stub)
+* [![spe normandy preview 1.jpg](_wikidata_images_thumb_a_a8_spe_normandy_preview_1.jpg_120px-spe_normandy_preview_1.jpg)](offline_stub)
+* [![spe normandy preview 2.jpg](_wikidata_images_thumb_8_84_spe_normandy_preview_2.jpg_120px-spe_normandy_preview_2.jpg)](offline_stub)
+* [![spe normandy preview 3.jpg](_wikidata_images_thumb_8_86_spe_normandy_preview_3.jpg_120px-spe_normandy_preview_3.jpg)](offline_stub)
+* [![spe normandy preview 4.jpg](_wikidata_images_thumb_f_fc_spe_normandy_preview_4.jpg_120px-spe_normandy_preview_4.jpg)](offline_stub)
+* [![spe normandy preview 5.jpg](_wikidata_images_thumb_6_6e_spe_normandy_preview_5.jpg_120px-spe_normandy_preview_5.jpg)](offline_stub)
+* [![spe normandy preview 7.jpg](_wikidata_images_thumb_d_dc_spe_normandy_preview_7.jpg_120px-spe_normandy_preview_7.jpg)](offline_stub)
+* [![spe normandy preview 8.jpg](_wikidata_images_thumb_4_47_spe_normandy_preview_8.jpg_120px-spe_normandy_preview_8.jpg)](offline_stub)
+* [![spe normandy preview 9.jpg](_wikidata_images_thumb_7_7f_spe_normandy_preview_9.jpg_120px-spe_normandy_preview_9.jpg)](offline_stub)
+* [![spe normandy preview 10.jpg](_wikidata_images_thumb_2_20_spe_normandy_preview_10.jpg_120px-spe_normandy_preview_10.jpg)](offline_stub)
 
 # High Resolution Map
 

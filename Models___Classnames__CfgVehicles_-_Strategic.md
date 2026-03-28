@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
 This lists all the p3d filenames and their associated classnames under *class Strategic* in CfgVehicles that are configured in the game config files.
@@ -38,8 +36,8 @@ This lists all the p3d filenames and their associated classnames under *class St
 | " | "AmmoBoxOUTEW" | East Weapon/Ammo Crate |
 | " | "ReammoBoxOUTGuer" | Guer Ammo Crate |
 | " | "AmmoBoxOUTGW" | Guer Weapon/Ammo Crate |
-| shell *also used in [cfgAmmo](Models___Classnames__Ammo#Ammo "Models & Classnames: Ammo")* | "Bomb" | Shell Bomb |
-| terc *also used in [class NonStrategic](Models___Classnames__CfgVehicles_-_NonStrategic#class_NonStrategic_:_Building "Models & Classnames: CfgVehicles - NonStrategic")* | "Target" | Target |
+| shell *also used in [cfgAmmo](Models___Classnames__Ammo#ammo-models--classnames-ammo)* | "Bomb" | Shell Bomb |
+| terc *also used in [class NonStrategic](Models___Classnames__CfgVehicles_-_NonStrategic#class-nonstrategic--building-models--classnames-cfgvehicles---nonstrategic)* | "Target" | Target |
 | " | "TargetE" | East Target |
 
 ## class Camp : Strategic

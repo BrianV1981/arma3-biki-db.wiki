@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Custom controls](index "Ylands Custom controls"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.4](offline_stub "Category:Ylands 1.4")
@@ -13,7 +11,7 @@ Custom controls allows the user to customize the controls (i.e key bindings) of 
 * Custom controls can be stacked over each other.
 * Custom controls can be shared via compositions.
 
-[![Ylands-Editor-CC-scheme.png](/wikidata/images/thumb/b/b1/Ylands-Editor-CC-scheme.png/600px-Ylands-Editor-CC-scheme.png)](offline_stub)
+[![Ylands-Editor-CC-scheme.png](_wikidata_images_thumb_b_b1_Ylands-Editor-CC-scheme.png_600px-Ylands-Editor-CC-scheme.png)](offline_stub)
 
 ### Triggers
 
@@ -42,7 +40,7 @@ When a trigger is fired (default or custom), in order to take effect a correspon
 
 When placed to scene, **Custom Controls** can be edited by clicking the **Edit controls** button found in selection properties panel.
 
-[![Ylands-Editor-CC-overview.png](/wikidata/images/thumb/1/17/Ylands-Editor-CC-overview.png/600px-Ylands-Editor-CC-overview.png)](offline_stub)
+[![Ylands-Editor-CC-overview.png](_wikidata_images_thumb_1_17_Ylands-Editor-CC-overview.png_600px-Ylands-Editor-CC-overview.png)](offline_stub)
 
 ## Default actions + Context
 
@@ -58,7 +56,7 @@ Both custom triggers and custom action can be defined in corresponding tabs.
 
 ### Adding Custom Trigger
 
-[![](/wikidata/images/thumb/0/0f/Ylands-Editor-CC-addbutton.png/300px-Ylands-Editor-CC-addbutton.png)](offline_stub)
+[![](_wikidata_images_thumb_0_0f_Ylands-Editor-CC-addbutton.png_300px-Ylands-Editor-CC-addbutton.png)](offline_stub)
 
 Trigger properties
 
@@ -78,7 +76,7 @@ It is possible to add new trigger by simply pressing the + button at the end of 
 
 ### Adding Custom Action
 
-[![](/wikidata/images/thumb/d/dd/Ylands-Editor-CC-addaction.png/300px-Ylands-Editor-CC-addaction.png)](offline_stub)
+[![](_wikidata_images_thumb_d_dd_Ylands-Editor-CC-addaction.png_300px-Ylands-Editor-CC-addaction.png)](offline_stub)
 
 Action properties
 
@@ -117,7 +115,7 @@ Each Custom Action will be represented by corresponding event in the Visual Scri
 
 ### Event listener
 
-[![](/wikidata/images/thumb/4/42/Ylands-Editor-CC-eventScript.png/300px-Ylands-Editor-CC-eventScript.png)](offline_stub)
+[![](_wikidata_images_thumb_4_42_Ylands-Editor-CC-eventScript.png_300px-Ylands-Editor-CC-eventScript.png)](offline_stub)
 
 Scripting
 

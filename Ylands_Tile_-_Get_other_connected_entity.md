@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get other connected entity](index "Ylands Tile - Get other connected entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

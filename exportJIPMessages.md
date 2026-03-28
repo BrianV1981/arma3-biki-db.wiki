@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
@@ -147,7 +145,7 @@ See also:
 
 [Demellion](offline_stub "User:Demellion") - [c](offline_stub "Special:Contributions/Demellion")
 :   Posted on Oct 16, 2019 - 19:31 (UTC)
-:   *Note: this may have only applied to earlier versions of the game; as of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") no such problems are reported.*  
+:   *Note: this may have only applied to earlier versions of the game; as of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") no such problems are reported.*  
     Exporting JIP might crash a populated server. This doesn't seem to be exactly related to amount of data to export, since results don't vary much against unpopulated server.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=exportJIPMessages&oldid=370220>"

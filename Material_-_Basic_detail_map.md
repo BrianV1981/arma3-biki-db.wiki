@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ### Simple material with detail texture
 
 With detail maps You can add to diffusion map inside one stage another repeating texture to reach greater fineness for close view onto big surfaces which would too complicated to cover with oversized texture resolution.

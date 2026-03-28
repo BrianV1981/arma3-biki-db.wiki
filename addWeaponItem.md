@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.38") [1.38](offline_stub "Category:Introduced with Arma 3 version 1.38")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.38") [1.38](offline_stub "Category:Introduced with Arma 3 version 1.38")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -24,7 +22,7 @@ Parameters:
 :   weaponName: [String](String "String") - name of the weapon to add magazine to
 :   itemName: [String](String "String") - class name of the item to add (if magazine, muzzle will be autodetected)
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 :   instant: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to skip animation
 
 Return Value:
@@ -42,7 +40,7 @@ Parameters:
 :   ammoCount: [Number](Number "Number") - (Optional) optional amount of ammo in magazine
 :   muzzleName: [String](String "String") - (Optional) optional target muzzle to add magazine to
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 :   instant: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to skip animation
 
 Return Value:

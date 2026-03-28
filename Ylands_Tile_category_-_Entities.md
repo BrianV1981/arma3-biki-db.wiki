@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Entities](index "Ylands Tile category - Entities"))
 
 # Common

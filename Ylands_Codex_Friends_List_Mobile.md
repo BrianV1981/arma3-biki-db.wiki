@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Friends List Mobile](index "Ylands Codex Friends List Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

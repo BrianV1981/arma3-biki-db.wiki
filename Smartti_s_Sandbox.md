@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Smartti](offline_stub "User:Smartti")(Redirected from [Smartti's Sandbox](index "Smartti's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

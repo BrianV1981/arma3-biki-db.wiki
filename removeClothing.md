@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.11") [1.11](offline_stub "Category:Introduced with Armed Assault version 1.11")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.11") [1.11](offline_stub "Category:Introduced with Armed Assault version 1.11")
 
 Hover & click on the images for description
 
@@ -33,7 +31,7 @@ Return Value:
 Example 1:
 :   _unit removeClothing ["shirt"];
 
-    [![rc sample.jpg](/wikidata/images/thumb/3/30/rc_sample.jpg/200px-rc_sample.jpg)](offline_stub)
+    [![rc sample.jpg](_wikidata_images_thumb_3_30_rc_sample.jpg_200px-rc_sample.jpg)](offline_stub)
 
 ### Additional Information
 

@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Sets an area or target to be tracked by the object airplane or helicopter [pilotCamera](A3_Targeting_config_reference#class_pilotCamera "A3 Targeting config reference").
-    To track an object the vehicle has to have appropriate sensors ([scanners](A3_Targeting_config_reference#CfgVehicles "A3 Targeting config reference")) that can detect the given target type.
+:   Sets an area or target to be tracked by the object airplane or helicopter [pilotCamera](A3_Targeting_config_reference#class-pilotcamera-a3-targeting-config-reference).
+    To track an object the vehicle has to have appropriate sensors ([scanners](A3_Targeting_config_reference#cfgvehicles-a3-targeting-config-reference)) that can detect the given target type.
     Using [objNull](objNull "objNull") will unlock the camera
 
 Groups:
@@ -23,7 +21,7 @@ Syntax:
 
 Parameters:
 :   object: [Object](Object "Object")
-:   target: [Object](Object "Object") or [PositionASL](Position#PositionASL "Position")
+:   target: [Object](Object "Object") or [PositionASL](Position#positionasl-position)
 
 Return Value:
 :   [Boolean](Boolean "Boolean")

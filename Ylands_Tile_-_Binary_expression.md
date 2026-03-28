@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Binary expression](index "Ylands Tile - Binary expression"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

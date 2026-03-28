@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -20,7 +18,7 @@ Structured Text can not only hold some text values, it also can contain some att
 
 You *can* add the Attributes subclass to change the default Structured Text attributes of your control, but the Attributes class and all of its attributes are *optional* and do not have to be specified.
 
-* [![A StructuredText control with some formatting included.](/wikidata/images/thumb/c/c3/ControlStructuredText.jpg/240px-ControlStructuredText.jpg)](offline_stub "A StructuredText control with some formatting included.")
+* [![A StructuredText control with some formatting included.](_wikidata_images_thumb_c_c3_ControlStructuredText.jpg_240px-ControlStructuredText.jpg)](offline_stub "A StructuredText control with some formatting included.")
 
   A StructuredText control with some formatting included.
 
@@ -32,13 +30,13 @@ You *can* add the Attributes subclass to change the default Structured Text attr
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -91,7 +89,7 @@ class Attributes
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Damage Enhancement](index "Arma 3 Damage Enhancement"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")

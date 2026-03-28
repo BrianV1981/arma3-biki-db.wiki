@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 
 See also [getAllEnvSoundControllers](getAllEnvSoundControllers "getAllEnvSoundControllers"), [SoundControllers](Arma_3_Sound__SoundControllers "Arma 3 Sound: SoundControllers").

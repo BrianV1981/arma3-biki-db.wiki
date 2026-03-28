@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Swim Start-End Entity Event](index "Ylands Tile - On Swim Start-End Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Swim End
 
-[![YlandsTile-452.png](/wikidata/images/a/a3/YlandsTile-452.png)](offline_stub)
+[![YlandsTile-452.png](_wikidata_images_a_a3_YlandsTile-452.png)](offline_stub)
 
 ### Availability
 

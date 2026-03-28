@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntax](offline_stub "Category:Syntax")
 
 | [Real Virtuality](Real_Virtuality "Real Virtuality") Scripting | | |
@@ -25,7 +23,7 @@ The SQF Language is fairly simple in how it is built.
 In fact: there are barely any actual language structures at all.
 
 The functionality is provided via so called *[operators](offline_stub "Category:Arma 3: Scripting Commands")* (or more commonly known [scripting commands](offline_stub "Category:Arma 3: Scripting Commands")).
-Those [operators](offline_stub "Category:Scripting Commands Arma 3") are one of the following types: [Nular](#Nular_Operators)[sic](offline_stub "Template:sic"), [Unary](#Unary_Operators), or [Binary](#Binary_Operators).
+Those [operators](offline_stub "Category:Scripting Commands Arma 3") are one of the following types: [Nular](#nular-operators)[sic](offline_stub "Template:sic"), [Unary](#unary-operators), or [Binary](#binary-operators).
 
 ## Terminating an expression
 

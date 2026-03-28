@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Categories: [Introduced with Arma 3 version 1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 apex logo.png](/wikidata/images/thumb/e/e4/arma3_apex_logo.png/250px-arma3_apex_logo.png)](offline_stub)
+[![arma3 apex logo.png](_wikidata_images_thumb_e_e4_arma3_apex_logo.png_250px-arma3_apex_logo.png)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")  
+Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")  
 Released: Jun 11, 2016
 
 ### Introduction
@@ -48,10 +46,10 @@ Enlist for active duty with Arma 3 Apex and be deployed to a brand new warzone. 
 
 ### Gallery
 
-* [![arma3 exp apex screenshot 01.jpg](/wikidata/images/thumb/b/bc/arma3_exp_apex_screenshot_01.jpg/214px-arma3_exp_apex_screenshot_01.jpg)](offline_stub)
-* [![arma3 exp apex screenshot 02.jpg](/wikidata/images/thumb/1/1b/arma3_exp_apex_screenshot_02.jpg/214px-arma3_exp_apex_screenshot_02.jpg)](offline_stub)
-* [![arma3 exp apex screenshot 03.jpg](/wikidata/images/thumb/f/fc/arma3_exp_apex_screenshot_03.jpg/214px-arma3_exp_apex_screenshot_03.jpg)](offline_stub)
-* [![arma3 exp apex screenshot 04.jpg](/wikidata/images/thumb/2/27/arma3_exp_apex_screenshot_04.jpg/214px-arma3_exp_apex_screenshot_04.jpg)](offline_stub)
+* [![arma3 exp apex screenshot 01.jpg](_wikidata_images_thumb_b_bc_arma3_exp_apex_screenshot_01.jpg_214px-arma3_exp_apex_screenshot_01.jpg)](offline_stub)
+* [![arma3 exp apex screenshot 02.jpg](_wikidata_images_thumb_1_1b_arma3_exp_apex_screenshot_02.jpg_214px-arma3_exp_apex_screenshot_02.jpg)](offline_stub)
+* [![arma3 exp apex screenshot 03.jpg](_wikidata_images_thumb_f_fc_arma3_exp_apex_screenshot_03.jpg_214px-arma3_exp_apex_screenshot_03.jpg)](offline_stub)
+* [![arma3 exp apex screenshot 04.jpg](_wikidata_images_thumb_2_27_arma3_exp_apex_screenshot_04.jpg_214px-arma3_exp_apex_screenshot_04.jpg)](offline_stub)
 
 Trailer
 

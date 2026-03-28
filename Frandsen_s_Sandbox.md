@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Frandsen](offline_stub "User:Frandsen")(Redirected from [Frandsen's Sandbox](index "Frandsen's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

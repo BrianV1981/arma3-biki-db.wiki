@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -27,7 +25,7 @@ Return Value:
 
     ⚠
 
-    When the index equals the size of the array, there is no error for out of range selection and [nil](nil "nil") is returned - see [Example 8](#Example_8).
+    When the index equals the size of the array, there is no error for out of range selection and [nil](nil "nil") is returned - see [Example 8](#example-8).
 
 ### Syntax 2
 
@@ -103,7 +101,7 @@ Syntax:
 Parameters:
 :   array: [Array](Array "Array") of [Anything](Anything "Anything")
 :   expression: [Code](Code "Code") - expression that is expected to return [Boolean](Boolean "Boolean") or [Nothing](Nothing "Nothing").
-    If [true](true "true") is returned, the original array value of currently tested element [_x](Magic_Variables#x "Magic Variables") will be added to the output array
+    If [true](true "true") is returned, the original array value of currently tested element [_x](Magic_Variables#x-magic-variables) will be added to the output array
 
 Return Value:
 :   [Array](Array "Array") - a new array of all elements from the original array that satisfied expression condition
@@ -215,7 +213,7 @@ See also:
 
 [Igneous01](offline_stub "User:Igneous01") - [c](offline_stub "Special:Contributions/Igneous01")
 :   Posted on Feb 14, 2017 - 16:26 (UTC)
-:   [Syntax 5](#Syntax_5) is the equivalent of passing in a predicate that returns a boolean. In SQF, a piece of code will always return what the last executed command returned.
+:   [Syntax 5](#syntax-5) is the equivalent of passing in a predicate that returns a boolean. In SQF, a piece of code will always return what the last executed command returned.
 
     myAliveUnits [=](a___b) <allUnits> select { <alive> [_x](Magic_Variables#x) }; // alive returns a boolean, the last statement run was alive _x,
     // therefore this piece of code will return a true/false to the select command

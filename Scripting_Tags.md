@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 A Tag, also referred as an [OFPEC](OFPEC "OFPEC") tag, is a usually two to eight characters identifier that is individual to each designer, and allows for proper distinction between different authors' content.
@@ -12,8 +10,8 @@ If an addon does not have a tag it could cause a conflict with another addon: th
 
 Tags are used in the following **mod/addon** contents:
 
-* [Global variables](Identifier#Recommendations "Identifier")
-* [Function names](Arma_3__Functions_Library#Tag "Arma 3: Functions Library")
+* [Global variables](Identifier#recommendations-identifier)
+* [Function names](Arma_3__Functions_Library#tag-arma-3-functions-library)
 * New classes (in config.cpp files)
 * P3D names
 * Addon PBO names - this is less true in Arma 3 since mod management is made through Steam.  
@@ -21,7 +19,7 @@ Tags are used in the following **mod/addon** contents:
 
 ⓘ
 
-It is [good practice](Code_Best_Practices#Variable_format "Code Best Practices") for mission framework makers to use tags for global variables as well.
+It is [good practice](Code_Best_Practices#variable-format-code-best-practices) for mission framework makers to use tags for global variables as well.
 
 ## Rules
 

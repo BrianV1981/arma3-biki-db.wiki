@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Smoothly animates given flag from current position on the flag pole to the given position. When flag animation is done, the [scripted event handler](Arma_3__Scripted_Event_Handlers "Arma 3: Scripted Event Handlers") ["FlagAnimationDone"](Arma_3__Scripted_Event_Handlers#BIS_fnc_animateFlag "Arma 3: Scripted Event Handlers") is called.
+:   Smoothly animates given flag from current position on the flag pole to the given position. When flag animation is done, the [scripted event handler](Arma_3__Scripted_Event_Handlers "Arma 3: Scripted Event Handlers") ["FlagAnimationDone"](Arma_3__Scripted_Event_Handlers#bis-fnc-animateflag-arma-3-scripted-event-handlers) is called.
 
 Execution:
 :   [call](call "call")

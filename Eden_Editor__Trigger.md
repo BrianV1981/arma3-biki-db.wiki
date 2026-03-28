@@ -1,20 +1,18 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Asset Types](offline_stub "Category:Eden Editor: Asset Types")
 
 A trigger is a virtual entity which executes an action once a specific condition is met.
 
-[![3den triggerArea3D.jpg](/wikidata/images/9/97/3den_triggerArea3D.jpg)](offline_stub)
+[![3den triggerArea3D.jpg](_wikidata_images_9_97_3den_triggerArea3D.jpg)](offline_stub)
 
 ## Trigger Area
 
 A trigger has an area. It can be scaled in all axes and it can be rotated around Z (up) axis. Some areas have unlimited height by default, but that can be changed by manually adjusting their vertical scale. Setting it to negative value will make them unlimited vertically again.
 
-[![3den triggerAreaZ.gif](/wikidata/images/1/1b/3den_triggerAreaZ.gif)](offline_stub)
+[![3den triggerAreaZ.gif](_wikidata_images_1_1b_3den_triggerAreaZ.gif)](offline_stub)
 
 You can see it visualised both in the scene and in the map, but by default you cannot interact with it. However, when the trigger is selected, you can drag it by its area in the map.
 
-[![3den triggerMove2D.gif](/wikidata/images/3/32/3den_triggerMove2D.gif)](offline_stub)
+[![3den triggerMove2D.gif](_wikidata_images_3_32_3den_triggerMove2D.gif)](offline_stub)
 
 ## Activation Condition
 
@@ -28,7 +26,7 @@ Animals are part of the civillian side. That means they can activate triggers wh
 
 Use the **Set Trigger Owner** connection to assign the trigger to a specific group. It will change the available activation options from the general ones (e.g. any BLUFOR character) to the group specific ones (e.g. any member of the group).
 
-[![3den connectTriggerOwner.gif](/wikidata/images/3/3d/3den_connectTriggerOwner.gif)](offline_stub)
+[![3den connectTriggerOwner.gif](_wikidata_images_3_3d_3den_connectTriggerOwner.gif)](offline_stub)
 
 ## Timer
 
@@ -51,7 +49,7 @@ Triggers are the primary way to design the scenario flow without use of external
 | Name | Category | Description | Property | Type |
 | **Variable Name** | Init | Unique system name. Can contain only letters, numbers and underscore. The name is not case sensitive, so 'someName' and 'SOMENAME' are treated as the same variables. | name | [String](String "String") |
 | **Text** | Init | Trigger description. Players can see it in the radio menu when its activation is set to 'Radio'. Also visible in tooltip when hovering over the trigger in the editor. | text | [String](String "String") |
-| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#Introduction "Position") |
+| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#introduction-position) |
 | **Rotation** | Transformation | Local rotation in degrees. X is pitch, Y is roll and Z is yaw. | rotation | [Number](Number "Number") |
 | **Size** | Transformation | Area size in meters in format [a, b, c]. | size3 | [Array](Array "Array") |
 | **Shape** | Transformation | Area shape. Available options:   * **Ellipse** * **Rectangle** | IsRectangle | [Boolean](Boolean "Boolean") |

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Namikaze](offline_stub "User:Namikaze")(Redirected from [Namikaze's Sandbox](index "Namikaze's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

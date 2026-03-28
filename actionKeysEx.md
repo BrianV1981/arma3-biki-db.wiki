@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 Hover & click on the images for description
 
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Gives a broken down version of [actionKeys](actionKeys "actionKeys") return. Returns an [Array](Array "Array") containing the breakdowns of the [dikCodes](DIK_KeyCodes "DIK KeyCodes") of keys, buttons and combos assigned to the given user action.  
-    Action names can be found in config class ControllerSchemes or [user action names](offline_stub "Category:Key Actions") or user profile (see [Example 1](#Example_1)).  
+    Action names can be found in config class ControllerSchemes or [user action names](offline_stub "Category:Key Actions") or user profile (see [Example 1](#example-1)).  
     In addition, some of the actions are also listed here: [inputAction/actions](inputAction_actions "inputAction/actions")
     The Key Device can be one of several types:
 

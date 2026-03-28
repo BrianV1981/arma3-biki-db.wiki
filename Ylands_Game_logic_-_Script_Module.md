@@ -1,18 +1,16 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Script Module](index "Ylands Game logic - Script Module"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.5](offline_stub "Category:Ylands 1.5")
 
 # Description
 
-[![Icon](/wikidata/images/9/94/Ylands_Script_Module_Icon.png)](offline_stub "Icon")
+[![Icon](_wikidata_images_9_94_Ylands_Script_Module_Icon.png)](offline_stub "Icon")
 
 A "black box" that contains other game logics and scripts. It helps organize the game logics and can be used to easily share them in a composition for other creators. It can also be used to hide the scripting to prevent idea theft, but still allow the composition to function.
 
 # Properties
 
-[![Properties](/wikidata/images/thumb/1/17/Ylands_Script_Module_Properties.png/400px-Ylands_Script_Module_Properties.png)](offline_stub "Properties")
+[![Properties](_wikidata_images_thumb_1_17_Ylands_Script_Module_Properties.png_400px-Ylands_Script_Module_Properties.png)](offline_stub "Properties")
 
 ### Components
 
@@ -40,7 +38,7 @@ Once the scripts are complete, the Script Module Source can be finalized using t
 * The creator can access the instructions in a Script Module just like the instructions from a [Entity Storage](Ylands_Game_logic_-_Entity_storage "Ylands:Game logic - Entity storage") or [Global Storage](Ylands_Game_logic_-_Global_storage "Ylands:Game logic - Global storage").
 * The creator can use the eyedropper on game logics within the Script Module by using the eyedropper on the Script Module icon, then selecting the correct one from a list of the contained game logics. This can also be used to add game logics within a Script Module to a second Script Module Source.
 
-[![Ylands Script Module Eyedropper Menu.png](/wikidata/images/thumb/0/03/Ylands_Script_Module_Eyedropper_Menu.png/400px-Ylands_Script_Module_Eyedropper_Menu.png)](offline_stub)
+[![Ylands Script Module Eyedropper Menu.png](_wikidata_images_thumb_0_03_Ylands_Script_Module_Eyedropper_Menu.png_400px-Ylands_Script_Module_Eyedropper_Menu.png)](offline_stub)
 
 ---
 

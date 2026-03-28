@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Carrier Command: Gaea Mission](offline_stub "Category:Carrier Command: Gaea Mission")
 
 This list enumerates the offensive weapons found in [Carrier Command: Gaea Mission](offline_stub "Category:Carrier Command: Gaea Mission"). For a repair gun and other supporting devices see  [List of supports](Carrier_Command__Gaea_Mission__List_of_supports "Carrier Command: Gaea Mission: List of supports")

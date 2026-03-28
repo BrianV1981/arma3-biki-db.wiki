@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Revive](index "Revive"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 Revive is a multiplayer system built to enhance teamwork during infantry gameplay. Its main highlights are:
 
 * Deep customization that allows tailoring for different gamestyles

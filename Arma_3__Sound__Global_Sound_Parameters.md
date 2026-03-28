@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 
 Definition of default sound properties, which are applied on every sound if not overridden by custom definition within [SoundSet](Arma_3__Sound__SoundSet "Arma 3: Sound: SoundSet").

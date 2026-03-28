@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Vektorboson](offline_stub "User:Vektorboson")(Redirected from [Vektorboson's Sandbox](index "Vektorboson's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

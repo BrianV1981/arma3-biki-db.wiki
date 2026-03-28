@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")[ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")[Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 This page is for games **before** Arma 3. For a dedicated Arma 3 page, see [Arma 3: Basic Server Config File](Arma_3__Basic_Server_Config_File "Arma 3: Basic Server Config File").
 
-This article deals with the **basic.cfg**, the name means nothing, and can be called anything. The real name is determined by the [-cfg](Arma_2__Startup_Parameters#Server_Options "Arma 2: Startup Parameters") command line option when launching the dedicated server or the game executable - in other words **it also works for clients**. When you do not provide a name, a default .cfg file is loaded with a name depending on a product, located in the Documents area of the OS user profile. (For Arrowhead the name is ArmA2OA.cfg, for Arma 2 it is [arma2.cfg](arma2.cfg "arma2.cfg")).
+This article deals with the **basic.cfg**, the name means nothing, and can be called anything. The real name is determined by the [-cfg](Arma_2__Startup_Parameters#server-options-arma-2-startup-parameters) command line option when launching the dedicated server or the game executable - in other words **it also works for clients**. When you do not provide a name, a default .cfg file is loaded with a name depending on a product, located in the Documents area of the OS user profile. (For Arrowhead the name is ArmA2OA.cfg, for Arma 2 it is [arma2.cfg](arma2.cfg "arma2.cfg")).
 
 In this configuration file you should configure your server's connectivity, mainly for performance tuning.
 

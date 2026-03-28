@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Before Flashpoint](offline_stub "Category:Before Flashpoint")
 
 Rio Grande was supposed to be a modern 3D remake of River Raid, an 8-bit classics from Activision.

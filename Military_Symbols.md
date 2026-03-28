@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")[Arma 3: Editor Modules](offline_stub "Category:Arma 3: Editor Modules")
 
 Military Symbols allow to display units' military symbol in real time either in-game (above units), on map or both.
@@ -32,7 +30,7 @@ To set up colors in RGB format put the following into module`s init line:
 
 :   :   Example:
 
-        [this](Magic_Variables#this_2) <setVariable> ["rules", [["o_", [0.00001, 1, 0, 1]], ["b_", [1, 0, 0, 1]], ["n_", [0, 0.7, 0, 1]], ["n_", [0.8, 0.8, 0, 0]]], <true>]
+        [this](Magic_Variables#this-2) <setVariable> ["rules", [["o_", [0.00001, 1, 0, 1]], ["b_", [1, 0, 0, 1]], ["n_", [0, 0.7, 0, 1]], ["n_", [0.8, 0.8, 0, 0]]], <true>]
 
 Where array after prefix has format : [Red, Green, Blue, Alpha (transparency)]
 
@@ -116,7 +114,7 @@ In Arma 2 you have to use <waitUntil> { <not> <isNil> "BIS_fnc_init" };..
 
 ## Marker list
 
-[![APP-6.jpg](/wikidata/images/a/a3/APP-6.jpg)](offline_stub)
+[![APP-6.jpg](_wikidata_images_a_a3_APP-6.jpg)](offline_stub)
 
 Icon name consists of **prefix** and **name**. Prefix is used to define side and can be one of following:
 

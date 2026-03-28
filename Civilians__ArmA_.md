@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
 |  |  |
@@ -29,13 +27,13 @@ The citizens of Sahrani you can meet in two skin tones. All of them wear lazy t-
 
 ## Famous Characters
 
-* [![Marian Quandt (Field Reporter)](/wikidata/images/thumb/f/fb/Arma_quandt.jpg/120px-Arma_quandt.jpg)](offline_stub "Marian Quandt (Field Reporter)")
+* [![Marian Quandt (Field Reporter)](_wikidata_images_thumb_f_fb_Arma_quandt.jpg_120px-Arma_quandt.jpg)](offline_stub "Marian Quandt (Field Reporter)")
 
   Marian Quandt (Field Reporter)
-* [![Ed (Anchorman)](/wikidata/images/thumb/8/8a/Arma_anchorman.jpg/120px-Arma_anchorman.jpg)](offline_stub "Ed (Anchorman)")
+* [![Ed (Anchorman)](_wikidata_images_thumb_8_8a_Arma_anchorman.jpg_120px-Arma_anchorman.jpg)](offline_stub "Ed (Anchorman)")
 
   Ed (Anchorman)
-* [![Thomas Nordwick (Field Reporter)](/wikidata/images/thumb/f/f5/Arma_reporter.jpg/120px-Arma_reporter.jpg)](offline_stub "Thomas Nordwick (Field Reporter)")
+* [![Thomas Nordwick (Field Reporter)](_wikidata_images_thumb_f_f5_Arma_reporter.jpg_120px-Arma_reporter.jpg)](offline_stub "Thomas Nordwick (Field Reporter)")
 
   Thomas Nordwick (Field Reporter)
 

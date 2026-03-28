@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Objects](index "ArmA: Objects"))  
 
 Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")

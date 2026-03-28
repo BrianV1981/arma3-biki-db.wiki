@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 Hover & click on the images for description
 
@@ -27,7 +25,7 @@ Parameters:
 :   arguments: [Anything](Anything "Anything") - (Optional, default [nil](nil "nil")) arguments to pass to the code in _this variable. Default: [nil](nil "nil")
 :   cycles: [Number](Number "Number") - (Optional, default 100000) wanted number of cycles to run the given code. > 1000 is recommended
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 :   ignoreTimeLimit: [Boolean](Boolean "Boolean") - (Optional, default false) - ignore the 1 second timelimit, and always run the provided number of cycles (except in multiplayer)
 
 Return Value:

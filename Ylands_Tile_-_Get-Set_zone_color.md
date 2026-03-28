@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set zone color](index "Ylands Tile - Get-Set zone color"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Color
 
-[![YlandsTile-492-get.png](/wikidata/images/e/e8/YlandsTile-492-get.png)](offline_stub)
+[![YlandsTile-492-get.png](_wikidata_images_e_e8_YlandsTile-492-get.png)](offline_stub)
 
-[![YlandsTile-492-set.png](/wikidata/images/4/4f/YlandsTile-492-set.png)](offline_stub)
+[![YlandsTile-492-set.png](_wikidata_images_4_4f_YlandsTile-492-set.png)](offline_stub)
 
 ```
 get color(): YColor;

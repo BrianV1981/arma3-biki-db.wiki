@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Survival Mobile](index "Ylands Codex Survival Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

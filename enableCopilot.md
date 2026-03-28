@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.01") [1.01](offline_stub "Category:Introduced with Take On Helicopters version 1.01")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.01") [1.01](offline_stub "Category:Introduced with Take On Helicopters version 1.01")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -53,8 +51,8 @@ See also:
 [Strangepete](offline_stub "User:Strangepete")
 :   Only enables the user actions, not who is in control - pilot can lock or unlock co-pilot controls in multiplayer while still true.
 
-    * Actions: [LockVehicleControl](Arma_3__Actions#LockVehicleControl "Arma 3: Actions"), [UnlockVehicleControl](Arma_3__Actions#UnlockVehicleControl "Arma 3: Actions"), [SuspendVehicleControl](Arma_3__Actions#SuspendVehicleControl "Arma 3: Actions") and [TakeVehicleControl](Arma_3__Actions#TakeVehicleControl "Arma 3: Actions")
-    * You can use the [Arma 3 Event Handler - ControlsShifted](Arma_3__Event_Handlers#ControlsShifted "Arma 3: Event Handlers") to detect [Take](Arma_3__Actions#TakeVehicleControl "Arma 3: Actions") and [Release](Arma_3__Actions#SuspendVehicleControl "Arma 3: Actions") actions.
+    * Actions: [LockVehicleControl](Arma_3__Actions#lockvehiclecontrol-arma-3-actions), [UnlockVehicleControl](Arma_3__Actions#unlockvehiclecontrol-arma-3-actions), [SuspendVehicleControl](Arma_3__Actions#suspendvehiclecontrol-arma-3-actions) and [TakeVehicleControl](Arma_3__Actions#takevehiclecontrol-arma-3-actions)
+    * You can use the [Arma 3 Event Handler - ControlsShifted](Arma_3__Event_Handlers#controlsshifted-arma-3-event-handlers) to detect [Take](Arma_3__Actions#takevehiclecontrol-arma-3-actions) and [Release](Arma_3__Actions#suspendvehiclecontrol-arma-3-actions) actions.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=enableCopilot&oldid=369225>"
 

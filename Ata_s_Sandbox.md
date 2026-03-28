@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Ata](offline_stub "User:Ata")(Redirected from [Ata's Sandbox](index "Ata's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

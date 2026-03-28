@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.02") [1.02](offline_stub "Category:Introduced with Arma 3 version 1.02")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.02") [1.02](offline_stub "Category:Introduced with Arma 3 version 1.02")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -21,7 +19,7 @@ Syntax:
 
 Parameters:
 :   myObject: [Object](Object "Object")
-:   centerOfMass: [PositionRelative](Position#PositionRelative "Position") - relative to the model centre
+:   centerOfMass: [PositionRelative](Position#positionrelative-position) - relative to the model centre
 :   time: [Number](Number "Number") - transition time, 0 for instant center of mass transfer
 
 Return Value:
@@ -34,7 +32,7 @@ Syntax:
 
 Parameters:
 :   myObject: [Object](Object "Object")
-:   centerOfMass: [PositionRelative](Position#PositionRelative "Position") - relative to the model centre
+:   centerOfMass: [PositionRelative](Position#positionrelative-position) - relative to the model centre
 
 Return Value:
 :   [Nothing](Nothing "Nothing")
@@ -61,7 +59,7 @@ See also:
 :   Posted on 20 Jun, 2014 - 12:50
 
 [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5")
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22") A quick reference:
+:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22") A quick reference:
 
     | category | [setMass](setMass "setMass") | setCenterOfMass |
     | --- | --- | --- |

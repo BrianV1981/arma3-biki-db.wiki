@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 clone](index "Ylands Tile - Vector3 clone"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Clone
 
-[![YlandsTile-997-get.png](/wikidata/images/5/5b/YlandsTile-997-get.png)](offline_stub)
+[![YlandsTile-997-get.png](_wikidata_images_5_5b_YlandsTile-997-get.png)](offline_stub)
 
 ```
 get cloned(): YVector3;

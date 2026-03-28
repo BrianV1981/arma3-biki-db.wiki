@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
 To animate a model, you have to make use of both, the *cfgModels* and *cfgSkeletons* class.

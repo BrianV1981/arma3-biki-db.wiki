@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Energy Basics Mobile](index "Ylands Codex Energy Basics Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

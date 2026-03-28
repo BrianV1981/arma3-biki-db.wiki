@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Module Framework](index "Arma 3 Module Framework"))  
 
 Categories: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
@@ -16,7 +14,7 @@ Here you will find everything you need to know when it comes to creating modules
 ## Create a Module by Script
 
 A module can be created using [createUnit](createUnit "createUnit") (do **not** use [createVehicle](createVehicle "createVehicle") or [createAgent](createAgent "createAgent")). Same as normal units, a [Group](Group "Group") must be created first.  
-Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.86") [1.86](offline_stub "Category:Introduced with Arma 3 version 1.86") the variable [BIS_fnc_initModules](BIS_fnc_initModules "BIS fnc initModules")_disableAutoActivation must be set to [false](false "false") in its init to allow its init code to run.
+Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.86") [1.86](offline_stub "Category:Introduced with Arma 3 version 1.86") the variable [BIS_fnc_initModules](BIS_fnc_initModules "BIS fnc initModules")_disableAutoActivation must be set to [false](false "false") in its init to allow its init code to run.
 
 **Example:**
 
@@ -29,7 +27,7 @@ _moduleGroup,
 
 ## Creating a Module
 
-Arma 3 introduces a module framework which aims to simplify the configuration of modules and the way their functions are executed (Globally,[JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting"))
+Arma 3 introduces a module framework which aims to simplify the configuration of modules and the way their functions are executed (Globally,[JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting))
 
 ### Create a Module Addon
 
@@ -217,11 +215,11 @@ class CfgVehicles
 
 [↑ Back to spoiler's top](#bikisp69c190dc03fcd)
 
-[![](/wikidata/images/thumb/3/3c/A3_modules_info.jpg/230px-A3_modules_info.jpg)](offline_stub)
+[![](_wikidata_images_thumb_3_3c_A3_modules_info.jpg_230px-A3_modules_info.jpg)](offline_stub)
 
 [2D Editor](2D_Editor "2D Editor"): The description is available after clicking on "Show Info" button when editing the module
 
-[![](/wikidata/images/thumb/d/d8/A3_3den_ModuleDescription.jpg/230px-A3_3den_ModuleDescription.jpg)](offline_stub)
+[![](_wikidata_images_thumb_d_d8_A3_3den_ModuleDescription.jpg_230px-A3_3den_ModuleDescription.jpg)](offline_stub)
 
 [Eden Editor](offline_stub "Category:Eden Editor"): The description is available after opening the modules' attributes window
 
@@ -352,14 +350,14 @@ Zeus place-able modules are local to the client that placed the module.
 
 ## Module Properties
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 If you use the [Eden Editor](offline_stub "Category:Eden Editor") please visit [Eden Editor: System](Eden_Editor__System "Eden Editor: System").
 
 | Property Name | Description |
 | --- | --- |
 | *Name* | The name of a module can be used to refer to the object in script code. Like all variable names, the name must not contain any spaces or reserved characters. You should try to make it something meaningful and avoid conflicts. Note that if a variable exists with an identical name, no warning will be given and the name will refer to the variable first, rather than the named unit. If you copy and paste a named entity, the duplicate will be automatically have an underscore and number appended to it is name to avoid conflicts. |
-| *Initialization* | Any [script](Scripting "Scripting") code placed in this box will be executed as the mission begins. Script code is extremely powerful and useful - it allows you to create many effects and change aspects of the mission that would not be possible using only the graphical interface of the mission editor. For example, to make a soldier begin the mission unarmed, add "[removeAllWeapons](removeAllWeapons "removeAllWeapons") [this](Magic_Variables#this_2 "Magic Variables")" (without the quotation marks) to it is initialization string. Any [expressions](Expression "Expression") in the initialization field must return [nothing](Nothing "Nothing"), or an error message will prevent the unit dialogue from closing. |
+| *Initialization* | Any [script](Scripting "Scripting") code placed in this box will be executed as the mission begins. Script code is extremely powerful and useful - it allows you to create many effects and change aspects of the mission that would not be possible using only the graphical interface of the mission editor. For example, to make a soldier begin the mission unarmed, add "[removeAllWeapons](removeAllWeapons "removeAllWeapons") [this](Magic_Variables#this-2-magic-variables)" (without the quotation marks) to it is initialization string. Any [expressions](Expression "Expression") in the initialization field must return [nothing](Nothing "Nothing"), or an error message will prevent the unit dialogue from closing. |
 | *Description* | The description property is not used by modules. However, it is used by some functions and it changes the tooltip in [Eden Editor](offline_stub "Category:Eden Editor") when hovering over the module icon. |
 | *Probability of Presence* | Defines how likely it is that the entity will exist each time the mission is played. This can be used to add a bit of randomness to missions. Moving the slider all the way to the right means the object will always be there, all the way to the left means the unit will never appear. Note the *Condition of Presence* must also return true if the entity is to appear in the mission. |
 | *Condition of Presence* | This is a script code condition which must return true in order for the object to appear in the mission. By default this reads "true" which means the object will appear as defined by it is *Probability of Presence*. For an example, if you wanted a unit to appear only if the mission is being played in Veteran mode, place "![cadetMode](cadetMode "cadetMode")" (without quotation marks) in it is Condition of Presence box. A unit with a Condition of Presence that returns false will not exist in the mission, irrespective of its *Probability of Presence*. |
@@ -378,7 +376,7 @@ Here you can find links to modules which are documented on this wiki.
 
 ### Arma 3
 
-Last updated: [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+Last updated: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 | Module Name | Category | Addon | Function | Description |
 | --- | --- | --- | --- | --- |
@@ -523,7 +521,7 @@ Total number of modules: 154
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Modules "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#modules-biki-export-scripts) page.
 
 ### Take On Helicopters
 

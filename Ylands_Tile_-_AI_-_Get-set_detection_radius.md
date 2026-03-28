@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - AI - Get-set detection radius](index "Ylands Tile - AI - Get-set detection radius"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

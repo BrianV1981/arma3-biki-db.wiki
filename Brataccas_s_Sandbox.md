@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Brataccas](offline_stub "User:Brataccas")(Redirected from [Brataccas's Sandbox](index "Brataccas's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

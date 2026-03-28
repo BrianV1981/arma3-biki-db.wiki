@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Mikero Tools](offline_stub "Category:Mikero Tools")
 
 **Arma3 to P:\ from mikero**

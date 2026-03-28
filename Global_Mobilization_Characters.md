@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
 ## Clothing

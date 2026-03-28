@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Illuminator](offline_stub "User:Illuminator")(Redirected from [Illuminator's Sandbox](index "Illuminator's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [To-do](Category_To-do "Category:To-do")[Clarification needed](Category_Clarification_needed "Category:Clarification needed")[AI](Category_AI "Category:AI")
 
 [Real Virtuality](Real_Virtuality "Real Virtuality") games' AI groups all work the same way with vehicles. Aside from game-specific commands, this page applies from Operation Flashpoint to Arma 3.
@@ -22,7 +20,7 @@ Categories: [To-do](Category_To-do "Category:To-do")[Clarification needed](Categ
 
 **[TODO](Category_To-do "Category:To-do"):** Sort this.
 
-* The AI choosing what vehicle to use based on the vehicle's [cost](CfgVehicles_Config_Reference#cost "CfgVehicles Config Reference") value. The distance from the vehicle may also play a role.
+* The AI choosing what vehicle to use based on the vehicle's [cost](CfgVehicles_Config_Reference#cost-cfgvehicles-config-reference) value. The distance from the vehicle may also play a role.
 * When deciding whether to board a vehicle, AI leaders seem to only consider the transport benefit of a vehicle, ignoring any combat benefits the vehicle may provide.
 * An AI group leader can be forced to order his group to board the specified vehicle with [orderGetIn](orderGetIn "orderGetIn") [true](true "true"). Setting to [false](false "false") will cancel the order, but the AI will first enter to get out again immediately thereafter. To immediately (potentially temporarily) halt the AI moving to the vehicle one can use [allowGetIn](allowGetIn "allowGetIn") [false](false "false").
 * When a vehicle is added this way, it can appear as a target for the enemy - even if the vehicle currently has no crew.[Clarify](Category_Clarification_needed "Category:Clarification needed")
@@ -44,7 +42,7 @@ Categories: [To-do](Category_To-do "Category:To-do")[Clarification needed](Categ
 
 ### Shared Commands
 
-* [fullCrew](fullCrew "fullCrew") Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.12 "Category:Introduced with Arma 3 version 2.12") [2.12](Category_Introduced_with_Arma_3_version_2.12 "Category:Introduced with Arma 3 version 2.12") the output of the command includes vehicle's assigned units
+* [fullCrew](fullCrew "fullCrew") Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.12 "Category:Introduced with Arma 3 version 2.12") [2.12](Category_Introduced_with_Arma_3_version_2.12 "Category:Introduced with Arma 3 version 2.12") the output of the command includes vehicle's assigned units
 
 ---
 

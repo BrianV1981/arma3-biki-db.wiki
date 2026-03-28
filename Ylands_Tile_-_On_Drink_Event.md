@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Drink Event](index "Ylands Tile - On Drink Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Drink
 
-[![YlandsTile-435.png](/wikidata/images/4/48/YlandsTile-435.png)](offline_stub)
+[![YlandsTile-435.png](_wikidata_images_4_48_YlandsTile-435.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when target **potion** is being drunk by a **player**.
 
 ## On Drink
 
-[![YlandsTile-436.png](/wikidata/images/9/94/YlandsTile-436.png)](offline_stub)
+[![YlandsTile-436.png](_wikidata_images_9_94_YlandsTile-436.png)](offline_stub)
 
 ### Availability
 

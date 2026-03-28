@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 random rotation](index "Ylands Tile - Vector3 random rotation"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Random Rotation()
 
-[![YlandsTile-534.png](/wikidata/images/1/11/YlandsTile-534.png)](offline_stub)
+[![YlandsTile-534.png](_wikidata_images_1_11_YlandsTile-534.png)](offline_stub)
 
 ```
 static randomRotation(): YVector3;

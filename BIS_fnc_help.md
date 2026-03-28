@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -15,13 +13,13 @@ Description:
     * [Arma 3: Functions Library](Arma_3__Functions_Library "Arma 3: Functions Library")
     * [Take On Helicopters: Functions Library](Take_On_Helicopters__Functions_Library "Take On Helicopters: Functions Library")
 
-    * [![Arma 2 and Arma 2: Operation Arrowhead](/wikidata/images/thumb/b/bc/Fnc_help.jpg/120px-Fnc_help.jpg)](offline_stub "Arma 2 and Arma 2: Operation Arrowhead")
+    * [![Arma 2 and Arma 2: Operation Arrowhead](_wikidata_images_thumb_b_bc_Fnc_help.jpg_120px-Fnc_help.jpg)](offline_stub "Arma 2 and Arma 2: Operation Arrowhead")
 
       Arma 2 and Arma 2: Operation Arrowhead
-    * [![Take On Helicopters](/wikidata/images/thumb/3/3c/Take_On_Helicopters_Functions_Viewer.jpg/120px-Take_On_Helicopters_Functions_Viewer.jpg)](offline_stub "Take On Helicopters")
+    * [![Take On Helicopters](_wikidata_images_thumb_3_3c_Take_On_Helicopters_Functions_Viewer.jpg_120px-Take_On_Helicopters_Functions_Viewer.jpg)](offline_stub "Take On Helicopters")
 
       Take On Helicopters
-    * [![Arma 3](/wikidata/images/thumb/a/ad/A3_FunctionViewer_Overview.png/120px-A3_FunctionViewer_Overview.png)](offline_stub "Arma 3")
+    * [![Arma 3](_wikidata_images_thumb_a_ad_A3_FunctionViewer_Overview.png_120px-A3_FunctionViewer_Overview.png)](offline_stub "Arma 3")
 
       Arma 3
 

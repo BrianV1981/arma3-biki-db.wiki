@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2: Version History](index "ArmA 2: Version History"))  
 
 Category: [Arma 2: Patches & Updates](offline_stub "Category:Arma 2: Patches & Updates")

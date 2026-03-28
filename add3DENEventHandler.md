@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
@@ -22,8 +20,8 @@ Parameters:
 :   code: [Code](Code "Code")
 
     * Event Handler parameters are accessible via [_this](Magic_Variables#this)
-    * The Event Handler type is available as [_thisEvent](Magic_Variables#thisEvent)
-    * The Event Handler index is available as [_thisEventHandler](Magic_Variables#thisEventHandler)
+    * The Event Handler type is available as [_thisEvent](Magic_Variables#thisevent)
+    * The Event Handler index is available as [_thisEventHandler](Magic_Variables#thiseventhandler)
 
 Return Value:
 :   [Number](Number "Number")

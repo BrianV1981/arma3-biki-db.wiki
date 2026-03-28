@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Description:
 
     The player has to be defined as BIN_player for the voice lines to be spoken.
 
-    [![enoch icon ca.png](/wikidata/images/thumb/7/76/enoch_icon_ca.png/32px-enoch_icon_ca.png)](Arma_3_Contact "Arma 3 Contact")
+    [![enoch icon ca.png](_wikidata_images_thumb_7_76_enoch_icon_ca.png_32px-enoch_icon_ca.png)](Arma_3_Contact "Arma 3 Contact")
 
     This content is exclusive to the [Arma 3 Contact](Arma_3_Contact "Arma 3 Contact") Expansion.
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [cfgRecoils](index "cfgRecoils"))  
 
 Category: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")

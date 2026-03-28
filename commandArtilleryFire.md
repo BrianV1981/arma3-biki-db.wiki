@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -24,7 +22,7 @@ Syntax:
 
 Parameters:
 :   unit: [Object](Object "Object")
-:   position: [PositionAGL](Position#PositionAGL "Position")
+:   position: [PositionAGL](Position#positionagl-position)
 :   type: [String](String "String") - magazine class name from [CfgMagazines](Arma_3__CfgMagazines "Arma 3: CfgMagazines") (case sensitive).
 :   rounds: [Number](Number "Number")
 

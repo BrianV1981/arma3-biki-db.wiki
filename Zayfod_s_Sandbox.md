@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Zayfod](offline_stub "User:Zayfod")(Redirected from [Zayfod's Sandbox](index "Zayfod's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

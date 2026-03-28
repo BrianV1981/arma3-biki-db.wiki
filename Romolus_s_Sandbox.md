@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Romolus](offline_stub "User:Romolus")(Redirected from [Romolus's Sandbox](index "Romolus's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

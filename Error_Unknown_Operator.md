@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Common Scripting Errors](offline_stub "Category:Common Scripting Errors")
 
 This error occurs when the game engine has attempted to parse something as an operator, but could not successfully find the given symbol.

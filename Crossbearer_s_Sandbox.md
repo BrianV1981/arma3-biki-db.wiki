@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Crossbearer](offline_stub "User:Crossbearer")(Redirected from [Crossbearer's Sandbox](index "Crossbearer's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Notification](index "Notification"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")

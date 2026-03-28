@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Answer enabled](index "Ylands Tile - Answer enabled"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Answer Enabled(Dialogue, Id, Enabled)
 
-[![YlandsTile-226.png](/wikidata/images/7/71/YlandsTile-226.png)](offline_stub)
+[![YlandsTile-226.png](_wikidata_images_7_71_YlandsTile-226.png)](offline_stub)
 
 ```
 enableAnswer(id: number, enabled: boolean): void;

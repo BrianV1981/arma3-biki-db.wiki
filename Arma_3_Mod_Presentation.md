@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Mod Presentation](index "Arma 3 Mod Presentation"))
 
 ⓘ

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Community Websites](index "ArmA: Community Websites"))  
 
 Category: [ArmA: Armed Assault: Community Websites](offline_stub "Category:ArmA: Armed Assault: Community Websites")

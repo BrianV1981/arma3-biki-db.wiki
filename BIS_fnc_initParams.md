@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Initialize [mission params](Mission_Parameters "Mission Parameters") and create log in the diary.  
-    Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") it is possible to deactivate automatic parameter initialization in **singleplayer** by setting BIS_fnc_initParams_skip to [true](true "true") in [preInit](Arma_3__Functions_Library "Arma 3: Functions Library").
+    Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") it is possible to deactivate automatic parameter initialization in **singleplayer** by setting BIS_fnc_initParams_skip to [true](true "true") in [preInit](Arma_3__Functions_Library "Arma 3: Functions Library").
 
 Execution:
 :   [call](call "call")

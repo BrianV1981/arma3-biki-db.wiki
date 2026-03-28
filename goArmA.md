@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Category: [Community Tools](offline_stub "Category:Community Tools")
 
 ## What is goArmA
 
-[![goarma banner.jpg](/wikidata/images/9/97/goarma_banner.jpg)](offline_stub)
+[![goarma banner.jpg](_wikidata_images_9_97_goarma_banner.jpg)](offline_stub)
 
 **"goArmA - launching all the gear"**,  
   
@@ -44,11 +42,11 @@ based on customisable startprofiles, is a one-click solution that fulfils almost
 
 *This featurelist reflects version 1.0.40*
 
-[![](/wikidata/images/thumb/b/b8/goarma_launch.jpg/425px-goarma_launch.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_b8_goarma_launch.jpg_425px-goarma_launch.jpg)](offline_stub)
 
 Splashmode.
 
-[![](/wikidata/images/thumb/4/4e/goarma_edit.jpg/425px-goarma_edit.jpg)](offline_stub)
+[![](_wikidata_images_thumb_4_4e_goarma_edit.jpg_425px-goarma_edit.jpg)](offline_stub)
 
 Editmode.
 
@@ -111,7 +109,7 @@ Editmode.
 ---
 
 [Official **goArma** Homepage](http://www.goarma.com)  
-[![goarma mail.png](/wikidata/images/b/be/goarma_mail.png)](offline_stub)  
+[![goarma mail.png](_wikidata_images_b_be_goarma_mail.png)](offline_stub)  
 **goArmA - Created By The Storied Veterans**  
 [The Storied Veterans](Storied_Veterans "Storied Veterans")
 

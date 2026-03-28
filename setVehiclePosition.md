@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -23,7 +21,7 @@ Syntax:
 
 Parameters:
 :   object: [Object](Object "Object")
-:   position: [PositionATL](Position#PositionATL "Position") ([PositionAGL](Position#PositionAGL "Position") if boat or amphibious), [Position2D](Position#Introduction "Position"), or [Object](Object "Object") - desired placement position.
+:   position: [PositionATL](Position#positionatl-position) ([PositionAGL](Position#positionagl-position) if boat or amphibious), [Position2D](Position#introduction-position), or [Object](Object "Object") - desired placement position.
     If object is given, object position is used for *position*. Normally only *x* and *y* are considered, unless "CAN_COLLIDE" is used for special placement
 :   markers: [Array](Array "Array") of [Strings](String "String") - if the markers array contains one or more marker names, the position is chosen randomly and could be one of the marker positions or just the supplied main position.
     If marker had z coordinate set with [setMarkerPos](setMarkerPos "setMarkerPos"), the vehicle will be placed on the nearest surface below this z coordinate
@@ -66,7 +64,7 @@ Example 4:
 ### Additional Information
 
 See also:
-:   [setPos](setPos "setPos") [createUnit](createUnit "createUnit") [setPosASL](setPosASL "setPosASL") [setPosWorld](setPosWorld "setPosWorld") [setPosWorld](setPosWorld "setPosWorld") [createVehicle](createVehicle "createVehicle") [setPosAGLS](Position#setPosAGLS "Position")
+:   [setPos](setPos "setPos") [createUnit](createUnit "createUnit") [setPosASL](setPosASL "setPosASL") [setPosWorld](setPosWorld "setPosWorld") [setPosWorld](setPosWorld "setPosWorld") [createVehicle](createVehicle "createVehicle") [setPosAGLS](Position#setposagls-position)
 
 ### Notes
 

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![SOW Small Logo](/wikidata/images/0/0c/SOW_avatar.jpg)](offline_stub "SOW Small Logo")
+[![SOW Small Logo](_wikidata_images_0_0c_SOW_avatar.jpg)](offline_stub "SOW Small Logo")
 
 Sinews of War is a team of individuals that are dedicated to expanding the capabilities of the various titles provided by [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive"). Sinews of War is most noted for its discovery and exploitation of the [saveStatus](saveStatus "saveStatus") command in Multiplayer. Utilizing this exploit, SOW was able to create a project that allowed the saving of logistical and other data between missions in MP games much like the original Resistance campaign. The Sinews of War Team has since moved forward to try and provide assistance to the editing community in general.
 
@@ -50,11 +48,11 @@ This new website will be host to a project development repository where individu
 
 ### SOW v1.0
 
-[![](/wikidata/images/thumb/3/33/SOW1_Screen_1.JPG/300px-SOW1_Screen_1.JPG)](offline_stub)
+[![](_wikidata_images_thumb_3_33_SOW1_Screen_1.JPG_300px-SOW1_Screen_1.JPG)](offline_stub)
 
 Sinews of War v.1 Main Menu
 
-[![](/wikidata/images/thumb/2/2a/SOW1_Screen_2.JPG/300px-SOW1_Screen_2.JPG)](offline_stub)
+[![](_wikidata_images_thumb_2_2a_SOW1_Screen_2.JPG_300px-SOW1_Screen_2.JPG)](offline_stub)
 
 Sinews of War v.1 Weapons & Ammo Screen
 
@@ -68,15 +66,15 @@ One of the major flaws with this project was that it took an enormously long tim
 
 ### SOW v2.x
 
-[![](/wikidata/images/thumb/8/8b/SOW_LoadingScreen.jpg/300px-SOW_LoadingScreen.jpg)](offline_stub)
+[![](_wikidata_images_thumb_8_8b_SOW_LoadingScreen.jpg_300px-SOW_LoadingScreen.jpg)](offline_stub)
 
 Sinews of War v.2 Loading Screen
 
-[![](/wikidata/images/thumb/6/6c/SOW_AE2.jpg/300px-SOW_AE2.jpg)](offline_stub)
+[![](_wikidata_images_thumb_6_6c_SOW_AE2.jpg_300px-SOW_AE2.jpg)](offline_stub)
 
 Sinews of War v.2 Assign Equipment Screen
 
-[![](/wikidata/images/thumb/6/6b/SOW_MP.jpg/300px-SOW_MP.jpg)](offline_stub)
+[![](_wikidata_images_thumb_6_6b_SOW_MP.jpg_300px-SOW_MP.jpg)](offline_stub)
 
 Sinews of War v.2 Manage Personnel Screen
 

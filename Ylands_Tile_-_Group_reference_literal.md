@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Group reference literal](index "Ylands Tile - Group reference literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

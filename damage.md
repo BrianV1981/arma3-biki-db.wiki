@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version")[?](offline_stub "Category:Introduced with Operation Flashpoint version (page does not exist)")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -31,7 +29,7 @@ Return Value:
 ### Examples
 
 Example 1:
-:   [?](SQS_Syntax#Conditional) damage <player> [>](a_greater_b) 0.1 [:](SQS_Syntax#Conditional) <player> <groupChat> "I'm hurt! Medic!"
+:   [?](SQS_Syntax#conditional) damage <player> [>](a_greater_b) 0.1 [:](SQS_Syntax#conditional) <player> <groupChat> "I'm hurt! Medic!"
 
 Example 2:
 :   <if> (damage <player> [>](a_greater_b) 0.1) <then>
@@ -45,7 +43,7 @@ Example 3:
 ### Additional Information
 
 See also:
-:   [setDamage](setDamage "setDamage") [setHit](setHit "setHit") [getHit](getHit "getHit") [getHitIndex](getHitIndex "getHitIndex") [setHitIndex](setHitIndex "setHitIndex") [getHitPointDamage](getHitPointDamage "getHitPointDamage") [setHitPointDamage](setHitPointDamage "setHitPointDamage") [waterDamaged](waterDamaged "waterDamaged") ["HandleDamage" Event Handler](Arma_3__Event_Handlers#HandleDamage "Arma 3: Event Handlers")
+:   [setDamage](setDamage "setDamage") [setHit](setHit "setHit") [getHit](getHit "getHit") [getHitIndex](getHitIndex "getHitIndex") [setHitIndex](setHitIndex "setHitIndex") [getHitPointDamage](getHitPointDamage "getHitPointDamage") [setHitPointDamage](setHitPointDamage "setHitPointDamage") [waterDamaged](waterDamaged "waterDamaged") ["HandleDamage" Event Handler](Arma_3__Event_Handlers#handledamage-arma-3-event-handlers)
 
 ### Notes
 

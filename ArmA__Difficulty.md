@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Difficulty](index "ArmA: Difficulty"))  
 
 Category: [AI](offline_stub "Category:AI")

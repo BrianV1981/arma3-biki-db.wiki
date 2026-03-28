@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Hottentotten mike](offline_stub "User:Hottentotten mike")(Redirected from [Hottentotten mike's Sandbox](index "Hottentotten mike's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

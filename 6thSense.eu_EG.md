@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Sponsored by [6thSense.eu](6thSense.eu "6thSense.eu")
 
 A view on (Multiplayer) Scripting, by [Sickboy](User_Sickboy "User:Sickboy")

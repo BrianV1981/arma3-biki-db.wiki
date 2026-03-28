@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 For the Arma 3 documentation see [Arma 3: High Command](Arma_3__High_Command "Arma 3: High Command").
 
@@ -32,7 +30,7 @@ For every new commander, place "High Command - Commander" game logic on map and 
 * Linking more subordinate logics to Commander logic will add groups to differently colored subgroups.
 * Once in game, press `Ctrl` + `Space` to change to the Higher Command Interface (See the training mission "High Command" for more information on usage)
 
-[![Hc layout.jpg](/wikidata/images/thumb/e/e4/Hc_layout.jpg/500px-Hc_layout.jpg)](offline_stub)
+[![Hc layout.jpg](_wikidata_images_thumb_e_e4_Hc_layout.jpg_500px-Hc_layout.jpg)](offline_stub)
 
 Every "High Command - Commander" logic is named 'BIS_HC_#', where # is ID starting from 0.
 
@@ -42,7 +40,7 @@ HCO <hcSetGroup> [_group, ""];
 
 **Where:**
 
-* HCO - [Person](Object#Person "Object"), is the Commander man
+* HCO - [Person](Object#person-object), is the Commander man
 * _group - [Group](Group "Group"), the group which you want to add
 * Example:
 

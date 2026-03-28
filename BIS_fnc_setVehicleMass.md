@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -37,16 +35,16 @@ Return Value:
 
 Example 1:
 :   // default behaviour, change the mass according to the current phase of the animation sources
-    result [=](a___b) [[this](Magic_Variables#this_2)] <call> BIS_fnc_setVehicleMass;
-    result [=](a___b) [[this](Magic_Variables#this_2), [], 0] <call> BIS_fnc_setVehicleMass;
+    result [=](a___b) [[this](Magic_Variables#this-2)] <call> BIS_fnc_setVehicleMass;
+    result [=](a___b) [[this](Magic_Variables#this-2), [], 0] <call> BIS_fnc_setVehicleMass;
 
 Example 2:
 :   // doesn't care about the current phase of animations, it will change the mass for the given sources
-    result [=](a___b) [[this](Magic_Variables#this_2), ["source1", 1, "source2", 0]] <call> <BIS_fnc_initVehicle>;
+    result [=](a___b) [[this](Magic_Variables#this-2), ["source1", 1, "source2", 0]] <call> <BIS_fnc_initVehicle>;
 
 Example 3:
 :   // will do the same as the first example, then subtract 150 to the mass
-    result [=](a___b) [[this](Magic_Variables#this_2), [], -150] <call> <BIS_fnc_initVehicle>;
+    result [=](a___b) [[this](Magic_Variables#this-2), [], -150] <call> <BIS_fnc_initVehicle>;
 
 ### Additional Information
 

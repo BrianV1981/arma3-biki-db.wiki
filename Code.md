@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Data Types](offline_stub "Category:Data Types")
 
 **Code** represents data consisting of commands and their parameters.

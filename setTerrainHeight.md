@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
-[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -18,8 +16,8 @@ Description:
       + are stored in the JIP queue
       + are **not** removed from the JIP queue if the values are set back to terrain's default value
       + are updated in the JIP queue for updated positions **if** the same group of positions are edited (order does not matter, but amount does);  
-        editing positions by terrain *sections* is good for multiplayer optimisation (see [Example 2](#Example_2))
-      + are **not** updated and sent twice (old one then new one) if position edits are not exactly the same (see point above and [Example 2](#Example_2)).
+        editing positions by terrain *sections* is good for multiplayer optimisation (see [Example 2](#example-2))
+      + are **not** updated and sent twice (old one then new one) if position edits are not exactly the same (see point above and [Example 2](#example-2)).
     * Edited terrain heights are **not** saved inside savegames, they need to be restored manually on savegame load.
     * Known issues:
       + Terrain sections can become invisible if the change is too extreme
@@ -34,7 +32,7 @@ Syntax:
 :   setTerrainHeight [positionAndAltitudeArray, adjustObjects]
 
 Parameters:
-:   positionAndAltitudeArray: [Array](Array "Array") of [PositionASL](Position#PositionASL "Position") - [[x1, y1, newASLHeight1], [x2, y2, newASLHeight2], ...]
+:   positionAndAltitudeArray: [Array](Array "Array") of [PositionASL](Position#positionasl-position) - [[x1, y1, newASLHeight1], [x2, y2, newASLHeight2], ...]
 :   adjustObjects: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) if true then objects on modified points are moved up/down to keep the same ATL height
 
     ⚠

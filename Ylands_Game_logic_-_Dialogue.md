@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Dialogue](index "Ylands Game logic - Dialogue"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
@@ -14,13 +12,13 @@ When initiated using [**Show Dialogue**](Ylands_Tile_-_Show_dialogue "Ylands:Til
 * Each answer can call different script instructions
 * Selected answer is obtained via **Answer Id** in **On Answer** event (see example)
 
-* [![Properties](/wikidata/images/thumb/2/2c/Ylands-Editor-Dialogue-example1a.png/120px-Ylands-Editor-Dialogue-example1a.png)](offline_stub "Properties")
+* [![Properties](_wikidata_images_thumb_2_2c_Ylands-Editor-Dialogue-example1a.png_120px-Ylands-Editor-Dialogue-example1a.png)](offline_stub "Properties")
 
   Properties
-* [![On Answer](/wikidata/images/thumb/1/19/Ylands-Editor-Dialogue-example1b.png/120px-Ylands-Editor-Dialogue-example1b.png)](offline_stub "On Answer")
+* [![On Answer](_wikidata_images_thumb_1_19_Ylands-Editor-Dialogue-example1b.png_120px-Ylands-Editor-Dialogue-example1b.png)](offline_stub "On Answer")
 
   On Answer
-* [![Dialogue window](/wikidata/images/thumb/4/4e/Ylands-Editor-Dialogue-example1c.png/120px-Ylands-Editor-Dialogue-example1c.png)](offline_stub "Dialogue window")
+* [![Dialogue window](_wikidata_images_thumb_4_4e_Ylands-Editor-Dialogue-example1c.png_120px-Ylands-Editor-Dialogue-example1c.png)](offline_stub "Dialogue window")
 
   Dialogue window
 

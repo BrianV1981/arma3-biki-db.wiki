@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Operation Flashpoint: EventHandlers List](index "Operation Flashpoint: EventHandlers List"))  
 
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[Event Handlers](offline_stub "Category:Event Handlers")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
@@ -7,7 +5,7 @@ Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Fla
 An event handler (abbreviated to EH) allows you to automatically monitor and then execute custom code upon particular events being triggered.  
 See also [Event Scripts](Event_Scripts "Event Scripts") for special event triggered scripts.
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.99") [1.99](offline_stub "Category:Introduced with Operation Flashpoint version 1.99")
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.99") [1.99](offline_stub "Category:Introduced with Operation Flashpoint version 1.99")
 
 ### AnimChanged
 

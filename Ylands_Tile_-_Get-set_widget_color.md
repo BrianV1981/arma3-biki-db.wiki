@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set widget color](index "Ylands Tile - Get-set widget color"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

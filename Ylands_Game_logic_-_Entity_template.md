@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Entity template](index "Ylands Game logic - Entity template"))  
 
 Categories: [Ylands 0.10](offline_stub "Category:Ylands 0.10")[Game Logic](offline_stub "Category:Game Logic")

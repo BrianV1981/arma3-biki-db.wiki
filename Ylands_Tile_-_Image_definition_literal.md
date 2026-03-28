@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Image definition literal](index "Ylands Tile - Image definition literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

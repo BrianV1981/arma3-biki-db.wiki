@@ -1,11 +1,9 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 Custom waypoints are a new feature introduced in [Take On Helicopters](offline_stub "Category:Take On Helicopters").
 It enables community coders to add a new waypoint with all its complex functionality to easily accessible [waypoint menu](Mission_Editor__Waypoints "Mission Editor: Waypoints").
 
-Custom waypoints are a shell for already existing [scripted waypoints](Mission_Editor__Waypoints#Scripted "Mission Editor: Waypoints"), where path to the executed script had to be typed in manually.
+Custom waypoints are a shell for already existing [scripted waypoints](Mission_Editor__Waypoints#scripted-mission-editor-waypoints), where path to the executed script had to be typed in manually.
 New system avoids using any abolute path and wraps all the functionality in simple-to-use user interface.
 
 Note that when you select a custom waypoint, *Script* field changes to *Arguments*, where you can pass additional data to the waypoint.
@@ -55,7 +53,7 @@ class CfgWaypoints
 ## Scripts
 
 By default, all official waypoints are executing [Functions](Take_On_Helicopters__Functions_Library "Take On Helicopters: Functions Library") that can be also called manually, outside of waypoint structure.
-To achieve it, all of these functions are [including](PreProcessor_Commands#.23include "PreProcessor Commands") custom header, which recognises execution type and initialises params correctly:
+To achieve it, all of these functions are [including](PreProcessor_Commands#23include-preprocessor-commands) custom header, which recognises execution type and initialises params correctly:
 
 ```
 #include "\HSim\Modules_H\functions\Waypoints\variableSettings.hpp"
@@ -65,7 +63,7 @@ To achieve it, all of these functions are [including](PreProcessor_Commands#.23i
 
 #### Waypoint (Editor)
 
-[![](/wikidata/images/thumb/b/b8/tkoh_editor_waypoints_custom.jpg/300px-tkoh_editor_waypoints_custom.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_b8_tkoh_editor_waypoints_custom.jpg_300px-tkoh_editor_waypoints_custom.jpg)](offline_stub)
 
 Custom waypoint settings
 

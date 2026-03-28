@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Missile flight profiles](index "Arma 3 Missile flight profiles"))  
 
 Category: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")
 
-Since Arma 1.82 it is possible for precision guided munitions to utilize different flight profiles or acquire targets after being launched. You can do that by adding an [flightProfiles](A3_Targeting_config_reference#flightProfiles "A3 Targeting config reference") array to the ammo config and creating classes for specific profiles. Each profile has different properties which should be specified in order to avoid the usage of default values, which are usually just fallback values.
+Since Arma 1.82 it is possible for precision guided munitions to utilize different flight profiles or acquire targets after being launched. You can do that by adding an [flightProfiles](A3_Targeting_config_reference#flightprofiles-a3-targeting-config-reference) array to the ammo config and creating classes for specific profiles. Each profile has different properties which should be specified in order to avoid the usage of default values, which are usually just fallback values.
 
-The flight profile also needs to be specified as a weapon's [fire mode](CfgWeapons_Config_Reference#Modes "CfgWeapons Config Reference") - paired by using the same name in both ammo and weapon configuration. Otherwise the weapon won't be able to utilize the munition's flight profile mode.
+The flight profile also needs to be specified as a weapon's [fire mode](CfgWeapons_Config_Reference#modes-cfgweapons-config-reference) - paired by using the same name in both ammo and weapon configuration. Otherwise the weapon won't be able to utilize the munition's flight profile mode.
 
 ## Flight phases
 
@@ -21,7 +19,7 @@ FSM-like system is used to control different phases of missiles and the transiti
 
 ### Direct
 
-This is the default mode. It is automatically added when the ammo config does not specify any flight profile. It is also added if the weapon [fire modes](CfgWeapons_Config_Reference#Modes "CfgWeapons Config Reference") contain more fire modes (usable by the player) than those that are linked to specific missile flight profiles.
+This is the default mode. It is automatically added when the ammo config does not specify any flight profile. It is also added if the weapon [fire modes](CfgWeapons_Config_Reference#modes-cfgweapons-config-reference) contain more fire modes (usable by the player) than those that are linked to specific missile flight profiles.
 
 * Initial phase - only sets point to follow in case the manual control is enabled
 * Seeking phase - depending on the fulfillment of lock conditions changes the status of the missile to either Locked or Lost
@@ -72,7 +70,7 @@ descendDistance = 180; // have some headroom for the missile turning down, the m
 
 ### LoalDistance
 
-Lock-on After Launch mode, where a munition (missile) fired without a lock will start autonomously looking for available targets once it reaches a defined distance from parent object. It is intended to use this mode together with the [auto seek](A3_Targeting_config_reference#autoSeekTarget "A3 Targeting config reference") ability, otherwise the missile gets lost after reaching the desired distance from parent and just flies straight forward. With the [autoSeekTarget](A3_Targeting_config_reference#autoSeekTarget "A3 Targeting config reference") enabled the missile will search for a target in its (configured) [lock cone](A3_Targeting_config_reference#missileLockCone "A3 Targeting config reference") area.
+Lock-on After Launch mode, where a munition (missile) fired without a lock will start autonomously looking for available targets once it reaches a defined distance from parent object. It is intended to use this mode together with the [auto seek](A3_Targeting_config_reference#autoseektarget-a3-targeting-config-reference) ability, otherwise the missile gets lost after reaching the desired distance from parent and just flies straight forward. With the [autoSeekTarget](A3_Targeting_config_reference#autoseektarget-a3-targeting-config-reference) enabled the missile will search for a target in its (configured) [lock cone](A3_Targeting_config_reference#missilelockcone-a3-targeting-config-reference) area.
 
 * Initial phase - consists of simple flight forward; this phase is left when the missile reaches the specified distance from parent
 * Seeking phase - consists of checks of lock prerequisites (in the case of enabled auto-seek)
@@ -87,9 +85,9 @@ lockSeekDistanceFromParent = 500;
 
 ### LoalAltitude
 
-Lock-on After Launch mode, where a munition (bomb) fired without a lock will start autonomously looking for available targets once it reaches a defined altitude. This flight mode is designed mainly for bombs. It is intended to use this mode together with the [auto seek](A3_Targeting_config_reference#autoSeekTarget "A3 Targeting config reference") ability, otherwise the bomb gets lost after reaching the desired altitude and simply drops to the ground.
+Lock-on After Launch mode, where a munition (bomb) fired without a lock will start autonomously looking for available targets once it reaches a defined altitude. This flight mode is designed mainly for bombs. It is intended to use this mode together with the [auto seek](A3_Targeting_config_reference#autoseektarget-a3-targeting-config-reference) ability, otherwise the bomb gets lost after reaching the desired altitude and simply drops to the ground.
 
-The bomb searches for a target in [lockSeekRadius](A3_Targeting_config_reference#lockSeekRadius "A3 Targeting config reference") around the initially computed impact point (CCIP)
+The bomb searches for a target in [lockSeekRadius](A3_Targeting_config_reference#lockseekradius-a3-targeting-config-reference) around the initially computed impact point (CCIP)
 
 * Initial phase - consists of simple fall; this phase is left when the munition reaches the specified altitude (again, it is not the above-sea-level one)
 * Seeking phase - consists of checks of lock prerequisites (in the case of enabled auto-seek) around the original impact point
@@ -104,7 +102,7 @@ lockSeekAltitude = 300;
 
 ### Overfly
 
-Flight profile that imitates an overfly [top attack](https://en.wikipedia.org/wiki/Top_attack) mode. Intended to be used together with [submunition](Arma_3_Weapon_Config_Guidelines#Ammo_changes_on_fly_and_on_hit "Arma 3 Weapon Config Guidelines") (an explosive formed projectile) that is created after reaching specified point above the target and strikes the target from the top.
+Flight profile that imitates an overfly [top attack](https://en.wikipedia.org/wiki/Top_attack) mode. Intended to be used together with [submunition](Arma_3_Weapon_Config_Guidelines#ammo-changes-on-fly-and-on-hit-arma-3-weapon-config-guidelines) (an explosive formed projectile) that is created after reaching specified point above the target and strikes the target from the top.
 
 * Initial phase - consists of flight straight to the specified point above (potentially below, if the elevation is negative) the target
 
@@ -149,7 +147,7 @@ Ref [Arma_3_Diagnostics_Exe](Arma_3_Diagnostics_Exe "Arma 3 Diagnostics Exe")
 * Use the **Shots** diagnostic
 * Black box displays text info about
   + missile flight profile
-  + current missile [phase](Arma_3_Missile_flight_profiles#Flight_phases "Arma 3 Missile flight profiles")
+  + current missile [phase](Arma_3_Missile_flight_profiles#flight-phases-arma-3-missile-flight-profiles)
   + missile height above the terrain
   + angle to the target and the distance to the target when the missile is past the initial state and its target (position) is valid
 * During the Initial phase, the direction missile is following is displayed as blue arrow with the origin in the center of the missile

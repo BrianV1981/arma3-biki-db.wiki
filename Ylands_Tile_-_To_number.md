@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - To number](index "Ylands Tile - To number"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## To Number(Text)
 
-[![YlandsTile-329.png](/wikidata/images/f/f1/YlandsTile-329.png)](offline_stub)
+[![YlandsTile-329.png](_wikidata_images_f_f1_YlandsTile-329.png)](offline_stub)
 
 ```
 function Number(text: any): number;

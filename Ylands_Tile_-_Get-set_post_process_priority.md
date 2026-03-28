@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set post process priority](index "Ylands Tile - Get-set post process priority"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Priority
 
-[![YlandsTile-781-get.png](/wikidata/images/b/b2/YlandsTile-781-get.png)](offline_stub)
+[![YlandsTile-781-get.png](_wikidata_images_b_b2_YlandsTile-781-get.png)](offline_stub)
 
-[![YlandsTile-781-set.png](/wikidata/images/b/b4/YlandsTile-781-set.png)](offline_stub)
+[![YlandsTile-781-set.png](_wikidata_images_b_b4_YlandsTile-781-set.png)](offline_stub)
 
 ```
 get priority(): number;

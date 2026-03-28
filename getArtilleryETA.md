@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -21,7 +19,7 @@ Syntax:
 
 Parameters:
 :   unit: [Object](Object "Object") - artillery unit
-:   targetPosition: [PositionAGLS](Position#PositionAGLS "Position") - position of the target
+:   targetPosition: [PositionAGLS](Position#positionagls-position) - position of the target
 :   magazineType: [String](String "String") - type of magazine used
 
 Return Value:

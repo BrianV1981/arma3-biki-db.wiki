@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Lock-Unlock Entity Event](index "Ylands Tile - On Lock-Unlock Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Unlock Padlock
 
-[![YlandsTile-467.png](/wikidata/images/a/a3/YlandsTile-467.png)](offline_stub)
+[![YlandsTile-467.png](_wikidata_images_a_a3_YlandsTile-467.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when a **player** unlocks a **padlock** with a **key**.
 
 ## On Unlock Padlock
 
-[![YlandsTile-468.png](/wikidata/images/9/92/YlandsTile-468.png)](offline_stub)
+[![YlandsTile-468.png](_wikidata_images_9_92_YlandsTile-468.png)](offline_stub)
 
 ### Availability
 

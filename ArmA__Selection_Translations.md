@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Selection Translations](index "ArmA: Selection Translations"))  
 
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Operation Flashpoint: Elite: Modelling](offline_stub "Category:Operation Flashpoint: Elite: Modelling")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")

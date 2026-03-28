@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Deadeye](offline_stub "User:Deadeye")(Redirected from [Deadeye's Sandbox](index "Deadeye's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

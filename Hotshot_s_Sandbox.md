@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Hotshot](offline_stub "User:Hotshot")(Redirected from [Hotshot's Sandbox](index "Hotshot's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
@@ -40,7 +38,7 @@ Category: [Sandbox](offline_stub "Category:Sandbox")
 * [U.S. Marine Force Recon](http://lostbrothers.ofpmatch.com/download/download.php?id16). By [The Lost Brothers (Vipersheart)](http://lostbrothers.ofpmatch.com/). Part of Special Operations Forces pack. Requires Flipers M4 pack. BETA.
 * [U.S. Army Rangers](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2Fsgtlsracu.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Laser and Sgt_Eversmann. ACU Camo. Requires Facetex2 and SJB's Weapons Pack
-* [U.S. Army Rangers](ftp://ftp.gamepark.cz/ofpd/unofaddons2/LSR_Delta_Rangers_200.rar). By Laser. Part of Lasers Deltas/Rangers Pack. Requires Laser's US Weapons
+* [U.S. Army Rangers](ftp___ftp.gamepark.cz_ofpd_unofaddons2_LSR_Delta_Rangers_200.rar). By Laser. Part of Lasers Deltas/Rangers Pack. Requires Laser's US Weapons
 * [U.S. Army Rangers](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons%2FTOW-Rangers.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Tales of War]. Requires Kabal's M60 and M249 Pack
 * [U.S. Army Rangers](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FLSR_1993_rangers.rar) link courtesy of  
@@ -241,10 +239,10 @@ Category: [Sandbox](offline_stub "Category:Sandbox")
 * [CV-22 Osprey](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2Fssv_v22_beta0.1.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Sole. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics4%2Fosprey03.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
-* [MV-22 Osprey](ftp://ftp.gamepark.cz/ofpd/unofaddons2/Sole_MV22.rar). By Sole and Wipman. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2Fmv222.jpg) link courtesy of  
+* [MV-22 Osprey](ftp___ftp.gamepark.cz_ofpd_unofaddons2_Sole_MV22.rar). By Sole and Wipman. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2Fmv222.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 
-* [CH-34 Choctaw](ftp://ftp.gamepark.cz/ofpd/unofaddons2/TOW_CH34BETA_07.07.04_1808.rar). By Tales of War. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics4%2Fchoc_beta_01.jpg) link courtesy of  
+* [CH-34 Choctaw](ftp___ftp.gamepark.cz_ofpd_unofaddons2_TOW_CH34BETA_07.07.04_1808.rar). By Tales of War. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics4%2Fchoc_beta_01.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [CH-37 Mojave](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2Fmmp_s56_v1.0.exe) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By McCancey. Also known as a Sikorsky S-56. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics%2FGCS0022.jpg) link courtesy of  
@@ -314,7 +312,7 @@ Category: [Sandbox](offline_stub "Category:Sandbox")
 * [B-2 Spirit](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2Fb2.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By [APS]Gnat. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics%2FB2%281%29.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
-* [B-52 Stratofortress](ftp://ftp.gamepark.cz/ofpd/unofaddons2/B52beta1.rar)*. By Zack, Soldierben and [APS]Gnat. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FB52_03.jpg) link courtesy of  
+* [B-52 Stratofortress](ftp___ftp.gamepark.cz_ofpd_unofaddons2_B52beta1.rar)*. By Zack, Soldierben and [APS]Gnat. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FB52_03.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 
 * [C-5 Galaxy](http://www.megaupload.com/?d=834DNWMR). By Hawk. ([Mirror#1](http://drop.io/download/4b73fb3f/8414cb89f5a479ea08c3d1b70572d9442d9ebd3c/47334250-9af3-012b-6083-fe500fc53a2f/499cc500-ea40-012c-4136-f07cbb71c4ee/v2/original_content))
@@ -372,8 +370,8 @@ Category: [Sandbox](offline_stub "Category:Sandbox")
   [OFP-Faguss.com](https://ofp-faguss.com/)]. Requires [JAM 3](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FJAM3_FIXED6.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/) and [MAS Helipilots v1.2](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2Fmas_helipilots_12.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)
-* [F-22 Raptor](ftp://ftp.gamepark.cz/ofpd/unofaddons2/F22.zip). By Gachopin.
-* [F-35 Joint Strike Fighter](ftp://ftp.gamepark.cz/ofpd/unofaddons3/rkt_f35.rar). By [Footmunch](http://www.footmunch.org.uk/). [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics%2Frusteam%2Frkt_f35_2.jpg) link courtesy of  
+* [F-22 Raptor](ftp___ftp.gamepark.cz_ofpd_unofaddons2_F22.zip). By Gachopin.
+* [F-35 Joint Strike Fighter](ftp___ftp.gamepark.cz_ofpd_unofaddons3_rkt_f35.rar). By [Footmunch](http://www.footmunch.org.uk/). [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics%2Frusteam%2Frkt_f35_2.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [F-86 Sabre](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2Frktf86.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Footmunch] [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Fsabre.jpg) link courtesy of  
@@ -595,7 +593,7 @@ Non-UCE personnel addons
 * [Mi-2 Hoplite](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fwww.ofpr.info%2Fofpd%2Funofaddons2%2FMi-2pack_byNO.exe) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/).* By Nashe Orujie. v1.1.
 * [Mi-8](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FOWP_Mi8_1_0%28Low%29.rar) link courtesy of  
-  [OFP-Faguss.com](https://ofp-faguss.com/). By [Nashe Orujie (Our Weapons)](http://www.ofp.ussr-online.net/nasheorujie/). Requires [Our Weapons Crew](ftp://ftp.gamepark.cz/ofpd/unofaddons3/OWP_Crew_1_5.rar). [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Fmis81.jpg) link courtesy of  
+  [OFP-Faguss.com](https://ofp-faguss.com/). By [Nashe Orujie (Our Weapons)](http://www.ofp.ussr-online.net/nasheorujie/). Requires [Our Weapons Crew](ftp___ftp.gamepark.cz_ofpd_unofaddons3_OWP_Crew_1_5.rar). [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Fmis81.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [Mi-24](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FVit_Mi24v122.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By [Vit](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.info%2Fvit) link courtesy of  
@@ -605,7 +603,7 @@ Non-UCE personnel addons
   [OFP-Faguss.com](https://ofp-faguss.com/). By Mr Yoda. ([Mirror#1](http://www.ofp.bmj.pl/lotnictwo/B1.zip)) [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FMI24-5.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [Mi-26](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FOWP_Mi26_1_1.rar) link courtesy of  
-  [OFP-Faguss.com](https://ofp-faguss.com/). By [Nashe Orujie (Our Weapons)](http://www.ofp.ussr-online.net/nasheorujie/). Requires *[Our Weapons Crew](ftp://ftp.gamepark.cz/ofpd/unofaddons3/OWP_Crew_1_5.rar). [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2Fmi26v1.1DPS1.jpg) link courtesy of  
+  [OFP-Faguss.com](https://ofp-faguss.com/). By [Nashe Orujie (Our Weapons)](http://www.ofp.ussr-online.net/nasheorujie/). Requires *[Our Weapons Crew](ftp___ftp.gamepark.cz_ofpd_unofaddons3_OWP_Crew_1_5.rar). [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2Fmi26v1.1DPS1.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [Mi-28 Havoc](http://www.dkm-mod.mkdi.net/download/vehicles/havoc/dkmm_mi28_r10.exe).* By [Decisive Killing Machines](http://www.dkm-mod.mkdi.net/index.shtml). v1.0. 1.90.
 * Ka-27/29/32 Helix
@@ -617,7 +615,7 @@ Non-UCE personnel addons
 
 **FIXED WING**
 
-* [Su-22](ftp://ftp.gamepark.cz/ofpd/unofaddons2/TMD_su22.rar). By TomiD. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FTMD%2520su22_2.jpg) link courtesy of  
+* [Su-22](ftp___ftp.gamepark.cz_ofpd_unofaddons2_TMD_su22.rar). By TomiD. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FTMD%2520su22_2.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [Su-24 Fencer](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2Frktsu24.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Footmunch. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Ffootsu241s.jpg) link courtesy of  
@@ -629,13 +627,13 @@ Non-UCE personnel addons
 * [Su-27 Flanker](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FFootmunchsu27unknownversion.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Footmunch. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FFoOt1s.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
-* [Su-27 Flanker](ftp://ftp.gamepark.cz/ofpd/unofaddons2/SU-27.rar). By Spetsnaz Mod [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics4%2Fspetz_su27_004.jpg) link courtesy of  
+* [Su-27 Flanker](ftp___ftp.gamepark.cz_ofpd_unofaddons2_SU-27.rar). By Spetsnaz Mod [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics4%2Fspetz_su27_004.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [Su-30](http://labo3.hp.infoseek.co.jp/ACWC_Su30MK_v1.1b.rar). By [Scar](http://labo3.hp.infoseek.co.jp).
 * [Su-33 Flanker](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2Frktsu33.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By [Footmunch](http://www.footmunch.org.uk/).
-* [Su-39](ftp://ftp.gamepark.cz/ofpd/unofaddons2/TMD_Su39.rar). By TomiD.
-* [Tu-22 Backfire](ftp://ftp.gamepark.cz/ofpd/unofaddons2/rktbackfire.rar). By [Footmunch](http://www.footmunch.org.uk/). [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FfOOt2.jpg) link courtesy of  
+* [Su-39](ftp___ftp.gamepark.cz_ofpd_unofaddons2_TMD_Su39.rar). By TomiD.
+* [Tu-22 Backfire](ftp___ftp.gamepark.cz_ofpd_unofaddons2_rktbackfire.rar). By [Footmunch](http://www.footmunch.org.uk/). [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FfOOt2.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 
 * [MiG-17](http://www.footmunch.org.uk/mig17.zip). By [Footmunch](http://www.footmunch.org.uk/) and Digital Centurion.
@@ -674,7 +672,7 @@ Non-UCE personnel addons
   [OFP-Faguss.com](https://ofp-faguss.com/). By PhilCommando
 * [Mirage Patrol Boat](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons%2Fmirage.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By [Retaliation Team](http://retaliation.flashpoint.ru/e/index.php). 1.75. BETA.
-* [Pauk Fast Attack Boat](ftp://ftp.gamesurf.de/pub/pc/fps/operation_flashpoint/Pauk_Beta_8.zip). By Punkrocker and Kabal. BETA v8.
+* [Pauk Fast Attack Boat](ftp___ftp.gamesurf.de_pub_pc_fps_operation_flashpoint_Pauk_Beta_8.zip). By Punkrocker and Kabal. BETA v8.
 * [Barracuda gunboat](http://www.everoncartel.com/ECL_Fboat.zip). By [Everon Cartel](http://www.everoncartel.com/news.htm).
 * [Zubr Air Cushion Landing Craft](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons%2FZubrBETA0.3b.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Vladimir. BETA.
@@ -794,7 +792,7 @@ Non-UCE personnel addons
 
 * [Various cars](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2F_hosted%2Fmehanic%2Fdownloads.htm) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Mechanic.
-* [Mercedes 600](ftp://ftp.gamepark.cz/ofpd/unofaddons2/600selV1_1.zip). By DR CARS TEAM and The Cobra. ([Mirror#1](http://www.ofpbase.com/pafiledb/pafiledb.php?action=download&id=981)) [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Fbenz1.jpg) link courtesy of  
+* [Mercedes 600](ftp___ftp.gamepark.cz_ofpd_unofaddons2_600selV1_1.zip). By DR CARS TEAM and The Cobra. ([Mirror#1](http://www.ofpbase.com/pafiledb/pafiledb.php?action=download&id=981)) [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Fbenz1.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [H2 Hummer](http://www.ofpbase.com/pafiledb/pafiledb.php?action=download&id=405). By [Unknown](http://cars.flashpointzone.com/). Red and Black liverys. [[?](http://www.ofpbase.com/hotshot/img_hmr_3s.jpg)]
 * [Mercedes 600 Limo](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FMercedesLimoBeta.rar) link courtesy of  
@@ -812,7 +810,7 @@ Non-UCE personnel addons
 * [ZIL Truck Pack](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FZilGR_1.0.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Alex.j. Numerous military and civilian versions. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Ftruki_Screen02.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
-* [ZIL-130/131 Truck Pack](ftp://ftp.gamepark.cz/ofpd/unofaddons2/OWP_ZIL_09b.rar). By [Nashe Orujie (Our Weapons)](http://www.ofp.ussr-online.net/nasheorujie/).[[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Fowzil_06.jpg) link courtesy of  
+* [ZIL-130/131 Truck Pack](ftp___ftp.gamepark.cz_ofpd_unofaddons2_OWP_ZIL_09b.rar). By [Nashe Orujie (Our Weapons)](http://www.ofp.ussr-online.net/nasheorujie/).[[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Fowzil_06.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [Vespa Scooter](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FCSJVespa.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By CSJ.
@@ -838,7 +836,7 @@ Non-UCE personnel addons
   [OFP-Faguss.com](https://ofp-faguss.com/). By CSJ. Enterable version. Requires CSJ's original 737-600
 * [Boeing 747](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons%2FB747.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By OFPMan1. ([Mirror#1](http://www.ofpbase.com/pafiledb/pafiledb.php?action=download&id=957), [Mirror#2](http://www.ofp.bmj.pl/lotnictwo/B747.zip))
-* [Beriev 32k](ftp://ftp.gamepark.cz/ofpd/unofaddons2/FWA_Be32K.rar). By Hijacker and FW200. Nogova airlines and Russian military versions.
+* [Beriev 32k](ftp___ftp.gamepark.cz_ofpd_unofaddons2_FWA_Be32K.rar). By Hijacker and FW200. Nogova airlines and Russian military versions.
 
 * [Cessna](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FSILCESSNA.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Silesian. Retexture of BIS Cessna.
@@ -851,7 +849,7 @@ Non-UCE personnel addons
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [DC-3 Qantas](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FMTYDC3_Qantas.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Mapfact and AngusSingle. DC-3 in 'Qantas Airlines' texture.
-* [Optica](ftp://ftp.gamepark.cz/ofpd/unofaddons2/CSJoptica.zip). By CSJ. White observation plane. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics4%2Fcsj4.jpg) link courtesy of  
+* [Optica](ftp___ftp.gamepark.cz_ofpd_unofaddons2_CSJoptica.zip). By CSJ. White observation plane. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics4%2Fcsj4.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [Piper Cheyenne](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FSpecOpsPiper.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By FDF Mod and Lee H. Oswald. Black.
@@ -867,7 +865,7 @@ Non-UCE personnel addons
   [OFP-Faguss.com](https://ofp-faguss.com/). By Martin. v1.1 [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2Fjetpack.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 
-* [Go-Fast Speed Boat](ftp://ftp.gamepark.cz/ofpd/unofaddons2/USCG_gofast.rar). By Pappy Boyington.
+* [Go-Fast Speed Boat](ftp___ftp.gamepark.cz_ofpd_unofaddons2_USCG_gofast.rar). By Pappy Boyington.
 * [Jet ski](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons%2Fskuter.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Jaca.
 * [Jet ski](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FPCjetski.zip) link courtesy of  
@@ -904,7 +902,7 @@ Non-UCE personnel addons
 * [Bell 206](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FVit_Bill206_Police_12.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Vit. Police version. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics%2Fsectionpics%2FBell206ChopperPack.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
-* [ZIL-130/131 Fire Truck](ftp://ftp.gamepark.cz/ofpd/unofaddons2/OWP_ZIL_09b.rar). By [Nashe Orujie (Our Weapons)](http://www.ofp.ussr-online.net/nasheorujie/). Part of ZIL-130/131 Truck Pack. ([Mirror#1](http://www.ofpbase.com/pafiledb/pafiledb.php?action=download&id=991)) [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Fowzil_07.jpg) link courtesy of  
+* [ZIL-130/131 Fire Truck](ftp___ftp.gamepark.cz_ofpd_unofaddons2_OWP_ZIL_09b.rar). By [Nashe Orujie (Our Weapons)](http://www.ofp.ussr-online.net/nasheorujie/). Part of ZIL-130/131 Truck Pack. ([Mirror#1](http://www.ofpbase.com/pafiledb/pafiledb.php?action=download&id=991)) [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics3%2Fowzil_07.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [Fire truck](http://www.esatclear.ie/~bweire/downloads/jmgfiretruckv1.rar). By Scanger. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fscreenshots2%2Ffiretruck.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)] [(Mirror #1)](http://www.opflashpoint.org/downloads/addons/435.zip)
@@ -1142,8 +1140,8 @@ Non-UCE personnel addons
 * [UH-60](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2F_hosted%2Fvit%2Fdownload%2FVit_Isr_Uh60_11.exe) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Vit. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics%2Fsectionpics%2FVitIsUH60.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
-* [Ah-1F](ftp://ftp.gamepark.cz/ofpd/unofaddons2/Vit_Isr_Ah1s_v11.rar). By Vit.
-* [Mi8/17](ftp://ftp.gamepark.cz/ofpd/unofaddons2/Vit_Mi17v10.rar). By Vit.
+* [Ah-1F](ftp___ftp.gamepark.cz_ofpd_unofaddons2_Vit_Isr_Ah1s_v11.rar). By Vit.
+* [Mi8/17](ftp___ftp.gamepark.cz_ofpd_unofaddons2_Vit_Mi17v10.rar). By Vit.
 * [C-130](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FLoBoC130pack.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Miles Teg/Lost Brothers. Part of LoBo C130 Pack.
 
@@ -1493,11 +1491,11 @@ Non-UCE personnel addons
   [OFP-Faguss.com](https://ofp-faguss.com/). By Markmo.
 * [Challenger Main Battle Tank](http://www.cazadoresdemonte.com.ar/download/addons/vehiculos/Challenger%201/Challenger%20tank.zip). By Markmo. Green.
 * [Challenger Main Battle Tank](http://www.roughnecks.org/opgwc/addons/ds_chalv1.75.zip). By [Operation Gulf War Crisis](http://www.roughnecks.org/opgwc). Desert. BETA.
-* [DKM UK Vehicles Pack](ftp://ftp.gamepark.cz/ofpd/unofaddons2/dkmm_ukpack_beta09.exe). By DKM Mod. Woodland, Desert and UN camos. Requires DKM RSC File (see Misc. section).
+* [DKM UK Vehicles Pack](ftp___ftp.gamepark.cz_ofpd_unofaddons2_dkmm_ukpack_beta09.exe). By DKM Mod. Woodland, Desert and UN camos. Requires DKM RSC File (see Misc. section).
 * [HMS Hermes (Aircraft Carrier)](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FFLK-Hermes.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By [Falklands Mod](http://www.flashpoint1982.co.uk/). BETA v0.5.
 
-* [Westland Gazelle](ftp://ftp.gamepark.cz/ofpd/mods/MLV_MOD_BETA3.exe). By [Malvinas Mod](http://malvinas.cazadoresdemonte.com.ar/). Part of Malvinas Mod BETA 3. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2Fmalvibeta3s10.jpg) link courtesy of  
+* [Westland Gazelle](ftp___ftp.gamepark.cz_ofpd_mods_MLV_MOD_BETA3.exe). By [Malvinas Mod](http://malvinas.cazadoresdemonte.com.ar/). Part of Malvinas Mod BETA 3. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2Fmalvibeta3s10.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [Puma and Gazelle Pack](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2Fpumagazellepack.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By The Architect. Green and Desert versions. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2Farcritk3.jpg) link courtesy of  
@@ -1515,7 +1513,7 @@ Non-UCE personnel addons
 * [CH-47](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FMALVINASPack2-Helos.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By [Malvinas Mod](http://malvinas.cazadoresdemonte.com.ar/). Part of Malvinas Mod BETA 3. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2Fmalvibeta3s16.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
-* [EH-101 Merlin](ftp://ftp.gamepark.cz/ofpd/unofaddons2/rktf15c.rar). By Footmunch. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FfOOt4.jpg) link courtesy of  
+* [EH-101 Merlin](ftp___ftp.gamepark.cz_ofpd_unofaddons2_rktf15c.rar). By Footmunch. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FfOOt4.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 
 * [Buccaneer](http://www.footmunch.org.uk/rktbucc.zip). By [Footmunch](http://www.footmunch.org.uk/). RAF, Royal Navy, and S. African versions, in Desert, Green and Grey camos.
@@ -1524,7 +1522,7 @@ Non-UCE personnel addons
   [OFP-Faguss.com](https://ofp-faguss.com/). By Crippler and NoLips71.
 * [Jaguar](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FRAFJaguar.zip) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By [Footmunch](http://www.footmunch.org.uk/) and Crippler.
-* [F-4J Phantom](http://www.footmunch.org.uk/rktrafphan.zip). By [Footmunch](http://www.footmunch.org.uk/). ([Mirror#1](ftp://ftp.gamepark.cz/ofpd/unofaddons2/rktrafphan.zip))
+* [F-4J Phantom](http://www.footmunch.org.uk/rktrafphan.zip). By [Footmunch](http://www.footmunch.org.uk/). ([Mirror#1](ftp___ftp.gamepark.cz_ofpd_unofaddons2_rktrafphan.zip))
 * [Tornado GR1](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2FG8%2FFiles%2Fair%2FITA_TORNADO_Gr1_RAF_V1.2_OFPAddon.msi) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By Colorchanger/G8 Mod. [[?](https://ofp-faguss.com/addonsearch.php?searchfor=http%3A%2F%2Fofp.gamepark.cz%2Fnews%2Fpics2%2FRAF4.jpg) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/)]
@@ -1671,7 +1669,7 @@ Non-UCE personnel addons
   [OFP-Faguss.com](https://ofp-faguss.com/)]
 * [DKM RSC File](https://ofp-faguss.com/addonsearch.php?searchfor=ftp%3A%2F%2Fftp.ofpr.info%2Fofpd%2Funofaddons2%2FDKMM_RSC.rar) link courtesy of  
   [OFP-Faguss.com](https://ofp-faguss.com/). By DKM Mod. Used by some DKM Addons. ([Mirror#1](http://www.ofpbase.com/pafiledb/pafiledb.php?action=download&id=409))
-* [SEF Misc File](ftp://ftp.gamepark.cz/ofpd/unofaddons2/SEF_Misc_1.0.rar). By Semper Fidelis Addons Studio. Used by some SEF Addons.
+* [SEF Misc File](ftp___ftp.gamepark.cz_ofpd_unofaddons2_SEF_Misc_1.0.rar). By Semper Fidelis Addons Studio. Used by some SEF Addons.
 * [7zip](http://www.7-zip.org/). Opens ZIP, RAR, ACE and many other file formats.
 
 ## Site information

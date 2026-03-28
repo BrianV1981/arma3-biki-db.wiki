@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set image fill](index "Ylands Tile - Get-set image fill"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Fill Amount
 
-[![YlandsTile-677-get.png](/wikidata/images/5/5b/YlandsTile-677-get.png)](offline_stub)
+[![YlandsTile-677-get.png](_wikidata_images_5_5b_YlandsTile-677-get.png)](offline_stub)
 
-[![YlandsTile-677-set.png](/wikidata/images/8/85/YlandsTile-677-set.png)](offline_stub)
+[![YlandsTile-677-set.png](_wikidata_images_8_85_YlandsTile-677-set.png)](offline_stub)
 
 ```
 get fillAmount(): number;

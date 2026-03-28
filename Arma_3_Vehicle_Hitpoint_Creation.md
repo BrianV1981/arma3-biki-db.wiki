@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Vehicle Hitpoint Creation](index "Arma 3 Vehicle Hitpoint Creation"))  
 
 Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
@@ -10,11 +8,11 @@ This article gives basic suggestions for building vehicle fire geometry and hit 
 
 Take a look at the following images. Using the fire geometry LOD of a generic "tank", they tell you a lot about how fire geometry (**"FG"**) and hitpoints (**"HP"**) should be set up:
 
-[![basic fg hp layout 01.png](/wikidata/images/thumb/6/6c/basic_fg_hp_layout_01.png/400px-basic_fg_hp_layout_01.png)](offline_stub)
+[![basic fg hp layout 01.png](_wikidata_images_thumb_6_6c_basic_fg_hp_layout_01.png_400px-basic_fg_hp_layout_01.png)](offline_stub)
 
-[![basic fg hp layout 03.png](/wikidata/images/thumb/7/72/basic_fg_hp_layout_03.png/400px-basic_fg_hp_layout_03.png)](offline_stub)
+[![basic fg hp layout 03.png](_wikidata_images_thumb_7_72_basic_fg_hp_layout_03.png_400px-basic_fg_hp_layout_03.png)](offline_stub)
 
-[![basic fg hp layout 02.png](/wikidata/images/thumb/6/62/basic_fg_hp_layout_02.png/400px-basic_fg_hp_layout_02.png)](offline_stub)
+[![basic fg hp layout 02.png](_wikidata_images_thumb_6_62_basic_fg_hp_layout_02.png_400px-basic_fg_hp_layout_02.png)](offline_stub)
 
 * Transparent blue: armor FG
 * Solid-colored boxes: HP FG (different colors representing different HP classes / components / types)
@@ -55,7 +53,7 @@ This section is optional, in case you're looking for a more detailed discussion 
   + ...that the FG should be evenly encased by your HP sphere matrix. It's as if you converted the FG into a voxel network of spherical cells--part of the FG should not be sticking out of the sphere matrix.
 * Arrange the relationship between the vertex spacing (in the P3D) and the "radius" value (in the vehicle config) so that the HP spheres overlap substantially with each other in the matrix.
 * This will create more even coverage of your FG. (See the Intro images above and the diagram below to get an idea of "substantial overlap").
-* [![hitpoint guide.JPG](/wikidata/images/thumb/4/4a/hitpoint_guide.JPG/300px-hitpoint_guide.JPG)](offline_stub)
+* [![hitpoint guide.JPG](_wikidata_images_thumb_4_4a_hitpoint_guide.JPG_300px-hitpoint_guide.JPG)](offline_stub)
 * You want case "A" above (where blue FG is armor and orange FG is an HP component that receives damage).
   + You should avoid case "B" (unless you really know what you are doing).
   + Under no circumstances should you have a situation like "C", which has the following problems:

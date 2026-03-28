@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
 What makes [Armed Assault](offline_stub "Category:ArmA: Armed Assault") unique? You don't have to look much further than some of the concepts of [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") and realise that **ArmA** will bring the gamers some new and interesting concepts. Here are just a few features that are unique to **ArmA**.
@@ -31,7 +29,7 @@ What makes [Armed Assault](offline_stub "Category:ArmA: Armed Assault") unique? 
 **Multiplayer**
 
 * [ArmA Warfare](ArmA__Armed_Assault__Warfare_1.1 "ArmA: Armed Assault: Warfare/1.1") - first person strategy, multiplayer combat over the entire island
-* [Join In Progress](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") - Join multiplayer games while they're in progress.
+* [Join In Progress](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) - Join multiplayer games while they're in progress.
 * Support for large scale battles.
 * Gamespy in-game server browser technology
 * Built in voice over net with bandwidth usage balancing

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [foreach](index "foreach"))
 
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
@@ -13,7 +11,7 @@ Description:
 
     [![Arma 2](/wikidata/images/thumb/9/97/Logo_A2.png/48px-Logo_A2.png)](offline_stub "Arma 2")
 
-    Since Arma 2, the variable [_x](Magic_Variables#x "Magic Variables") is always [private](private "private") to the forEach block so it is safe to nest them (see [Example 8](#Example_8)).
+    Since Arma 2, the variable [_x](Magic_Variables#x-magic-variables) is always [private](private "private") to the forEach block so it is safe to nest them (see [Example 8](#example-8)).
 
 Groups:
 :   [Program Flow](offline_stub "Category:Command Group: Program Flow")[Arrays](offline_stub "Category:Command Group: Arrays")[HashMap](offline_stub "Category:Command Group: HashMap")
@@ -32,8 +30,8 @@ Parameters:
 
     code: [String](String "String") only in Operation Flashpoint until v1.85 or [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/22px-Logo_A0.png)](offline_stub "Category:Introduced with Arma: Cold War Assault version 1.85") [1.85](offline_stub "Category:Introduced with Arma: Cold War Assault version 1.85 (page does not exist)") [Code](Code "Code") - available variables:
 
-    * [_x](Magic_Variables#x "Magic Variables"): iterated item
-    * [![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/22px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [_forEachIndex](Magic_Variables#forEachIndex "Magic Variables"): item's index
+    * [_x](Magic_Variables#x-magic-variables): iterated item
+    * [![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/22px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [_forEachIndex](Magic_Variables#foreachindex-magic-variables): item's index
 :   array: [Array](Array "Array") - the array to iterate over
 
 Return Value:
@@ -49,9 +47,9 @@ Syntax:
 Parameters:
 :   code: [Code](Code "Code") - code applied to each key-value pair - available variables:
 
-    * [_x](Magic_Variables#x "Magic Variables"): key
-    * [_y](Magic_Variables#x "Magic Variables"): value
-    * [_forEachIndex](Magic_Variables#forEachIndex "Magic Variables"): iteration number
+    * [_x](Magic_Variables#x-magic-variables): key
+    * [_y](Magic_Variables#x-magic-variables): value
+    * [_forEachIndex](Magic_Variables#foreachindex-magic-variables): iteration number
 :   hashMap : [HashMap](HashMap "HashMap") - the HashMap to iterate over
 
 Return Value:
@@ -80,19 +78,19 @@ Example 3:
     [_x](Magic_Variables#x) <setCaptive> <true>;
     <removeAllWeapons> [_x](Magic_Variables#x);
     <doStop> [_x](Magic_Variables#x);
-    } forEach <units> <group> [this](Magic_Variables#this_2);
+    } forEach <units> <group> [this](Magic_Variables#this-2);
 
 Example 4:
-:   To get the index of a forEach loop, use [_forEachIndex](Magic_Variables#forEachIndex "Magic Variables"):
+:   To get the index of a forEach loop, use [_forEachIndex](Magic_Variables#foreachindex-magic-variables):
 
-    { <systemChat> <str> [_forEachIndex](Magic_Variables#forEachIndex); } forEach ["a", "b", "c"]; // will return: "0", "1", "2" in systemChat messages
+    { <systemChat> <str> [_forEachIndex](Magic_Variables#foreachindex); } forEach ["a", "b", "c"]; // will return: "0", "1", "2" in systemChat messages
 
 Example 5:
-:   Iterating a [HashMap](HashMap "HashMap")'s [_forEachIndex](Magic_Variables#forEachIndex "Magic Variables"):
+:   Iterating a [HashMap](HashMap "HashMap")'s [_forEachIndex](Magic_Variables#foreachindex-magic-variables):
 
     // shows "0, k1, v1", "1, k2, v2" in systemChat messages
     {
-    <systemChat> <format> ["%1, %2, %3", [_forEachIndex](Magic_Variables#forEachIndex), [_x](Magic_Variables#x), [_y](Magic_Variables#y)];
+    <systemChat> <format> ["%1, %2, %3", [_forEachIndex](Magic_Variables#foreachindex), [_x](Magic_Variables#x), [_y](Magic_Variables#y)];
     } forEach <createHashMapFromArray> [
     ["k1", "v1"],
     ["k2", "v2"]
@@ -142,18 +140,18 @@ See also:
     [_forEachIndex](forEachIndex "forEachIndex") will not move to reflect your change.  
     The forEach code is doing the same as
 
-    <private> [_forEachIndex](Magic_Variables#forEachIndex) [=](a___b) 0;
-    <while> { [_forEachIndex](Magic_Variables#forEachIndex) [<](a_less_b) <count> _array } <do>
+    <private> [_forEachIndex](Magic_Variables#foreachindex) [=](a___b) 0;
+    <while> { [_forEachIndex](Magic_Variables#foreachindex) [<](a_less_b) <count> _array } <do>
     {
-    (_array <select> [_forEachIndex](Magic_Variables#forEachIndex)) <call> code;
-    [_forEachIndex](Magic_Variables#forEachIndex) [=](a___b) [_forEachIndex](Magic_Variables#forEachIndex) [+](_) 1;
+    (_array <select> [_forEachIndex](Magic_Variables#foreachindex)) <call> code;
+    [_forEachIndex](Magic_Variables#foreachindex) [=](a___b) [_forEachIndex](Magic_Variables#foreachindex) [+](_) 1;
     };
 
     So if you delete your current element from the array the other elements will shift forward. Meaning you skip one element.  
     Example:
 
     _array [=](a___b) [1,2,3,4,5,6];
-    { _array <deleteAt> [_forEachIndex](Magic_Variables#forEachIndex) } forEach _array;
+    { _array <deleteAt> [_forEachIndex](Magic_Variables#foreachindex) } forEach _array;
 
     After the first iteration your Array will be [2,3,4,5,6] and the _forEachIndex will be 1.  
     So on next iteration you get the element at index 1 which will be 3. So you've just skipped the 2.  

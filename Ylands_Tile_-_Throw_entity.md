@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Throw entity](index "Ylands Tile - Throw entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

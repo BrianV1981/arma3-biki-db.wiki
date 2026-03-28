@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -66,7 +64,7 @@ See also:
 
 [Leopard20](offline_stub "User:Leopard20") - [c](offline_stub "Special:Contributions/Leopard20")
 :   Posted on Jun 21, 2021 - 21:51 (UTC)
-:   To set the insignia after respawn, add this code to [initPlayerLocal.sqf](Event_Scripts#initPlayerLocal.sqf "Event Scripts")
+:   To set the insignia after respawn, add this code to [initPlayerLocal.sqf](Event_Scripts#initplayerlocalsqf-event-scripts)
 
     <params> ["_player"];
     _player <addMPEventHandler> ["MPRespawn", {

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Is entity prototype](index "Ylands Tile - Is entity prototype"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Is Type(Entity, Type)
 
-[![YlandsTile-633.png](/wikidata/images/b/ba/YlandsTile-633.png)](offline_stub)
+[![YlandsTile-633.png](_wikidata_images_b_ba_YlandsTile-633.png)](offline_stub)
 
 ```
 isType(type: YEntityType): boolean;

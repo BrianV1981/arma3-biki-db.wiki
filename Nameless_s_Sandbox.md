@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Nameless](offline_stub "User:Nameless")(Redirected from [Nameless's Sandbox](index "Nameless's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

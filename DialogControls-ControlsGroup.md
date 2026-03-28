@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [DialogControls-ControlsGroup](index "DialogControls-ControlsGroup"))  
 
 Category: [Control Types](offline_stub "Category:Control Types")
@@ -33,13 +31,13 @@ A generalised screw-up occurs in Arrowhead rscControlGroup where color is not sp
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -57,7 +55,7 @@ Type
 :   [Class](TokenNameValueTypes "TokenNameValueTypes")
 
 Description
-:   Any user added [controls](Arma__GUI_Configuration#Controls "Arma: GUI Configuration") to be contained within the controls group.
+:   Any user added [controls](Arma__GUI_Configuration#controls-arma-gui-configuration) to be contained within the controls group.
 
 ```
 class controls
@@ -97,9 +95,9 @@ All available properties of **VScrollbar** and **HScrollbar**. Not all available
 | **autoScrollSpeed** | [Number](Number "Number") | Default -1, smaller numbers scroll faster, **cannot** be forced to scroll backwards by supplying negative numbers. Setting to < 0 disables auto-scrolling | x | x |  |
 | **autoScrollDelay** | [Number](Number "Number") | Time in seconds before autoScroll starts, restarts after user input and time before rewind happens when the end has been reached | x | x |  |
 | **autoScrollRewind** | [Number](Number "Number") | 0 - disable, 1 - enabled : If autoScroll reaches the bottom of the controlsGroup it will wait **autoScrollDelay** then fade out, scroll back to the top, fade back in, wait **autoScrollDelay** before proceeding to start auto scrolling again. | x | x |  |
-| **thumb** | [String](String "String") | Path to texture or [Procedural Texture](Procedural_Textures#color "Procedural Textures") "#(argb,8,8,3)color(1,1,1,1)"; | x | x | x |
-| **arrowEmpty/Full** | [String](String "String") | Path to texture or [Procedural Texture](Procedural_Textures#color "Procedural Textures") "#(argb,8,8,3)color(1,1,1,1)"; | x | x | x |
-| **border** | [String](String "String") | Path to texture or [Procedural Texture](Procedural_Textures#color "Procedural Textures") "#(argb,8,8,3)color(1,1,1,1)"; | x | x | x |
+| **thumb** | [String](String "String") | Path to texture or [Procedural Texture](Procedural_Textures#color-procedural-textures) "#(argb,8,8,3)color(1,1,1,1)"; | x | x | x |
+| **arrowEmpty/Full** | [String](String "String") | Path to texture or [Procedural Texture](Procedural_Textures#color-procedural-textures) "#(argb,8,8,3)color(1,1,1,1)"; | x | x | x |
+| **border** | [String](String "String") | Path to texture or [Procedural Texture](Procedural_Textures#color-procedural-textures) "#(argb,8,8,3)color(1,1,1,1)"; | x | x | x |
 | **shadow** | [Number](Number "Number") |  | x | x | x |
 | **scrollSpeed** | [Number](Number "Number") | Default 0.06 : Speed of user vertical scroll input when using the mouse wheel, can be set to 0 to disable the user from being able to scroll, can be set to negative number to reverse scroll direction. | x | x | x |
 
@@ -209,7 +207,7 @@ class VScrollbar
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

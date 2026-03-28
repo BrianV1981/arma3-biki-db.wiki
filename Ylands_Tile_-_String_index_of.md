@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String index of](index "Ylands Tile - String index of"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

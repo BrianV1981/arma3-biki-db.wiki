@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Frank-O's Sandbox](index "Frank-O's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

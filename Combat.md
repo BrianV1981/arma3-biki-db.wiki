@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Combat](index "Combat"))
 
 * COMBAT SKILLS

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## How many campaign missions are there?
 
 There are over 40 missions in the 1985 Campaign. Here's a list of them all:
@@ -139,23 +137,23 @@ If you succeeded in taking Montignac, then you will go on to play "After Montign
 
 Different people have different problems tackling this mission. Click on one from this list that describes your problem.
 
-:   [I successfully complete the mission, yet I get thrown back to OFP's main menu and cannot advance further in the campaign.](#I_successfully_complete_the_mission,_yet_I_get_thrown_back_to_OFP's_main_menu_and_cannot_advance_further_in_the_campaign.)
+:   [I successfully complete the mission, yet I get thrown back to OFP's main menu and cannot advance further in the campaign.](#i-successfully-complete-the-mission-yet-i-get-thrown-back-to-ofps-main-menu-and-cannot-advance-further-in-the-campaign)
 
-:   [I reached the evacuation point in Morton but the mission didn't end.](#I_reached_the_evacuation_point_in_Morton_but_the_mission_didn't_end.)
+:   [I reached the evacuation point in Morton but the mission didn't end.](#i-reached-the-evacuation-point-in-morton-but-the-mission-didnt-end)
 
-:   [I'm just about to reach the secondary evacuation point, when, all of a sudden, I get captured by the Ruskies.](#I'm_just_about_to_reach_the_secondary_evacuation_point,_when,_all_of_a_sudden,_I_get_captured_by_the_Ruskies.)
+:   [I'm just about to reach the secondary evacuation point, when, all of a sudden, I get captured by the Ruskies.](#im-just-about-to-reach-the-secondary-evacuation-point-when-all-of-a-sudden-i-get-captured-by-the-ruskies)
 
-:   [I'm lame! I want a complete spoiler to get me through this mission.](#I'm_lame!_I_want_a_complete_spoiler_to_get_me_through_this_mission.)
+:   [I'm lame! I want a complete spoiler to get me through this mission.](#im-lame-i-want-a-complete-spoiler-to-get-me-through-this-mission)
 
-:   [I refuse to play this mission again! I have no self-respect. I want to move on.](#I_refuse_to_play_this_mission_again!_I_have_no_self-respect._I_want_to_move_on.)
+:   [I refuse to play this mission again! I have no self-respect. I want to move on.](#i-refuse-to-play-this-mission-again-i-have-no-self-respect-i-want-to-move-on)
 
-:   [After playing the mission for a while, all of a sudden the graphics look washed out and faint. I can hardly see in front of my nose.](#After_playing_the_mission_for_a_while,_all_of_a_sudden_the_graphics_look_washed_out_and_faint._I_can_hardly_see_in_front_of_my_nose.)
+:   [After playing the mission for a while, all of a sudden the graphics look washed out and faint. I can hardly see in front of my nose.](#after-playing-the-mission-for-a-while-all-of-a-sudden-the-graphics-look-washed-out-and-faint-i-can-hardly-see-in-front-of-my-nose)
 
-:   [None of the above.](#None_of_the_above.)
+:   [None of the above.](#none-of-the-above)
 
 ### I successfully complete the mission, yet I get thrown back to OFP's main menu and cannot advance further in the campaign.
 
-Welcome to the club! Go [here](#I_successfully_finish_a_mission,_get_my_score,_and_when_I_click_on_CONTINUE,_I_get_bounced_back_to_OFP's_main_menu._When_I_click_on_CAMPAIGNS_again,_I_don't_see_the_next_mission_listed._I_can_only_replay_the_same_mission_over_(and_over)_again._Ah!!!!!).
+Welcome to the club! Go [here](#i-successfully-finish-a-mission-get-my-score-and-when-i-click-on-continue-i-get-bounced-back-to-ofps-main-menu-when-i-click-on-campaigns-again-i-dont-see-the-next-mission-listed-i-can-only-replay-the-same-mission-over-and-over)_again._Ah!!!!!).
 
 ### I reached the evacuation point in Morton but the mission didn't end.
 
@@ -167,7 +165,7 @@ That's good! That's what's supposed to happen, according to the script. Let the 
 
 ### I'm lame! I want a complete spoiler to get me through this mission.
 
-Heh! Search the [forums](Operation_Flashpoint__FAQ__General#Are_there_any_OFP_discussion_forums.3F "Operation Flashpoint: FAQ: General") for existing threads about the "After Montignac" mission. There are dozens of threads on them discussing various strategies on completing this mission successfully. Here's an example from a thread containing a spoiler for this mission.
+Heh! Search the [forums](Operation_Flashpoint__FAQ__General#are-there-any-ofp-discussion-forums3f-operation-flashpoint-faq-general) for existing threads about the "After Montignac" mission. There are dozens of threads on them discussing various strategies on completing this mission successfully. Here's an example from a thread containing a spoiler for this mission.
 
 Here's my own spoiler, based on how I completed the mission:
 
@@ -207,13 +205,13 @@ The mission is defined to have foggy weather start rolling in late on in the mis
 
 ### None of the above.
 
-Hmm..... That doesn't leave us much choice but to refer you to the [forums](Operation_Flashpoint__FAQ__General#Are_there_any_OFP_discussion_forums.3F "Operation Flashpoint: FAQ: General").
+Hmm..... That doesn't leave us much choice but to refer you to the [forums](Operation_Flashpoint__FAQ__General#are-there-any-ofp-discussion-forums3f-operation-flashpoint-faq-general).
 
 ## Is there a bug with the medic in the "Strange Meeting" campaign mission?
 
 According to FAQ fan John C., there is:
 
-:   I'm noticing a bug with the [US version](Operation_Flashpoint__FAQ__General#What.27s_all_this_talk_about_a_US_version_and_a_European_version.3F "Operation Flashpoint: FAQ: General") of OFP - during the mission "Strange Meeting" (the one that you get if you fail the "Montignac Must Fall" mission), if the medic survives the initial encounter (the one immediately after disembarking the truck), he will not run into the woods with the rest of your squad. He will just wait on the edge of the forest. When everyone else in the squad dies, he will become the leader and the game will essentially be stuck. It cannot progress any further with him alive. The jeep in the village will not be drivable and you will not be able to get to the second evacuation point on foot ( I tried both). The only way around this is to kill the medic yourself, at which point, the mission will be winnable again.
+:   I'm noticing a bug with the [US version](Operation_Flashpoint__FAQ__General#what27s-all-this-talk-about-a-us-version-and-a-european-version3f-operation-flashpoint-faq-general) of OFP - during the mission "Strange Meeting" (the one that you get if you fail the "Montignac Must Fall" mission), if the medic survives the initial encounter (the one immediately after disembarking the truck), he will not run into the woods with the rest of your squad. He will just wait on the edge of the forest. When everyone else in the squad dies, he will become the leader and the game will essentially be stuck. It cannot progress any further with him alive. The jeep in the village will not be drivable and you will not be able to get to the second evacuation point on foot ( I tried both). The only way around this is to kill the medic yourself, at which point, the mission will be winnable again.
 
 :   On top of that, if the leader survives the encounter in the woods but is injured, he will go back to the medic and also become stuck. There is no need to kill him too, just the medic, at which point, the leader will proceed on. Needless to say, killing the medic doesn't help your mission score too much.
 
@@ -277,7 +275,7 @@ In order to be eligible to play the "Status Quo" campaign mission, you've got to
 
 ## I want more campaign mission spoilers. Where can I find them?
 
-The [forums](Operation_Flashpoint__FAQ__General#Are_there_any_OFP_discussion_forums.3F "Operation Flashpoint: FAQ: General") are all full of existing threads with spoilers for practically all of the campaign missions. Just search the forums for the name of the campaign mission you're interested in.
+The [forums](Operation_Flashpoint__FAQ__General#are-there-any-ofp-discussion-forums3f-operation-flashpoint-faq-general) are all full of existing threads with spoilers for practically all of the campaign missions. Just search the forums for the name of the campaign mission you're interested in.
 
 [Gamespot](http://www.gamespot.com) has a very comprehensive [OFP game guide](http://gamespot.com/gamespot/guides/pc/operation_flashpoint/), with a walk-through and much more. Check out the free downloadable game guide, in PDF format while you're there.
 
@@ -299,7 +297,7 @@ Most certainly, look [here](Operation_Flashpoint__FAQ__Campaigns "Operation Flas
 
 ## Sometimes trucks, jeeps or armored vehicles don't budge and I can't continue a mission.
 
-This is a known bug. An common example of this occurs for many players in the [Pathfinder](Operation_Flashpoint__FAQ__Campaigns__1985_Cold_War_Crisis#I.27ve_destroyed_the_two_Shilkas_and_killed_all_the_enemy_in_the_Pathfinder_mission.2C_so_why_doesn.27t_the_mission_end.3F.21 "Operation Flashpoint: FAQ: Campaigns: 1985 Cold War Crisis") campaign mission. The solution is to fire one or several (sometimes many, such as for armored vehicles) shots at the vehicle. Don't shoot at the tires or they'll go flat and don't shoot at the driver or boarded passengers.
+This is a known bug. An common example of this occurs for many players in the [Pathfinder](Operation_Flashpoint__FAQ__Campaigns__1985_Cold_War_Crisis#i27ve-destroyed-the-two-shilkas-and-killed-all-the-enemy-in-the-pathfinder-mission2c-so-why-doesn27t-the-mission-end3f21-operation-flashpoint-faq-campaigns-1985-cold-war-crisis) campaign mission. The solution is to fire one or several (sometimes many, such as for armored vehicles) shots at the vehicle. Don't shoot at the tires or they'll go flat and don't shoot at the driver or boarded passengers.
 
 ## What's the highest rank I can achieve?
 
@@ -307,7 +305,7 @@ In the campaign, you'll eventually be assigned the rank of colonel. However, it 
 
 ## Campaign missions crash to desktop upon completion!
 
-This has been reported for both the 1985 Cold War Crisis and the Red Hammer campaigns. Before you read on, have you check your system's available memory and Windows virtual swap file size? Read about that [over here](Operation_Flashpoint__FAQ__Troubleshooting#Why_is_OFP_crashing_every_time_I_save_a_mission_or_when_OFP_auto-saves_a_mission_or_when_a_mission_is_completed.3F "Operation Flashpoint: FAQ: Troubleshooting").
+This has been reported for both the 1985 Cold War Crisis and the Red Hammer campaigns. Before you read on, have you check your system's available memory and Windows virtual swap file size? Read about that [over here](Operation_Flashpoint__FAQ__Troubleshooting#why-is-ofp-crashing-every-time-i-save-a-mission-or-when-ofp-auto-saves-a-mission-or-when-a-mission-is-completed3f-operation-flashpoint-faq-troubleshooting).
 
 OFP player MonkeyGoat tried every previous solution mentioned for CTDs (crash-to-desktop) here in The FAQ and elsewhere but nothing seemed to work. Then he mysteriously tried uninstalling the CloneCD utility from his system and - presto - the problem disappeared. Since making this discovery, other players have had similar success.
 
@@ -321,9 +319,9 @@ It is hard to understand what connection there is between CloneCD and Red Hammer
 
 One of OFP's built-in cheats will let you do this but at a price. While in the campaign mission, hold down your keyboard's left SHIFT key and then the numeric keypad's minus ("-") key, release them and type the word ENDMISSION. This will allow you to progress to the next campaign mission should you get stuck, begin to pull your hair out and want to move on.
 
-So what's the price? By using the ENDMISSION cheat, OFP will add a penalty to your stellar record. In the 1985 Cold War Crisis Campaign, this could eventually lead to your [dishonorable discharge by Colonel Blake](#I_successfully_finish_a_mission,_yet_I_get_chewed_out_by_Colonel_Blake._Why?).
+So what's the price? By using the ENDMISSION cheat, OFP will add a penalty to your stellar record. In the 1985 Cold War Crisis Campaign, this could eventually lead to your [dishonorable discharge by Colonel Blake](#i-successfully-finish-a-mission-yet-i-get-chewed-out-by-colonel-blake-why).
 
-For an alternative solution, look [here](#How_can_I_play_any_campaign_mission_in_any_order_I_want?) to see how you can play any mission within the campaign.
+For an alternative solution, look [here](#how-can-i-play-any-campaign-mission-in-any-order-i-want) to see how you can play any mission within the campaign.
 
 ## What do the initials "FIA" on resistance's vehicle stand for?
 

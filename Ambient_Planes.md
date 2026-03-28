@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters: Editor Modules](offline_stub "Category:Take On Helicopters: Editor Modules")
 
 Creates ambient planes around player.

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Disambiguation Pages](offline_stub "Category:Disambiguation Pages")
 
-![Disambiguation](/wikidata/images/6/69/Disambig.png "Disambiguation")
+![Disambiguation](_wikidata_images_6_69_Disambig.png "Disambiguation")
 
 This [disambiguation page](offline_stub "Category:Disambiguation Pages") lists articles associated with the same title.
 
-* [Arma Reforger: Hosting a Linux Server](Arma_Reforger_Server_Hosting#Linux_Server "Arma Reforger:Server Hosting")
+* [Arma Reforger: Hosting a Linux Server](Arma_Reforger_Server_Hosting#linux-server-arma-reforgerserver-hosting)
 * [DayZ: Hosting a Linux Server](DayZ_Hosting_a_Linux_Server "DayZ:Hosting a Linux Server")
 * [Arma 3: Dedicated Server](Arma_3__Dedicated_Server "Arma 3: Dedicated Server")
 * [Arma 2: Dedicated Server](Arma_2__Dedicated_Server "Arma 2: Dedicated Server")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 
 a **Battle Drill** is a collective action rapidly executed without applying a deliberate decision-making process.

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Dialogue force close](index "Ylands Tile - Dialogue force close"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Close(Dialogue, Player, Trigger close event)
 
-[![YlandsTile-480.png](/wikidata/images/9/91/YlandsTile-480.png)](offline_stub)
+[![YlandsTile-480.png](_wikidata_images_9_91_YlandsTile-480.png)](offline_stub)
 
 ```
 close(player: YCharacter, triggerCloseEvent: boolean): void;

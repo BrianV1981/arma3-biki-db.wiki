@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Banner biki.jpg](/wikidata/images/2/25/Banner_biki.jpg)](offline_stub)
 
 # # I. Download and play
@@ -115,7 +113,7 @@ Required if no other islands are used:
 * x\aceip  
   (@aceip is the old path)
 
-ACEIP files can be downloaded [here](ACE_IslandPack#Download "ACE:IslandPack").
+ACEIP files can be downloaded [here](ACE_IslandPack#download-aceislandpack).
 
 Optional OAC addons:
 
@@ -212,8 +210,8 @@ We are happy to announce that you can now combine OAC with [CWR](CWR "CWR").
 
 ### Instructions
 
-1. Download [CWR](Cold_War_Rearmed__Demo#DOWNLOAD_MIRRORS "Cold War Rearmed: Demo") and install.
-2. Download [CWR Addons](Cold_War_Rearmed__Addons#DOWNLOAD_MIRRORS "Cold War Rearmed: Addons") and install.
+1. Download [CWR](Cold_War_Rearmed__Demo#download-mirrors-cold-war-rearmed-demo) and install.
+2. Download [CWR Addons](Cold_War_Rearmed__Addons#download-mirrors-cold-war-rearmed-addons) and install.
 3. Move **CWR_Ed_T80.pbo** of CWR to a new folder called **#backup**.
 4. Load **OAC** along with **x\oac\oac_replacements_cwr** and **CWR**.
 
@@ -240,6 +238,6 @@ With all OAC replacements and additional OAC modfolders:
 
 # Back to OAC Home
 
-[The seven roads to OAC - subpage link overview](OAC_Project#Subpage_link_overview "OAC:Project")
+[The seven roads to OAC - subpage link overview](OAC_Project#subpage-link-overview-oacproject)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=OAC:DownloadAndPlay&oldid=349970>"

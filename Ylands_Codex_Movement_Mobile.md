@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Movement Mobile](index "Ylands Codex Movement Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

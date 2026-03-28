@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## How many missions are there in the Resistance campaign?
 
 The Resistance campaign contains 20 missions:
@@ -93,7 +91,7 @@ OFP player Nyles postulates that the only tricky thing was to take the camp in t
 
 For OFP players Greg Nichols, Seed and others, the problem was caused by two BMPs, at around coordinates EE33, approaching the camp from the northeast that were getting stuck driving up a hill. They were stuck about half to 3/4 of the way to a village in the northeaster named Dolina. After taking out the two BMPs, the mission ended for these players. OFP player Louis Carresi believes that the BMPs only get stuck if your TERRAIN DETAIL video setting is set above NORMAL. User Janne Paalijarvi witnessed the bug on Occupation with stuck BMPs and made a video about ending the game here: <http://www.youtube.com/watch?v=d-SJf1WuUwk>
 
-If that doesn't solve your problem, you're simply going to have to either use the [ENDMISSION cheat](Operation_Flashpoint__FAQ__SinglePlayer#Are_there_any_single-player_cheats_for_OFP.3F "Operation Flashpoint: FAQ: SinglePlayer") or install a complete copy of the [RESISTANCE.SQC](http://kronzky.info/theofpfaq/downloads/ofpr_resistance.sqc.zip) file and revert to the next mission, Counterattack.
+If that doesn't solve your problem, you're simply going to have to either use the [ENDMISSION cheat](Operation_Flashpoint__FAQ__SinglePlayer#are-there-any-single-player-cheats-for-ofp3f-operation-flashpoint-faq-singleplayer) or install a complete copy of the [RESISTANCE.SQC](http://kronzky.info/theofpfaq/downloads/ofpr_resistance.sqc.zip) file and revert to the next mission, Counterattack.
 
 ## The RESISTANCE.SQC file.
 

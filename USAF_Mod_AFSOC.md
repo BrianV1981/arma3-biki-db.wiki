@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## Air Force Special Operations Command Units
 
 **Author:** Shockley

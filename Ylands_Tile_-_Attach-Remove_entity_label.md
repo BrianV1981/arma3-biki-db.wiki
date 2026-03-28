@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Attach-Remove entity label](index "Ylands Tile - Attach-Remove entity label"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

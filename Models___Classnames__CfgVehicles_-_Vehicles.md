@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpr version.gif](/wikidata/images/f/fe/ofpr_version.gif)](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.75") [1.75](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.75")
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpr version.gif](_wikidata_images_f_fe_ofpr_version.gif)](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.75") [1.75](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.75")
 
 This lists all the p3d filenames and their associated classnames for wheeled and tracked vehicles, aircraft and water craft under CfgVehicles that are configured in the game config files.
 
@@ -57,7 +55,7 @@ Files from *Res\Addons\O.pbo*, the *Addons* folder and other places are marked i
 
 | P3D Filenames | Class Names |
 | --- | --- |
-| scud additional models used:  scud_strela_ohen  [scud_strela_proxy](Models___Classnames__CfgNonAIVehicles#class_ProxyWeapon "Models & Classnames: CfgNonAIVehicles") | "Scud" |
+| scud additional models used:  scud_strela_ohen  [scud_strela_proxy](Models___Classnames__CfgNonAIVehicles#class-proxyweapon-models--classnames-cfgnonaivehicles) | "Scud" |
 | **O\Vehl\SkodaSM11** | **"Bus"** |
 | Truck5t | "Truck5t" |
 | " | "Truck5tReammo" |

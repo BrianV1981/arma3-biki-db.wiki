@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Matchmaking](index "Ylands Tile - Matchmaking"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

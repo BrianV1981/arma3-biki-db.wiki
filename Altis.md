@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Terrains](offline_stub "Category:Arma 3: Terrains")
 
-[![A3 Altis birdView.jpg](/wikidata/images/thumb/c/ce/A3_Altis_birdView.jpg/250px-A3_Altis_birdView.jpg)](offline_stub)
+[![A3 Altis birdView.jpg](_wikidata_images_thumb_c_ce_A3_Altis_birdView.jpg_250px-A3_Altis_birdView.jpg)](offline_stub)
 
 Altis is an Arma 3 terrain, released with the game. It is a North Aegean Mediterranean island with an area of 268.65 km2 and is a 0.75× scale rendition of [Lemnos](https://en.wikipedia.org/wiki/Lemnos).
 It has a Mediterranean flora and north aegean geology. The island is mountainous and has a lot of delta. The capital is Pyrgos, succeeding Kavala. It consists of 32 towns.

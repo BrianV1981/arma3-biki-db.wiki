@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Sbsmac](offline_stub "User:Sbsmac")(Redirected from [sbsmac's Sandbox](index "sbsmac's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

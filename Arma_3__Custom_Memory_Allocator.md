@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 
 [![Arma 2](/wikidata/images/thumb/9/97/Logo_A2.png/48px-Logo_A2.png)](offline_stub "Arma 2")
@@ -23,7 +21,7 @@ The allocator is a dll placed in a directory named "dll" located next to the gam
 
 If no allocator dll is found, functions _aligned_malloc/ _aligned_free (using Windows Heap functions) are used as a fallback *note: Windows 7 allocator seems to be quite good, and it may therefore make sense for some users to delete all custom allocators on Windows 7 or newer).*
 
-You can select an allocator via [malloc](Arma_3__Startup_Parameters#malloc "Arma 3: Startup Parameters") command line below or *deleting other allocators* from the \dll\ folder.
+You can select an allocator via [malloc](Arma_3__Startup_Parameters#malloc-arma-3-startup-parameters) command line below or *deleting other allocators* from the \dll\ folder.
 
 ### Command line parameter
 

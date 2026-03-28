@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Custom Action literal](index "Ylands Tile - Custom Action literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Custom Key Action Literal
 
-[![YlandsTile-648.png](/wikidata/images/c/cf/YlandsTile-648.png)](offline_stub)
+[![YlandsTile-648.png](_wikidata_images_c_cf_YlandsTile-648.png)](offline_stub)
 
 ### Availability
 

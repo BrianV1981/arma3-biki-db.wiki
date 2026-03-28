@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get UTC date](index "Ylands Tile - Get UTC date"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Week(UTC Date)
 
-[![YlandsTile-731.png](/wikidata/images/0/0c/YlandsTile-731.png)](offline_stub)
+[![YlandsTile-731.png](_wikidata_images_0_0c_YlandsTile-731.png)](offline_stub)
 
 ```
 getUTCWeekOfYear(): number;

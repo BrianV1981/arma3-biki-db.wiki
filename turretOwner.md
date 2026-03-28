@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.38") [1.38](offline_stub "Category:Introduced with Arma 3 version 1.38")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.38") [1.38](offline_stub "Category:Introduced with Arma 3 version 1.38")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -12,7 +10,7 @@ Description:
 :   Returns id of the turret's [owner](owner "owner"). Returns 0 on non-server and SP.
 
 Multiplayer:
-:   A vehicle turret will change locality when player gunner gets in it, just like vehicle changes locality when player driver gets in it. Many commands for turrets work only where turret is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting"). When gunner leaves turret it is supposed to change locality to the locality of the vehicle. A vehicle can have one [owner](owner "owner") while turrets have different [owners](owner "owner").
+:   A vehicle turret will change locality when player gunner gets in it, just like vehicle changes locality when player driver gets in it. Many commands for turrets work only where turret is [local](Multiplayer_Scripting#locality-multiplayer-scripting). When gunner leaves turret it is supposed to change locality to the locality of the vehicle. A vehicle can have one [owner](owner "owner") while turrets have different [owners](owner "owner").
 
 Groups:
 :   [Turrets](offline_stub "Category:Command Group: Turrets")
@@ -24,7 +22,7 @@ Syntax:
 
 Parameters:
 :   vehicle: [Object](Object "Object")
-:   turretPath: [Turret Path](Turret_Path "Turret Path") - since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08") [-1] (driver) is supported
+:   turretPath: [Turret Path](Turret_Path "Turret Path") - since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08") [-1] (driver) is supported
 
 Return Value:
 :   [Number](Number "Number") - [owner](owner "owner") id

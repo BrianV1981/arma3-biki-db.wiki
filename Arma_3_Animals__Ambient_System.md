@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Animals: Ambient System](index "Arma 3 Animals: Ambient System"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
@@ -16,7 +14,7 @@ Animals created by the Ambient System are only local and every player in multipl
 
 ### Basic terms
 
-[![](/wikidata/images/thumb/f/fb/Ambient_creation.png/200px-Ambient_creation.png)](offline_stub)
+[![](_wikidata_images_thumb_f_fb_Ambient_creation.png_200px-Ambient_creation.png)](offline_stub)
 
 Working of the Ambient System in Arma 3.
 
@@ -30,15 +28,15 @@ Working of the Ambient System in Arma 3.
 #### Creation of animals
 
 1. The system checks there are not too many animals already (if the total cost of all animals is the same or higher than the maximal cost).
-   * *Every animal has defined the* **cost** *parameter in the ambient config (see [Config Structure](Arma_3_Animals__Ambient_System#Config_Structure "Arma 3 Animals: Ambient System")).*
-   * *Every map has defined the* **maxCost** *parameter in ambient config (see [Config Structure](Arma_3_Animals__Ambient_System#Config_Structure "Arma 3 Animals: Ambient System")).*
+   * *Every animal has defined the* **cost** *parameter in the ambient config (see [Config Structure](Arma_3_Animals__Ambient_System#config-structure-arma-3-animals-ambient-system)).*
+   * *Every map has defined the* **maxCost** *parameter in ambient config (see [Config Structure](Arma_3_Animals__Ambient_System#config-structure-arma-3-animals-ambient-system)).*
    * *If there are too many animals present already, all following steps are skipped.*
 2. Main spawn circle is processed.
    1. The system places each testing circle on the border of the main spawn circle (with a higher probability in front of the player, see attached picture).
    2. Conditions in the center of each testing circle are checked and evaluated, the number of missing animals for the testing circle area is counted ([how many animals should be here according to conditions] - [how many animals are already here]).
    3. One animal type for each main spawn circle is created according to the counted probability.
       * *Example: 4 rabbits and 2 goats are missing, probability is 2:1 for rabbits.*
-      * *The number of created animals is dependent on the parameter* **spawnCount** *defined for each animal in the ambient config (see [Config Structure](Arma_3_Animals__Ambient_System#Config_Structure "Arma 3 Animals: Ambient System")).*
+      * *The number of created animals is dependent on the parameter* **spawnCount** *defined for each animal in the ambient config (see [Config Structure](Arma_3_Animals__Ambient_System#config-structure-arma-3-animals-ambient-system)).*
 
 #### Removing of animals
 

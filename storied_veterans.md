@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [storied veterans](index "storied veterans"))  
 
 Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")

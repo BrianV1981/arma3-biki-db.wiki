@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Editing Tutorials](offline_stub "Category:ArmA: Armed Assault: Editing Tutorials")
 
 In this tutorial I will show you how to look at a lot of models at once using ArmA shortcut and games startup parameter.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [SOBR](offline_stub "User:SOBR")(Redirected from [SOBR's Sandbox](index "SOBR's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

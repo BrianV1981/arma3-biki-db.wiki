@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Homefry](offline_stub "User:Homefry")(Redirected from [Homefry's Sandbox](index "Homefry's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

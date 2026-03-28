@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Spawn entity](index "Ylands Tile - Spawn entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

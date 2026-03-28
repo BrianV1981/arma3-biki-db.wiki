@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 rotation towards](index "Ylands Tile - Vector3 rotation towards"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Rotation Towards(A, B, Max degrees)
 
-[![YlandsTile-1002.png](/wikidata/images/b/bc/YlandsTile-1002.png)](offline_stub)
+[![YlandsTile-1002.png](_wikidata_images_b_bc_YlandsTile-1002.png)](offline_stub)
 
 ```
 static rotationTowards(rotationA: YVector3, rotationB: YVector3, maxDegrees: number): YVector3;

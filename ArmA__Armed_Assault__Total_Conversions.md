@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Total Conversions](offline_stub "Category:ArmA: Armed Assault: Total Conversions")
 
 A **Total Conversion** is an [extension](ArmA__Extensions "ArmA: Extensions") that tries to create a new game within the [Poseidon](Poseidon "Poseidon") engine. It comes with addons and missions treating a specific topic, like a historical or fictional war. Often total conversions also modify the GUI of the game.

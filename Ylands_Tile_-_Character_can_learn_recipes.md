@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character can learn recipes](index "Ylands Tile - Character can learn recipes"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: Event Handlers/ScriptedEventHandlers](index "Arma 3: Event Handlers/ScriptedEventHandlers"))  
 
 Category: [Event Handlers](offline_stub "Category:Event Handlers")
@@ -12,10 +10,10 @@ For all other available Event Handlers, see [Arma 3: Event Handlers](Arma_3__Eve
 
 **Contents**
 
-* 1. [Functions](#Functions)
-* 2. [Examples](#Examples)
-* 3. [Events](#Events)
-* 4. [Arma 3 Contact Events](#Arma_3_Contact_Events)
+* 1. [Functions](#functions)
+* 2. [Examples](#examples)
+* 3. [Events](#events)
+* 4. [Arma 3 Contact Events](#arma-3-contact-events)
 
 ## Functions
 
@@ -44,7 +42,7 @@ For all other available Event Handlers, see [Arma 3: Event Handlers](Arma_3__Eve
 ## Events
 
 This is a list of all available scripted events that exist through BI's functions and modules.
-Each event is listed under the system that calls them whether this be a specific function or a module. List last updated for [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+Each event is listed under the system that calls them whether this be a specific function or a module. List last updated for [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 | Event namespace | Event name | Event passed parameters |
 | --- | --- | --- |
@@ -65,7 +63,7 @@ Each event is listed under the system that calls them whether this be a specific
 | <missionNamespace> | "RscDisplayRespawnKeyDown" | <params> ["_display", "_keyCode", "_shift", "_ctrl", "_alt"]; |
 | Saving of the game, scripted or manual | | |
 | <missionNamespace> | "OnSaveGame" | N/A |
-| [teamSwitchedScript.sqs](Event_Scripts#teamSwitchedScript.sqs "Event Scripts") | | |
+| [teamSwitchedScript.sqs](Event_Scripts#teamswitchedscriptsqs-event-scripts) | | |
 | <missionNamespace> | "teamSwitched" | <params> ["_originalUnit", "_switchToUnit"]; |
 | [BIS_fnc_addScriptedEventHandler](BIS_fnc_addScriptedEventHandler "BIS fnc addScriptedEventHandler") | | |
 | <missionNamespace> | "ScriptedEventHandlerAdded" | <params> ["_namespace", "_name", "_handlerID"]; |
@@ -158,7 +156,7 @@ Each event is listed under the system that calls them whether this be a specific
 
 ## Arma 3 Contact Events
 
-[![enoch icon ca.png](/wikidata/images/thumb/7/76/enoch_icon_ca.png/32px-enoch_icon_ca.png)](Arma_3_Contact "Arma 3 Contact")
+[![enoch icon ca.png](_wikidata_images_thumb_7_76_enoch_icon_ca.png_32px-enoch_icon_ca.png)](Arma_3_Contact "Arma 3 Contact")
 
 This content is exclusive to the [Arma 3 Contact](Arma_3_Contact "Arma 3 Contact") Expansion.
 

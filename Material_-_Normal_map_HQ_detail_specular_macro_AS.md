@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 **NOHQ+DT+MC+AS+SM**
 
 ```

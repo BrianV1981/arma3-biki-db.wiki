@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character offline immunity](index "Ylands Tile - Character offline immunity"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
 
-[![Ylands Tile - Character offline immunity.png](/wikidata/images/5/5a/Ylands_Tile_-_Character_offline_immunity.png)](offline_stub)
+[![Ylands Tile - Character offline immunity.png](_wikidata_images_5_5a_Ylands_Tile_-_Character_offline_immunity.png)](offline_stub)
 
 * Allows to **get** / **set** character **offline immunity** [**override**](Ylands_Tile_-_Force_attribute_type_literal "Ylands:Tile - Force attribute type literal").
 * Offline immunity means that characters of players who will **disconnect** from game will become **invincible**.

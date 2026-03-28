@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Terrain Editing](offline_stub "Category:ArmA: Armed Assault: Terrain Editing")
 
 Surfaces in ArmA are no longer just simple color textures but more advanced structures composed from multiple textures and other additional information that tells the engine how to represent the surface. See [ArmA:RVMAT](ArmA_RVMAT "ArmA:RVMAT") for info about material definition files. See [Arma: Texture Naming Rules](Arma__Texture_Naming_Rules "Arma: Texture Naming Rules") for a list of the various texture types used.

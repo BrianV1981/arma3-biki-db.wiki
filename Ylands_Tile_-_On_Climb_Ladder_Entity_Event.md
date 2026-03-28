@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Climb Ladder Entity Event](index "Ylands Tile - On Climb Ladder Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Climb Ladder
 
-[![YlandsTile-359.png](/wikidata/images/2/2f/YlandsTile-359.png)](offline_stub)
+[![YlandsTile-359.png](_wikidata_images_2_2f_YlandsTile-359.png)](offline_stub)
 
 ### Availability
 

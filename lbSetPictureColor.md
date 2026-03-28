@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
 
 Hover & click on the images for description
 
@@ -59,7 +57,7 @@ See also:
 
 [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5") - [c](offline_stub "Special:Contributions/ffur2007slx2 5")
 :   Posted on Sep 10, 2014 - 16:30 (UTC)
-:   More information on the [CT_LISTBOX](CT_LISTBOX "CT LISTBOX") command family can be found [here](CT_LISTBOX#Scripting_Example "CT LISTBOX").
+:   More information on the [CT_LISTBOX](CT_LISTBOX "CT LISTBOX") command family can be found [here](CT_LISTBOX#scripting-example-ct-listbox).
 
 Retrieved from "<https://community.bistudio.com/wiki?title=lbSetPictureColor&oldid=377805>"
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Config.cpp](index "Config.cpp"))  
 
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
@@ -20,7 +18,7 @@ Two mutually exclusive file formats exist for **addons**:
 
 ⓘ
 
-For a CPP file syntax, see [CPP File Format - Syntax](CPP_File_Format#Syntax "CPP File Format").
+For a CPP file syntax, see [CPP File Format - Syntax](CPP_File_Format#syntax-cpp-file-format).
 
 ## Rules of Engagement
 
@@ -46,7 +44,7 @@ There is no binarised equivalent for exec/eval or include.
 
 ⓘ
 
-See [PreProcessor Commands - Config Parser](PreProcessor_Commands#Config_Parser "PreProcessor Commands").
+See [PreProcessor Commands - Config Parser](PreProcessor_Commands#config-parser-preprocessor-commands).
 
 Although unusual, __EVAL and __EXEC are the only method of compiling dynamic variables during run time.
 They are **exclusively** useful in [Description.ext](Description.ext "Description.ext") and its derivative script dialogs.

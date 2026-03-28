@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # Terrain Roads Editing
 
 For now the tool can just edit heightmap, it has no influence on AI, it is not inserting materials, models.  
@@ -7,7 +5,7 @@ But we planning to extend possibilities of this tool.
 
 ## Select Path
 
-[![RoadsEditing selectPath.jpg](/wikidata/images/6/60/RoadsEditing_selectPath.jpg)](offline_stub)
+[![RoadsEditing selectPath.jpg](_wikidata_images_6_60_RoadsEditing_selectPath.jpg)](offline_stub)
 
 * List of paths in world
 * New path
@@ -16,7 +14,7 @@ But we planning to extend possibilities of this tool.
 
 ## Road Preview Options
 
-[![RoadsEditing previewOptions.jpg](/wikidata/images/4/45/RoadsEditing_previewOptions.jpg)](offline_stub)
+[![RoadsEditing previewOptions.jpg](_wikidata_images_4_45_RoadsEditing_previewOptions.jpg)](offline_stub)
 
 * Clip road preview with z-buffer
 * Draw road preview like mesh
@@ -25,7 +23,7 @@ But we planning to extend possibilities of this tool.
 
 ## Active Points
 
-[![RoadsEditing activePoints.jpg](/wikidata/images/7/74/RoadsEditing_activePoints.jpg)](offline_stub)
+[![RoadsEditing activePoints.jpg](_wikidata_images_7_74_RoadsEditing_activePoints.jpg)](offline_stub)
 
 * New
 * Delete
@@ -34,7 +32,7 @@ But we planning to extend possibilities of this tool.
 
 ## Points Parameters
 
-[![RoadsEditing Point Parameters.jpg](/wikidata/images/f/f1/RoadsEditing_Point_Parameters.jpg)](offline_stub)
+[![RoadsEditing Point Parameters.jpg](_wikidata_images_f_f1_RoadsEditing_Point_Parameters.jpg)](offline_stub)
 
 * First Parameter is hidden right now - will be fixed
 * Bias
@@ -44,7 +42,7 @@ But we planning to extend possibilities of this tool.
 
 ## Cut HeightMap
 
-[![RoadsEditing Cut Heights.jpg](/wikidata/images/2/2e/RoadsEditing_Cut_Heights.jpg)](offline_stub)
+[![RoadsEditing Cut Heights.jpg](_wikidata_images_2_2e_RoadsEditing_Cut_Heights.jpg)](offline_stub)
 
 * Set width of the road
 * Show angle bigger

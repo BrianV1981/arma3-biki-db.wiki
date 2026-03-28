@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Reference Lists](offline_stub "Category:Arma 2: Reference Lists")
 
 ## Example Class
@@ -21,19 +19,19 @@ class CfgMarkers
 
 ## Marker Classes
 
-[![](/wikidata/images/thumb/b/b3/Arma2_markers1.jpg/300px-Arma2_markers1.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_b3_Arma2_markers1.jpg_300px-Arma2_markers1.jpg)](offline_stub)
 
 General markers
 
-[![](/wikidata/images/thumb/c/c7/Arma2_markers2.jpg/300px-Arma2_markers2.jpg)](offline_stub)
+[![](_wikidata_images_thumb_c_c7_Arma2_markers2.jpg_300px-Arma2_markers2.jpg)](offline_stub)
 
 Military markers 1
 
-[![](/wikidata/images/thumb/c/cb/Arma2_markers3.jpg/300px-Arma2_markers3.jpg)](offline_stub)
+[![](_wikidata_images_thumb_c_cb_Arma2_markers3.jpg_300px-Arma2_markers3.jpg)](offline_stub)
 
 Military markers 2
 
-[![](/wikidata/images/thumb/e/ea/Arma2_markers4.jpg/300px-Arma2_markers4.jpg)](offline_stub)
+[![](_wikidata_images_thumb_e_ea_Arma2_markers4.jpg_300px-Arma2_markers4.jpg)](offline_stub)
 
 Warfare markers
 

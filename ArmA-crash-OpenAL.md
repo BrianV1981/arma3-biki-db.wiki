@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA-crash-OpenAL](index "ArmA-crash-OpenAL"))  
 
 Categories: [ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")[ArmA: Armed Assault: Windows Error Reporting](offline_stub "Category:ArmA: Armed Assault: Windows Error Reporting")

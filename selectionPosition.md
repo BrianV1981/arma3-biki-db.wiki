@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -34,7 +32,7 @@ Parameters:
 :   selectionName: [String](String "String")
 
 Return Value:
-:   [relative position](Position#PositionRelative "Position") - If selection does not exist, [0, 0, 0] is returned.
+:   [relative position](Position#positionrelative-position) - If selection does not exist, [0, 0, 0] is returned.
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
@@ -67,7 +65,7 @@ since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.pn
     * "BoundingBox"
 
 Return Value:
-:   [relative position](Position#PositionRelative "Position") - If selection does not exist, [0, 0, 0] is returned. If returnMode is "BoundingBox", [Array](Array "Array") of [Arrays](Array "Array")
+:   [relative position](Position#positionrelative-position) - If selection does not exist, [0, 0, 0] is returned. If returnMode is "BoundingBox", [Array](Array "Array") of [Arrays](Array "Array")
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
@@ -90,7 +88,7 @@ since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.pn
     * "BoundingBox"
 
 Return Value:
-:   [relative position](Position#PositionRelative "Position") - If selection does not exist, [0, 0, 0] is returned. If returnMode is "BoundingBox", [Array](Array "Array") of [Arrays](Array "Array")
+:   [relative position](Position#positionrelative-position) - If selection does not exist, [0, 0, 0] is returned. If returnMode is "BoundingBox", [Array](Array "Array") of [Arrays](Array "Array")
 
 ### Examples
 
@@ -134,7 +132,7 @@ See also:
 
 [Killzone_Kid](offline_stub "User:Killzone Kid") - [c](offline_stub "Special:Contributions/Killzone Kid")
 :   Posted on Jun 25, 2017 - 15:13 (UTC)
-:   Do use the filter that comes with [Syntax 2](#Syntax_2) to suit your needs. For example [player](player "player") has 3 selections called "head" and their selectionPositions are quite different from each other:
+:   Do use the filter that comes with [Syntax 2](#syntax-2) to suit your needs. For example [player](player "player") has 3 selections called "head" and their selectionPositions are quite different from each other:
 
     Copy
 

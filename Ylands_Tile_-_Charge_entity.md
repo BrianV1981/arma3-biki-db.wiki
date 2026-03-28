@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Charge entity](index "Ylands Tile - Charge entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Current Charge(Entity, Value)
 
-[![YlandsTile-1047.png](/wikidata/images/9/98/YlandsTile-1047.png)](offline_stub)
+[![YlandsTile-1047.png](_wikidata_images_9_98_YlandsTile-1047.png)](offline_stub)
 
 ```
 static setCurrentCharge(target: YEntity, value: number): void;

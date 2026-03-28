@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -75,7 +73,7 @@ See also:
 
 [Tofof](offline_stub "User:Tofof (page does not exist)") - [c](offline_stub "Special:Contributions/Tofof")
 :   Posted on Oct 30, 2016 - 04:54 (UTC)
-:   Some notes on [Example 2](#Example_2) - try it outdoors on a piece of ground with high contrasting areas. I suggest the end of a runway, standing among the white painted triangles.  
+:   Some notes on [Example 2](#example-2) - try it outdoors on a piece of ground with high contrasting areas. I suggest the end of a runway, standing among the white painted triangles.  
       
     Look up about 60 degrees above the horizon and toggle between setApertureNew [2, 8, 14, .9]; and the default setting of setAperture -1;. There should be little change -- at least on the date in the example.  
       

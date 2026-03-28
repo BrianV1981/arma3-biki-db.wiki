@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Remote Execution](offline_stub "Category:Arma 3: Remote Execution")[Introduced with Arma 3 version 1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 CfgRemoteExec defines rules for the remote execution of functions and commands. These rules only apply to clients. The server is not subject to any limitations, everything is enabled and allowed for it.
@@ -10,7 +8,7 @@ As usual, the more local config takes precedence: [Mission Description.ext](Desc
 
 If several definitions for CfgRemoteExec exist, the mode attribute will be overridden by the last parsed config and whitelisted functions and commands will be merged.
 
-To allow for a mission's mod compatibility, see [Mission Compatibility With Mods](#Mission_Compatibility_With_Mods).
+To allow for a mission's mod compatibility, see [Mission Compatibility With Mods](#mission-compatibility-with-mods).
 
 See [Arma 3: Remote Execution](Arma_3__Remote_Execution "Arma 3: Remote Execution") for more information about remote execution.
 
@@ -57,7 +55,7 @@ Both main objects can be configured using the following values:
   + 0 - remote execution is blocked
   + 1 - only whitelisted functions / commands are allowed
   + 2 - remote execution is fully allowed, ignoring the whitelist (default, because of backward compatibility)
-* jip - [Join In Progress](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") settings
+* jip - [Join In Progress](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) settings
   + 0 - JIP flag can not be set
   + 1 - JIP flag can be set (default)
 
@@ -67,13 +65,13 @@ Their elements (functions, commands) can be configured with the following values
   + 0 - can target all machines (default)
   + 1 - can only target clients, execution on the server is denied
   + 2 - can only target the server, execution on clients is denied
-* jip - [Join In Progress](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") settings parent override
+* jip - [Join In Progress](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) settings parent override
   + 0 - JIP flag can not be set
   + 1 - JIP flag can be set
 
 ## Safe Config
 
-This config only allows required default game functions (see [Notes](#Notes)).
+This config only allows required default game functions (see [Notes](#notes)).
 
 ```
 class CfgRemoteExec
@@ -96,7 +94,7 @@ class CfgRemoteExec
 };
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ## Mission Compatibility With Mods
 
@@ -156,7 +154,7 @@ Then execute it from [init.sqf](Event_Scripts "Event Scripts"):
 
 ⓘ
 
-The default CfgRemoteExec in the game's main config uses an outdated format and is left for backward compatibility only (it was used directly by [BIS_fnc_MP](BIS_fnc_MP "BIS fnc MP")). The Client and Server classes are obsolete now. The new [Remote Execution Framework](Arma_3__Remote_Execution#Remote_Execution_Framework "Arma 3: Remote Execution") ignores it (by default, all functions and commands are allowed).
+The default CfgRemoteExec in the game's main config uses an outdated format and is left for backward compatibility only (it was used directly by [BIS_fnc_MP](BIS_fnc_MP "BIS fnc MP")). The Client and Server classes are obsolete now. The new [Remote Execution Framework](Arma_3__Remote_Execution#remote-execution-framework-arma-3-remote-execution) ignores it (by default, all functions and commands are allowed).
 
 This is the default [config.cpp](config.cpp "config.cpp") entry (obsolete):
 Show text

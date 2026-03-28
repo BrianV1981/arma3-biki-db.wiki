@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Loops](index "Ylands Tile category - Loops"))
 
 # Loops

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Terrain Processor Manual](offline_stub "Category:Terrain Processor Manual")
 
 ### Task details
@@ -18,7 +16,7 @@ Random placement of multiple objects inside the polygons specified in the given 
 First step is to create lifegrid.
 Lifegrid is 2D table where every cell has information about its Object prototype.
 Algorithm puts some first seeds. Counts and types of seeds depends on input parameters. Ideal for high density areas like forest.
-See [Example](#Example) below.
+See [Example](#example) below.
 
 ### Task parameters
 

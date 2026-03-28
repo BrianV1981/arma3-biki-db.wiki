@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Games](index "Games"))
 
 ### Main Menu

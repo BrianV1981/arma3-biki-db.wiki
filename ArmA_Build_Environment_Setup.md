@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA Build Environment Setup](index "ArmA Build Environment Setup"))  
 
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")

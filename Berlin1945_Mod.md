@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![Be45 logo.gif](/wikidata/images/f/f9/Be45_logo.gif)](offline_stub)
+[![Be45 logo.gif](_wikidata_images_f_f9_Be45_logo.gif)](offline_stub)
 
 | Berlin1945 Mod | |
 | --- | --- |

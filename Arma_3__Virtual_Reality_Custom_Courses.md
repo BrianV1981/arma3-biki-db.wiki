@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 Here is a basic guide on how to configure your own VR training courses. If there are some community Courses configured, a new selector will appear with a list of the Courses. This selector will have different colour than the official ones.
@@ -40,7 +38,7 @@ class CfgVRCourses
 
 **title:** Text that will be shown ingame during Course selection or when loading a Stage.
 
-**function:** Function to run for each Stage. Must be defined in cfgFunctions (see [the Arma 3 functions library](Arma_3__Functions_Library#Adding_a_Function "Arma 3: Functions Library"), VR functions are usually defined in category "VR").
+**function:** Function to run for each Stage. Must be defined in cfgFunctions (see [the Arma 3 functions library](Arma_3__Functions_Library#adding-a-function-arma-3-functions-library), VR functions are usually defined in category "VR").
 
 ### Functions
 

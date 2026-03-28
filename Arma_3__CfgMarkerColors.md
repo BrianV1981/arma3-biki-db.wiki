@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
 An overview of the CfgMarkerColors class.
@@ -10,7 +8,7 @@ An overview of the CfgMarkerColors class.
 
 #### color
 
-[Array](TokenNameValueTypes#Array "TokenNameValueTypes")
+[Array](TokenNameValueTypes#array-tokennamevaluetypes)
 
 ```
 color[] = { 0, 0, 0, 1 }; // colour in format RGBA
@@ -20,7 +18,7 @@ color[] = { 0, 0, 0, 1 }; // colour in format RGBA
 
 #### name
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")
+[String](TokenNameValueTypes#string-tokennamevaluetypes)
 
 ```
 name = "Default"; // name used as display name in UIs
@@ -30,7 +28,7 @@ name = "Default"; // name used as display name in UIs
 
 #### scope
 
-[Integer](TokenNameValueTypes#Integer "TokenNameValueTypes")
+[Integer](TokenNameValueTypes#integer-tokennamevaluetypes)
 
 ```
 scope = 1; // accessibility: 1 = public, 0 = private
@@ -70,7 +68,7 @@ scope = 1; // accessibility: 1 = public, 0 = private
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_CfgMarkerColors "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-cfgmarkercolors-biki-export-scripts) page.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_CfgMarkerColors&oldid=373210>"
 

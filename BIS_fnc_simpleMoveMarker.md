@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -24,7 +22,7 @@ Syntax:
 
 Parameters:
 :   marker: [String](String "String") - marker to move
-:   newPosition: [Array](Array "Array") - new position, [2D](Position#Position2D "Position") or 3D
+:   newPosition: [Array](Array "Array") - new position, [2D](Position#position2d-position) or 3D
 :   duration: [Number](Number "Number") - (Optional, default 5) how long it takes to move the marker in seconds
 
 Return Value:

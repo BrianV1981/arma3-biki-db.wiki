@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Custom UI - Edit layout](index "Ylands Custom UI - Edit layout"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")
@@ -8,7 +6,7 @@ Category: [Editor: How To](offline_stub "Category:Editor: How To")
 
 Edit Layout GUI allows the player to design their own **[Custom Window](Ylands_Game_logic_-_Custom_window "Ylands:Game logic - Custom window")** or **[Custom HUD](Ylands_Game_logic_-_Custom_HUD "Ylands:Game logic - Custom HUD")** game logics.
 
-[![](/wikidata/images/thumb/c/c1/Ylands-Editor-edit_layout-overview.jpg/720px-Ylands-Editor-edit_layout-overview.jpg)](offline_stub)
+[![](_wikidata_images_thumb_c_c1_Ylands-Editor-edit_layout-overview.jpg_720px-Ylands-Editor-edit_layout-overview.jpg)](offline_stub)
 
 Edit Layout overview
 
@@ -16,10 +14,10 @@ Edit Layout overview
 
 Layout widgets can be added and stacked on each other (with top widget in the list being on the bottom layer) or organized in a parent-child manner by dragging and dropping one widget on top of the other. The player can create multiple levels of widgets this way. Child widget's position and rotation are relative to it's parent in layout editor as well as in scripting.
 
-* [![Parent-child structure example](/wikidata/images/thumb/1/1a/Ylands-Editor-CustomUI-widgetlist.png/120px-Ylands-Editor-CustomUI-widgetlist.png)](offline_stub "Parent-child structure example")
+* [![Parent-child structure example](_wikidata_images_thumb_1_1a_Ylands-Editor-CustomUI-widgetlist.png_120px-Ylands-Editor-CustomUI-widgetlist.png)](offline_stub "Parent-child structure example")
 
   Parent-child structure example
-* [![Widget list drag-and-drop reorder example](/wikidata/images/thumb/6/6e/Ylands-Editor-CustomUI-widgetsdnd.png/120px-Ylands-Editor-CustomUI-widgetsdnd.png)](offline_stub "Widget list drag-and-drop reorder example")
+* [![Widget list drag-and-drop reorder example](_wikidata_images_thumb_6_6e_Ylands-Editor-CustomUI-widgetsdnd.png_120px-Ylands-Editor-CustomUI-widgetsdnd.png)](offline_stub "Widget list drag-and-drop reorder example")
 
   Widget list drag-and-drop reorder example
 
@@ -29,7 +27,7 @@ Apart from manually setting the **position**, **size** and **rotation** of a wid
 
 These options, arranged as pictured, allow the player to anchor the widget in the position or stretch it to size relative to it's parent. This way, even when (for example, through scripting) the player changes the size of the parent widget, it's child will automatically adjust according to the transform options.
 
-* [![Transform options](/wikidata/images/thumb/4/43/Ylands-Editor-transform-tools.jpg/120px-Ylands-Editor-transform-tools.jpg)](offline_stub "Transform options")
+* [![Transform options](_wikidata_images_thumb_4_43_Ylands-Editor-transform-tools.jpg_120px-Ylands-Editor-transform-tools.jpg)](offline_stub "Transform options")
 
   Transform options
 

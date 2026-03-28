@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Terrains](offline_stub "Category:ArmA: Armed Assault: Terrains")
 
-[![](/wikidata/images/thumb/1/1e/PARAISO_postcard_01.jpg/300px-PARAISO_postcard_01.jpg)](offline_stub)
+[![](_wikidata_images_thumb_1_1e_PARAISO_postcard_01.jpg_300px-PARAISO_postcard_01.jpg)](offline_stub)
 
 Paraiso, capital of South Sahrani
 

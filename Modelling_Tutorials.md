@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Arma: Tutorials](offline_stub "Category:Arma: Tutorials")
 
 ## General Introductions into Modelling

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
 Animals in Arma 3 roam freely according to their [FSM](FSM "FSM"); they autonomously walk, stop, eat, flee etc.
@@ -15,9 +13,9 @@ Spawning animals via [createAgent](createAgent "createAgent") is the best way ho
 An **agent** is a "light AI" that doesn't have all the abilities/intelligence of a "normal" AI unit created via [createUnit](createUnit "createUnit");
 therefore, they **cannot** be controlled via commands such as [doMove](doMove "doMove") and [doStop](doStop "doStop"). However, low-level commands such as [moveTo](moveTo "moveTo") or [setDestination](setDestination "setDestination") will work.
 
-For a basic example see [Example script](#Example_script).
+For a basic example see [Example script](#example-script).
 
-[![](/wikidata/images/thumb/f/fa/arma3_animals_module_in_menu.png/175px-arma3_animals_module_in_menu.png)](offline_stub)
+[![](_wikidata_images_thumb_f_fa_arma3_animals_module_in_menu.png_175px-arma3_animals_module_in_menu.png)](offline_stub)
 
 Animals Module location
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [WRP](index "WRP"))  
 Redirect page
 

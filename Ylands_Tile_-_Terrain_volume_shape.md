@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Terrain volume shape](index "Ylands Tile - Terrain volume shape"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Terrain Volume Shape Literal
 
-[![YlandsTile-976.png](/wikidata/images/f/f7/YlandsTile-976.png)](offline_stub)
+[![YlandsTile-976.png](_wikidata_images_f_f7_YlandsTile-976.png)](offline_stub)
 
 ### Availability
 

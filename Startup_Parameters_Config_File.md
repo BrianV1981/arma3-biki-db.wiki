@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 
 The startup parameters config file can be used to put startup parameters in, instead of specifying them in a shortcut/commandline.
@@ -22,11 +20,11 @@ The reason is those need to be initialized before any file operations are done.
 ## Usage
 
 **-par** [startup parameter](Arma_3__Startup_Parameters "Arma 3: Startup Parameters") allows to specify the file.
-Whether using [Plain Text Format](#Plain_Text_Format) or [.par Format](#.par_Format), **the file is preprocessed before parsing**, allowing C++ style comments and #defines to be used.
+Whether using [Plain Text Format](#plain-text-format) or [.par Format](#par-format), **the file is preprocessed before parsing**, allowing C++ style comments and #defines to be used.
 
 ⓘ
 
-Before Arma 2: Operation Arrowhead v1.60.86060, only the [.par](#.par_Format) format was supported.
+Before Arma 2: Operation Arrowhead v1.60.86060, only the [.par](#par-format) format was supported.
 
 ### Windows
 
@@ -44,7 +42,7 @@ timeout /t 1						&rem need for keeping game window (starting from logo) foregro
 
 ## Plain Text Format
 
-* The file extension must be anything **but** .par, otherwise the [.par Format](#.par_Format) syntax will be assumed.
+* The file extension must be anything **but** .par, otherwise the [.par Format](#par-format) syntax will be assumed.
 * The file can be located either inside or outside of the game folder for organizational purposes.
 * The file must have one command line option per line.
 

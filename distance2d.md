@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [distance2d](index "distance2d"))
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Hover & click on the images for description
 Description:
 :   Returns a 2D distance ([distance](distance "distance") projected to X,Y plane) in meters between [Objects](Object "Object") and/or [Positions](Position "Position").
 
-    [![distance2D.jpg](/wikidata/images/thumb/b/b5/distance2D.jpg/250px-distance2D.jpg)](offline_stub)
+    [![distance2D.jpg](_wikidata_images_thumb_b_b5_distance2D.jpg_250px-distance2D.jpg)](offline_stub)
 
 Groups:
 :   [Math - Geometry](offline_stub "Category:Command Group: Math - Geometry")
@@ -24,8 +22,8 @@ Syntax:
 :   from distance2D to
 
 Parameters:
-:   from: [Object](Object "Object"), [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position")
-:   to: [Object](Object "Object"), [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position")
+:   from: [Object](Object "Object"), [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position)
+:   to: [Object](Object "Object"), [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position)
 
 Return Value:
 :   [Number](Number "Number") - distance in meters or 1e10 if distance cannot be calculated

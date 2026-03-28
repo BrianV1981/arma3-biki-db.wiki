@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 **Construction Interface (CoIn)** is universal system for base construction primarily made for Warfare 2.

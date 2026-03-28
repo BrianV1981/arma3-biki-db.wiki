@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character freezing immunity](index "Ylands Tile - Character freezing immunity"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
 
-[![Ylands Tile - Character freezing immunity.png](/wikidata/images/7/70/Ylands_Tile_-_Character_freezing_immunity.png)](offline_stub)
+[![Ylands Tile - Character freezing immunity.png](_wikidata_images_7_70_Ylands_Tile_-_Character_freezing_immunity.png)](offline_stub)
 
 * Allows to **get** / **set** character **immunity** to **freeze** [**override**](Ylands_Tile_-_Force_attribute_type_literal "Ylands:Tile - Force attribute type literal").
 * **Force** true / false will **override** current **immunity** state.

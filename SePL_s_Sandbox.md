@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [SePL](offline_stub "User:SePL")(Redirected from [SePL's Sandbox](index "SePL's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

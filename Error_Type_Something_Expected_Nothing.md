@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Common Scripting Errors](offline_stub "Category:Common Scripting Errors")
 
 This error usually occurs when a statement is incomplete, malformed, or non-existent.

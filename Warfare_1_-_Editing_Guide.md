@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Mission Editing](offline_stub "Category:ArmA: Armed Assault: Mission Editing")
 
 ## License

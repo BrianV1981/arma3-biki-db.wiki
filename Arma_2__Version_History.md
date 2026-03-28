@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Patches & Updates](offline_stub "Category:Arma 2: Patches & Updates")
 
 This article details the version history for [Arma 2](offline_stub "Category:Arma 2").

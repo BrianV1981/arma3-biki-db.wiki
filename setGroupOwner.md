@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.40") [1.40](offline_stub "Category:Introduced with Arma 3 version 1.40")
 
-[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -21,7 +19,7 @@ Syntax:
 
 Parameters:
 :   group: [Group](Group "Group")
-:   clientID: [Number](Number "Number") - the  [machine network ID](Multiplayer_Scripting#Machine_network_ID "Multiplayer Scripting") of the new [owner](owner "owner").
+:   clientID: [Number](Number "Number") - the  [machine network ID](Multiplayer_Scripting#machine-network-id-multiplayer-scripting) of the new [owner](owner "owner").
 
 Return Value:
 :   [Boolean](Boolean "Boolean")

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 Hover & click on the images for description
 
@@ -31,7 +29,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [setWaypointForceBehaviour](setWaypointForceBehaviour "setWaypointForceBehaviour") [setWaypointBehaviour](setWaypointBehaviour "setWaypointBehaviour") [waypointBehaviour](waypointBehaviour "waypointBehaviour") [Behaviour Description](Mission_Editor__Waypoints#Behaviour "Mission Editor: Waypoints")
+:   [setWaypointForceBehaviour](setWaypointForceBehaviour "setWaypointForceBehaviour") [setWaypointBehaviour](setWaypointBehaviour "setWaypointBehaviour") [waypointBehaviour](waypointBehaviour "waypointBehaviour") [Behaviour Description](Mission_Editor__Waypoints#behaviour-mission-editor-waypoints)
 
 ### Notes
 

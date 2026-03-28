@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Desintegrate entity](index "Ylands Tile - Desintegrate entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Disintegrate(Entity)
 
-[![YlandsTile-947.png](/wikidata/images/6/68/YlandsTile-947.png)](offline_stub)
+[![YlandsTile-947.png](_wikidata_images_6_68_YlandsTile-947.png)](offline_stub)
 
 ```
 disintegrate(): void;

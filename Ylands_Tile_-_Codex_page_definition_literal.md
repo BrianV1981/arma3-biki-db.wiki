@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Codex page definition literal](index "Ylands Tile - Codex page definition literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Codex Page Definition Literal
 
-[![YlandsTile-641.png](/wikidata/images/f/fe/YlandsTile-641.png)](offline_stub)
+[![YlandsTile-641.png](_wikidata_images_f_fe_YlandsTile-641.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Besselinksjm](offline_stub "User:Besselinksjm")(Redirected from [Besselinksjm's Sandbox](index "Besselinksjm's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Movement](index "Ylands Codex Movement"))
 
 ##### Basic movement:

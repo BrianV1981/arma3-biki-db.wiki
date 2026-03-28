@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Spawn entity template](index "Ylands Tile - Spawn entity template"))
 
 -obsolete-

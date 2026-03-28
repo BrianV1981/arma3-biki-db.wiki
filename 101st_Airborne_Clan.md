@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 101st Airborne Clan was started by MAJORdorMo, B17gunner98th, hckyluke19, Hellsnake, and Zero. Most of the group has been playing together since OFP and ArmA and want to continue the tradition into Arma 2. They decided it was fitting to name the clan after the 101st Airborne to honor their bravery (particularly in WWII).
 
 ## Overview

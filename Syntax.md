@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Syntax](index "Syntax"))
 
 A **syntax** is a set of rules for the layout of scripting code. It ensures that the game engine can read and understand the code by defining its rules and [Control Structures](Control_Structures "Control Structures").

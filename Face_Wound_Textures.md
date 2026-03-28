@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 Add the actual name of the facetexture that is skinned on the model and its woundtexture name in pairs to `config.CfgVehicles.MyMan.wounds[]`, e.g:

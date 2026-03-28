@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [NipWup](offline_stub "User:NipWup")(Redirected from [NipWup's Sandbox](index "NipWup's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-In short, [Reloaded](Arma_3__Event_Handlers#Reloaded "Arma 3: Event Handlers") Event Handler (EH) triggers every time a new magazine is added to a weapon.
+In short, [Reloaded](Arma_3__Event_Handlers#reloaded-arma-3-event-handlers) Event Handler (EH) triggers every time a new magazine is added to a weapon.
 The EH can be assigned to both person and transport.
 
 <player> <addEventHandler> ["Reloaded", { <hint> <str> [_this](Magic_Variables#this) }];

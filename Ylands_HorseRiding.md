@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands HorseRiding](index "Ylands HorseRiding"))
 
 When seen for the first time, horses are wild. You'll have to feed them to be able to mount them. Just give them some vegetables or grass.

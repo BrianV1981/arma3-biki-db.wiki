@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![Boundingbox.jpg](/wikidata/images/thumb/8/83/Boundingbox.jpg/200px-Boundingbox.jpg)](offline_stub)
+:   [![Boundingbox.jpg](_wikidata_images_thumb_8_83_Boundingbox.jpg_200px-Boundingbox.jpg)](offline_stub)
 
     Returns a raw bounding box of given object in model coordinates space. This command is similar to [boundingBox](boundingBox "boundingBox") but gives more precise measurements.  
     The alternative syntax allows to specify clipping type to be used, which in some cases could make the result even more precise.
@@ -26,9 +24,9 @@ Parameters:
 :   object: [Object](Object "Object")
 
 Return Value:
-:   [PositionRelative](Position#PositionRelative "Position") - the extreme points of the model, as well as (since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")) bounding box sphere radius, to format [[xmin, ymin, zmin], [xmax, ymax, zmax], boundingSphereRadius]
+:   [PositionRelative](Position#positionrelative-position) - the extreme points of the model, as well as (since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")) bounding box sphere radius, to format [[xmin, ymin, zmin], [xmax, ymax, zmax], boundingSphereRadius]
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
 
 ### Syntax 2
 
@@ -45,9 +43,9 @@ Parameters:
 :   object: [Object](Object "Object")
 
 Return Value:
-:   [PositionRelative](Position#PositionRelative "Position") - the extreme points of the model, as well as bounding box sphere radius, to format [[xmin, ymin, zmin], [xmax, ymax, zmax], boundingSphereRadius]
+:   [PositionRelative](Position#positionrelative-position) - the extreme points of the model, as well as bounding box sphere radius, to format [[xmin, ymin, zmin], [xmax, ymax, zmax], boundingSphereRadius]
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### Syntax 3
 
@@ -68,7 +66,7 @@ Parameters:
     When [Number](Number "Number") is used, command searches for a LOD with the similar [LOD resolution](LOD_resolutions "LOD resolutions")
 
 Return Value:
-:   [PositionRelative](Position#PositionRelative "Position") - the extreme points of the model, as well as bounding box sphere radius, to format [[xmin, ymin, zmin], [xmax, ymax, zmax], boundingSphereRadius]
+:   [PositionRelative](Position#positionrelative-position) - the extreme points of the model, as well as bounding box sphere radius, to format [[xmin, ymin, zmin], [xmax, ymax, zmax], boundingSphereRadius]
 
 ### Examples
 

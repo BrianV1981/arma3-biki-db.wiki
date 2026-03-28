@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
 [![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
@@ -17,7 +15,7 @@ WVR type 1 was released as a cwc demo island
 
 For a general description WVR-WRP file construct, see [Wrp File Format - 4WVR](Wrp_File_Format_-_4WVR "Wrp File Format - 4WVR")
 
-See [Island File Formats](BIS_File_Formats#Island_File_Formats "BIS File Formats") for further info.
+See [Island File Formats](BIS_File_Formats#island-file-formats-bis-file-formats) for further info.
 
 ### Conventions
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Community Mod Pages](offline_stub "Category:Arma 3: Community Mod Pages")
 
 ## Development Team
@@ -203,39 +201,39 @@ v0.1
 ## Aircraft
 
 * Click images or titles for larger format
-* [![AC-130USpookyII](/wikidata/images/thumb/7/70/arma3_USAF_AC_130.jpg/192px-arma3_USAF_AC_130.jpg)](USAF_Mod_Aircraft "AC-130USpookyII")
+* [![AC-130USpookyII](_wikidata_images_thumb_7_70_arma3_USAF_AC_130.jpg_192px-arma3_USAF_AC_130.jpg)](USAF_Mod_Aircraft "AC-130USpookyII")
 
-  [AC-130USpookyII](USAF_Mod_Aircraft#AC-130USpookyII "USAF Mod/Aircraft")
-* [![B-1BLancer](/wikidata/images/thumb/3/3e/arma3_USAF_B1B.jpg/192px-arma3_USAF_B1B.jpg)](USAF_Mod_Aircraft "B-1BLancer")
+  [AC-130USpookyII](USAF_Mod_Aircraft#ac-130uspookyii-usaf-modaircraft)
+* [![B-1BLancer](_wikidata_images_thumb_3_3e_arma3_USAF_B1B.jpg_192px-arma3_USAF_B1B.jpg)](USAF_Mod_Aircraft "B-1BLancer")
 
-  [B-1BLancer](USAF_Mod_Aircraft#B-1BLancer "USAF Mod/Aircraft")
-* [![C-5Galaxy](/wikidata/images/thumb/0/04/arma3_USAF_C5.jpg/192px-arma3_USAF_C5.jpg)](USAF_Mod_Aircraft "C-5Galaxy")
+  [B-1BLancer](USAF_Mod_Aircraft#b-1blancer-usaf-modaircraft)
+* [![C-5Galaxy](_wikidata_images_thumb_0_04_arma3_USAF_C5.jpg_192px-arma3_USAF_C5.jpg)](USAF_Mod_Aircraft "C-5Galaxy")
 
-  [C-5Galaxy](USAF_Mod_Aircraft#C-5Galaxy "USAF Mod/Aircraft")
-* [![C-17AGlobemasterIII](/wikidata/images/thumb/4/42/arma3_USAF_C17.jpg/192px-arma3_USAF_C17.jpg)](USAF_Mod_Aircraft "C-17AGlobemasterIII")
+  [C-5Galaxy](USAF_Mod_Aircraft#c-5galaxy-usaf-modaircraft)
+* [![C-17AGlobemasterIII](_wikidata_images_thumb_4_42_arma3_USAF_C17.jpg_192px-arma3_USAF_C17.jpg)](USAF_Mod_Aircraft "C-17AGlobemasterIII")
 
-  [C-17AGlobemasterIII](USAF_Mod_Aircraft#C-17AGlobemasterIII "USAF Mod/Aircraft")
-* [![C-130JSuperHercules](/wikidata/images/thumb/2/21/arma3_USAF_c130j.jpg/192px-arma3_USAF_c130j.jpg)](USAF_Mod_Aircraft "C-130JSuperHercules")
+  [C-17AGlobemasterIII](USAF_Mod_Aircraft#c-17aglobemasteriii-usaf-modaircraft)
+* [![C-130JSuperHercules](_wikidata_images_thumb_2_21_arma3_USAF_c130j.jpg_192px-arma3_USAF_c130j.jpg)](USAF_Mod_Aircraft "C-130JSuperHercules")
 
-  [C-130JSuperHercules](USAF_Mod_Aircraft#C-130JSuperHercules "USAF Mod/Aircraft")
-* [![CV-22BOsprey](/wikidata/images/thumb/3/35/arma3_USAF_CV22.jpg/192px-arma3_USAF_CV22.jpg)](USAF_Mod_Aircraft "CV-22BOsprey")
+  [C-130JSuperHercules](USAF_Mod_Aircraft#c-130jsuperhercules-usaf-modaircraft)
+* [![CV-22BOsprey](_wikidata_images_thumb_3_35_arma3_USAF_CV22.jpg_192px-arma3_USAF_CV22.jpg)](USAF_Mod_Aircraft "CV-22BOsprey")
 
-  [CV-22BOsprey](USAF_Mod_Aircraft#CV-22BOsprey "USAF Mod/Aircraft")
-* [![MC-130JCommandoII](/wikidata/images/thumb/c/c2/arma3_USAF_MC130J.jpg/192px-arma3_USAF_MC130J.jpg)](USAF_Mod_Aircraft "MC-130JCommandoII")
+  [CV-22BOsprey](USAF_Mod_Aircraft#cv-22bosprey-usaf-modaircraft)
+* [![MC-130JCommandoII](_wikidata_images_thumb_c_c2_arma3_USAF_MC130J.jpg_192px-arma3_USAF_MC130J.jpg)](USAF_Mod_Aircraft "MC-130JCommandoII")
 
-  [MC-130JCommandoII](USAF_Mod_Aircraft#MC-130JCommandoII "USAF Mod/Aircraft")
-* [![E-3Sentry](/wikidata/images/thumb/2/2d/arma3_USAF_E3.jpg/192px-arma3_USAF_E3.jpg)](USAF_Mod_Aircraft "E-3Sentry")
+  [MC-130JCommandoII](USAF_Mod_Aircraft#mc-130jcommandoii-usaf-modaircraft)
+* [![E-3Sentry](_wikidata_images_thumb_2_2d_arma3_USAF_E3.jpg_192px-arma3_USAF_E3.jpg)](USAF_Mod_Aircraft "E-3Sentry")
 
-  [E-3Sentry](USAF_Mod_Aircraft#E-3Sentry "USAF Mod/Aircraft")
-* [![KC-135Stratotanker](/wikidata/images/thumb/a/ae/arma3_USAF_KC135.jpg/192px-arma3_USAF_KC135.jpg)](USAF_Mod_Aircraft "KC-135Stratotanker")
+  [E-3Sentry](USAF_Mod_Aircraft#e-3sentry-usaf-modaircraft)
+* [![KC-135Stratotanker](_wikidata_images_thumb_a_ae_arma3_USAF_KC135.jpg_192px-arma3_USAF_KC135.jpg)](USAF_Mod_Aircraft "KC-135Stratotanker")
 
-  [KC-135Stratotanker](USAF_Mod_Aircraft#KC-135Stratotanker "USAF Mod/Aircraft")
-* [![MQ-9Reaper](/wikidata/images/thumb/2/27/arma3_USAF_MQ9.jpg/192px-arma3_USAF_MQ9.jpg)](USAF_Mod_Aircraft "MQ-9Reaper")
+  [KC-135Stratotanker](USAF_Mod_Aircraft#kc-135stratotanker-usaf-modaircraft)
+* [![MQ-9Reaper](_wikidata_images_thumb_2_27_arma3_USAF_MQ9.jpg_192px-arma3_USAF_MQ9.jpg)](USAF_Mod_Aircraft "MQ-9Reaper")
 
-  [MQ-9Reaper](USAF_Mod_Aircraft#MQ-9Reaper "USAF Mod/Aircraft")
-* [![RQ-4AGlobalHawk](/wikidata/images/thumb/d/dd/arma3_USAF_RQ4A.jpg/192px-arma3_USAF_RQ4A.jpg)](USAF_Mod_Aircraft "RQ-4AGlobalHawk")
+  [MQ-9Reaper](USAF_Mod_Aircraft#mq-9reaper-usaf-modaircraft)
+* [![RQ-4AGlobalHawk](_wikidata_images_thumb_d_dd_arma3_USAF_RQ4A.jpg_192px-arma3_USAF_RQ4A.jpg)](USAF_Mod_Aircraft "RQ-4AGlobalHawk")
 
-  [RQ-4AGlobalHawk](USAF_Mod_Aircraft#RQ-4AGlobalHawk "USAF Mod/Aircraft")
+  [RQ-4AGlobalHawk](USAF_Mod_Aircraft#rq-4aglobalhawk-usaf-modaircraft)
 
 **Also:**
 
@@ -264,24 +262,24 @@ T-6A Texan II
 [**AFSOC**](USAF_Mod_AFSOC "USAF Mod/AFSOC")
 
 * Click images or titles for larger format
-* [![Combat Control Teams (CCT)](/wikidata/images/thumb/d/d7/a3_usaf_mod_cct_units.jpg/120px-a3_usaf_mod_cct_units.jpg)](USAF_Mod_AFSOC "Combat Control Teams (CCT)")
+* [![Combat Control Teams (CCT)](_wikidata_images_thumb_d_d7_a3_usaf_mod_cct_units.jpg_120px-a3_usaf_mod_cct_units.jpg)](USAF_Mod_AFSOC "Combat Control Teams (CCT)")
 
-  [Combat Control Teams (CCT)](USAF_Mod_AFSOC#Combat_Control_Teams_(CCT) "USAF Mod/AFSOC")
-* [![Combat Rescue Officer (CRO)](/wikidata/images/thumb/3/3c/a3_usaf_mod_cro_units.jpg/120px-a3_usaf_mod_cro_units.jpg)](USAF_Mod_AFSOC "Combat Rescue Officer (CRO)")
+  [Combat Control Teams (CCT)](USAF_Mod_AFSOC#combat-control-teams-cct) "USAF Mod/AFSOC")
+* [![Combat Rescue Officer (CRO)](_wikidata_images_thumb_3_3c_a3_usaf_mod_cro_units.jpg_120px-a3_usaf_mod_cro_units.jpg)](USAF_Mod_AFSOC "Combat Rescue Officer (CRO)")
 
-  [Combat Rescue Officer (CRO)](USAF_Mod_AFSOC#Combat_Rescue_Officer_(CRO) "USAF Mod/AFSOC")
-* [![Special Tactics Officer (STO)](/wikidata/images/thumb/c/c3/a3_usaf_mod_sto_units.jpg/120px-a3_usaf_mod_sto_units.jpg)](USAF_Mod_AFSOC "Special Tactics Officer (STO)")
+  [Combat Rescue Officer (CRO)](USAF_Mod_AFSOC#combat-rescue-officer-cro) "USAF Mod/AFSOC")
+* [![Special Tactics Officer (STO)](_wikidata_images_thumb_c_c3_a3_usaf_mod_sto_units.jpg_120px-a3_usaf_mod_sto_units.jpg)](USAF_Mod_AFSOC "Special Tactics Officer (STO)")
 
-  [Special Tactics Officer (STO)](USAF_Mod_AFSOC#Special_Tactics_Officer_(STO) "USAF Mod/AFSOC")
-* [![Pararescue (PJ)](/wikidata/images/thumb/1/19/a3_usaf_mod_pj_units.jpg/120px-a3_usaf_mod_pj_units.jpg)](USAF_Mod_AFSOC "Pararescue (PJ)")
+  [Special Tactics Officer (STO)](USAF_Mod_AFSOC#special-tactics-officer-sto) "USAF Mod/AFSOC")
+* [![Pararescue (PJ)](_wikidata_images_thumb_1_19_a3_usaf_mod_pj_units.jpg_120px-a3_usaf_mod_pj_units.jpg)](USAF_Mod_AFSOC "Pararescue (PJ)")
 
-  [Pararescue (PJ)](USAF_Mod_AFSOC#Pararescue_(PJ) "USAF Mod/AFSOC")
-* [![Special Operations Weather Technician (SOWT)](/wikidata/images/thumb/0/09/a3_usaf_mod_sowt_units.jpg/120px-a3_usaf_mod_sowt_units.jpg)](USAF_Mod_AFSOC "Special Operations Weather Technician (SOWT)")
+  [Pararescue (PJ)](USAF_Mod_AFSOC#pararescue-pj) "USAF Mod/AFSOC")
+* [![Special Operations Weather Technician (SOWT)](_wikidata_images_thumb_0_09_a3_usaf_mod_sowt_units.jpg_120px-a3_usaf_mod_sowt_units.jpg)](USAF_Mod_AFSOC "Special Operations Weather Technician (SOWT)")
 
-  [Special Operations Weather Technician (SOWT)](USAF_Mod_AFSOC#Special_Operations_Weather_Technician_(SOWT) "USAF Mod/AFSOC")
-* [![Joint Terminal Attack Controller (TACP/JTAC)](/wikidata/images/thumb/d/d3/a3_usaf_mod_jtac_units.jpg/120px-a3_usaf_mod_jtac_units.jpg)](USAF_Mod_AFSOC "Joint Terminal Attack Controller (TACP/JTAC)")
+  [Special Operations Weather Technician (SOWT)](USAF_Mod_AFSOC#special-operations-weather-technician-sowt) "USAF Mod/AFSOC")
+* [![Joint Terminal Attack Controller (TACP/JTAC)](_wikidata_images_thumb_d_d3_a3_usaf_mod_jtac_units.jpg_120px-a3_usaf_mod_jtac_units.jpg)](USAF_Mod_AFSOC "Joint Terminal Attack Controller (TACP/JTAC)")
 
-  [Joint Terminal Attack Controller (TACP/JTAC)](USAF_Mod_AFSOC#TACP_/_Joint_Terminal_Attack_Controller_(JTAC) "USAF Mod/AFSOC")
+  [Joint Terminal Attack Controller (TACP/JTAC)](USAF_Mod_AFSOC#tacp--joint-terminal-attack-controller-jtac) "USAF Mod/AFSOC")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=USAF_Mod&oldid=286315>"
 

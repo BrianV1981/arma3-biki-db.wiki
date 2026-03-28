@@ -1,10 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Arma 2](index "Arma 2"))
 
-[![arma 2 box art.jpg](/wikidata/images/thumb/2/28/arma_2_box_art.jpg/250px-arma_2_box_art.jpg)](offline_stub)
+[![arma 2 box art.jpg](_wikidata_images_thumb_2_28_arma_2_box_art.jpg_250px-arma_2_box_art.jpg)](offline_stub)
 
 Released: Jun 17, 2009  
 Latest version: 1.11
@@ -25,10 +23,10 @@ Arma 2 is Game 2.
 
 ### Gallery
 
-* [![ArmA2 razor.jpg](/wikidata/images/thumb/f/f6/ArmA2_razor.jpg/214px-ArmA2_razor.jpg)](offline_stub)
-* [![ArmA2 soldiers.jpg](/wikidata/images/thumb/0/06/ArmA2_soldiers.jpg/214px-ArmA2_soldiers.jpg)](offline_stub)
-* [![ArmA2 grand citizen.jpg](/wikidata/images/thumb/4/45/ArmA2_grand_citizen.jpg/214px-ArmA2_grand_citizen.jpg)](offline_stub)
-* [![ArmA2 dog.jpg](/wikidata/images/thumb/d/d0/ArmA2_dog.jpg/214px-ArmA2_dog.jpg)](offline_stub)
+* [![ArmA2 razor.jpg](_wikidata_images_thumb_f_f6_ArmA2_razor.jpg_214px-ArmA2_razor.jpg)](offline_stub)
+* [![ArmA2 soldiers.jpg](_wikidata_images_thumb_0_06_ArmA2_soldiers.jpg_214px-ArmA2_soldiers.jpg)](offline_stub)
+* [![ArmA2 grand citizen.jpg](_wikidata_images_thumb_4_45_ArmA2_grand_citizen.jpg_214px-ArmA2_grand_citizen.jpg)](offline_stub)
+* [![ArmA2 dog.jpg](_wikidata_images_thumb_d_d0_ArmA2_dog.jpg_214px-ArmA2_dog.jpg)](offline_stub)
 
 ### Getting Started
 

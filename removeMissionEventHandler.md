@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -40,7 +38,7 @@ Example 2:
     removeMissionEventHandler ["Loaded", handler2]; // Remove the third index under type "Loaded"
 
 Example 3:
-:   <addMissionEventHandler> ["entityKilled",{<hint> "First kill!"; removeMissionEventHandler ["entityKilled", [_thisEventHandler](Magic_Variables#thisEventHandler)]; }];
+:   <addMissionEventHandler> ["entityKilled",{<hint> "First kill!"; removeMissionEventHandler ["entityKilled", [_thisEventHandler](Magic_Variables#thiseventhandler)]; }];
 
 ### Additional Information
 

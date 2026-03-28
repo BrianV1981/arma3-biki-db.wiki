@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -10,7 +8,7 @@ Description:
 :   Show welcome screen. Used in the main menu (works fine in [Eden Editor](offline_stub "Category:Eden Editor")).  
       
 
-    [![BIS fnc showWelcomeScreen.jpg](/wikidata/images/thumb/b/bf/BIS_fnc_showWelcomeScreen.jpg/500px-BIS_fnc_showWelcomeScreen.jpg)](offline_stub)
+    [![BIS fnc showWelcomeScreen.jpg](_wikidata_images_thumb_b_bf_BIS_fnc_showWelcomeScreen.jpg_500px-BIS_fnc_showWelcomeScreen.jpg)](offline_stub)
 
 Execution:
 :   [call](call "call")

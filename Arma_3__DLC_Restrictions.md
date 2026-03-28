@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
 Most [Arma 3 DLCs & Expansions](offline_stub "Category:Arma 3 DLCs & Expansions") come with restrictions regarding the usage of their premium assets (e.g. vehicles and weapons).
@@ -14,11 +12,11 @@ Some DLC assets are *not* covered by this limitation and are added to the base g
 
 ⓘ
 
-[![arma3 spex logo ca.png](/wikidata/images/thumb/d/d7/arma3_spex_logo_ca.png/25px-arma3_spex_logo_ca.png)](SPEX_-_Spearhead_Extended "SPEX - Spearhead Extended") For the restrictions of the [Spearhead 1944](Spearhead_1944 "Spearhead 1944") CDLC and its companion modification [SPEX - Spearhead Extended](offline_stub "Category:SPEX - Spearhead Extended") visit [Spearhead Extended Asset Restrictions](Spearhead_Extended_Asset_Restrictions "Spearhead Extended Asset Restrictions").
+[![arma3 spex logo ca.png](_wikidata_images_thumb_d_d7_arma3_spex_logo_ca.png_25px-arma3_spex_logo_ca.png)](SPEX_-_Spearhead_Extended "SPEX - Spearhead Extended") For the restrictions of the [Spearhead 1944](Spearhead_1944 "Spearhead 1944") CDLC and its companion modification [SPEX - Spearhead Extended](offline_stub "Category:SPEX - Spearhead Extended") visit [Spearhead Extended Asset Restrictions](Spearhead_Extended_Asset_Restrictions "Spearhead Extended Asset Restrictions").
 
 ## Different Restrictions
 
-The following restrictions only apply to **[DLC assets](#Per_Item_DLC_Restrictions)** that have **DLC Restrictions** applied to them.
+The following restrictions only apply to **[DLC assets](#per-item-dlc-restrictions)** that have **DLC Restrictions** applied to them.
 A more technical description of said restrictions and how to configure Content Licensing for DLC can be viewed on the [Arma 3: DLC Content Licensing](Arma_3__DLC_Content_Licensing "Arma 3: DLC Content Licensing") page.
 
 ### Weapon Restrictions
@@ -62,8 +60,8 @@ Since a displayed DLC icon doesn't mean the item is restricted (premium), the fo
 ⓘ
 
 * These tables are valid as of Arma 3 **v2.10**.
-* **[Personal Equipment](#Personal_Equipment)** list icons are based on [Arsenal](Arsenal "Arsenal").
-* **[Vehicles](#Vehicles)** list icons are based on  [Eden Editor's Asset Browser](Eden_Editor__Asset_Browser "Eden Editor: Asset Browser").
+* **[Personal Equipment](#personal-equipment)** list icons are based on [Arsenal](Arsenal "Arsenal").
+* **[Vehicles](#vehicles)** list icons are based on  [Eden Editor's Asset Browser](Eden_Editor__Asset_Browser "Eden Editor: Asset Browser").
 
 ### Personal Equipment
 
@@ -1513,7 +1511,7 @@ Show Vehicles table
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_DLC_Restrictions "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-dlc-restrictions-biki-export-scripts) page.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_DLC_Restrictions&oldid=376056>"
 

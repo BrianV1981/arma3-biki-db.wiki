@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Scripting Topics](offline_stub "Category:Scripting Topics")
 
 The most important thing to remember when writing a function is that other people are going to use it.

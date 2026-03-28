@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [UNN](offline_stub "User:UNN")(Redirected from [UNN's Sandbox](index "UNN's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

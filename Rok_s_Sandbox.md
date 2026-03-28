@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Rok](offline_stub "User:Rok")(Redirected from [Rok's Sandbox](index "Rok's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

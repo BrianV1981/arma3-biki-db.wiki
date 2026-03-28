@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arcadiancrusader's Sandbox](index "Arcadiancrusader's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

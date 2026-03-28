@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Player Created](index "Ylands Tile - On Player Created"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Player Created
 
-[![YlandsTile-311.png](/wikidata/images/c/c2/YlandsTile-311.png)](offline_stub)
+[![YlandsTile-311.png](_wikidata_images_c_c2_YlandsTile-311.png)](offline_stub)
 
 ### Availability
 
@@ -26,7 +24,7 @@ Called when player is **spawned** to the world.
 
 ## On Player Created
 
-[![YlandsTile-926.png](/wikidata/images/c/c9/YlandsTile-926.png)](offline_stub)
+[![YlandsTile-926.png](_wikidata_images_c_c9_YlandsTile-926.png)](offline_stub)
 
 ### Availability
 

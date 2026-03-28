@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math log](index "Ylands Tile - Math log"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Log(Number)
 
-[![YlandsTile-122.png](/wikidata/images/9/93/YlandsTile-122.png)](offline_stub)
+[![YlandsTile-122.png](_wikidata_images_9_93_YlandsTile-122.png)](offline_stub)
 
 ```
 static log(number: number): number;

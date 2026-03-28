@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
-
 (Redirected from [Loading Screens (Take On Helicopters)](index "Loading Screens (Take On Helicopters)"))  
 
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
-[![tkoh loading.jpg](/wikidata/images/thumb/2/29/tkoh_loading.jpg/300px-tkoh_loading.jpg)](offline_stub)
+[![tkoh loading.jpg](_wikidata_images_thumb_2_29_tkoh_loading.jpg_300px-tkoh_loading.jpg)](offline_stub)
 
 ## Images
 
 Game lists through defined images in config order, only starting index is random.
 
-Same as [overview images](Content_Overview#Config "Content Overview"), loading screens system is also created to be simple and accessable for community, and producing the images themselves requires almost no knowledge of image editing programs.
+Same as [overview images](Content_Overview#config-content-overview), loading screens system is also created to be simple and accessable for community, and producing the images themselves requires almost no knowledge of image editing programs.
 
 Only requirements are:
 
@@ -36,7 +34,7 @@ class CfgLoadingScreens
 
 ### Mission Specific
 
-Achieved by setting *loadScreen* param in [Desciption.ext](Description.ext#loadScreen "Description.ext")
+Achieved by setting *loadScreen* param in [Desciption.ext](Description.ext#loadscreen-descriptionext)
 
 ```
 loadScreen = "pictures\intro.paa";

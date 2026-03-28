@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [AMazza](User_AMazza "User:AMazza")(Redirected from [AMazza's Sandbox](index "AMazza's Sandbox"))  
 
 Category: [Sandbox](Category_Sandbox "Category:Sandbox")

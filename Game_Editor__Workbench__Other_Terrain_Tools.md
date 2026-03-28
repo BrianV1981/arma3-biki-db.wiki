@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # Other Terrain Tools
 
 We can separate these tools in these groups:

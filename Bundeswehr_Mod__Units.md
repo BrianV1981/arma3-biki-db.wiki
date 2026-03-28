@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
 Infantry and Vehicles of the [Bundeswehr Mod](Bundeswehr_Mod "Bundeswehr Mod") for [Arma 2](offline_stub "Category:Arma 2")
@@ -48,7 +46,7 @@ Infantry and Vehicles of the [Bundeswehr Mod](Bundeswehr_Mod "Bundeswehr Mod") f
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | BWMod_UH1D | UH-1D | [Arma2 bwmod uh1d.jpg](offline_stub) | 40 | 9 | 8 | 0 |
 | BWMod_UH1D_SAR | UH-1D (SAR) | [Arma2 bwmod uhsar.jpg](offline_stub) | 40 | 5 | 4 | 0 |
 
@@ -56,7 +54,7 @@ Infantry and Vehicles of the [Bundeswehr Mod](Bundeswehr_Mod "Bundeswehr Mod") f
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** | **Commander** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** | **Commander** |
 | BWMod_Leopard_2A6 | Leopard 2A6 | [Arma2 bwmod leopard2a6.jpg](offline_stub) | 1200 | 3 | 0 | 1 | Y |
 | BWMod_Leopard_2A6_Desert | Leopard 2A6 [Desert] |
 | BWMod_Marder_1A5 | Marder 1A5 | [Arma2 bwmod marder.jpg](offline_stub) | 550 | 9 | 6 | 1 | Y |
@@ -70,7 +68,7 @@ Infantry and Vehicles of the [Bundeswehr Mod](Bundeswehr_Mod "Bundeswehr Mod") f
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | BWMod_LKW5t | LKW 5t mil gl | [Arma2 bwmod man ammo.jpg](offline_stub) | 20 | 13 | 15 | 1 |
 | BWMod_LKW5t_Ammo | LKW 5t mil gl (Ammo) | [Arma2 bwmod man ammo.jpg](offline_stub) | 20 | 1 | 0 | 1 |
 | BWMod_LKW5t_Fuel | LKW 5t mil gl (Fuel) | [Arma2 bwmod man fuel.jpg](offline_stub) | 20 | 1 | 0 | 1 |
@@ -110,7 +108,7 @@ Infantry and Vehicles of the [Bundeswehr Mod](Bundeswehr_Mod "Bundeswehr Mod") f
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | AMT_wolf | G250 Wolf | [Arma2 bwmod wolf.jpg](offline_stub) | 45 | 4 | 3 | 1 |
 | AMT_wolf_des | G250 Wolf Desert |
 | AMT_wolf_isaf | G250 Wolf ISAF |

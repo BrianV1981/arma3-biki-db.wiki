@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [LeChuck](offline_stub "User:LeChuck")(Redirected from [LeChuck's Sandbox](index "LeChuck's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

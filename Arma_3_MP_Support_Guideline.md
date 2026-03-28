@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 MP Support Guideline](index "Arma 3 MP Support Guideline"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: MP Modes](offline_stub "Category:Arma 3: MP Modes")
@@ -28,25 +26,25 @@ Now you have to define the **2** sides that will be fighting each other.
 
 * Insert the respective **Game Logics** (*Units > Game Logic > Sides > **BLUFOR/OPFOR/INDEPENDENT***) of your chosen sides and **synchronize** them with **your Support** module
 
-[![GS 001.jpg](/wikidata/images/a/ac/GS_001.jpg)](offline_stub)
+[![GS 001.jpg](_wikidata_images_a_ac_GS_001.jpg)](offline_stub)
 
 You then need to set the number of tickets for each side and the conditions and quantity of the ticket bleeding.
 
 * Insert the **Respawn Tickets** module (*Modules > Scenario Flow > Respawn Tickets*) and set the desired number of tickets for both sides.
 * You can also set the minimum, maximum and default amount of tickets in the description.ext. This will allow you to change the number of the tickets on the server before each game.
 
-[![GS 010.jpg](/wikidata/images/thumb/e/eb/GS_010.jpg/500px-GS_010.jpg)](offline_stub)
+[![GS 010.jpg](_wikidata_images_thumb_e_eb_GS_010.jpg_500px-GS_010.jpg)](offline_stub)
 
 * Next, insert the **Bleed Tickets** module (*Modules > Scenario Flow > Bleed Tickets*) and adjust your settings accordingly.
 
-[![GS 003.jpg](/wikidata/images/thumb/b/b4/GS_003.jpg/500px-GS_003.jpg)](offline_stub)
+[![GS 003.jpg](_wikidata_images_thumb_b_b4_GS_003.jpg_500px-GS_003.jpg)](offline_stub)
 
 As HQ will be giving you regular updates on the situation, you need to insert an HQ module for all 3 possible sides. Don't worry about your mission only using 2 sides, the system simply needs all 3 HQ modules in order to work properly.
 
 * Insert the **Headquarters Entity** module (*Modules > Intel > Headquarters Entity*) for each side (*BLUFOR, OPFOR and Independent*).
 * Set the Name of the HQ module depending on its side: BIS_hqWest, BIS_hqEast, BIS_hqGuer
 
-[![GS 011.jpg](/wikidata/images/thumb/c/c8/GS_011.jpg/500px-GS_011.jpg)](offline_stub)
+[![GS 011.jpg](_wikidata_images_thumb_c_c8_GS_011.jpg_500px-GS_011.jpg)](offline_stub)
 
 **Base Icon:** To assist with situational awareness, an icon (*similar to sector icons*) will be displayed above a side's flagpole positioned within their base.
 
@@ -69,7 +67,7 @@ Now you need to define the sector's area.
 * Insert an empty **Trigger** onto the map and set its position, direction and size to represent the properties of your sector
 * **Synchronize** the **Trigger** to the **Area** logic
 
-[![GS 004.jpg](/wikidata/images/thumb/9/96/GS_004.jpg/500px-GS_004.jpg)](offline_stub)
+[![GS 004.jpg](_wikidata_images_thumb_9_96_GS_004.jpg_500px-GS_004.jpg)](offline_stub)
 
 * You can also give each sector a unique name (*which will be used for the mission's Tasks*), either naming it based on its location (*Pyrgos, Molos airfield etc.*) or by giving it a codename of your choice (*Checkpoint Alpha, Point Victor etc.*).
 
@@ -82,7 +80,7 @@ Each side needs a base where the players will respawn.
 * Insert the **Support: Base** module (*Modules > Gameplay Modes > Support: Base*) and set its side accordingly. All playable units, and most of the objects in the base, need to be synchronized to this module in order for the system to function correctly.
 * The position of the module is important as it is used to determine the center of the base area.
 
-[![GS 005.jpg](/wikidata/images/thumb/4/4e/GS_005.jpg/500px-GS_005.jpg)](offline_stub)
+[![GS 005.jpg](_wikidata_images_thumb_4_4e_GS_005.jpg_500px-GS_005.jpg)](offline_stub)
 
 * Insert the **Respawn Position** module (*Modules > Multiplayer > Respawn Position*) at each base and adjust its settings: Side: BLUFOR/OPFOR/INDEPENDENT, Type: Infantry
 
@@ -91,7 +89,7 @@ Now you also need to place your helicopters and set their respective respawn pos
 * Insert **empty helicopters** for each side at their respective bases and **synchronize** them with their **Base modules**
 * Create **Respawn Points** (*Units > Game logic > Locations > Respawn Point*) for each **helicopter** (*or more, to avoid possible respawn issues*) and **synchronize** them with the **Base modules**. Set their azimuth according to how you want the helicopter to spawn.
 
-[![GS Helicopters.jpg](/wikidata/images/thumb/9/95/GS_Helicopters.jpg/500px-GS_Helicopters.jpg)](offline_stub)
+[![GS Helicopters.jpg](_wikidata_images_thumb_9_95_GS_Helicopters.jpg_500px-GS_Helicopters.jpg)](offline_stub)
 
 To allow the resupplying, rearming, and replacing of dead crew, you need to place **Resupply Point**s.
 
@@ -117,13 +115,13 @@ As the units taken to the base must be treated (*and deleted afterwards*), you n
 * Create **medical truck** nearby and **synchronize** it with the **Evac Point**.
   + Unlike resupply, this vehicle is required for medevac tasks and automatic unit garbage collection to work correctly!
 
-[![GS ResupplyMedevac.jpg](/wikidata/images/thumb/7/71/GS_ResupplyMedevac.jpg/500px-GS_ResupplyMedevac.jpg)](offline_stub)
+[![GS ResupplyMedevac.jpg](_wikidata_images_thumb_7_71_GS_ResupplyMedevac.jpg_500px-GS_ResupplyMedevac.jpg)](offline_stub)
 
 Now you have a fully functional base. You can also insert **helipads** (*Units > Empty > Objects (signs*) > Helipad variants), **Smoke shell modules**, **Chemlight modules** (*Modules > Effects >* ) to mark them.
 
 A simple base for two players should now look something like the picture below.
 
-[![GS BaseForTwo.jpg](/wikidata/images/thumb/c/c3/GS_BaseForTwo.jpg/500px-GS_BaseForTwo.jpg)](offline_stub)
+[![GS BaseForTwo.jpg](_wikidata_images_thumb_c_c3_GS_BaseForTwo.jpg_500px-GS_BaseForTwo.jpg)](offline_stub)
 
 ## AI Spawnings and Tactics
 
@@ -139,7 +137,7 @@ Now we need to set up the AI, their respawn positions, and insert the module tha
   + a tank about 27
 * All the values are calculated using the cost and threat values defined in the unit's config. As long as those values are accurate, the resulting manpower cost should be correct.
 
-[![GS 007.jpg](/wikidata/images/thumb/e/e4/GS_007.jpg/500px-GS_007.jpg)](offline_stub)
+[![GS 007.jpg](_wikidata_images_thumb_e_e4_GS_007.jpg_500px-GS_007.jpg)](offline_stub)
 
 This module serves as a base for unit respawning. You can leave the unit type ratios at 0 (*the next module is designed specifically for this*). What you need to concern yourself with the most is the manpower cap limit - the modules will spawn units at a given rate at random spawnpoints until this cap is reached. You can also blacklist groups (*as defined in the Config Viewer under cfgGroups*) you don't want to use (*AA, tank platoon etc.*).
 Now it is time to insert modules for group respawns, in which you'll set the weighted ratio of unit types.
@@ -148,7 +146,7 @@ Now it is time to insert modules for group respawns, in which you'll set the wei
 
 Set the weighted ratio of each module - infantry, motorized, mechanized or armor - and **synchronize** it with the **Spawn AI** module. The maximum manpower cap set in the Spawn AI module applies to all synchronized Spawnpoints. This way, you can have several completely different types of unit spawns.
 
-[![GS 008.jpg](/wikidata/images/thumb/f/f9/GS_008.jpg/500px-GS_008.jpg)](offline_stub)
+[![GS 008.jpg](_wikidata_images_thumb_f_f9_GS_008.jpg_500px-GS_008.jpg)](offline_stub)
 
 As the battlefield would otherwise be empty at the start, you can also insert some groups yourself in the Editor. If you **synchronize** them with the Spawn AI module, they will be added to the manpower cap, preventing there from being too many AI on the battlefield at the same time.
 
@@ -156,7 +154,7 @@ Now for their **tactics** - each group, no matter their type, will check for the
 
 * Insert the **Spawn AI: Sector Tactics** module (*Modules > Mics > Spawn AI: Sector Tactics*). No synchronization needed
 
-[![GS 009.jpg](/wikidata/images/thumb/6/60/GS_009.jpg/500px-GS_009.jpg)](offline_stub)
+[![GS 009.jpg](_wikidata_images_thumb_6_60_GS_009.jpg_500px-GS_009.jpg)](offline_stub)
 
 Now you have a fully playable scenario.
 

@@ -1,21 +1,19 @@
-From Bohemia Interactive Community
-
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
 **Game type** is a simplified category describing what a mission is about. It helps player to navigate through potentially large number of available missions and pick the one they would like to play.
 
 Number of available types is limited to a range of well recognized and easily understandable entries like Deathmatch or Sector Control.
 
-* [![Names visible in the quick play menu](/wikidata/images/thumb/4/41/MissionTypesQuickPlay.jpg.jpg/480px-MissionTypesQuickPlay.jpg.jpg)](offline_stub "Names visible in the quick play menu")
+* [![Names visible in the quick play menu](_wikidata_images_thumb_4_41_MissionTypesQuickPlay.jpg.jpg_480px-MissionTypesQuickPlay.jpg.jpg)](offline_stub "Names visible in the quick play menu")
 
   Names visible in the quick play menu
-* [![Shortcuts visible in the server browser](/wikidata/images/6/69/MissionTypes_serverList.jpg)](offline_stub "Shortcuts visible in the server browser")
+* [![Shortcuts visible in the server browser](_wikidata_images_6_69_MissionTypes_serverList.jpg)](offline_stub "Shortcuts visible in the server browser")
 
   Shortcuts visible in the server browser
-* [![Names visible in the server filter](/wikidata/images/d/df/MissionTypes_filters.jpg)](offline_stub "Names visible in the server filter")
+* [![Names visible in the server filter](_wikidata_images_d_df_MissionTypes_filters.jpg)](offline_stub "Names visible in the server filter")
 
   Names visible in the server filter
-* [![Name visible above the mission name in the loading screen](/wikidata/images/thumb/6/66/MissionTypes_loading.jpg/534px-MissionTypes_loading.jpg)](offline_stub "Name visible above the mission name in the loading screen")
+* [![Name visible above the mission name in the loading screen](_wikidata_images_thumb_6_66_MissionTypes_loading.jpg_534px-MissionTypes_loading.jpg)](offline_stub "Name visible above the mission name in the loading screen")
 
   Name visible above the mission name in the loading screen
 

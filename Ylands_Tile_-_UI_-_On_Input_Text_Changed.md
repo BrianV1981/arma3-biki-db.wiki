@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - UI - On Input Text Changed](index "Ylands Tile - UI - On Input Text Changed"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

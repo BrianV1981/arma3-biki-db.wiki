@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")
 
 **[Armed Assault](offline_stub "Category:ArmA: Armed Assault")** offers many possibilities to **add new content** to it. You can [create missions](ArmA__Mission_Editing "ArmA: Mission Editing"), [introduce new vehicles](ArmA__Addon_Editing "ArmA: Addon Editing"), enhance your missions and addons with the large [scripting](Scripting "Scripting") capabilities or create a whole new [total conversion](ArmA__Total_Conversions "ArmA: Total Conversions") - a game in the game.

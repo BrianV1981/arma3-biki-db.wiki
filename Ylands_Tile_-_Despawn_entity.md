@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Despawn entity](index "Ylands Tile - Despawn entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Despawn(Entity)
 
-[![YlandsTile-946.png](/wikidata/images/9/9f/YlandsTile-946.png)](offline_stub)
+[![YlandsTile-946.png](_wikidata_images_9_9f_YlandsTile-946.png)](offline_stub)
 
 ```
 despawn(): void;

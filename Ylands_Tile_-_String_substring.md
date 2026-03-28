@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String substring](index "Ylands Tile - String substring"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

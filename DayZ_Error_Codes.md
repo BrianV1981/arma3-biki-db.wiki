@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [DayZ Error Codes](index "DayZ Error Codes"))  
 
 Category: [DayZ](offline_stub "Category:DayZ")

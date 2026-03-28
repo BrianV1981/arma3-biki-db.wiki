@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 ## Determine positions of craters on terrain
 
 The craters that are part of the terrain, are not objects.
 
-[![Normandy-Crater.jpg](/wikidata/images/thumb/0/09/Normandy-Crater.jpg/300px-Normandy-Crater.jpg)](offline_stub)
+[![Normandy-Crater.jpg](_wikidata_images_thumb_0_09_Normandy-Crater.jpg_300px-Normandy-Crater.jpg)](offline_stub)
 
 They usually have crater decals in them but the once present on the terrain do not link to the config versions which makes detecting them is harder.
 

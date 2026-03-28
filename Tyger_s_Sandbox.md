@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Tyger](offline_stub "User:Tyger")(Redirected from [Tyger's Sandbox](index "Tyger's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

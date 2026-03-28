@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get channel members](index "Ylands Tile - Get channel members"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

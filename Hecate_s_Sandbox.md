@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Hecate](offline_stub "User:Hecate")(Redirected from [Hecate's Sandbox](index "Hecate's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

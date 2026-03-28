@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math trigonometric](index "Ylands Tile - Math trigonometric"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Atan(Number)
 
-[![YlandsTile-622.png](/wikidata/images/1/1a/YlandsTile-622.png)](offline_stub)
+[![YlandsTile-622.png](_wikidata_images_1_1a_YlandsTile-622.png)](offline_stub)
 
 ```
 static atan(number: number): number;

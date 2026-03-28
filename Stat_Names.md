@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Stat Names](index "Stat Names"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")

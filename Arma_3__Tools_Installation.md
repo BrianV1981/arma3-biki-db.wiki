@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Official Tools Manual](offline_stub "Category:Arma 3: Official Tools Manual")
 
 This page contains all necessary data to install Arma 3 Tools in your computer.
@@ -17,13 +15,13 @@ This page contains all necessary data to install Arma 3 Tools in your computer.
 
 1. Open your Steam library (switch the filter to "Tools") - "Arma 3 Tools"
 2. Configure which branch you want to use  
-   [![a3ct select branch.jpg](/wikidata/images/thumb/7/77/a3ct_select_branch.jpg/200px-a3ct_select_branch.jpg)](offline_stub)
+   [![a3ct select branch.jpg](_wikidata_images_thumb_7_77_a3ct_select_branch.jpg_200px-a3ct_select_branch.jpg)](offline_stub)
    1. Right click, then click on "Properties"
    2. go into "BETAS" tab
    3. Select the appropriate "beta"  
       *Details about branches are in the point "Details about branches"*
 3. Automatic updates, behaviour  
-   [![a3ct select updatesPlan.jpg](/wikidata/images/thumb/d/d2/a3ct_select_updatesPlan.jpg/200px-a3ct_select_updatesPlan.jpg)](offline_stub)
+   [![a3ct select updatesPlan.jpg](_wikidata_images_thumb_d_d2_a3ct_select_updatesPlan.jpg_200px-a3ct_select_updatesPlan.jpg)](offline_stub)
    1. Go into "UPDATES" tab and select the appropriate value  
       To help you, there is a label under the list box that describes the selected option
    2. Be sure that "Enable Steam Cloud synchronization for Arma 3 Tools" is checked (*prepare the future ;)*)
@@ -39,7 +37,7 @@ This page contains all necessary data to install Arma 3 Tools in your computer.
 ### Configuration
 
 1. Play Arma 3 Tools from Steam   
-   [![a3ct playArma3Tools.jpg](/wikidata/images/thumb/1/1f/a3ct_playArma3Tools.jpg/200px-a3ct_playArma3Tools.jpg)](offline_stub)  
+   [![a3ct playArma3Tools.jpg](_wikidata_images_thumb_1_1f_a3ct_playArma3Tools.jpg_200px-a3ct_playArma3Tools.jpg)](offline_stub)  
    This step will add all needed registry entries for the rest of tools.
 
 ## Details about branches

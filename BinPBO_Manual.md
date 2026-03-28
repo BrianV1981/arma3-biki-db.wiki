@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Official Tools](offline_stub "Category:ArmA: Armed Assault: Official Tools")[Arma 2: Official Tools](offline_stub "Category:Arma 2: Official Tools")
 
 BinPBO is a tool for binarizing and packing ARMA addons, that also includes BinMake, FileBank and DSSignFile.

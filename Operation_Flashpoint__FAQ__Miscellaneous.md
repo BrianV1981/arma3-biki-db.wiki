@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoint: FAQ")
 
 ## If I click on my player name, on the EDIT PLAYER screen, the last entry in the FACE selection list says "Custom face". Can I really set my own player face?
@@ -8,7 +6,7 @@ Yes, you can, from OFP V1.10 and above. Here's how:
 
 1. Use the image below on the right as a template to create a non-progressive (zero progressive passes) 256x256 pixel 24 bit color file (or a 128x128 pixel 16 bit color file, if you are running OFP in 16 bit resolution). In your customized image file, try to maintain, as close as possible, the position of the eyes and the mouth as seen in the template image.
 
-[![Face template showing which areas map which part of the head](/wikidata/images/9/97/OFP_FAQ_Makeface1.jpg)](offline_stub "Face template showing which areas map which part of the head") [![Clean face template](/wikidata/images/3/3a/OFP_FAQ_Makeface2.jpg)](offline_stub "Clean face template")
+[![Face template showing which areas map which part of the head](_wikidata_images_9_97_OFP_FAQ_Makeface1.jpg)](offline_stub "Face template showing which areas map which part of the head") [![Clean face template](_wikidata_images_3_3a_OFP_FAQ_Makeface2.jpg)](offline_stub "Clean face template")
 
 :   2. Save your customized image as a file named FACE.JPG to the following directory:
 
@@ -135,7 +133,7 @@ Download [FRAPS](http://www.fraps.com). It's a free utility that measures the fr
 
 Sure there are! Just take a look at these two images, showing CodeMaster's Jim Darling as General Ivan Vasilii Guba, and many BI staff as soldiers.
 
-[![Jim Darling](/wikidata/images/thumb/7/77/OFP_FAQ_Biscm_faces2.jpg/300px-OFP_FAQ_Biscm_faces2.jpg)](offline_stub "Jim Darling")[![The BI team in game](/wikidata/images/thumb/6/6c/OFP_FAQ_Biscm_faces1.jpg/300px-OFP_FAQ_Biscm_faces1.jpg)](offline_stub "The BI team in game")
+[![Jim Darling](_wikidata_images_thumb_7_77_OFP_FAQ_Biscm_faces2.jpg_300px-OFP_FAQ_Biscm_faces2.jpg)](offline_stub "Jim Darling")[![The BI team in game](_wikidata_images_thumb_6_6c_OFP_FAQ_Biscm_faces1.jpg_300px-OFP_FAQ_Biscm_faces1.jpg)](offline_stub "The BI team in game")
 
 Take a look at this screenshot on the *BIS OFP team page* (dead link). Similarly, OFP's Angelina is none other than BI's very own *Kamila Clarová* (dead link). This was initially revealed in a [Codemasters July 2001 press release](http://www.codemasters.com/news/displayarticles.php?showarticle=504).
 

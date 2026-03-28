@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character tab literal](index "Ylands Tile - Character tab literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Character Tab Literal
 
-[![YlandsTile-685.png](/wikidata/images/3/36/YlandsTile-685.png)](offline_stub)
+[![YlandsTile-685.png](_wikidata_images_3_36_YlandsTile-685.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [MDMP](index "MDMP"))  
 
 Categories: [Operation Flashpoint: Troubleshooting](offline_stub "Category:Operation Flashpoint: Troubleshooting")[ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")[Arma 2: Troubleshooting](offline_stub "Category:Arma 2: Troubleshooting")[Arma 3: Troubleshooting](offline_stub "Category:Arma 3: Troubleshooting")
@@ -8,7 +6,7 @@ Categories: [Operation Flashpoint: Troubleshooting](offline_stub "Category:Opera
 
 ⚠
 
-If [-profiles](Arma_3__Startup_Parameters "Arma 3: Startup Parameters") startup parameter is used, the crash files will be located in that directory. In addition, the [Eden Editor](offline_stub "Category:Eden Editor") option "Open Log Folder" will open this folder. This parameter can also be found in the [Arma 3 Launcher](Arma_3_Launcher#Parameters "Arma 3 Launcher").
+If [-profiles](Arma_3__Startup_Parameters "Arma 3: Startup Parameters") startup parameter is used, the crash files will be located in that directory. In addition, the [Eden Editor](offline_stub "Category:Eden Editor") option "Open Log Folder" will open this folder. This parameter can also be found in the [Arma 3 Launcher](Arma_3_Launcher#parameters-arma-3-launcher).
 
 ⓘ
 
@@ -32,7 +30,7 @@ See other paths for other games/operating systems in the table below.
 
 ## Log File Content Explained
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 This section is only valid for Arma 3!
 

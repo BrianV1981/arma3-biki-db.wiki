@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Set UTC date](index "Ylands Tile - Set UTC date"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Create Utc Date(Year, Month, Day, Hours, Minutes, Seconds, Milliseconds)
 
-[![YlandsTile-736.png](/wikidata/images/f/f2/YlandsTile-736.png)](offline_stub)
+[![YlandsTile-736.png](_wikidata_images_f_f2_YlandsTile-736.png)](offline_stub)
 
 ```
 static create(year: number, month: number, day: number, hours: number, minutes: number, seconds: number, milliseconds: number): Date;

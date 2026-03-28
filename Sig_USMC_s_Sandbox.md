@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Sig USMC](offline_stub "User:Sig USMC")(Redirected from [Sig USMC's Sandbox](index "Sig USMC's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

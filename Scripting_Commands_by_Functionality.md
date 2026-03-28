@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Scripting Commands by Functionality](index "Scripting Commands by Functionality"))
 
 | Command Group | Description | Examples | Only for | #Commands / #Subcategories |
@@ -61,7 +59,7 @@ From Bohemia Interactive Community
 | [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation") | Get or set various different properties of units, vehicles and other objects. | [createVehicle](createVehicle "createVehicle"), [setDamage](setDamage "setDamage") |  | 262 |
 | [Particles](offline_stub "Category:Command Group: Particles") | Commands for working with particles. | [drop](drop "drop"), [particlesQuality](particlesQuality "particlesQuality") |  | 8 |
 | [Performance Profiling](offline_stub "Category:Command Group: Performance Profiling") | Commands used to debug performance such as finding slow scripts. | [diag_captureFrame](diag_captureFrame "diag captureFrame"), [logEntities](logEntities "logEntities") |  | 9 |
-| [Pilot Camera](offline_stub "Category:Command Group: Pilot Camera") | Commands used to control a vehicles' [pilotCamera](A3_Targeting_config_reference#class_pilotCamera "A3 Targeting config reference"). | [getPilotCameraTarget](getPilotCameraTarget "getPilotCameraTarget"), [hasPilotCamera](hasPilotCamera "hasPilotCamera") | Arma 3 | 10 |
+| [Pilot Camera](offline_stub "Category:Command Group: Pilot Camera") | Commands used to control a vehicles' [pilotCamera](A3_Targeting_config_reference#class-pilotcamera-a3-targeting-config-reference). | [getPilotCameraTarget](getPilotCameraTarget "getPilotCameraTarget"), [hasPilotCamera](hasPilotCamera "hasPilotCamera") | Arma 3 | 10 |
 | [PhysX](offline_stub "Category:Command Group: PhysX") | Commands used to deal with PhysX. | [addForce](addForce "addForce"), [getCenterOfMass](getCenterOfMass "getCenterOfMass") | Arma 3 | 22 |
 | [Positions](offline_stub "Category:Command Group: Positions") | All commands which work with positions and heights. | [getPosWorld](getPosWorld "getPosWorld"), [setPosWorld](setPosWorld "setPosWorld") |  | 52 |
 | [Program Flow](offline_stub "Category:Command Group: Program Flow") | Commands to define loops, conditions, and jumps inside scripts. | [forEach](forEach "forEach"), [execVM](execVM "execVM") |  | 49 |

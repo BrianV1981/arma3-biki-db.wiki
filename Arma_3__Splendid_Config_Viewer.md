@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3](offline_stub "Category:Arma 3")
 
 The Splendid™ Config Viewer is a way to access the contents of the game's current config.
 
-[![](/wikidata/images/thumb/3/33/Config_Viewer.png/300px-Config_Viewer.png)](offline_stub)
+[![](_wikidata_images_thumb_3_33_Config_Viewer.png_300px-Config_Viewer.png)](offline_stub)
 
 The Splendid™ Config Viewer's UI in Arma 3.
 
@@ -24,7 +22,7 @@ On the left hand side you can find a list of all config classes that are current
 
 ### Bookmarks
 
-Below the [Classes List](#Classes_List) you can find your bookmarked configs. Double clicking on "<Bookmark selected class>" will add the currently selected entry to the list. To remove a bookmark you can select it and press `Del` on your keyboard. Double clicking on a bookmarked class will take you to the config. When opening the Config Viewer the following entries will be added automatically:
+Below the [Classes List](#classes-list) you can find your bookmarked configs. Double clicking on "<Bookmark selected class>" will add the currently selected entry to the list. To remove a bookmark you can select it and press `Del` on your keyboard. Double clicking on a bookmarked class will take you to the config. When opening the Config Viewer the following entries will be added automatically:
 
 * Config of the currently played unit
 * Config of the currently selected weapon
@@ -46,8 +44,8 @@ The right window displays the attributes of the currently selected class. The at
 | Color | Data Type |
 | --- | --- |
 | Green | [Number](TokenNameValueTypes "TokenNameValueTypes") |
-| Red | [String](TokenNameValueTypes#Strings "TokenNameValueTypes") |
-| Blue | [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") |
+| Red | [String](TokenNameValueTypes#strings-tokennamevaluetypes) |
+| Blue | [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) |
 
 Some attributes are indented a bit which means that those attribute have been [inherited](Class_Inheritance "Class Inheritance") from one of the parent classes. No indentation means that the attribute is specific or new to the config class.
 

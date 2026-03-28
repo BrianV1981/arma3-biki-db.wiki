@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Character panel Mobile](index "Ylands Codex Character panel Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

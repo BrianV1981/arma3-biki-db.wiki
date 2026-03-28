@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Cobra@Pulse](offline_stub "User:Cobra@Pulse")(Redirected from [Cobra@Pulse's Sandbox](index "Cobra@Pulse's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

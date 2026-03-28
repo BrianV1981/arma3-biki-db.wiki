@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")
 
 ### Basic information
@@ -20,7 +18,7 @@ Description:
     ImageToPAA also has an interface which allows batch processing from multiple source directories, error output in case of failure and some other feature.
       
       
-    [![arma3tools imagetopaagui.jpg](/wikidata/images/thumb/6/64/arma3tools_imagetopaagui.jpg/350px-arma3tools_imagetopaagui.jpg)](offline_stub)
+    [![arma3tools imagetopaagui.jpg](_wikidata_images_thumb_6_64_arma3tools_imagetopaagui.jpg_350px-arma3tools_imagetopaagui.jpg)](offline_stub)
 
 ### Usage
 

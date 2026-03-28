@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -16,7 +14,7 @@ Description:
     see [Category:Moves](offline_stub "Category:Moves") for respective games animations.
 
     This command first resets the unit's animation states (including aiming state, gesture state, etc.) then puts the unit in the first frame of the animation (therefore showing no transition).
-    If an invalid animation is provided, the unit's animations will be reset but no new animation will be played (see [Example 3](#Example_3)).
+    If an invalid animation is provided, the unit's animations will be reset but no new animation will be played (see [Example 3](#example-3)).
 
     ⓘ
 
@@ -30,7 +28,7 @@ Description:
 Multiplayer:
 :   This command has a global effect when executed locally to the unit and will synchronise properly for JIP.
     In this case the animation on the executing machine is immediate while on remote machines it will be transitional.
-    In order for the animation to change immediately on every PC in multiplayer, use global remote execution (see [Example 2](#Example_2)).
+    In order for the animation to change immediately on every PC in multiplayer, use global remote execution (see [Example 2](#example-2)).
     When the argument is remote, the animation change on the executing PC is only temporary.
 
 Groups:
@@ -48,7 +46,7 @@ Parameters:
 Return Value:
 :   [Nothing](Nothing "Nothing")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### Alternative Syntax
 
@@ -121,12 +119,12 @@ See also:
 
 [Killswitch](offline_stub "User:Killswitch") - [c](offline_stub "Special:Contributions/Killswitch")
 :   Posted on Aug 03, 2008 - 22:43 (UTC)
-:   This command will not cause an [AnimChanged](ArmA__Event_Handlers#AnimChanged "ArmA: Event Handlers") or [AnimDone](ArmA__Event_Handlers#AnimDone "ArmA: Event Handlers") event. However, [playMove](playMove "playMove") will.
+:   This command will not cause an [AnimChanged](ArmA__Event_Handlers#animchanged-arma-event-handlers) or [AnimDone](ArmA__Event_Handlers#animdone-arma-event-handlers) event. However, [playMove](playMove "playMove") will.
 
 [AgentRev](offline_stub "User:AgentRev") - [c](offline_stub "Special:Contributions/AgentRev")
 :   Posted on Nov 12, 2016 - 20:11 (UTC)
-:   When using this command on the [player](player "player") unit outside [unscheduled](Scheduler#Unscheduled_Environment "Scheduler") UI contexts, it will cause a minor camera glitch for a single frame.  
-    For example, [Draw3D](Arma_3__Mission_Event_Handlers#Draw3D "Arma 3: Mission Event Handlers") and [KeyDown](displayAddEventHandler "displayAddEventHandler") are UI contexts and so are not affected by the glitch, but [EachFrame](Arma_3__Mission_Event_Handlers#EachFrame "Arma 3: Mission Event Handlers") and [scheduled](Scheduler#Scheduled_Environment "Scheduler") scripts are not UI contexts and are affected by the glitch.
+:   When using this command on the [player](player "player") unit outside [unscheduled](Scheduler#unscheduled-environment-scheduler) UI contexts, it will cause a minor camera glitch for a single frame.  
+    For example, [Draw3D](Arma_3__Mission_Event_Handlers#draw3d-arma-3-mission-event-handlers) and [KeyDown](displayAddEventHandler "displayAddEventHandler") are UI contexts and so are not affected by the glitch, but [EachFrame](Arma_3__Mission_Event_Handlers#eachframe-arma-3-mission-event-handlers) and [scheduled](Scheduler#scheduled-environment-scheduler) scripts are not UI contexts and are affected by the glitch.
 
 [Leopard20](offline_stub "User:Leopard20") - [c](offline_stub "Special:Contributions/Leopard20")
 :   Posted on Aug 08, 2021 - 15:59 (UTC)

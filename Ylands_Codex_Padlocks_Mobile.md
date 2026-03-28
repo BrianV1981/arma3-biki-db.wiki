@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Padlocks Mobile](index "Ylands Codex Padlocks Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

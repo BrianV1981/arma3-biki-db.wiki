@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3](offline_stub "Category:Arma 3")
 
 ⓘ

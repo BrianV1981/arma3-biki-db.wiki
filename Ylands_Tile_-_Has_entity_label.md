@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Has entity label](index "Ylands Tile - Has entity label"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

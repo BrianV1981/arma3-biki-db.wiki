@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 *This article is a [Stub](offline_stub "Category:Stubs"). You can help BI Community Wiki by [expanding it](https://community.bistudio.com/wiki?title=Arma_3:_Soldier_Protection&action=edit).*
 
-This new system allows the definition of the protection level of various [hit-points](LOD#Hit-points "LOD") (head, face, neck) in a given piece of equipment (I.e. Headgear, vest).  
+This new system allows the definition of the protection level of various [hit-points](LOD#hit-points-lod) (head, face, neck) in a given piece of equipment (I.e. Headgear, vest).  
 Each equipment item which should have a certain level of protection should have the necessary hit point configured (see examples below).
 
 For the story, the old system was able to cover only one hit-point, as shown hereafter:

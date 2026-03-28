@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Dinger](offline_stub "User:Dinger")(Redirected from [Dinger's Sandbox](index "Dinger's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Community Tools](offline_stub "Category:Community Tools")
 
-By the [Roller Dev Team](#Roller_Dev_Team)
+By the [Roller Dev Team](#roller-dev-team)
 
 ## Project Summary
 

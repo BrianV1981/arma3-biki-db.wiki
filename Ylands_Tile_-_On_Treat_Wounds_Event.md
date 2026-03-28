@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Treat Wounds Event](index "Ylands Tile - On Treat Wounds Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

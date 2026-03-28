@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Akella must die](offline_stub "User:Akella must die")(Redirected from [Akella must die's Sandbox](index "Akella must die's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

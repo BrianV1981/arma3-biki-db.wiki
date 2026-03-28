@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Event Listener On Trigger](index "Ylands Tile - Event Listener On Trigger"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Trigger
 
-[![YlandsTile-6.png](/wikidata/images/3/30/YlandsTile-6.png)](offline_stub)
+[![YlandsTile-6.png](_wikidata_images_3_30_YlandsTile-6.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called whenever a Time Trigger completes a cycle.
 
 ## On Trigger
 
-[![YlandsTile-7.png](/wikidata/images/1/16/YlandsTile-7.png)](offline_stub)
+[![YlandsTile-7.png](_wikidata_images_1_16_YlandsTile-7.png)](offline_stub)
 
 ### Availability
 

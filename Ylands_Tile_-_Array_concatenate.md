@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array concatenate](index "Ylands Tile - Array concatenate"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Concatenate(Array, Array)
 
-[![YlandsTile-517.png](/wikidata/images/6/64/YlandsTile-517.png)](offline_stub)
+[![YlandsTile-517.png](_wikidata_images_6_64_YlandsTile-517.png)](offline_stub)
 
 ```
 concat(...array2: T[][]): T[];

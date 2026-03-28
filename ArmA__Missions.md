@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Missions](index "ArmA: Missions"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")

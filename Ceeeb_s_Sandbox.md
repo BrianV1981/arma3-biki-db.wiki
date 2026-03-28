@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Ceeeb](offline_stub "User:Ceeeb")(Redirected from [Ceeeb's Sandbox](index "Ceeeb's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

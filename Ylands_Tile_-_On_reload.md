@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On reload](index "Ylands Tile - On reload"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Reload
 
-[![YlandsTile-808.png](/wikidata/images/b/bb/YlandsTile-808.png)](offline_stub)
+[![YlandsTile-808.png](_wikidata_images_b_bb_YlandsTile-808.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when an **item** is being reloaded.
 
 ## On Reload
 
-[![YlandsTile-809.png](/wikidata/images/a/a7/YlandsTile-809.png)](offline_stub)
+[![YlandsTile-809.png](_wikidata_images_a_a7_YlandsTile-809.png)](offline_stub)
 
 ### Availability
 

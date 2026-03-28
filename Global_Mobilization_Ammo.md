@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
 | Magazine Class Name | Ammo Class Name | Display Name | Count | Type | Penetration Power |

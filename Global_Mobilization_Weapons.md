@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![borderless](/wikidata/images/thumb/6/6c/gm_picture_ca.png/60px-gm_picture_ca.png)](Global_Mobilization "borderless")
+[![borderless](_wikidata_images_thumb_6_6c_gm_picture_ca.png_60px-gm_picture_ca.png)](Global_Mobilization "borderless")
 
 ## Weapons
 

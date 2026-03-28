@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 **ArmA: Theater of War** (ArmA-ToW or AToW) is a mature Arma 2 community dedicated to providing a large, persistent, multiplayer campaign. The campaign is fought on a mix of terrain, ranging from urban towns to dense forests, all on the Chernarus land mass. A linked objective system and forward spawning mean that the combat is always focused. Infantry rarely have to wait for a transport, and there is always action to be had just over the horizon!
 
 ## The Tournament

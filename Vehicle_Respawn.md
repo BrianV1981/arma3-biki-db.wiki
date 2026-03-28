@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
@@ -79,7 +77,7 @@ When vehicle respawn is "BASE", the moment a vehicle is destroyed, a respawn mar
 When a marker is found, the respawn position is chosen randomly within the marker. If the marker is Icon, or the size of the marker is 0, the position is marker position.
 If the marker is Ellipse or Rectangular, the position is chosed randomly within its area.
 Vehicle direction is chosen randomly unless specified to take direction of the marker with [respawnVehicle](respawnVehicle "respawnVehicle").
-Alternatively, the respawn position can be passed as return value in the vehicle's [Respawn event handler](Arma_3__Event_Handlers#Respawn "Arma 3: Event Handlers").
+Alternatively, the respawn position can be passed as return value in the vehicle's [Respawn event handler](Arma_3__Event_Handlers#respawn-arma-3-event-handlers).
 By default all vehicles are respawned on the ground even if position's height is above the ground.
 [respawnVehicle](respawnVehicle "respawnVehicle") has an option to respawn in the air.
 

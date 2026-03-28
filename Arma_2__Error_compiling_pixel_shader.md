@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA 2: Troubleshooting](offline_stub "Category:ArmA 2: Troubleshooting")
 
 You're probably running the Official Arma 2 Beta modfolder named "beta", while you did not adjust your shortcut appropriately

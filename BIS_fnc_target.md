@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![](/wikidata/images/thumb/6/65/A3_BIS_fnc_target.jpg/300px-A3_BIS_fnc_target.jpg)](offline_stub)
+:   [![](_wikidata_images_thumb_6_65_A3_BIS_fnc_target.jpg_300px-A3_BIS_fnc_target.jpg)](offline_stub)
 
     Target Board display
 
@@ -24,7 +22,7 @@ Description:
     | **getAnimationPhaseString**  **Return Value:** [String](String "String") - "up" or "down" depending on current state | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" |
     | **getAnimatedSelection**  **Return Value:** [String](String "String") - the name of the "animatedSelection" from object config | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" |
     | **hit** Handles the hit event to animate the target down and up again | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" * unit: [Object](Object "Object") - Unit which shot the target * damage: [Number](Number "Number") - Amount of damage done to the target |
-    | **hitPart** Handles the hit event and stores the data | * partsList: [Array](Array "Array") - Contains list of all parts which got hit (see [HitPart EH](Arma_3__Event_Handlers#HitPart "Arma 3: Event Handlers") format) to format [target, shooter]:   + target: [Object](Object "Object") - Target object of type 'TargetBootcamp_base_F'   + shooter: [Object](Object "Object") - Unit which shot the target |
+    | **hitPart** Handles the hit event and stores the data | * partsList: [Array](Array "Array") - Contains list of all parts which got hit (see [HitPart EH](Arma_3__Event_Handlers#hitpart-arma-3-event-handlers) format) to format [target, shooter]:   + target: [Object](Object "Object") - Target object of type 'TargetBootcamp_base_F'   + shooter: [Object](Object "Object") - Unit which shot the target |
     | **getShooterDataIndex**  **Return Value:** [Number](Number "Number") - index from Shooter Data for specific unit | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" * uid: [String](String "String") - Player UID of unit who shot the target |
     | **getShooterData**  **Return Value:** [Array](Array "Array") - all data from Shooter Data for specific unit  Format: [["uid", ""], ["name", ""], ["shots", [[["time", 0], ["distance", 0], ["weapon", ""], ["direct", 0]]]]] | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" * uid: [String](String "String") - Player UID of unit who shot the target |
     | **setShooterData** Set Shooter Data for specific unit | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" * uid: [String](String "String") - Player UID of unit who shot the target * data: [Array](Array "Array") - Shooter Data |
@@ -36,7 +34,7 @@ Description:
     | **setShootersData** Set full Shooters Data | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" * data: [Array](Array "Array") - Shooter Data |
     | **resetShootersData** Remove all data from Shooters Data array | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" |
     | **getShooterTemplate**  **Return Value:** [Array](Array "Array") - template for Shooter Data | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" * uid: [String](String "String") - Player UID of unit who shot the target |
-    | **getShotTemplate**  **Return Value:** [Array](Array "Array") - template for Shot Data (see [HitPart EH](Arma_3__Event_Handlers#HitPart "Arma 3: Event Handlers") format) | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" * shooter: [Object](Object "Object") - Unit who shot the target * projectile: [Object](Object "Object") - ("_bullet" not used) * position: [Array](Array "Array") format [Position](Position "Position") - ("_position" not used) * velocity: [Array](Array "Array") - ("_velocity" not used) * selection: [Array](Array "Array") - ("_selection" not used) * ammo: [Array](Array "Array") - ("_ammo" not used) * vector: [Array](Array "Array") - ("_direction" not used) * radius: [Array](Array "Array") - ("_radius" not used) * surfaceType: [String](String "String") - ("_surface" not used) * isDirect: [Boolean](Boolean "Boolean") - [true](true "true") if object was directly hit, [false](false "false") if it was hit by indirect/splash damage. |
+    | **getShotTemplate**  **Return Value:** [Array](Array "Array") - template for Shot Data (see [HitPart EH](Arma_3__Event_Handlers#hitpart-arma-3-event-handlers) format) | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" * shooter: [Object](Object "Object") - Unit who shot the target * projectile: [Object](Object "Object") - ("_bullet" not used) * position: [Array](Array "Array") format [Position](Position "Position") - ("_position" not used) * velocity: [Array](Array "Array") - ("_velocity" not used) * selection: [Array](Array "Array") - ("_selection" not used) * ammo: [Array](Array "Array") - ("_ammo" not used) * vector: [Array](Array "Array") - ("_direction" not used) * radius: [Array](Array "Array") - ("_radius" not used) * surfaceType: [String](String "String") - ("_surface" not used) * isDirect: [Boolean](Boolean "Boolean") - [true](true "true") if object was directly hit, [false](false "false") if it was hit by indirect/splash damage. |
     | **getShooterByUid**  **Return Value:** [Object](Object "Object") - corresponding shooter unit | * uid: [String](String "String") - Player UID of unit who shot the target |
     | **uiOpen** Opens the Target Board display | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" |
     | **uiOpenToAll** Opens the Target Board display for all connected players | * target: [Object](Object "Object") - Target object of type "TargetBootcamp_base_F" |
@@ -60,7 +58,7 @@ Parameters:
 :   parameters: [Array](Array "Array")
 
 Return Value:
-:   See [above table](#Description)
+:   See [above table](#description)
 
 ### Examples
 

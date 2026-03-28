@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 
 Hover & click on the images for description
@@ -13,7 +11,7 @@ Description:
     ⓘ
 
     The sound is considered internal when the corresponding surface sound name starts with "int_".
-    An object placed inside a building that does not have model CfgSurfaces' [soundEviron](Config_Properties_Megalist#soundEviron "Config Properties Megalist")[sic](offline_stub "Template:sic") parameter named this way would generate external sound inside the building, and insideBuilding on top of this object would return 0.
+    An object placed inside a building that does not have model CfgSurfaces' [soundEviron](Config_Properties_Megalist#soundeviron-config-properties-megalist)[sic](offline_stub "Template:sic") parameter named this way would generate external sound inside the building, and insideBuilding on top of this object would return 0.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")

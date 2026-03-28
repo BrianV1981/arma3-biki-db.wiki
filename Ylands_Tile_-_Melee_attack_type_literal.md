@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Melee attack type literal](index "Ylands Tile - Melee attack type literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

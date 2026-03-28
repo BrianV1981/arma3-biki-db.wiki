@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 TexConvert.cfg is a configuration file for TexView/ImageToPAA which defines parameters to be used for packing PAA files.
 
 ## Config values

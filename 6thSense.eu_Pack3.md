@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addons](Category_ArmA__Armed_Assault__Addons "Category:ArmA: Armed Assault: Addons")
 
 by [6thSense.eu](6thSense.eu "6thSense.eu")
@@ -8,14 +6,14 @@ by [6thSense.eu](6thSense.eu "6thSense.eu")
 
 This package contains 2 Modules by 6thSense.eu (You do **not** have to use every module):
 
-* [6thSense.eu Suppression](6thSense.eu_Pack3#six_sys_suppression "6thSense.eu:Pack3") (Compared to original ROMM_IA v112)
+* [6thSense.eu Suppression](6thSense.eu_Pack3#six-sys-suppression-6thsenseeupack3) (Compared to original ROMM_IA v112)
   + Runs on every group that does not contain players or a vehicle (Will automaticly run again on group exited vehicles) (Works out of the box on all AI groups, in any mission, without any extra scripting etc)
   + AI doesn't cheat anymore; Now uses AI "Perceived Enemy Positions" as opposed to simply "Looking up" the precise Enemy Position.
   + AI doesn't try to find cover anymore, when a SmokeShell is detected
   + Sniper / MG / Smokeshell determination is now done through Config Properties, and reading them in the scripts. Makes it easy to support 3rd Party Weapons
   + AI Doesn't suppress from the wrong animationStates any longer (Thanks to Lecholas for the tip and list of animations)
   + Better Dead Unit handling
-* [6thSense.eu AIAccuracy and Range](6thSense.eu_Pack3#six_sys_ai "6thSense.eu:Pack3") (To replace Pack2 six_repl_ai_***, pack2 might get updated soon)
+* [6thSense.eu AIAccuracy and Range](6thSense.eu_Pack3#six-sys-ai-6thsenseeupack3) (To replace Pack2 six_repl_ai_***, pack2 might get updated soon)
   + Gives the AI better ability to spot and identify enemies. Unlike TrueRangeAI, it is a lot less aggressive
   + Gives the AI the possibility to engage from further distances. Basicly, they are a little better able to spot due to AIAccuracy addon. But they are able to fire back from further or engage earlier due to AIRange
 

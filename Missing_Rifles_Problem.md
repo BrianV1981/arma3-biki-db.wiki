@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")
 
 The "missing rifles problem" or "missing rifles bug" was introduced in Armed Assault version 1.08 due to a slight config change made by the developers.

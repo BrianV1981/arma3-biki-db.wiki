@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -9,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Display given string as structured text.
 
-    [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
     In Arma 3 this function displays a bottom-left message, limited to two lines of approximately 53 characters each.
 
@@ -33,7 +31,7 @@ Return Value:
 ### Examples
 
 Example 1:
-:   [![BIS fnc titleText.jpg](/wikidata/images/thumb/c/c7/BIS_fnc_titleText.jpg/300px-BIS_fnc_titleText.jpg)](offline_stub)
+:   [![BIS fnc titleText.jpg](_wikidata_images_thumb_c_c7_BIS_fnc_titleText.jpg_300px-BIS_fnc_titleText.jpg)](offline_stub)
 
     "Stratis, 2035-07-14 0130<br />A dark night ahead…" <call> BIS_fnc_titleText;
 

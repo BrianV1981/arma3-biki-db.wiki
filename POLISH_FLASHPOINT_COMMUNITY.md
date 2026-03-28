@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [POLISH FLASHPOINT COMMUNITY](index "POLISH FLASHPOINT COMMUNITY"))  
 
 Categories: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")[Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multiplayer Squads")

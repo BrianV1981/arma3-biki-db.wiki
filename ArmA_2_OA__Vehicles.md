@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2 OA: Vehicles](index "ArmA 2 OA: Vehicles"))  
 
 Category: [Arma 2: Operation Arrowhead: Reference Lists](offline_stub "Category:Arma 2: Operation Arrowhead: Reference Lists")
@@ -10,7 +8,7 @@ This list contains also vehicles of the BAF & PMC DLC content. This content is a
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** | **Commander** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** | **Commander** |
 | M1A1_US_DES_EP1 | M1A1 [US] | [Arma2 oa m1a1.jpg](offline_stub) | 850 | 3 | 0 | 1 | Y |
 | M1A2_US_TUSK_MG_EP1 | M1A2 TUSK [US] |
 | T72_TK_EP1 | T-72 [Takistan Army] | [Arma2 oa t72.jpg](offline_stub) | 690 | 3 | 0 | 1 | Y |
@@ -37,7 +35,7 @@ This list contains also vehicles of the BAF & PMC DLC content. This content is a
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | HMMWV_DES_EP1 | HMMWV [US] | [Arma2 oa hmmwv.jpg](offline_stub) | 70 | 4 | 3 | 0 |
 | HMMWV_M1035_DES_EP1 | HMMWV Utility [US] | [Arma2 oa hmmwv ut.jpg](offline_stub) | 70 | 4 | 3 | 0 |
 | HMMWV_Ambulance_DES_EP1 | HMMWV (Ambulance) [US] | [Arma2 oa hmmwv ambul.jpg](offline_stub) | 70 | 6 | 5 | 0 |
@@ -142,7 +140,7 @@ This list contains also vehicles of the BAF & PMC DLC content. This content is a
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | A10_US_EP1 | A-10 [US] | [Arma2 a10.jpg](offline_stub) | 75 | 1 | 0 | 0 |
 | AH64D_EP1 | AH-64D [US] | [Arma2 ah64.jpg](offline_stub) | 60 | 2 | 0 | 1 |
 | BAF_Apache_AH1_D | AH-1 [BAF] |
@@ -187,7 +185,7 @@ This list contains also vehicles of the BAF & PMC DLC content. This content is a
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | SeaFox | Water target | [Arma2 seafox.jpg](offline_stub) | 20 | 1 | 0 | 0 |
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_2:_Operation_Arrowhead:_Vehicles&oldid=349746>"

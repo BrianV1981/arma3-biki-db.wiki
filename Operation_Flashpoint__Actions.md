@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")[Actions](offline_stub "Category:Actions")
 
 Actions are normally initiated by the player using the action menu. The script command [action](action "action") allows actions to be performed by any unit.

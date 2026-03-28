@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Checks for object intersection with a virtual line between two positions. Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20"), there is an alternative syntax that does multiple checks in parallel, faster than multiple calls.
+:   Checks for object intersection with a virtual line between two positions. Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20"), there is an alternative syntax that does multiple checks in parallel, faster than multiple calls.
 
     ⓘ
 
@@ -25,15 +23,15 @@ Syntax:
 :   lineIntersects [begPos, endPos, objIgnore1, objIgnore2]
 
 Parameters:
-:   begPos: [PositionASL](Position#PositionASL "Position")
-:   endPos: [PositionASL](Position#PositionASL "Position")
+:   begPos: [PositionASL](Position#positionasl-position)
+:   endPos: [PositionASL](Position#positionasl-position)
 :   objIgnore1: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) object to ignore. When testing intersections from an object/unit/vehicle, pass that object here to prevent intersections inside of the object
 :   objIgnore2: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) another object to ignore. When testing intersections of a line between two objects, pass the second object here to prevent intersections inside of it being reported
 
 Return Value:
 :   [Boolean](Boolean "Boolean") - [true](true "true") if an intersection happens with an object (not with terrain)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 ### Alternative Syntax
 
@@ -43,8 +41,8 @@ Syntax:
 Parameters:
 :   elementN: [Array](Array "Array") with [begPos, endPos, objIgnore1, objIgnore2]
 
-    * begPos: [PositionASL](Position#PositionASL "Position")
-    * endPos: [PositionASL](Position#PositionASL "Position")
+    * begPos: [PositionASL](Position#positionasl-position)
+    * endPos: [PositionASL](Position#positionasl-position)
     * objIgnore1: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) object to ignore. When testing intersections from an object/unit/vehicle, pass that object here to prevent intersections inside of the object
     * objIgnore2: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) another object to ignore. When testing intersections of a line between two objects, pass the second object here to prevent intersections inside of it being reported
 

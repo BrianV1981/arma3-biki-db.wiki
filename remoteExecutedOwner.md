@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Returns the  [machine network ID](Multiplayer_Scripting#Machine_network_ID "Multiplayer Scripting") of the client that initiated [Remote Execution](Remote_Execution "Remote Execution").
+:   Returns the  [machine network ID](Multiplayer_Scripting#machine-network-id-multiplayer-scripting) of the client that initiated [Remote Execution](Remote_Execution "Remote Execution").
 
     ⚠
 
@@ -28,7 +26,7 @@ Syntax:
 :   remoteExecutedOwner
 
 Return Value:
-:   [Number](Number "Number") - returns zero in the specific cases listed in the [Description](#Description)
+:   [Number](Number "Number") - returns zero in the specific cases listed in the [Description](#description)
 
 ### Examples
 

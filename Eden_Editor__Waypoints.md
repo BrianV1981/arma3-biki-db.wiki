@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Eden Editor: Waypoints](index "Eden Editor: Waypoints"))  
 
 Category: [Eden Editor: Asset Types](offline_stub "Category:Eden Editor: Asset Types")
@@ -12,27 +10,27 @@ Each waypoint has a specific type, which decides what the group has to do to com
 
 You can use any type of waypoint from the **Waypoints** list in the asset browser. Because waypoints are added to groups, the existing character, group or any of its waypoints has to be selected in order for new waypoint to be added.
 
-[![3den waypoint add.gif](/wikidata/images/4/4b/3den_waypoint_add.gif)](offline_stub)
+[![3den waypoint add.gif](_wikidata_images_4_4b_3den_waypoint_add.gif)](offline_stub)
 
 ### MOVE Waypoint Shortcut
 
 Alternatively, you can quickly add a MOVE waypoint by **holding Shift** and pressing the **right mouse button**.
 
-[![3den waypoint addQuick.gif](/wikidata/images/9/9f/3den_waypoint_addQuick.gif)](offline_stub)
+[![3den waypoint addQuick.gif](_wikidata_images_9_9f_3den_waypoint_addQuick.gif)](offline_stub)
 
 ## Attaching Waypoints
 
 A waypoint can also be attached to an object. Some waypoint types even require it, like DESTROY or GET IN.
 To attach a waypoint, drag it to an object. Similarly, you can detach it by dragging it away. Moving the object around will move all the attached waypoints as well.
-The attached waypoint is visualized by a different icon outline ([![3den waypoint outlineAttached.png.png](/wikidata/images/2/2c/3den_waypoint_outlineAttached.png.png)](offline_stub) instead of [![3den waypoint outline.png](/wikidata/images/5/50/3den_waypoint_outline.png)](offline_stub)).
+The attached waypoint is visualized by a different icon outline ([![3den waypoint outlineAttached.png.png](_wikidata_images_2_2c_3den_waypoint_outlineAttached.png.png)](offline_stub) instead of [![3den waypoint outline.png](_wikidata_images_5_50_3den_waypoint_outline.png)](offline_stub)).
 
-[![3den waypoint attach.gif](/wikidata/images/a/af/3den_waypoint_attach.gif)](offline_stub)
+[![3den waypoint attach.gif](_wikidata_images_a_af_3den_waypoint_attach.gif)](offline_stub)
 
 ## Waypoint Completion
 
 The waypoint is completed when requirements set by its type are met, but additional conditions can be added. A scripted condition can be set in attributes, but you can also connect the waypoint to one or more [triggers](Eden_Editor__Trigger "Eden Editor: Trigger") using **Set Waypoint Activation** [connection](Eden_Editor__Connecting "Eden Editor: Connecting"). The waypoint will be completed only once all the connected triggers are active.
 
-[![3den waypoint trigger.gif](/wikidata/images/2/2d/3den_waypoint_trigger.gif)](offline_stub)
+[![3den waypoint trigger.gif](_wikidata_images_2_2d_3den_waypoint_trigger.gif)](offline_stub)
 
 Once a waypoint is completed, the group will move to the next one. If there is none, the group will remain where it is.
 You can find more about the waypoint in the tooltips of their attributes.
@@ -46,7 +44,7 @@ You can find more about the waypoint in the tooltips of their attributes.
 | **Description** | Init | Text visible for the player next to the waypoint icon in the scene. | description | [String](String "String") |
 | **Order** | Init | Order in which waypoints follow. When changing order, the waypoint will take position of the selected one, pushing all other further down. | order |  |
 | **Identified** | Init | System name of the waypoint, used for identification in scripts. | name | [String](String "String") |
-| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#Introduction "Position") |
+| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#introduction-position) |
 | **Placement Radius** | Transformation | Placement radius in meters. The entity will start at a random position within the radius. | placementRadius | [Number](Number "Number") |
 | **Completion Radius** | Transformation | Distance in meters in which a group member has to be in order for the waypoint to be considered completed. | completionRadius | [Number](Number "Number") |
 | **Combat Mode** | State | Controls how and when the group will choose to engage enemy targets. Available options:   * **Unchanged** - No change compared to the previous state. * **Forced Hold Fire** - The group will never fire under any circumstances. * **Do Not Fire Unless Fired Upon, Keep Formation** - Group members will hold fire unless directly threatened. * **Do Not Fire Unless Fired Upon** - Group members will move into positions from which they can shoot at the enemy, but will hold fire unless directly threatened. * **Open Fire, Keep Formation** - Default combat mode. Group members will fire upon any target in range, while staying in formation. The group leader may order individual members to engage specific targets. * **Open Fire** - Group members will fire at any suitable target in range, leaving the formation to find a suitable shooting position. | combatMode | [String](String "String") |

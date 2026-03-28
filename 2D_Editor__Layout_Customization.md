@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
-
 Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
 
-[![](/wikidata/images/thumb/0/00/MissionEditor_LayoutButton.jpg/300px-MissionEditor_LayoutButton.jpg)](File_MissionEditor_LayoutButton.jpg)
+[![](_wikidata_images_thumb_0_00_MissionEditor_LayoutButton.jpg_300px-MissionEditor_LayoutButton.jpg)](File_MissionEditor_LayoutButton.jpg)
 
 Layout button
 
-[![](/wikidata/images/thumb/5/5f/MissionEditor_ChooseLayout.jpg/300px-MissionEditor_ChooseLayout.jpg)](File_MissionEditor_ChooseLayout.jpg)
+[![](_wikidata_images_thumb_5_5f_MissionEditor_ChooseLayout.jpg_300px-MissionEditor_ChooseLayout.jpg)](File_MissionEditor_ChooseLayout.jpg)
 
 RscDisplayChooseEditorLayout
 
-[![](/wikidata/images/thumb/f/fc/MissionEditor_LayoutMessageBox.jpg/300px-MissionEditor_LayoutMessageBox.jpg)](File_MissionEditor_LayoutMessageBox.jpg)
+[![](_wikidata_images_thumb_f_fc_MissionEditor_LayoutMessageBox.jpg_300px-MissionEditor_LayoutMessageBox.jpg)](File_MissionEditor_LayoutMessageBox.jpg)
 
 MessageBox that appears after clicking OK button in RscDisplayChooseEditorLayout.
 

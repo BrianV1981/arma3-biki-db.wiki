@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -31,7 +29,7 @@ Description:
 
     Each error will have entry in .rpt file with more details.  
       
-    The extension execution timeout, after which 301: EXECUTION_WARNING_TAKES_TOO_LONG warning is issued, is hardcoded on clients and is 1000.0 milliseconds (1 second). On the server the default limit is also 1 second, however it is possible to set custom limit with callExtReportLimit param (see  [Server Options](Arma_3__Server_Config_File#Server_Options "Arma 3: Server Config File")).
+    The extension execution timeout, after which 301: EXECUTION_WARNING_TAKES_TOO_LONG warning is issued, is hardcoded on clients and is 1000.0 milliseconds (1 second). On the server the default limit is also 1 second, however it is possible to set custom limit with callExtReportLimit param (see  [Server Options](Arma_3__Server_Config_File#server-options-arma-3-server-config-file)).
       
       
     If an extension with the given name cannot be found (or it is found but doesn't implement the required interface properly / at all) the following error will be written into the RPT (In this example the given dll-name was "MyExtension"):
@@ -60,7 +58,7 @@ Description:
 
     **Extension Context**
 
-    Since Arma 3 v2.12 the engine will call the RVExtensionContext method (if it exists, see [Example 4](#Example_4)) and pass the following data:
+    Since Arma 3 v2.12 the engine will call the RVExtensionContext method (if it exists, see [Example 4](#example-4)) and pass the following data:
 
     * steamID of the client calling extension [getPlayerUID](getPlayerUID "getPlayerUID") or "0"
     * fileSource from which the extension was executed or "" if done on the fly

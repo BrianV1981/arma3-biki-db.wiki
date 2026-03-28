@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set resistance](index "Ylands Tile - Get-Set resistance"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Resistance(Entity, Damage type)
 
-[![YlandsTile-506.png](/wikidata/images/8/85/YlandsTile-506.png)](offline_stub)
+[![YlandsTile-506.png](_wikidata_images_8_85_YlandsTile-506.png)](offline_stub)
 
 ```
 getResistance(damageType: YDamageType): number;

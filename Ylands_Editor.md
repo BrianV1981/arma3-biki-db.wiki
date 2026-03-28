@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Editor](index "Ylands Editor"))
 
 Welcome to Editor documentation.

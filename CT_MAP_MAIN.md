@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -25,14 +23,14 @@ A control that gives access to the map including markers. The ingame map that is
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [onDraw](User_Interface_Event_Handlers#onDraw "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [onDraw](User_Interface_Event_Handlers#ondraw-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 

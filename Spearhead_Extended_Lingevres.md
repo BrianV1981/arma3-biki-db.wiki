@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [SPEX - Spearhead Extended](offline_stub "Category:SPEX - Spearhead Extended")
 
 [![](/wikidata/images/thumb/7/74/spex_lingevres_picturemap_ca.jpg/400px-spex_lingevres_picturemap_ca.jpg)](offline_stub)

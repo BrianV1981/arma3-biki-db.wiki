@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.02") [1.02](offline_stub "Category:Introduced with Arma 3 version 1.02")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.02") [1.02](offline_stub "Category:Introduced with Arma 3 version 1.02")
 
 Hover & click on the images for description
 
@@ -15,7 +13,7 @@ Description:
 
     The initial value is either <serverTime> [+](_) timeInSeconds (if set globally) or <time> [+](_) timeInSeconds (if set locally).
 
-    To return the left-over time see [Example 4](#Example_4).
+    To return the left-over time see [Example 4](#example-4).
 
 Execution:
 :   [call](call "call")
@@ -41,11 +39,11 @@ Parameters:
 
 Return Value:
 :   * [Number](Number "Number"):
-      + If set locally: [time](time "time") + timeInSeconds (see [Example 1](#Example_1))
-      + If set globally [serverTime](serverTime "serverTime") + timeInSeconds (see [Example 2](#Example_2))
-      + Returns -1 if countdown is set to [nil](nil "nil") (see [Example 3](#Example_3))
-      + Return left-over time (see [Example 4](#Example_4))
-    * [Boolean](Boolean "Boolean"): returns [true](true "true") when countdown is > 0 else [false](false "false") (see [Example 5](#Example_5))
+      + If set locally: [time](time "time") + timeInSeconds (see [Example 1](#example-1))
+      + If set globally [serverTime](serverTime "serverTime") + timeInSeconds (see [Example 2](#example-2))
+      + Returns -1 if countdown is set to [nil](nil "nil") (see [Example 3](#example-3))
+      + Return left-over time (see [Example 4](#example-4))
+    * [Boolean](Boolean "Boolean"): returns [true](true "true") when countdown is > 0 else [false](false "false") (see [Example 5](#example-5))
 
 ### Examples
 

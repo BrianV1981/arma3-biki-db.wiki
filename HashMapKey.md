@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Magic Types](offline_stub "Category:Magic Types")
 
 HashMapKey is a virtual compound type containing all the possible types that can be used as keys in a [HashMap](HashMap "HashMap").

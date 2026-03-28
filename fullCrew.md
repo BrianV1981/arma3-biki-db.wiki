@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -14,7 +12,7 @@ Description:
     ⚠
 
     With the introduction of person turrets (FFV), the returned *cargoIndex* works with [moveInCargo](moveInCargo "moveInCargo") but does not with [actions](action "action") such as "GetInCargo" and "MoveToCargo".
-    To find out indexes for actions, use the "cargo" filter (See [Example 3](#Example_3)).
+    To find out indexes for actions, use the "cargo" filter (See [Example 3](#example-3)).
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")
@@ -31,12 +29,12 @@ Return Value:
 :   [Array](Array "Array") - list of arrays in format [unit, role, cargoIndex, turretPath, personTurret, assignedUnit, positionName]:
 
     * unit: [Object](Object "Object")
-    * role: [String](String "String") - not always lowercase before [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+    * role: [String](String "String") - not always lowercase before [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
     * cargoIndex: [Number](Number "Number")
     * turretPath: [Turret Path](Turret_Path "Turret Path")
     * personTurret: [Boolean](Boolean "Boolean")
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") assignedUnit: [Object](Object "Object") - see *assignAsXXX* commands, [assignAsDriver](assignAsDriver "assignAsDriver") for example
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") positionName: [String](String "String") - un[localized](localize "localize") entry for turret's `gunnerName`, for example "$STR_A3_TURRETS_CARGOTURRET_R2"
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") assignedUnit: [Object](Object "Object") - see *assignAsXXX* commands, [assignAsDriver](assignAsDriver "assignAsDriver") for example
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") positionName: [String](String "String") - un[localized](localize "localize") entry for turret's `gunnerName`, for example "$STR_A3_TURRETS_CARGOTURRET_R2"
 
 ### Alternative Syntax
 
@@ -53,19 +51,19 @@ Parameters:
     * "turret"
     * "cargo"
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 :   includeEmpty: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) include empty crew seats
 
 Return Value:
 :   [Array](Array "Array") - list of arrays in format [unit, role, cargoIndex, turretPath, personTurret, assignedUnit, positionName]:
 
     * unit: [Object](Object "Object")
-    * role: [String](String "String") - not always lowercase before [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+    * role: [String](String "String") - not always lowercase before [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
     * cargoIndex: [Number](Number "Number")
     * turretPath: [Turret Path](Turret_Path "Turret Path")
     * personTurret: [Boolean](Boolean "Boolean")
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") assignedUnit: [Object](Object "Object") - see *assignAsXXX* commands, [assignAsDriver](assignAsDriver "assignAsDriver") for example
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") positionName: [String](String "String") - un[localized](localize "localize") entry for turret's `gunnerName`, for example "$STR_A3_TURRETS_CARGOTURRET_R2"
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") assignedUnit: [Object](Object "Object") - see *assignAsXXX* commands, [assignAsDriver](assignAsDriver "assignAsDriver") for example
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") positionName: [String](String "String") - un[localized](localize "localize") entry for turret's `gunnerName`, for example "$STR_A3_TURRETS_CARGOTURRET_R2"
 
 ### Examples
 

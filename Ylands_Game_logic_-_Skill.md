@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Skill](index "Ylands Game logic - Skill"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.3](offline_stub "Category:Ylands 1.3")

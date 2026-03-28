@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Open-Close door](index "Ylands Tile - Open-Close door"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Open/Close(Entity)
 
-[![YlandsTile-27.png](/wikidata/images/8/87/YlandsTile-27.png)](offline_stub)
+[![YlandsTile-27.png](_wikidata_images_8_87_YlandsTile-27.png)](offline_stub)
 
 ```
 static openClose(target: YEntity): void;

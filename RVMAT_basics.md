@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 ## Theory
@@ -127,7 +125,7 @@ specularPower = 40;
 
 Also called **Glossiness**. Defines how sharp the hot-spot will be. Some shaders use IRRADIANCE TABLE instead of this value.
 
-[![MaterialSettings.jpg](/wikidata/images/b/b1/MaterialSettings.jpg)](offline_stub)
+[![MaterialSettings.jpg](_wikidata_images_b_b1_MaterialSettings.jpg)](offline_stub)
 
 ⓘ
 
@@ -268,7 +266,7 @@ Offset, deformation or repeating ot texture in given UV set.
 
 ### Material Types
 
-Inside O2 Material editor exist examples for most of shaders - see [Oxygen 2 - Manual - MAT plugin](Oxygen_2_-_Manual#MAT_plugin "Oxygen 2 - Manual").
+Inside O2 Material editor exist examples for most of shaders - see [Oxygen 2 - Manual - MAT plugin](Oxygen_2_-_Manual#mat-plugin-oxygen-2---manual).
 
 Show Material Types
 

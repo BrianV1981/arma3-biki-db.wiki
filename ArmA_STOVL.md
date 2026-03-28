@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA:STOVL](index "ArmA:STOVL"))  
 
 Category: [Hints & Tips](offline_stub "Category:Hints & Tips")

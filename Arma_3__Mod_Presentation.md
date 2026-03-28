@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ⓘ
 
 There are similarities to presenting a (Creator) DLC and a mod. Although not all DLC techniques apply to mods, find details and configuration samples [here](Arma_3_DLC_Content_Licensing "Arma 3 DLC Content Licensing").

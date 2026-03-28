@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Inline function](index "Inline function"))  
 
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
@@ -27,7 +25,7 @@ Easier debugging
 
 ### Functions-as-files
 
-:   *See [calling functions](Function#Call "Function") for how a function-as-file is called.*
+:   *See [calling functions](Function#call-function) for how a function-as-file is called.*
 
 Functions as files are functions stored within a file. These are usually used for larger and more complex functions. The code is evaluated in the same way, however, there are additional commands which must include the file before the function itself can be called.
 
@@ -53,7 +51,7 @@ Some built-in functions require functions-as-files, whereas most will support bo
 
 ### Parameters (input)
 
-Parameters for functions are available to the function via the [magic variable](Magic_Variables "Magic Variables") [_this](Magic_Variables#this "Magic Variables").
+Parameters for functions are available to the function via the [magic variable](Magic_Variables "Magic Variables") [_this](Magic_Variables#this-magic-variables).
 Declaration of parameters can be done using the [params](params "params") command. Common practice for defining parameters is done via the use of [private](private "private") variables and defined variables.
 
 // Code inside fn_showHint.sqf
@@ -148,9 +146,9 @@ value [=](a___b) <call> <compile> <preprocessFile> "return.sqf";
 
 ### Execution
 
-[![](/wikidata/images/4/46/Function_Execution.png)](offline_stub)
+[![](_wikidata_images_4_46_Function_Execution.png)](offline_stub)
 
-Function Execution Diagram in [scheduled environment](Scheduler#Scheduled_Environment "Scheduler")  
+Function Execution Diagram in [scheduled environment](Scheduler#scheduled-environment-scheduler)  
   
 **Executing Instance :** [script](Script_File "Script File"), function or game engine
 

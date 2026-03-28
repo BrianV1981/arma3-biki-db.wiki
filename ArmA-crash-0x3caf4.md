@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA-crash-0x3caf4](index "ArmA-crash-0x3caf4"))  
 
 Category: [ArmA: Armed Assault: Windows Error Reporting](offline_stub "Category:ArmA: Armed Assault: Windows Error Reporting")

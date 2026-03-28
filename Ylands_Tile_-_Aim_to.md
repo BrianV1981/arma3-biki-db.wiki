@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Aim to](index "Ylands Tile - Aim to"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

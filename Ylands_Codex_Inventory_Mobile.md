@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Inventory Mobile](index "Ylands Codex Inventory Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

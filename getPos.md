@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns object or location position. If the argument is an object, the return value is in format [PositionAGLS](Position#PositionAGLS "Position").  
+:   Returns object or location position. If the argument is an object, the return value is in format [PositionAGLS](Position#positionagls-position).  
     The alternative syntax gets the position given distance and heading away from provided object or position - the command equivalent of [BIS_fnc_relPos](BIS_fnc_relPos "BIS fnc relPos").
 
     ⚠
@@ -18,9 +16,9 @@ Description:
 
     * the Z value from this command is **relative** to the surface underneath, and there is no compatible setter command to use it with;  
       the commonly misused code: _obj1 <setPos> getPos _obj2 is **absolutely wrong**
-    * this command is significantly **slower** than other [position commands](offline_stub "Category:Command Group: Positions") because it has to calculate the surface below a position from objects in the (2D) area; its performance therefore suffers from areas with a high density of objects such as cities, and can easily be ~20x slower than other, simpler position commands - see [this benchmark](Code_Optimisation#getPos.2A_and_setPos.2A "Code Optimisation").
+    * this command is significantly **slower** than other [position commands](offline_stub "Category:Command Group: Positions") because it has to calculate the surface below a position from objects in the (2D) area; its performance therefore suffers from areas with a high density of objects such as cities, and can easily be ~20x slower than other, simpler position commands - see [this benchmark](Code_Optimisation#getpos2a-and-setpos2a-code-optimisation).
 
-    The **only** correct usage of this command is to determine the altitude of an object **from the surface below it** (see [Example 4](#Example_4)).
+    The **only** correct usage of this command is to determine the altitude of an object **from the surface below it** (see [Example 4](#example-4)).
 
 Groups:
 :   [Positions](offline_stub "Category:Command Group: Positions")
@@ -34,7 +32,7 @@ Parameters:
 :   object: [Object](Object "Object")
 
 Return Value:
-:   [PositionAGLS](Position#PositionAGLS "Position") - where Z is the height over the surface underneath
+:   [PositionAGLS](Position#positionagls-position) - where Z is the height over the surface underneath
 
 ### Syntax 2
 
@@ -45,7 +43,7 @@ Parameters:
 :   location: [Location](Location "Location")
 
 Return Value:
-:   [PositionAGL](Position#PositionAGL "Position") - see [locationPosition](locationPosition "locationPosition")
+:   [PositionAGL](Position#positionagl-position) - see [locationPosition](locationPosition "locationPosition")
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
@@ -55,12 +53,12 @@ Syntax:
 :   origin getPos [distance, heading]
 
 Parameters:
-:   origin: [Object](Object "Object"), [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position")
+:   origin: [Object](Object "Object"), [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position)
 :   distance: [Number](Number "Number") - distance from position
 :   heading: [Number](Number "Number") - in which compass direction
 
 Return Value:
-:   [PositionAGLS](Position#PositionAGLS "Position") - the Z value is **terrain level [Above Ground Level](Position#PositionAGL "Position")**, either 0 over land or [getTerrainHeightASL](getTerrainHeightASL "getTerrainHeightASL") (negative value) over water
+:   [PositionAGLS](Position#positionagls-position) - the Z value is **terrain level [Above Ground Level](Position#positionagl-position)**, either 0 over land or [getTerrainHeightASL](getTerrainHeightASL "getTerrainHeightASL") (negative value) over water
 
 ### Examples
 
@@ -104,7 +102,7 @@ Example 5:
 ### Additional Information
 
 See also:
-:   [getPosVisual](getPosVisual "getPosVisual") [getRelPos](getRelPos "getRelPos") [setPos](setPos "setPos") [setPosAGLS](Position#setPosAGLS "Position") [position](position "position") [getPosATL](getPosATL "getPosATL") [getPosASL](getPosASL "getPosASL") [getPosASLW](getPosASLW "getPosASLW") [visiblePosition](visiblePosition "visiblePosition") [visiblePositionASL](visiblePositionASL "visiblePositionASL") [getMarkerPos](getMarkerPos "getMarkerPos")
+:   [getPosVisual](getPosVisual "getPosVisual") [getRelPos](getRelPos "getRelPos") [setPos](setPos "setPos") [setPosAGLS](Position#setposagls-position) [position](position "position") [getPosATL](getPosATL "getPosATL") [getPosASL](getPosASL "getPosASL") [getPosASLW](getPosASLW "getPosASLW") [visiblePosition](visiblePosition "visiblePosition") [visiblePositionASL](visiblePositionASL "visiblePositionASL") [getMarkerPos](getMarkerPos "getMarkerPos")
 
 ### Notes
 

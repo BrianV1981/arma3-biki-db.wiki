@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity hitpoints](index "Ylands Tile - Entity hitpoints"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Max Hit Points
 
-[![YlandsTile-504-get.png](/wikidata/images/f/fd/YlandsTile-504-get.png)](offline_stub)
+[![YlandsTile-504-get.png](_wikidata_images_f_fd_YlandsTile-504-get.png)](offline_stub)
 
-[![YlandsTile-504-set.png](/wikidata/images/5/5b/YlandsTile-504-set.png)](offline_stub)
+[![YlandsTile-504-set.png](_wikidata_images_5_5b_YlandsTile-504-set.png)](offline_stub)
 
 ```
 get maxHitPoints(): number;

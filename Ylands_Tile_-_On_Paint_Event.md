@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Paint Event](index "Ylands Tile - On Paint Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Color Change
 
-[![YlandsTile-453.png](/wikidata/images/d/df/YlandsTile-453.png)](offline_stub)
+[![YlandsTile-453.png](_wikidata_images_d_df_YlandsTile-453.png)](offline_stub)
 
 ### Availability
 
@@ -23,7 +21,7 @@ Called when **player** paints an **entity**.
 
 ## On Color Change
 
-[![YlandsTile-454.png](/wikidata/images/7/7a/YlandsTile-454.png)](offline_stub)
+[![YlandsTile-454.png](_wikidata_images_7_7a_YlandsTile-454.png)](offline_stub)
 
 ### Availability
 

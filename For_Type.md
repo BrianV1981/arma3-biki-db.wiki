@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntactical Helper Types](offline_stub "Category:Syntactical Helper Types")
 
 **Description:**

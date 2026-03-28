@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
 
 Hover & click on the images for description
 
@@ -16,7 +14,7 @@ Description:
     * It can compare [Arrays](Array "Array"), [Script Handles](Script_Handle "Script Handle") and [Booleans](Boolean "Boolean") ([alive](alive "alive") [player](player "player") isEqualTo [true](true "true"))
     * It can compare non-existent game objects ([grpNull](grpNull "grpNull") isEqualTo [grpNull](grpNull "grpNull"))
     * It is slightly faster than [==](__ "=="), especially when comparing [Strings](String "String")
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48") It can compare [Namespaces](Namespace "Namespace")
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48") It can compare [Namespaces](Namespace "Namespace")
 
     ⓘ
 

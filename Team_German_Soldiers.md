@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
 
-[![AAMPSQUADTGS.jpg](/wikidata/images/2/27/AAMPSQUADTGS.jpg)](offline_stub)
+[![AAMPSQUADTGS.jpg](_wikidata_images_2_27_AAMPSQUADTGS.jpg)](offline_stub)
 
 | Team German Soldiers powered by German Gamers Club |
 | --- |

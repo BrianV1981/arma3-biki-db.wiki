@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands HUB](index "Ylands HUB"))
 
 In Hub you can play funny short mini games with your friends and people from your country.

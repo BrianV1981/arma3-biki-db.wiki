@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [RichUK](offline_stub "User:RichUK")‎ | [Sandbox](offline_stub "User:RichUK/Sandbox")(Redirected from [RichUK's Sandbox/Walkthrough:Resistance](index "RichUK's Sandbox/Walkthrough:Resistance"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

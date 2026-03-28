@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 The Nexus Update has introduced a new spectator mode which should improve the way players can observe a match.
@@ -68,7 +66,7 @@ It is possible to access the Spectator Mode while previewing in the Editor / EDE
 
 In certain respawn types, the Spectator Mode is automatically executed upon death and replaces the old mode.
 It works automatically with respawn 1 ("Bird") and 5 ("Side" if there's no AI left).
-For more information on the available respawn types and their specific behavior see [Arma 3: Respawn - Respawn Types](Arma_3__Respawn#Respawn_Types "Arma 3: Respawn").
+For more information on the available respawn types and their specific behavior see [Arma 3: Respawn - Respawn Types](Arma_3__Respawn#respawn-types-arma-3-respawn).
 
 ```
 respawn = 1;

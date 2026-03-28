@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -48,7 +46,7 @@ See also:
 
 [Killzone_Kid](offline_stub "User:Killzone Kid") - [c](offline_stub "Special:Contributions/Killzone Kid")
 :   Posted on Feb 02, 2017 - 18:08 (UTC)
-:   This command is quite buggy with objects other than mini-subs. Code in [Example 2](#Example_2) is a good alternative.
+:   This command is quite buggy with objects other than mini-subs. Code in [Example 2](#example-2) is a good alternative.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=underwater&oldid=336959>"
 

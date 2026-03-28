@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Terrains](offline_stub "Category:Arma 3: Terrains")
 
-[![A3 Tanoa birdView.jpg](/wikidata/images/thumb/d/da/A3_Tanoa_birdView.jpg/400px-A3_Tanoa_birdView.jpg)](offline_stub)
+[![A3 Tanoa birdView.jpg](_wikidata_images_thumb_d_da_A3_Tanoa_birdView.jpg_400px-A3_Tanoa_birdView.jpg)](offline_stub)
 
 **Tanoa** is an [Arma 3](offline_stub "Category:Arma 3") terrain, released in 11 July 2016 as a part of the [Apex expansion](Arma_3_Apex "Arma 3 Apex"). It is a South Pacific archipelago map, and it is 100 km2 . It has a lush tropical flora, a very dense jungle, with a very rough and mountanious terrain. The archipelago also features a volcano in the main island, **Mont Tanoa**. The archipelago has a **coral reef**.
 

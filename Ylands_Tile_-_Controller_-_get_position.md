@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller - get position](index "Ylands Tile - Controller - get position"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Position
 
-[![YlandsTile-990-get.png](/wikidata/images/7/74/YlandsTile-990-get.png)](offline_stub)
+[![YlandsTile-990-get.png](_wikidata_images_7_74_YlandsTile-990-get.png)](offline_stub)
 
 ```
 get position(): YVector3;

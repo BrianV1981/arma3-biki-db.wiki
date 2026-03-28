@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
 The .cpp file extension is a generic identifier that *indicates* the contents contain pre-raPified text and *can* be raPified (binarised).

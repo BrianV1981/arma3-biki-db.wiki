@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -10,7 +8,7 @@ Hover & click on the images for description
 
 Description:
 :   Draws an icon on the map.
-    As this command needs to be called every frame, it is preferable using the [onDraw](User_Interface_Event_Handlers#onDraw "User Interface Event Handlers") UI Event Handler.
+    As this command needs to be called every frame, it is preferable using the [onDraw](User_Interface_Event_Handlers#ondraw-user-interface-event-handlers) UI Event Handler.
 
     ⓘ
 
@@ -28,7 +26,7 @@ Parameters:
 :   map: [Control](Control "Control")
 :   texture: [String](String "String") - icon texture
 :   color: [Color(RGBA)](Color "Color") - text and icon color
-:   position: [Object](Object "Object"), [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position")
+:   position: [Object](Object "Object"), [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position)
 :   width: [Number](Number "Number") - width of the icon (but not the text)
 :   height: [Number](Number "Number") - height of the icon (but not the text)
 :   angle: [Number](Number "Number") - rotation angle of the icon not the text (add to it [ctrlMapDir](ctrlMapDir "ctrlMapDir") to show correctly on rotating minimap)
@@ -39,13 +37,13 @@ Parameters:
     * 1: shadow (for text)
     * 2 ([true](true "true")): outline (works for text and for icon only if icon angle is 0)
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.72") [0.72](offline_stub "Category:Introduced with Arma 3 version 0.72 (page does not exist)")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.72") [0.72](offline_stub "Category:Introduced with Arma 3 version 0.72 (page does not exist)")
 :   textSize: [Number](Number "Number") - (Optional, default -1) size of the text in UI units
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.72") [0.72](offline_stub "Category:Introduced with Arma 3 version 0.72 (page does not exist)")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.72") [0.72](offline_stub "Category:Introduced with Arma 3 version 0.72 (page does not exist)")
 :   font: [String](String "String") - (Optional, default "") text's font
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.72") [0.72](offline_stub "Category:Introduced with Arma 3 version 0.72 (page does not exist)")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.72") [0.72](offline_stub "Category:Introduced with Arma 3 version 0.72 (page does not exist)")
 :   align: [String](String "String") - (Optional, default "right") text alignment. Can be:
 
     * "left"

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Bohemia Interactive](offline_stub "Category:Bohemia Interactive")
 
 | Game | Platform | Release date |

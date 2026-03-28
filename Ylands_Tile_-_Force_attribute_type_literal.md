@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Force attribute type literal](index "Ylands Tile - Force attribute type literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

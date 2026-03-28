@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Playground](index "Ylands Playground"))
 
 In the Playground you can play funny mini games with your friends and people from your country.

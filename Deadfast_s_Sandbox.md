@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Deadfast](offline_stub "User:Deadfast")(Redirected from [Deadfast's Sandbox](index "Deadfast's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

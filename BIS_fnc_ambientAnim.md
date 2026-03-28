@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
@@ -73,8 +71,8 @@ See also:
 :   In 3den editor, place a blufor unit (B_soldier_A_F) near a camping chair (land_campingChair_V2_F).  
     In init field of the unit:  
 
-    [[this](Magic_Variables#this_2), "SIT2"] <call> BIS_fnc_ambientAnim;
-    0 [=](a___b) [this](Magic_Variables#this_2) <spawn> {
+    [[this](Magic_Variables#this-2), "SIT2"] <call> BIS_fnc_ambientAnim;
+    0 [=](a___b) [this](Magic_Variables#this-2) <spawn> {
     <waitUntil> { <behaviour> [_this](Magic_Variables#this) [==](a____b) "combat"};
     [_this](Magic_Variables#this) <call> BIS_fnc_ambientAnim__terminate;
     };
@@ -86,10 +84,10 @@ See also:
 :   Posted on Aug 08, 2016 - 01:37 (UTC)
 :   To make this command working in MP (hosted server tested)
 
-    [[this](Magic_Variables#this_2), "SIT2"] <call> BIS_fnc_ambientAnim; // wrong! the first JIP will throw the unit to position [0,0,0]
-    <if> (<isServer>) <then> { [[this](Magic_Variables#this_2), "SIT2"] <call> BIS_fnc_ambientAnim; }; // wrong! only player located on server will see the animation
-    <if> (<local> [this](Magic_Variables#this_2)) <then> { [[this](Magic_Variables#this_2), "SIT2"] <call> BIS_fnc_ambientAnim; }; // OK, best way
-    <if> (<isServer>) <then> { [[this](Magic_Variables#this_2), "SIT2"] <remoteExecCall> ["BIS_fnc_ambientAnim"]; }; // OK
+    [[this](Magic_Variables#this-2), "SIT2"] <call> BIS_fnc_ambientAnim; // wrong! the first JIP will throw the unit to position [0,0,0]
+    <if> (<isServer>) <then> { [[this](Magic_Variables#this-2), "SIT2"] <call> BIS_fnc_ambientAnim; }; // wrong! only player located on server will see the animation
+    <if> (<local> [this](Magic_Variables#this-2)) <then> { [[this](Magic_Variables#this-2), "SIT2"] <call> BIS_fnc_ambientAnim; }; // OK, best way
+    <if> (<isServer>) <then> { [[this](Magic_Variables#this-2), "SIT2"] <remoteExecCall> ["BIS_fnc_ambientAnim"]; }; // OK
 
 [Icaruk](offline_stub "User:Icaruk") - [c](offline_stub "Special:Contributions/Icaruk")
 :   Posted on Aug 11, 2016 - 16:33 (UTC)

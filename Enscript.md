@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Enscript](index "Enscript"))  
 
 Categories: [Syntax](offline_stub "Category:Syntax")[DayZ: Scripting](offline_stub "Category:DayZ: Scripting")
@@ -7,7 +5,7 @@ Categories: [Syntax](offline_stub "Category:Syntax")[DayZ: Scripting](offline_st
 **Enforce Script** is the language that is used by the [Enfusion](Enfusion "Enfusion") engine first introduced in [DayZ](offline_stub "Category:DayZ") Standalone.
 It is an Object-Oriented Scripting Language that works with objects and classes and is similar to the C# programming language.
 
-[![Arma Reforger](/wikidata/images/thumb/6/69/armareforger-symbol_black.png/48px-armareforger-symbol_black.png)](offline_stub "Arma Reforger")
+[![Arma Reforger](_wikidata_images_thumb_6_69_armareforger-symbol_black.png_48px-armareforger-symbol_black.png)](offline_stub "Arma Reforger")
 
 For Arma Reforger, see [Arma Reforger:Enforce Script Syntax](Arma_Reforger_Enforce_Script_Syntax "Arma Reforger:Enforce Script Syntax") and [Arma Reforger Scripting Tutorials](offline_stub "Category:Arma Reforger/Modding/Scripting/Tutorials").
 

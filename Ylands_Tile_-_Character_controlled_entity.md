@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character controlled entity](index "Ylands Tile - Character controlled entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Controlled Entity
 
-[![YlandsTile-77-get.png](/wikidata/images/7/7f/YlandsTile-77-get.png)](offline_stub)
+[![YlandsTile-77-get.png](_wikidata_images_7_7f_YlandsTile-77-get.png)](offline_stub)
 
-[![YlandsTile-77-set.png](/wikidata/images/b/b3/YlandsTile-77-set.png)](offline_stub)
+[![YlandsTile-77-set.png](_wikidata_images_b_b3_YlandsTile-77-set.png)](offline_stub)
 
 ```
 get controlledEntity(): YEntity;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [The Land xx class](index "The Land xx class"))  
 
 Categories: [ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[ArmA: Armed Assault: Terrain Editing](offline_stub "Category:ArmA: Armed Assault: Terrain Editing")
@@ -14,7 +12,7 @@ Destroyed Buildings that used the DestructEngine type will vaporise (dissappear)
 
 The class needs to be called Land_*xxx* for ruins to work.
 
-[![Armed Assault](/wikidata/images/thumb/e/ef/Logo_A1_black.png/48px-Logo_A1_black.png)](offline_stub "Armed Assault")
+[![Armed Assault](_wikidata_images_thumb_e_ef_Logo_A1_black.png_48px-Logo_A1_black.png)](offline_stub "Armed Assault")
 
 The class needs to be called Land_*xxx* for building animations to work in Armed Assault; this is not true for later titles. See the *How to ensure doors are working* for more information.
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -39,7 +37,7 @@ See also:
 [3.JgKp James](offline_stub "User:3.JgKp James") - [c](offline_stub "Special:Contributions/3.JgKp James")
 :   Posted on Nov 13, 2017 - 15:14 (UTC)
 :   visibleMap does not work in all cases where a map might be part of a dialog like in a uav terminal or in a artillery computer dialog.
-    Some of these cases can be covered with an [addMissionEventHandler](addMissionEventHandler "addMissionEventHandler") of type ["Map"](Arma_3__Mission_Event_Handlers#Map "Arma 3: Mission Event Handlers").
+    Some of these cases can be covered with an [addMissionEventHandler](addMissionEventHandler "addMissionEventHandler") of type ["Map"](Arma_3__Mission_Event_Handlers#map-arma-3-mission-event-handlers).
     Just use the two magic variables 'mapIsOpened' and 'mapIsForced'. Skeleton might look something like:
 
     // update marker as long as map is open (works for UAV stations as well)

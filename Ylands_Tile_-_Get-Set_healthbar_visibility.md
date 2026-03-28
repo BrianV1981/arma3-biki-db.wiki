@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set healthbar visibility](index "Ylands Tile - Get-Set healthbar visibility"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Health Bar Visiblity
 
-[![YlandsTile-727-get.png](/wikidata/images/2/26/YlandsTile-727-get.png)](offline_stub)
+[![YlandsTile-727-get.png](_wikidata_images_2_26_YlandsTile-727-get.png)](offline_stub)
 
-[![YlandsTile-727-set.png](/wikidata/images/a/ae/YlandsTile-727-set.png)](offline_stub)
+[![YlandsTile-727-set.png](_wikidata_images_a_ae_YlandsTile-727-set.png)](offline_stub)
 
 ```
 get healthBarVisiblility(): YNameplateHealthbarVisibility;

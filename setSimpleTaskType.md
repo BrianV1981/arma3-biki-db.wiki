@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Attach type to the simple task. See [Default Task Types](Arma_3_Tasks_Overhaul#Default_Task_Types:_Actions "Arma 3 Tasks Overhaul").
+:   Attach type to the simple task. See [Default Task Types](Arma_3_Tasks_Overhaul#default-task-types-actions-arma-3-tasks-overhaul).
 
 Groups:
 :   [Briefing](offline_stub "Category:Command Group: Briefing")
@@ -32,7 +30,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [taskType](taskType "taskType") [currentTask](currentTask "currentTask") [setSimpleTaskCustomData](setSimpleTaskCustomData "setSimpleTaskCustomData") [taskCustomData](taskCustomData "taskCustomData") [Default Task Types](Arma_3_Tasks_Overhaul#Default_Task_Types:_Actions "Arma 3 Tasks Overhaul")
+:   [taskType](taskType "taskType") [currentTask](currentTask "currentTask") [setSimpleTaskCustomData](setSimpleTaskCustomData "setSimpleTaskCustomData") [taskCustomData](taskCustomData "taskCustomData") [Default Task Types](Arma_3_Tasks_Overhaul#default-task-types-actions-arma-3-tasks-overhaul)
 
 ### Notes
 

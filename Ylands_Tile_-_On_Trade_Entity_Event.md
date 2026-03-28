@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Trade Entity Event](index "Ylands Tile - On Trade Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

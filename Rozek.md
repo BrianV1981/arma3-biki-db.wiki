@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
-
 (Redirected from [Rozek](index "Rozek"))
 
-[![OFP CWC Fcover.jpg](/wikidata/images/thumb/8/8e/OFP_CWC_Fcover.jpg/25px-OFP_CWC_Fcover.jpg)](offline_stub)
+[![OFP CWC Fcover.jpg](_wikidata_images_thumb_8_8e_OFP_CWC_Fcover.jpg_25px-OFP_CWC_Fcover.jpg)](offline_stub)
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/50px-Logo_A0.png)](offline_stub) OFP/Arma veteran since 2001.
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_50px-Logo_A0.png)](offline_stub) OFP/Arma veteran since 2001.
 
 * [OFP/ACWA - facts | myths | findings | experiments | prototypes | tutorials | protection](https://forums.bohemia.net/forums/topic/177209-ofpacwa-facts-myths-findings-experiments-prototypes-tutorials-protection/)
 
 #### Addons | Mods
 
-* [![silentwar mini1.png](/wikidata/images/thumb/c/c8/silentwar_mini1.png/25px-silentwar_mini1.png)](offline_stub)
+* [![silentwar mini1.png](_wikidata_images_thumb_c_c8_silentwar_mini1.png_25px-silentwar_mini1.png)](offline_stub)
 
   [SILENT WAR](SILENT_WAR "SILENT WAR")
   + creator
@@ -25,15 +23,15 @@ From Bohemia Interactive Community
 
 #### Clans | Communities
 
-* [![logoecred.png](/wikidata/images/thumb/a/af/logoecred.png/25px-logoecred.png)](offline_stub)
+* [![logoecred.png](_wikidata_images_thumb_a_af_logoecred.png_25px-logoecred.png)](offline_stub)
 
   [[EC] Elite Corps](Elite_Corps "Elite Corps")
   + manager
-* [![minipfc.png](/wikidata/images/thumb/a/ae/minipfc.png/25px-minipfc.png)](offline_stub)
+* [![minipfc.png](_wikidata_images_thumb_a_ae_minipfc.png_25px-minipfc.png)](offline_stub)
 
   [[PFC] Polish Flashpoint Community](Polish_Flashpoint_Community "Polish Flashpoint Community")
   + co-founder
-* [![ofp-info-favicon.png](/wikidata/images/thumb/e/e0/ofp-info-favicon.png/25px-ofp-info-favicon.png)](offline_stub)
+* [![ofp-info-favicon.png](_wikidata_images_thumb_e_e0_ofp-info-favicon.png_25px-ofp-info-favicon.png)](offline_stub)
 
   [OFP.info 2.0](OFP.INFO "OFP.INFO")
   + co-creator

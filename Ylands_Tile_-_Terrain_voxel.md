@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Terrain voxel](index "Ylands Tile - Terrain voxel"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

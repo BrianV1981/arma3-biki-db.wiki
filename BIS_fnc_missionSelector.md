@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
 
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -24,7 +22,7 @@ Syntax:
 
 Parameters:
 :   area: [Array](Array "Array") of [Number](Number "Number") - (Optional, default [100,100]) used to determine map's zoom, format [width, height]
-:   mapCenter: [Position2D](Position#Introduction "Position") - (Optional, default [0,0]) center position where the map camera will be positioned
+:   mapCenter: [Position2D](Position#introduction-position) - (Optional, default [0,0]) center position where the map camera will be positioned
 :   missionsArray: [Array](Array "Array") - (Optional, default []) list of selectable missions and their parameters, to format [pos, text, tooltip, picture, code]:
 
     * pos: [Array](Array "Array") - where the clickable marker will be placed

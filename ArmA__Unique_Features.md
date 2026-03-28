@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Unique Features](index "ArmA: Unique Features"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
@@ -33,7 +31,7 @@ What makes [Armed Assault](offline_stub "Category:ArmA: Armed Assault") unique? 
 **Multiplayer**
 
 * [ArmA Warfare](ArmA__Armed_Assault__Warfare_1.1 "ArmA: Armed Assault: Warfare/1.1") - first person strategy, multiplayer combat over the entire island
-* [Join In Progress](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") - Join multiplayer games while they're in progress.
+* [Join In Progress](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) - Join multiplayer games while they're in progress.
 * Support for large scale battles.
 * Gamespy in-game server browser technology
 * Built in voice over net with bandwidth usage balancing

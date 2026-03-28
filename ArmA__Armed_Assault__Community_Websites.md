@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Community Websites](offline_stub "Category:ArmA: Armed Assault: Community Websites")
 
 If you wish to list your Armed Assault **HomePage**, please add it to this article in alphabetical order. Your home page must contain at least *some* [Armed Assault](offline_stub "Category:ArmA: Armed Assault") information.

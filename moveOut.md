@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -16,14 +14,14 @@ Description:
 
     * Works for both AI and player entities
     * AI unit gets back in - unless is under player command or combined with other sqf commands ([orderGetIn](orderGetIn "orderGetIn") false, [allowGetIn](allowGetIn "allowGetIn") false or [leaveVehicle](leaveVehicle "leaveVehicle"))
-    * Respects the vehicle's lock state (same as [action "Eject"](Arma_3__Actions#Eject "Arma 3: Actions")) - unlike [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut"). It will work for [player](player "player") entities regardless though
-    * Still executes when the vehicle is moving/flying (same as [action "Eject"](Arma_3__Actions#Eject "Arma 3: Actions")) - unlike [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut")
-    * Without vehicle's position's get out animation - unlike [action eject](Arma_3__Actions#Eject "Arma 3: Actions"), [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut")
-    * Immediately - unlike [action eject](Arma_3__Actions#Eject "Arma 3: Actions"), [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut")
-    * Works also on dead units (same as [action "Eject"](Arma_3__Actions#Eject "Arma 3: Actions") (but one after another)) - unlike [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut")
+    * Respects the vehicle's lock state (same as [action "Eject"](Arma_3__Actions#eject-arma-3-actions)) - unlike [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut"). It will work for [player](player "player") entities regardless though
+    * Still executes when the vehicle is moving/flying (same as [action "Eject"](Arma_3__Actions#eject-arma-3-actions)) - unlike [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut")
+    * Without vehicle's position's get out animation - unlike [action eject](Arma_3__Actions#eject-arma-3-actions), [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut")
+    * Immediately - unlike [action eject](Arma_3__Actions#eject-arma-3-actions), [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut")
+    * Works also on dead units (same as [action "Eject"](Arma_3__Actions#eject-arma-3-actions) (but one after another)) - unlike [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut")
     * Does not work for UAV crew
     * Does not work for [remoteControlled](remoteControl "remoteControl") units
-    * Works on [unconscious](setUnconscious "setUnconscious") (same as [action "Eject"](Arma_3__Actions#Eject "Arma 3: Actions") (but one after another)) - unlike [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut") (unless AI under player command)
+    * Works on [unconscious](setUnconscious "setUnconscious") (same as [action "Eject"](Arma_3__Actions#eject-arma-3-actions) (but one after another)) - unlike [doGetOut](doGetOut "doGetOut"), [commandGetOut](commandGetOut "commandGetOut") (unless AI under player command)
 
 Groups:
 :   [Unit Control](offline_stub "Category:Command Group: Unit Control")
@@ -78,7 +76,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   ["Eject" action](Arma_3__Actions#Eject "Arma 3: Actions") [doGetOut](doGetOut "doGetOut") [commandGetOut](commandGetOut "commandGetOut") [leaveVehicle](leaveVehicle "leaveVehicle") [moveInDriver](moveInDriver "moveInDriver") [moveInGunner](moveInGunner "moveInGunner") [moveInCommander](moveInCommander "moveInCommander") [moveInTurret](moveInTurret "moveInTurret") [moveInCargo](moveInCargo "moveInCargo") [isTurnedOut](isTurnedOut "isTurnedOut")
+:   ["Eject" action](Arma_3__Actions#eject-arma-3-actions) [doGetOut](doGetOut "doGetOut") [commandGetOut](commandGetOut "commandGetOut") [leaveVehicle](leaveVehicle "leaveVehicle") [moveInDriver](moveInDriver "moveInDriver") [moveInGunner](moveInGunner "moveInGunner") [moveInCommander](moveInCommander "moveInCommander") [moveInTurret](moveInTurret "moveInTurret") [moveInCargo](moveInCargo "moveInCargo") [isTurnedOut](isTurnedOut "isTurnedOut")
 
 ### Notes
 

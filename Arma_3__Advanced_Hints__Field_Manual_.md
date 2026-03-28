@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![example](/wikidata/images/thumb/1/15/Arma_3_advHint_1.PNG/180px-Arma_3_advHint_1.PNG)](offline_stub "example")
+[![example](_wikidata_images_thumb_1_15_Arma_3_advHint_1.PNG_180px-Arma_3_advHint_1.PNG)](offline_stub "example")
 
 Advanced hints are system of educative/informative hints. There are two place where you can see these hints:
 
@@ -14,13 +12,13 @@ Specifications:
 * There is a set of default advanced hints in the game. Players are able to add own hints.
 * Hints can be related only to a mission, campaign or the whole game. Hints related to any mission/campaign are not accessible in other missions/campaigns.
 * Showing of advanced hints in mission can be disabled by player in game options.
-* If player creates its own hint in config, this hint is added into Field Manual automatically (hint just needs to be defined in the right class, see [Config definition](Arma_3_Advanced_Hints__Field_Manual_#Config "Arma 3 Advanced Hints (Field Manual)"))
+* If player creates its own hint in config, this hint is added into Field Manual automatically (hint just needs to be defined in the right class, see [Config definition](Arma_3_Advanced_Hints__Field_Manual_#config-arma-3-advanced-hints-field-manual)"))
 
 ## Calling of hint in mission
 
 * Simple function triggered by the designer at any needed point in the mission flow
 * Syntax: [classes, duration1, condition1, duration2, condition2, showing, onlyFullHint, onlyOnce, Sound] <call> <BIS_fnc_advHint>; where:
-  + **Classes** - [Array] in format [main class, class] or [main class, class, sub-class]. Main class, class and sub-class are classes in a config (see [Config definition](Arma_3__Advanced_Hints__Field_Manual_#Config "Arma 3: Advanced Hints (Field Manual)") part) that includes title, image, description text possibly including keybinds (html formatted); required parameter
+  + **Classes** - [Array] in format [main class, class] or [main class, class, sub-class]. Main class, class and sub-class are classes in a config (see [Config definition](Arma_3__Advanced_Hints__Field_Manual_#config-arma-3-advanced-hints-field-manual)") part) that includes title, image, description text possibly including keybinds (html formatted); required parameter
   + **Duration1** - [Number] An amount of time the SHORT version of hint is shown; optional - default 15 s
   + **Condition1** - [String] A condition that hide the SHORT version of hint when becomes true; optional - default nothing
   + **Duration2** - [Number] An amount of time the FULL version of hint is shown; optional - default 35 s

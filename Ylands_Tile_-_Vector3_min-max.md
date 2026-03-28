@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 min-max](index "Ylands Tile - Vector3 min-max"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Max(A, B)
 
-[![YlandsTile-151.png](/wikidata/images/a/a2/YlandsTile-151.png)](offline_stub)
+[![YlandsTile-151.png](_wikidata_images_a_a2_YlandsTile-151.png)](offline_stub)
 
 ```
 static max(a: YVector3, b: YVector3): YVector3;

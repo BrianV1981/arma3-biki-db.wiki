@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Patches & Updates](offline_stub "Category:Arma 2: Patches & Updates")
 
 ### ARMA 2 UPDATE 1.05
@@ -22,7 +20,7 @@ This free update is sponsored by Sprocket <http://www.sprocketidea.com/>, the on
 
 <http://FSBservers.com> (HTTP United States)
 
-[ftp://FSBservers.com](ftp://fsbservers.com/Patches/ArmA2/ARMA2Update_105.zip) (FTP United States)
+[ftp://FSBservers.com](ftp___fsbservers.com_Patches_ArmA2_ARMA2Update_105.zip) (FTP United States)
 
 <http://games.tiscali.cz/news/news.asp?id=35222&r=top> (Games Tiscali, Czech Rep.)
 

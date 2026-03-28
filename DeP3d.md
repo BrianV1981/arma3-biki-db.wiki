@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Mikero Tools](offline_stub "Category:Mikero Tools")
 
 DeP3d Version 1.xx by Mikero

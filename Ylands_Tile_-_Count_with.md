@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Count with](index "Ylands Tile - Count with"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

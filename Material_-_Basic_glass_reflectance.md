@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ### Simple glass with enviromental reflection
 
 [Static Environmental Reflections](Static_Environmental_Reflections "Static Environmental Reflections")

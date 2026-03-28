@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Color new](index "Ylands Tile - Color new"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Color(Red, Green, Blue, Alpha)
 
-[![YlandsTile-562.png](/wikidata/images/4/46/YlandsTile-562.png)](offline_stub)
+[![YlandsTile-562.png](_wikidata_images_4_46_YlandsTile-562.png)](offline_stub)
 
 ```
 static create(r: number, g: number, b: number, a: number): YColor;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 Hover & click on the images for description
@@ -23,10 +21,10 @@ Syntax:
 
 Parameters:
 :   object: [Object](Object "Object")
-:   worldPosition: [PositionAGL](Position#PositionAGL "Position") or [Position2D](Position#Introduction "Position")
+:   worldPosition: [PositionAGL](Position#positionagl-position) or [Position2D](Position#introduction-position)
 
 Return Value:
-:   [PositionRelative](Position#PositionRelative "Position")
+:   [PositionRelative](Position#positionrelative-position)
 
 ### Examples
 

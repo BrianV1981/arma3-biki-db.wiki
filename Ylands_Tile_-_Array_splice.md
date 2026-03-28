@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array splice](index "Ylands Tile - Array splice"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Splice(Array, Index, Count)
 
-[![YlandsTile-198.png](/wikidata/images/c/c7/YlandsTile-198.png)](offline_stub)
+[![YlandsTile-198.png](_wikidata_images_c_c7_YlandsTile-198.png)](offline_stub)
 
 ```
 splice(index: number, count: number): void;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
@@ -23,7 +21,7 @@ Syntax:
 Parameters:
 :   source: [Object](Object "Object") or [Position](Position "Position") - live feed source
 :   target: [Object](Object "Object") or [Position](Position "Position") - live feed target
-:   receiver: [Object](Object "Object") - player that will see the feed - if not [local](Multiplayer_Scripting#Locality "Multiplayer Scripting"), function will do nothing
+:   receiver: [Object](Object "Object") - player that will see the feed - if not [local](Multiplayer_Scripting#locality-multiplayer-scripting), function will do nothing
 :   effect: [Number](Number "Number") - (Optional, default 0) live feed effect. Can be one of:
 
     * -1: reset

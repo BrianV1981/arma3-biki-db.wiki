@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get logic storage](index "Ylands Tile - Get logic storage"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Instructions](offline_stub "Category:Instructions")[Ylands 0.12](offline_stub "Category:Ylands 0.12")

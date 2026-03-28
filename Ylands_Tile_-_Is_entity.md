@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Is entity](index "Ylands Tile - Is entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Is Entity(Entity)
 
-[![YlandsTile-270.png](/wikidata/images/0/06/YlandsTile-270.png)](offline_stub)
+[![YlandsTile-270.png](_wikidata_images_0_06_YlandsTile-270.png)](offline_stub)
 
 ```
 static is(entity: YEntity): boolean;

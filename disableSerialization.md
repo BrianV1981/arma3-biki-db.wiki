@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -11,11 +9,11 @@ Description:
 
     ⓘ
 
-    See [Namespace serialization](Namespace#Namespace_serialization "Namespace") for more information.
+    See [Namespace serialization](Namespace#namespace-serialization-namespace) for more information.
 
     ⚠
 
-    **In Arma 2** and up to a certain version of Arma 3, giving a [Display](Display "Display") or [Control](Control "Control") to [spawned](spawn "spawn") code would raise an error due to the usage of the then non-serializable [_this](Magic_Variables#this "Magic Variables") variable. Using disableSerialization or [uiNamespace](uiNamespace "uiNamespace") wouldn't help; the trick here is to pass the argument inside an array:
+    **In Arma 2** and up to a certain version of Arma 3, giving a [Display](Display "Display") or [Control](Control "Control") to [spawned](spawn "spawn") code would raise an error due to the usage of the then non-serializable [_this](Magic_Variables#this-magic-variables) variable. Using disableSerialization or [uiNamespace](uiNamespace "uiNamespace") wouldn't help; the trick here is to pass the argument inside an array:
 
     _display [=](a___b) <findDisplay> 46;
     _display <spawn> { <hint> <str> [_this](Magic_Variables#this); }; // would raise a serialization error
@@ -56,7 +54,7 @@ See also:
     0 <spawn> { disableSerialization; <waitUntil> { <false> }; <hint> "Game was loaded!";};
 
     Works for all possible load types - loading user save, loading autosave and resuming mission from main menu.
-    Use with caution, as it creates an infinite loop, having impact at overall [scripting time](Code_Optimisation#Threads "Code Optimisation").
+    Use with caution, as it creates an infinite loop, having impact at overall [scripting time](Code_Optimisation#threads-code-optimisation).
 
 [Killzone_Kid](offline_stub "User:Killzone Kid") - [c](offline_stub "Special:Contributions/Killzone Kid")
 :   Posted on Oct 23, 2013 - 02:57 (UTC)

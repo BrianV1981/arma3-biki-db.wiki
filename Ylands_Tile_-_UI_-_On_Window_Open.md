@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - UI - On Window Open](index "Ylands Tile - UI - On Window Open"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Events](offline_stub "Category:Events")[Ylands 0.14](offline_stub "Category:Ylands 0.14")

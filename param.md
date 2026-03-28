@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Extracts a single value with given index from input argument, similar to [BIS_fnc_param](BIS_fnc_param "BIS fnc param"). When used without argument, as shown in main syntax, internal variable [_this](Magic_Variables#this "Magic Variables"), which is usually available inside functions and event handlers, is used as argument. If input argument is not an array, it will be converted to 1 element array.
+:   Extracts a single value with given index from input argument, similar to [BIS_fnc_param](BIS_fnc_param "BIS fnc param"). When used without argument, as shown in main syntax, internal variable [_this](Magic_Variables#this-magic-variables), which is usually available inside functions and event handlers, is used as argument. If input argument is not an array, it will be converted to 1 element array.
       
       
     If extracted item of input with given index is undefined, of the wrong type or of the wrong length (if the item is an array), default value is used instead. Since Arma 3 v1.54, onscreen errors are displayed for when the input is of the wrong type or size.

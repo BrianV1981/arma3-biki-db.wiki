@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 Hover & click on the images for description
@@ -11,7 +9,7 @@ Description:
 
     ⚠
 
-    Unlike [inAreaArray](inAreaArray "inAreaArray"), all positions sent to this command are treated as [PositionASL](Position#PositionASL "Position") but the center as [PositionAGL](PositionAGL "PositionAGL").
+    Unlike [inAreaArray](inAreaArray "inAreaArray"), all positions sent to this command are treated as [PositionASL](Position#positionasl-position) but the center as [PositionAGL](PositionAGL "PositionAGL").
 
     ⚠
 

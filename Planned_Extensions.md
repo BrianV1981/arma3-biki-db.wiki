@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Maintenance](offline_stub "Category:Maintenance")
 
 🕖

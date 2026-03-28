@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Eden Editor: Markers](index "Eden Editor: Markers"))  
 
 Category: [Eden Editor: Asset Types](offline_stub "Category:Eden Editor: Asset Types")
@@ -10,7 +8,7 @@ A marker is an image shown on the player's map. It is visible to every player, a
 
 A marker can be an **icon**. It is a single image which has a constant size on the screen when zooming the map in and out. When you set its text, it will be shown on its right side. It is used to mark points of interest, like an enemy base or an insertion point.
 
-[![3den marker icon.jpg](/wikidata/images/7/75/3den_marker_icon.jpg)](offline_stub)
+[![3den marker icon.jpg](_wikidata_images_7_75_3den_marker_icon.jpg)](offline_stub)
 
 ## Area Markers
 
@@ -19,7 +17,7 @@ Similarly to trigger areas, the marker area can also be edited using the [area s
 
 The area is always shown, but by default you cannot interact with it. However, when the marker is selected, you can drag it by its area as well.
 
-[![3den marker area.gif](/wikidata/images/2/23/3den_marker_area.gif)](offline_stub)
+[![3den marker area.gif](_wikidata_images_2_23_3den_marker_area.gif)](offline_stub)
 
 Markers are a powerful tool for explaining your intentions to the player with little or no text. Do not forget to use them while designing your scenario.
 
@@ -31,7 +29,7 @@ Markers are a powerful tool for explaining your intentions to the player with li
 | **Type** | Type | Icon texture. | itemClass | [String](String "String") | [markerType](markerType "markerType") |
 | **Variable Name** | Init | Unique system name. Can contain any characters. The name is not case sensitive, so 'someName' and 'SOMENAME' are treated as the same variables. | markerName | [String](String "String") | [createMarker](createMarker "createMarker") |
 | **Text** | Init | Text displayed right from the marker. | text | [String](String "String") | [markerText](markerText "markerText") |
-| **Position** | Transformation | World coordinates in meters. X goes from West to East and Y from South to North. | position | [Position3D](Position#Introduction "Position") | [markerPos](markerPos "markerPos") |
+| **Position** | Transformation | World coordinates in meters. X goes from West to East and Y from South to North. | position | [Position3D](Position#introduction-position) | [markerPos](markerPos "markerPos") |
 | **Size** | Transformation | Marker A and B size. | size2 | [Array](Array "Array") | [markerSize](markerSize "markerSize") |
 | **Rotation** | Transformation | Rotation in degrees. | rotation | [Number](Number "Number") | [markerDir](markerDir "markerDir") |
 | **Shape** | Style | Marker shape. The marker has to be created as shape marker, for this use "" empty string as class name with [create3DENEntity](create3DENEntity "create3DENEntity"), this will create rectangular marker. Available options:   * 0 - rectangle * 1 - ellipse | markerType | [Number](Number "Number") | [markerShape](markerShape "markerShape") |

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Mars: Locations](offline_stub "Category:Take On Mars: Locations")
 
 **Mars Yard** is a training and testing ground for landers and rovers the player creates. It simulates Mars terrain and really test the equipment out, there is a difference in temperature and gravity since it is on Earth though.

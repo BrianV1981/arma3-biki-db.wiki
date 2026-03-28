@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 Hover & click on the images for description
@@ -18,7 +16,7 @@ Syntax:
 :   serverCommandExecutable command
 
 Parameters:
-:   command: [String](String "String") - see [Multiplayer Server Commands](Multiplayer_Server_Commands#Commands "Multiplayer Server Commands") for all available commands
+:   command: [String](String "String") - see [Multiplayer Server Commands](Multiplayer_Server_Commands#commands-multiplayer-server-commands) for all available commands
 
 Return Value:
 :   [Boolean](Boolean "Boolean")

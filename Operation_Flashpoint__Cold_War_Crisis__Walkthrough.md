@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Walkthroughs](offline_stub "Category:Operation Flashpoint: Walkthroughs")
 
 Spoiler Warning

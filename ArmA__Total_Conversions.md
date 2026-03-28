@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Total Conversions](index "ArmA: Total Conversions"))  
 
 Category: [ArmA: Armed Assault: Total Conversions](offline_stub "Category:ArmA: Armed Assault: Total Conversions")

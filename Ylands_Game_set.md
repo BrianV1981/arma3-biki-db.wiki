@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game set](index "Ylands Game set"))  
 
 Category: [Script: How To](offline_stub "Category:Script: How To")
@@ -53,10 +51,10 @@ All games to be included in a set need to be added to the set "locally" and then
 * Publish (or update) the game onto Workshop.
 * Open the Game set manager and observe the published game in the list without "Added locally" note.
 
-* [![Game set manager](/wikidata/images/thumb/6/62/Ylands-Game-set-1.png/120px-Ylands-Game-set-1.png)](offline_stub "Game set manager")
+* [![Game set manager](_wikidata_images_thumb_6_62_Ylands-Game-set-1.png_120px-Ylands-Game-set-1.png)](offline_stub "Game set manager")
 
   Game set manager
-* [![Game set manager](/wikidata/images/thumb/6/68/Ylands-Game-set-2.png/120px-Ylands-Game-set-2.png)](offline_stub "Game set manager")
+* [![Game set manager](_wikidata_images_thumb_6_68_Ylands-Game-set-2.png_120px-Ylands-Game-set-2.png)](offline_stub "Game set manager")
 
   Game set manager
 
@@ -70,7 +68,7 @@ In order to remove the game from a set, it have to be removed "locally" and then
 * [**Export the game**](Ylands_Game_export "Ylands:Game export").
 * Update the game onto Workshop.
 
-* [![Game set manager](/wikidata/images/thumb/8/81/Ylands-Game-set-3.png/120px-Ylands-Game-set-3.png)](offline_stub "Game set manager")
+* [![Game set manager](_wikidata_images_thumb_8_81_Ylands-Game-set-3.png_120px-Ylands-Game-set-3.png)](offline_stub "Game set manager")
 
   Game set manager
 
@@ -90,10 +88,10 @@ All games used in a Game set can share same [**Storage**](Ylands_Persistent_Stor
 * Storage variables will become available in Visual scripting under Variables -> Game set category.
 * Game storage variables can be used in same way as entity storage variables, but in this case the owner always have to be a player.
 
-* [![Game set storage](/wikidata/images/thumb/a/a4/Ylands-Game-set-Storage-1.png/120px-Ylands-Game-set-Storage-1.png)](offline_stub "Game set storage")
+* [![Game set storage](_wikidata_images_thumb_a_a4_Ylands-Game-set-Storage-1.png_120px-Ylands-Game-set-Storage-1.png)](offline_stub "Game set storage")
 
   Game set storage
-* [![Game set variables](/wikidata/images/thumb/3/3e/Ylands-Game-set-Storage-2.png/120px-Ylands-Game-set-Storage-2.png)](offline_stub "Game set variables")
+* [![Game set variables](_wikidata_images_thumb_3_3e_Ylands-Game-set-Storage-2.png_120px-Ylands-Game-set-Storage-2.png)](offline_stub "Game set variables")
 
   Game set variables
 
@@ -105,13 +103,13 @@ All games used in a Game set can share same [**Storage**](Ylands_Persistent_Stor
   + Dispatch game session - This instruction will dispatch players to reserved session.
 * To obtain [**Game ID**](Ylands_Change_Game_ID "Ylands:Change Game ID") (Guid) open the Game set and click **Get ID** button.
 
-* [![Instructions](/wikidata/images/thumb/2/2e/Ylands-Game-set-session-1.png/120px-Ylands-Game-set-session-1.png)](offline_stub "Instructions")
+* [![Instructions](_wikidata_images_thumb_2_2e_Ylands-Game-set-session-1.png_120px-Ylands-Game-set-session-1.png)](offline_stub "Instructions")
 
   Instructions
-* [![Example](/wikidata/images/thumb/3/30/Ylands-Game-set-session-2.png/120px-Ylands-Game-set-session-2.png)](offline_stub "Example")
+* [![Example](_wikidata_images_thumb_3_30_Ylands-Game-set-session-2.png_120px-Ylands-Game-set-session-2.png)](offline_stub "Example")
 
   Example
-* [![Obtain game ID](/wikidata/images/thumb/1/1d/Ylands-Game-set-session-3.png/120px-Ylands-Game-set-session-3.png)](offline_stub "Obtain game ID")
+* [![Obtain game ID](_wikidata_images_thumb_1_1d_Ylands-Game-set-session-3.png_120px-Ylands-Game-set-session-3.png)](offline_stub "Obtain game ID")
 
   Obtain game ID
 

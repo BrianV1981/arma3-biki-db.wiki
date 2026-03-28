@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 | Arma 3 Assets | |
@@ -445,7 +443,7 @@ Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Edi
 | [arma3-icon b c small khk.png](offline_stub) | **UGV_02_Science_backpack_base_F** | *Bag* |  |
 | [arma3-icon b c small khk.png](offline_stub) | **Weapon_Bag_Base** | *Bag* |  |
 
-Generated in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 14:51, 10 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 14:51, 10 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

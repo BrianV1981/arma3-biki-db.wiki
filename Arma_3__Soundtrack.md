@@ -1,9 +1,7 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3](offline_stub "Category:Arma 3")
 
 Owners of **Digital Deluxe**, **Extended** and **Supporter Edition** of the game have all tracks accessible as MP3 files in the **Bonus folder**
-(by default *C:\Program Files (x86)\Steam\SteamApps\common\Arma 3\Bonus*). See also [Arma 3: Getting Started - Editions](Arma_3__Getting_Started#Editions "Arma 3: Getting Started") for a description of the currently-available editions.
+(by default *C:\Program Files (x86)\Steam\SteamApps\common\Arma 3\Bonus*). See also [Arma 3: Getting Started - Editions](Arma_3__Getting_Started#editions-arma-3-getting-started) for a description of the currently-available editions.
 
 ⓘ
 

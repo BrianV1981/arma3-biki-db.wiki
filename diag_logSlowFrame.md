@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")
 
 Hover & click on the images for description
 
@@ -15,7 +13,7 @@ Description:
 
     ⚠
 
-    This command is not implemented in **Arma 3** builds. [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") Use [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") with **toFile** parameter instead. Or [admin chat commands](Multiplayer_Server_Commands#Performance_profiling "Multiplayer Server Commands") for server side captures.
+    This command is not implemented in **Arma 3** builds. [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") Use [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") with **toFile** parameter instead. Or [admin chat commands](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands) for server side captures.
 
 Groups:
 :   [Diagnostic](offline_stub "Category:Command Group: Diagnostic")
@@ -40,7 +38,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [Performance Profiling](Performance_Profiling "Performance Profiling") [diag_captureFrame](diag_captureFrame "diag captureFrame") [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") [diag_captureFrameToFile](diag_captureFrameToFile "diag captureFrameToFile") [Admin chat commands](Multiplayer_Server_Commands#Performance_Profiling "Multiplayer Server Commands")
+:   [Performance Profiling](Performance_Profiling "Performance Profiling") [diag_captureFrame](diag_captureFrame "diag captureFrame") [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") [diag_captureFrameToFile](diag_captureFrameToFile "diag captureFrameToFile") [Admin chat commands](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands)
 
 ### Notes
 

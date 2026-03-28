@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
 Actions are engine operations used by [Menu Bar](Eden_Editor__Menu_Bar "Eden Editor: Menu Bar") and are available for scripting.

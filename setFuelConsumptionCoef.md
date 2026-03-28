@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Sets the fuel consumption coefficient, which is a multiplier of the [fuel consumption rate](CfgVehicles_Config_Reference#fuelConsumptionRate "CfgVehicles Config Reference") in config. It doesn't affect fuel leakage or refueling.
+:   Sets the fuel consumption coefficient, which is a multiplier of the [fuel consumption rate](CfgVehicles_Config_Reference#fuelconsumptionrate-cfgvehicles-config-reference) in config. It doesn't affect fuel leakage or refueling.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")

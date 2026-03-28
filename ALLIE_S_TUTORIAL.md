@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ALLIE'S TUTORIAL](index "ALLIE'S TUTORIAL"))  
 
 Category: [ArmA: Armed Assault: Tutorials](Category_ArmA__Armed_Assault__Tutorials "Category:ArmA: Armed Assault: Tutorials")

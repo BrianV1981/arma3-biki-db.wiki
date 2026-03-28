@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands New UI](index "Ylands New UI"))
 
 Now UI now is more convenient and less confusing.

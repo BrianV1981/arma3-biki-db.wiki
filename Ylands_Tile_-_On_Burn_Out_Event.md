@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Burn Out Event](index "Ylands Tile - On Burn Out Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Burn Out
 
-[![YlandsTile-403.png](/wikidata/images/8/88/YlandsTile-403.png)](offline_stub)
+[![YlandsTile-403.png](_wikidata_images_8_88_YlandsTile-403.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when an **entity** **burns out** to a next state.
 
 ## On Burn Out
 
-[![YlandsTile-457.png](/wikidata/images/b/bb/YlandsTile-457.png)](offline_stub)
+[![YlandsTile-457.png](_wikidata_images_b_bb_YlandsTile-457.png)](offline_stub)
 
 ### Availability
 

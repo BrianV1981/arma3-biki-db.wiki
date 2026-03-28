@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Merge Requests](offline_stub "Category:Merge Requests")[To-do](offline_stub "Category:To-do")[Startup Parameters](offline_stub "Category:Startup Parameters")
 
 ↘  
@@ -19,7 +17,7 @@ Disable procedural terrain generation.
 
 🚧
 
-**[TODO](offline_stub "Category:To-do"):** Disable procedural terrain generation, or [Starts with no world loaded](Arma_2__Startup_Parameters#Misc. "Arma 2: Startup Parameters") (Used for [Buldozer](Buldozer "Buldozer"))?
+**[TODO](offline_stub "Category:To-do"):** Disable procedural terrain generation, or [Starts with no world loaded](Arma_2__Startup_Parameters#misc-arma-2-startup-parameters) (Used for [Buldozer](Buldozer "Buldozer"))?
 
 ## Graphics
 

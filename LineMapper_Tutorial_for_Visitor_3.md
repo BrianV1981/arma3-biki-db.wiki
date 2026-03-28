@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Community Tools](offline_stub "Category:Community Tools")[Arma: Tutorials](offline_stub "Category:Arma: Tutorials")
 
 Basic steps so far:

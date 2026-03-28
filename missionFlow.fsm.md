@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [missionFlow.fsm](index "missionFlow.fsm"))
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
@@ -9,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   This function is automatically run in [post-init](Arma_3__Functions_Library#Attributes "Arma 3: Functions Library") by a [CfgFunctions](Arma_3__Functions_Library "Arma 3: Functions Library") declaration. If the mission contains a missionFlow.fsm file, it will be loaded, otherwise an empty, default one will be used.
+:   This function is automatically run in [post-init](Arma_3__Functions_Library#attributes-arma-3-functions-library) by a [CfgFunctions](Arma_3__Functions_Library "Arma 3: Functions Library") declaration. If the mission contains a missionFlow.fsm file, it will be loaded, otherwise an empty, default one will be used.
 
 Execution:
 :   [call](call "call")

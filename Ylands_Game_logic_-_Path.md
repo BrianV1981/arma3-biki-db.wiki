@@ -1,18 +1,16 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Path](index "Ylands Game logic - Path"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.14](offline_stub "Category:Ylands 0.14")
 
 # Description
 
-[![Icon](/wikidata/images/d/d7/Ylands_Path_Icon.png)](offline_stub "Icon")
+[![Icon](_wikidata_images_d_d7_Ylands_Path_Icon.png)](offline_stub "Icon")
 
 This game logic can be used to measure a distance (used with [Get Length Path](Ylands_Tile_-_Get_length_path "Ylands:Tile - Get length path") tile), define a string to align entities (used with the [Path Global Position](Ylands_Tile_-_Path_global_rotation-position "Ylands:Tile - Path global rotation-position") tile), obtaining the angles of a twisting rope (used with the [Path Global Rotation](Ylands_Tile_-_Path_global_rotation-position "Ylands:Tile - Path global rotation-position") tile), a route for an animated object (used with a [Position Animator](Ylands_Game_logic_-_Animator_position "Ylands:Game logic - Animator position")), rotation directions (used with a [Rotation Animator](Ylands_Game_logic_-_Animator_rotation "Ylands:Game logic - Animator rotation")), or an area to manipulate the terrain (used with [Terrain Volume](Ylands_Terrain_Volume "Ylands:Terrain Volume")).
 
 # Properties
 
-[![Properties](/wikidata/images/thumb/6/6c/Ylands_Path_Properties.png/400px-Ylands_Path_Properties.png)](offline_stub "Properties")
+[![Properties](_wikidata_images_thumb_6_6c_Ylands_Path_Properties.png_400px-Ylands_Path_Properties.png)](offline_stub "Properties")
 
 ### Position and Rotation
 
@@ -86,11 +84,11 @@ This is also available within Path Editing Mode.
 
 [Houp](https://ylands.com/community/profile/24-houp/) posted this on the [Ylands Forum](https://ylands.com/community/topic/28117-ropes-vs-bezier-curve/?do=findComment&comment=93346) for making ropes using a Path:
 
-[![Ylands Path Example 3.jpg](/wikidata/images/thumb/5/5c/Ylands_Path_Example_3.jpg/700px-Ylands_Path_Example_3.jpg)](offline_stub)
+[![Ylands Path Example 3.jpg](_wikidata_images_thumb_5_5c_Ylands_Path_Example_3.jpg_700px-Ylands_Path_Example_3.jpg)](offline_stub)
 
-[![Ylands Path Example 1.jpg](/wikidata/images/thumb/e/ef/Ylands_Path_Example_1.jpg/400px-Ylands_Path_Example_1.jpg)](offline_stub)
+[![Ylands Path Example 1.jpg](_wikidata_images_thumb_e_ef_Ylands_Path_Example_1.jpg_400px-Ylands_Path_Example_1.jpg)](offline_stub)
 
-[![Ylands Path Example 2.jpg](/wikidata/images/thumb/0/05/Ylands_Path_Example_2.jpg/400px-Ylands_Path_Example_2.jpg)](offline_stub)
+[![Ylands Path Example 2.jpg](_wikidata_images_thumb_0_05_Ylands_Path_Example_2.jpg_400px-Ylands_Path_Example_2.jpg)](offline_stub)
 
 # Notes
 

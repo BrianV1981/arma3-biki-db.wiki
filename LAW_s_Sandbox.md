@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [LAW](offline_stub "User:LAW")(Redirected from [LAW's Sandbox](index "LAW's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

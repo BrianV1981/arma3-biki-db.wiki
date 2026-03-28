@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Pick Entity Event](index "Ylands Tile - On Pick Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Pick Start
 
-[![YlandsTile-619.png](/wikidata/images/8/83/YlandsTile-619.png)](offline_stub)
+[![YlandsTile-619.png](_wikidata_images_8_83_YlandsTile-619.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when a player **picks up** the target entity.
 
 ## On Pick Start
 
-[![YlandsTile-620.png](/wikidata/images/6/68/YlandsTile-620.png)](offline_stub)
+[![YlandsTile-620.png](_wikidata_images_6_68_YlandsTile-620.png)](offline_stub)
 
 ### Availability
 

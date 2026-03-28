@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
 | Tactical Operation | |
@@ -13,7 +11,7 @@ Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:O
 | Version | **D**ana |
 | Web | [http://top1.bigames.info](http://top1.bigames.info/index_en.php) |
 
-[![TOP1](/wikidata/images/c/c1/Top1_banner.jpg)](offline_stub "TOP1")
+[![TOP1](_wikidata_images_c_c1_Top1_banner.jpg)](offline_stub "TOP1")
 
 # TOP1 - Tactical OPeration 1
 

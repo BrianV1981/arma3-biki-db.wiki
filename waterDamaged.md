@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Checks if the engine was water damaged. When a vehicle is  [Drowned](Arma_3__Mission_Event_Handlers#Drowned "Arma 3: Mission Event Handlers"), the engine gets water damaged and might need full repair either with [setDamage](setDamage "setDamage") or [setHitPointDamage](setHitPointDamage "setHitPointDamage") to be able to start.
+:   Checks if the engine was water damaged. When a vehicle is  [Drowned](Arma_3__Mission_Event_Handlers#drowned-arma-3-mission-event-handlers), the engine gets water damaged and might need full repair either with [setDamage](setDamage "setDamage") or [setHitPointDamage](setHitPointDamage "setHitPointDamage") to be able to start.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")

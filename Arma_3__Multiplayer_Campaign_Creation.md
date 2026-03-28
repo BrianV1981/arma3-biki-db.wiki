@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 A multiplayer campaign is a series of interconnected missions that follow a sequential order, creating a storyline that groups of players can enjoy together.
@@ -19,7 +17,7 @@ If new to creating missions, it is advised that you ignore concerns about disk s
 When you get more comfortable with how the file structure works, and have more confidence in your code, you can then move on to centralising common files.
 Debugging missions within the mod structure is much more annoying, especially if your code is more prone to bugs/errors.
 
-Be sure you structure your missions with multiplayer [locality](Multiplayer_Scripting#Locality "Multiplayer Scripting") in mind from the start.
+Be sure you structure your missions with multiplayer [locality](Multiplayer_Scripting#locality-multiplayer-scripting) in mind from the start.
 It is much more time-consuming to convert a single-player mission into a multiplayer mission.
 
 ### Mission Description.ext
@@ -39,7 +37,7 @@ These are important for the mission to flow from each mission in a multiplayer s
 Avoid lobbies so that the missions can flow from one to the next without hangups.
 If `skipLobby` is disabled, mission01 is finished, the game will bring up mission01's lobby again and will only move to mission02's lobby upon hitting the `Esc` key.
 
-This means that missions should be structured with [CfgRespawnInventory](Description.ext#CfgRespawnInventory "Description.ext") rather than using editor unit loadouts.
+This means that missions should be structured with [CfgRespawnInventory](Description.ext#cfgrespawninventory-descriptionext) rather than using editor unit loadouts.
 
 ## File Structure
 
@@ -265,7 +263,7 @@ Directory must not contain a leading \
 
 ## MPCampaign Display
 
-[![arma3-mpcampaigndisplayapex-example-filled.png](/wikidata/images/2/24/arma3-mpcampaigndisplayapex-example-filled.png)](offline_stub)
+[![arma3-mpcampaigndisplayapex-example-filled.png](_wikidata_images_2_24_arma3-mpcampaigndisplayapex-example-filled.png)](offline_stub)
 
 **Defining Values**
 

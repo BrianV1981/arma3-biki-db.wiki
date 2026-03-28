@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 Inheriting classes within the config is a concept that can easily go wrong.
@@ -13,7 +11,7 @@ The purpose of this document is to clarify the cause of some common errors and c
 
 This includes both the base game addons as well as user-made addons.
 
-* **Child configs** are the configs that are merged into the master config.bin during game load. The order in which they are added is defined by the requiredAddons array within each CfgPatches (see [Addon loading order](#Addon_loading_order) below).
+* **Child configs** are the configs that are merged into the master config.bin during game load. The order in which they are added is defined by the requiredAddons array within each CfgPatches (see [Addon loading order](#addon-loading-order) below).
 * CfgPatches is a necessary prerequisite for **all** child configs so that its addon name and required addons (if any) are known.
 * Missions and campaigns are not configs, as the pbo they are in may or may not contain a config. This makes them mission pbos or mission addons respectively.
 
@@ -34,7 +32,7 @@ However, unlike script variables, properties can only have number values, string
 
 Due to the hierarchical nature of the config, classes can have parent, child, and sibling classes.
 While the relationships between classes seem as though they should be rather straightforward, these terms can be used in the case of hierarchy and inheritance.
-We will cover these terms in the scope of inheritance further in [Basic Inheritance](#Basic_Inheritance), but in most cases, a child class refers to a *hierarchical* subclass, and a parent class refers to the base class from which a class inherits.
+We will cover these terms in the scope of inheritance further in [Basic Inheritance](#basic-inheritance), but in most cases, a child class refers to a *hierarchical* subclass, and a parent class refers to the base class from which a class inherits.
 
 ```
 class Isaac
@@ -145,7 +143,7 @@ Either method is stored, as written, in the master config, and either one achiev
 
 ⚠
 
-You will need to use [External Base Classes](#External_Base_Classes) syntax if the base class and base child class are not originally defined in the same config as the classes that are inheriting from them.
+You will need to use [External Base Classes](#external-base-classes) syntax if the base class and base child class are not originally defined in the same config as the classes that are inheriting from them.
 
 Because classes are also inherited like properties, it is possible to inherit from child classes that are defined previously in the same config.
 
@@ -233,7 +231,7 @@ In order to open the base class, however, you must declare what it inherits from
 
 ⚠
 
-Opening the external base class to declare the external child class without defining what the base class inherits from will create the [Empty](#Empty) syntax. As a result, your base class will not inherit any values that it may have previously, and any class that inherits from it may break.
+Opening the external base class to declare the external child class without defining what the base class inherits from will create the [Empty](#empty) syntax. As a result, your base class will not inherit any values that it may have previously, and any class that inherits from it may break.
 
 ```
 class externalRootClass;						// declare an external base class "skeleton"
@@ -337,7 +335,7 @@ A3_Data_F_Decade_Loadorder is the last vanilla CfgPatches entry in Arma 3 as of 
 
 The `class Empty{};` syntax tells the engine that this class should not inherit from other classes. As a result, only non-inherited properties and classes in the class persist.
 
-As an example, we will return to the [Basic Inheritance](#Basic_Inheritance) example of the "Isaac" hierarchical parent class and its child classes.
+As an example, we will return to the [Basic Inheritance](#basic-inheritance) example of the "Isaac" hierarchical parent class and its child classes.
 
 ```
 // Addon One
@@ -358,7 +356,7 @@ class Isaac
 };
 ```
 
-In a separate addon, loaded later in the [Addon Loading Order](#Addon_Loading_Order), we can utilize the empty syntax to keep "Jacob" from inheriting the "gender" property. This does not remove the "firstborn" property value of "0" from "Jacob".
+In a separate addon, loaded later in the [Addon Loading Order](#addon-loading-order), we can utilize the empty syntax to keep "Jacob" from inheriting the "gender" property. This does not remove the "firstborn" property value of "0" from "Jacob".
 
 ⚠
 
@@ -377,9 +375,9 @@ class Isaac
 It is worth noting that in the example above, "Isaac" uses a similar structure to the empty syntax.
 Anything defined using the empty syntax that does not use inheritance will be defined the same as a "skeleton".
 Because "Isaac" does not inherit from any other classes, using this structure functions the same as a "skeleton".
-If it was the case that "Isaac" inherited from another class, you would need to use the syntax seen above in [External Base Classes](#External_Base_Classes) to preserve the inheritance chain.
+If it was the case that "Isaac" inherited from another class, you would need to use the syntax seen above in [External Base Classes](#external-base-classes) to preserve the inheritance chain.
 
-Returning to the [Inheritance of Child Classes](#Inheritance_of_Child_Classes) example, we can see how the use of the empty syntax would differ.
+Returning to the [Inheritance of Child Classes](#inheritance-of-child-classes) example, we can see how the use of the empty syntax would differ.
 
 ```
 // Addon One

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Null literal](index "Ylands Tile - Null literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Null None
 
-[![YlandsTile-278.png](/wikidata/images/d/d6/YlandsTile-278.png)](offline_stub)
+[![YlandsTile-278.png](_wikidata_images_d_d6_YlandsTile-278.png)](offline_stub)
 
 ### Availability
 

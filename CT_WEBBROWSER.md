@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -16,7 +14,7 @@ Category: [Control Types](offline_stub "Category:Control Types")
 ## Introduction
 
 Web browser control features an embedded Chromium window.  
-The URL is subject to allowedHTMLLoadURIs[] whitelisting in [Description.ext - CfgCommands](Description.ext#CfgCommands "Description.ext").  
+The URL is subject to allowedHTMLLoadURIs[] whitelisting in [Description.ext - CfgCommands](Description.ext#cfgcommands-descriptionext).  
 [ctrlSetURL](ctrlSetURL "ctrlSetURL") can be used to change the URL after creation of the control.
 
 ### Related commands & functions
@@ -26,13 +24,13 @@ The URL is subject to allowedHTMLLoadURIs[] whitelisting in [Description.ext - C
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -69,7 +67,7 @@ Type
 :   [String](TokenNameValueTypes "TokenNameValueTypes")
 
 Description
-:   An external (if [allowExternalURL](#allowExternalURL) is enabled) URL to be opened, or a path to a local file to load. Local files are subject to [allowedHTMLLoadURIs[]](Description.ext#CfgCommands "Description.ext").
+:   An external (if [allowExternalURL](#allowexternalurl) is enabled) URL to be opened, or a path to a local file to load. Local files are subject to [allowedHTMLLoadURIs[]](Description.ext#cfgcommands-descriptionext).
 
 ```
 url = "https://arma3.com";
@@ -114,7 +112,7 @@ Once PageLoaded is triggered, it is safe to execute JavaScript on the page. Befo
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 
@@ -149,20 +147,20 @@ class RscWebBrowser
 
 The browser is separated into two modes:
 
-* Remote content (i.e. loading external resources using a URL), which can be enabled with the [allowExternalURL](#allowExternalURL) attribute.
+* Remote content (i.e. loading external resources using a URL), which can be enabled with the [allowExternalURL](#allowexternalurl) attribute.
 * Local content (i.e. loading local HTML files from within a PBO or mission).
 
 ### Remote Content
 
-Remote content is considered unsafe. Any browser that uses [allowExternalURL](#allowExternalURL) will prompt the player to allow it being opened.
-URLs are limited by the [allowedHTMLLoadURIs[]](Description.ext#CfgCommands "Description.ext") configuration.
+Remote content is considered unsafe. Any browser that uses [allowExternalURL](#allowexternalurl) will prompt the player to allow it being opened.
+URLs are limited by the [allowedHTMLLoadURIs[]](Description.ext#cfgcommands-descriptionext) configuration.
 
 ### Local Content
 
 Loading Local Content forces the browser into a sandbox mode.  
 Players will not receive a permission popup for Local Content.  
 Local Content offers a JavaScript API to interact with the game without having to go through SQF.  
-Local files are subject to [allowedHTMLLoadURIs[]](Description.ext#CfgCommands "Description.ext").
+Local files are subject to [allowedHTMLLoadURIs[]](Description.ext#cfgcommands-descriptionext).
 
 #### Sandbox
 
@@ -325,7 +323,7 @@ _ctrl <setVariable> ["lastDraw", <diag_frameNo>]; // Remember when the last draw
 //#TODO handle the control becoming null because the UI was closed
 // No draw for 60 frames, its probably stable, so we resume updating the ui2tex
 // Note that this will not serialize into savegames, and will probably cause errors if Save/Load is involved.
-<private> _handlerID [=](a___b) <addMissionEventHandler> ["EachFrame", {<displayUpdate> ([_thisArgs](Magic_Variables#thisArgs)[#](a_hash_b)0)}, [_display]];
+<private> _handlerID [=](a___b) <addMissionEventHandler> ["EachFrame", {<displayUpdate> ([_thisArgs](Magic_Variables#thisargs)[#](a_hash_b)0)}, [_display]];
 _display <setVariable> ["displayUpdateHandler", _handlerID];
 _ctrl <ctrlRemoveEventHandler> ["Draw", _drawHandlerIndex]; // Stop listening for draw events
 

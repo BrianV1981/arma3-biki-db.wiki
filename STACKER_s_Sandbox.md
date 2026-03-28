@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [STACKER](offline_stub "User:STACKER")(Redirected from [STACKER's Sandbox](index "STACKER's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

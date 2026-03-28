@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")
 
 Token Name values
@@ -84,7 +82,7 @@ aString = 1 * 6 + 99 / 3;
 
 this is **not** binarised into an integer (or a float), but remains 'in string'
 
-See [At the End of the Day](#At_the_End_of_the_Day) for what actually happens to this 'string'.
+See [At the End of the Day](#at-the-end-of-the-day) for what actually happens to this 'string'.
 
 ## Arrays
 
@@ -143,7 +141,7 @@ The engine will massage the token name to relevence.
 
 In config.cpp, and thus its raPified equivalent config.bin, it is a matter of convenience and an ease in processing load to write the TokenName in the 'type' most often used.
 
-For examples of this duality see [armor](CfgVehicles_Config_Reference#armor "CfgVehicles Config Reference"), and [count](CfgVehicles_Config_Reference#count "CfgVehicles Config Reference") in the [config reference](CfgVehicles_Config_Reference "CfgVehicles Config Reference").
+For examples of this duality see [armor](CfgVehicles_Config_Reference#armor-cfgvehicles-config-reference), and [count](CfgVehicles_Config_Reference#count-cfgvehicles-config-reference) in the [config reference](CfgVehicles_Config_Reference "CfgVehicles Config Reference").
 
 Retrieved from "<https://community.bistudio.com/wiki?title=TokenNameValueTypes&oldid=370838>"
 

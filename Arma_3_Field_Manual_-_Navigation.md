@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Field Manual - Navigation](index "Arma 3 Field Manual - Navigation"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
@@ -47,7 +45,7 @@ Alternatively, you can access your tasks on the map.
 
 Waypoints mark a location you are ordered to go to by your team-leader or a task. All waypoints and go-to orders will be shown by a marker on the screen. When moving in a formation, a formation marker will also be shown on the screen, but without any distance and description.
 
-*Task related waypoints [![a3 fm taskicon.png](/wikidata/images/thumb/2/28/a3_fm_taskicon.png/24px-a3_fm_taskicon.png)](offline_stub) are shown on the map. The displaying of waypoints depends on difficulty settings chosen.*
+*Task related waypoints [![a3 fm taskicon.png](_wikidata_images_thumb_2_28_a3_fm_taskicon.png_24px-a3_fm_taskicon.png)](offline_stub) are shown on the map. The displaying of waypoints depends on difficulty settings chosen.*
 
 ### Custom Waypoints
 

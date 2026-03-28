@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
 Documentation for server-side voting settings (since Arma 3 1.39 DEV)

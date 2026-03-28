@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Common problems FAQ](index "Ylands Common problems FAQ"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")

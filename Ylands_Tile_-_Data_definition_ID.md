@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Data definition ID](index "Ylands Tile - Data definition ID"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Definition Id
 
-[![YlandsTile-778-get.png](/wikidata/images/e/e8/YlandsTile-778-get.png)](offline_stub)
+[![YlandsTile-778-get.png](_wikidata_images_e_e8_YlandsTile-778-get.png)](offline_stub)
 
 ```
 get id(): number;

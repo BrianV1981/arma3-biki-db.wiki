@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character PvP immunity](index "Ylands Tile - Character PvP immunity"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
 
-[![Ylands Tile - Character invincibility.png](/wikidata/images/5/59/Ylands_Tile_-_Character_invincibility.png)](offline_stub)
+[![Ylands Tile - Character invincibility.png](_wikidata_images_5_59_Ylands_Tile_-_Character_invincibility.png)](offline_stub)
 
 * Allows to **get** / **set** character **immunity** [**override**](Ylands_Tile_-_Force_attribute_type_literal "Ylands:Tile - Force attribute type literal").
 * **Force** true / false will **override** current **immunity** state.

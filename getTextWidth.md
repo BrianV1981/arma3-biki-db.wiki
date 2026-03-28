@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Returns estimated width of the text based on [font type](FXY_File_Format#Available_Fonts "FXY File Format") and size. Similar to [ctrlTextWidth](ctrlTextWidth "ctrlTextWidth") but does not require a control and can be used to estimate text width for any control including buttons. Result does not include left and right margins (hardcoded at 0.008 each).
+:   Returns estimated width of the text based on [font type](FXY_File_Format#available-fonts-fxy-file-format) and size. Similar to [ctrlTextWidth](ctrlTextWidth "ctrlTextWidth") but does not require a control and can be used to estimate text width for any control including buttons. Result does not include left and right margins (hardcoded at 0.008 each).
 
     ⓘ
 
@@ -23,7 +21,7 @@ Syntax:
 
 Parameters:
 :   text: [String](String "String") - text string to measure
-:   font: [String](String "String") - (Optional since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22"), default "" (system font)) [font type](FXY_File_Format#Available_Fonts "FXY File Format")
+:   font: [String](String "String") - (Optional since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22"), default "" (system font)) [font type](FXY_File_Format#available-fonts-fxy-file-format)
 :   size: [Number](Number "Number") - (Optional since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22"), default -1 (system font size)) font size
 
 Return Value:

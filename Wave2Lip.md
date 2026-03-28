@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Wave2Lip](index "Wave2Lip"))  
 
 Categories: [ArmA: Armed Assault: Official Tools](offline_stub "Category:ArmA: Armed Assault: Official Tools")[Arma 2: Official Tools](offline_stub "Category:Arma 2: Official Tools")[Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")

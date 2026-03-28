@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Messiah](offline_stub "User:Messiah")(Redirected from [Messiah's Sandbox](index "Messiah's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

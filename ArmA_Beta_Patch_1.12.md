@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA Beta Patch 1.12](index "ArmA Beta Patch 1.12"))  
 
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
@@ -41,15 +39,15 @@ This application will update your *Armed Assault / Combat Operations* (dead link
 
 [SquadServer.com (Los Angles - USA)](http://www.squadserver.com/main/modules.php?name=Downloads&d_op=viewdownloaddetails&lid=14)
 
-[SquadServer.com (USA - Chicago FTP)](ftp://ch1.squadserver.com/patch/ARMAPatch_1_12_betaPublic.zip)
+[SquadServer.com (USA - Chicago FTP)](ftp___ch1.squadserver.com_patch_ARMAPatch_1_12_betaPublic.zip)
 
-[SquadServer.com (USA - NewYork 1 FTP)](ftp://ny1.squadserver.com/patch/ARMAPatch_1_12_betaPublic.zip)
+[SquadServer.com (USA - NewYork 1 FTP)](ftp___ny1.squadserver.com_patch_ARMAPatch_1_12_betaPublic.zip)
 
-[SquadServer.com (USA - NewYork 2 FTP)](ftp://ny2.squadserver.com/patch/ARMAPatch_1_12_betaPublic.zip)
+[SquadServer.com (USA - NewYork 2 FTP)](ftp___ny2.squadserver.com_patch_ARMAPatch_1_12_betaPublic.zip)
 
-[SquadServer.co.uk (UK 1 FTP)](ftp://uk1.squadserver.com/patch/ARMAPatch_1_12_betaPublic.zip)
+[SquadServer.co.uk (UK 1 FTP)](ftp___uk1.squadserver.com_patch_ARMAPatch_1_12_betaPublic.zip)
 
-[SquadServer.co.uk (UK 2 FTP)](ftp://uk2.squadserver.com/patch/ARMAPatch_1_12_betaPublic.zip)
+[SquadServer.co.uk (UK 2 FTP)](ftp___uk2.squadserver.com_patch_ARMAPatch_1_12_betaPublic.zip)
 
 ### SYSTEM REQUIREMENTS
 

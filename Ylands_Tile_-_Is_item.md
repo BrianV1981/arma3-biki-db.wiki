@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Is item](index "Ylands Tile - Is item"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Is Item(Entity)
 
-[![YlandsTile-889.png](/wikidata/images/7/7b/YlandsTile-889.png)](offline_stub)
+[![YlandsTile-889.png](_wikidata_images_7_7b_YlandsTile-889.png)](offline_stub)
 
 ```
 static is(entity: YEntity): boolean;

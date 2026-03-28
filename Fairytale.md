@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Fairytale](index "Fairytale"))  
 
 Category: [Before Flashpoint](offline_stub "Category:Before Flashpoint")
 
-[![Fairy Tale](/wikidata/images/thumb/e/ec/Fairytaleukbox1.jpg/220px-Fairytaleukbox1.jpg)](offline_stub "Fairy Tale")
+[![Fairy Tale](_wikidata_images_thumb_e_ec_Fairytaleukbox1.jpg_220px-Fairytaleukbox1.jpg)](offline_stub "Fairy Tale")
 
 [Fairy Tale](https://www.bohemia.net/games/father-frost) is a project from back in the days when Maruk was still a little Maruk.
 The story is about a girl called Nastya growing up in a family composed of her biological father, and a stepmother/sister.

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Cwrlogo2s.jpg](/wikidata/images/thumb/9/97/Cwrlogo2s.jpg/300px-Cwrlogo2s.jpg)](offline_stub)
+[![Cwrlogo2s.jpg](_wikidata_images_thumb_9_97_Cwrlogo2s.jpg_300px-Cwrlogo2s.jpg)](offline_stub)
 
 The ArmA: Cold War Rearmed (CWR) modification is a collaborative project with Bohemia Interactive and community fans to bring the ever popular Cold War Crisis campaign and content into Armed Assault (1.14 or higher).
 
@@ -33,7 +31,7 @@ The Public Beta Release contains everything that was included in OFP and OFP: Re
 The filesize is approx. 1.4GB.
 
 * *Courtesy of ArmAholic* (dead link)
-* [Courtesy of E-UTP.NET](ftp://ftp.e-utp.net/pub/mirror/arma-zone.pl/CWR_RC3_4392.rar)
+* [Courtesy of E-UTP.NET](ftp___ftp.e-utp.net_pub_mirror_arma-zone.pl_CWR_RC3_4392.rar)
 * [Courtesy of arma2.pl](http://www.alcarda.eu/CWR_RC3_4392.rar)
 * [Armed-Assault.de](http://armed-assault.de/downloads/cwr-cold-war-rearmed-public-beta)
 * [Courtesy of armagame.info](http://www.armagame.info/pliki/CWR_RC3_4392.rar)
@@ -167,19 +165,19 @@ We cannot guarantee that each class has been converted.
 
 * Opening
 
-  { [this](Magic_Variables#this_2) <animate> [[_x](Magic_Variables#x), 0] } foreach ["Anim_MidDoor", "Anim_RightDoor", "Anim_LeftDoor", "Anim_LeftDoorGeo", "Anim_RightDoorGeo"]
+  { [this](Magic_Variables#this-2) <animate> [[_x](Magic_Variables#x), 0] } foreach ["Anim_MidDoor", "Anim_RightDoor", "Anim_LeftDoor", "Anim_LeftDoorGeo", "Anim_RightDoorGeo"]
 * Closing
 
-  { [this](Magic_Variables#this_2) <animate> [[_x](Magic_Variables#x), 1] } foreach ["Anim_MidDoor", "Anim_RightDoor", "Anim_LeftDoor", "Anim_LeftDoorGeo", "Anim_RightDoorGeo"]
+  { [this](Magic_Variables#this-2) <animate> [[_x](Magic_Variables#x), 1] } foreach ["Anim_MidDoor", "Anim_RightDoor", "Anim_LeftDoor", "Anim_LeftDoorGeo", "Anim_RightDoorGeo"]
 
 ### Hangar bureau door
 
 * Opening
 
-  [this](Magic_Variables#this_2) <animate> ["Anim_SideDoor", 1]
+  [this](Magic_Variables#this-2) <animate> ["Anim_SideDoor", 1]
 * Closing
 
-  [this](Magic_Variables#this_2) <animate> ["Anim_SideDoor", 0]
+  [this](Magic_Variables#this-2) <animate> ["Anim_SideDoor", 0]
 
 ### BMP1 random markings
 

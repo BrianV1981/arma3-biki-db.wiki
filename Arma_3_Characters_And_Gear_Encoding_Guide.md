@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Characters And Gear Encoding Guide](index "Arma 3 Characters And Gear Encoding Guide"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
@@ -772,7 +770,7 @@ class CfgVehicles
 
 ⓘ
 
-See [PreProcessor Commands - Macros](PreProcessor_Commands#Macros "PreProcessor Commands").
+See [PreProcessor Commands - Macros](PreProcessor_Commands#macros-preprocessor-commands).
 
 Usually when defining several classes of the same type, you might end up repeating the same parts of the code again and again.
 To make the process more convenient, macros can be used to save some work, time, and space. Despite such technique is usually frowned upon in programming languages, where other methods can be used to achieve the same goal, there is no other way in config.
@@ -835,8 +833,8 @@ Even if this system has been designed for the FIA units, provided the config is 
 
 **Prevent randomisation**
 
-* For units placed from the editor, [disableRandomization](Description.ext#disableRandomization "Description.ext") should be used ([mission config file](Description.ext "Description.ext")).
-* For units spawned from a script, you can use myUnit <setVariable> ["BIS_enableRandomization", <false>]; but the usage [disableRandomization](Description.ext#disableRandomization "Description.ext") is still preferred.
+* For units placed from the editor, [disableRandomization](Description.ext#disablerandomization-descriptionext) should be used ([mission config file](Description.ext "Description.ext")).
+* For units spawned from a script, you can use myUnit <setVariable> ["BIS_enableRandomization", <false>]; but the usage [disableRandomization](Description.ext#disablerandomization-descriptionext) is still preferred.
 * In the config – add the following code to a soldier's class which inherits its init from a class with enabled randomisation: `class EventHandlers : EventHandlers { init = ""; };`.
 
 If you want to use the function mentioned above in a soldier's config, do not forget to add it to the soldier's init event handler, by adding the following code to the soldier's class in its config:

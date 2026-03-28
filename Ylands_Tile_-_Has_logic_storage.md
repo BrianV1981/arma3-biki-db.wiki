@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Has logic storage](index "Ylands Tile - Has logic storage"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Has Storage(Game logic, Storage)
 
-[![YlandsTile-570.png](/wikidata/images/1/17/YlandsTile-570.png)](offline_stub)
+[![YlandsTile-570.png](_wikidata_images_1_17_YlandsTile-570.png)](offline_stub)
 
 ```
 hasStorage(storage: YLogicStorage): boolean;

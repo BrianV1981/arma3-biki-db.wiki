@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Pack-Unpack Item Entity Event](index "Ylands Tile - On Pack-Unpack Item Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Unpack
 
-[![YlandsTile-74.png](/wikidata/images/f/fc/YlandsTile-74.png)](offline_stub)
+[![YlandsTile-74.png](_wikidata_images_f_fc_YlandsTile-74.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called whenever an enity us unpacked.
 
 ## On Unpack
 
-[![YlandsTile-386.png](/wikidata/images/8/87/YlandsTile-386.png)](offline_stub)
+[![YlandsTile-386.png](_wikidata_images_8_87_YlandsTile-386.png)](offline_stub)
 
 ### Availability
 

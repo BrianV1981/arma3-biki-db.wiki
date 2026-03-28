@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Terrains](offline_stub "Category:Operation Flashpoint: Terrains")
 
 Everon is the easternmost island in the Malden group of islands, located approximately 100 nautical miles northwest of the Heligoland Archipelago in the North Sea.
@@ -23,10 +21,10 @@ Lamentin is a large town located far west, known for its breathtaking sunsets. F
 
 The buildings reflect typical farming communes of rural France.
 
-* [![Lamentin is known for its beautiful sunsets.](/wikidata/images/thumb/4/4d/Lamentinsunset1.jpg/400px-Lamentinsunset1.jpg)](offline_stub "Lamentin is known for its beautiful sunsets.")
+* [![Lamentin is known for its beautiful sunsets.](_wikidata_images_thumb_4_4d_Lamentinsunset1.jpg_400px-Lamentinsunset1.jpg)](offline_stub "Lamentin is known for its beautiful sunsets.")
 
   Lamentin is known for its beautiful sunsets.
-* [![Montignac, the most central village.](/wikidata/images/thumb/7/7e/everon_1.jpg/400px-everon_1.jpg)](offline_stub "Montignac, the most central village.")
+* [![Montignac, the most central village.](_wikidata_images_thumb_7_7e_everon_1.jpg_400px-everon_1.jpg)](offline_stub "Montignac, the most central village.")
 
   Montignac, the most central village.
 
@@ -35,16 +33,16 @@ The island has one large castle ruin which is used by the Everon Resistance Grou
 The ruin consists of a gate, tower, one destroyed tower, and some other remains of walls scattered around.
 The castle makes an ideal defensive position because the mountain it is situated on is very steep, making attacking with tanks infeasible and lending the defenders a considerable advantage.
 
-* [![The castle ruin as seen from Saint Pierre.](/wikidata/images/thumb/5/5e/everon_2.jpg/400px-everon_2.jpg)](offline_stub "The castle ruin as seen from Saint Pierre.")
+* [![The castle ruin as seen from Saint Pierre.](_wikidata_images_thumb_5_5e_everon_2.jpg_400px-everon_2.jpg)](offline_stub "The castle ruin as seen from Saint Pierre.")
 
   The castle ruin as seen from Saint Pierre.
-* [![The castle ruin.](/wikidata/images/thumb/9/9c/everon_3.jpg/400px-everon_3.jpg)](offline_stub "The castle ruin.")
+* [![The castle ruin.](_wikidata_images_thumb_9_9c_everon_3.jpg_400px-everon_3.jpg)](offline_stub "The castle ruin.")
 
   The castle ruin.
 
 Everon also has a small airfield to the north with some military buildings and a fuel station. The military buildings are remnants of the Soviet occupation of the island in the mid-1900s.
 
-* [![Everon's airfield.](/wikidata/images/thumb/7/74/everon_4.jpg/400px-everon_4.jpg)](offline_stub "Everon's airfield.")
+* [![Everon's airfield.](_wikidata_images_thumb_7_74_everon_4.jpg_400px-everon_4.jpg)](offline_stub "Everon's airfield.")
 
   Everon's airfield.
 
@@ -54,7 +52,7 @@ Everon is mostly an evergreen island but has a range of different trees as well,
 
 The terrain varies from rather flat to quite hilly in most parts of Everon. The south-eastern part, however, is more mountainous and has a valley.
 
-* [![Typical view of Everon.](/wikidata/images/thumb/b/b4/everon_5.jpg/400px-everon_5.jpg)](offline_stub "Typical view of Everon.")
+* [![Typical view of Everon.](_wikidata_images_thumb_b_b4_everon_5.jpg_400px-everon_5.jpg)](offline_stub "Typical view of Everon.")
 
   Typical view of Everon.
 

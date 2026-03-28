@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -28,7 +26,7 @@ Parameters:
 :   sortMode: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) [true](true "true"): closest to furthest, [false](false "false"): furthest to closest
 :   maxResults: [Number](Number "Number") - (Optional, default 1) max results to return. -1 to return every result
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.52") [1.52](offline_stub "Category:Introduced with Arma 3 version 1.52")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.52") [1.52](offline_stub "Category:Introduced with Arma 3 version 1.52")
 :   LOD1: [String](String "String") - (Optional, default "VIEW") primary [LOD](LOD "LOD") to look for intersection. Can be one of:
 
     * "FIRE"
@@ -36,10 +34,10 @@ since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.pn
     * "GEOM"
     * "IFIRE" - ("I" stands for Indirect, *almost* identical to "FIRE")
     * "NONE"
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") "PHYSX" - PhysX geometry LOD
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08") "ROADWAY" - only works from the top
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") "PHYSX" - PhysX geometry LOD
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08") "ROADWAY" - only works from the top
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.52") [1.52](offline_stub "Category:Introduced with Arma 3 version 1.52")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.52") [1.52](offline_stub "Category:Introduced with Arma 3 version 1.52")
 :   LOD2: [String](String "String") - (Optional, default "FIRE") secondary [LOD](LOD "LOD") to look for intersection. See *LOD1* for possible values
 
 Return Value:
@@ -49,8 +47,8 @@ Return Value:
     * [surfaceNormal](surfaceNormal "surfaceNormal"): [Vector](Vector "Vector") - a normal to the intersected surface
     * intersectObject: [Object](Object "Object") - the object the surface belongs to (could be proxy object) - [objNull](objNull "objNull") if terrain
     * parentObject: [Object](Object "Object") - the object proxy object belongs to (not always the same as intersect object) - [objNull](objNull "objNull") if terrain
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") [selectionNames](selectionNames "selectionNames"): [Array](Array "Array") of [Strings](String "String") - Names of the intersected selections (bones). Returns [] if there is no intersection with a selection.
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") pathToBisurf: [String](String "String") - path to intersected surface properties (.bisurf) file. Returns "" if surface has no special properties. Terrain surface properties begin with #, and the surface properties are defined in CfgSurfaces. For example, if it returns #GdtVRsurface01, properties are defined in: <configFile> [>>](config_greater_greater_name) "CfgSurfaces" [>>](config_greater_greater_name) "GdtVRsurface01"
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") [selectionNames](selectionNames "selectionNames"): [Array](Array "Array") of [Strings](String "String") - Names of the intersected selections (bones). Returns [] if there is no intersection with a selection.
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") pathToBisurf: [String](String "String") - path to intersected surface properties (.bisurf) file. Returns "" if surface has no special properties. Terrain surface properties begin with #, and the surface properties are defined in CfgSurfaces. For example, if it returns #GdtVRsurface01, properties are defined in: <configFile> [>>](config_greater_greater_name) "CfgSurfaces" [>>](config_greater_greater_name) "GdtVRsurface01"
 
 ### Examples
 

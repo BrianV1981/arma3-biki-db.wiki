@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Answer text](index "Ylands Tile - Answer text"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Answer Text(Dialogue, Id, Text)
 
-[![YlandsTile-224.png](/wikidata/images/f/f0/YlandsTile-224.png)](offline_stub)
+[![YlandsTile-224.png](_wikidata_images_f_f0_YlandsTile-224.png)](offline_stub)
 
 ```
 setAnswerText(id: number, text: any): void;

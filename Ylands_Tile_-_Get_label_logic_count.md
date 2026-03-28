@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get label logic count](index "Ylands Tile - Get label logic count"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Logic Count
 
-[![YlandsTile-303-get.png](/wikidata/images/2/20/YlandsTile-303-get.png)](offline_stub)
+[![YlandsTile-303-get.png](_wikidata_images_2_20_YlandsTile-303-get.png)](offline_stub)
 
 ```
 get logicCount(): number;

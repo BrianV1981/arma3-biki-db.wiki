@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")[Hints & Tips](offline_stub "Category:Hints & Tips")
 
 Note that all keys and key combinations described below are based on the default settings.

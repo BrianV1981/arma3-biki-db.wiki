@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **This documentation was reproduced from the official RotorLib Programmer's Guide with permission from [RTDynamics](http://www.rtdynamics.com).**  
 This version of the documentation (4.0) is based on a version of the library that was used in TKOH patch 1.04.
@@ -31,7 +29,7 @@ The generic RotorLib FDM helicopter flight dynamics model is implemented in *Rot
 
 Forces and moments computed by these models are used by a real-time rigid body dynamics model to update the rigid body state of the helicopter. Below you can find an overview of the flight dynamics model.
 
-[![RLIBDOC01.jpg](/wikidata/images/thumb/7/73/RLIBDOC01.jpg/1000px-RLIBDOC01.jpg)](offline_stub)
+[![RLIBDOC01.jpg](_wikidata_images_thumb_7_73_RLIBDOC01.jpg_1000px-RLIBDOC01.jpg)](offline_stub)
 
 ### GenHeli600 configuration
 
@@ -140,25 +138,25 @@ Configuration files start with an FDM type declaration and file version definiti
 
 RTDynamics SDK provides two rotor models which are implemented in *FGRotorBladeElementTheory* and *FGRotorMomentumTheory* classes. These models simulate aerodynamic and mechanical behavior of a rotor. Both of the models are suitable as main and tail rotors, however, a good tradeoff between performance and fidelity is obtained when the blade element model is used for the main rotor and the momentum theory based model is used for the tail rotor. Inputs and outputs of the model are summarized below:
 
-[![](/wikidata/images/0/00/RLIBDOC02.jpg)](offline_stub)
+[![](_wikidata_images_0_00_RLIBDOC02.jpg)](offline_stub)
 
 Figure 6.1 Rotor model inputs and outputs
 
 Following figure summarizes some of the conventions used in the models. The figure is prepared for a CCW rotor, but except the azimuth (psi) the definitions remain the same. Azimuth angle increases always in the direction of rotation and differs for CCW and CW rotors.
 
-[![](/wikidata/images/b/b5/RLIBDOC04.jpg)](offline_stub)
+[![](_wikidata_images_b_b5_RLIBDOC04.jpg)](offline_stub)
 
 Figure 6.3 Flapping geometry and equation
 
 Rotor models compute forces (thrust, drag and side force) and moments (pitching, rolling and yawing) at the rotor hub and apply them to the aircraft at its center of gravity. The direction convention for forces and moments is independent of rotor rotation direction.
 
-[![](/wikidata/images/a/ac/RLIBDOC03.jpg)](offline_stub)
+[![](_wikidata_images_a_ac_RLIBDOC03.jpg)](offline_stub)
 
 Figure 6.2 Main rotor forces
 
 Rotor models compute induced velocity and rotor wake skew angle which are used by other simulation model components to simulate interference effects, e.g. downwash on fuselage. Induced velocity is positive downwards. Rotor wake skew angle is defined zero downwards and increases bacwards (see figure).
 
-[![](/wikidata/images/9/9c/RLIBDOC05.jpg)](offline_stub)
+[![](_wikidata_images_9_9c_RLIBDOC05.jpg)](offline_stub)
 
 Figure 6.4 Rotor wake skew angle
 
@@ -272,7 +270,7 @@ A simplified layout of the model configuration is provided below.
 
 Fuselage model is implemented in *FGHeliFuselage100* class. Inputs and outputs of the model are summarized in the following diagram:
 
-[![](/wikidata/images/c/c4/RLIBDOC06.jpg)](offline_stub)
+[![](_wikidata_images_c_c4_RLIBDOC06.jpg)](offline_stub)
 
 Figure 6.5 FGHeliFuselage100 model inputs and outputs
 
@@ -280,13 +278,13 @@ All forces and moments are computed at the center of gravity.
 
 During simulation update, fuselage model initially computes the effective relative wind (in other words, air stream velocity) acting on the fuselage. To compute the effective relative wind helicopter velocity, wind velocity and the main rotor downwash is used. Downwash is characterized by rotor wake skew angle and induced velocity, which are outputs of the rotor model (see Rotor model section for details). Unfortunately, these values can not be used directly to compute the rotor's effect on the fuselage because they are only reference values and the actual induced velocity changes depending on the position on the helicopter. Different parts of the fuselage receive different amount of induced air stream. Therefore there are two curve sets in the configuration file ( *MainRotorDownwash and MainRotorInplanewash*) which define downwash and inplanewash coefficients depending on the rotor wake skew angle. Using induced velocity output of the main rotor and these curves (as look-up tables indexed by rotor wake angle) final air stream velocity vector is computed.
 
-[![](/wikidata/images/c/cf/RLIBDOC07.jpg)](offline_stub)
+[![](_wikidata_images_c_cf_RLIBDOC07.jpg)](offline_stub)
 
 Figure 6.6 Velocity of air stream at the fuselage CoP (center of pressure)
 
 Both the magnitude and direction of the incoming air stream affect the resulting forces and moments so the angle of attack and side slip angles for the effective relative wind are computed. Configuration parameters of the fuselage includes two curves for each force and moment. One of them bases on angle of attack and the other on side slip angle. These are used as look-up tables for computing the forces and the moments.
 
-[![](/wikidata/images/e/e4/RLIBDOC08.jpg)](offline_stub)
+[![](_wikidata_images_e_e4_RLIBDOC08.jpg)](offline_stub)
 
 Figure 6.7 Forces acting on the fuselage
 
@@ -425,7 +423,7 @@ These curves contain pitching moment, yawing moment and rolling moment coefficie
 
 Stabilizers are simulated with *FGHelicopterStabilizerWing* class. It is derived from *FGWing* and inherits most of the functionality from it. It extends *FGWing* by adding downwash and dynamic pressure change effects.
 
-[![](/wikidata/images/b/b8/RLIBDOC09.jpg)](offline_stub)
+[![](_wikidata_images_b_b8_RLIBDOC09.jpg)](offline_stub)
 
 Figure 6.8 FGHelicopterStabilizerWing model inputs and outputs
 
@@ -552,7 +550,7 @@ RotorLib FDM has an extensible engine model architecture. Engine models are clas
 
 Following figure provides an overview of RotorLib's engine and transmission model. The central component of the model is the transmission which receives the torques as input and computes the final RPM's of the rotors and the engine shaft. The resistance torques applied by the rotors to the transmission are the torques generated by the air resistance on the rotor blades. The engine torque shown in the figure is the torque produced by the engine to rotate the rotors. Transmission uses these torques and the information about rotor gear ratios and rotor rotational inertias to compute angular accelerations and finally the final RPM's for the current frame.
 
-[![](/wikidata/images/b/b2/RLIBDOC10.jpg)](offline_stub)
+[![](_wikidata_images_b_b2_RLIBDOC10.jpg)](offline_stub)
 
 Figure 6.9 RotorLib engine and transmission model overview
 
@@ -603,7 +601,7 @@ RTDynamics SDK has an extensible control system architecture. Existing and/or us
 
 If multiple components are defined in the configuration, they are connected to each other in a cascade, i.e. each stage receives its inputs from the previous stage. Only the first stage receives its inputs directly from the application. A disabled stage passes its inputs to the next stage without any change. By enabling/disabling the stages, different automatic control system configurations can be obtained.
 
-[![](/wikidata/images/f/fb/RLIBDOC11.jpg)](offline_stub)
+[![](_wikidata_images_f_fb_RLIBDOC11.jpg)](offline_stub)
 
 Figure 6.10 Overview of control system model
 
@@ -706,7 +704,7 @@ We have to change the simulation variables that represent swash plate state to c
 * TailRotor/A1 : Tail rotor cyclic blade pitch lateral component
 * TailRotor/B1: Tail rotor cyclic blade pitch longitudinal component
 
-[![](/wikidata/images/b/b5/RLIBDOC22.jpg)](offline_stub)
+[![](_wikidata_images_b_b5_RLIBDOC22.jpg)](offline_stub)
 
 Helicopter control system example
 

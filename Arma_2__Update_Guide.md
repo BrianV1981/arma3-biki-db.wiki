@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2](offline_stub "Category:Arma 2")[Arma 2: Patches & Updates](offline_stub "Category:Arma 2: Patches & Updates")[Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")
 
 ⚠

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Community Tools](offline_stub "Category:Community Tools")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes an unofficial tool created without permission or support of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive").**  
 
@@ -10,7 +8,7 @@ The product itself and its usage may be violating rights of Bohemia Interactive 
 
 See also **[Official Tools](offline_stub "Category:Official Tools")**.
 
-[![](/wikidata/images/f/f1/ARmAtEcNew_Icon.png)](offline_stub)
+[![](_wikidata_images_f_f1_ARmAtEcNew_Icon.png)](offline_stub)
 
 ArmATechSquad
 
@@ -57,7 +55,7 @@ I created this as I thought it might help some people to contribute some of ther
 
 This is for all the server main options
 
-[![techImage1.jpg](/wikidata/images/thumb/9/9f/techImage1.jpg/400px-techImage1.jpg)](offline_stub)
+[![techImage1.jpg](_wikidata_images_thumb_9_9f_techImage1.jpg_400px-techImage1.jpg)](offline_stub)
 
 [ArmAtec](offline_stub "User:ArmAtec")
 
@@ -81,7 +79,7 @@ This is for all the server main options
 
 * Restart On Error - When checked will load the ArmA server via a batch (restart.bat) in the ArmA directory selected.
 
-[![636px 193px](/wikidata/images/0/04/armatecautorestart.gif)](offline_stub "636px 193px")
+[![636px 193px](_wikidata_images_0_04_armatecautorestart.gif)](offline_stub "636px 193px")
 
 * Check ID's - When checked will not allow duplicate game ids.
 
@@ -107,7 +105,7 @@ This is for all the server main options
 
 #### Missions and Mods
 
-[![armatecdsmonmissionsandmods.jpg](/wikidata/images/thumb/a/ae/armatecdsmonmissionsandmods.jpg/400px-armatecdsmonmissionsandmods.jpg)](offline_stub)
+[![armatecdsmonmissionsandmods.jpg](_wikidata_images_thumb_a_ae_armatecdsmonmissionsandmods.jpg_400px-armatecdsmonmissionsandmods.jpg)](offline_stub)
 
 [ArmAtec](offline_stub "User:ArmAtec")
 
@@ -126,7 +124,7 @@ ArmA Server Missions window
 
 #### File Check
 
-[![armatecdsmonfilecheck.jpg](/wikidata/images/thumb/2/2e/armatecdsmonfilecheck.jpg/400px-armatecdsmonfilecheck.jpg)](offline_stub)
+[![armatecdsmonfilecheck.jpg](_wikidata_images_thumb_2_2e_armatecdsmonfilecheck.jpg_400px-armatecdsmonfilecheck.jpg)](offline_stub)
 
 [ArmAtec](offline_stub "User:ArmAtec")
 
@@ -140,7 +138,7 @@ This window is for the ArmA server file checking system
 
 #### Server Ban List
 
-[![armatecdsmonserverbans.jpg](/wikidata/images/thumb/2/21/armatecdsmonserverbans.jpg/400px-armatecdsmonserverbans.jpg)](offline_stub)
+[![armatecdsmonserverbans.jpg](_wikidata_images_thumb_2_21_armatecdsmonserverbans.jpg_400px-armatecdsmonserverbans.jpg)](offline_stub)
 
 [ArmAtec](offline_stub "User:ArmAtec")
 
@@ -152,7 +150,7 @@ This window is for the ArmA server file checking system
 
 #### Performance
 
-[![armatecdsmonperformance.jpg](/wikidata/images/thumb/4/4a/armatecdsmonperformance.jpg/400px-armatecdsmonperformance.jpg)](offline_stub)
+[![armatecdsmonperformance.jpg](_wikidata_images_thumb_4_4a_armatecdsmonperformance.jpg_400px-armatecdsmonperformance.jpg)](offline_stub)
 
 [ArmAtec](offline_stub "User:ArmAtec")
 
@@ -162,7 +160,7 @@ To setup the server settings file see picture for info
 
 This is a section for all the server admin to grab a selection of missions to help setup a new server or to update current servers there is also an upload option where you can upload your custom missions. (Note: Accepted extensions are rar, zip and pbo.)
 
-[![armatecdmissionvault.jpg](/wikidata/images/thumb/e/e8/armatecdmissionvault.jpg/400px-armatecdmissionvault.jpg)](offline_stub)
+[![armatecdmissionvault.jpg](_wikidata_images_thumb_e_e8_armatecdmissionvault.jpg_400px-armatecdmissionvault.jpg)](offline_stub)
 
 [ArmAtec](offline_stub "User:ArmAtec")
 
@@ -170,7 +168,7 @@ This is a section for all the server admin to grab a selection of missions to he
 
 This is for all the single player options
 
-[![armatecdsmonSP.jpg](/wikidata/images/thumb/b/b0/armatecdsmonSP.jpg/400px-armatecdsmonSP.jpg)](offline_stub)
+[![armatecdsmonSP.jpg](_wikidata_images_thumb_b_b0_armatecdsmonSP.jpg_400px-armatecdsmonSP.jpg)](offline_stub)
 
 [ArmAtec](offline_stub "User:ArmAtec")
 
@@ -178,7 +176,7 @@ This is for all the single player options
 
 This is for checking sever settings live
 
-[![armatecdsmonServercheckinfo.jpg](/wikidata/images/thumb/6/6a/armatecdsmonServercheckinfo.jpg/400px-armatecdsmonServercheckinfo.jpg)](offline_stub)
+[![armatecdsmonServercheckinfo.jpg](_wikidata_images_thumb_6_6a_armatecdsmonServercheckinfo.jpg_400px-armatecdsmonServercheckinfo.jpg)](offline_stub)
 
 [ArmAtec](offline_stub "User:ArmAtec")
 
@@ -186,7 +184,7 @@ This is for checking sever settings live
 
 This will retrieve a list of current ArmA Servers.
 
-[![armatecdsmonServerchecklist.jpg](/wikidata/images/thumb/0/05/armatecdsmonServerchecklist.jpg/400px-armatecdsmonServerchecklist.jpg)](offline_stub)
+[![armatecdsmonServerchecklist.jpg](_wikidata_images_thumb_0_05_armatecdsmonServerchecklist.jpg_400px-armatecdsmonServerchecklist.jpg)](offline_stub)
 
 [ArmAtec](offline_stub "User:ArmAtec")
 
@@ -194,7 +192,7 @@ This will retrieve a list of current ArmA Servers.
 
 This is for all the Translation options (note: if u can help me send me a message)
 
-[![armatecdsmonlang.jpg](/wikidata/images/thumb/e/e8/armatecdsmonlang.jpg/400px-armatecdsmonlang.jpg)](offline_stub)
+[![armatecdsmonlang.jpg](_wikidata_images_thumb_e_e8_armatecdsmonlang.jpg_400px-armatecdsmonlang.jpg)](offline_stub)
 
 [ArmAtec](offline_stub "User:ArmAtec")
 

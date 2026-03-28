@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Activate-Deactivate Trap Entity Event](index "Ylands Tile - On Activate-Deactivate Trap Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Activate Trap
 
-[![YlandsTile-346.png](/wikidata/images/3/3e/YlandsTile-346.png)](offline_stub)
+[![YlandsTile-346.png](_wikidata_images_3_3e_YlandsTile-346.png)](offline_stub)
 
 ### Availability
 

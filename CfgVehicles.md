@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [CfgVehicles](index "CfgVehicles"))
 
 Were you looking for the [CfgVehicles Config Reference](CfgVehicles_Config_Reference "CfgVehicles Config Reference")?

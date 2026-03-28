@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2](offline_stub "Category:Arma 2")[Armaverse](offline_stub "Category:Armaverse")
 
 |  |  |
@@ -40,7 +38,7 @@ The Russian Ground Forces were formed out of the remnants of the Soviet military
 
 * [UAZ](UAZ "UAZ") (w/o AGS30)
 * Kamaz trucks
-* [BM-21 Grad](Ural#BM-21_Grad "Ural")
+* [BM-21 Grad](Ural#bm-21-grad-ural)
 
 ### Tracked Vehicles
 

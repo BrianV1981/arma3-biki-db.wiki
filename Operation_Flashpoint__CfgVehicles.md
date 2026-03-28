@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [CfgVehicles](offline_stub "Category:CfgVehicles")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
 
 ### Logic Class

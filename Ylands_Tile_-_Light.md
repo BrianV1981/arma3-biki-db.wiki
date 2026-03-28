@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Light](index "Ylands Tile - Light"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Light(Entity)
 
-[![YlandsTile-42.png](/wikidata/images/5/58/YlandsTile-42.png)](offline_stub)
+[![YlandsTile-42.png](_wikidata_images_5_58_YlandsTile-42.png)](offline_stub)
 
 ```
 static light(target: YEntity): void;

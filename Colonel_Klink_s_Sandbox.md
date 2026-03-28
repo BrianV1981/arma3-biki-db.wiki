@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Colonel Klink](offline_stub "User:Colonel Klink")(Redirected from [Colonel Klink's Sandbox](index "Colonel Klink's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [PEW](index "PEW"))  
 Redirect page
 

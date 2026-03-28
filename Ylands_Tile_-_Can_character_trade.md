@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Can character trade](index "Ylands Tile - Can character trade"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Can Trade
 
-[![YlandsTile-328-get.png](/wikidata/images/3/33/YlandsTile-328-get.png)](offline_stub)
+[![YlandsTile-328-get.png](_wikidata_images_3_33_YlandsTile-328-get.png)](offline_stub)
 
-[![YlandsTile-328-set.png](/wikidata/images/3/3e/YlandsTile-328-set.png)](offline_stub)
+[![YlandsTile-328-set.png](_wikidata_images_3_3e_YlandsTile-328-set.png)](offline_stub)
 
 ```
 get canTrade(): boolean;

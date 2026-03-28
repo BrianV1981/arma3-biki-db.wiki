@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 Hover & click on the images for description
 
@@ -49,7 +47,7 @@ Example 1:
     <lbClear> _lb;
     {
     _lb <lbAdd> ([_x](Magic_Variables#x) <select> 0);
-    _lb <lbSetValue> [[_forEachIndex](Magic_Variables#forEachIndex), [_x](Magic_Variables#x) <select> 1];
+    _lb <lbSetValue> [[_forEachIndex](Magic_Variables#foreachindex), [_x](Magic_Variables#x) <select> 1];
     }
     <forEach> [["В",1], ["Я",0], ["Б",1], ["Ю",0], ["А",1]];
     _lb lbSortBy ["VALUE", <false>, <false>];

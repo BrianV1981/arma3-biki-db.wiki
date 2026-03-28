@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Basic Tools Mobile](index "Ylands Codex Basic Tools Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

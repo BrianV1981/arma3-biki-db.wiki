@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [StealthTiger](offline_stub "User:StealthTiger")(Redirected from [StealthTiger's Sandbox](index "StealthTiger's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Color r-g-b-a](index "Ylands Tile - Color r-g-b-a"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

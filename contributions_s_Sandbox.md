@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [contributions's Sandbox](index "contributions's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

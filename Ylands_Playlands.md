@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Playlands](index "Ylands Playlands"))
 
 🕖

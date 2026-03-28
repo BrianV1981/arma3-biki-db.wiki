@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Break-Continue](index "Ylands Tile - Break-Continue"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Loops - Continue
 
-[![YlandsTile-324.png](/wikidata/images/6/6e/YlandsTile-324.png)](offline_stub)
+[![YlandsTile-324.png](_wikidata_images_6_6e_YlandsTile-324.png)](offline_stub)
 
 ### Availability
 

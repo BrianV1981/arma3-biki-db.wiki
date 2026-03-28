@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 
 ## General
 
 ### Action Menu
 
-The action menu is a context sensitive list of available actions. It changes depending on the object pointed at with the cursor. **Icons** [![a3 fm getindriver.png](/wikidata/images/thumb/9/95/a3_fm_getindriver.png/24px-a3_fm_getindriver.png)](offline_stub) [![a3 fm gear.png](/wikidata/images/thumb/0/04/a3_fm_gear.png/24px-a3_fm_gear.png)](offline_stub) [![a3 fm reload.png](/wikidata/images/thumb/9/90/a3_fm_reload.png/24px-a3_fm_reload.png)](offline_stub) near the weapon cursor indicate a new default action.
+The action menu is a context sensitive list of available actions. It changes depending on the object pointed at with the cursor. **Icons** [![a3 fm getindriver.png](_wikidata_images_thumb_9_95_a3_fm_getindriver.png_24px-a3_fm_getindriver.png)](offline_stub) [![a3 fm gear.png](_wikidata_images_thumb_0_04_a3_fm_gear.png_24px-a3_fm_gear.png)](offline_stub) [![a3 fm reload.png](_wikidata_images_thumb_9_90_a3_fm_reload.png_24px-a3_fm_reload.png)](offline_stub) near the weapon cursor indicate a new default action.
 
 * Execute the given action directly with **[Space]**.
 
@@ -42,7 +40,7 @@ Most doors can be opened.
 
 ### Inventory
 
-* Access your Inventory [![a3 fm gear.png](/wikidata/images/thumb/0/04/a3_fm_gear.png/24px-a3_fm_gear.png)](offline_stub) by pressing **[I]**.
+* Access your Inventory [![a3 fm gear.png](_wikidata_images_thumb_0_04_a3_fm_gear.png_24px-a3_fm_gear.png)](offline_stub) by pressing **[I]**.
 * Use **drag and drop** to move the items between slots and containers.
 * Close the Inventory window by pressing **[I]** again.
 
@@ -71,7 +69,7 @@ The inventory has designated slots for specific items. **Drag and drop** an item
 To pick up a single item from the ground:
 
 * Move close to the item.
-* Point the cursor at the item until the [![a3 fm take.png](/wikidata/images/thumb/5/5d/a3_fm_take.png/24px-a3_fm_take.png)](offline_stub) icon appears.
+* Point the cursor at the item until the [![a3 fm take.png](_wikidata_images_thumb_5_5d_a3_fm_take.png_24px-a3_fm_take.png)](offline_stub) icon appears.
 * Press **[Space]** to take the item.
 
 Or you can choose to **Take** the item through the action menu **[Mouse wheel down]**.
@@ -83,7 +81,7 @@ Or you can choose to **Take** the item through the action menu **[Mouse wheel do
 You can easily replenish your magazines without opening the inventory.
 
 * Approach an ammo box or a vehicle, point your cursor at it and open the action menu with **[Mouse wheel down]**.
-* Select **Rearm [![a3 fm reammo.png](/wikidata/images/thumb/d/d4/a3_fm_reammo.png/24px-a3_fm_reammo.png)](offline_stub)**. This will replenish your magazines up to your default loadout count.
+* Select **Rearm [![a3 fm reammo.png](_wikidata_images_thumb_d_d4_a3_fm_reammo.png_24px-a3_fm_reammo.png)](offline_stub)**. This will replenish your magazines up to your default loadout count.
 
 *When you are low on ammo, your commander will often issue a rearm order at an exact place.*
 

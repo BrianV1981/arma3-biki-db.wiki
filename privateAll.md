@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 Hover & click on the images for description
@@ -52,7 +50,7 @@ Example 2:
     } <forEach> CustomEventHandlers;
 
     1. Because of the [import](import "import")-statement, code from CustomEventHandlers can use _a and _b without using [params](params "params") (even if _a and _b were provided via [_this](Magic_Variables#this), which is not the case here).
-    2. Code from CustomEventHandlers can only see _a and _b, but no other variables such as _c, [_x](Magic_Variables#x) or [_forEachIndex](Magic_Variables#forEachIndex).
+    2. Code from CustomEventHandlers can only see _a and _b, but no other variables such as _c, [_x](Magic_Variables#x) or [_forEachIndex](Magic_Variables#foreachindex).
     3. Code from CustomEventHandlers can modify _a and _b (e.g. _a [=](a___b) _b [/](a___b) 2), but only within its own scope (i.e. CustomEventHandlers [#](a_hash_b) (n [+](_) 1) will not see any changes that CustomEventHandlers [#](a_hash_b) n may have made to _a and _b).
     4. The values of _a, _b and _c after the [forEach](forEach "forEach")-loop are guaranteed to be the same as before the [forEach](forEach "forEach")-loop.
 
@@ -76,7 +74,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   [import](import "import") [private](private "private") [Variables#Scopes](Variables#Scopes "Variables")
+:   [import](import "import") [private](private "private") [Variables#Scopes](Variables#scopes-variables)
 
 ### Notes
 

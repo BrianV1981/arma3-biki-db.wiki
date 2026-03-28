@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Draws a line of a given colour between two 3D positions in the current frame. To be used mostly in a ["Draw3D"](Arma_3__Mission_Event_Handlers#Draw3D "Arma 3: Mission Event Handlers") [mission event handler](addMissionEventHandler "addMissionEventHandler").
+:   Draws a line of a given colour between two 3D positions in the current frame. To be used mostly in a ["Draw3D"](Arma_3__Mission_Event_Handlers#draw3d-arma-3-mission-event-handlers) [mission event handler](addMissionEventHandler "addMissionEventHandler").
 
 Groups:
 :   [Interaction](offline_stub "Category:Command Group: Interaction")
@@ -20,11 +18,11 @@ Syntax:
 :   drawLine3D [start, end, color, width]
 
 Parameters:
-:   start: [PositionAGL](Position#PositionAGL "Position")
-:   end: [PositionAGL](Position#PositionAGL "Position")
+:   start: [PositionAGL](Position#positionagl-position)
+:   end: [PositionAGL](Position#positionagl-position)
 :   color: [Color (RGBA)](Color "Color")
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 :   width: [Number](Number "Number") - (Optional, default 3)
 
 Return Value:
@@ -50,7 +48,7 @@ See also:
 
 [Killzone_Kid](offline_stub "User:Killzone Kid") - [c](offline_stub "Special:Contributions/Killzone Kid")
 :   Posted on Aug 31, 2013 - 09:27 (UTC)
-:   As the command syntax indicates, this command expects starting and ending position in format [PositionAGL](Position#PositionAGL "Position") meaning that over the land it expects [PositionATL](Position#PositionATL "Position") and over the sea [PositionASLW](Position#PositionASLW "Position"). Use additional [ASLToAGL](ASLToAGL "ASLToAGL") and [AGLToASL](AGLToASL "AGLToASL") commands wherever is necessary.
+:   As the command syntax indicates, this command expects starting and ending position in format [PositionAGL](Position#positionagl-position) meaning that over the land it expects [PositionATL](Position#positionatl-position) and over the sea [PositionASLW](Position#positionaslw-position). Use additional [ASLToAGL](ASLToAGL "ASLToAGL") and [AGLToASL](AGLToASL "AGLToASL") commands wherever is necessary.
 
     <addMissionEventHandler> ["Draw3D", {
     drawLine3D [<ASLToAGL> <eyePos> soldier1, <ASLToAGL> <eyePos> soldier2, [1,0,0,1]];

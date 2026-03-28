@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -19,7 +17,7 @@ Description:
     | * [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26") create a group if one is needed (otherwise uses <group> _vehicle) * create a driver if the vehicle needs one (`hasDriver = 1;` in config) * create [all non-FFV turrets](allTurrets "allTurrets") gunners (if the turret needs one - config {`hasGunner` without `dontCreateAI`) * create crew with **[ranks](rank "rank")** - with the driver as "LIEUTENANT" and all turret units as "SERGEANT", unlike a crewed vehicle placed in [Eden Editor](offline_stub "Category:Eden Editor") where all units are "PRIVATE". | * [add vehicle](addVehicle "addVehicle") to the group, unlike a crewed vehicle placed in [Eden Editor](offline_stub "Category:Eden Editor"). See [BIS_fnc_spawnVehicle](BIS_fnc_spawnVehicle "BIS fnc spawnVehicle") to spawn a crew-full vehicle with group addition * create cargo units. |
 
 Multiplayer:
-:   This command seems to be [LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting") with UAVs.
+:   This command seems to be [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting) with UAVs.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")
@@ -33,9 +31,9 @@ Parameters:
 :   vehicle: [Object](Object "Object") - vehicle to populate with crew
 
 Return Value:
-:   [Group](Group "Group") - the group of the created crew (since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94"); before that returned [Nothing](Nothing "Nothing"))
+:   [Group](Group "Group") - the group of the created crew (since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94"); before that returned [Nothing](Nothing "Nothing"))
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### Syntax 2
 
@@ -49,7 +47,7 @@ Parameters:
 Return Value:
 :   [Group](Group "Group") - the group of the created crew or [grpNull](grpNull "grpNull")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### Syntax 3
 
@@ -91,7 +89,7 @@ See also:
 
 [SilentSpike](offline_stub "User:SilentSpike") - [c](offline_stub "Special:Contributions/SilentSpike")
 :   Posted on Aug 20, 2014 - 14:01 (UTC)
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
+:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
 
     As of Arma 3 v1.26 the command will work on non-empty vehicles. If any of the crew defined in config are missing they will be added.
 

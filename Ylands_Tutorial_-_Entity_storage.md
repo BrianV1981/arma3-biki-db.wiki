@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Entity storage](index "Ylands Tutorial - Entity storage"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

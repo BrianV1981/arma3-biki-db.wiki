@@ -1,30 +1,28 @@
-From Bohemia Interactive Community
-
 Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
 
 Unit mode is used to add individual units, vehicles and objects on the map. To do so, double click on the empty space where you would like to add a unit. This will open the *Unit Dialogue*. You can also open the unit menu of an existing unit while in any editing mode other than waypoints by double clicking on the unit. Note that if there is no player unit on the map, the unit dialogue will only allow valid player units may be placed.
 
 ## Menu
 
-* [![Arma: Cold War Assault](/wikidata/images/thumb/b/b1/OFP_editor_units.jpg/99px-OFP_editor_units.jpg)](File_OFP_editor_units.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](_wikidata_images_thumb_b_b1_OFP_editor_units.jpg_99px-OFP_editor_units.jpg)](File_OFP_editor_units.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![ArmA](/wikidata/images/thumb/1/11/ArmA_editor_unit.jpg/110px-ArmA_editor_unit.jpg)](File_ArmA_editor_unit.jpg "ArmA")
+* [![ArmA](_wikidata_images_thumb_1_11_ArmA_editor_unit.jpg_110px-ArmA_editor_unit.jpg)](File_ArmA_editor_unit.jpg "ArmA")
 
   [ArmA](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](/wikidata/images/thumb/a/ac/Arma2_editor_unit.jpg/120px-Arma2_editor_unit.jpg)](File_Arma2_editor_unit.jpg "Arma 2")
+* [![Arma 2](_wikidata_images_thumb_a_ac_Arma2_editor_unit.jpg_120px-Arma2_editor_unit.jpg)](File_Arma2_editor_unit.jpg "Arma 2")
 
   [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [![Take On Helicopters](/wikidata/images/thumb/6/69/tkoh_editor_units.jpg/120px-tkoh_editor_units.jpg)](File_tkoh_editor_units.jpg "Take On Helicopters")
+* [![Take On Helicopters](_wikidata_images_thumb_6_69_tkoh_editor_units.jpg_120px-tkoh_editor_units.jpg)](File_tkoh_editor_units.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](/wikidata/images/thumb/5/5c/Arma3_editor_unit.jpg/120px-Arma3_editor_unit.jpg)](File_Arma3_editor_unit.jpg "Arma 3")
+* [![Arma 3](_wikidata_images_thumb_5_5c_Arma3_editor_unit.jpg_120px-Arma3_editor_unit.jpg)](File_Arma3_editor_unit.jpg "Arma 3")
 
   [Arma 3](Category_Arma_3 "Category:Arma 3")
 
 ### Side
 
-There are four [sides](Side "Side") to which units can be assigned to: *BLUFOR*, *OPFOR*, *Independent* and *Civilian*. *BLUFOR* and *OPFOR* will always start the mission as enemies. The *Independent* side's relations with the first two sides can be set on a mission by mission basis using the [Intel Dialogue](Mission_Editor#Intel "Mission Editor"). The *Civilian* side will also inherit the friends and enemies of the *Independent* side. The difference is that the *Civilian* side are considered to be friends by all sides (killing civilians is bad!).
+There are four [sides](Side "Side") to which units can be assigned to: *BLUFOR*, *OPFOR*, *Independent* and *Civilian*. *BLUFOR* and *OPFOR* will always start the mission as enemies. The *Independent* side's relations with the first two sides can be set on a mission by mission basis using the [Intel Dialogue](Mission_Editor#intel-mission-editor). The *Civilian* side will also inherit the friends and enemies of the *Independent* side. The difference is that the *Civilian* side are considered to be friends by all sides (killing civilians is bad!).
 
 Once a player unit is on the map, *Game Logic* and *Empty* sides become available. The *Game Logic* side is used for abstract [game logic](Game_Logic "Game Logic") objects, which among other uses can be used to create script like effects from within the mission editor. The *Empty* side includes empty versions of every side's vehicles, and map objects such ammo crates, sound sources, tents, flagpoles and fences. The side of an entity changes the available options is many other dialogues. It is not possible to change the side of an object once it has been placed. Player friendly units are represented by green icons, enemy units by red, *Civilian* and *Game Logic* units by blue, and *Empty* side objects by dark yellow.
 
@@ -38,7 +36,7 @@ This is the general type of entity you wish to place. The purpose of this class 
 
 ### Control
 
-[![](/wikidata/images/d/dc/icon_map_unit.jpg)](File_icon_map_unit.jpg)
+[![](_wikidata_images_d_dc_icon_map_unit.jpg)](File_icon_map_unit.jpg)
 
 Player unit / playable unit / non-playable unit
 
@@ -83,7 +81,7 @@ Highly skilled units can see farther, shoot more accurately and be generally mor
 
 ### Initialization
 
-Any [script](Scripting "Scripting") code placed in this box will be executed as the mission begins. Script code is extremely powerful and useful - it allows you to create many effects and change aspects of the mission that would not be possible using only the graphical interface of the mission editor. For example, to make a soldier begin the mission unarmed, add "[removeAllWeapons](removeAllWeapons "removeAllWeapons") [this](Magic_Variables#this_2 "Magic Variables")" (without the quotation marks) to it is initialization string. Any [expressions](Expression "Expression") in the initialization field must return [nothing](Nothing "Nothing"), or an error message will prevent the unit dialogue from closing.
+Any [script](Scripting "Scripting") code placed in this box will be executed as the mission begins. Script code is extremely powerful and useful - it allows you to create many effects and change aspects of the mission that would not be possible using only the graphical interface of the mission editor. For example, to make a soldier begin the mission unarmed, add "[removeAllWeapons](removeAllWeapons "removeAllWeapons") [this](Magic_Variables#this-2-magic-variables)" (without the quotation marks) to it is initialization string. Any [expressions](Expression "Expression") in the initialization field must return [nothing](Nothing "Nothing"), or an error message will prevent the unit dialogue from closing.
 In MP every init field is always run on every computer on every initialization - including JIP.
 
 ### Description
@@ -116,9 +114,9 @@ This is a script code condition which must return true in order for the object t
 
 ### Placement Radius
 
-Changes the object's starting position to a random point within a circle of this radius, in metres. This can be used to add some randomness to your mission. For grouped units, the placement radius is only used by the group leader, and group members with a [*Special*](#Special) setting of *None* (or *In Cargo* for a group without suitable vehicle).
+Changes the object's starting position to a random point within a circle of this radius, in metres. This can be used to add some randomness to your mission. For grouped units, the placement radius is only used by the group leader, and group members with a [*Special*](#special) setting of *None* (or *In Cargo* for a group without suitable vehicle).
 
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")
 
 ### Show Info
 

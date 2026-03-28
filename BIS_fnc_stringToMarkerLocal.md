@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
 
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Converts serialized data from [BIS_fnc_markerToString](BIS_fnc_markerToString "BIS fnc markerToString") into a [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") map marker
+:   Converts serialized data from [BIS_fnc_markerToString](BIS_fnc_markerToString "BIS fnc markerToString") into a [local](Multiplayer_Scripting#locality-multiplayer-scripting) map marker
 
 Execution:
 :   [call](call "call")
@@ -26,7 +24,7 @@ Parameters:
 :   data: [String](String "String") - serialized data
 
 Return Value:
-:   [String](String "String") - created [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") marker
+:   [String](String "String") - created [local](Multiplayer_Scripting#locality-multiplayer-scripting) marker
 
 ### Examples
 

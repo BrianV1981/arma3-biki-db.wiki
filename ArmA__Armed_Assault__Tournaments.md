@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Tournaments](offline_stub "Category:ArmA: Armed Assault: Tournaments")
 
 Leagues and tournaments will be an essential part of the competitive multiplayer arena of Armed Assault. Some tournaments have material or value prizes in addition to recognition and graphic trophies.

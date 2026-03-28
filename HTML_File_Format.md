@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")
 
 ⚠
 
-This article contains information about creating and using HTML files for the  [HTML Control](Arma__GUI_Configuration#HTML "Arma: GUI Configuration") and **not** for the briefing.
+This article contains information about creating and using HTML files for the  [HTML Control](Arma__GUI_Configuration#html-arma-gui-configuration) and **not** for the briefing.
 
 If you want to write a (de)briefing, see [Briefing.html](Briefing "Briefing.html").
 
@@ -44,7 +42,7 @@ Be sure to use the proper charset depending on the file encoding:
 
 ### Sections
 
-For the  [HTML Control](Arma__GUI_Configuration#HTML "Arma: GUI Configuration") you have to define at least one section and can have multiple ones.
+For the  [HTML Control](Arma__GUI_Configuration#html-arma-gui-configuration) you have to define at least one section and can have multiple ones.
 
 Section start
 :   ```
@@ -56,7 +54,7 @@ Section ends
     <hr>
     ```
 
-The first section will be shown in the  [HTML Control](Arma__GUI_Configuration#HTML "Arma: GUI Configuration") at startup or if you load an HTML file with the [htmlLoad](htmlLoad "htmlLoad") script command.
+The first section will be shown in the  [HTML Control](Arma__GUI_Configuration#html-arma-gui-configuration) at startup or if you load an HTML file with the [htmlLoad](htmlLoad "htmlLoad") script command.
 
 Example
 :   ```
@@ -81,7 +79,7 @@ There are some different tags you can use. The default one is 'p'.
     | Title lv 5 | ``` <h5> ``` | ``` </h5> ``` |
     | Title lv 6 | ``` <h6> ``` | ``` </h6> ``` |
 
-You can define a different font and size to each of this paragraph types. This is done in the definition of the  [HTML Control](Arma__GUI_Configuration#HTML "Arma: GUI Configuration").
+You can define a different font and size to each of this paragraph types. This is done in the definition of the  [HTML Control](Arma__GUI_Configuration#html-arma-gui-configuration).
 
 #### Paragraphs Attributes
 
@@ -119,7 +117,7 @@ Example
 
 ### Bold Text
 
-You can highlight some text passages with the bold tag. All text between the start and end tag will be shown in an other font! The font to use with this tag is defined in the  [HTML Control](Arma__GUI_Configuration#HTML "Arma: GUI Configuration").
+You can highlight some text passages with the bold tag. All text between the start and end tag will be shown in an other font! The font to use with this tag is defined in the  [HTML Control](Arma__GUI_Configuration#html-arma-gui-configuration).
 
 Start Tag
 :   ```
@@ -138,7 +136,7 @@ Example
 
 ### Links
 
-With Links you can link to an other section you defined in you html file. The Text (or image) between the tags will be displayed as link. If you later click on this link, the  [HTML Control](Arma__GUI_Configuration#HTML "Arma: GUI Configuration") will show the linked section.  
+With Links you can link to an other section you defined in you html file. The Text (or image) between the tags will be displayed as link. If you later click on this link, the  [HTML Control](Arma__GUI_Configuration#html-arma-gui-configuration) will show the linked section.  
 You need to add an "#" to the section name in tag attribute href.
 
 Start Tag

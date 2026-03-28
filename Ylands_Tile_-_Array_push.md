@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array push](index "Ylands Tile - Array push"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Push(Array, Object)
 
-[![YlandsTile-194.png](/wikidata/images/6/64/YlandsTile-194.png)](offline_stub)
+[![YlandsTile-194.png](_wikidata_images_6_64_YlandsTile-194.png)](offline_stub)
 
-[![YlandsTile-194-rv.png](/wikidata/images/7/7b/YlandsTile-194-rv.png)](offline_stub)
+[![YlandsTile-194-rv.png](_wikidata_images_7_7b_YlandsTile-194-rv.png)](offline_stub)
 
 ```
 push(...object: T[]): number;
@@ -28,9 +26,9 @@ This instruction will add **new item** to the end of an array. This instruction 
 
 ## Push(Array, Object)
 
-[![YlandsTile-763.png](/wikidata/images/1/14/YlandsTile-763.png)](offline_stub)
+[![YlandsTile-763.png](_wikidata_images_1_14_YlandsTile-763.png)](offline_stub)
 
-[![YlandsTile-763-rv.png](/wikidata/images/e/e5/YlandsTile-763-rv.png)](offline_stub)
+[![YlandsTile-763-rv.png](_wikidata_images_e_e5_YlandsTile-763-rv.png)](offline_stub)
 
 ```
 push(...object: T[][]): number;

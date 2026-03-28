@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - String](index "Ylands Tile category - String"))
 
 # String

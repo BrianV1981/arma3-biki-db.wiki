@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters](offline_stub "Category:Take On Helicopters")
 
-[Take On Helicopters: Rearmed](http://takeonthegame.com/rearmed/) is a project released with patch [1.06 (Downtown)](Take_On_Helicopters__Patches#Patch_1.06_.22Downtown.22 "Take On Helicopters: Patches"). It automatically merges content from [Arma 2](offline_stub "Category:Arma 2") and [Arma 2: Operation Arrowhead](Arma_2__Operation_Arrowhead "Arma 2: Operation Arrowhead") into [Take On Helicopters](offline_stub "Category:Take On Helicopters").
+[Take On Helicopters: Rearmed](http://takeonthegame.com/rearmed/) is a project released with patch [1.06 (Downtown)](Take_On_Helicopters__Patches#patch-106-22downtown22-take-on-helicopters-patches). It automatically merges content from [Arma 2](offline_stub "Category:Arma 2") and [Arma 2: Operation Arrowhead](Arma_2__Operation_Arrowhead "Arma 2: Operation Arrowhead") into [Take On Helicopters](offline_stub "Category:Take On Helicopters").
 
 ## Key Features
 

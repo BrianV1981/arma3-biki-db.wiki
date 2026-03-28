@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [MP Warlords](index "MP Warlords"))  
 
 Categories: [Arma 3: MP Modes](offline_stub "Category:Arma 3: MP Modes")[Introduced with Arma 3 version 1.86](offline_stub "Category:Introduced with Arma 3 version 1.86")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.86") [1.86](offline_stub "Category:Introduced with Arma 3 version 1.86")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.86") [1.86](offline_stub "Category:Introduced with Arma 3 version 1.86")
 
 Warlords for Arma 3 is a multiplayer mode set up as a sort of Sector Control / CTI hybrid supporting TvT, PvP as well as COOP and even solo play against the AI.
 
@@ -20,25 +18,25 @@ Here you will find the summary of work that needs to be done in the scenario edi
 
 * All Warlords modules can be found under *Systems > Warlords*.
 
-[![Warlords modules.png](/wikidata/images/thumb/f/ff/Warlords_modules.png/640px-Warlords_modules.png)](offline_stub)
+[![Warlords modules.png](_wikidata_images_thumb_f_ff_Warlords_modules.png_640px-Warlords_modules.png)](offline_stub)
 
 * Place the **Warlords Init** module anywhere on the map (its position is irrelevant).
   + Feel free to tweak the settings in the module window (you open this window by double clicking on a placed module icon). Check the tooltips for each parameter.
 * Place two **Warlords Base** modules (one for each faction) on the locations you want to have the starting faction bases.
   + Don't forget to properly set up the *side* parameter in the module window!
 
-[![parameter.png](/wikidata/images/thumb/a/a6/parameter.png/640px-parameter.png)](offline_stub)
+[![parameter.png](_wikidata_images_thumb_a_a6_parameter.png_640px-parameter.png)](offline_stub)
 
 * Place **Warlords Sector** modules on desired sector locations.
   + You can change various parameters for individual sectors and bases in their module windows.
 * Connect the bases and the sectors by right clicking on any of them, selecting "Connect > Sync to" and left clicking on the sector or base you want to connect.
   + Connecting sectors defines which sectors need to be captured before unlocking a new sector.
 
-[![connecting.png](/wikidata/images/thumb/6/65/connecting.png/640px-connecting.png)](offline_stub)
+[![connecting.png](_wikidata_images_thumb_6_65_connecting.png_640px-connecting.png)](offline_stub)
 
 * Repeat this for other sectors until you've got all the sectors and bases linked in a reasonable way.
 
-[![network.png](/wikidata/images/thumb/7/7f/network.png/640px-network.png)](offline_stub)
+[![network.png](_wikidata_images_thumb_7_7f_network.png_640px-network.png)](offline_stub)
 
 * If you don't want to rely on random spawn positions, you can use **Warlords Spawn Point** modules.
   + You can also use empty triggers in the same way (in case you reach maximum group limit).
@@ -51,13 +49,13 @@ Here you will find the summary of work that needs to be done in the scenario edi
 * Make sure all of them are set as *Player* or *Playable*.
 * Make sure that all playable units are in separate groups.
 
-[![playable.png](/wikidata/images/thumb/a/ae/playable.png/640px-playable.png)](offline_stub)
+[![playable.png](_wikidata_images_thumb_a_ae_playable.png_640px-playable.png)](offline_stub)
 
 ### 3. Set up multiplayer rules
 
 * You will find these settings under *Attributes > Multiplayer...* in the toolbar at the top of the screen.
 
-[![mp settings.png](/wikidata/images/thumb/b/bd/mp_settings.png/640px-mp_settings.png)](offline_stub)
+[![mp settings.png](_wikidata_images_thumb_b_bd_mp_settings.png_640px-mp_settings.png)](offline_stub)
 
 * You can set most of these to your liking, however there is one attribute that needs to be set up specifically in order for the mode to work properly:
   + **Respawn** has to be set to **Respawn on Custom Position**

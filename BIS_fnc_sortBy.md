@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.58") [0.58](offline_stub "Category:Introduced with Arma 3 version 0.58")
 
 Hover & click on the images for description
@@ -30,7 +28,7 @@ Parameters:
 :   algorithm: [Code](Code "Code") - (Optional, default { [_x](Magic_Variables#x) })
 
     * needs to return [String](String "String"), [Number](Number "Number") or [Array](Array "Array") - see [sort](sort "sort")
-    * [_x](Magic_Variables#x "Magic Variables") refers to array item
+    * [_x](Magic_Variables#x-magic-variables) refers to array item
 :   direction: [String](String "String") - (Optional, default "ASCEND") case-insensitive
 
     * "ASCEND" for ascending sorting

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Sensors](index "Arma 3 Sensors"))  
 
 Category: [Arma 3](offline_stub "Category:Arma 3")
@@ -16,7 +14,7 @@ Vehicle and ammo sensors for target detection and tracking.
 
 # User Interface
 
-[![Arma 3 Sensors Sensor Display symbology.png](/wikidata/images/thumb/5/59/Arma_3_Sensors_Sensor_Display_symbology.png/450px-Arma_3_Sensors_Sensor_Display_symbology.png)](offline_stub)
+[![Arma 3 Sensors Sensor Display symbology.png](_wikidata_images_thumb_5_59_Arma_3_Sensors_Sensor_Display_symbology.png_450px-Arma_3_Sensors_Sensor_Display_symbology.png)](offline_stub)
 
 ## Action keybinds (default)
 
@@ -74,9 +72,9 @@ See **[Custom Panels](Arma_3__Custom_Info "Arma 3: Custom Info")** page for more
   + *Can be adjusted in-game via [vehicleReportOwnPosition](vehicleReportOwnPosition "vehicleReportOwnPosition"), [setVehicleReportOwnPosition](setVehicleReportOwnPosition "setVehicleReportOwnPosition") or in Eden editor vehicle attributes - Electronics & Sensors*
 * with **send** capability - broadcasts all targets acquired by own sensor suite to everyone on the same side who has a receive capability
   + *Can be adjusted in-game via [vehicleReportRemoteTargets](vehicleReportRemoteTargets "vehicleReportRemoteTargets"), [setVehicleReportRemoteTargets](setVehicleReportRemoteTargets "setVehicleReportRemoteTargets") or in Eden editor vehicle attributes - Electronics & Sensors*
-* with **receive** capability - receives targets from send-enabled units on the same side; the targets will be displayed on [Sensor panel](Arma_3_Custom_Info#Modules "Arma 3 Custom Info") - meaning the vehicle has to have the sensor panel in the first place
+* with **receive** capability - receives targets from send-enabled units on the same side; the targets will be displayed on [Sensor panel](Arma_3_Custom_Info#modules-arma-3-custom-info) - meaning the vehicle has to have the sensor panel in the first place
   + *Can be adjusted in-game via [vehicleReceiveRemoteTargets](vehicleReceiveRemoteTargets "vehicleReceiveRemoteTargets"), [setVehicleReceiveRemoteTargets](setVehicleReceiveRemoteTargets "setVehicleReceiveRemoteTargets") or in Eden editor vehicle attributes - Electronics & Sensors*
-* with **targeting** ([sensor](Arma_3_Sensors_config_reference#componentType "Arma 3 Sensors config reference")) capability - conditioned by the receive capability; adds an ability to mark targets received via data link and achieve an easier lock-on or engage these targets with [lock-after-launch](A3_Targeting_config_reference#autoSeekTarget "A3 Targeting config reference") ammo.
+* with **targeting** ([sensor](Arma_3_Sensors_config_reference#componenttype-arma-3-sensors-config-reference)) capability - conditioned by the receive capability; adds an ability to mark targets received via data link and achieve an easier lock-on or engage these targets with [lock-after-launch](A3_Targeting_config_reference#autoseektarget-a3-targeting-config-reference) ammo.
 
 # Vehicles
 

@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Time scale](index "Ylands Tile - Time scale"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Time Scale
 
-[![YlandsTile-160-get.png](/wikidata/images/5/5d/YlandsTile-160-get.png)](offline_stub)
+[![YlandsTile-160-get.png](_wikidata_images_5_5d_YlandsTile-160-get.png)](offline_stub)
 
-[![YlandsTile-160-set.png](/wikidata/images/5/51/YlandsTile-160-set.png)](offline_stub)
+[![YlandsTile-160-set.png](_wikidata_images_5_51_YlandsTile-160-set.png)](offline_stub)
 
 ```
 static get timeScale(): number;

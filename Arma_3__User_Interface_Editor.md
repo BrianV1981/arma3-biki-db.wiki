@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [GUI Topics](offline_stub "Category:GUI Topics")
 
 The User Interface editor can be launched from the [Debug Console](Arma_3__Debug_Console "Arma 3: Debug Console") -> "GUI Editor" button.
@@ -10,7 +8,7 @@ The following tutorial gives an introduction to the GUI Editor in Arma. The cont
 
 ### Access
 
-The GUI Editor can be opened via the debug console in the escape menu. The button "GUI Editor" opens the user interface. If you don't see the debug console make sure that you have [access](Arma_3__Debug_Console#Access "Arma 3: Debug Console") to it.
+The GUI Editor can be opened via the debug console in the escape menu. The button "GUI Editor" opens the user interface. If you don't see the debug console make sure that you have [access](Arma_3__Debug_Console#access-arma-3-debug-console) to it.
 
 ### The Grid
 
@@ -18,7 +16,7 @@ The position of your UI is determined by [screen coordinates](Arma_3__GUI_Coordi
 
 ⓘ
 
-When using these values the UI will be fixed to the center of the screen. If you want to have your UI appear somewhere else you need to know [which values to use instead](Arma_3__GUI_Coordinates#Using_the_grids_in_the_GUI_Editor "Arma 3: GUI Coordinates").  
+When using these values the UI will be fixed to the center of the screen. If you want to have your UI appear somewhere else you need to know [which values to use instead](Arma_3__GUI_Coordinates#using-the-grids-in-the-gui-editor-arma-3-gui-coordinates).  
 The GUI Editor also does not support mixed position macros (at least not with horrendous effort). In this case you will need to understand screen coordinates and edit them in your config by hand.
 
 |  |  |
@@ -45,8 +43,8 @@ You can create a control by right clicking on free space. A list of available co
 | IGUIBack | Deprecated. |
 | [RscButton](CT_BUTTON "CT BUTTON") | Can be clicked on. Functionality is added via [UIEH](User_Interface_Event_Handlers "User Interface Event Handlers"). |
 | [RscButtonMenu](CT_SHORTCUTBUTTON "CT SHORTCUTBUTTON") | Arma 3's default menu button. Used in menus like the escape menu. Is more customizable than RscButton. |
-| RscButtonMenuCancel | Closes the UI with [exit code 2](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers"). |
-| RscButtonMenuOK | Closes the UI with [exit code 1](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers"). |
+| RscButtonMenuCancel | Closes the UI with [exit code 2](User_Interface_Event_Handlers#onunload-user-interface-event-handlers). |
+| RscButtonMenuOK | Closes the UI with [exit code 1](User_Interface_Event_Handlers#onunload-user-interface-event-handlers). |
 | [RscCheckbox](CT_CHECKBOX "CT CHECKBOX") | Control with two possible states: checked and unchecked. |
 | [RscCombo](CT_COMBO "CT COMBO") | Dropdown menu. |
 | [RscControlsGroup](CT_CONTROLS_GROUP "CT CONTROLS GROUP") | Container for other controls to group them together. |
@@ -72,7 +70,7 @@ Selecting one and confirming with OK will add this control to the screen. Some c
 | Background color | The color of the background. Same format as Text Color. |
 | Active color | The color of the control when it is focused. Applicable to all interactable controls such as buttons. |
 | Tooltip | Text that is displayed in a small box at the cursor position when hovering over the control. |
-| Text size | The font size in screen coordinates. See [the size/sizeEx attribute](Arma_3__GUI_Coordinates#The_size.2FsizeEx_attribute "Arma 3: GUI Coordinates"). |
+| Text size | The font size in screen coordinates. See [the size/sizeEx attribute](Arma_3__GUI_Coordinates#the-size2fsizeex-attribute-arma-3-gui-coordinates). |
 | Position type | One of absolute, safeZone, GUI_GRID (or whatever you set as your variable name) or a controls group. Used to switch to this grid for this control. Using "ControlGroup: 1234" means relative to the control group as a child control. |
 
 You can move controls around by holding left mouse button and moving your mouse. Resizing is possible by holding ALT and dragging a corner of the control to the desired size.
@@ -262,7 +260,7 @@ Following variants determine in what format the element position will be saved
 
 ⚠
 
-The current GUI_GRID setting does not work. A fix can be found [here](Arma_3__GUI_Coordinates#Using_the_grids_in_the_GUI_Editor "Arma 3: GUI Coordinates").
+The current GUI_GRID setting does not work. A fix can be found [here](Arma_3__GUI_Coordinates#using-the-grids-in-the-gui-editor-arma-3-gui-coordinates).
 
 ## Export
 
@@ -364,8 +362,8 @@ class Group : RscControlsGroup
 
 **Example**
 
-[![Arma3 UI Editor Import Config.jpg](/wikidata/images/thumb/7/7a/Arma3_UI_Editor_Import_Config.jpg/250px-Arma3_UI_Editor_Import_Config.jpg)](offline_stub)
-[![Arm3 UI Editor Import Config Result.jpg](/wikidata/images/thumb/c/c3/Arm3_UI_Editor_Import_Config_Result.jpg/250px-Arm3_UI_Editor_Import_Config_Result.jpg)](offline_stub)
+[![Arma3 UI Editor Import Config.jpg](_wikidata_images_thumb_7_7a_Arma3_UI_Editor_Import_Config.jpg_250px-Arma3_UI_Editor_Import_Config.jpg)](offline_stub)
+[![Arm3 UI Editor Import Config Result.jpg](_wikidata_images_thumb_c_c3_Arm3_UI_Editor_Import_Config_Result.jpg_250px-Arm3_UI_Editor_Import_Config_Result.jpg)](offline_stub)
 
 ## Known Issues
 

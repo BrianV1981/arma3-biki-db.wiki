@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Demoniac](offline_stub "User:Demoniac")(Redirected from [Demoniac's Sandbox](index "Demoniac's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

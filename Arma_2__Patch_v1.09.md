@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Patches & Updates](offline_stub "Category:Arma 2: Patches & Updates")
 
 ### ARMA 2 UPDATE 1.09

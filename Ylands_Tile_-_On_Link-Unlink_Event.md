@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Link-Unlink Event](index "Ylands Tile - On Link-Unlink Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Unlink
 
-[![YlandsTile-463.png](/wikidata/images/b/b9/YlandsTile-463.png)](offline_stub)
+[![YlandsTile-463.png](_wikidata_images_b_b9_YlandsTile-463.png)](offline_stub)
 
 ### Availability
 
@@ -23,7 +21,7 @@ Called when an **energy entity** is unlinked from the energy network.
 
 ## On Unlink
 
-[![YlandsTile-464.png](/wikidata/images/e/e1/YlandsTile-464.png)](offline_stub)
+[![YlandsTile-464.png](_wikidata_images_e_e1_YlandsTile-464.png)](offline_stub)
 
 ### Availability
 

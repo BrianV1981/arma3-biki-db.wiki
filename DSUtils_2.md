@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Official Tools](offline_stub "Category:Arma 2: Official Tools")
 
 ### Basic information

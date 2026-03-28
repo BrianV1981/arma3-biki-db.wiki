@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Addon Editing](offline_stub "Category:ArmA: Armed Assault: Addon Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 ### The Principle

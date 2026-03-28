@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Add-Remove entity storage](index "Ylands Tile - Add-Remove entity storage"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Remove Storage(Entity, Storage)
 
-[![YlandsTile-163.png](/wikidata/images/5/5b/YlandsTile-163.png)](offline_stub)
+[![YlandsTile-163.png](_wikidata_images_5_5b_YlandsTile-163.png)](offline_stub)
 
 ```
 removeStorage(storage: YEntityStorage): void;

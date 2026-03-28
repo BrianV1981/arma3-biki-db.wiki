@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 random point in sphere](index "Ylands Tile - Vector3 random point in sphere"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

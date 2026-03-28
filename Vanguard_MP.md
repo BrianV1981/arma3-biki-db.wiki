@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Vanguard MP](index "Vanguard MP"))  
 
 Category: [Arma 3: MP Modes](offline_stub "Category:Arma 3: MP Modes")
@@ -52,7 +50,7 @@ This is the main module, which controls most of the parameters of the game mode.
   + Into AI members: Experimental feature, which will give a certain amount of AI soldiers divided for a side, to ensure that 10 units (players and AI) by default. They are divided into equal sized groups for the player on the side. If the player dies, he will respawn into one of his AI members.   
     - This functionality also enables players to Join in Progress, as they will replace an AI member in one of the groups.
 
-[![vanguardObjectiveArea.jpg](/wikidata/images/thumb/9/97/vanguardObjectiveArea.jpg/800px-vanguardObjectiveArea.jpg)](offline_stub)
+[![vanguardObjectiveArea.jpg](_wikidata_images_thumb_9_97_vanguardObjectiveArea.jpg_800px-vanguardObjectiveArea.jpg)](offline_stub)
 
 ### Vanguard: Starting Area
 
@@ -67,7 +65,7 @@ This is the starting area for each side.
   + There can be either 2 bases for sufficient setup of the scenario, or 3.
   + Starting areas can be randomized, and composition in the starting area will be removed to two-columns layout, with units spawning in the middle. This randomization can be set up only in server lobby params.
 
-[![vanguardStartingArea.jpg](/wikidata/images/thumb/a/a4/vanguardStartingArea.jpg/800px-vanguardStartingArea.jpg)](offline_stub)
+[![vanguardStartingArea.jpg](_wikidata_images_thumb_a_a4_vanguardStartingArea.jpg_800px-vanguardStartingArea.jpg)](offline_stub)
 
 ## Server lobby params
 

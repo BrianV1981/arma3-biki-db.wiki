@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Common Scripting Errors](offline_stub "Category:Common Scripting Errors")
 
 This error occurs when there is a syntax error contained inside a block of code that makes up part of another statement.

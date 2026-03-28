@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Play particle](index "Ylands Tile - Play particle"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Play Particle(Particle, Position, Rotation, Scale)
 
-[![YlandsTile-170.png](/wikidata/images/7/73/YlandsTile-170.png)](offline_stub)
+[![YlandsTile-170.png](_wikidata_images_7_73_YlandsTile-170.png)](offline_stub)
 
 ```
 static play(particle: YParticle, position: YVector3, rotation: YVector3, scale: number): void;
@@ -44,7 +42,7 @@ Allows to **play** **particle effect** at given position.
 
 ## Play Particle(Particle template, Position, Rotation)
 
-[![YlandsTile-796.png](/wikidata/images/4/43/YlandsTile-796.png)](offline_stub)
+[![YlandsTile-796.png](_wikidata_images_4_43_YlandsTile-796.png)](offline_stub)
 
 ```
 static play(particleTemplate: YParticleEffectTemplate, position: YVector3, rotation: YVector3): void;
@@ -68,7 +66,7 @@ Allows to **play** a **particle effect** from a **particle effect template** at 
 
 ## Play Particle(Particle template, Entity, Position, Rotation)
 
-[![YlandsTile-1307.png](/wikidata/images/1/12/YlandsTile-1307.png)](offline_stub)
+[![YlandsTile-1307.png](_wikidata_images_1_12_YlandsTile-1307.png)](offline_stub)
 
 ```
 static play(particleTemplate: YParticleEffectTemplate, entity: YEntity, position: YVector3, rotation: YVector3): void;

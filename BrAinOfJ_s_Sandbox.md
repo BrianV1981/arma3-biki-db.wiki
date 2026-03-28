@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [BrAinOfJ](offline_stub "User:BrAinOfJ")(Redirected from [BrAinOfJ's Sandbox](index "BrAinOfJ's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

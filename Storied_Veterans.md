@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
 | Storied Veterans  [stov aged.gif](offline_stub) |

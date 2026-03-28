@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Store](index "Ylands Codex Store"))
 
 wip

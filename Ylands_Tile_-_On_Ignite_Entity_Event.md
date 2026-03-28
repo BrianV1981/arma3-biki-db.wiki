@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Ignite Entity Event](index "Ylands Tile - On Ignite Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Ignite
 
-[![YlandsTile-61.png](/wikidata/images/6/60/YlandsTile-61.png)](offline_stub)
+[![YlandsTile-61.png](_wikidata_images_6_60_YlandsTile-61.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called whenever an **explosive entity** becomes **ignited** (explosion timer ini
 
 ## On Ignite
 
-[![YlandsTile-373.png](/wikidata/images/1/15/YlandsTile-373.png)](offline_stub)
+[![YlandsTile-373.png](_wikidata_images_1_15_YlandsTile-373.png)](offline_stub)
 
 ### Availability
 

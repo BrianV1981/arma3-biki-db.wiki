@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character inventory](index "Ylands Tile - Character inventory"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

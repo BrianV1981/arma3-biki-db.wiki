@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Performance Optimisation](index "Arma 3 Performance Optimisation"))  
 
 Category: [Arma 3](offline_stub "Category:Arma 3")
@@ -11,7 +9,7 @@ Arma 3 performance has always been a great interrogation topic. This page brings
 * **use auto-detection** as a base for other settings - the autodetect button knows best, most of the time
   + an exception to that being that auto-detection will set the render sampling to *at least* 100% - this is not ideal if one wants to play e.g in 1920×1080 on a 3840×2160 screen.
 * in order to bring some relief to the CPU, play with (terrain/object) view distance
-* to alleviate pressure on the GPU, lower PiP settings and reduce 3D **[Sampling](#General)**
+* to alleviate pressure on the GPU, lower PiP settings and reduce 3D **[Sampling](#general)**
 * to reduce stutter and greatly improve loading times, it is highly recommended to install Arma 3 on a Solid State Drive (SSD)
 
 ⚠
@@ -21,15 +19,15 @@ Arma 3 performance has always been a great interrogation topic. This page brings
 
 ## Video Options
 
-* [![General](/wikidata/images/thumb/e/ed/arma3_video_options_general.png/433px-arma3_video_options_general.png)](offline_stub "General")
+* [![General](_wikidata_images_thumb_e_ed_arma3_video_options_general.png_433px-arma3_video_options_general.png)](offline_stub "General")
 
-  **[General](#General)**
-* [![Display](/wikidata/images/thumb/b/b8/arma3_video_options_display.png/433px-arma3_video_options_display.png)](offline_stub "Display")
+  **[General](#general)**
+* [![Display](_wikidata_images_thumb_b_b8_arma3_video_options_display.png_433px-arma3_video_options_display.png)](offline_stub "Display")
 
-  **[Display](#Display)**
-* [![AA & PP](/wikidata/images/thumb/5/57/arma3_video_options_aanpp.png/433px-arma3_video_options_aanpp.png)](offline_stub "AA & PP")
+  **[Display](#display)**
+* [![AA & PP](_wikidata_images_thumb_5_57_arma3_video_options_aanpp.png_433px-arma3_video_options_aanpp.png)](offline_stub "AA & PP")
 
-  **[AA & PP](#AA_&_PP)**
+  **[AA & PP](#aa--pp)**
 
 ## Settings Impacts
 

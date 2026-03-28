@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Logic Template On Logic Spawn](index "Ylands Tile - Logic Template On Logic Spawn"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Game Logic Spawn
 
-[![YlandsTile-560.png](/wikidata/images/2/28/YlandsTile-560.png)](offline_stub)
+[![YlandsTile-560.png](_wikidata_images_2_28_YlandsTile-560.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when the **game logic** is spawned to the world from **template**.
 
 ## On Game Logic Spawn
 
-[![YlandsTile-915.png](/wikidata/images/0/09/YlandsTile-915.png)](offline_stub)
+[![YlandsTile-915.png](_wikidata_images_0_09_YlandsTile-915.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
 
 | Shack Tactical  [Shacktac header.jpg](offline_stub) |

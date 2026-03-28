@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Sgt Eversmann](offline_stub "User:Sgt Eversmann")(Redirected from [Sgt Eversmann's Sandbox](index "Sgt Eversmann's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

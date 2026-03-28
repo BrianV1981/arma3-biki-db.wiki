@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -44,7 +42,7 @@ See also:
 
 [Hypoxic125](offline_stub "User:Hypoxic125") - [c](offline_stub "Special:Contributions/Hypoxic125")
 :   Posted on Nov 01, 2022 - 06:36 (UTC)
-:   Units are removed from the chat channel on RESPAWN. Be sure to add units back to their custom chat channels upon respawn via [onPlayerRespawn.sqf](Event_Scripts#onPlayerRespawn.sqf "Event Scripts") or [Respawn Event Handler](Arma_3__Event_Handlers#Respawn "Arma 3: Event Handlers").
+:   Units are removed from the chat channel on RESPAWN. Be sure to add units back to their custom chat channels upon respawn via [onPlayerRespawn.sqf](Event_Scripts#onplayerrespawnsqf-event-scripts) or [Respawn Event Handler](Arma_3__Event_Handlers#respawn-arma-3-event-handlers).
 
 Retrieved from "<https://community.bistudio.com/wiki?title=radioChannelAdd&oldid=370595>"
 

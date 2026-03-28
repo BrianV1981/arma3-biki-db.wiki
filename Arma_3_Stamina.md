@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Stamina](index "Arma 3 Stamina"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")

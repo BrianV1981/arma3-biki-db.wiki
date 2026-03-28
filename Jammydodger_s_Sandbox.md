@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Jammydodger](offline_stub "User:Jammydodger")(Redirected from [Jammydodger's Sandbox](index "Jammydodger's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

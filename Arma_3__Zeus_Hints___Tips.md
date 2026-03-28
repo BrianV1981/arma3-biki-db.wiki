@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Hints & Tips](offline_stub "Category:Hints & Tips")
 
 Guide for [Arma 3 Zeus](Arma_3_Zeus "Arma 3 Zeus"), courtesy of **Lankercool** from the [Arma 3 Discord](https://www.discord.gg/arma).

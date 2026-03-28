@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Rotation End](index "Ylands Tile - On Rotation End"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Rotation Instruction End
 
-[![YlandsTile-613.png](/wikidata/images/7/75/YlandsTile-613.png)](offline_stub)
+[![YlandsTile-613.png](_wikidata_images_7_75_YlandsTile-613.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called at the end of a **rotation instruction**.
 
 ## On Rotation Instruction End
 
-[![YlandsTile-614.png](/wikidata/images/3/3c/YlandsTile-614.png)](offline_stub)
+[![YlandsTile-614.png](_wikidata_images_3_3c_YlandsTile-614.png)](offline_stub)
 
 ### Availability
 
@@ -30,7 +28,7 @@ Called at the end of a **rotation instruction**.
 
 ## On Rotation Instruction End
 
-[![YlandsTile-617.png](/wikidata/images/2/25/YlandsTile-617.png)](offline_stub)
+[![YlandsTile-617.png](_wikidata_images_2_25_YlandsTile-617.png)](offline_stub)
 
 ### Availability
 
@@ -42,7 +40,7 @@ Called at the end of a **rotation instruction**.
 
 ## On Rotation Instruction End
 
-[![YlandsTile-618.png](/wikidata/images/d/d9/YlandsTile-618.png)](offline_stub)
+[![YlandsTile-618.png](_wikidata_images_d_d9_YlandsTile-618.png)](offline_stub)
 
 ### Availability
 

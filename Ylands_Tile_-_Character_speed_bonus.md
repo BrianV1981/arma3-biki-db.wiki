@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character speed bonus](index "Ylands Tile - Character speed bonus"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Movement Bonus(Character, Type)
 
-[![YlandsTile-320.png](/wikidata/images/e/e3/YlandsTile-320.png)](offline_stub)
+[![YlandsTile-320.png](_wikidata_images_e_e3_YlandsTile-320.png)](offline_stub)
 
 ```
 getMovementBonus(type: YMovementBonusType): number;

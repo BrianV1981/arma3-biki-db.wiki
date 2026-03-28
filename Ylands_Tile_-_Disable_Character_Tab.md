@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Disable Character Tab](index "Ylands Tile - Disable Character Tab"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Disable Character Tab(Player, Tab, Disable)
 
-[![YlandsTile-689.png](/wikidata/images/e/e9/YlandsTile-689.png)](offline_stub)
+[![YlandsTile-689.png](_wikidata_images_e_e9_YlandsTile-689.png)](offline_stub)
 
 ```
 static disableCharacterTab(player: YCharacter, Tab: YUiCharacterTab, disable: boolean): void;

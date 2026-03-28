@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [CfgMovesFatigue](index "CfgMovesFatigue"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
@@ -16,7 +14,7 @@ See [CfgVehicles Config Reference Introduction](CfgVehicles_Config_Reference "Cf
 
 #### aimPrecisionSpeedCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 aimPrecisionSpeedCoef	= 5;	//aimPrecision adjusting rate coefficient between two animation states with different aimPrecision parameter value
@@ -26,7 +24,7 @@ aimPrecisionSpeedCoef	= 5;	//aimPrecision adjusting rate coefficient between two
 
 #### staminaCooldown
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 staminaCooldown = 10; //when you run out of stamina the sprinting is disabled for this duration
@@ -34,7 +32,7 @@ staminaCooldown = 10; //when you run out of stamina the sprinting is disabled fo
 
 #### staminaDuration
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 staminaDuration = 60; //total amount of stamina
@@ -42,7 +40,7 @@ staminaDuration = 60; //total amount of stamina
 
 #### staminaRestoration
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 staminaRestoration = 30; //time required for your current stamina pool (total stamina - inventory load) to restore
@@ -52,7 +50,7 @@ staminaRestoration = 30; //time required for your current stamina pool (total st
 
 #### terrainDrainSprint
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 terrainDrainSprint = -1; //when terrain gradient disable sprint, this stamina value is added to every animation state (do not stack with following terrain threshold)
@@ -60,7 +58,7 @@ terrainDrainSprint = -1; //when terrain gradient disable sprint, this stamina va
 
 #### terrainDrainRun
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 terrainDrainRun = -1; //when terrain gradient enable force walk, this stamina value is added to every animation state (do not stack with previous terrain threshold)
@@ -68,7 +66,7 @@ terrainDrainRun = -1; //when terrain gradient enable force walk, this stamina va
 
 #### terrainSpeedCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 terrainSpeedCoef = 0.9; //when terrain gradient disable sprint, animation speed is multiplied by this value

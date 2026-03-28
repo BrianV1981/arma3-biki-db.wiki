@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set Custom Controls active](index "Ylands Tile - Get-Set Custom Controls active"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Is Active(Custom Controls, Player)
 
-[![YlandsTile-867.png](/wikidata/images/2/29/YlandsTile-867.png)](offline_stub)
+[![YlandsTile-867.png](_wikidata_images_2_29_YlandsTile-867.png)](offline_stub)
 
 ```
 isEnabled(player: YCharacter): boolean;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set item damage](index "Ylands Tile - Get-Set item damage"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

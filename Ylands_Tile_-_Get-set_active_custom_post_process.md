@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set active custom post process](index "Ylands Tile - Get-set active custom post process"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

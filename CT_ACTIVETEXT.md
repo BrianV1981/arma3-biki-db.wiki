@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -25,7 +23,7 @@ If you need to show text and an image at the same time you can use [CT_SHORTCUTB
 
 * For Arrowhead, this is not true. The properties are there, and it might be an attempt to standardise, or to account for pictures
 
-[![Dialog controls activetext.jpg](/wikidata/images/0/00/Dialog_controls_activetext.jpg)](offline_stub)
+[![Dialog controls activetext.jpg](_wikidata_images_0_00_Dialog_controls_activetext.jpg)](offline_stub)
 
 ### Related commands & functions
 
@@ -35,14 +33,14 @@ If you need to show text and an image at the same time you can use [CT_SHORTCUTB
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [Commands: Button](User_Interface_Event_Handlers#Button_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [Commands: Button](User_Interface_Event_Handlers#button-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -64,7 +62,7 @@ Description
 
 ⚠
 
-Use [onButtonClick](User_Interface_Event_Handlers#onButtonClick "User Interface Event Handlers") instead.
+Use [onButtonClick](User_Interface_Event_Handlers#onbuttonclick-user-interface-event-handlers) instead.
 
 ```
 action = "[finddisplay 26] call (uinamespace getvariable 'BIS_fnc_help');";
@@ -413,7 +411,7 @@ url = "";
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

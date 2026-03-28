@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![BIS fnc inAngleSector.jpg](/wikidata/images/thumb/e/ec/BIS_fnc_inAngleSector.jpg/500px-BIS_fnc_inAngleSector.jpg)](offline_stub)
+:   [![BIS fnc inAngleSector.jpg](_wikidata_images_thumb_e_ec_BIS_fnc_inAngleSector.jpg_500px-BIS_fnc_inAngleSector.jpg)](offline_stub)
 
     Checks if a position lies within an angle sector.
 

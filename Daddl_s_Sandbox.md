@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Daddl](offline_stub "User:Daddl")(Redirected from [Daddl's Sandbox](index "Daddl's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

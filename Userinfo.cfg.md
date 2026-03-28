@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")
 
 The ***userinfo.cfg*** is where all of the personalized game settings are stored. This file is located in each [Profile](Profile "Profile") folder and can allow you to setup multiple configurations based on each user profile. This configuration file reflects the settings as seen in the in-game settings, for graphics, sound and difficulty.

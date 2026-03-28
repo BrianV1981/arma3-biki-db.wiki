@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character get-set recipe learn-able](index "Ylands Tile - Character get-set recipe learn-able"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Recipe Learnable(Player, Recipe, Learnable)
 
-[![YlandsTile-529.png](/wikidata/images/b/b0/YlandsTile-529.png)](offline_stub)
+[![YlandsTile-529.png](_wikidata_images_b_b0_YlandsTile-529.png)](offline_stub)
 
 ```
 static setLearnable(character: YCharacter, recipe: YEntityType, learnable: boolean): void;

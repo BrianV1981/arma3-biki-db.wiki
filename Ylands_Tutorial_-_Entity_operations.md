@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Entity operations](index "Ylands Tutorial - Entity operations"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

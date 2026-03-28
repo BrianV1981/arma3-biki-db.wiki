@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [WikiSysop](offline_stub "User:WikiSysop")(Redirected from [WikiSysop's Sandbox](index "WikiSysop's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

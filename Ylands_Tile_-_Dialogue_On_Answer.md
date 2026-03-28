@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Dialogue On Answer](index "Ylands Tile - Dialogue On Answer"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Dialog Answered
 
-[![YlandsTile-910.png](/wikidata/images/d/d6/YlandsTile-910.png)](offline_stub)
+[![YlandsTile-910.png](_wikidata_images_d_d6_YlandsTile-910.png)](offline_stub)
 
 ### Availability
 

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller - is grounded](index "Ylands Tile - Controller - is grounded"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Is Grounded
 
-[![YlandsTile-991-get.png](/wikidata/images/c/cf/YlandsTile-991-get.png)](offline_stub)
+[![YlandsTile-991-get.png](_wikidata_images_c_cf_YlandsTile-991-get.png)](offline_stub)
 
 ```
 get isGrounded(): boolean;

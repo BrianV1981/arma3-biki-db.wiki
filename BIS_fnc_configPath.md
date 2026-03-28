@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
@@ -22,8 +20,8 @@ Syntax:
 
 Parameters:
 :   config: [Array](Array "Array"), [String](String "String") or [Config](Config "Config") - input config
-:   format: [Array](Array "Array"), [String](String "String") or [Config](Config "Config") - (Optional, default [] or <configNull> if *config* is [Array](Array "Array") - see [Example 1](#Example_1)) desired format of output
-:   strict: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) if false, the function will not attempt to construct a valid config before certain format conversions (see [Example 2](#Example_2)).
+:   format: [Array](Array "Array"), [String](String "String") or [Config](Config "Config") - (Optional, default [] or <configNull> if *config* is [Array](Array "Array") - see [Example 1](#example-1)) desired format of output
+:   strict: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) if false, the function will not attempt to construct a valid config before certain format conversions (see [Example 2](#example-2)).
     Set this param to [true](true "true") to invoke the strict mode
 
 Return Value:

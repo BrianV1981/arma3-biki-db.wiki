@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Asset Types](offline_stub "Category:Eden Editor: Asset Types")
 
 A comment is an annotation in the scenario. It is a virtual entity which only exists in the editor and has no effect on the scenario playthrough.
@@ -21,7 +19,7 @@ A comment can be edited like any other entity. You can drag it around, copy and 
 | Name | Category | Description | Property | Type |
 | **Title** | Init | Text displayed above the comment icon. | Name | [String](String "String") |
 | **Tooltip** | Init | Text displayed as a tooltip when hovering over the comment icon. | Description | [String](String "String") |
-| **Position** | Init | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above sea level. | position | [Position3D](Position#Introduction "Position") |
+| **Position** | Init | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above sea level. | position | [Position3D](Position#introduction-position) |
 | **Rotation** | Init | Local rotation in degrees. X is pitch, Y is roll and Z is yaw. | rotation | [Number](Number "Number") |
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Eden_Editor:_Comment&oldid=376480>"

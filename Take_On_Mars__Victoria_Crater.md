@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Take On Mars Craters](offline_stub "Category:Take On Mars Craters")
 
-[![TKOM Victoria Crater Panorama.jpg](/wikidata/images/8/8d/TKOM_Victoria_Crater_Panorama.jpg)](offline_stub)
+[![TKOM Victoria Crater Panorama.jpg](_wikidata_images_8_8d_TKOM_Victoria_Crater_Panorama.jpg)](offline_stub)
 
 Victoria is an impact crater on Mars located at 2.05°S, 5.50°W, it is 730 metres wide, and approximately 70 metres deep. It was origonaly explored by Opportunity in 2006, however in this game any vehicle will be used to explore the game model of Victoria crater.
 
@@ -20,39 +18,39 @@ Victoria Crater is an ancient impact crater located at the Meridiani Planum extr
 
 | Mission | Priority | Major Worth | Minor Worth | Location |
 | --- | --- | --- | --- | --- |
-| [Victoria Crater](Take_On_Mars__Victoria_Crater#Victoria_Crater "Take On Mars: Victoria Crater") | Major | $500k | $100k | Middle of Victoria Crater |
-| [Dark streaks](Take_On_Mars__Victoria_Crater#Dark_streaks "Take On Mars: Victoria Crater") | Major | $600k | $100k | North of Victoria Crater |
-| [Sand crater](Take_On_Mars__Victoria_Crater#Sand_crater "Take On Mars: Victoria Crater") | Major | $900k | $300k | South of Victoria Crater |
-| [Two impact craters](Take_On_Mars__Victoria_Crater#Two_impact_craters "Take On Mars: Victoria Crater") | Major | $1300k | $0k | West of Victoria Crater |
-| [Rock formation near Victoria](Take_On_Mars__Victoria_Crater#Rock_formation_near_Victoria "Take On Mars: Victoria Crater") | Major | $1100k | $300k | South-East rim of Victoria Crater |
-| [Group of impact craters](Take_On_Mars__Victoria_Crater#Group_of_impact_craters "Take On Mars: Victoria Crater") | Major | $1500k | $0k | East rim of Victoria Crater |
-| [0185](Take_On_Mars__Victoria_Crater#Mission_ref:_0185 "Take On Mars: Victoria Crater") | Minor | $150k | $0k | East rim of Victoria Crater |
-| [0339](Take_On_Mars__Victoria_Crater#Mission_ref:_0339 "Take On Mars: Victoria Crater") | Negligible | $150k | $0k | South-East rim of Victoria Crater |
-| [0533](Take_On_Mars__Victoria_Crater#Mission_ref:_0533 "Take On Mars: Victoria Crater") | Minor | $8000k | $0k | North-West of Victoria Crater rim |
-| [1967](Take_On_Mars__Victoria_Crater#Mission_ref:_1967 "Take On Mars: Victoria Crater") | Minor | $200k | $0k | West of Victoria Crater, next to two impact craters |
-| [2311](Take_On_Mars__Victoria_Crater#Mission_ref:_2311 "Take On Mars: Victoria Crater") | Minor | $100k | $0k | West of Victoria Crater, next to two impact craters |
-| [2838](Take_On_Mars__Victoria_Crater#Mission_ref:_2838 "Take On Mars: Victoria Crater") | Negligible | $400k | $100k | Top Left Quadrant |
-| [2965](Take_On_Mars__Victoria_Crater#Mission_ref:_2965 "Take On Mars: Victoria Crater") | Negligible | $500k | $100k | Middle right of map |
-| [3029](Take_On_Mars__Victoria_Crater#Mission_ref:_3029 "Take On Mars: Victoria Crater") | Minor | $500k | $150k | Top right Quadrant |
-| [3277](Take_On_Mars__Victoria_Crater#Mission_ref:_3277 "Take On Mars: Victoria Crater") | Negligible | $500k | $100k | South of Victoria Crater - edge of map |
-| [3695](Take_On_Mars__Victoria_Crater#Mission_ref:_3695 "Take On Mars: Victoria Crater") | Minor | $20000k | $5000k | Middle of Victoria Crater |
-| [3715](Take_On_Mars__Victoria_Crater#Mission_ref:_3715 "Take On Mars: Victoria Crater") | Negligible | $400k | $100k | South-East of Victoria Crater |
-| [3858](Take_On_Mars__Victoria_Crater#Mission_ref:_3858 "Take On Mars: Victoria Crater") | Negligible | $300k | $100k | Top left quadrant |
-| [3873](Take_On_Mars__Victoria_Crater#Mission_ref:_3873 "Take On Mars: Victoria Crater") | Minor | $7500k | $0k | West of Victoria Crater rim |
-| [4116](Take_On_Mars__Victoria_Crater#Mission_ref:_4116 "Take On Mars: Victoria Crater") | Minor | $150k | $0k | South-East Victoria Crater rim |
-| [4266](Take_On_Mars__Victoria_Crater#Mission_ref:_4266 "Take On Mars: Victoria Crater") | Minor | $200k | $0k | South-East Victoria Crater rim |
-| [4329](Take_On_Mars__Victoria_Crater#Mission_ref:_4329 "Take On Mars: Victoria Crater") | Negligible | $600k | $100k | Top Right Quadrant - edge of map |
-| [5238](Take_On_Mars__Victoria_Crater#Mission_ref:_5238 "Take On Mars: Victoria Crater") | Minor | $200k | $0k | East rim of Victoria Crater |
-| [5540](Take_On_Mars__Victoria_Crater#Mission_ref:_5540 "Take On Mars: Victoria Crater") | Minor | $1500k | $0k | South-West Victoria Crater rim |
-| [5697](Take_On_Mars__Victoria_Crater#Mission_ref:_5697 "Take On Mars: Victoria Crater") | Minor | $300k | $0k | East rim of Victoria Crater |
-| [5871](Take_On_Mars__Victoria_Crater#Mission_ref:_5871 "Take On Mars: Victoria Crater") | Negligible | $500k | $100k | North-East of Victoria Crater |
-| [6275](Take_On_Mars__Victoria_Crater#Mission_ref:_6275 "Take On Mars: Victoria Crater") | Minor | $300k | $100k | South of Victoria Crater |
-| [6812](Take_On_Mars__Victoria_Crater#Mission_ref:_6812 "Take On Mars: Victoria Crater") | Minor | $4000k | $0k | Bottom Left Quadrant |
-| [7093](Take_On_Mars__Victoria_Crater#Mission_ref:_7093 "Take On Mars: Victoria Crater") | Minor | $4000k | $0k | Bottom Right Quadrant |
-| [7123](Take_On_Mars__Victoria_Crater#Mission_ref:_7123 "Take On Mars: Victoria Crater") | Negligible | $400k | $100k | East of Victoria Crater rim |
-| [8055](Take_On_Mars__Victoria_Crater#Mission_ref:_8055 "Take On Mars: Victoria Crater") | Minor | $500k | $150k | Top right quadrant |
-| [8714](Take_On_Mars__Victoria_Crater#Mission_ref:_8714 "Take On Mars: Victoria Crater") | Negligible | $100k | $0k | South rim of Victoria Crater |
-| [9353](Take_On_Mars__Victoria_Crater#Mission_ref:_9353 "Take On Mars: Victoria Crater") | Negligible | $400k | $100k | North of dark streaks |
+| [Victoria Crater](Take_On_Mars__Victoria_Crater#victoria-crater-take-on-mars-victoria-crater) | Major | $500k | $100k | Middle of Victoria Crater |
+| [Dark streaks](Take_On_Mars__Victoria_Crater#dark-streaks-take-on-mars-victoria-crater) | Major | $600k | $100k | North of Victoria Crater |
+| [Sand crater](Take_On_Mars__Victoria_Crater#sand-crater-take-on-mars-victoria-crater) | Major | $900k | $300k | South of Victoria Crater |
+| [Two impact craters](Take_On_Mars__Victoria_Crater#two-impact-craters-take-on-mars-victoria-crater) | Major | $1300k | $0k | West of Victoria Crater |
+| [Rock formation near Victoria](Take_On_Mars__Victoria_Crater#rock-formation-near-victoria-take-on-mars-victoria-crater) | Major | $1100k | $300k | South-East rim of Victoria Crater |
+| [Group of impact craters](Take_On_Mars__Victoria_Crater#group-of-impact-craters-take-on-mars-victoria-crater) | Major | $1500k | $0k | East rim of Victoria Crater |
+| [0185](Take_On_Mars__Victoria_Crater#mission-ref-0185-take-on-mars-victoria-crater) | Minor | $150k | $0k | East rim of Victoria Crater |
+| [0339](Take_On_Mars__Victoria_Crater#mission-ref-0339-take-on-mars-victoria-crater) | Negligible | $150k | $0k | South-East rim of Victoria Crater |
+| [0533](Take_On_Mars__Victoria_Crater#mission-ref-0533-take-on-mars-victoria-crater) | Minor | $8000k | $0k | North-West of Victoria Crater rim |
+| [1967](Take_On_Mars__Victoria_Crater#mission-ref-1967-take-on-mars-victoria-crater) | Minor | $200k | $0k | West of Victoria Crater, next to two impact craters |
+| [2311](Take_On_Mars__Victoria_Crater#mission-ref-2311-take-on-mars-victoria-crater) | Minor | $100k | $0k | West of Victoria Crater, next to two impact craters |
+| [2838](Take_On_Mars__Victoria_Crater#mission-ref-2838-take-on-mars-victoria-crater) | Negligible | $400k | $100k | Top Left Quadrant |
+| [2965](Take_On_Mars__Victoria_Crater#mission-ref-2965-take-on-mars-victoria-crater) | Negligible | $500k | $100k | Middle right of map |
+| [3029](Take_On_Mars__Victoria_Crater#mission-ref-3029-take-on-mars-victoria-crater) | Minor | $500k | $150k | Top right Quadrant |
+| [3277](Take_On_Mars__Victoria_Crater#mission-ref-3277-take-on-mars-victoria-crater) | Negligible | $500k | $100k | South of Victoria Crater - edge of map |
+| [3695](Take_On_Mars__Victoria_Crater#mission-ref-3695-take-on-mars-victoria-crater) | Minor | $20000k | $5000k | Middle of Victoria Crater |
+| [3715](Take_On_Mars__Victoria_Crater#mission-ref-3715-take-on-mars-victoria-crater) | Negligible | $400k | $100k | South-East of Victoria Crater |
+| [3858](Take_On_Mars__Victoria_Crater#mission-ref-3858-take-on-mars-victoria-crater) | Negligible | $300k | $100k | Top left quadrant |
+| [3873](Take_On_Mars__Victoria_Crater#mission-ref-3873-take-on-mars-victoria-crater) | Minor | $7500k | $0k | West of Victoria Crater rim |
+| [4116](Take_On_Mars__Victoria_Crater#mission-ref-4116-take-on-mars-victoria-crater) | Minor | $150k | $0k | South-East Victoria Crater rim |
+| [4266](Take_On_Mars__Victoria_Crater#mission-ref-4266-take-on-mars-victoria-crater) | Minor | $200k | $0k | South-East Victoria Crater rim |
+| [4329](Take_On_Mars__Victoria_Crater#mission-ref-4329-take-on-mars-victoria-crater) | Negligible | $600k | $100k | Top Right Quadrant - edge of map |
+| [5238](Take_On_Mars__Victoria_Crater#mission-ref-5238-take-on-mars-victoria-crater) | Minor | $200k | $0k | East rim of Victoria Crater |
+| [5540](Take_On_Mars__Victoria_Crater#mission-ref-5540-take-on-mars-victoria-crater) | Minor | $1500k | $0k | South-West Victoria Crater rim |
+| [5697](Take_On_Mars__Victoria_Crater#mission-ref-5697-take-on-mars-victoria-crater) | Minor | $300k | $0k | East rim of Victoria Crater |
+| [5871](Take_On_Mars__Victoria_Crater#mission-ref-5871-take-on-mars-victoria-crater) | Negligible | $500k | $100k | North-East of Victoria Crater |
+| [6275](Take_On_Mars__Victoria_Crater#mission-ref-6275-take-on-mars-victoria-crater) | Minor | $300k | $100k | South of Victoria Crater |
+| [6812](Take_On_Mars__Victoria_Crater#mission-ref-6812-take-on-mars-victoria-crater) | Minor | $4000k | $0k | Bottom Left Quadrant |
+| [7093](Take_On_Mars__Victoria_Crater#mission-ref-7093-take-on-mars-victoria-crater) | Minor | $4000k | $0k | Bottom Right Quadrant |
+| [7123](Take_On_Mars__Victoria_Crater#mission-ref-7123-take-on-mars-victoria-crater) | Negligible | $400k | $100k | East of Victoria Crater rim |
+| [8055](Take_On_Mars__Victoria_Crater#mission-ref-8055-take-on-mars-victoria-crater) | Minor | $500k | $150k | Top right quadrant |
+| [8714](Take_On_Mars__Victoria_Crater#mission-ref-8714-take-on-mars-victoria-crater) | Negligible | $100k | $0k | South rim of Victoria Crater |
+| [9353](Take_On_Mars__Victoria_Crater#mission-ref-9353-take-on-mars-victoria-crater) | Negligible | $400k | $100k | North of dark streaks |
 
 ## Missions
 

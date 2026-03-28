@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Sit On Chair Entity Event](index "Ylands Tile - On Sit On Chair Entity Event"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

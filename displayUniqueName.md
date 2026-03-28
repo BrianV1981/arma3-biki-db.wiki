@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Get the provided display's [UI On Texture](Procedural_Textures#UI_On_Texture "Procedural Textures") unique name.
+:   Get the provided display's [UI On Texture](Procedural_Textures#ui-on-texture-procedural-textures) unique name.
 
     ⓘ
 
@@ -35,7 +33,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [findDisplay](findDisplay "findDisplay") [displayUpdate](displayUpdate "displayUpdate") [Procedural Textures - UI On Texture](Procedural_Textures#UI_On_Texture "Procedural Textures")
+:   [findDisplay](findDisplay "findDisplay") [displayUpdate](displayUpdate "displayUpdate") [Procedural Textures - UI On Texture](Procedural_Textures#ui-on-texture-procedural-textures)
 
 ### Notes
 

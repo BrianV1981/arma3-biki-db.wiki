@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Wrp File Format - OPRW](index "Wrp File Format - OPRW"))  
 
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -19,7 +17,7 @@ Bohemia Interactive is not willing to tolerate use of such tools if it contraven
 
 This document does **not** provide information on the better known [4WVR](Wrp_File_Format_-_4WVR "Wrp File Format - 4WVR") format.
 
-See [Island File Formats](BIS_File_Formats#Island_File_Formats "BIS File Formats") for more info
+See [Island File Formats](BIS_File_Formats#island-file-formats-bis-file-formats) for more info
 
 Several versions of OPRW format exist.
 

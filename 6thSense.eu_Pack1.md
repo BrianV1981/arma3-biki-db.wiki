@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addons](Category_ArmA__Armed_Assault__Addons "Category:ArmA: Armed Assault: Addons")
 
 by [6thSense.eu](6thSense.eu "6thSense.eu")
@@ -8,13 +6,13 @@ by [6thSense.eu](6thSense.eu "6thSense.eu")
 
 This package contains 7 Modules by 6thSense.eu:
 
-* [6thSense.eu Misc](6thSense.eu_Pack1#Misc "6thSense.eu:Pack1") - Contains functions, scripts and settings used by other 6thSense.eu Addons!
-* [6thSense.eu Tools](6thSense.eu_Pack1#Tools "6thSense.eu:Pack1") - Contains tools like GroupMarkerTracking, BodyRemover, etc. etc.
-* [6thSense.eu UI](6thSense.eu_Pack1#UI "6thSense.eu:Pack1") - Ui Enhancements, alike TrueIngameUI, but bigger gearmenu, compass and some placements.
-* [6thSense.eu Blood](6thSense.eu_Pack1#Blood "6thSense.eu:Pack1") - Enables Unit Dammage (Bleeding etc) and Special Blood Squirt Effects
-* [6thSense.eu CRDS](6thSense.eu_Pack1#CRDS "6thSense.eu:Pack1") - Enables Unit Dammage (Bleeding etc) and Special Player Hit FX
-* [6thSense.eu Tracers](6thSense.eu_Pack1#Tracers "6thSense.eu:Pack1") - Enables Tracers for MG's & Vehicle Weapons
-* [6thSense.eu EditorUpdate](6thSense.eu_Pack1#EditorUpdate "6thSense.eu:Pack1") - Enables otherwise hidden classes inside the editor so you can place them :)
+* [6thSense.eu Misc](6thSense.eu_Pack1#misc-6thsenseeupack1) - Contains functions, scripts and settings used by other 6thSense.eu Addons!
+* [6thSense.eu Tools](6thSense.eu_Pack1#tools-6thsenseeupack1) - Contains tools like GroupMarkerTracking, BodyRemover, etc. etc.
+* [6thSense.eu UI](6thSense.eu_Pack1#ui-6thsenseeupack1) - Ui Enhancements, alike TrueIngameUI, but bigger gearmenu, compass and some placements.
+* [6thSense.eu Blood](6thSense.eu_Pack1#blood-6thsenseeupack1) - Enables Unit Dammage (Bleeding etc) and Special Blood Squirt Effects
+* [6thSense.eu CRDS](6thSense.eu_Pack1#crds-6thsenseeupack1) - Enables Unit Dammage (Bleeding etc) and Special Player Hit FX
+* [6thSense.eu Tracers](6thSense.eu_Pack1#tracers-6thsenseeupack1) - Enables Tracers for MG's & Vehicle Weapons
+* [6thSense.eu EditorUpdate](6thSense.eu_Pack1#editorupdate-6thsenseeupack1) - Enables otherwise hidden classes inside the editor so you can place them :)
 
 You do not have to use every module. SIX_Misc.pbo is the only one that is required by the other Modules   
 *ExtendedEventhandlers by Solus & Killswitch is now also a requirement*

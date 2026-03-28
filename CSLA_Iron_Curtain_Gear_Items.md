@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [CSLA: Iron Curtain](offline_stub "Category:CSLA: Iron Curtain")
 
 This page contains the list of gear and other items included in CSLA Iron Curtain.

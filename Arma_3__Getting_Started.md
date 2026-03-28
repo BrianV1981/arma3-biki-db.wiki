@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3](offline_stub "Category:Arma 3")[Hints & Tips](offline_stub "Category:Hints & Tips")
 
-[Buying Arma 3](#Buying_Arma_3)[Starting with the game](#Starting_with_the_game)[Playing in Single Player](#Playing_in_Single_Player)[Playing in Multiplayer](#Playing_in_Multiplayer)[Finding players](#Finding_players,_communities_and_help)
+[Buying Arma 3](#buying-arma-3)[Starting with the game](#starting-with-the-game)[Playing in Single Player](#playing-in-single-player)[Playing in Multiplayer](#playing-in-multiplayer)[Finding players](#finding-players-communities-and-help)
 
 ## Buying Arma 3
 
@@ -17,7 +15,7 @@ Arma 3 has some Editions and bundles to purchase. Bundles are always cheaper tha
 * **Arma 3 Ground Edition** ([Steam page](https://store.steampowered.com/app/107410/Arma_3/)) contains all Deluxe content but the digital artworks, along Arma 3 Apex and Arma 3 Contact DLCs
 * **Arma 3 Ultimate Edition** ([Steam page](https://store.steampowered.com/bundle/11256/Arma_3_Ultimate_Edition/)) has the base game and every DLCs and expansions by Bohemia Interactive.
 
-[![](/wikidata/images/thumb/5/52/arma3-special-editions.png/350px-arma3-special-editions.png)](offline_stub)
+[![](_wikidata_images_thumb_5_52_arma3-special-editions.png_350px-arma3-special-editions.png)](offline_stub)
 
 Various editions allow you to enjoy Arma 3.
 
@@ -72,7 +70,7 @@ If you are not familiar with the Arma series, a usual recommendation is to acces
 
 * Read the **[Game Manual](https://arma3.com/assets/pdf/arma3_manual.pdf)**
 * Read the **[Default Keyboard Layout Cheatsheet](http://cdn.akamai.steamstatic.com/steam/apps/107410/manuals/Arma_3_keylayout_ENG.pdf)** (printable and foldable)
-* Head on the **Game Options** and change key bindings, [languages](Stringtable.xml#Arma_3 "Stringtable.xml") and difficulty
+* Head on the **Game Options** and change key bindings, [languages](Stringtable.xml#arma-3-stringtablexml) and difficulty
   + See [Arma 3: Performance Optimisation](Arma_3__Performance_Optimisation "Arma 3: Performance Optimisation") for more information on the settings
 * Read the in-game **[Field Manual](offline_stub "Category:Arma 3: Field Manual")** (**TUTORIAL > FIELD MANUAL**)
 * Watch **Community Guide** videos ([Steam page](https://store.steampowered.com/app/544940/2/14/) / [YouTube](https://www.youtube.com/playlist?list=PLfUcrRpCM_fLrk4KKLkQKrlTBh7txPaO3))
@@ -82,7 +80,7 @@ then…
 
 ## Playing in Single Player
 
-[![](/wikidata/images/thumb/3/38/Arma_3_TUTORIALS_-_VIRTUAL_ARSENAL_location.png/500px-Arma_3_TUTORIALS_-_VIRTUAL_ARSENAL_location.png)](offline_stub)
+[![](_wikidata_images_thumb_3_38_Arma_3_TUTORIALS_-_VIRTUAL_ARSENAL_location.png_500px-Arma_3_TUTORIALS_-_VIRTUAL_ARSENAL_location.png)](offline_stub)
 
 The Virtual Arsenal allows to try even non-owned DLC content.
 
@@ -118,7 +116,7 @@ whereas an experienced human being *will* keep you on your toes and make you cha
 ### Joining a Modded Server
 
 A non-official server may require mods to play. The game itself cannot download the mods and will only tell you what is missing.  
-Joining a server from the [Launcher](Arma_3__Launcher "Arma 3: Launcher") can download the required mods *before* launching the game; see more information at [Arma 3: Launcher - Servers](Arma_3__Launcher#Servers "Arma 3: Launcher").
+Joining a server from the [Launcher](Arma_3__Launcher "Arma 3: Launcher") can download the required mods *before* launching the game; see more information at [Arma 3: Launcher - Servers](Arma_3__Launcher#servers-arma-3-launcher).
 
 ## Steam Workshop 101
 
@@ -130,7 +128,7 @@ To add and install Workshop items, follow these steps:
 
 1. Open the [Arma 3 Steam Workshop](http://steamcommunity.com/workshop/browse/?appid=107410) and select the **Scenario** tag.
 2. Find a scenario you like.
-3. Click subscribe on [![Steam SubscribeButton.png](/wikidata/images/8/8e/Steam_SubscribeButton.png)](offline_stub) to subscribe to a scenario. It will automatically download when the game is started.
+3. Click subscribe on [![Steam SubscribeButton.png](_wikidata_images_8_8e_Steam_SubscribeButton.png)](offline_stub) to subscribe to a scenario. It will automatically download when the game is started.
 4. Open the game and navigate to **SINGLEPLAYER > SCENARIOS**. If the mission has a **Multiplayer/Co-Op** tag on the workshop, you have to go to **MULTIPLAYER > QUICK PLAY > HOST SERVER** to see it.
 5. The subscribed mission will be downloaded and found under the Steam Subscribed Content.
 
@@ -138,10 +136,10 @@ To add and install Workshop items, follow these steps:
 
 1. Open the [Arma 3 Steam Workshop](http://steamcommunity.com/workshop/browse/?appid=107410) and select the **Mod** tag.
 2. Find a mod you like.
-3. Click subscribe on [![Steam SubscribeButton.png](/wikidata/images/8/8e/Steam_SubscribeButton.png)](offline_stub) to subscribe to a mod.
+3. Click subscribe on [![Steam SubscribeButton.png](_wikidata_images_8_8e_Steam_SubscribeButton.png)](offline_stub) to subscribe to a mod.
 4. Start Arma 3 from your Steam Library, that will open [Arma 3: Launcher](Arma_3__Launcher "Arma 3: Launcher").
 5. Subscribed mods will be downloaded automatically.
-6. Click the **[MODS](Arma_3__Launcher#Mods "Arma 3: Launcher")** tab.
+6. Click the **[MODS](Arma_3__Launcher#mods-arma-3-launcher)** tab.
 7. Downloaded mods are automatically loaded. If you need to unload a mod, click the checkbox.
 8. Press **PLAY** to launch Arma 3 with selected mods.
 

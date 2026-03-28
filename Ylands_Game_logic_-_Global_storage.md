@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Global storage](index "Ylands Game logic - Global storage"))  
 
 Categories: [Ylands 0.10](offline_stub "Category:Ylands 0.10")[Game Logic](offline_stub "Category:Game Logic")

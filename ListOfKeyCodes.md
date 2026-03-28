@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ListOfKeyCodes](index "ListOfKeyCodes"))  
 
 Category: [Reference Lists](offline_stub "Category:Reference Lists")
@@ -24,7 +22,7 @@ DIK codes are **always** accompanied by the state of the `⇧ Shift`, `Alt`, and
 
 ⓘ
 
-For parameters passed to key event handlers, see [onKeyDown](User_Interface_Event_Handlers#onKeyDown "User Interface Event Handlers") event handler.
+For parameters passed to key event handlers, see [onKeyDown](User_Interface_Event_Handlers#onkeydown-user-interface-event-handlers) event handler.
 
 ### Example Script
 

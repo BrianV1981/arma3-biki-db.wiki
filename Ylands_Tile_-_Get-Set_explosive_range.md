@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set explosive range](index "Ylands Tile - Get-Set explosive range"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Explosive Radius(Entity, Value)
 
-[![YlandsTile-1063.png](/wikidata/images/c/cc/YlandsTile-1063.png)](offline_stub)
+[![YlandsTile-1063.png](_wikidata_images_c_cc_YlandsTile-1063.png)](offline_stub)
 
 ```
 static setRadius(target: YEntity, value: number): void;

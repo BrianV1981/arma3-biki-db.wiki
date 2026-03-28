@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math ceil](index "Ylands Tile - Math ceil"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

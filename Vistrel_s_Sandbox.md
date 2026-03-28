@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Vistrel's Sandbox](index "Vistrel's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

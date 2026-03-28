@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 
 A **[particle](https://en.wikipedia.org/wiki/Particle_system)** is a (to some extent, non-physical) 2D plane that always faces the camera, or (more rarely) a 3D model.
@@ -7,7 +5,7 @@ It can be used to simulate ambient effects, such as dust, fire, water splash, wo
 
 A **particle source** is a non-physical object that creates particles at a certain rate and position/velocity.
 
-A particle (as well as a particle source) is **[local](Multiplayer_Scripting#Locality "Multiplayer Scripting")** to the computer where the script has been called; one player could see smoke while another could see through without any issue.
+A particle (as well as a particle source) is **[local](Multiplayer_Scripting#locality-multiplayer-scripting)** to the computer where the script has been called; one player could see smoke while another could see through without any issue.
 
 ⓘ
 
@@ -22,9 +20,9 @@ Particle source notions and commands were introduced in [ArmA: Armed Assault](of
 
 ⓘ
 
-A particle source is **[local](Multiplayer_Scripting#Locality "Multiplayer Scripting")** (and all the particle commands take a local argument too), hence [createVehicleLocal](createVehicleLocal "createVehicleLocal") usage.
+A particle source is **[local](Multiplayer_Scripting#locality-multiplayer-scripting)** (and all the particle commands take a local argument too), hence [createVehicleLocal](createVehicleLocal "createVehicleLocal") usage.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 ### Set Source Class
 
@@ -79,7 +77,7 @@ bounceOnSurface
 */
 _particleSource <setParticleRandom> [0, [0.1, 0.1, 0.1], [0, 0, 0.5], 0, 0.1, [0, 0, 0, 0], 0, 0];
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.08") [1.08](offline_stub "Category:Introduced with Arma 3 version 1.08")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.08") [1.08](offline_stub "Category:Introduced with Arma 3 version 1.08")
 
 ### Set Source Fire Properties
 
@@ -158,7 +156,7 @@ For games other than Arma 3:
 
 ### Burning Vehicle Fire Look-Alike
 
-[![](/wikidata/images/thumb/7/7d/PE_BurningVehicleLookAlike.jpg/100px-PE_BurningVehicleLookAlike.jpg)](offline_stub)
+[![](_wikidata_images_thumb_7_7d_PE_BurningVehicleLookAlike.jpg_100px-PE_BurningVehicleLookAlike.jpg)](offline_stub)
 
 Burning vehicle fire look-alike
 
@@ -193,7 +191,7 @@ _ps2 <setDropInterval> 0.25;
 
 ### Fire
 
-[![](/wikidata/images/thumb/f/f9/PE_fire.jpg/100px-PE_fire.jpg)](offline_stub)
+[![](_wikidata_images_thumb_f_f9_PE_fire.jpg_100px-PE_fire.jpg)](offline_stub)
 
 Fire
 
@@ -219,7 +217,7 @@ _ps2 <setDropInterval> 0.1;
 
 ### Floating Orb
 
-[![](/wikidata/images/thumb/6/6c/PE_FloatingOrb.jpg/100px-PE_FloatingOrb.jpg)](offline_stub)
+[![](_wikidata_images_thumb_6_6c_PE_FloatingOrb.jpg_100px-PE_FloatingOrb.jpg)](offline_stub)
 
 Floating Orb
 
@@ -234,7 +232,7 @@ _ps1 <setDropInterval> 3;
 
 ### Heavy Oily Smoke (Small)
 
-[![](/wikidata/images/thumb/6/64/PE_HeavyOilySmokeSmall.jpg/100px-PE_HeavyOilySmokeSmall.jpg)](offline_stub)
+[![](_wikidata_images_thumb_6_64_PE_HeavyOilySmokeSmall.jpg_100px-PE_HeavyOilySmokeSmall.jpg)](offline_stub)
 
 Heavy Oily Smoke (Small)
 
@@ -250,7 +248,7 @@ _ps1 <setDropInterval> 0.05;
 
 ### Heavy Oily Smoke (Medium)
 
-[![](/wikidata/images/thumb/0/06/PE_HeavyOilySmokeMedium.jpg/100px-PE_HeavyOilySmokeMedium.jpg)](offline_stub)
+[![](_wikidata_images_thumb_0_06_PE_HeavyOilySmokeMedium.jpg_100px-PE_HeavyOilySmokeMedium.jpg)](offline_stub)
 
 Heavy Oily Smoke (Medium)
 
@@ -266,7 +264,7 @@ _ps1 <setDropInterval> 0.1;
 
 ### Heavy Oily Smoke (Large)
 
-[![](/wikidata/images/thumb/b/b1/PE_HeavyOilySmokeLarge.jpg/100px-PE_HeavyOilySmokeLarge.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_b1_PE_HeavyOilySmokeLarge.jpg_100px-PE_HeavyOilySmokeLarge.jpg)](offline_stub)
 
 Heavy Oily Smoke (Large)
 
@@ -282,7 +280,7 @@ _ps1 <setDropInterval> 0.2;
 
 ### Light Wood Smoke (Small)
 
-[![](/wikidata/images/thumb/f/fe/PE_LightWoodSmokeSmall.jpg/100px-PE_LightWoodSmokeSmall.jpg)](offline_stub)
+[![](_wikidata_images_thumb_f_fe_PE_LightWoodSmokeSmall.jpg_100px-PE_LightWoodSmokeSmall.jpg)](offline_stub)
 
 Light Wood Smoke (Small)
 
@@ -298,7 +296,7 @@ _ps1 <setDropInterval> 0.05;
 
 ### Light Wood Smoke (Medium)
 
-[![](/wikidata/images/thumb/4/44/PE_LightWoodSmokeMedium.jpg/100px-PE_LightWoodSmokeMedium.jpg)](offline_stub)
+[![](_wikidata_images_thumb_4_44_PE_LightWoodSmokeMedium.jpg_100px-PE_LightWoodSmokeMedium.jpg)](offline_stub)
 
 Light Wood Smoke (Medium)
 
@@ -314,7 +312,7 @@ _ps1 <setDropInterval> 0.1;
 
 ### Light Wood Smoke (Large)
 
-[![](/wikidata/images/thumb/b/b3/PE_LightWoodSmokeLarge.jpg/100px-PE_LightWoodSmokeLarge.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_b3_PE_LightWoodSmokeLarge.jpg_100px-PE_LightWoodSmokeLarge.jpg)](offline_stub)
 
 Light Wood Smoke (Large)
 
@@ -330,7 +328,7 @@ _ps1 <setDropInterval> 0.2;
 
 ### Mixed Smoke (Small)
 
-[![](/wikidata/images/thumb/b/b7/PE_MixedSmokeSmall.jpg/100px-PE_MixedSmokeSmall.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_b7_PE_MixedSmokeSmall.jpg_100px-PE_MixedSmokeSmall.jpg)](offline_stub)
 
 Mixed Smoke (Small)
 
@@ -354,7 +352,7 @@ _ps2 <setDropInterval> 0.1;
 
 ### Mixed Smoke (Medium)
 
-[![](/wikidata/images/thumb/9/95/PE_MixedSmokeMedium.jpg/100px-PE_MixedSmokeMedium.jpg)](offline_stub)
+[![](_wikidata_images_thumb_9_95_PE_MixedSmokeMedium.jpg_100px-PE_MixedSmokeMedium.jpg)](offline_stub)
 
 Mixed Smoke (Medium)
 
@@ -378,7 +376,7 @@ _ps2 <setDropInterval> 0.2;
 
 ### Mixed Smoke (Large)
 
-[![](/wikidata/images/thumb/6/60/PE_MixedSmokeLarge.jpg/100px-PE_MixedSmokeLarge.jpg)](offline_stub)
+[![](_wikidata_images_thumb_6_60_PE_MixedSmokeLarge.jpg_100px-PE_MixedSmokeLarge.jpg)](offline_stub)
 
 Mixed Smoke (Large)
 
@@ -402,7 +400,7 @@ _ps2 <setDropInterval> 0.2;
 
 ### Rock Shower
 
-[![](/wikidata/images/thumb/0/02/PE_RockShower.jpg/100px-PE_RockShower.jpg)](offline_stub)
+[![](_wikidata_images_thumb_0_02_PE_RockShower.jpg_100px-PE_RockShower.jpg)](offline_stub)
 
 Rock Shower
 

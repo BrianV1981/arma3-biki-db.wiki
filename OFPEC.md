@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Editing Websites](offline_stub "Category:Editing Websites")
 
-[![OFPEC Logo](/wikidata/images/e/e9/Ofpeclogotoys.jpg)](offline_stub "OFPEC Logo")
+[![OFPEC Logo](_wikidata_images_e_e9_Ofpeclogotoys.jpg)](offline_stub "OFPEC Logo")
 
 ### Introduction
 

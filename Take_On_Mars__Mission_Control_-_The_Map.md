@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Take On Mars](offline_stub "Category:Take On Mars")
 
-[![](/wikidata/images/thumb/d/d3/TKOM_Mission_Control_Map.jpg/400px-TKOM_Mission_Control_Map.jpg)](offline_stub)
+[![](_wikidata_images_thumb_d_d3_TKOM_Mission_Control_Map.jpg_400px-TKOM_Mission_Control_Map.jpg)](offline_stub)
 
 The Map in [TKOM](Take_On_Mars "Take On Mars") featuring Mars Map. New missions and Active Missions that are available
 

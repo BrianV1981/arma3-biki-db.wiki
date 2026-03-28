@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - For each](index "Ylands Tile - For each"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Loop For Each Array
 
-[![YlandsTile-879.png](/wikidata/images/1/19/YlandsTile-879.png)](offline_stub)
+[![YlandsTile-879.png](_wikidata_images_1_19_YlandsTile-879.png)](offline_stub)
 
 ### Availability
 

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -38,11 +36,11 @@ Parameters:
 
     * "Init" arguments: [display]: [Display](Display "Display")
     * "Init_List" arguments: [display]: [Display](Display "Display")
-    * "Display_keydown" arguments: see [onKeyDown](User_Interface_Event_Handlers#onKeyDown "User Interface Event Handlers") event
-    * "Timeline_sliderposchanged" arguments: see [onSliderPosChanged](User_Interface_Event_Handlers#onSliderPosChanged "User Interface Event Handlers") event
-    * "ListMissions_lbselchanged" arguments: see [onLBSelChanged](User_Interface_Event_Handlers#onLbSelChanged "User Interface Event Handlers") event
-    * "ListSessions_lbselchanged" arguments: see [onLBSelChanged](User_Interface_Event_Handlers#onLbSelChanged "User Interface Event Handlers") event
-    * "draw" arguments: see [onDraw](User_Interface_Event_Handlers#onDraw "User Interface Event Handlers") event
+    * "Display_keydown" arguments: see [onKeyDown](User_Interface_Event_Handlers#onkeydown-user-interface-event-handlers) event
+    * "Timeline_sliderposchanged" arguments: see [onSliderPosChanged](User_Interface_Event_Handlers#onsliderposchanged-user-interface-event-handlers) event
+    * "ListMissions_lbselchanged" arguments: see [onLBSelChanged](User_Interface_Event_Handlers#onlbselchanged-user-interface-event-handlers) event
+    * "ListSessions_lbselchanged" arguments: see [onLBSelChanged](User_Interface_Event_Handlers#onlbselchanged-user-interface-event-handlers) event
+    * "draw" arguments: see [onDraw](User_Interface_Event_Handlers#ondraw-user-interface-event-handlers) event
 
 Return Value:
 :   [Script Handle](Script_Handle "Script Handle")

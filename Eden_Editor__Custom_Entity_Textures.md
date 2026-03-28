@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Editing](offline_stub "Category:Eden Editor: Editing")
 
 The following list shows all entities that allow for changing their textures through the [Eden Editor](Eden_Editor "Eden Editor") custom textures attribute either by providing the path to a texture or by using a [Procedural Textures](Procedural_Textures "Procedural Textures").

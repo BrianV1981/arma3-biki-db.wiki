@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Operation Flashpoint: Elite and the Xbox 360](index "Operation Flashpoint: Elite and the Xbox 360"))  
 
 Category: [Operation Flashpoint: Elite](offline_stub "Category:Operation Flashpoint: Elite")

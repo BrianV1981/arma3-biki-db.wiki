@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns current animation phase of given source. Similar to [animationPhase](animationPhase "animationPhase") or [doorPhase](doorPhase "doorPhase") but designed to complement [animateSource](animateSource "animateSource"). This command could be used to obtain relative turret direction and gun elevation on a vehicle (see [Example 2](#Example_2)).
+:   Returns current animation phase of given source. Similar to [animationPhase](animationPhase "animationPhase") or [doorPhase](doorPhase "doorPhase") but designed to complement [animateSource](animateSource "animateSource"). This command could be used to obtain relative turret direction and gun elevation on a vehicle (see [Example 2](#example-2)).
 
 Groups:
 :   [Animations](offline_stub "Category:Command Group: Animations")

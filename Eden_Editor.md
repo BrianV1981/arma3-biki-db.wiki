@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Eden Editor](index "Eden Editor"))
 
 [![edenEditor logo.png](/wikidata/images/thumb/0/0a/edenEditor_logo.png/256px-edenEditor_logo.png)](offline_stub)

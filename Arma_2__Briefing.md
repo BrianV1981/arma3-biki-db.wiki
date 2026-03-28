@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Briefing](offline_stub "Category:Briefing")
 
 The briefing is an essential part of any mission. It usually displays a synopsis of what to do to complete the mission, as well as objectives.
 
 Prior to Arma 2, briefings were constructed through a [Briefing.html](Briefing "Briefing.html") file.
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 For Arma 3 briefing, see [Arma 3: Briefing](Arma_3__Briefing "Arma 3: Briefing").
 

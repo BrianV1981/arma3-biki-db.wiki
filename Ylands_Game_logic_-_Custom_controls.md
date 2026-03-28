@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Custom controls](index "Ylands Game logic - Custom controls"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.4](offline_stub "Category:Ylands 1.4")

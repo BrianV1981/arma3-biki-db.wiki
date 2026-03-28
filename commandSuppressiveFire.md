@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -17,7 +15,7 @@ Description:
     * If a position is passed as target param, it stays fixed.
     * If an object is passed as target param, it depends on what kind of object:
       + If it is considered a proper target by the unit, it is tracked by the unit dynamically.
-      + If it is not, the position gets obtained via [getPosWorld](getPosWorld "getPosWorld"), which could be different from [PositionASL](Position#PositionASL "Position") of the object, and it is fixed even if the target is able to change position later.
+      + If it is not, the position gets obtained via [getPosWorld](getPosWorld "getPosWorld"), which could be different from [PositionASL](Position#positionasl-position) of the object, and it is fixed even if the target is able to change position later.
 
 Groups:
 :   [Unit Control](offline_stub "Category:Command Group: Unit Control")
@@ -29,7 +27,7 @@ Syntax:
 
 Parameters:
 :   unit: [Object](Object "Object") or [Array](Array "Array") of [Objects](Object "Object") - a single unit or array of units
-:   target: [Object](Object "Object") or [PositionASL](Position#PositionASL "Position") - actual target or position
+:   target: [Object](Object "Object") or [PositionASL](Position#positionasl-position) - actual target or position
 
 Return Value:
 :   [Nothing](Nothing "Nothing")

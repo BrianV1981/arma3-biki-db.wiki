@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [GUI Topics](offline_stub "Category:GUI Topics")[Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
-[![](/wikidata/images/thumb/d/d1/A3_display3denCopy.png/500px-A3_display3denCopy.png)](offline_stub)
+[![](_wikidata_images_thumb_d_d1_A3_display3denCopy.png_500px-A3_display3denCopy.png)](offline_stub)
 
 display3denCopy with some example text
 

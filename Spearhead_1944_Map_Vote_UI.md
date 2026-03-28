@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 The **Spearhead 1944** CDLC introduces an unique way to allow for scenario customization based on player choice - the voting UI.
 
 It is shown after the regular briefing phase but before the mission is meant to start. Therefore you can make the players with their voting influence the mission setup or flow of the mission considerably this way.
 
-[![spe mapVote ui.jpg](/wikidata/images/thumb/a/a4/spe_mapVote_ui.jpg/500px-spe_mapVote_ui.jpg)](offline_stub)
+[![spe mapVote ui.jpg](_wikidata_images_thumb_a_a4_spe_mapVote_ui.jpg_500px-spe_mapVote_ui.jpg)](offline_stub)
 
 It can be utilized in various ways - anything you can imagine. Like:
 

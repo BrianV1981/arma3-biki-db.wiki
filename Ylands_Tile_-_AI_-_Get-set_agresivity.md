@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - AI - Get-set agresivity](index "Ylands Tile - AI - Get-set agresivity"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.15](offline_stub "Category:Ylands 0.15")
 
-[![Ylands SetGetAgressivity.jpg](/wikidata/images/9/9f/Ylands_SetGetAgressivity.jpg)](offline_stub)
+[![Ylands SetGetAgressivity.jpg](_wikidata_images_9_9f_Ylands_SetGetAgressivity.jpg)](offline_stub)
 
 * Allows to **set \ get** aggressivity of AI. Possible actions: ignore player, aggressive, non-aggressive, flee on sight.
 

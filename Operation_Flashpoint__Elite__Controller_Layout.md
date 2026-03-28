@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Elite](offline_stub "Category:Operation Flashpoint: Elite")
 
 [![DefaultScheme Controller GroundVehicles.jpg](/wikidata/images/9/91/DefaultScheme_Controller_GroundVehicles.jpg)](offline_stub)[![Xbox aircraft joystick.jpg](/wikidata/images/b/b8/Xbox_aircraft_joystick.jpg)](offline_stub)  

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Wish List](index "ArmA: Wish List"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
@@ -443,7 +441,7 @@ Seems overcrowded to me. That is ArmA simulating radio on the battlefield with a
 
 * In the Mission editor, there should be an undo button ~ [Jason](offline_stub "Jason (page does not exist)")
 * An embedded script-editor! Arma crashes something with ALT TAB --[Blanco](offline_stub "User:Blanco (page does not exist)")
-  + --> just start arma in [windowed](ArmA__Startup_Parameters#Display_Options "ArmA: Startup Parameters") mode when editing. --[Donnervogel](offline_stub "User:Donnervogel") 06:14, 5 March 2007 (CET)
+  + --> just start arma in [windowed](ArmA__Startup_Parameters#display-options-arma-startup-parameters) mode when editing. --[Donnervogel](offline_stub "User:Donnervogel") 06:14, 5 March 2007 (CET)
 * Ability to manually set the coordinates of a placed entity. --[Pyro05x](offline_stub "User:Pyro05x") 06:03, 19 February 2007 (CET)
 * A complete CfgVehicles listing in the "Create/Edit Unit" dialog. I have yet to see a complete editor mod that features everything. --[Pyro05x](offline_stub "User:Pyro05x")
   + Real-time thumbnail render of the object that is selected. --[Pyro05x](offline_stub "User:Pyro05x") 06:03, 19 February 2007 (CET)

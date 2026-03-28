@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Pet Claimed-Released Entity Event](index "Ylands Tile - On Pet Claimed-Released Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

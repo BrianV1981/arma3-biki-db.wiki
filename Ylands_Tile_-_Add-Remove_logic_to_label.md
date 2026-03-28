@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Add-Remove logic to label](index "Ylands Tile - Add-Remove logic to label"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Remove Logic(Label, Logic)
 
-[![YlandsTile-306.png](/wikidata/images/2/2f/YlandsTile-306.png)](offline_stub)
+[![YlandsTile-306.png](_wikidata_images_2_2f_YlandsTile-306.png)](offline_stub)
 
 ```
 removeLogic(logic: YLogic): void;

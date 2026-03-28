@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 # Development setup
@@ -14,7 +12,7 @@ This site focuses on getting your work ingame, as well as all aspects of addon, 
 
 # Related topics
 
-* [Minimal Addons Setup](CMB_SimplifyTesting#Minimal_Addons_Setup "CMB:SimplifyTesting")
+* [Minimal Addons Setup](CMB_SimplifyTesting#minimal-addons-setup-cmbsimplifytesting)
 
 # Unpacking Armed Assault / Arma 2
 

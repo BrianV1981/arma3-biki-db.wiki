@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Checks whether the given object or type is (a subtype) of the given type.  
-    While [Syntax 1](#Syntax_1) and [Syntax 2](#Syntax_2) only support **CfgVehicles**, [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/22px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")**CfgAmmo** and **CfgNonAIVehicles**, [Syntax 3](#Syntax_3) can be used with any config, including the [mission config](missionConfigFile "missionConfigFile").
+    While [Syntax 1](#syntax-1) and [Syntax 2](#syntax-2) only support **CfgVehicles**, [![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_22px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")**CfgAmmo** and **CfgNonAIVehicles**, [Syntax 3](#syntax-3) can be used with any config, including the [mission config](missionConfigFile "missionConfigFile").
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")
@@ -37,7 +35,7 @@ Parameters:
 Return Value:
 :   [Boolean](Boolean "Boolean")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
 
 ### Syntax 3
 
@@ -79,7 +77,7 @@ See also:
 
 [Kronzky](offline_stub "User:Kronzky") - [c](offline_stub "Special:Contributions/Kronzky")
 :   Posted on Apr 23, 2007 - 16:34 (UTC)
-:   This command can be used on the whole [hierarchical class tree](ArmA__CfgVehicles "ArmA: CfgVehicles") (i.e. when checking a [HMMWV](ArmA__Vehicles#Wheeled "ArmA: Vehicles"), one could test for "HMMWV50", "Car", "LandVehicle", etc., all of which would return [true](true "true").)
+:   This command can be used on the whole [hierarchical class tree](ArmA__CfgVehicles "ArmA: CfgVehicles") (i.e. when checking a [HMMWV](ArmA__Vehicles#wheeled-arma-vehicles), one could test for "HMMWV50", "Car", "LandVehicle", etc., all of which would return [true](true "true").)
 
 [James](offline_stub "User:James") - [c](offline_stub "Special:Contributions/James")
 :   Posted on Jun 16, 2015 - 17:54 (UTC)
@@ -95,7 +93,7 @@ See also:
     "CA_Magazine" <in> ([<configFile> [>>](config_greater_greater_name) "CfgMagazines" [>>](config_greater_greater_name) "HandGrenade", <true>] <call> <BIS_fnc_returnParents>); // 0.12111 ms
     "HandGrenade" isKindOf ["CA_Magazine", <configFile> [>>](config_greater_greater_name) "CfgMagazines"]; // 0.00439453 ms
 
-    When checking in [CfgVehicles](CfgVehicles "CfgVehicles") the syntax from [Example 2](#Example_2) performs a little faster.
+    When checking in [CfgVehicles](CfgVehicles "CfgVehicles") the syntax from [Example 2](#example-2) performs a little faster.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=isKindOf&oldid=341247>"
 

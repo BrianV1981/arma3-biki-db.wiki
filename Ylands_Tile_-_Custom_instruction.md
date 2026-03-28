@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Custom instruction](index "Ylands Tile - Custom instruction"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Custom Function List
 
-[![YlandsTile-326.png](/wikidata/images/7/7c/YlandsTile-326.png)](offline_stub)
+[![YlandsTile-326.png](_wikidata_images_7_7c_YlandsTile-326.png)](offline_stub)
 
 ### Availability
 

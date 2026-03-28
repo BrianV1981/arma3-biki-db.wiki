@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Phaeden](offline_stub "User:Phaeden")(Redirected from [Phaeden's Sandbox](index "Phaeden's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

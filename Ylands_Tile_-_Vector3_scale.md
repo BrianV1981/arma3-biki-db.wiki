@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 scale](index "Ylands Tile - Vector3 scale"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Scale(A, B)
 
-[![YlandsTile-155.png](/wikidata/images/c/c0/YlandsTile-155.png)](offline_stub)
+[![YlandsTile-155.png](_wikidata_images_c_c0_YlandsTile-155.png)](offline_stub)
 
 ```
 static scale(a: YVector3, b: YVector3): YVector3;

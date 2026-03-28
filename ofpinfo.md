@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ofpinfo](index "ofpinfo"))  
 
 Category: [Operation Flashpoint: Community Websites](offline_stub "Category:Operation Flashpoint: Community Websites")
@@ -11,7 +9,7 @@ Also known as:
 * ofp.gamezone.cz
 * ofp.gamezone.eu
 
-[![ofpinfo.jpg](/wikidata/images/1/12/ofpinfo.jpg)](offline_stub)
+[![ofpinfo.jpg](_wikidata_images_1_12_ofpinfo.jpg)](offline_stub)
 
 The greatest OFP/CWA content-oriented website that existed around 2001-2018. It was the spotlight for creation of the community content via regular news section in 5 different languages. Due to the huge database of addons, mods, missions and other community-made content it was the crucial OFP/CWA legacy site. On 2nd of June, 2018, [the website was closed down](https://forums.bohemia.net/forums/topic/121276-ofprinfo-ofpgameparkcz/?page=8&tab=comments#comment-3295716).
 
@@ -22,7 +20,7 @@ The greatest OFP/CWA content-oriented website that existed around 2001-2018. It 
 
 ## Links
 
-* [![ofp-info-favicon.png](/wikidata/images/e/e0/ofp-info-favicon.png)](offline_stub) [ofpr.info.paradoxstudio.uk](http://ofpr.info.paradoxstudio.uk)
+* [![ofp-info-favicon.png](_wikidata_images_e_e0_ofp-info-favicon.png)](offline_stub) [ofpr.info.paradoxstudio.uk](http://ofpr.info.paradoxstudio.uk)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=OFP.INFO&oldid=349902>"
 

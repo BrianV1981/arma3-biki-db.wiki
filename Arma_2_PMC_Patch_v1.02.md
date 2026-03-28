@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2:PMC Patches & Updates](offline_stub "Category:Arma 2:PMC Patches & Updates")
 
 ### ARMA 2: Private Military Company UPDATE 1.02

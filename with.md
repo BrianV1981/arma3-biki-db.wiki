@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -11,10 +9,10 @@ Description:
 
     ⚠
 
-    To avoid the below-mentioned issue error (whether in [scheduled](Scheduler#Scheduled_Environment "Scheduler") or [unscheduled](Scheduler#Unscheduled_Environment "Scheduler") environment) use [setVariable](setVariable "setVariable")/[getVariable](getVariable "getVariable") with the desired [Namespace](Namespace "Namespace").
+    To avoid the below-mentioned issue error (whether in [scheduled](Scheduler#scheduled-environment-scheduler) or [unscheduled](Scheduler#unscheduled-environment-scheduler) environment) use [setVariable](setVariable "setVariable")/[getVariable](getVariable "getVariable") with the desired [Namespace](Namespace "Namespace").
 
 Problems:
-:   When used in a do-construct in scripts with allowed suspension, a namespace switching might unexpectedly occur inside some scopes ([for](for "for"), [if](if "if"), [try](try "try"), [call](call "call")) started in a [scheduled](Scheduler#Scheduled_Environment "Scheduler") environment after small suspension if with was not the main scope; however, the issue does not arise if with is used in the parent scope:
+:   When used in a do-construct in scripts with allowed suspension, a namespace switching might unexpectedly occur inside some scopes ([for](for "for"), [if](if "if"), [try](try "try"), [call](call "call")) started in a [scheduled](Scheduler#scheduled-environment-scheduler) environment after small suspension if with was not the main scope; however, the issue does not arise if with is used in the parent scope:
 
     | namespace switch risk | namespace switch safe |
     | --- | --- |

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 
 Copyright © 2009 [Bohemia Interactive](http://www.bistudio.com). All rights reserved.

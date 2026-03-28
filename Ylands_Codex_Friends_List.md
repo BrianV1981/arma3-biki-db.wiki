@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Friends List](index "Ylands Codex Friends List"))
 
 Add friends and create your own Clan! Join and invite are available for clan members, even though they are not friends with you. Also clan leader can add to clan even people who are not his friends.

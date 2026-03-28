@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntax](offline_stub "Category:Syntax")
 
 A **parameter** is a value that *was passed* to the actual [script](Script_File "Script File"). All parameters are accessible over the array _this.

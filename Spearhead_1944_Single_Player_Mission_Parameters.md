@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
-[![](/wikidata/images/thumb/a/a3/spe_singleplayer_mission_parameters_ui.jpg/350px-spe_singleplayer_mission_parameters_ui.jpg)](offline_stub)
+[![](_wikidata_images_thumb_a_a3_spe_singleplayer_mission_parameters_ui.jpg_350px-spe_singleplayer_mission_parameters_ui.jpg)](offline_stub)
 
 The parameter UI
 
@@ -89,7 +87,7 @@ The UI gets automatically filled with all classes defined in the Params class. T
 
 Single player parameters are logged to the diary, showing the selected and default values.
 
-[![](/wikidata/images/thumb/0/06/spe_singleplayer_mission_parameters_log.jpg/350px-spe_singleplayer_mission_parameters_log.jpg)](offline_stub)
+[![](_wikidata_images_thumb_0_06_spe_singleplayer_mission_parameters_log.jpg_350px-spe_singleplayer_mission_parameters_log.jpg)](offline_stub)
 
 Diary showing selected and default values
 

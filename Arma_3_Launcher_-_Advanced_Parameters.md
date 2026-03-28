@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Launcher - Advanced Parameters](index "Arma 3 Launcher - Advanced Parameters"))
 
 This page is summary of advanced parameters available in [Arma 3 Launcher](Arma_3_Launcher "Arma 3 Launcher").  

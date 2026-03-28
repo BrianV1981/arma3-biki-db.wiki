@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: DLC](offline_stub "Category:Arma 2: DLC")
 
-[![a2 acr cover.jpg](/wikidata/images/thumb/d/d1/a2_acr_cover.jpg/250px-a2_acr_cover.jpg)](offline_stub)
+[![a2 acr cover.jpg](_wikidata_images_thumb_d_d1_a2_acr_cover.jpg_250px-a2_acr_cover.jpg)](offline_stub)
 
 Released: Sep 12, 2012
 
@@ -26,10 +24,10 @@ After restoring some order in Takistan; Allied forces were able to send in a sma
 
 ### Gallery
 
-* [![a2 acr 1.jpg](/wikidata/images/thumb/2/21/a2_acr_1.jpg/214px-a2_acr_1.jpg)](offline_stub)
-* [![a2 acr 2.jpg](/wikidata/images/thumb/e/e7/a2_acr_2.jpg/214px-a2_acr_2.jpg)](offline_stub)
-* [![a2 acr 3.jpg](/wikidata/images/thumb/e/ea/a2_acr_3.jpg/214px-a2_acr_3.jpg)](offline_stub)
-* [![a2 acr 4.jpg](/wikidata/images/thumb/b/b6/a2_acr_4.jpg/214px-a2_acr_4.jpg)](offline_stub)
+* [![a2 acr 1.jpg](_wikidata_images_thumb_2_21_a2_acr_1.jpg_214px-a2_acr_1.jpg)](offline_stub)
+* [![a2 acr 2.jpg](_wikidata_images_thumb_e_e7_a2_acr_2.jpg_214px-a2_acr_2.jpg)](offline_stub)
+* [![a2 acr 3.jpg](_wikidata_images_thumb_e_ea_a2_acr_3.jpg_214px-a2_acr_3.jpg)](offline_stub)
+* [![a2 acr 4.jpg](_wikidata_images_thumb_b_b6_a2_acr_4.jpg_214px-a2_acr_4.jpg)](offline_stub)
 
 ### Getting Started
 

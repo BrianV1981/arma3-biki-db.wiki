@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -12,7 +10,7 @@ Description:
 :   Sets the given effect on the given camera. If you want to switch the screen directly to the first-person, aiming, third-person or group view of an object, use [switchCamera](switchCamera "switchCamera") instead. The effect type "Terminate" is used to exit the current camera view and switch back to the player's view. Does not need [camCommit](camCommit "camCommit").
       
       
-    Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.74") [1.74](offline_stub "Category:Introduced with Arma 3 version 1.74"), it is possible to terminate individual r2t source. For example:
+    Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.74") [1.74](offline_stub "Category:Introduced with Arma 3 version 1.74"), it is possible to terminate individual r2t source. For example:
 
     cam cameraEffect ["terminate", "back", "rtt1"]; // would terminate "rtt1" r2t source
     cam cameraEffect ["terminate", "back"]; // would terminate all r2t sources
@@ -20,7 +18,7 @@ Description:
     ⚠
 
     One cannot mix and match cameraEffect and can either have multiple [r2t](r2t "r2t") cameras or a single camera for the whole screen.
-    If one needs a background stream overlayed with [r2t](r2t "r2t") streams, this could be achieved by creating an object and using [switchCamera](switchCamera "switchCamera") to switch to it for background image, while using cameraEffect for [r2t](r2t "r2t") overlay (see [Example 4](#Example_4)).
+    If one needs a background stream overlayed with [r2t](r2t "r2t") streams, this could be achieved by creating an object and using [switchCamera](switchCamera "switchCamera") to switch to it for background image, while using cameraEffect for [r2t](r2t "r2t") overlay (see [Example 4](#example-4)).
 
 Groups:
 :   [Camera Control](offline_stub "Category:Command Group: Camera Control")
@@ -32,7 +30,7 @@ Syntax:
 
 Parameters:
 :   camera: [Object](Object "Object") - object of type "camera"
-:   effectName: [String](String "String") - the effect type (defined in main config or [CfgCameraEffects](Description.ext#CfgCameraEffects "Description.ext") >> Array). Defaults are: "Internal", "External", "Fixed", "FixedWithZoom", "Terminate"
+:   effectName: [String](String "String") - the effect type (defined in main config or [CfgCameraEffects](Description.ext#cfgcameraeffects-descriptionext) >> Array). Defaults are: "Internal", "External", "Fixed", "FixedWithZoom", "Terminate"
 :   effectPosition: [String](String "String") - position of the effect. Can be one of:
 
     * "TOP"
@@ -51,7 +49,7 @@ Parameters:
     * "BOTTOM"
 
     These are usually used with "Fixed" and "FixedWithZoom" effect types. If not sure which position to use, set it to "BACK".
-:   r2tName: [String](String "String") - (Optional) [Render To Texture](Procedural_Textures#Render_To_Texture "Procedural Textures") surface reference
+:   r2tName: [String](String "String") - (Optional) [Render To Texture](Procedural_Textures#render-to-texture-procedural-textures) surface reference
 
 Return Value:
 :   [Nothing](Nothing "Nothing")
@@ -95,7 +93,7 @@ See also:
 
 [Killzone_Kid](offline_stub "User:Killzone Kid") - [c](offline_stub "Special:Contributions/Killzone Kid")
 :   Posted on Oct 30, 2016 - 16:40 (UTC)
-:   Types of camera for [CfgCameraEffects](Description.ext#CfgCameraEffects "Description.ext") config:
+:   Types of camera for [CfgCameraEffects](Description.ext#cfgcameraeffects-descriptionext) config:
 
     * CamExternal (CamInterpolated) type = 0; // linked directly with object
     * CamStatic type = 1; // fixed point in space

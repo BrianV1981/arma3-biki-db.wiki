@@ -1,21 +1,19 @@
-From Bohemia Interactive Community
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![setVelocityTransformation.jpg](/wikidata/images/thumb/d/d3/setVelocityTransformation.jpg/300px-setVelocityTransformation.jpg)](offline_stub)
+:   [![setVelocityTransformation.jpg](_wikidata_images_thumb_d_d3_setVelocityTransformation.jpg_300px-setVelocityTransformation.jpg)](offline_stub)
 
-    Interpolates and applies [PositionASL](Position#PositionASL "Position"), [velocity](velocity "velocity"), [vectorDir](vectorDir "vectorDir") and [vectorUp](vectorUp "vectorUp") to the given object based on the interval value.
+    Interpolates and applies [PositionASL](Position#positionasl-position), [velocity](velocity "velocity"), [vectorDir](vectorDir "vectorDir") and [vectorUp](vectorUp "vectorUp") to the given object based on the interval value.
 
     When interval is 0 the "fromXXX" values are used for the beginning of the interpolation. When interval is 1, the "toXXX" values are used for the end of interpolation.
     When interval value is in between, interpolated values are used (see diagram below). The interpolation is linear and along straight line between "from" and "to" positions.
-    If curve is needed, then it should be constructed from multiple straight sections or by dynamically changing value of position params during the interpolation cycle, similar to [Quadratic Curve animation](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Quadratic_curves) (see [Example 3](#Example_3)).
+    If curve is needed, then it should be constructed from multiple straight sections or by dynamically changing value of position params during the interpolation cycle, similar to [Quadratic Curve animation](https://en.wikipedia.org/wiki/B%C3%A9zier_curve#Quadratic_curves) (see [Example 3](#example-3)).
 
     The [velocity](velocity "velocity") param does not do much in SP, but in MP, provided the velocity component is set correctly, it helps the engine to figure out what the next position of the moving object should be on other clients.  
       
@@ -46,8 +44,8 @@ Syntax:
 
 Parameters:
 :   object: [Object](Object "Object") - object to be interpolated
-:   fromPosASL: [PositionASL](Position#PositionASL "Position") - starting [getPosASL](getPosASL "getPosASL") of the object
-:   toPosASL: [PositionASL](Position#PositionASL "Position") - ending [getPosASL](getPosASL "getPosASL") of the object
+:   fromPosASL: [PositionASL](Position#positionasl-position) - starting [getPosASL](getPosASL "getPosASL") of the object
+:   toPosASL: [PositionASL](Position#positionasl-position) - ending [getPosASL](getPosASL "getPosASL") of the object
 :   fromVelocity: [Vector3D](Vector3D "Vector3D") - starting [velocity](velocity "velocity") of the object
 :   toVelocity: [Vector3D](Vector3D "Vector3D") - ending [velocity](velocity "velocity") of the object
 :   fromVectorDir: [Vector3D](Vector3D "Vector3D") - starting [vectorDir](vectorDir "vectorDir") of the object
@@ -56,8 +54,8 @@ Parameters:
 :   toVectorUp: [Vector3D](Vector3D "Vector3D") - ending [vectorUp](vectorUp "vectorUp") of the object
 :   interval: [Number](Number "Number") - interpolation interval (variable value, normally between 0 and 1)
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
-:   customCenter: [PositionRelative](Position#PositionRelative "Position") - (Optional, default placing point of the model (see [getModelInfo](getModelInfo "getModelInfo"))) custom center [x, y, z] to which transformation would be applied in model coordinates
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
+:   customCenter: [PositionRelative](Position#positionrelative-position) - (Optional, default placing point of the model (see [getModelInfo](getModelInfo "getModelInfo"))) custom center [x, y, z] to which transformation would be applied in model coordinates
 
 Return Value:
 :   [Nothing](Nothing "Nothing")

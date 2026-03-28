@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity reference literal](index "Ylands Tile - Entity reference literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Entity Reference Literal
 
-[![YlandsTile-13.png](/wikidata/images/a/af/YlandsTile-13.png)](offline_stub)
+[![YlandsTile-13.png](_wikidata_images_a_af_YlandsTile-13.png)](offline_stub)
 
 ### Availability
 

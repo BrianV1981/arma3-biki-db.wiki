@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Example Code](offline_stub "Category:Example Code")
 
 **fn_delete.sqf**:

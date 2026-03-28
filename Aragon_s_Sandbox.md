@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Aragon](offline_stub "User:Aragon")(Redirected from [Aragon's Sandbox](index "Aragon's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

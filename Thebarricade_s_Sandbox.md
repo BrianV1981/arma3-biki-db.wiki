@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Thebarricade](offline_stub "User:Thebarricade")(Redirected from [Thebarricade's Sandbox](index "Thebarricade's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

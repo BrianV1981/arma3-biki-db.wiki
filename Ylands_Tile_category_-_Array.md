@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Array](index "Ylands Tile category - Array"))
 
 # Instructions

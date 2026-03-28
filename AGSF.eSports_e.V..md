@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Multiplayer Squads](Category_ArmA__Armed_Assault__Multiplayer_Squads "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](Category_Operation_Flashpoint__Multiplayer_Squads "Category:Operation Flashpoint: Multiplayer Squads")
 
 | AGSF.eSports e.V.  [Agsf logo 230.png](File_Agsf_logo_230.png) |
@@ -27,7 +25,7 @@ The three founders looked for a name to identify with, and it had to allow a uni
 
 It was a long process till we came upon our actual logo. You can see on the right where we started :)
 
-[![](/wikidata/images/4/45/Firstlogo.jpg)](File_Firstlogo.jpg)
+[![](_wikidata_images_4_45_Firstlogo.jpg)](File_Firstlogo.jpg)
 
 Beginning of a creative process
 

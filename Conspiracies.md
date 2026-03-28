@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
 Conspiracies is a modification for Operation Flashpoint and later Arma 2. The story is based a little bit on "STALKER". The design of the gamelevels is very detailed and sometimes they have a real existing terrain. The gamedesign is very different to the original Operation Flashpoint idea. The mainpart of the Conspiracies-design are a few roleplayelements and a intensive story. The "sector-idea" is a complete new development of Battletek.

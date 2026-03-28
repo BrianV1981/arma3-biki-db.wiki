@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 BAS f is a framework: an MP mission folder containing a library of scripts, functions and template files, plus a manual. The framework is designed to provide the mission designer, after minimal additional configuration, with a selection of pre-tested features and functionality intended to improve the overall quality and re-playability of his/her mission.
 
 Since BAS f is a framework, and not a template, the design of the actual mission is completely open; the framework is intended only to save time for the designer by providing components such as weather selections that work with join-in-progress (JIP), or pre-configured gear selections for re-equipping soldiers during the mission briefing. For many components care has also been taken to localise messages and texts (where used) into several languages (German, Czech, Polish, Russian, Spanish and French).

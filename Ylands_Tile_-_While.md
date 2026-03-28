@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - While](index "Ylands Tile - While"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Loop While
 
-[![YlandsTile-199.png](/wikidata/images/d/db/YlandsTile-199.png)](offline_stub)
+[![YlandsTile-199.png](_wikidata_images_d_db_YlandsTile-199.png)](offline_stub)
 
 ### Availability
 

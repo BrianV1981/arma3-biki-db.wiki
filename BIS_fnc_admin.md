@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 Hover & click on the images for description
 
@@ -24,8 +22,8 @@ Return Value:
 :   [Number](Number "Number") - admin state of current client:
 
     * 0 - client is not an admin
-    * 1 - client is admin that is [voted in](Arma_3__Server_Config_File#Voted_In_Admin "Arma 3: Server Config File")
-    * 2 - client is admin that is [logged in](Arma_3__Server_Config_File#Logged_In_Admin "Arma 3: Server Config File")
+    * 1 - client is admin that is [voted in](Arma_3__Server_Config_File#voted-in-admin-arma-3-server-config-file)
+    * 2 - client is admin that is [logged in](Arma_3__Server_Config_File#logged-in-admin-arma-3-server-config-file)
 
 ### Examples
 

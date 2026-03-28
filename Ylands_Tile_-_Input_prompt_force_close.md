@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Input prompt force close](index "Ylands Tile - Input prompt force close"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

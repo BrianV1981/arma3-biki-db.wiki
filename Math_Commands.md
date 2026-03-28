@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Math Commands](index "Math Commands"))
 
 General math related commands. Also see [Command Group: Math - Geometry](offline_stub "Category:Command Group: Math - Geometry") and [Command Group: Math - Vectors](offline_stub "Category:Command Group: Math - Vectors").

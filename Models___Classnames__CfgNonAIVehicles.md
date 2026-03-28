@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
 This lists all the p3d filenames and their associated classnames that are configured under *cfgNonAIVehicles* in the game config files.
@@ -11,7 +9,7 @@ This lists all the p3d filenames and their associated classnames that are config
 
 | P3d Filename | Class Name |
 | --- | --- |
-| empty  also used in cfgVehicles - [class Logic](Models___Classnames__CfgVehicles_-_Class_Man#class_Logic:_All "Models & Classnames: CfgVehicles - Class Man") and [class NonStrategic](Models___Classnames__CfgVehicles_-_NonStrategic#class_NonStrategic_:_Building "Models & Classnames: CfgVehicles - NonStrategic") | "EmptyDetector" |
+| empty  also used in cfgVehicles - [class Logic](Models___Classnames__CfgVehicles_-_Class_Man#class-logic-all-models--classnames-cfgvehicles---class-man) and [class NonStrategic](Models___Classnames__CfgVehicles_-_NonStrategic#class-nonstrategic--building-models--classnames-cfgvehicles---nonstrategic) | "EmptyDetector" |
 
 ## class StreetLamp
 
@@ -43,7 +41,7 @@ This lists all the p3d filenames and their associated classnames that are config
 | at1_proxy | "ProxyAT1_Proxy" |
 | **su25\Ch_29T** | **"ProxyCh_29T"** |
 | **Apac\hellfire_proxy** | **"ProxyHellfire_proxy"** |
-| m16_proxy  also used in [cfgWeapons](Models___Classnames__Weapons#Weapons "Models & Classnames: Weapons") and below in [class ProxyHandGun](#class_ProxyHandGun_:_ProxyWeapon) | "ProxyWeapon" |
+| m16_proxy  also used in [cfgWeapons](Models___Classnames__Weapons#weapons-models--classnames-weapons) and below in [class ProxyHandGun](#class-proxyhandgun--proxyweapon) | "ProxyWeapon" |
 | " | "ProxyAK_47_Proxy" |
 | " | "ProxyAK_47_v58_Proxy" |
 | " | "ProxyAK_47_granatomet_Proxy" |
@@ -59,14 +57,14 @@ This lists all the p3d filenames and their associated classnames that are config
 
 | P3d Filename | Class Names |
 | --- | --- |
-| m16_proxy  also used in [cfgWeapons](Models___Classnames__Weapons#Weapons "Models & Classnames: Weapons") and above in [class ProxyWeapon](#class_ProxyWeapon) | "ProxyBeretta" |
+| m16_proxy  also used in [cfgWeapons](Models___Classnames__Weapons#weapons-models--classnames-weapons) and above in [class ProxyWeapon](#class-proxyweapon) | "ProxyBeretta" |
 | " | "ProxyGlock17" |
 
 ## class ProxySecWeapon
 
 | P3d Filename | Class Names |
 | --- | --- |
-| LAW_proxy  also used in [cfgWeapons](Models___Classnames__Weapons#Weapons "Models & Classnames: Weapons") | "ProxyLAW_Proxy" |
+| LAW_proxy  also used in [cfgWeapons](Models___Classnames__Weapons#weapons-models--classnames-weapons) | "ProxyLAW_Proxy" |
 | " | "ProxyRPG7_Proxy" |
 | " | "ProxyStinger_Proxy" |
 
@@ -185,7 +183,7 @@ This lists all the p3d filenames and their associated classnames that are config
 | **O\Misc\postel_panelak3** | **"Proxypostel_panelak3"** | **Bed** |
 | **O\Misc\radio2** | **"Proxyradio2"** | **Radio** |
 | **O\Misc\rucniky** | **"Proxyrucniky"** | **Towels On Towel Rail** |
-| **O\Misc\seno_balik**  also used in cfgVehicles - [class HousesDataDisk](Models___Classnames__CfgVehicles_-_NonStrategic#class_HousesDataDisk_:_House "Models & Classnames: CfgVehicles - NonStrategic") | **"Proxyseno_balik"** | **Hay Bale** |
+| **O\Misc\seno_balik**  also used in cfgVehicles - [class HousesDataDisk](Models___Classnames__CfgVehicles_-_NonStrategic#class-housesdatadisk--house-models--classnames-cfgvehicles---nonstrategic) | **"Proxyseno_balik"** | **Hay Bale** |
 | **O\Misc\skrin_s1** | **"Proxyskrin_s1"** | **Cupboard** |
 | **O\Misc\skrinka_drez** | **"Proxyskrinka_drez"** | **Kitchen Sink Unit** |
 | **O\Misc\skrinka_kuch1** | **"Proxyskrinka_kuch1"** | **Kitchen Unit** |

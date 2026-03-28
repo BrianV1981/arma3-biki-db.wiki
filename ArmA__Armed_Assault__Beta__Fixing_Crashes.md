@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Armed Assault: Beta: Fixing Crashes](index "ArmA: Armed Assault: Beta: Fixing Crashes"))  
 
 Category: [ArmA: Armed Assault: Windows Error Reporting](offline_stub "Category:ArmA: Armed Assault: Windows Error Reporting")

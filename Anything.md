@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Magic Types](offline_stub "Category:Magic Types")
 
 A variable of type **Anything** may be of any [data types](offline_stub "Category:Data Types") **or** [Nothing](Nothing "Nothing").

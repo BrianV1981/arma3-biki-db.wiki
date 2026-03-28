@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Is game logic](index "Ylands Tile - Is game logic"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Is Logic(Game logic)
 
-[![YlandsTile-271.png](/wikidata/images/8/8d/YlandsTile-271.png)](offline_stub)
+[![YlandsTile-271.png](_wikidata_images_8_8d_YlandsTile-271.png)](offline_stub)
 
 ```
 static is(logic: YLogic): boolean;

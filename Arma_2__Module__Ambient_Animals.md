@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 **Ambient Animals** is a scripted module for [Arma 2](offline_stub "Category:Arma 2") which dynamically generates both wild and farm animals around a unit.

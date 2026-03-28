@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Update Guide](index "ArmA: Update Guide"))  
 
 Categories: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")[ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")

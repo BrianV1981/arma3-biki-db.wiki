@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Show text](index "Ylands Tile - Show text"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Show Text Above Entity For Player(Player, Entity, Text, Color, Time, Fade In, Fade Out, Animation, Render Over Everything, Font, Image)
 
-[![YlandsTile-795.png](/wikidata/images/9/99/YlandsTile-795.png)](offline_stub)
+[![YlandsTile-795.png](_wikidata_images_9_99_YlandsTile-795.png)](offline_stub)
 
 ```
 static showTextAboveEntity(player: YCharacter, entity: YEntity, text: string, color: YColor, time: number, fadeIn: boolean, fadeOut: boolean, textAnimation: YTextAnimationType, renderOverEverything: boolean, fontSize: YFontSize, customImage: YImage): void;

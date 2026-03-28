@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -24,7 +22,7 @@ Syntax:
 
 Parameters:
 :   speaker: [Object](Object "Object") or [Side](Side "Side")
-:   message: [String](String "String") - must be defined in either [CfgSounds](Description.ext#CfgSounds "Description.ext") or [CfgRadio](Description.ext#CfgRadio "Description.ext")
+:   message: [String](String "String") - must be defined in either [CfgSounds](Description.ext#cfgsounds-descriptionext) or [CfgRadio](Description.ext#cfgradio-descriptionext)
 :   channel: [String](String "String") or [Number](Number "Number") - (Optional, default "side") can be "say3D", "direct", "group", "vehicle", "side", "command", "global", or custom channel ID
 
 Return Value:

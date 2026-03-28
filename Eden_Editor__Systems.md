@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Eden Editor: Systems](index "Eden Editor: Systems"))  
 
 Category: [Eden Editor: Asset Types](offline_stub "Category:Eden Editor: Asset Types")
@@ -28,7 +26,7 @@ Be sure to investigate all the available systems, especially [Modules](Modules "
 | **Type** | Type |  | itemClass | [String](String "String") |
 | **Variable Name** | Init | Unique system name. Can contain only letters, numbers and underscore. The name is not case sensitive, so 'someName' and 'SOMENAME' are treated as the same variables. | Name | [String](String "String") |
 | **Init** | Init | Expression called upon at start. In multiplayer, it is called on every machine and for each player who joins in the progress. The variable 'this' refers to the affected object. | Init | [String](String "String") |
-| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#Introduction "Position") |
+| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#introduction-position) |
 | **Rotation** | Transformation | Local rotation in degrees. X is pitch, Y is roll and Z is yaw. | rotation | [Array](Array "Array") |
 | **Size** | Transformation | Area size in meters. | size2 | [Array](Array "Array") |
 | **Size** | Transformation | Area size in meters. | size3 | [Array](Array "Array") |

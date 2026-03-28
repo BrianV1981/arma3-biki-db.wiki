@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Inventory](index "Ylands Codex Inventory"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

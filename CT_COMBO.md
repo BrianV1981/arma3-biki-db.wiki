@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -35,14 +33,14 @@ A drop down menu. Compared to a [CT_LISTBOX](CT_LISTBOX "CT LISTBOX") or [CT_TOO
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [Events: Listbox](User_Interface_Event_Handlers#Listbox_events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [Events: Listbox](User_Interface_Event_Handlers#listbox-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 

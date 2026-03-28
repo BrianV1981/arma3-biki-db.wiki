@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Variable local](index "Ylands Tile - Variable local"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
 
-[![Ylands Tile - Variable local.png](/wikidata/images/6/68/Ylands_Tile_-_Variable_local.png)](offline_stub)
+[![Ylands Tile - Variable local.png](_wikidata_images_6_68_Ylands_Tile_-_Variable_local.png)](offline_stub)
 
 * A local **variable** is only **available** within the scope of **one** instruction **sequence**.
 * **New** local variable is **defined** when placed in **valid** instruction **sequence**.

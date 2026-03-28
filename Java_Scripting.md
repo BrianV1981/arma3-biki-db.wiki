@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Java Scripting](index "Java Scripting"))  
 
 Categories: [Scripting Topics](offline_stub "Category:Scripting Topics")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")

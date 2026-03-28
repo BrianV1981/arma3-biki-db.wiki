@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
 
-[![](/wikidata/images/d/d1/Riflessig2.png)](offline_stub)
+[![](_wikidata_images_d_d1_Riflessig2.png)](offline_stub)
 
 Established 2006
 
@@ -21,7 +19,7 @@ And then there's air support, applied in as realistic a manner as possible, via 
 We like to keep a sensible Chiefs:Indians ratio within the Rifles.
 Therefore ranks are very much earned on merit and necessity, making those who hold them all the more respected.
 
-[![](/wikidata/images/7/79/Ducks1.jpg)](offline_stub)
+[![](_wikidata_images_7_79_Ducks1.jpg)](offline_stub)
 
 Sniper team consisting of Cpl Scotia and Cpl Reaper
 
@@ -48,7 +46,7 @@ This is completed via the Life Fire Exercise, where the Recruit is evaluated by 
 Many regard LFEs as some of the better missions, with everyone playing to the best of their ability.
 Once promoted to the rank of Rifleman (Rfn), newcomers are open for selection to the section commanders.
 
-[![](/wikidata/images/a/ae/ArmA_uk_chinook.jpg)](offline_stub)
+[![](_wikidata_images_a_ae_ArmA_uk_chinook.jpg)](offline_stub)
 
 Boeing CH-47 Chinook in action
 
@@ -89,7 +87,7 @@ This began as "Operation WINDCHILL", a hasty counter-attack to a surprise SLA la
 
 * Joint Task Force: Rifles GC, 19th Light Division, 3 Para, Joint Air Corps
 
-  [![](/wikidata/images/1/1b/ArmA_SA6.jpg)](offline_stub)
+  [![](_wikidata_images_1_1b_ArmA_SA6.jpg)](offline_stub)
 
   SA-6 Gainful system observed during Operation DAGGER
 * Commander: Cpl Reaper

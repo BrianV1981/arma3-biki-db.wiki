@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Armoured ground vehicles are extremely powerful, but still vulnerable to infantry. An armoured vehicle should never enter an area by itself that may contain hostile soldiers and would allow them to fire upon you at close range.
 
 Use the vehicle radar to spot enemy armour.

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 Hover & click on the images for description
 
@@ -23,7 +21,7 @@ Parameters:
 Return Value:
 :   [Anything](Anything "Anything")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ### Syntax 2
 
@@ -32,12 +30,12 @@ Syntax:
 
 Parameters:
 :   scriptHandle: [Script Handle](Script_Handle "Script Handle")
-:   code: [Code](Code "Code") - Code to execute once the [Promise](Script_Handle#Promise_Handles "Script Handle") has completed. The code will be executed in [Unscheduled Environment](Scheduler#Unscheduled_Environment "Scheduler").
+:   code: [Code](Code "Code") - Code to execute once the [Promise](Script_Handle#promise-handles-script-handle) has completed. The code will be executed in [Unscheduled Environment](Scheduler#unscheduled-environment-scheduler).
 
 Return Value:
 :   [Nothing](Nothing "Nothing")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ### Syntax 3
 
@@ -46,7 +44,7 @@ Syntax:
 
 Parameters:
 :   scriptHandle: [Script Handle](Script_Handle "Script Handle")
-:   code: [Code](Code "Code") - Code to execute once the [Promise](Script_Handle#Promise_Handles "Script Handle") has completed. The code will be executed in [Unscheduled Environment](Scheduler#Unscheduled_Environment "Scheduler").
+:   code: [Code](Code "Code") - Code to execute once the [Promise](Script_Handle#promise-handles-script-handle) has completed. The code will be executed in [Unscheduled Environment](Scheduler#unscheduled-environment-scheduler).
 :   args: [Anything](Anything "Anything") - Arguments passed into code in _thisArgs variable
 
 Return Value:

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Funfrancais](offline_stub "User:Funfrancais")(Redirected from [Funfrancais's Sandbox](index "Funfrancais's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

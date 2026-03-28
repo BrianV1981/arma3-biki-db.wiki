@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Pack-Unpack](index "Ylands Tile - Pack-Unpack"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
 
-[![Ylands Tile - Pack-Unpack.png](/wikidata/images/b/b2/Ylands_Tile_-_Pack-Unpack.png)](offline_stub)
+[![Ylands Tile - Pack-Unpack.png](_wikidata_images_b_b2_Ylands_Tile_-_Pack-Unpack.png)](offline_stub)
 
 * Allows to **pack** or **unpack** a **bedroll**
 

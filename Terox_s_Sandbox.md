@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Terox](offline_stub "User:Terox")(Redirected from [Terox's Sandbox](index "Terox's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

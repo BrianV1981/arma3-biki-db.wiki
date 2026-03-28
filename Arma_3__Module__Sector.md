@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editor Modules](offline_stub "Category:Arma 3: Editor Modules")
 
-[![A3 moduleSector.jpg](/wikidata/images/thumb/3/3d/A3_moduleSector.jpg/400px-A3_moduleSector.jpg)](offline_stub)
+[![A3 moduleSector.jpg](_wikidata_images_thumb_3_3d_A3_moduleSector.jpg_400px-A3_moduleSector.jpg)](offline_stub)
 
 Bohemia Interactive's sector module allows you to easily create sector control missions.
 The side with the strongest force within the area (calculated by number and type of the units) will be capturing it.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [To-do](offline_stub "Category:To-do")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Troubleshooting](offline_stub "Category:Arma 3: Troubleshooting")[Scripting Topics](offline_stub "Category:Scripting Topics")
 
 🚧
@@ -21,7 +19,7 @@ Errors can also occur with, or without context. This is additional information a
 | Error | Type | Description | Example |
 | --- | --- | --- | --- |
 | Generic Error in Expression | Normal | The type of an argument to a command is incorrect. | <systemChat> 10 |
-| A command that can only be run in a [scheduled environment](Scheduler#Scheduled_Environment "Scheduler") was instead run in an [unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler") ([sleep](sleep "sleep"), [spawn](spawn "spawn")) | <sleep> 10 |
+| A command that can only be run in a [scheduled environment](Scheduler#scheduled-environment-scheduler) was instead run in an [unscheduled environment](Scheduler#unscheduled-environment-scheduler) ([sleep](sleep "sleep"), [spawn](spawn "spawn")) | <sleep> 10 |
 | Zero Divisor | Normal | A number was divided by 0 | 10 [/](a___b) 0 |
 | An array index was accessed that doesn't exist | [1,2,3] <select> 20 |
 | Attempt to override final function | Normal | A [compileFinaled](compileFinal "compileFinal") function was attempted to be overwritten | <BIS_fnc_endMission> [=](a___b) {<systemChat> "Trying to do bad things"} |
@@ -39,7 +37,7 @@ Errors can also occur with, or without context. This is additional information a
 
 | Error | Type | Description | Example |
 | --- | --- | --- | --- |
-| Cannot delete class xxxx, it is referenced somewhere (used as a base class probably) | Normal | This happens if you try and delete a config entry that is inherited by another class. For more info see [delete](Class_Inheritance#delete "Class Inheritance") | N/A |
+| Cannot delete class xxxx, it is referenced somewhere (used as a base class probably) | Normal | This happens if you try and delete a config entry that is inherited by another class. For more info see [delete](Class_Inheritance#delete-class-inheritance) | N/A |
 | Updating base class RscShortcutButton->RscButton... | Normal | Caused by inheriting from wrong config while modifiying an existing base class. Currently Arma 3 has a lot of these issues out of the box. |
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Error_Messages&oldid=340811>"

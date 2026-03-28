@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
 Category: [SPEX - Spearhead Extended](offline_stub "Category:SPEX - Spearhead Extended")
 
 ⓘ
 
 For more information about how the restrictions work visit [Arma 3: DLC Restrictions](Arma_3__DLC_Restrictions "Arma 3: DLC Restrictions").
 
-[Equipment](Spearhead_Extended_Asset_Restrictions#Equipment "Spearhead Extended Asset Restrictions")
-[Vehicles](Spearhead_Extended_Asset_Restrictions#Vehicles "Spearhead Extended Asset Restrictions")
+[Equipment](Spearhead_Extended_Asset_Restrictions#equipment-spearhead-extended-asset-restrictions)
+[Vehicles](Spearhead_Extended_Asset_Restrictions#vehicles-spearhead-extended-asset-restrictions)
 
 ## Equipment
 

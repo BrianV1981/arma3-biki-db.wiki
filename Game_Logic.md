@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Game Logic](index "Game Logic"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")

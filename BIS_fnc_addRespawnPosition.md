@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -26,7 +24,7 @@ Parameters:
 :   **target**: [Namespace](Namespace "Namespace"), [Side](Side "Side"), [Group](Group "Group") or [Object](Object "Object") - receiver of the respawn position. Use [missionNamespace](missionNamespace "missionNamespace") to add the position to everyone
 :   **position**: [Array](Array "Array"), [Object](Object "Object") or [String](String "String")
 
-    * [Array](Array "Array") - format [PositionATL](Position#PositionATL "Position")
+    * [Array](Array "Array") - format [PositionATL](Position#positionatl-position)
     * [Object](Object "Object") - specific object. When some crew positions are available and unlocked, players will be respawned on them, otherwise they will appear around the object.
     * [String](String "String") - marker name
 :   **name**: [String](String "String") - (Optional) respawn name, can be text or link to localization key
@@ -55,17 +53,17 @@ See also:
 
 [Krzmbrzl00](offline_stub "User:Krzmbrzl00") - [c](offline_stub "Special:Contributions/Krzmbrzl00")
 :   Posted on Jun 01, 2016 - 11:22 (UTC)
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-    Make sure the used [Position](Position "Position") is in format [Position3D](Position#Introduction "Position") (i.e. it contains a third coordinate (z-coordinate)) because otherwise you will get an error as soon as you open the respawn screen and you will be respawned at position [0,0,0] (lower left corner of the map), although the map marker for the spawn position is placed as intended
+    Make sure the used [Position](Position "Position") is in format [Position3D](Position#introduction-position) (i.e. it contains a third coordinate (z-coordinate)) because otherwise you will get an error as soon as you open the respawn screen and you will be respawned at position [0,0,0] (lower left corner of the map), although the map marker for the spawn position is placed as intended
 
 [Leopard20](offline_stub "User:Leopard20") - [c](offline_stub "Special:Contributions/Leopard20")
 :   Posted on Jul 08, 2022 - 17:38 (UTC)
-:   As of Arma 3 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10"), when you use an object as the respawn position on water (e.g. on a carrier), the respawn position is incorrect. Instead, just pass the [ATL position](Position#PositionATL "Position"). For example, if you intend to add a respawn position in [Eden Editor](offline_stub "Category:Eden Editor"), instead of the respawn position module, place a dummy object such as **User Texture (1m)** (class UserTexture1m_F) and paste this in its init:
+:   As of Arma 3 [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10"), when you use an object as the respawn position on water (e.g. on a carrier), the respawn position is incorrect. Instead, just pass the [ATL position](Position#positionatl-position). For example, if you intend to add a respawn position in [Eden Editor](offline_stub "Category:Eden Editor"), instead of the respawn position module, place a dummy object such as **User Texture (1m)** (class UserTexture1m_F) and paste this in its init:
 
     <if> (<isServer>) <then> {
-    [BLUFOR, <getPosATL> [this](Magic_Variables#this_2), "My West Respawn"] <call> BIS_fnc_addRespawnPosition;
-    <deleteVehicle> [this](Magic_Variables#this_2);
+    [BLUFOR, <getPosATL> [this](Magic_Variables#this-2), "My West Respawn"] <call> BIS_fnc_addRespawnPosition;
+    <deleteVehicle> [this](Magic_Variables#this-2);
     }
 
     This code adds a respawn position at the position of the dummy object, and deletes the dummy object afterwards.

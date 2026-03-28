@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
 [Eden Editor](offline_stub "Category:Eden Editor") is a powerful modding tool for designing scenarios, but what makes it truly unique is that the editor itself is moddable. Custom addons can add or modify almost all features, using configs, user interface controls, scripting commands and event handlers.
@@ -22,7 +20,7 @@ Because of this, you have to be really careful when working with scenario-specif
 
 * [missionNamespace](missionNamespace "missionNamespace") (global) and object variables
 * [Object](addEventHandler "addEventHandler") and [mission](addMissionEventHandler "addMissionEventHandler") event handlers
-* [Scheduled](Scheduler#Scheduled_Environment "Scheduler") scripts
+* [Scheduled](Scheduler#scheduled-environment-scheduler) scripts
 * Anything which is not set and saved by the editor (e.g., objects created by [createVehicle](createVehicle "createVehicle"), weather set by [setOvercast](setOvercast "setOvercast"), etc.)
 
 ## Addon

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Sit-Stand On Chair Entity Event](index "Ylands Tile - On Sit-Stand On Chair Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Stand Up From Chair
 
-[![YlandsTile-407.png](/wikidata/images/2/2b/YlandsTile-407.png)](offline_stub)
+[![YlandsTile-407.png](_wikidata_images_2_2b_YlandsTile-407.png)](offline_stub)
 
 ### Availability
 

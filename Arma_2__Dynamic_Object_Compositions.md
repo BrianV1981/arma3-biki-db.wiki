@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 The Dynamic Object module (DynO) was made to make spawning entire sets / templates of objects much easier (e.g. an entire base). It is possible to spawn specific sets of objects or ask a library for a random set matching a list of tags. The system is flexible so that anyone may *grab* new sets, register them and all systems using the DynO sets will spawn the new sets as well.
@@ -12,12 +10,12 @@ This page was written for Arma 2.
 
 To add one of the BIS premade compositions simply create a gamelogic and the code below into the init field:
 
-_newComp [=](a___b) [<getPos> [this](Magic_Variables#this_2), <getDir> [this](Magic_Variables#this_2), "FuelDump1_US"] <call> <compile> <preprocessFileLineNumbers> "ca\modules\dyno\data\scripts\objectMapper.sqf";
+_newComp [=](a___b) [<getPos> [this](Magic_Variables#this-2), <getDir> [this](Magic_Variables#this-2), "FuelDump1_US"] <call> <compile> <preprocessFileLineNumbers> "ca\modules\dyno\data\scripts\objectMapper.sqf";
 
 Where *"FuelDump1_US"* is the composition name you want to spawn (check composition library for names of BIS compositions).
 You can also spawn compositions by searching the library for matching tags, for example:
 
-_newComp [=](a___b) [<getPos> [this](Magic_Variables#this_2), <random> 360, ["usmc", "medium"]] <call> <compile> <preprocessFileLineNumbers> "ca\modules\dyno\data\scripts\objectMapper.sqf";
+_newComp [=](a___b) [<getPos> [this](Magic_Variables#this-2), <random> 360, ["usmc", "medium"]] <call> <compile> <preprocessFileLineNumbers> "ca\modules\dyno\data\scripts\objectMapper.sqf";
 
 Where *"usmc"* and *"medium"* are the tags used.
 
@@ -32,10 +30,10 @@ Download the customized (from [this post](http://forums.bistudio.com/showthread.
 3. Place your objects on the map.
 4. If you want a custom object init you have to use this format in the initialization field of the object otherwise it won't be grabbed:
 
-   [this](Magic_Variables#this_2) setvariable ["VehicleInit","<YOUR INITSTRING>;"]
+   [this](Magic_Variables#this-2) setvariable ["VehicleInit","<YOUR INITSTRING>;"]
 5. Place the player unit in the middle of your composition and put this in its init:
 
-   null [=](a___b) [<getPos> [this](Magic_Variables#this_2), 200] <execVM> "objectGrabber.sqf"; // (200 is the radius, adjust when needed).
+   null [=](a___b) [<getPos> [this](Magic_Variables#this-2), 200] <execVM> "objectGrabber.sqf"; // (200 is the radius, adjust when needed).
 6. Preview the mission, the objects are now written in arma2.rpt
 7. Copy all text between "startgrabbing" and "endgrabbing" (not the ### lines) and paste this in the file composition_template.sqf at the marked area.
 8. Remove the comma at the last line of the copied text. Example arma2.rpt:
@@ -67,7 +65,7 @@ To place your custom composition in your mission
 2. Create a folder called 'compositions' in your mission directory and place the composition there.
 3. Place a game logic on the map and put this in the init:
 
-   null [=](a___b) ["test_comp", <getDir> [this](Magic_Variables#this_2), <getPos> [this](Magic_Variables#this_2)] <execVM> "objectMapper.sqf"; // (replace "test_comp" with your own compositioname without '.sqf')
+   null [=](a___b) ["test_comp", <getDir> [this](Magic_Variables#this-2), <getPos> [this](Magic_Variables#this-2)] <execVM> "objectMapper.sqf"; // (replace "test_comp" with your own compositioname without '.sqf')
 4. Preview the mission and your composition is placed (you can place multiple and different compositions at once).
 
 ⚠

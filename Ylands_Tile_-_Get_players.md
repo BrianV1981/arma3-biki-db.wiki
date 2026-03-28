@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get players](index "Ylands Tile - Get players"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Players(Online only)
 
-[![YlandsTile-860.png](/wikidata/images/4/41/YlandsTile-860.png)](offline_stub)
+[![YlandsTile-860.png](_wikidata_images_4_41_YlandsTile-860.png)](offline_stub)
 
 ```
 static getPlayers(onlineOnly: boolean): YCharacter[];

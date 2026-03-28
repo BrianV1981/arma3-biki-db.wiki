@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Terrains](offline_stub "Category:Operation Flashpoint: Terrains")
 
 |  |  |

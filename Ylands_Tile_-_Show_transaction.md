@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Show transaction](index "Ylands Tile - Show transaction"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Call(Transaction, Player)
 
-[![YlandsTile-646.png](/wikidata/images/7/76/YlandsTile-646.png)](offline_stub)
+[![YlandsTile-646.png](_wikidata_images_7_76_YlandsTile-646.png)](offline_stub)
 
 ```
 open(player: YCharacter): void;

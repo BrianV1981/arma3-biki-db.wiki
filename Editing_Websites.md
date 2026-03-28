@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Editing Websites](offline_stub "Category:Editing Websites")
 
 Sites that contain information about making your own missions in OFP/ArmA.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
 
 Hover & click on the images for description
@@ -10,12 +8,12 @@ Description:
 :   Returns a list of all units controlled by connected clients. This includes:
 
     * Normal human players (including dead players)
-    * [Virtual Entities](Eden_Editor__System#Virtual_Entities "Eden Editor: System") (see *Systems* → *Logic Entities* → *Virtual Entities* in the [Eden Editor](offline_stub "Category:Eden Editor"))
+    * [Virtual Entities](Eden_Editor__System#virtual-entities-eden-editor-system) (see *Systems* → *Logic Entities* → *Virtual Entities* in the [Eden Editor](offline_stub "Category:Eden Editor"))
       + [Headless Clients](Arma_3__Headless_Client "Arma 3: Headless Client") (HeadlessClient_F)
       + Virtual Curators (VirtualCurator_F, *_VirtualCurator_F)
       + Virtual Spectators (VirtualSpectator_F)
 
-    Use [BIS_fnc_listPlayers](BIS_fnc_listPlayers "BIS fnc listPlayers") or see [Example 1](#Example_1) to only get human players.
+    Use [BIS_fnc_listPlayers](BIS_fnc_listPlayers "BIS fnc listPlayers") or see [Example 1](#example-1) to only get human players.
 
 Multiplayer:
 :   * The complete array of allPlayers may get delayed on mission start in multiplayer. Use [BIS_fnc_listPlayers](BIS_fnc_listPlayers "BIS fnc listPlayers") to obtain it earlier.

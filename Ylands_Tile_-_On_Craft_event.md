@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Craft event](index "Ylands Tile - On Craft event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Craft
 
-[![YlandsTile-450.png](/wikidata/images/c/c0/YlandsTile-450.png)](offline_stub)
+[![YlandsTile-450.png](_wikidata_images_c_c0_YlandsTile-450.png)](offline_stub)
 
 ### Availability
 

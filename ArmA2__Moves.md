@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA2: Moves](index "ArmA2: Moves"))  
 
 Categories: [Moves](offline_stub "Category:Moves")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")

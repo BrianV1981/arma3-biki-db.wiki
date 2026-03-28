@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 
 This article details the version history for [Armed Assault](offline_stub "Category:ArmA: Armed Assault").

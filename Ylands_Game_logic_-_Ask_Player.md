@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Ask Player](index "Ylands Game logic - Ask Player"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.10](offline_stub "Category:Ylands 0.10")

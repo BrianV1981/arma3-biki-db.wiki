@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Official Tools](offline_stub "Category:ArmA: Armed Assault: Official Tools")[Arma 2: Official Tools](offline_stub "Category:Arma 2: Official Tools")
 
 BI Setup suite consists of multiple applications that allow creation of various types of setups. It is provided free of charge for any non commercial community projects developed for BI projects.

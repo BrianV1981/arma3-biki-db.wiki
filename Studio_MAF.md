@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")[Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
 | Studio MAF | |
@@ -14,7 +12,7 @@ Categories: [ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Arm
 | Released | September 2010 |
 | Web | <http://studio-maf.arma2.fr/> |
 
-[![Studio MAF.jpg](/wikidata/images/2/28/Studio_MAF.jpg)](offline_stub)
+[![Studio MAF.jpg](_wikidata_images_2_28_Studio_MAF.jpg)](offline_stub)
 
 The studio MAF (French : Mod Armée Française, English : French Army Mod) is a French studio design series of addons for Operation Flashpoint, Armed Assault and Arma 2 ! It was created from the release of their first mini mod on the Afghan air force (on [Armed Assault](offline_stub "Category:ArmA: Armed Assault")) and their main mod: French Army Mod.
 
@@ -22,7 +20,7 @@ The studio MAF (French : Mod Armée Française, English : French Army Mod) is 
 
 ### Mod Armée Française
 
-[![MAF Logo.png](/wikidata/images/e/e1/MAF_Logo.png)](offline_stub)
+[![MAF Logo.png](_wikidata_images_e_e1_MAF_Logo.png)](offline_stub)
 
 Mod containing the vehicles, aircraft, weapons, military of French Army and some firefighters, gendarmes and ambulance attendants. Being the main mod of the studio, the latter chose to keep the designation "MAF". The current version is 2.0 but the 2.1 update, which should contain many new features, is under construction. A version for [Arma 2](offline_stub "Category:Arma 2") (MAF2Ext) has also been created in cooperation with [HEXAgon](HEXAgon "HEXAgon") to complete it
 

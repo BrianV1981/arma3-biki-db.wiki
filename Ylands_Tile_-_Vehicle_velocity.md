@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vehicle velocity](index "Ylands Tile - Vehicle velocity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Velocity
 
-[![YlandsTile-257-get.png](/wikidata/images/6/6d/YlandsTile-257-get.png)](offline_stub)
+[![YlandsTile-257-get.png](_wikidata_images_6_6d_YlandsTile-257-get.png)](offline_stub)
 
-[![YlandsTile-257-set.png](/wikidata/images/d/de/YlandsTile-257-set.png)](offline_stub)
+[![YlandsTile-257-set.png](_wikidata_images_d_de_YlandsTile-257-set.png)](offline_stub)
 
 ```
 get velocity(): YVector3;

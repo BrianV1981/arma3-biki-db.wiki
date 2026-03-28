@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Events](index "Ylands Tile category - Events"))
 
 # Common

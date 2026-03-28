@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 Hover & click on the images for description
 
@@ -11,11 +9,11 @@ Only available in [Diagnostic](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe"
 ### Description
 
 Description:
-:   [![](/wikidata/images/thumb/0/04/A3_diag_exportTerrainSVG_Example.jpg/400px-A3_diag_exportTerrainSVG_Example.jpg)](offline_stub)
+:   [![](_wikidata_images_thumb_0_04_A3_diag_exportTerrainSVG_Example.jpg_400px-A3_diag_exportTerrainSVG_Example.jpg)](offline_stub)
 
     Highly detailed map of [Stratis](Stratis "Stratis")
 
-    Like the old [TOPOGRAPHY](Arma_3__Cheats#TOPOGRAPHY "Arma 3: Cheats") cheat code, exports terrain, but in modern SVG format instead of the proprietary EMF format.
+    Like the old [TOPOGRAPHY](Arma_3__Cheats#topography-arma-3-cheats) cheat code, exports terrain, but in modern SVG format instead of the proprietary EMF format.
 
 Groups:
 :   [Diagnostic](offline_stub "Category:Command Group: Diagnostic")

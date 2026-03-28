@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
 ⚠
@@ -10,7 +8,7 @@ The following military forces are just a proposal! See it as a try to get an ide
 
 ## Royal Army Corps Sahrani (RACS)
 
-[![Arma te kg.png](/wikidata/images/1/11/Arma_te_kg.png)](offline_stub)
+[![Arma te kg.png](_wikidata_images_1_11_Arma_te_kg.png)](offline_stub)
 
 | **Brigade** | **Unit** | **Peace** | **War** |
 | --- | --- | --- | --- |
@@ -29,7 +27,7 @@ The following military forces are just a proposal! See it as a try to get an ide
 | [41st SpH btr.](#41-4) |  | 3 ofc, 1 w.o, 46 enl, 1 M113, 8 M52, 1 M577, 5 M548, 1 M149  * HQ ptn. (1 ofc, 1 w.o, 4 enl, 1 M113, 1 M577, 1 M548, 1 M149) * SpH ptn. (1 ofc, 21 enl, 4 M52, 2 M923) * SpH ptn. (1 ofc, 21 enl, 4 M52, 2 M548) |
 | [51st ADA btr.](#51-5) |  | 3 ofc, 1 w.o, 34 enl, 1 M113, 4 M163, 4 M730, 1 M577, 1 M548, 1 M149  * HQ ptn. (1 ofc, 1 w.o, 4 enl, 1 M113, 1 M577, 1 M548, 1 M149) * Vulcan ptn.(1 ofc, 15 enl, 4 M163, M548) * ADA ptn. (1 ofc, 15 enl, 4 M730, M548) |
 | [71st engineer comp.](#71-7) |  | 5 ofc, 1 w.o, 51 enl, 2 M113, 4 M60A1 AVLB/AVLM, 4 M728, 3 M548/M139, 6 M157/M1059 SGS, 2 M548, 1 M149  * HQ squad (1 ofc, 1 w.o, 4 enl, 1 M113, 1 M548, 1 M149) * AVLB/AVLM ptn. (1 ofc, 9 enl, 4 M60A1 AVLB/AVLM, 1 M548) * sapper ptn. (1 ofc, 15 enl, 4 M728) * miner ptn. (1 ofc, 12 enl, 1 M113, 3 M548/M139) * smoke ptn. (1 ofc, 11 enl, 6 M157/M1059 SGS) |
-| [A-81 ptn.](#A-81-8) |  | 1 ofc, 1 w.o, 16 enl, 2 M577 AMTV, 6 M113 AMEV |
+| [A-81 ptn.](#a-81-8) |  | 1 ofc, 1 w.o, 16 enl, 2 M577 AMTV, 6 M113 AMEV |
 | [91st logistic comp.](#91-9) |  | 1 ofc, 5 w.o, 69 enl, 3 M113, 2 M88, 3 M578, 21 M548, 10 M915  * recovery ptn. (1 ofc, 1 w.o, 25 enl, 1 M113, 2 M88, 3 M578, 1 M548) * ammo ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * fuel ptn. (1 w.o, 11 enl, 1 M113, 10 M915) * proviant ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * water ptn. (1 w.o, 11 enl, 6 M548, 4 600-GPH ROWPU, 1 PWS/DS, 6 M149) * washing ptn. (1 w.o, 11 enl, 6 M1069, washing mashines, ...) |
 | *2nd Royal Light Brigade ,Jára Cimrman'* | 20th Royal Infantry Base & HQ platoon |  |  |
 | 21st light mot.comp. | 1 ofc, 2 w.o, 18 enl, 3 M1025/M2, 2 M1025/mk.19, 2 M1036/TOW, 1 M1069, 1 M149  * HQ ptr. (1 ofc, 2 enl, 1 M1025/M2, 1 M1069, 1 M149) * light mot.ptr. (1 w.o, 8 enl, 1 M1025/M2, 1 M1025/Mk.19, 1 M1036/TOW) * light mot.ptr. (1 w.o, 8 enl, 1 M1025/M2, 1 M1025/Mk.19, 1 M1036/TOW) | 1 ofc, 6 w.o, 44 enl, 6 M1025/M2, 6 M1025/Mk.19, 5 M1036/TOW, 2 M1069, 1 M149  * HQ patrol (1 ofc, 1 w.o, 4 enl, 1 M1025/M2, 1 M1025/Mk.19, 2 M1069, 1 M149) * light mot.ptr. (1 w.o, 8 enl, 1 M1025/M2, 1 M1025/Mk.19, 1 M1036/TOW) * light mot.ptr. (1 w.o, 8 enl, 1 M1025/M2, 1 M1025/Mk.19, 1 M1036/TOW) * light mot.ptr. (1 w.o, 8 enl, 1 M1025/M2, 1 M1025/Mk.19, 1 M1036/TOW) * light mot.ptr. (1 w.o, 8 enl, 1 M1025/M2, 1 M1025/Mk.19, 1 M1036/TOW) * light mot.ptr. (1 w.o, 8 enl, 1 M1025/M2, 1 M1025/Mk.19, 1 M1036/TOW) |
@@ -45,7 +43,7 @@ The following military forces are just a proposal! See it as a try to get an ide
 | [42nd artillery btr.](#42-4) |  | 3 ofc, 1 w.o, 36 enl, 1 M1025/M2, 1 ADTOC, 9 M1069, 8 M119, 1 M149  * HQ ptn. (1 ofc, 1 w.o, 4 enl, 1 M1025/M2, 1 ADTOC, 1 M1069, 1 M149) * TH ptn. (1 ofc, 16 enl, 4 M1069, 4 M119) * TH ptn. (1 ofc, 16 enl, 4 M1069, 4 M119) |
 | [52nd ADA btr.](#52-5) |  | 3 ofc, 1 w.o, 28 enl, 1 M1025/M2, 1 ADTOC, 8 M998 Avenger, 5 M1069, 1 M149  * HQ ptn. (1 ofc, 1 w.o, 4 enl, 1 M1025/M2, 1 ADTOC, 1 M1069, 1 M149) * Avenger ptn. (1 ofc, 12 enl, 4 M998 Avenger, 2 M1069) * Avenger ptn. (1 ofc, 12 enl, 4 M998 Avenger, 2 M1069) |
 | [72nd engineer comp.](#72-7) |  | 2 ofc, 23 enl.  * miner ptn. (1 ofc, 12 enl, M1025/M2, 3 M1069/M139, 3 M1069) * smoke ptn. (1 ofc, 11 enl, 6 M157/M1037 SGS) |
-| [B-81 ptn.](#B-81-8) |  | 1 ofc, 1 w.o, 16 enl, 8 M997 |
+| [B-81 ptn.](#b-81-8) |  | 1 ofc, 1 w.o, 16 enl, 8 M997 |
 | [92nd logistic comp.](#92-9) |  | 1 ofc, 5 w.o, 64 enl, 3 M1025/M2, 4 M , 21 M923, 10 M915  * recovery ptn. (1 ofc, 1 w.o, 25 enl, 1 M113, 2 M88, 3 M578, 1 M548) * ammo ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * fuel ptn. (1 w.o, 11 enl, 1 M113, 10 M915) * proviant ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * water ptn. (1 w.o, 11 enl, 6 M548, 4 600-GPH ROWPU, 1 PWS/DS, 6 M149) * washing ptn. (1 w.o, 11 enl, 6 M1069, washing mashines, ...) |
 | *3rd Royal Air Forces* | 30th Royal Air Base & HQ platoon |  |  |
 | 1st Tactical Fighter flight | mercenaries  * 8 F-16 * 8 F-16 | |
@@ -63,7 +61,7 @@ The following military forces are just a proposal! See it as a try to get an ide
 | 38th C2 & air recon flight | 1 ofc. 3 w.o. 14 enl, 3 M1025/M2, 1 AVTOC, 3 M1069, 6 AN/UPS-3, 1 M149  * C2 ptn. (1 ofc, 1 w.o, 4 enl, 1 M1025/M2, 1 AVTOC, 1 M1069, 1 M149) * RADAR ptn.(1 w.o, 5 enl, 1 M1025/M2, 1 M1069, 3 AN/UPS-3) * RADAR ptn.(1 w.o, 5 enl, 1 M1025/M2, 1 M1069, 3 AN/UPS-3) | |
 | [53rd ADA btr.](#53-5) | 3 ofc, 1 w.o, 31 enl, 1 M1025/M2, 4 M163, 4 M998 Avenger, 1 ADTOC, M548, 3 M1069, 1 M149  * HQ ptn. (1 ofc, 1 w.o, 4 enl, 1 M1025/M2, 1 ADTOC, 1 M1069, 1 M149) * Vulcan ptn.(1 ofc, 15 enl, 4 M163, M548) * Avenger ptn. (1 ofc, 12 enl, 4 M998 Avenger, 2 M1069) | |
 | 73rd airborne engineers comp. | UH-60/M139 | * 4 UH-60/M139 * 4 UH-60 |
-| [C-81 ptn.](#C-81-8) |  | 1 ofc, 4 w.o, 8 enl, 4 UH-60 MedEvac |
+| [C-81 ptn.](#c-81-8) |  | 1 ofc, 4 w.o, 8 enl, 4 UH-60 MedEvac |
 | [93rd logistic comp.](#93-9) | 1 ofc, 4 w.o, 53 enl, 3 M1025/M2, 4 M , 16 M923, 10 M915  * recovery ptn. (1 ofc, 1 w.o, 25 enl, 1 M113, 2 M88, 3 M578, 1 M548) * ammo ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * fuel ptn. (1 w.o, 11 enl, 1 M113, 10 M915) * proviant ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * water ptn. (1 w.o, 11 enl, 6 M548, 4 600-GPH ROWPU, 1 PWS/DS, 6 M149) * washing ptn. (1 w.o, 11 enl, 6 M1069, washing mashines, ...) | |
 | *4th Royal Artillery Brigade* | 40th Royal FA & ADA Base & HQ platoon |  |  |
 | 41st SpH btr. | SpH ptn. (1 ofc, 7 enl, M109A3, M923, 1 M149) | [in arrangement of 1st Royal Armoured Bgd.](#41-1) |
@@ -74,7 +72,7 @@ The following military forces are just a proposal! See it as a try to get an ide
 | 46th MLRS btr. | MLRS ptn. (1 ofc, 5 enl, HIMARS, M923, 1 M149) | 3 ofc, 1 w.o, 30 enl, 1 M113, 8 HIMARS, 1 M577, 9 M548, 1 M149  * HQ ptn. (1 ofc, 1 w.o, 4 enl, 1 M113, 1 M577, 1 M548, 1 M149) * MLRS ptn. (1 ofc, 13 enl, 4 HIMARS, 4 M548) * MLRS ptn. (1 ofc, 13 enl, 4 HIMARS, 4 M548) |
 | 48th C2 & FA recon btr. | C2 & recon ptn. (1 ofc, 4 enl, Defender/M2, AN/TPQ-36, AN/PRD-12, 1 M149) | 1 ofc. 4 w.o. 19 enl, 3 M1025/M2, 2 AN/TPQ-36, 4 AN/PRD-12, 1 ADTOC, 1 M1069, 1 M149  * C2 ptn. (1 M1025/M2, 1 ADTOC, 1 M1069, 1 M149) * observing ptn. (1 w.o, 5 enl, 1 M1025/M2, 1 AN/TPQ-36, 2 AN/PRD-12) * observing ptn. (1 w.o, 5 enl, 1 M1025/M2, 1 AN/TPQ-36, 2 AN/PRD-12) * observing ptn. (1 w.o, 5 enl, 1 M1025/M2, 1 AN/TPQ-36, 2 AN/PRD-12) |
 | [54rd ADA btr.](#54-5) |  | 3 ofc, 1 w.o, 31 enl, 1 Defender/M2, 4 M163, 4 SA-6 Gainful, 1 ADTOC, M548, 3 M1069, 1 M149  * HQ ptn. (1 ofc, 1 w.o, 4 enl, 1 defender/M2, 1 ADTOC, 1 defender, 1 M149) * Vulcan ptn.(1 ofc, 15 enl, 4 M163, M548) * SAM ptn. (1 ofc, 12 enl, 4 SA-6 Gainful, 2 M1069) |
-| [1-E-81 sqd.](#E-81-8) |  | 4 enl, 2 M997 |
+| [1-E-81 sqd.](#e-81-8) |  | 4 enl, 2 M997 |
 | [94th logistic comp.](#94-9) |  | * recovery ptn. (1 ofc, 1 w.o, 25 enl, 1 M113, 2 M88, 3 M578, 1 M548) * ammo ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * fuel ptn. (1 w.o, 11 enl, 1 M113, 10 M915) * proviant ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * water ptn. (1 w.o, 11 enl, 6 M548, 4 600-GPH ROWPU, 1 PWS/DS, 6 M149) * washing ptn. (1 w.o, 11 enl, 6 M1069, washing mashines, ...) |
 | *5th Royal ADA Brigade* | 50th HQ platoon |  |  |
 | 51st ADA btr. |  | [in arrangement of 1st Royal Armoured Bgd.](#51-1) |
@@ -84,7 +82,7 @@ The following military forces are just a proposal! See it as a try to get an ide
 | 55th Avenger btr. |  | 3 ofc, 1 w.o, 38 enl, 3 M1025, 8 M998 Avenger, 1 ADTOC, 3 Defender, 1 M149  * HQ ptn. (1 Defender/M2, 1 ADTOC, 1 Defender, 1 M149) * Avenger ptn. (1 Defender/M2, 4 SA-6, 2 Defender) * Avenger ptn. (1 Defender/M2, 4 SA-6, 2 Defender) |
 | 56th ADA btr. | [in arrangement of 6th Royal Fleet](#56-6) | |
 | 58th C2 & AD recon btr. | C2 & recon ptn.(1 ofc, 5 enl, 1 Defender/M2, 1 Defender, 3 AN/UPS-3, 1 M149) | 1 ofc, 3 w.o, 19 enl, 4 Defender/M2, 1 ADTOC, 4 M1069, 9 AN/UPS-3, 1 M149  * C2 ptn. (1 ofc, 1 w.o, 4 enl, 1 Defender/M2, 1 ADTOC, Defender, 1 M149) * recon ptn. (1 w.o, 5 enl, 1 Defender/M2, 1 Defender, 3 AN/UPS-3) * recon ptn. (1 w.o, 5 enl, 1 Defender/M2, 1 Defender, 3 AN/UPS-3) * recon ptn. (1 w.o, 5 enl, 1 Defender/M2, 1 Defender, 3 AN/UPS-3) |
-| [2-E-81 sqd.](#E-81-8) |  | 4 enl, 2 M997 |
+| [2-E-81 sqd.](#e-81-8) |  | 4 enl, 2 M997 |
 | [95th logistic comp.](#95-9) |  | * recovery ptn. (1 ofc, 1 w.o, 25 enl, 1 M113, 2 M88, 3 M578, 1 M548) * ammo ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * fuel ptn. (1 w.o, 11 enl, 1 M113, 10 M915) * proviant ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * water ptn. (1 w.o, 11 enl, 6 M548, 4 600-GPH ROWPU, 1 PWS/DS, 6 M149) * washing ptn. (1 w.o, 11 enl, 6 Defender, washing mashines, ...) |
 | *6th Royal Fleet* | 60th Royal Naval Base & HQ platoon | mercenaries | |
 | 61st naval squadron | mercenaries 8 boats | |
@@ -96,7 +94,7 @@ The following military forces are just a proposal! See it as a try to get an ide
 | 67th marine corps comp. |  | 4 ofc, 1 w.o, 232 enl, 6 Mk.19, 6 M3 C-G, 3 Javelin, 2 M2, 4 M29  * HQ squad (1 ofc, 1 w.o, 8 enl.) * marine platoon I (1 ofc, 57 enl, 2 Mk.19, 2 M3 C-G) * marine platoon J (1 ofc, 57 enl, 2 Mk.19, 2 M3 C-G) * marine platoon K (1 ofc, 57 enl, 2 Mk.19, 2 M3 C-G) * weapon platoon L (1 ofc, 53, 3 Javelin, 2 M2, 4 M29) |
 | [56th Avenger btr.](#56-5) |  | 3 ofc, 1 w.o, 38 enl, 3 Defender, 8 SA-6, 1 ADTOC, 3 Defender, 1 M149  * HQ ptn. (1 Defender/M2, 1 ADTOC, 1 M1069, 1 M149) * Vulcan ptn.(1 M113, 4 M163, 1 M548) * Avenger ptn. (1 Defender/M60, 4 M998 Avenger, 2 M1069) |
 | [76th naval engineers comp.](#76-7) | mercenaries | |
-| [D-81 ptn.](#D-81-8) |  | 1 ofc, 1 w.o, 16 enl, 8 M997 |
+| [D-81 ptn.](#d-81-8) |  | 1 ofc, 1 w.o, 16 enl, 8 M997 |
 | [96th logistic comp.](#96-9) | * recovery ptn. (1 ofc, 1 w.o, 25 enl, 1 M113, 2 M88, 3 M578, 1 M548) * ammo ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * fuel ptn. (1 w.o, 11 enl, 1 M113, 10 M915) * proviant ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * water ptn. (1 w.o, 11 enl, 6 M548, 4 600-GPH ROWPU, 1 PWS/DS, 6 M149) * washing ptn. (1 w.o, 11 enl, 6 Defender, washing mashines, ...) | |
 | *7th Royal Engineer Brigade* | 70th Engineer Base & HQ platoon |  |  |
 | 71st engineer comp. | * AVLB squad (1 ofc, 2 enl, ) * miner squad (1 ofc, 5 enl, ) | [in arrangement of 1st Royal Armoured Bgd.](#71-1) |
@@ -104,10 +102,10 @@ The following military forces are just a proposal! See it as a try to get an ide
 | 73rd airborne engineers comp. | [in arrangement of 3rd Royal Air Forces](#73-3) | |
 | 76th naval engineers comp. | [in arrangement of 6th Royal Fleet](#76-6) | |
 | 79th Improved Float Bridge comp. | pontoneer squad (1 ofc, 10 enl, 7 M812A1, , 1 M149) | 4 ofc, 1 w.o, 60 enl, 56 M812A1, , 1 M149 |
-| [3-E-81 sqd.](#E-81-8) |  | 1 w.o, 4 enl, 2 M997 |
+| [3-E-81 sqd.](#e-81-8) |  | 1 w.o, 4 enl, 2 M997 |
 | [97th logistic comp.](#97-9) |  | * recovery ptn. (1 ofc, 1 w.o, 25 enl, 1 M113, 2 M88, 3 M578, 1 M548) * ammo ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * fuel ptn. (1 w.o, 11 enl, 1 M113, 10 M915) * proviant ptn. (1 w.o, 11 enl, 1 M113, 10 M548) * water ptn. (1 w.o, 11 enl, 6 M548, 4 600-GPH ROWPU, 1 PWS/DS, 6 M149) * washing ptn. (1 w.o, 11 enl, 6 Defender, washing mashines, ...) |
 | 8th *Royal Field Hospital* | 80st med. comp. & HQ platoon |  | |
-| 81nd MedEvac comp. |  | * platoon A [in arrangement of 1st Royal Armoured Bgd.](#A-81-1) * platoon B [in arrangement of 2nd Royal Light Bgd.](#B-81-2) * platoon B [in arrangement of 3rd Royal Air Forces](#C-81-3) * platoon D [in arrangement of 6th Royal Fleet](#D-81-6) * platoon E by squads in arrangement of [4th](#1-E-81-4), [5th](#2-E-81-5), [7th](#3-E-81-7) & [9th](#4-E-81-9) Bgd. |
+| 81nd MedEvac comp. |  | * platoon A [in arrangement of 1st Royal Armoured Bgd.](#a-81-1) * platoon B [in arrangement of 2nd Royal Light Bgd.](#b-81-2) * platoon B [in arrangement of 3rd Royal Air Forces](#c-81-3) * platoon D [in arrangement of 6th Royal Fleet](#d-81-6) * platoon E by squads in arrangement of [4th](#1-e-81-4), [5th](#2-e-81-5), [7th](#3-e-81-7) & [9th](#4-e-81-9) Bgd. |
 | 82nd guard comp. | inf.ptn. (1 ofc, 58 enl, 4 M923, 2 Mk.19, 2 M224, 1 M149) | 5 ofc, 1 w.o, 194 enl, 1 Defender/M2, 1 Defender/TOW, 13 M923, 4 Defender, 6 Mk.19, 10 L16A2, 4 M149  * HQ squad (1 ofc, 1 w.o, 8 enl, 1 Defender/M2, 1 Defender/TOW, 1 M923, 1 M149) * inf.ptn. (1 ofc, 58 enl, 4 M923, 2 Mk.19, 2 L16A2, 1 M149) * inf.ptn. (1 ofc, 58 enl, 4 M923, 2 Mk.19, 2 L16A2, 1 M149) * inf.ptn. (1 ofc, 58 enl, 4 M923, 2 Mk.19, 2 L16A2, 1 M149) |
 | [98th logistic comp.](#98-9) |  | 1 ofc, 4 w.o, 20 enl, 2 M915, 5 M923, 2 600-GPH ROWPU, 1 PWS/DS, 3 M149  * fuel sqd. (1 w.o, 2 enl, 2 M915) * proviant sqd. (1 w.o, 2 enl, 2 M923) * water sqd. (1 w.o, 5 enl, 3 M923, 2 600-GPH ROWPU, 1 PWS/DS, 3 M149) * washing & cleaning ptn. (1 w.o, 11 enl, 6 M1069, sterilizer, washing mashines, ...) |
 | *9th Logistic Brigade* | 90th Royal Logistic Base & HQ platoon |  |
@@ -305,7 +303,7 @@ After the war south sahrani (KSS) took control of northern part (DRS) and the na
 
 ## Sahrani Liberation Army (SLA)
 
-[![Arma te vk en.png](/wikidata/images/a/a9/Arma_te_vk_en.png)](offline_stub)
+[![Arma te vk en.png](_wikidata_images_a_a9_Arma_te_vk_en.png)](offline_stub)
 
 * **Defence Command / DC**
   + **2. Mech Bataillon / 2.MechB**

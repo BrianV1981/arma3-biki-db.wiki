@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
 This lists all the p3d filenames and their associated classnames that are configured under *cfgWeapons* in the game config files.
@@ -49,7 +47,7 @@ Files from the *Addons* folder, *Dta\Misc.pbo*, *Res\Addons\O.pbo* and *Res\Addo
 | **O_WP\Ingram** | **"Ingram"** | **"IngramMag"** | - |
 | **kozl\kozlice** | **"Kozlice"** | **"KozliceBall"** | **"KozliceBallMuzzle"** |
 | - | - | **"KozliceShell"** | **"KozliceShellMuzzle"** |
-| LAW_proxy  also used in cfgNonAIVehicles - [class ProxySecWeapon](Models___Classnames__CfgNonAIVehicles#class_ProxySecWeapon "Models & Classnames: CfgNonAIVehicles") | "LAWLauncher" | "LAWLauncher" | - |
+| LAW_proxy  also used in cfgNonAIVehicles - [class ProxySecWeapon](Models___Classnames__CfgNonAIVehicles#class-proxysecweapon-models--classnames-cfgnonaivehicles) | "LAWLauncher" | "LAWLauncher" | - |
 | LLDR | "LaserDesignator" | "LaserDesignator" | - |
 | m16_granatomet_proxy | "M16GrenadeLauncher" | "M16" | "M16Muzzle" |
 | - | - | "GrenadeLauncher" | "M203Muzzle" |
@@ -57,7 +55,7 @@ Files from the *Addons* folder, *Dta\Misc.pbo*, *Res\Addons\O.pbo* and *Res\Addo
 | - | - | "FlareGreen" | " |
 | - | - | "FlareRed" | " |
 | - | - | "FlareYellow" | " |
-| m16_proxy  also used in cfgNonAIVehicles - [class ProxyWeapon](Models___Classnames__CfgNonAIVehicles#class_ProxyWeapon "Models & Classnames: CfgNonAIVehicles") and  [class ProxyHandGun](Models___Classnames__CfgNonAIVehicles#class_ProxyHandGun_:_ProxyWeapon "Models & Classnames: CfgNonAIVehicles") | "M16" | "M16"  "Mortar" | - |
+| m16_proxy  also used in cfgNonAIVehicles - [class ProxyWeapon](Models___Classnames__CfgNonAIVehicles#class-proxyweapon-models--classnames-cfgnonaivehicles) and  [class ProxyHandGun](Models___Classnames__CfgNonAIVehicles#class-proxyhandgun--proxyweapon-models--classnames-cfgnonaivehicles) | "M16" | "M16"  "Mortar" | - |
 | " | "M16S" | "M16" | "M16Muzzle" |
 | - | - | "StrokeGun" | "M16StrikeMuzzle" |
 | M21_proxy | "M21" | "M21" | - |
@@ -102,7 +100,7 @@ Files from the *Addons* folder, *Dta\Misc.pbo*, *Res\Addons\O.pbo* and *Res\Addo
 | optika_CarlGustav | CarlGustavLauncher |
 | - | LaserDesignator |
 | **O\Guns\optika_CZ75** | **CZ75** |
-| optika_dalekohled  Also used in [resource.bin](Models___Classnames__Miscellaneous#Resource.bin "Models & Classnames: Miscellaneous") in Miscellaneous | Binocular |
+| optika_dalekohled  Also used in [resource.bin](Models___Classnames__Miscellaneous#resourcebin-models--classnames-miscellaneous) in Miscellaneous | Binocular |
 | optika_empty | JeepMG |
 | - | M113 |
 | - | UH60MG |

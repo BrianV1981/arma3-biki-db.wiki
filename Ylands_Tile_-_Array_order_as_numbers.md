@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array order as numbers](index "Ylands Tile - Array order as numbers"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

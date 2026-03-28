@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Matchmaking fail type](index "Ylands Tile - Matchmaking fail type"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

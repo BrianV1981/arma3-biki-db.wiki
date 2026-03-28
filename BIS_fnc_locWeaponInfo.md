@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Shows a utility tool checking length of weapon info texts.  
-    [![BIS fnc locWeaponInfo screenshot.png](/wikidata/images/thumb/3/36/BIS_fnc_locWeaponInfo_screenshot.png/500px-BIS_fnc_locWeaponInfo_screenshot.png)](offline_stub)
+    [![BIS fnc locWeaponInfo screenshot.png](_wikidata_images_thumb_3_36_BIS_fnc_locWeaponInfo_screenshot.png_500px-BIS_fnc_locWeaponInfo_screenshot.png)](offline_stub)
 
 Execution:
 :   [call](call "call")

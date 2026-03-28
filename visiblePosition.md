@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -25,7 +23,7 @@ Parameters:
 :   object: [Object](Object "Object") - name of the object
 
 Return Value:
-:   [PositionAGLS](Position#PositionAGLS "Position")
+:   [PositionAGLS](Position#positionagls-position)
 
 ### Examples
 
@@ -45,8 +43,8 @@ See also:
 
 [Leopard20](offline_stub "User:Leopard20") - [c](offline_stub "Special:Contributions/Leopard20")
 :   Posted on Jan 26, 2022 - 15:15 (UTC)
-:   Note that this command returns the position in [AGLS](Position#PositionAGLS "Position") format (Z is measured from the nearest surface below). For example the value of Z is 0 even if the object is resting on top of a building.  
-    For use with draw commands, such as [drawIcon3D](drawIcon3D "drawIcon3D"), an [AGL](Position#PositionAGL "Position") position is needed. The following alternatives can be used, depending on where the icon is intended to be shown:
+:   Note that this command returns the position in [AGLS](Position#positionagls-position) format (Z is measured from the nearest surface below). For example the value of Z is 0 even if the object is resting on top of a building.  
+    For use with draw commands, such as [drawIcon3D](drawIcon3D "drawIcon3D"), an [AGL](Position#positionagl-position) position is needed. The following alternatives can be used, depending on where the icon is intended to be shown:
 
     <ASLToAGL> <getPosWorldVisual> _object // object center in model coordinates, i.e [0,0,0]
     <ASLToAGL> <getPosASLVisual> _object // object land contact (e.g. floor of a building)

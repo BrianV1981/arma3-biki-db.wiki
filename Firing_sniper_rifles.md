@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Unlike [OFP](OFP "OFP"), Sniper rifles in ArmA don't seem to have range adjustments. Amunition in ArmA has set balistic trajectory, so learn on what distance are each weapons sights leveled.
 
 ```

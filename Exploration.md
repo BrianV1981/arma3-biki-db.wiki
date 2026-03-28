@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Exploration](index "Exploration"))
 
 Survive on a deserted island, build your own ship, and explore a whole randomly generated world in the Exploration paid DLC. Entering Exploration allows you to explore infinite islands with different biomes, diverse flora and fauna, and dangerous encounters.

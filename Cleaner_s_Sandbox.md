@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Cleaner](offline_stub "User:Cleaner")(Redirected from [Cleaner's Sandbox](index "Cleaner's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

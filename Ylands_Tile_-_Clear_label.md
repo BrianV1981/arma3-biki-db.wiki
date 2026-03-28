@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Clear label](index "Ylands Tile - Clear label"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Clear(Game logic label)
 
-[![YlandsTile-762.png](/wikidata/images/d/d4/YlandsTile-762.png)](offline_stub)
+[![YlandsTile-762.png](_wikidata_images_d_d4_YlandsTile-762.png)](offline_stub)
 
 ```
 clear(): void;

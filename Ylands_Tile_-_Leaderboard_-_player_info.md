@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Leaderboard - player info](index "Ylands Tile - Leaderboard - player info"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

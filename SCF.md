@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [SCF](index "SCF"))
 
 |  |  |
@@ -25,14 +23,14 @@ Current projects I am working on:
 ## German Artillery Pack
 
 * German Artillery Pack
-* [![M109 A3 GE A2, German upgraded version of the M109](/wikidata/images/thumb/7/79/Scfbw_m109a3ga2.jpg/120px-Scfbw_m109a3ga2.jpg)](offline_stub "M109 A3 GE A2, German upgraded version of the M109")
+* [![M109 A3 GE A2, German upgraded version of the M109](_wikidata_images_thumb_7_79_Scfbw_m109a3ga2.jpg_120px-Scfbw_m109a3ga2.jpg)](offline_stub "M109 A3 GE A2, German upgraded version of the M109")
 
   M109 A3 GE A2, German upgraded version of the M109
-* [![Scfbw m109a3ga2 2.jpg](/wikidata/images/thumb/4/45/Scfbw_m109a3ga2_2.jpg/120px-Scfbw_m109a3ga2_2.jpg)](offline_stub)
-* [![MARS, the German designation for the M270 MLRS](/wikidata/images/thumb/a/af/Scfbw_mars.jpg/120px-Scfbw_mars.jpg)](offline_stub "MARS, the German designation for the M270 MLRS")
+* [![Scfbw m109a3ga2 2.jpg](_wikidata_images_thumb_4_45_Scfbw_m109a3ga2_2.jpg_120px-Scfbw_m109a3ga2_2.jpg)](offline_stub)
+* [![MARS, the German designation for the M270 MLRS](_wikidata_images_thumb_a_af_Scfbw_mars.jpg_120px-Scfbw_mars.jpg)](offline_stub "MARS, the German designation for the M270 MLRS")
 
   MARS, the German designation for the M270 MLRS
-* [![Scfbw mars 2.jpg](/wikidata/images/thumb/7/73/Scfbw_mars_2.jpg/120px-Scfbw_mars_2.jpg)](offline_stub)
+* [![Scfbw mars 2.jpg](_wikidata_images_thumb_7_73_Scfbw_mars_2.jpg_120px-Scfbw_mars_2.jpg)](offline_stub)
 
 ## Editing Tag
 

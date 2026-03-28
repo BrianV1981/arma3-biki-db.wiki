@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Rhysduk](offline_stub "User:Rhysduk")(Redirected from [Rhysduk's Sandbox](index "Rhysduk's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

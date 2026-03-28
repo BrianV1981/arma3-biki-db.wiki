@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [ZedderZulu](offline_stub "User:ZedderZulu")(Redirected from [ZedderZulu's Sandbox](index "ZedderZulu's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

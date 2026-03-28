@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 [![](/wikidata/images/thumb/6/67/game2_editor.jpg/300px-game2_editor.jpg)](offline_stub)

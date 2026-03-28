@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [OFP: CfgIdentities](index "OFP: CfgIdentities"))  
 
 Categories: [CfgIdentities](offline_stub "Category:CfgIdentities")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")

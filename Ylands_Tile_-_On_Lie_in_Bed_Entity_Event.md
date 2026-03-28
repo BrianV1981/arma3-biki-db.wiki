@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Lie in Bed Entity Event](index "Ylands Tile - On Lie in Bed Entity Event"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Events](offline_stub "Category:Events")[Ylands 0.10](offline_stub "Category:Ylands 0.10")

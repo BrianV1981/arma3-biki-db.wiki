@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set particle template enabled](index "Ylands Tile - Get-set particle template enabled"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

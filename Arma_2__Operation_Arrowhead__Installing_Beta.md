@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## Note of Warning
 
 Manually installing beta patches, or using them as "hotfix" by overwriting official game files is **NOT** recommended.

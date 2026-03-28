@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Disambiguation Pages](offline_stub "Category:Disambiguation Pages")
 
 ![Disambiguation](/wikidata/images/6/69/Disambig.png "Disambiguation")
@@ -24,7 +22,7 @@ For Arma 3 see [Arma 3: Dedicated Server](Arma_3__Dedicated_Server "Arma 3: Dedi
 
 [![Arma Reforger](/wikidata/images/thumb/6/69/armareforger-symbol_black.png/48px-armareforger-symbol_black.png)](offline_stub "Arma Reforger")
 
-For Arma Reforger see [Arma Reforger:Server Hosting - Dedicated Server](Arma_Reforger_Server_Hosting#Dedicated_Server "Arma Reforger:Server Hosting").
+For Arma Reforger see [Arma Reforger:Server Hosting - Dedicated Server](Arma_Reforger_Server_Hosting#dedicated-server-arma-reforgerserver-hosting).
 
 [![DayZ](/wikidata/images/thumb/a/ac/dayz_logo_white.png/48px-dayz_logo_white.png)](offline_stub "DayZ")
 

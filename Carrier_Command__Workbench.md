@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Carrier Command: Gaea Mission: Official Tools](offline_stub "Category:Carrier Command: Gaea Mission: Official Tools")
 
 Tool of all tools for [Carrier Command: Gaea Mission](offline_stub "Category:Carrier Command: Gaea Mission").

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get music preset](index "Ylands Tile - Get music preset"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

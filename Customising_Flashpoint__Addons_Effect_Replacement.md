@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Addons](offline_stub "Category:Operation Flashpoint: Addons")
 
 Alright, so you either got a new copy of OFP and you feel screwed because your game doesn't look like those pics in the combat photography thread, or you reinstalled OFP, but just can't live without 8000 poly models with 2048^² textures. Get your improvements here!

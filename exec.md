@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Execute a script using (the deprecated but still available) [SQS Syntax](SQS_Syntax "SQS Syntax"). [SQF Syntax](SQF_Syntax "SQF Syntax") (and [execVM](execVM "execVM")) is the most recent scripting language.  
-    The magic variable [_time](Magic_Variables#time "Magic Variables") used within the script contains the elapsed time in seconds since the script started.
+    The magic variable [_time](Magic_Variables#time-magic-variables) used within the script contains the elapsed time in seconds since the script started.
 
     ⓘ
 
@@ -23,7 +21,7 @@ Syntax:
 :   argument exec script
 
 Parameters:
-:   argument: [Anything](Anything "Anything") - the argument passed to the script through the [_this](Magic_Variables#this "Magic Variables") variable. To pass multiple arguments, use an [Array](Array "Array").
+:   argument: [Anything](Anything "Anything") - the argument passed to the script through the [_this](Magic_Variables#this-magic-variables) variable. To pass multiple arguments, use an [Array](Array "Array").
 :   script: [String](String "String") - the file path to the script. It should be given relatively to the mission folder, campaign scripts subfolder or global scripts folder and is searched there in the same order.  
     If you refer to a script packed together with an addon, the path should look like this: "\ADDON_PBO_NAME\script.sqs" where ADDON_PBO_NAME is the name of the addon's [PBO](PBO "PBO") file without extension.
 

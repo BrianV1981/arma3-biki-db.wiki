@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Emote Event](index "Ylands Tile - On Emote Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

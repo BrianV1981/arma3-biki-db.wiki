@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Enable Default Key Action](index "Ylands Tile - Enable Default Key Action"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Default Key Action Enabled(Player, Action, Enabled)
 
-[![YlandsTile-854.png](/wikidata/images/4/4b/YlandsTile-854.png)](offline_stub)
+[![YlandsTile-854.png](_wikidata_images_4_4b_YlandsTile-854.png)](offline_stub)
 
 ```
 static enableDefaultKeyAction(player: YCharacter, action: YCharacterAction | YInputAction, active: boolean): void;
@@ -30,7 +28,7 @@ Allows to **enable**/**disable** the **default key action** for the target **pla
 
 ## Set Default Key Action Enabled(Custom controls, Player, Action, Enabled)
 
-[![YlandsTile-863.png](/wikidata/images/e/e2/YlandsTile-863.png)](offline_stub)
+[![YlandsTile-863.png](_wikidata_images_e_e2_YlandsTile-863.png)](offline_stub)
 
 ```
 enableDefaultKeyAction(player: YCharacter, action: YCharacterAction | YInputAction, active: boolean): void;

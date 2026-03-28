@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Parallax Map](index "Arma 3 Parallax Map"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
@@ -21,17 +19,17 @@ New parallax technology:
 
 Normal map textures contain different information in RGB and Alpha channels:
 
-[![displaceTest middle nopx a.jpg](/wikidata/images/c/c8/displaceTest_middle_nopx_a.jpg)](offline_stub)
+[![displaceTest middle nopx a.jpg](_wikidata_images_c_c8_displaceTest_middle_nopx_a.jpg)](offline_stub)
 
 Normal map RGB
 
-[![displaceTest middle nopx b.jpg](/wikidata/images/4/42/displaceTest_middle_nopx_b.jpg)](offline_stub)
+[![displaceTest middle nopx b.jpg](_wikidata_images_4_42_displaceTest_middle_nopx_b.jpg)](offline_stub)
 
 Height map Alpha
 
 The way of making a height map and normal map is similar to the way it was done before. The biggest change is a change of basic level (the mesh surface of ground) in the height map. Basic level means a grade of gray in texture, which is mapped to a model of ground. The other levels are made by shader and its only a fake effect. Attached picture represents it easier than words:
 
-[![paralaxmapImprove.jpg](/wikidata/images/b/b0/paralaxmapImprove.jpg)](offline_stub)
+[![paralaxmapImprove.jpg](_wikidata_images_b_b0_paralaxmapImprove.jpg)](offline_stub)
 
 A basic level is middle gray now (procedural) which means, if you work on a surface without bump details, just make procedural normal map with middle gray in an alpha channel.
 
@@ -45,7 +43,7 @@ For parallax map height of effect is calculated by a coefficient. This coefficie
 
 ### How to fix the current parallax map
 
-[![paralaxmapImprove QuickFix.jpg](/wikidata/images/a/a5/paralaxmapImprove_QuickFix.jpg)](offline_stub)
+[![paralaxmapImprove QuickFix.jpg](_wikidata_images_a_a5_paralaxmapImprove_QuickFix.jpg)](offline_stub)
 
 Because there is a bigger range of height of parallax effect, your current parallax maps are maybe bigger than you want them to be. The quick fix is using a levels tool in your favorite image editor. As you can see at the picture above, you are able to set the max and min values of height by grade of gray, whether your context of texture is too big in the game, move the darkness pixels closer to middle gray value, and the same process apply to brightness pixels, move them closer to middle gray value.
 

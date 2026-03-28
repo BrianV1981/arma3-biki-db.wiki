@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Main Menu: Intro Cutscene](index "Main Menu: Intro Cutscene"))  
 
 Category: [ArmA: Armed Assault: Terrain Editing](offline_stub "Category:ArmA: Armed Assault: Terrain Editing")
@@ -54,7 +52,7 @@ class CfgWorlds
 
 The cutscene mission is standard mission that can be built with the games mission editor.
 
-Only requirement is to have the ['component' set to intro](ArmA__Mission_Editor#Currently_edited_mission_component "ArmA: Mission Editor").
+Only requirement is to have the ['component' set to intro](ArmA__Mission_Editor#currently-edited-mission-component-arma-mission-editor).
 
 **You are very much recommended NOT to use a player entity and AI units as part of the intro mission.**
 
@@ -62,7 +60,7 @@ If you do so, it will take a lot longer to load the cutscene in the main menu. T
 
 Instead your intro mission should basically only consist of camera scenes of the terrain.
 
-An example of such a fast, loading simply cutscene can be found [here](PROPER_Mod#PROPER_World "PROPER:Mod") (PROPER World ... Instant IntroAnims).
+An example of such a fast, loading simply cutscene can be found [here](PROPER_Mod#proper-world-propermod) (PROPER World ... Instant IntroAnims).
 
 ### Cutscene mission location
 

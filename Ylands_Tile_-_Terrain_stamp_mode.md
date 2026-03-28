@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Terrain stamp mode](index "Ylands Tile - Terrain stamp mode"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Terrain Stamp Mode Literal
 
-[![YlandsTile-962.png](/wikidata/images/d/db/YlandsTile-962.png)](offline_stub)
+[![YlandsTile-962.png](_wikidata_images_d_db_YlandsTile-962.png)](offline_stub)
 
 ### Availability
 

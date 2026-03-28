@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Miscellaneous Mobile](index "Ylands Codex Miscellaneous Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

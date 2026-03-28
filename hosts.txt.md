@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Multiplayer Hints and Tips](offline_stub "Category:Multiplayer Hints and Tips")[Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")[ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")[Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")[Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")[Take On Helicopters](offline_stub "Category:Take On Helicopters")
 
 The **hosts.txt** file is a special file that lists servers for [Real Virtuality](Real_Virtuality "Real Virtuality") games.  

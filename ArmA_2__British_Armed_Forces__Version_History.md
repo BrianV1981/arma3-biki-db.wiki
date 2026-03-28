@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2: British Armed Forces: Version History](index "ArmA 2: British Armed Forces: Version History"))  
 
 Category: [Arma 2: DLC](offline_stub "Category:Arma 2: DLC")
 
 This article details the version history for [Arma 2: British Armed Forces](Arma_2__British_Armed_Forces "Arma 2: British Armed Forces").
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Note**  
 Copyright (c) 2010 Bohemia Interactive. All rights reserved.

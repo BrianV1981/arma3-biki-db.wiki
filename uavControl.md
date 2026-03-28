@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [uavControl](index "uavControl"))
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Hover & click on the images for description
 Description:
 :   Returns array with current operator of UAV and his vehicle role in UAV.
     If nobody is controlling the UAV, the command tries to find if [player](player "player") has terminal connected to this UAV.
-    If nobody is connected, [objNull](objNull "objNull") is used as returned operator (see [Example 2](#Example_2)).
+    If nobody is connected, [objNull](objNull "objNull") is used as returned operator (see [Example 2](#example-2)).
     The possible outputs are:
 
     * [objNull, ""] - nobody is controlling UAV but there maybe an abandoned terminal connected to the UAV, which will auto-disconnect when a new connection to the UAV is made
@@ -26,7 +24,7 @@ Description:
 
     ⓘ
 
-    This command works only for vehicles, to get a unit remote-controlling a unit, see [remoteControlled](remoteControlled "remoteControlled") and [remoteControl - Example 4](remoteControl#Example_4 "remoteControl").
+    This command works only for vehicles, to get a unit remote-controlling a unit, see [remoteControlled](remoteControlled "remoteControlled") and [remoteControl - Example 4](remoteControl#example-4-remotecontrol).
       
     While main syntax can only return remote players when they are controlling either pilot or gunner, the alternative syntax can also return all remote players connected with terminals to given UAV.
 
@@ -45,11 +43,11 @@ Return Value:
 :   * [Array](Array "Array") with [unit, vehicleRole]
       + unit: [Object](Object "Object") - UAV operator
       + vehicleRole: [String](String "String") - vehicle role of the operator in UAV. Can be "DRIVER", "GUNNER" or "" (not in control)
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") [Array](Array "Array") with [unit, vehicleRole, unit2, vehicleRole2] (see [Example 2](#Example_2))
+    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") [Array](Array "Array") with [unit, vehicleRole, unit2, vehicleRole2] (see [Example 2](#example-2))
       + unit: [Object](Object "Object") - UAV operator
       + vehicleRole: [String](String "String") - vehicle role of the operator in UAV. Can be "DRIVER", "GUNNER" or "" (not in control)
-      + unit2: [Object](Object "Object") - see [Example 2](#Example_2)
-      + vehicleRole2: Can be "DRIVER", "GUNNER", or "". (see [Example 2](#Example_2))
+      + unit2: [Object](Object "Object") - see [Example 2](#example-2)
+      + vehicleRole2: Can be "DRIVER", "GUNNER", or "". (see [Example 2](#example-2))
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 

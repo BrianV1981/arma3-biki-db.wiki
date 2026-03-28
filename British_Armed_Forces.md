@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")[Arma 2: DLC](offline_stub "Category:Arma 2: DLC")[Armaverse](offline_stub "Category:Armaverse")
 
 | [Sign-baf.png](offline_stub) | |

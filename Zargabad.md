@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Operation Arrowhead: Terrains](offline_stub "Category:Arma 2: Operation Arrowhead: Terrains")
 
 Zargabad is one of the three terrains featured in [Arma 2: Operation Arrowhead](Arma_2__Operation_Arrowhead "Arma 2: Operation Arrowhead"). It presents 70 km2 of extremely realistic environment including full areas of dense urban CQB conflicts.

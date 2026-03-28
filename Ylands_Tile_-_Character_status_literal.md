@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character status literal](index "Ylands Tile - Character status literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Character State Literal
 
-[![YlandsTile-573.png](/wikidata/images/0/00/YlandsTile-573.png)](offline_stub)
+[![YlandsTile-573.png](_wikidata_images_0_00_YlandsTile-573.png)](offline_stub)
 
 ### Availability
 

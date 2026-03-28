@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 CfgDisabledCommands](index "Arma 3 CfgDisabledCommands"))  
 
 Categories: [Introduced with Arma 3 version 1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")[Arma 3: Remote Execution](offline_stub "Category:Arma 3: Remote Execution")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") The **CfgDisabledCommands** is a [Description.ext](Description.ext#CfgDisabledCommands "Description.ext") class which allows to disable selected scripting commands in a mission.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") The **CfgDisabledCommands** is a [Description.ext](Description.ext#cfgdisabledcommands-descriptionext) class which allows to disable selected scripting commands in a mission.
 
 ⚠
 
@@ -32,7 +30,7 @@ If the command is disabled on client:
 
 Any attempt of using disabled command after mission start will result in error message in .[rpt](rpt "rpt") file, while command itself will be ignored as if it didn't exist.
 The disabling is final and cannot be overridden during mission.
-Some commands have alternative syntaxes, therefore in order to disable command, the desired syntax has to be indicated (about this [later](#Selecting_Correct_Syntax)).
+Some commands have alternative syntaxes, therefore in order to disable command, the desired syntax has to be indicated (about this [later](#selecting-correct-syntax)).
 
 ⚠
 
@@ -42,7 +40,7 @@ CfgDisabledCommands impacts both Singleplayer **and** Multiplayer. In Singleplay
 
 If the [mission config](missionConfigFile "missionConfigFile") contains CfgDisabledCommands class and it is not empty, the warning icon will be shown on the title bar of the debug console:
 
-[![cdc icon.jpg](/wikidata/images/thumb/6/61/cdc_icon.jpg/600px-cdc_icon.jpg)](offline_stub)
+[![cdc icon.jpg](_wikidata_images_thumb_6_61_cdc_icon.jpg_600px-cdc_icon.jpg)](offline_stub)
 
 ## Structure
 
@@ -76,14 +74,14 @@ As you can see, the structure consists of definition of commands (CREATEUNIT, CR
 * **targets[]** - the format is `{ enableServer, enableClient ,enableHC }`. 1 means enable, 0 means disable. From the above example `targets[] = { 1, 0, 1 };` means: enable server, disable client, enable HC.
 * **args[]** - (Optional) the format is **{{leftArgumentType},{rightArgumentType}}**. The information about argument types could be retrieved with [supportInfo](supportInfo "supportInfo") command.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
 
 ### CfgDisabledCommands Utility
 
-CfgDisabledCommand Utility can be used to generate [CfgDisabledCommands template](Arma_3__Utilities#CfgDisabledCommands_Template_Generator "Arma 3: Utilities").
+CfgDisabledCommand Utility can be used to generate [CfgDisabledCommands template](Arma_3__Utilities#cfgdisabledcommands-template-generator-arma-3-utilities).
 In order to do so, open debug console and type utils 1 then click on LOCAL EXEC:
 
-[![CfgDisabledCommands.jpg](/wikidata/images/thumb/6/6e/CfgDisabledCommands.jpg/400px-CfgDisabledCommands.jpg)](offline_stub)
+[![CfgDisabledCommands.jpg](_wikidata_images_thumb_6_6e_CfgDisabledCommands.jpg_400px-CfgDisabledCommands.jpg)](offline_stub)
 
 ## Selecting Correct Syntax
 

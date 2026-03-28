@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [getPlayerId](index "getPlayerId"))
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
@@ -9,7 +7,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Returns user DirectPlay ID, which can be used with [getUserInfo](getUserInfo "getUserInfo"), and is found in [allMapMarkers](allMapMarkers "allMapMarkers") results and in some [mission event handlers](Arma_3__Mission_Event_Handlers "Arma 3: Mission Event Handlers") such as [PlayerConnected](Arma_3__Mission_Event_Handlers#PlayerConnected "Arma 3: Mission Event Handlers").
+:   Returns user DirectPlay ID, which can be used with [getUserInfo](getUserInfo "getUserInfo"), and is found in [allMapMarkers](allMapMarkers "allMapMarkers") results and in some [mission event handlers](Arma_3__Mission_Event_Handlers "Arma 3: Mission Event Handlers") such as [PlayerConnected](Arma_3__Mission_Event_Handlers#playerconnected-arma-3-mission-event-handlers).
 
 Groups:
 :   [Multiplayer](offline_stub "Category:Command Group: Multiplayer")[Markers](offline_stub "Category:Command Group: Markers")

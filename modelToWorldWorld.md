@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Converts position from object model space to world space in [PositionASL](Position#PositionASL "Position") format from the object's centre position.
+:   Converts position from object model space to world space in [PositionASL](Position#positionasl-position) format from the object's centre position.
 
     ⚠
 
@@ -26,10 +24,10 @@ Syntax:
 
 Parameters:
 :   obj: [Object](Object "Object")
-:   modelPos: [PositionRelative](Position#PositionRelative "Position")
+:   modelPos: [PositionRelative](Position#positionrelative-position)
 
 Return Value:
-:   [PositionASL](Position#PositionASL "Position") - **the model's centre** (see [getPosWorld](getPosWorld "getPosWorld"))
+:   [PositionASL](Position#positionasl-position) - **the model's centre** (see [getPosWorld](getPosWorld "getPosWorld"))
 
 ### Examples
 

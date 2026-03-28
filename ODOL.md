@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ODOL](index "ODOL"))  
 Redirect page
 

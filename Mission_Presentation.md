@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Mission Presentation](index "Mission Presentation"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")

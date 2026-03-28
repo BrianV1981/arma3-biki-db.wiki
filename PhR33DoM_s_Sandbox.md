@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [PhR33DoM](offline_stub "User:PhR33DoM")(Redirected from [PhR33DoM's Sandbox](index "PhR33DoM's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

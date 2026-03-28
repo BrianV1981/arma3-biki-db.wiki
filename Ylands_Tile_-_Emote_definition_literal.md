@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Emote definition literal](index "Ylands Tile - Emote definition literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

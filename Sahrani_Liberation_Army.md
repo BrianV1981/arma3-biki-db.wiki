@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
 |  |  |
@@ -50,10 +48,10 @@ The soldiers of the SLA wearing clothing and equipment like the soviet forces in
 
 ## Main Characters of North Sahrani
 
-* [![Prime Minister Torres](/wikidata/images/thumb/5/56/Arma_torres.jpg/120px-Arma_torres.jpg)](offline_stub "Prime Minister Torres")
+* [![Prime Minister Torres](_wikidata_images_thumb_5_56_Arma_torres.jpg_120px-Arma_torres.jpg)](offline_stub "Prime Minister Torres")
 
   Prime Minister Torres
-* [![President Ramirez](/wikidata/images/thumb/b/b8/Arma_qg_ramirez.jpg/120px-Arma_qg_ramirez.jpg)](offline_stub "President Ramirez")
+* [![President Ramirez](_wikidata_images_thumb_b_b8_Arma_qg_ramirez.jpg_120px-Arma_qg_ramirez.jpg)](offline_stub "President Ramirez")
 
   President Ramirez
 

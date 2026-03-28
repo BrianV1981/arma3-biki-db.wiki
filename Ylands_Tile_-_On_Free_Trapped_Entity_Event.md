@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Free Trapped Entity Event](index "Ylands Tile - On Free Trapped Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Free Trapped Entity
 
-[![YlandsTile-348.png](/wikidata/images/e/e8/YlandsTile-348.png)](offline_stub)
+[![YlandsTile-348.png](_wikidata_images_e_e8_YlandsTile-348.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when **entity** is freed from a **trap** by the **player**. Used in **ent
 
 ## On Free Trapped Entity
 
-[![YlandsTile-349.png](/wikidata/images/4/42/YlandsTile-349.png)](offline_stub)
+[![YlandsTile-349.png](_wikidata_images_4_42_YlandsTile-349.png)](offline_stub)
 
 ### Availability
 

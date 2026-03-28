@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String trim](index "Ylands Tile - String trim"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Trim(Source)
 
-[![YlandsTile-711.png](/wikidata/images/3/3c/YlandsTile-711.png)](offline_stub)
+[![YlandsTile-711.png](_wikidata_images_3_3c_YlandsTile-711.png)](offline_stub)
 
 ```
 trim(): string;

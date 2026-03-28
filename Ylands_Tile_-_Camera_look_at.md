@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Camera look at](index "Ylands Tile - Camera look at"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Camera Look At(Player, Position)
 
-[![YlandsTile-243.png](/wikidata/images/9/9d/YlandsTile-243.png)](offline_stub)
+[![YlandsTile-243.png](_wikidata_images_9_9d_YlandsTile-243.png)](offline_stub)
 
 ```
 static cameraLookAt(player: YCharacter, position: YVector3): void;

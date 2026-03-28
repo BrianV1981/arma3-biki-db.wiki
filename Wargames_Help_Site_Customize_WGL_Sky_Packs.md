@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # Sky Packs
 
 ## Llaumax Sky Pack Version 1.2

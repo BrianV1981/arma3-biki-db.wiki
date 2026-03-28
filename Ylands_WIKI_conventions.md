@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands WIKI conventions](index "Ylands WIKI conventions"))  
 
 Category: [Ylands: How To](offline_stub "Category:Ylands: How To")

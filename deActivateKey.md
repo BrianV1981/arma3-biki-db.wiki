@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Deactivates the given keyname for the current user profile. The keys are used to unlock missions or campaigns.
-    See keys, keysLimit and doneKeys in the [description.ext](Description.ext#keys "Description.ext") file of the missions.
+    See keys, keysLimit and doneKeys in the [description.ext](Description.ext#keys-descriptionext) file of the missions.
 
 Groups:
 :   [Mission Information](offline_stub "Category:Command Group: Mission Information")

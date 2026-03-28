@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Carrier Command: Gaea Mission: Walkthrough](offline_stub "Category:Carrier Command: Gaea Mission: Walkthrough")
 
 This mission starts just as the Myrick's team crash-lands on the island Vulcan. After they recuperate, they observe another landing pod being destroyed. Then they go and secure the perimeter **(#2)**. The team splits up. Anderson and Okoro go to secure the Carrier, while Myrick and Essi go to take the Command center **(#3)**. They find the path to the Command center blocked by a wreck, so they need to take a path around it **(#4)**. As Myrick enters the junk yard, the gate suddenly falls and Myrick and Essi get separated. Myrick continues ahead, traverses an old facility **(#5)** and survives a timed run on a train track **(#6)**. At the end of the run, he rejoins Essi and they continue together to the Command center. After Myrick secures the area **(#7)** Essi hacks the Command center. Then they take a near by Walrus and use it to ride to the Carrier other team members secured.
@@ -37,16 +35,16 @@ Vulcan - a bloody wasteland. No backup, stranded, and no means of getting back, 
 Comm link open... Service unit 051 online.
 ```
 
-In one of the dark carrier corridor Myrick can enter a door labeled Engineering. After going downstairs and activating a console in the end of the corridor, the control moves to a droid that the player can control [[1]](#cite_note-1). The goal in this short mission is to activate lights in the storage compartment and kill any droid that would try to prevent that. The light activating console is reached by going to the other end of the storage room, through a tunnel and left afterwards.
+In one of the dark carrier corridor Myrick can enter a door labeled Engineering. After going downstairs and activating a console in the end of the corridor, the control moves to a droid that the player can control [[1]](#cite-note-1). The goal in this short mission is to activate lights in the storage compartment and kill any droid that would try to prevent that. The light activating console is reached by going to the other end of the storage room, through a tunnel and left afterwards.
 
 There are no further consequences from either failing or succeeding in this side mission.
 
 ## Hints
 
-To **Survive the train run**, Myrick must run inside the tracks in the direction the trains are taking, using the conveniently spaced trenches as a cover. [[2]](#cite_note-2) It is only possible to move from one trench to the next between the passes of trains. In the first trench, there is a switch that will shut down a force field that stays in the way. In the second or third trench, there is an enemy droid that needs to be shot down.
+To **Survive the train run**, Myrick must run inside the tracks in the direction the trains are taking, using the conveniently spaced trenches as a cover. [[2]](#cite-note-2) It is only possible to move from one trench to the next between the passes of trains. In the first trench, there is a switch that will shut down a force field that stays in the way. In the second or third trench, there is an enemy droid that needs to be shot down.
 
-1. [↑](#cite_ref-1) <http://forums.bistudio.com/showthread.php?142346-Droid-Mission-on-Vulcan-is-it-an-Easter-Egg-I-missed-it-twice>!
-2. [↑](#cite_ref-2) <http://forums.bistudio.com/showthread.php?140763-Survive-The-Train-Tunnel-Mission-How>
+1. [↑](#cite-ref-1) <http://forums.bistudio.com/showthread.php?142346-Droid-Mission-on-Vulcan-is-it-an-Easter-Egg-I-missed-it-twice>!
+2. [↑](#cite-ref-2) <http://forums.bistudio.com/showthread.php?140763-Survive-The-Train-Tunnel-Mission-How>
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Carrier_Command:_Gaea_Mission:_Walkthrough/Vulcan&oldid=341573>"
 

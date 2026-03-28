@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get entity labels](index "Ylands Tile - Get entity labels"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Labels
 
-[![YlandsTile-174-get.png](/wikidata/images/3/37/YlandsTile-174-get.png)](offline_stub)
+[![YlandsTile-174-get.png](_wikidata_images_3_37_YlandsTile-174-get.png)](offline_stub)
 
 ```
 get labels(): YEntityLabel[];

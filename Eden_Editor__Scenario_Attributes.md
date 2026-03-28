@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Editing](offline_stub "Category:Eden Editor: Editing")
 
 **Scenario Attributes** are used to set, customize and define numerous scenario settings.

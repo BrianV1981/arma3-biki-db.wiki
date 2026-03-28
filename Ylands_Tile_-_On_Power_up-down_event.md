@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Power up-down event](index "Ylands Tile - On Power up-down event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Power Down
 
-[![YlandsTile-578.png](/wikidata/images/5/5d/YlandsTile-578.png)](offline_stub)
+[![YlandsTile-578.png](_wikidata_images_5_5d_YlandsTile-578.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when **entity** (e.g. Charging Station) is powered down.
 
 ## On Power Down
 
-[![YlandsTile-579.png](/wikidata/images/6/61/YlandsTile-579.png)](offline_stub)
+[![YlandsTile-579.png](_wikidata_images_6_61_YlandsTile-579.png)](offline_stub)
 
 ### Availability
 

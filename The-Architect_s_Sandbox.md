@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [The-Architect](offline_stub "User:The-Architect")(Redirected from [The-Architect's Sandbox](index "The-Architect's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

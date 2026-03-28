@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Setting Textures for Wrecks](index "Arma 3 Setting Textures for Wrecks"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
-[Eden Update](Arma_3__Main_Updates#1.56_-_Eden_Update "Arma 3: Main Updates") comes with a new functionality allowing setting of hiddenSelections textures (skins) even for wrecks of vehicles.
+[Eden Update](Arma_3__Main_Updates#156---eden-update-arma-3-main-updates) comes with a new functionality allowing setting of hiddenSelections textures (skins) even for wrecks of vehicles.
 This allows content creators to have the same texture used for both main model and the wreck when they want to switch different texture options.
 
 ## Setting up the model

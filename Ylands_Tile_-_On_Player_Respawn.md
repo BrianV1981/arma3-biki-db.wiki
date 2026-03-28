@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Player Respawn](index "Ylands Tile - On Player Respawn"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Player Respawn
 
-[![YlandsTile-167.png](/wikidata/images/9/98/YlandsTile-167.png)](offline_stub)
+[![YlandsTile-167.png](_wikidata_images_9_98_YlandsTile-167.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when player is respawned.
 
 ## On Player Respawn
 
-[![YlandsTile-312.png](/wikidata/images/3/33/YlandsTile-312.png)](offline_stub)
+[![YlandsTile-312.png](_wikidata_images_3_33_YlandsTile-312.png)](offline_stub)
 
 ### Availability
 
@@ -30,7 +28,7 @@ Called when player is **respawned** to the world.
 
 ## On Player Respawn
 
-[![YlandsTile-917.png](/wikidata/images/6/64/YlandsTile-917.png)](offline_stub)
+[![YlandsTile-917.png](_wikidata_images_6_64_YlandsTile-917.png)](offline_stub)
 
 ### Availability
 
@@ -42,7 +40,7 @@ Called on player respawn.
 
 ## On Player Respawn
 
-[![YlandsTile-1179.png](/wikidata/images/f/f7/YlandsTile-1179.png)](offline_stub)
+[![YlandsTile-1179.png](_wikidata_images_f_f7_YlandsTile-1179.png)](offline_stub)
 
 ### Availability
 

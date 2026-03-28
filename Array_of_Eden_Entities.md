@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arrays](offline_stub "Category:Arrays")[Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
 Array of Eden Entities is an [Array](Array "Array") used by many [Eden Editor commands](offline_stub "Category:Command Group: Eden Editor"). It's not a unique [data type](Data_Types "Data Types"), only an array with specific format.

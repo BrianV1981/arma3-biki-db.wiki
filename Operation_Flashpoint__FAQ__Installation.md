@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoint: FAQ")
 
 ## What's in the box?
@@ -294,7 +292,7 @@ For those of you who have only installed the original version of OFP Cold War Cr
 
 Prior to installing OFP Ultimate Upgrade 4, you'll need to have already installed or upgraded to OFP version 1.30 using either the OFP Ultimate Upgrade 3 patch, the OFP Gold CD or the OFP Gold Upgrade CD. If you inadvertently installed the Red Hammer Campaign from the OFP Gold CD after installing OFP Ultimate Upgrade 4, simply rerun the Ultimate Upgrade 4 patch again after Red Hammer was installed from OFP Gold.
 
-The OFP Ultimate Upgrade 3 patch can be downloaded from one of the links on the pages mentioned above. The Ultimate Upgrade 3 patch will update OFP version 1.20 directly to version 1.30. You must already have installed OFP version 1.20 before installing this upgrade. Before you take the plunge and install Ultimate Upgrade 3, I suggest you first read about [my experiences](Operation_Flashpoint__FAQ__Troubleshooting#The_pitfalls_of_upgrading_to_OFP_V1.30._Learn_from_my_suffering.21 "Operation Flashpoint: FAQ: Troubleshooting"), just to be on the safe side.
+The OFP Ultimate Upgrade 3 patch can be downloaded from one of the links on the pages mentioned above. The Ultimate Upgrade 3 patch will update OFP version 1.20 directly to version 1.30. You must already have installed OFP version 1.20 before installing this upgrade. Before you take the plunge and install Ultimate Upgrade 3, I suggest you first read about [my experiences](Operation_Flashpoint__FAQ__Troubleshooting#the-pitfalls-of-upgrading-to-ofp-v130-learn-from-my-suffering21-operation-flashpoint-faq-troubleshooting), just to be on the safe side.
 
 If you have purchased and installed OFP Gold or the OFP Gold Upgrade, you already have version 1.30 and you do not need to install Upgrade 3 or any prior official addons.
 
@@ -306,21 +304,21 @@ Codemaster Advice
 
 Codemasters is urging gamers to download OFP patches only from the official site or recognized mirror sites which can be found at [www.codemasters.com/flashpoint](http://www.codemasters.com/flashpoint) or at *www.flashpoint1985.com* (dead link).
 
-Rich Blenkinsop, external producer at Codemasters comments: "We are aware that the recently released patch has been hacked by people trying to circumvent the [FADE](Operation_Flashpoint__FAQ__Troubleshooting#I.27m_getting_a_message_.22Original_games_do_not_fade.22._What.27s_going_on_here.3F "Operation Flashpoint: FAQ: Troubleshooting") anti-piracy system. However, using one of these hacked versions on authentic copies of the game, will render them unplayable. We would advise gamers who own a legitimate copy of Operation Flashpoint to use the [Codemasters](http://www.codemasters.com/flashpoint) site as a first port of call for information on genuine patches and upgrades."
+Rich Blenkinsop, external producer at Codemasters comments: "We are aware that the recently released patch has been hacked by people trying to circumvent the [FADE](Operation_Flashpoint__FAQ__Troubleshooting#i27m-getting-a-message-22original-games-do-not-fade22-what27s-going-on-here3f-operation-flashpoint-faq-troubleshooting) anti-piracy system. However, using one of these hacked versions on authentic copies of the game, will render them unplayable. We would advise gamers who own a legitimate copy of Operation Flashpoint to use the [Codemasters](http://www.codemasters.com/flashpoint) site as a first port of call for information on genuine patches and upgrades."
 
-The warning above about hacked versions of OFP refers to no-CD cracks as well. If you're using one, you stand the risk of having [FADE](Operation_Flashpoint__FAQ__Troubleshooting#I.27m_getting_a_message_.22Original_games_do_not_fade.22._What.27s_going_on_here.3F "Operation Flashpoint: FAQ: Troubleshooting") ruin your OFP gameplay experience.
+The warning above about hacked versions of OFP refers to no-CD cracks as well. If you're using one, you stand the risk of having [FADE](Operation_Flashpoint__FAQ__Troubleshooting#i27m-getting-a-message-22original-games-do-not-fade22-what27s-going-on-here3f-operation-flashpoint-faq-troubleshooting) ruin your OFP gameplay experience.
 
 If you receive error messages during the upgrade installation process, this might be caused by one of the following:
 
 1. The copy of the upgrade patch file that you downloaded is damaged.
-2. Your computer has problems copying OFP's large files. See [this FAQ item](Operation_Flashpoint__FAQ__Troubleshooting#When_installing_or_upgrading_OFP.2C_I_get_CRC.2F_checksum_errors_on_PBO_or_other_OFP_files.21 "Operation Flashpoint: FAQ: Troubleshooting") on CRC/checksum errors.
-3. The upgrade patch file is fine, even though the error messages say otherwise. However, if you previously installed an unofficial upgrade, addon, patch or other file, these messages might be displayed. If you have installed an unofficial upgrade and you cannot fully uninstall it, you should [reinstall OFP](Operation_Flashpoint__FAQ__Troubleshooting#I.27ve_tried_everything_except_reinstalling_OFP.21 "Operation Flashpoint: FAQ: Troubleshooting") (make sure you have your CD key readily available) and then run all required upgrade patches.
+2. Your computer has problems copying OFP's large files. See [this FAQ item](Operation_Flashpoint__FAQ__Troubleshooting#when-installing-or-upgrading-ofp2c-i-get-crc2f-checksum-errors-on-pbo-or-other-ofp-files21-operation-flashpoint-faq-troubleshooting) on CRC/checksum errors.
+3. The upgrade patch file is fine, even though the error messages say otherwise. However, if you previously installed an unofficial upgrade, addon, patch or other file, these messages might be displayed. If you have installed an unofficial upgrade and you cannot fully uninstall it, you should [reinstall OFP](Operation_Flashpoint__FAQ__Troubleshooting#i27ve-tried-everything-except-reinstalling-ofp21-operation-flashpoint-faq-troubleshooting) (make sure you have your CD key readily available) and then run all required upgrade patches.
 
 I personally recommend that everyone, regardless of the Windows version that you have, should reboot their computer at this time before initially playing OFP.
 
 After you've patched or upgraded OFP, I highly recommend that the run the OFP preferences program, OPFLASHPREFERENCES.EXE, and click on the AUTODETECT button. This will cause OFP to check your system's configuration and adjust OFP's execution parameters accordingly. The OFP preferences program can be found in OFP's main directory.
 
-If you're getting file error messages when installing an upgrade patch, look [here](Operation_Flashpoint__FAQ__Troubleshooting#I.27m_getting_a_file_error_message_when_installing_an_upgrade_patch. "Operation Flashpoint: FAQ: Troubleshooting").
+If you're getting file error messages when installing an upgrade patch, look [here](Operation_Flashpoint__FAQ__Troubleshooting#i27m-getting-a-file-error-message-when-installing-an-upgrade-patch-operation-flashpoint-faq-troubleshooting).
 
 ## Should I install optional addons?
 
@@ -383,7 +381,7 @@ Do you have another graphics card, not listed as being supported? You might stil
 
 ## Gamespy Arcade installation and notes
 
-If you're planning on playing OFP online with other players over the Internet, Codemasters recommends that you download, install and use [Gamespy Arcade](http://www.gamespyarcade.com/download/) for finding online multiplayer (MP) games and connecting to them (for alternatives to Gamespy Arcade, look [here](Operation_Flashpoint__FAQ__MultiPlayer#Are_there_any_alternatives_to_using_Gamespy_Arcade.3F "Operation Flashpoint: FAQ: MultiPlayer")).
+If you're planning on playing OFP online with other players over the Internet, Codemasters recommends that you download, install and use [Gamespy Arcade](http://www.gamespyarcade.com/download/) for finding online multiplayer (MP) games and connecting to them (for alternatives to Gamespy Arcade, look [here](Operation_Flashpoint__FAQ__MultiPlayer#are-there-any-alternatives-to-using-gamespy-arcade3f-operation-flashpoint-faq-multiplayer)).
 
 ```
 While a copy of Gamespy Arcade is included somewhere in the bowels of the OFP installation CD, you should always install the latest downloadable version available at Gamespy instead. If you've previously installed Gamespy Arcade on your PC, check now if your installed version is the latest.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")
 
 It won't take you long to discover that the original Operation Flashpoint camera options which are found in the editor don't give you the same versatility that you have seen in the official missions or quality user-created cutscenes. The "editor driven cutscene" has long been frowned upon by serious mission makers and for good reason. Seeing the same spinning camera shot and slow zooms over and over make the editor driven cutscene instantly recognisable as novice and that's without mentioning the annoying split second delay before the cutscene gets going.
@@ -12,7 +10,7 @@ This script already exists within Flashpoint. By executing the script in-game yo
 
 To execute the script create an object - doesn't need to be a soldier - and in its init field type
 
-[this](Magic_Variables#this_2) <exec> "camera.sqs"
+[this](Magic_Variables#this-2) <exec> "camera.sqs"
 
 Now when you preview the mission you will see the cinematic border at the top and bottom of the screen and a view looking North from the object you created. There will be a crosshair in the centre of the screen. If you fail to execute the script from an object, or the object doesn't exist, the camera will be created at 0,0,0 on the map.
 
@@ -83,7 +81,7 @@ Pressing `V` will cancel the camera view and return back to normal control.
 
 ### Using in Script
 
-Finally, once you have framed your shot, press the Fire key (`Ctrl` key in Operation Flashpoint or ![Left Mouse Button](/wikidata/images/thumb/b/b9/mouse-button-left.png/32px-mouse-button-left.png "Left Mouse Button") in Arma).
+Finally, once you have framed your shot, press the Fire key (`Ctrl` key in Operation Flashpoint or ![Left Mouse Button](_wikidata_images_thumb_b_b9_mouse-button-left.png_32px-mouse-button-left.png "Left Mouse Button") in Arma).
 This stores the camera information in the clipboard. You can then press `Alt` + `↹ Tab` to return to the desktop, and paste the camera information into a text-editor such as Notepad using `Ctrl` + `V`.
 Text is also saved into the **clipboard.txt** file in OFP main directory.
 
@@ -94,7 +92,7 @@ _camera <camPrepareTarget> [684.73,98559.95,-27662.98]
 _camera <camPreparePos> [2545.07,2486.85,9.91]
 _camera <camPrepareFov> 0.700
 _camera <camCommitPrepared> 0
-[@](SQS_Syntax#@)<camCommitted> _camera
+[@](SQS_Syntax#)<camCommitted> _camera
 
 Note that the keyboard controls above are the default settings. If you have reconfigured your keyboard controls you'll have to find the equivalent keys.
 

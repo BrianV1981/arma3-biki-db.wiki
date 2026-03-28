@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: Vehicle Customization](index "Arma 3: Vehicle Customization"))  
 
 Categories: [Introduced with Arma 3 version 1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")

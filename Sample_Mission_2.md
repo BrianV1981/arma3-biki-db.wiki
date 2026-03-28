@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Sample Mission 2](index "Sample Mission 2"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
@@ -39,15 +37,15 @@ Below you'll find a step-by-step guide to creating sample mission 2. Or you can 
 3. **Move the player into the pilot seat**
    * The player needs to be manually added to the helicopter's pilot seat
    * To do this, we use a script command
-   * Double click on the Player and, in the 'initialization' field, type [this](Magic_Variables#this_2) <moveInDriver> HSim_Heli;
+   * Double click on the Player and, in the 'initialization' field, type [this](Magic_Variables#this-2) <moveInDriver> HSim_Heli;
 
-* [![Unlink the helicopter](/wikidata/images/thumb/8/8a/Tkoh_s2_FIG_unlink.jpg/120px-Tkoh_s2_FIG_unlink.jpg)](offline_stub "Unlink the helicopter")
+* [![Unlink the helicopter](_wikidata_images_thumb_8_8a_Tkoh_s2_FIG_unlink.jpg_120px-Tkoh_s2_FIG_unlink.jpg)](offline_stub "Unlink the helicopter")
 
   Unlink the helicopter
-* [![Rename the Helicopter](/wikidata/images/thumb/b/b2/Tkoh_s2_FIG_rename.jpg/120px-Tkoh_s2_FIG_rename.jpg)](offline_stub "Rename the Helicopter")
+* [![Rename the Helicopter](_wikidata_images_thumb_b_b2_Tkoh_s2_FIG_rename.jpg_120px-Tkoh_s2_FIG_rename.jpg)](offline_stub "Rename the Helicopter")
 
   Rename the Helicopter
-* [![Move the player into the pilot seat](/wikidata/images/thumb/4/4e/Tkoh_s2_FIG_moveIn.jpg/120px-Tkoh_s2_FIG_moveIn.jpg)](offline_stub "Move the player into the pilot seat")
+* [![Move the player into the pilot seat](_wikidata_images_thumb_4_4e_Tkoh_s2_FIG_moveIn.jpg_120px-Tkoh_s2_FIG_moveIn.jpg)](offline_stub "Move the player into the pilot seat")
 
   Move the player into the pilot seat
 

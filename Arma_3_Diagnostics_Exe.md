@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Diagnostics Exe](index "Arma 3 Diagnostics Exe"))  
 
 Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")

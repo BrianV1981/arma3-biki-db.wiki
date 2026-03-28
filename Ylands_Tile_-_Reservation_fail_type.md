@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Reservation fail type](index "Ylands Tile - Reservation fail type"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Reserve Session Fail Type
 
-[![YlandsTile-741.png](/wikidata/images/1/18/YlandsTile-741.png)](offline_stub)
+[![YlandsTile-741.png](_wikidata_images_1_18_YlandsTile-741.png)](offline_stub)
 
 ### Availability
 

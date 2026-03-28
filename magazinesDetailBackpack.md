@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.04") [1.04](offline_stub "Category:Introduced with Arma 3 version 1.04")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.04") [1.04](offline_stub "Category:Introduced with Arma 3 version 1.04")
 
 Hover & click on the images for description
 
@@ -23,7 +21,7 @@ Parameters:
 Return Value:
 :   [Array](Array "Array") of [Strings](String "String")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 ### Alternative Syntax
 
@@ -56,8 +54,8 @@ Example 1:
     "9 mm 16Rnd Mag(16/16)[id/cr:10000020/2]",
     "RGO Grenade(1/1)[id/cr:10000021/2]",
     "RGO Grenade(1/1)[id/cr:10000022/2]",
-    "IR Grenade [NATO](1/1)[id/cr:10000023/2]",
-    "IR Grenade [NATO](1/1)[id/cr:10000024/2]",
+    "IR Grenade [NATO](1_1)[id/cr:10000023/2]",
+    "IR Grenade [NATO](1_1)[id/cr:10000024/2]",
     "Smoke Grenade (White)(1/1)[id/cr:10000025/2]",
     "Smoke Grenade (Green)(1/1)[id/cr:10000026/2]",
     "Chemlight (Green)(1/1)[id/cr:10000028/2]"

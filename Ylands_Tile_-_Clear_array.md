@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Clear array](index "Ylands Tile - Clear array"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Clear(Array)
 
-[![YlandsTile-786.png](/wikidata/images/2/27/YlandsTile-786.png)](offline_stub)
+[![YlandsTile-786.png](_wikidata_images_2_27_YlandsTile-786.png)](offline_stub)
 
 ```
 static clear(array: any[]): void;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
 ## CfgAmmo
@@ -44,7 +42,7 @@ Files from Pbo's in the *Addons* folder are in **bold**.
 | " | "AT4" |
 | satchel | "TimeBomb" |
 | " | "PipeBomb" |
-| shell also used in [Class Strategic](Models___Classnames__CfgVehicles_-_Strategic#class_Strategic_:_Building "Models & Classnames: CfgVehicles - Strategic") | "BulletSingle" |
+| shell also used in [Class Strategic](Models___Classnames__CfgVehicles_-_Strategic#class-strategic--building-models--classnames-cfgvehicles---strategic) | "BulletSingle" |
 | " | "BulletSingleW" |
 | " | "BulletSingleE" |
 | " | "BulletSingleG" |

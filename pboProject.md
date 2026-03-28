@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Mikero Tools](offline_stub "Category:Mikero Tools")
 
 [PboProject](https://mikero.bytex.digital/api/download?filename=pboProject.2.63.7.45.Installer.exe) Version 2.xx by Mikero  

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 For Arma 3 specifics, see [Arma 3: Communication Menu](Arma_3__Communication_Menu "Arma 3: Communication Menu").
 

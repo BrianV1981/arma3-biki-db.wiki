@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Logic label](index "Ylands Game logic - Logic label"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.11](offline_stub "Category:Ylands 0.11")

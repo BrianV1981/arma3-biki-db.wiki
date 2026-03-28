@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 Hover & click on the images for description
@@ -25,10 +23,10 @@ Syntax:
 :   diag_getTerrainSegmentOffset worldPos
 
 Parameters:
-:   worldPos: [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position") - world coordinates
+:   worldPos: [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position) - world coordinates
 
 Return Value:
-:   [Position2D](Position#Introduction "Position") - [x,y] of terrain segment (integer, basically pixel coordinates in heightmap)
+:   [Position2D](Position#introduction-position) - [x,y] of terrain segment (integer, basically pixel coordinates in heightmap)
 
 ### Examples
 

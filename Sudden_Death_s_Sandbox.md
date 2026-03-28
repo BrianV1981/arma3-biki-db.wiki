@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Sudden Death](offline_stub "User:Sudden Death")(Redirected from [Sudden Death's Sandbox](index "Sudden Death's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

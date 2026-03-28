@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [AverageJoe](offline_stub "User:AverageJoe")(Redirected from [AverageJoe's Sandbox](index "AverageJoe's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

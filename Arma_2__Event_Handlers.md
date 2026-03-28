@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Event Handlers](offline_stub "Category:Event Handlers")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 An event handler (abbreviated to EH) allows to automatically monitor and then execute custom code upon particular events being triggered.
@@ -22,7 +20,7 @@ Related commands:
 
 Triggered every time a new animation is started.
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, anim]**
 
@@ -55,7 +53,7 @@ Passed array: **[unit, anim]**
 
 Triggered when the unit is damaged. In ArmA works with all vehicles not only men like in OFP.
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 (If simultaneous damage occurred (e.g. via grenade) EH might be triggered several times.)
 
@@ -69,7 +67,7 @@ Passed array: **[unit, selectionName, damage]**
 
 Triggered when the engine of the unit is turned on/off.
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[vehicle, engineState]**
 
@@ -82,7 +80,7 @@ Triggered when the unit fires a weapon.
 
 This EH will not trigger if a unit fires out of a vehicle. For those cases an EH has to be attached to that particular vehicle.
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, weapon, muzzle, mode, ammo]**
 
@@ -102,7 +100,7 @@ Triggered when a weapon is fired somewhere *near* the unit or vehicle.
 
 It is also triggered if the unit itself is firing.
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 ⚠
 
@@ -122,7 +120,7 @@ Passed array: **[unit, firer, distance, weapon, muzzle, mode, ammo]**
 
 Triggered when the unit's fuel status changes between completely empty / not empty (only useful if the event handler is assigned to a vehicle).
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[vehicle, fuelState]**
 
@@ -133,7 +131,7 @@ Passed array: **[vehicle, fuelState]**
 
 Triggered when the unit lowers/retracts the landing gear (only useful if the event handler is assigned to is a member of the class "Plane").
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 Passed array: **[vehicle, gearState]**
 
 * vehicle: [Object](Object "Object") - Vehicle the event handler is assigned to
@@ -143,7 +141,7 @@ Passed array: **[vehicle, gearState]**
 
 Triggered when a unit enters the object (only useful when the event handler is assigned to a vehicle). It does not trigger upon a change of positions within the same vehicle. It also is not triggered by the moveInX commands.
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[vehicle, position, unit]**
 
@@ -155,7 +153,7 @@ Passed array: **[vehicle, position, unit]**
 
 Triggered when a unit gets out from the object, works the same way as GetIn.
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[vehicle, position, unit]**
 
@@ -176,7 +174,7 @@ You can [setDamage](setDamage "setDamage") and [setHit](setHit "setHit") in comb
 
 **Locality**: HandleDamage is triggered where the unit is local. See also [Locality in Multiplayer](Locality_in_Multiplayer "Locality in Multiplayer").
 
-Local. [LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Local. [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 This EH is triggered separately for every selection of the damaged object.
 
@@ -254,13 +252,13 @@ Triggered when the unit is hit/damaged.
 
 Is *not* always triggered when unit is killed by a hit.
 
-Most of the time only the [killed](ArmA__Event_Handlers#Killed "ArmA: Event Handlers") event handler is triggered when a unit dies from a hit.
+Most of the time only the [killed](ArmA__Event_Handlers#killed-arma-event-handlers) event handler is triggered when a unit dies from a hit.
 
 The hit EH will not necessarily fire if only minor damage occurred (e.g. firing a bullet at a tank), even though the damage increased.
 
 Does not fire when a unit is set to allowDamage false.
 
-Local. [LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Local. [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, causedBy, damage]**
 
@@ -281,14 +279,14 @@ Make sure you see this ticket before you waste your time with it: *-dead link-* 
 Runs when the object, it was added to, gets injured/damaged.
 It returns the position and component that was hit on the object within a nested array, this is because the model may have more than selection name for the hit component.
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[[target, shooter, bullet, position, velocity, selection, ammo, direction, radius, surface, direct]]**
 
 * target: [Object](Object "Object") - Object that got injured/damaged.
 * shooter: [Object](Object "Object") - Unit that inflicted the damage. If injured by a vehicle impact or a fall the target itself is returned, or, in case of explosions, the [null object](objNull "objNull"). In case of explosives that were planted by someone (e.g. satchel charges), that unit is returned.
 * bullet: [Object](Object "Object") - Object that was fired.
-* position: [Position3D](Position#Introduction "Position") - Position the bullet impacted (ASL).
+* position: [Position3D](Position#introduction-position) - Position the bullet impacted (ASL).
 * velocity: [Vector3D](Vector3D "Vector3D") - 3D speed at which bullet impacted.
 * selection: [Array](Array "Array") - Array of [Strings](String "String") with named selection of the object that were hit.
 * ammo: [Array](Array "Array") - Ammo info: [hit value, indirect hit value, indirect hit range, explosive damage, ammo class name] OR, if there is no shot object: [impulse value on object collided with,0,0,0]
@@ -301,7 +299,7 @@ Passed array: **[[target, shooter, bullet, position, velocity, selection, ammo, 
 
 Triggered when a guided missile locked on the target or unguided missile or rocket aimed by AI at the target was fired.
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, ammo, whoFired]**
 
@@ -313,7 +311,7 @@ Passed array: **[unit, ammo, whoFired]**
 
 Triggered on mission start or when a vehicle is created on the fly using [createVehicle](createVehicle "createVehicle").
 
-Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit]**
 
@@ -323,7 +321,7 @@ Passed array: **[unit]**
 
 Triggered when the unit is killed.
 
-Local. [LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Local. [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, killer]**
 
@@ -347,7 +345,7 @@ _killer; // B 1-2-F:2
 
 Triggered when an AI pilot would get out usually. Not executed for player.
 
-Local. [LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Local. [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[plane, airportID]**
 
@@ -358,7 +356,7 @@ Passed array: **[plane, airportID]**
 
 Triggered when a plane (AI or player) touches the ground.
 
-Local. [LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+Local. [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[plane, airportID]**
 
@@ -378,7 +376,7 @@ Passed array: **[unit, corpse, ...]**
 
 Triggers when weapon gets assembled.
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, weapon]**
 
@@ -389,7 +387,7 @@ Passed array: **[unit, weapon]**
 
 Triggers when weapon gets disassembled.
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, primaryBag, secondarybag]**
 
@@ -417,13 +415,13 @@ Triggered when the unit is hit/damaged.
 
 Is *not* always triggered when unit is killed by a hit.
 
-Most of the time only the [killed](ArmA__Event_Handlers#Killed "ArmA: Event Handlers") event handler is triggered when a unit dies from a hit.
+Most of the time only the [killed](ArmA__Event_Handlers#killed-arma-event-handlers) event handler is triggered when a unit dies from a hit.
 
 The hit EH will not necessarily fire if only minor damage occurred (e.g. firing a bullet at a tank), even though the damage increased.
 
 Does not fire when a unit is set to allowDamage false.
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, causedBy, damage]**
 
@@ -436,7 +434,7 @@ Passed array: **[unit, causedBy, damage]**
 
 Triggered when the unit is killed. This event handler is triggered for a disconnecting player, if "playableAI" are disabled (by admin or [Description.ext](Description.ext "Description.ext")), so that the playable unit dies on disconnect.
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, killer]**
 
@@ -458,7 +456,7 @@ _unit <addMPEventHandler> ["MPKilled",{ /* complete script code directly in here
 
 Triggered when a unit respawns.
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") Global. [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Passed array: **[unit, corpse, ...]**
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Energy used](index "Ylands Tile - Energy used"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

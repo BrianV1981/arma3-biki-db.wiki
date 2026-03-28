@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -17,7 +15,7 @@ Bohemia Interactive is not willing to tolerate use of such tools if it contraven
 
 This document does **not** discuss the **binary** format, [OPRW](Wrp_File_Format_-_OPRW "Wrp File Format - OPRW"). Both file formats can be used directly by the engine, whether the file exists independently in ~\worlds, or, packed inside a pbo (addon).
 
-See [Island File Formats](BIS_File_Formats#Island_File_Formats "BIS File Formats") for further info.
+See [Island File Formats](BIS_File_Formats#island-file-formats-bis-file-formats) for further info.
 
 "Binarize" tool by BIStudio will convert 4WVR to OPRW if desired.
 

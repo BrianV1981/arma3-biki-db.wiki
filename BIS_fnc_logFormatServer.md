@@ -1,17 +1,15 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Logs (using [diag_log](diag_log "diag log")) a debug message ([profileName](profileName "profileName"), [playerUID](getPlayerUID "getPlayerUID"), [_fnc_scriptName](Magic_Variables#fnc_scriptName "Magic Variables"), provided text) to **server**'s [.RPT](Crash_Files "Crash Files"). In singleplayer, [BIS_fnc_logFormat](BIS_fnc_logFormat "BIS fnc logFormat") is used.
+:   Logs (using [diag_log](diag_log "diag log")) a debug message ([profileName](profileName "profileName"), [playerUID](getPlayerUID "getPlayerUID"), [_fnc_scriptName](Magic_Variables#fnc-scriptname-magic-variables), provided text) to **server**'s [.RPT](Crash_Files "Crash Files"). In singleplayer, [BIS_fnc_logFormat](BIS_fnc_logFormat "BIS fnc logFormat") is used.
 
     ⓘ
 
-    [allowFunctionsLog](Description.ext#allowFunctionsLog "Description.ext") has to be set to **1** in [Description.ext](Description.ext "Description.ext") for this function to have any effect.
+    [allowFunctionsLog](Description.ext#allowfunctionslog-descriptionext) has to be set to **1** in [Description.ext](Description.ext "Description.ext") for this function to have any effect.
 
 Execution:
 :   [call](call "call")

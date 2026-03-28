@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
 A variable is a "storage container" or "named placeholder" for data. You can read and modify the data once this container is created.  
@@ -14,7 +12,7 @@ The following links guide to the basics to understand this article:
 
 ## Initialisation
 
-The first thing to do to create a variable is to find its name, also called [identifier](Identifier "Identifier"); this name must be speaking to the reader - keep in mind that code is meant to be read by *human beings* (see [Code Best Practices - Variable format](Code_Best_Practices#Variable_format "Code Best Practices")).
+The first thing to do to create a variable is to find its name, also called [identifier](Identifier "Identifier"); this name must be speaking to the reader - keep in mind that code is meant to be read by *human beings* (see [Code Best Practices - Variable format](Code_Best_Practices#variable-format-code-best-practices)).
 
 Once a proper name is found, it can be used to **declare** (or **initialise**) the variable:
 
@@ -122,11 +120,11 @@ its existence will be limited to it and its sub-structures - the variable does n
 |  |  |  |
 |  |  | [**_myVariable**] [spawn](spawn "spawn") { |
 |  |  |  | [hint](hint "hint") **TAG_GlobalVariable**; // works |
-|  |  |  | [hint](hint "hint") [str](str "str") _myVariable; // throws an ["undefined variable" error](Debugging_Techniques#Common_errors "Debugging Techniques"), |
+|  |  |  | [hint](hint "hint") [str](str "str") _myVariable; // throws an ["undefined variable" error](Debugging_Techniques#common-errors-debugging-techniques), |
 |  |  |  | // as **_myVariable** does **not** exist in this new script |
 |  |  |  | }; |
 |  |  |  |
-|  |  | // trying to use **_anotherVariable** here would result in an ["undefined variable" error](Debugging_Techniques#Common_errors "Debugging Techniques"), |
+|  |  | // trying to use **_anotherVariable** here would result in an ["undefined variable" error](Debugging_Techniques#common-errors-debugging-techniques), |
 |  |  | // **_anotherVariable** being only scoped in the [else](else "else") block. |
 |  |  |  |  |  |  |  |  | **END OF FILE** - **TAG_GlobalVariable** keeps on living in [missionNamespace](missionNamespace "missionNamespace") |
 

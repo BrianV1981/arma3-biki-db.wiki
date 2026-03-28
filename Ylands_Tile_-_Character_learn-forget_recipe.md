@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character learn-forget recipe](index "Ylands Tile - Character learn-forget recipe"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Learn Recipe(Player, Recipe)
 
-[![YlandsTile-527.png](/wikidata/images/6/65/YlandsTile-527.png)](offline_stub)
+[![YlandsTile-527.png](_wikidata_images_6_65_YlandsTile-527.png)](offline_stub)
 
 ```
 static learn(character: YCharacter, recipe: YEntityType): void;

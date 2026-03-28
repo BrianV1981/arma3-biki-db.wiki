@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Number](index "Ylands Tile category - Number"))
 
 # Number

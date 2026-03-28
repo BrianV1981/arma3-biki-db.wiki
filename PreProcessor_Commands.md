@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Scripting Topics](offline_stub "Category:Scripting Topics")
 
 The PreProcessor and the Config Parser allow to use macros in configs.
@@ -13,7 +11,7 @@ In Arma 3, preprocessor commands are **case-sensitive!**
 
 ## Parsing
 
-See [Config Parser](#Config_Parser) below:
+See [Config Parser](#config-parser) below:
 
 * **[Config.cpp](Config.cpp "Config.cpp")** - parsed when PBO is binarised.
   + [localize](localize "localize") cannot be used in macros, as it would hardcode string of current language instead of creating reference.
@@ -272,7 +270,7 @@ Copies the code from a target file and pastes it where #include directive is.
 Source directory is:
 
 * For any file without starting the include path with \ - the file's current directory
-* When starting with \ - the internal filesystem root (see [Addon Prefix](Arma_3__Creating_an_Addon#Addon_Prefix "Arma 3: Creating an Addon")) or the Game's working directory (only with [-filePatching](Arma_3__Startup_Parameters "Arma 3: Startup Parameters") enabled)
+* When starting with \ - the internal filesystem root (see [Addon Prefix](Arma_3__Creating_an_Addon#addon-prefix-arma-3-creating-an-addon)) or the Game's working directory (only with [-filePatching](Arma_3__Startup_Parameters "Arma 3: Startup Parameters") enabled)
 
 A path beginning can be defined as follow:
 
@@ -674,13 +672,13 @@ diag_captureFrame 1;
 
 ⚠
 
-* __EXEC and __EVAL **cannot** be used in preprocessor [Macros](#Macros), e.g **[#if](##if)**!
+* __EXEC and __EVAL **cannot** be used in preprocessor [Macros](#macros), e.g **[#if](#if)**!
 
 ⓘ
 
 * __EXEC and __EVAL can be used in configs (such as [config.cpp](config.cpp "config.cpp"), [Description.ext](Description.ext "Description.ext"), [RVMat](Rvmat_File_Format "Rvmat File Format") etc) but are not suitable for [SQF](SQF_Syntax "SQF Syntax") or [SQS](SQS_Syntax "SQS Syntax") scripts.
 * As they use [parsingNamespace](parsingNamespace "parsingNamespace"), both global and local variables set in __EXEC are available in __EVAL.
-* [parsingNamespace](parsingNamespace "parsingNamespace") can then be accessed through scripting; see the [__EXEC](#EXEC) example below.
+* [parsingNamespace](parsingNamespace "parsingNamespace") can then be accessed through scripting; see the [__EXEC](#exec) example below.
 
 ### __EXEC
 

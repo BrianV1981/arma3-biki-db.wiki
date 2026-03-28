@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntax](offline_stub "Category:Syntax")
 
 SQS Syntax (where SQS stands for Status Quo Script) was the main [syntax](Syntax "Syntax") in [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") and is still available (although considered obsolete) in later titles. It can only be used for [scripts](Script_File "Script File"), but not for [functions](Function "Function"), in the [Mission Editor](Mission_Editor "Mission Editor") or in addon config files. The newer script syntax is [SQF Syntax](SQF_Syntax "SQF Syntax").
@@ -43,11 +41,11 @@ There exist also special structures limited to SQS syntax, listed below.
 The tilde (~) symbol tells the script to wait X amount of seconds (see [sleep](sleep "sleep") in SQF):
 
 <hint> "3..."
-[~](SQS_Syntax#Tilde)1
+[~](SQS_Syntax#tilde)1
 <hint> "2..."
-[~](SQS_Syntax#Tilde)1
+[~](SQS_Syntax#tilde)1
 <hint> "1..."
-[~](SQS_Syntax#Tilde)1
+[~](SQS_Syntax#tilde)1
 <hint> "GO!"
 
 ### Label
@@ -55,8 +53,8 @@ The tilde (~) symbol tells the script to wait X amount of seconds (see [sleep](s
 Labels may be defined in the code by beginning a line with #, followed by the label's name (without spaces).
 The [goto](goto "goto") command can then be used at any point of the [script](Script_File "Script File") to jump to this label (and potentially create a loop).
 
-[#](SQS_Syntax#Label)Label1
-[~](SQS_Syntax#Tilde)1
+[#](SQS_Syntax#label)Label1
+[~](SQS_Syntax#tilde)1
 <hint> <format> ["a second has passed. time: %1", <round> <time>]
 <goto> "Label1"
 
@@ -66,13 +64,13 @@ A [Boolean](Boolean "Boolean") condition can be used in order to run code that i
 A conditional line must start with ?, followed by the condition and :, followed by one or more commands. Multiple commands are separated by commas (,) or semicolons (;).
 The conditional statement, like other statements, ends with the end of the line.
 
-[?](SQS_Syntax#Conditional) <alive> target [:](SQS_Syntax#Conditional) <hint> "target is alive, let's destroy it"; target <setDammage> 1
+[?](SQS_Syntax#conditional) <alive> target [:](SQS_Syntax#conditional) <hint> "target is alive, let's destroy it"; target <setDammage> 1
 
 ### @
 
 Much like the [waitUntil](waitUntil "waitUntil") statement in [SQF Syntax](SQF_Syntax "SQF Syntax"), @ will evaluate a certain condition, and the script will pause until @ returns [true](true "true").
 
-[@](SQS_Syntax#@)<not> <alive> target
+[@](SQS_Syntax#)<not> <alive> target
 
 ## Notes
 

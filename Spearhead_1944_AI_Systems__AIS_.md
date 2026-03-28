@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 The AI Tweaks system improves in various ways the AI behavior and their gameplay influence.
@@ -70,7 +68,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -80,7 +78,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -90,7 +88,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -100,7 +98,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -110,7 +108,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -120,7 +118,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -130,7 +128,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -140,7 +138,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -150,7 +148,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -160,7 +158,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [String](String "String")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<if> (SPE_AIS_cadetDifficulty) <then> {6} <else> {0}
 
@@ -170,7 +168,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -180,7 +178,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -190,7 +188,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -200,7 +198,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -210,7 +208,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -220,7 +218,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[EAST,WEST,GUER]
 
@@ -230,7 +228,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -240,7 +238,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [String](String "String")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[((<getObjectViewDistance> <select> 0) [+](_) 20),((<getObjectViewDistance> <select> 0) [+](_) 20),-1]
 
@@ -250,7 +248,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[120,240]
 
@@ -260,7 +258,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -270,7 +268,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -280,7 +278,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**5
 
@@ -290,7 +288,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**5
 
@@ -300,7 +298,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**2
 
@@ -310,7 +308,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**1
 
@@ -320,7 +318,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**10
 
@@ -330,7 +328,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -340,7 +338,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -350,7 +348,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -360,7 +358,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -370,7 +368,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -380,7 +378,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -390,7 +388,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -400,7 +398,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -410,7 +408,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[5,50,100]
 
@@ -420,7 +418,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**1
 
@@ -430,7 +428,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**1
 
@@ -440,7 +438,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**3.5
 
@@ -450,7 +448,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**300
 
@@ -460,7 +458,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**150
 
@@ -470,7 +468,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**150
 
@@ -480,7 +478,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**50
 
@@ -490,7 +488,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**3.5
 
@@ -500,7 +498,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[0,1168.36]
 
@@ -510,7 +508,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[500,500,500,500]
 
@@ -520,7 +518,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [String](String "String")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[!](__a)<isMultiplayer>
 
@@ -530,7 +528,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**10
 
@@ -540,7 +538,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -550,7 +548,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -560,7 +558,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**0
 
@@ -570,7 +568,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**100
 
@@ -580,7 +578,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -590,7 +588,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Side](Side "Side")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**GUER
 
@@ -600,7 +598,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**0.1
 
@@ -610,7 +608,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**1.5
 
@@ -620,7 +618,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[EAST,WEST,GUER,CIV]
 
@@ -630,7 +628,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[],[],[],[]]
 
@@ -640,7 +638,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[],[],[],[]]
 
@@ -650,7 +648,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[-1,0]
 
@@ -660,7 +658,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**60
 
@@ -670,7 +668,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**2
 
@@ -680,7 +678,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**1
 
@@ -690,7 +688,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**1
 
@@ -700,7 +698,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**3
 
@@ -710,7 +708,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[90,150,200]
 
@@ -720,7 +718,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**1
 
@@ -730,7 +728,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[<true>,<true>,<true>,<true>]
 
@@ -740,7 +738,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[<true>,<true>,<true>,<true>]
 
@@ -750,7 +748,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -760,7 +758,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -770,7 +768,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -780,7 +778,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -790,7 +788,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -800,7 +798,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -810,7 +808,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -820,7 +818,7 @@ Detailed documentation is found in the [Spearhead 1944](Spearhead_1944 "Spearhea
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[],[],[],[]]
 

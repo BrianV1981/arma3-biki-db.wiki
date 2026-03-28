@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")
 
 **Addons** are content additions to [Armed Assault](offline_stub "Category:ArmA: Armed Assault"). These **Addons** can take on many forms such *weapons, buildings, vehicles* to name a few, are developed and released by members of the [Armed Assault community](ArmA__Community "ArmA: Community") or by [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") themselves.

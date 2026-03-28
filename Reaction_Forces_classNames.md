@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Pages with broken file links](offline_stub "Category:Pages with broken file links")
 
 List of classNames for [Reaction Forces](Reaction_Forces "Reaction Forces") CDLC.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Event listener](index "Ylands Tutorial - Event listener"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Western Sahara](offline_stub "Category:Western Sahara")[Arma 3: CDLCs](offline_stub "Category:Arma 3: CDLCs")
 
 | [Arma 3 Creator DLCs](offline_stub "Category:Arma 3: CDLCs") | | | | | | |

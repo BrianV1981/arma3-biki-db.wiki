@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Doolittle](offline_stub "User:Doolittle")(Redirected from [Doolittle's Sandbox](index "Doolittle's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

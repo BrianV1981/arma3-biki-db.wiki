@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Logic label On Count Changed](index "Ylands Tile - Logic label On Count Changed"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

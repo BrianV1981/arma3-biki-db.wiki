@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Named Pipe](index "Arma 3 Named Pipe"))  
 
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")

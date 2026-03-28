@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Official Tools](offline_stub "Category:ArmA: Armed Assault: Official Tools")
 
-[![Silvador](/wikidata/images/8/8f/silvador.png)](offline_stub "Silvador")
+[![Silvador](_wikidata_images_8_8f_silvador.png)](offline_stub "Silvador")
 
 ### Basic information
 

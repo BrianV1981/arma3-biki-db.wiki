@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
 
 Marker mode is primarily used to place visual map icons and zones on the mission map.
@@ -7,26 +5,26 @@ Markers are only visible while the mission editor is in marker mode, but can sti
 To do so, hover the mouse cursor over a marker's position to display it is name.
 
 The second use of markers is to define a possible starting position for any number of objects.
-To do this, create a [group link](Mission_Editor#Groups "Mission Editor") between the marker and the object.
+To do this, create a [group link](Mission_Editor#groups-mission-editor) between the marker and the object.
 The object will begin the mission at any one of the markers it is grouped with or at it is original position, chosen at random.
 This offers another way to create some randomness in a mission, with more precise control compared to using the object's *Placement radius* option.
 
 Note that any marker used in this way will still be drawn on the mission map (although setting the axis sizes to 0 can be used to hide a marker).
 Markers can not be attached to objects. To create a map marker, double left click in empty space.
 
-* [![Arma: Cold War Assault](/wikidata/images/thumb/7/7d/OFP_editor_markers.jpg/120px-OFP_editor_markers.jpg)](File_OFP_editor_markers.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](_wikidata_images_thumb_7_7d_OFP_editor_markers.jpg_120px-OFP_editor_markers.jpg)](File_OFP_editor_markers.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![ArmA](/wikidata/images/thumb/e/e8/ArmA_editor_marker.jpg/120px-ArmA_editor_marker.jpg)](File_ArmA_editor_marker.jpg "ArmA")
+* [![ArmA](_wikidata_images_thumb_e_e8_ArmA_editor_marker.jpg_120px-ArmA_editor_marker.jpg)](File_ArmA_editor_marker.jpg "ArmA")
 
   [ArmA](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](/wikidata/images/thumb/c/cb/Arma2_editor_marker.jpg/120px-Arma2_editor_marker.jpg)](File_Arma2_editor_marker.jpg "Arma 2")
+* [![Arma 2](_wikidata_images_thumb_c_cb_Arma2_editor_marker.jpg_120px-Arma2_editor_marker.jpg)](File_Arma2_editor_marker.jpg "Arma 2")
 
   [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [![Take On Helicopters](/wikidata/images/thumb/0/05/tkoh_editor_markers.jpg/120px-tkoh_editor_markers.jpg)](File_tkoh_editor_markers.jpg "Take On Helicopters")
+* [![Take On Helicopters](_wikidata_images_thumb_0_05_tkoh_editor_markers.jpg_120px-tkoh_editor_markers.jpg)](File_tkoh_editor_markers.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](/wikidata/images/thumb/e/ef/Arma3_editor_marker.jpg/120px-Arma3_editor_marker.jpg)](File_Arma3_editor_marker.jpg "Arma 3")
+* [![Arma 3](_wikidata_images_thumb_e_ef_Arma3_editor_marker.jpg_120px-Arma3_editor_marker.jpg)](File_Arma3_editor_marker.jpg "Arma 3")
 
   [Arma 3](Category_Arma_3 "Category:Arma 3")
 
@@ -76,7 +74,7 @@ A marker can be rotated as with any object or trigger.
 Only *Icon* markers will use this text.
 It will be displayed in small colored font directly east of the marker, irrespective of the marker's angle.
 
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00") [1.00](Category_Introduced_with_Take_On_Helicopters_version_1.00 "Category:Introduced with Take On Helicopters version 1.00")
 
 ### Preview
 

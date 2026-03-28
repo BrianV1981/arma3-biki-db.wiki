@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Aussie Dave](offline_stub "User:Aussie Dave")(Redirected from [Aussie Dave's Sandbox](index "Aussie Dave's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

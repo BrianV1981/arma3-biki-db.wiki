@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [CfgBreathing Config Reference](index "CfgBreathing Config Reference"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
@@ -14,7 +12,7 @@ See [CfgVehicles Config Reference Introduction](CfgVehicles_Config_Reference "Cf
 
 #### coefSpeed
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 coefSpeed = 10;
@@ -24,7 +22,7 @@ coefSpeed = 10;
 
 #### inhaleDuration
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 inhaleDuration = 1.5;
@@ -34,7 +32,7 @@ inhaleDuration = 1.5;
 
 #### maxHoldTime
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 maxHoldTime = 8;
@@ -44,7 +42,7 @@ maxHoldTime = 8;
 
 #### outOfBreathCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 outOfBreathCoef = 5;

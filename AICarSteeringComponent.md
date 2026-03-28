@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [AICarSteeringComponent](index "AICarSteeringComponent"))  
 
 Category: [Arma 3: Vehicle Configuration](Category_Arma_3__Vehicle_Configuration "Category:Arma 3: Vehicle Configuration")

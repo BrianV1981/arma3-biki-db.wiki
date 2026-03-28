@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Particle Effects](index "Arma 3 Particle Effects"))  
 
 Category: [Particle System](offline_stub "Category:Particle System")
@@ -14,7 +12,7 @@ There are two ways how to define particle effect in Arma 3 - script and config. 
 
 ⓘ
 
-**Scripted Effects** technology (which is possible to create and edit on-the-fly) is older and already documentated (see the [See also](#See_also) part).
+**Scripted Effects** technology (which is possible to create and edit on-the-fly) is older and already documentated (see the [See also](#see-also) part).
 
 ### Config
 
@@ -46,7 +44,7 @@ class ComplexEffect
 ⓘ
 
 Parameters simulation, type, qualityLevel, enabled, smokeGenMinDist, smokeGenMaxDist, smokeSizeCoef and smokeIntervalCoef are used everytime.
-Using other parameters depends on calling of the effect (see [Calling of effect](Arma_3__Particle_Effects#Calling_of_effect "Arma 3: Particle Effects")).
+Using other parameters depends on calling of the effect (see [Calling of effect](Arma_3__Particle_Effects#calling-of-effect-arma-3-particle-effects)).
 
 #### Definition of part-effect
 
@@ -137,7 +135,7 @@ class SomeClass
 ⓘ
 
 * Ascent/descent of a particle is affected by ratio between particle's density (**weight**/**volume**) and density of air (it's 1.275 kg/m3 in Arma 2/Arma 3).
-* Parameters ending with "Coef" are used only in some effects, see info about [Config parameters](Arma_3__Particle_Effects#Config_parameters "Arma 3: Particle Effects").
+* Parameters ending with "Coef" are used only in some effects, see info about [Config parameters](Arma_3__Particle_Effects#config-parameters-arma-3-particle-effects).
 * Only 3D particles (`particleType = "SpaceObject"`) can use materials.
 * You can use single frame in middle of line on texture as texture of particle. Just set `particleFSLoop = 0` and `animationSpeed[] = { 1000 }`, then parameter **particleFSFrameCount** is number of frame in given line.
 
@@ -200,10 +198,10 @@ Particles have a significant impact on performance and this helps to get better 
 
 **Parameters:**
 
-* smokeGenMinDist - *defined in [Definition of complex effect](Arma_3__Particle_Effects#Definition_of_complex_effect "Arma 3: Particle Effects"), default values in config class CfgDefaultSettings*
-* smokeGenMaxDist - *defined in [Definition of complex effect](Arma_3__Particle_Effects#Definition_of_complex_effect "Arma 3: Particle Effects"), default values in config class CfgDefaultSettings*
-* smokeSizeCoef - *defined in [Definition of complex effect](Arma_3__Particle_Effects#Definition_of_complex_effect "Arma 3: Particle Effects"), default values in config class CfgDefaultSettings*
-* smokeIntervalCoef - *defined in [Definition of complex effect](Arma_3__Particle_Effects#Definition_of_complex_effect "Arma 3: Particle Effects"), default values in config class CfgDefaultSettings*
+* smokeGenMinDist - *defined in [Definition of complex effect](Arma_3__Particle_Effects#definition-of-complex-effect-arma-3-particle-effects), default values in config class CfgDefaultSettings*
+* smokeGenMaxDist - *defined in [Definition of complex effect](Arma_3__Particle_Effects#definition-of-complex-effect-arma-3-particle-effects), default values in config class CfgDefaultSettings*
+* smokeSizeCoef - *defined in [Definition of complex effect](Arma_3__Particle_Effects#definition-of-complex-effect-arma-3-particle-effects), default values in config class CfgDefaultSettings*
+* smokeIntervalCoef - *defined in [Definition of complex effect](Arma_3__Particle_Effects#definition-of-complex-effect-arma-3-particle-effects), default values in config class CfgDefaultSettings*
 * dist - *distance between camera and particle emitter, cut to interval <smokeGenMinDist, smokeGenMaxDist>*
 * currentZoom - *zoom currently used*
 * smokeZoomCoef - *defined in config class CfgDefaultSettings*
@@ -254,15 +252,15 @@ There are two types of emitter when you call an effect via config parameter.
 The type of emitter is specified in the engine for each parameter and behaviour of each emitter type is different:
 
 * **constant emitter** (CE)
-  + variables used in [definition of part-effect](Arma_3__Particle_Effects#Definition_of_part-effect "Arma 3: Particle Effects") are evaluated when the emitter is created - they are the same during its entire life
-  + parameters ending with "Coef" in [definition of part-effect](Arma_3__Particle_Effects#Definition_of_part-effect "Arma 3: Particle Effects") are NOT evaluated
+  + variables used in [definition of part-effect](Arma_3__Particle_Effects#definition-of-part-effect-arma-3-particle-effects) are evaluated when the emitter is created - they are the same during its entire life
+  + parameters ending with "Coef" in [definition of part-effect](Arma_3__Particle_Effects#definition-of-part-effect-arma-3-particle-effects) are NOT evaluated
 * **real-time emitter** (RE)
-  + variables in [definition of part-effect](Arma_3__Particle_Effects#Definition_of_part-effect "Arma 3: Particle Effects") are evaluated for each single particle
+  + variables in [definition of part-effect](Arma_3__Particle_Effects#definition-of-part-effect-arma-3-particle-effects) are evaluated for each single particle
 
     ⓘ
 
     If more than one particle are created in a single frame, variables are the same for all these particles.
-  + parameters ending with "Coef" in [definition of part-effect](Arma_3__Particle_Effects#Definition_of_part-effect "Arma 3: Particle Effects") ARE evaluated
+  + parameters ending with "Coef" in [definition of part-effect](Arma_3__Particle_Effects#definition-of-part-effect-arma-3-particle-effects) ARE evaluated
 
 See the [list of config parameters](Arma_3__Particle_Effects__Config_Parameters "Arma 3: Particle Effects: Config Parameters") for more information.
 

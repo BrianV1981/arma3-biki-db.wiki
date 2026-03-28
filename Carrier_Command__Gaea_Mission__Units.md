@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Carrier Command: Gaea Mission](offline_stub "Category:Carrier Command: Gaea Mission")
 
 ## Carrier
@@ -17,8 +15,8 @@ In the Carrier Command Gaea Mission Campaign the Walrus is the most important un
 
 ### Upgrades
 
-* see the [List of weapons - Walrus](Carrier_Command__Gaea_Mission__List_of_weapons#Walrus "Carrier Command: Gaea Mission: List of weapons")
-* see the [List of supports - Walrus](Carrier_Command__Gaea_Mission__List_of_supports#Walrus "Carrier Command: Gaea Mission: List of supports")
+* see the [List of weapons - Walrus](Carrier_Command__Gaea_Mission__List_of_weapons#walrus-carrier-command-gaea-mission-list-of-weapons)
+* see the [List of supports - Walrus](Carrier_Command__Gaea_Mission__List_of_supports#walrus-carrier-command-gaea-mission-list-of-supports)
 
 It can mount a variety of weapons, making it an universal combat vehicle. Hacking and regeneration capsules can be also eqipped, so it is the vehicle of choice for taking or rebuilding a Command center on an island.
 It can also transport solders when necessary.
@@ -29,12 +27,12 @@ The AI of a walrus is poor at navigating in a rough terrain and in . Sometimes i
 
 ## Manta
 
-The MANTA (Multi-role Aircraft for Nautical Tactical Assault) is an aerial survey craft which has been adapted with weapon capabilities to fight in battle. [[1]](#cite_note-1)
+The MANTA (Multi-role Aircraft for Nautical Tactical Assault) is an aerial survey craft which has been adapted with weapon capabilities to fight in battle. [[1]](#cite-note-1)
 
 ### Upgrades
 
-* see the [List of weapons - Manta](Carrier_Command__Gaea_Mission__List_of_weapons#Manta "Carrier Command: Gaea Mission: List of weapons")
-* see the [List of supports - Manta](Carrier_Command__Gaea_Mission__List_of_supports#Manta "Carrier Command: Gaea Mission: List of supports")
+* see the [List of weapons - Manta](Carrier_Command__Gaea_Mission__List_of_weapons#manta-carrier-command-gaea-mission-list-of-weapons)
+* see the [List of supports - Manta](Carrier_Command__Gaea_Mission__List_of_supports#manta-carrier-command-gaea-mission-list-of-supports)
 
 Weapons range from a humble double machinegun to a . Manta can be also equipped with rockets, strong bombs or a flares.
 
@@ -79,7 +77,7 @@ lasergunner
 
 equipped with a laser gun
 
-1. [↑](#cite_ref-1) <http://www.carriercommand.com/game/units/manta/>
+1. [↑](#cite-ref-1) <http://www.carriercommand.com/game/units/manta/>
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Carrier_Command:_Gaea_Mission:_Units&oldid=341584>"
 

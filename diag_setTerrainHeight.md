@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 Hover & click on the images for description
@@ -15,7 +13,7 @@ Description:
 
     [![](/wikidata/images/thumb/3/33/A3_diag_setTerrainHeight.png/350px-A3_diag_setTerrainHeight.png)](offline_stub)
 
-    See [Example 1](#Example_1) for the code
+    See [Example 1](#example-1) for the code
 
     ⚠
 

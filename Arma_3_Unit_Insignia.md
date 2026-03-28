@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Unit Insignia](index "Arma 3 Unit Insignia"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![](/wikidata/images/thumb/0/03/a3_insignia.png/300px-a3_insignia.png)](offline_stub)
+[![](_wikidata_images_thumb_0_03_a3_insignia.png_300px-a3_insignia.png)](offline_stub)
 
 [AAF soldier with *TFAegis* insignia](https://twitter.com/KarelMoricky/status/469814986471403520)
 
@@ -20,25 +18,25 @@ The game contains several predefined insignias. You can preview them in-game in 
 
 | Image | Code | Name | Introduced with |
 | --- | --- | --- | --- |
-| [111thID ca.png](offline_stub) | [[this](Magic_Variables#this_2), "111thID"] <call> <BIS_fnc_setUnitInsignia>; | 111th Infantry Division | [Arma 3](offline_stub "Arma 3") |
-| [TFAegis ca.png](offline_stub) | [[this](Magic_Variables#this_2), "TFAegis"] <call> <BIS_fnc_setUnitInsignia>; | Task Force Aegis | [Arma 3](offline_stub "Arma 3") |
-| [gryffinRegiment ca.png](offline_stub) | [[this](Magic_Variables#this_2), "GryffinRegiment"] <call> <BIS_fnc_setUnitInsignia>; | Griffin Regiment | [Arma 3](offline_stub "Arma 3") |
-| [curator ca.png](offline_stub) | [[this](Magic_Variables#this_2), "Curator"] <call> <BIS_fnc_setUnitInsignia>; | Zeus | [Arma 3](offline_stub "Arma 3") |
-| [bi ca.png](offline_stub) | [[this](Magic_Variables#this_2), "BI"] <call> <BIS_fnc_setUnitInsignia>; | Bohemia Interactive | [Arma 3](offline_stub "Arma 3") |
-| [manw ca.png](offline_stub) | [[this](Magic_Variables#this_2), "MANW"] <call> <BIS_fnc_setUnitInsignia>; | Make Arma Not War | [Arma 3](offline_stub "Arma 3") |
-| [CTRG15 ca.png](offline_stub) | [[this](Magic_Variables#this_2), "CTRG15"] <call> <BIS_fnc_setUnitInsignia>; | CTRG 15 - NATO | [apex icon ca.png](Arma_3_Apex "Arma 3 Apex") |
-| [CTRG14 ca.png](offline_stub) | [[this](Magic_Variables#this_2), "CTRG14"] <call> <BIS_fnc_setUnitInsignia>; | CTRG 14 - NATO | [apex icon ca.png](Arma_3_Apex "Arma 3 Apex") |
-| [CTRG ca.png](offline_stub) | [[this](Magic_Variables#this_2), "CTRG"] <call> <BIS_fnc_setUnitInsignia>; | CTRG | [apex icon ca.png](Arma_3_Apex "Arma 3 Apex") |
-| [Jets ID ca.png](offline_stub) | [[this](Magic_Variables#this_2), "Jets_ID"] <call> <BIS_fnc_setUnitInsignia>; | Carrier Strike Group 14 | [jets icon ca.png](Arma_3_Jets "Arma 3 Jets") |
-| [CombatPatrol ca.png](offline_stub) | [[this](Magic_Variables#this_2), "CombatPatrol"] <call> <BIS_fnc_setUnitInsignia>; | Combat Patrol | [malden icon ca.png](Arma_3_Malden "Arma 3 Malden") |
-| [IDAP ca.png](offline_stub) | [[this](Magic_Variables#this_2), "IDAP"] <call> <BIS_fnc_setUnitInsignia>; | IDAP | [orange icon ca.png](Arma_3_Laws_of_War "Arma 3 Laws of War") |
-| [AAF 3rdRegiment ca.png](offline_stub) | [[this](Magic_Variables#this_2), "AAF_3rdRegiment"] <call> <BIS_fnc_setUnitInsignia>; | AAF 3rd Support Regiment | [orange icon ca.png](Arma_3_Laws_of_War "Arma 3 Laws of War") |
-| [CSAT ScimitarRegiment ca.png](offline_stub) | [[this](Magic_Variables#this_2), "CSAT_ScimitarRegiment"] <call> <BIS_fnc_setUnitInsignia>; | Scimitar Regiment | [tacops icon ca.png](Arma_3_Tac-Ops_Mission_Pack "Arma 3 Tac-Ops Mission Pack") |
-| [AAF 1stRegiment ca.png](offline_stub) | [[this](Magic_Variables#this_2), "AAF_1stRegiment"] <call> <BIS_fnc_setUnitInsignia>; | 1st Regiment | [tank icon ca.png](Arma_3_Tanks "Arma 3 Tanks") |
-| [EAF 5thRegiment ca.png](offline_stub) | [[this](Magic_Variables#this_2), "EAF_5thRegiment"] <call> <BIS_fnc_setUnitInsignia>; | 5th Regiment | [enoch icon ca.png](Arma_3_Contact "Arma 3 Contact") |
-| [EnochJointTraining ca.png](offline_stub) | [[this](Magic_Variables#this_2), "EnochJointTraining"] <call> <BIS_fnc_setUnitInsignia>; | Exercise Electron | [enoch icon ca.png](Arma_3_Contact "Arma 3 Contact") |
-| [Spetsnaz ca.png](offline_stub) | [[this](Magic_Variables#this_2), "Spetsnaz223rdDetachment"] <call> <BIS_fnc_setUnitInsignia>; | Spetsnaz 223rd Special Purpose Detachment | [enoch icon ca.png](Arma_3_Contact "Arma 3 Contact") |
-| [Astra ca.png](offline_stub) | [[this](Magic_Variables#this_2), "Astra"] <call> <BIS_fnc_setUnitInsignia>; | Astra | [enoch icon ca.png](Arma_3_Contact "Arma 3 Contact") |
+| [111thID ca.png](offline_stub) | [[this](Magic_Variables#this-2), "111thID"] <call> <BIS_fnc_setUnitInsignia>; | 111th Infantry Division | [Arma 3](offline_stub "Arma 3") |
+| [TFAegis ca.png](offline_stub) | [[this](Magic_Variables#this-2), "TFAegis"] <call> <BIS_fnc_setUnitInsignia>; | Task Force Aegis | [Arma 3](offline_stub "Arma 3") |
+| [gryffinRegiment ca.png](offline_stub) | [[this](Magic_Variables#this-2), "GryffinRegiment"] <call> <BIS_fnc_setUnitInsignia>; | Griffin Regiment | [Arma 3](offline_stub "Arma 3") |
+| [curator ca.png](offline_stub) | [[this](Magic_Variables#this-2), "Curator"] <call> <BIS_fnc_setUnitInsignia>; | Zeus | [Arma 3](offline_stub "Arma 3") |
+| [bi ca.png](offline_stub) | [[this](Magic_Variables#this-2), "BI"] <call> <BIS_fnc_setUnitInsignia>; | Bohemia Interactive | [Arma 3](offline_stub "Arma 3") |
+| [manw ca.png](offline_stub) | [[this](Magic_Variables#this-2), "MANW"] <call> <BIS_fnc_setUnitInsignia>; | Make Arma Not War | [Arma 3](offline_stub "Arma 3") |
+| [CTRG15 ca.png](offline_stub) | [[this](Magic_Variables#this-2), "CTRG15"] <call> <BIS_fnc_setUnitInsignia>; | CTRG 15 - NATO | [apex icon ca.png](Arma_3_Apex "Arma 3 Apex") |
+| [CTRG14 ca.png](offline_stub) | [[this](Magic_Variables#this-2), "CTRG14"] <call> <BIS_fnc_setUnitInsignia>; | CTRG 14 - NATO | [apex icon ca.png](Arma_3_Apex "Arma 3 Apex") |
+| [CTRG ca.png](offline_stub) | [[this](Magic_Variables#this-2), "CTRG"] <call> <BIS_fnc_setUnitInsignia>; | CTRG | [apex icon ca.png](Arma_3_Apex "Arma 3 Apex") |
+| [Jets ID ca.png](offline_stub) | [[this](Magic_Variables#this-2), "Jets_ID"] <call> <BIS_fnc_setUnitInsignia>; | Carrier Strike Group 14 | [jets icon ca.png](Arma_3_Jets "Arma 3 Jets") |
+| [CombatPatrol ca.png](offline_stub) | [[this](Magic_Variables#this-2), "CombatPatrol"] <call> <BIS_fnc_setUnitInsignia>; | Combat Patrol | [malden icon ca.png](Arma_3_Malden "Arma 3 Malden") |
+| [IDAP ca.png](offline_stub) | [[this](Magic_Variables#this-2), "IDAP"] <call> <BIS_fnc_setUnitInsignia>; | IDAP | [orange icon ca.png](Arma_3_Laws_of_War "Arma 3 Laws of War") |
+| [AAF 3rdRegiment ca.png](offline_stub) | [[this](Magic_Variables#this-2), "AAF_3rdRegiment"] <call> <BIS_fnc_setUnitInsignia>; | AAF 3rd Support Regiment | [orange icon ca.png](Arma_3_Laws_of_War "Arma 3 Laws of War") |
+| [CSAT ScimitarRegiment ca.png](offline_stub) | [[this](Magic_Variables#this-2), "CSAT_ScimitarRegiment"] <call> <BIS_fnc_setUnitInsignia>; | Scimitar Regiment | [tacops icon ca.png](Arma_3_Tac-Ops_Mission_Pack "Arma 3 Tac-Ops Mission Pack") |
+| [AAF 1stRegiment ca.png](offline_stub) | [[this](Magic_Variables#this-2), "AAF_1stRegiment"] <call> <BIS_fnc_setUnitInsignia>; | 1st Regiment | [tank icon ca.png](Arma_3_Tanks "Arma 3 Tanks") |
+| [EAF 5thRegiment ca.png](offline_stub) | [[this](Magic_Variables#this-2), "EAF_5thRegiment"] <call> <BIS_fnc_setUnitInsignia>; | 5th Regiment | [enoch icon ca.png](Arma_3_Contact "Arma 3 Contact") |
+| [EnochJointTraining ca.png](offline_stub) | [[this](Magic_Variables#this-2), "EnochJointTraining"] <call> <BIS_fnc_setUnitInsignia>; | Exercise Electron | [enoch icon ca.png](Arma_3_Contact "Arma 3 Contact") |
+| [Spetsnaz ca.png](offline_stub) | [[this](Magic_Variables#this-2), "Spetsnaz223rdDetachment"] <call> <BIS_fnc_setUnitInsignia>; | Spetsnaz 223rd Special Purpose Detachment | [enoch icon ca.png](Arma_3_Contact "Arma 3 Contact") |
+| [Astra ca.png](offline_stub) | [[this](Magic_Variables#this-2), "Astra"] <call> <BIS_fnc_setUnitInsignia>; | Astra | [enoch icon ca.png](Arma_3_Contact "Arma 3 Contact") |
 
 ## Configuration
 

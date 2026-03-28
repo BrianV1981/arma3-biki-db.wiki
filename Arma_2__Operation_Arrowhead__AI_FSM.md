@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [AI](offline_stub "Category:AI")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 Summary page to gather community knowledge about the exposed AI FSM and the modification possibilities.

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 Hover & click on the images for description
 
 ⚠
 
-Only available in [Development](Arma_3__Steam_Branches#Arma_3 "Arma 3: Steam Branches") branch(es) until its release with Arma 3 patch **v2.22**.
+Only available in [Development](Arma_3__Steam_Branches#arma-3-arma-3-steam-branches) branch(es) until its release with Arma 3 patch **v2.22**.
 
 ### Description
 

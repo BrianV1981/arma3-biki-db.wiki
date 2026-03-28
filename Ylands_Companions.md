@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Companions](index "Ylands Companions"))
 
 Companions are tamed animals that travel with you on your voyages in the Exploration mode. They can be summoned at any time in the Radial menu.

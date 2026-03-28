@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: CDLCs](offline_stub "Category:Arma 3: CDLCs")[Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 # Substitute Files

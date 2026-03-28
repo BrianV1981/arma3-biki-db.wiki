@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Drop Event](index "Ylands Tile - On Drop Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Drop
 
-[![YlandsTile-441.png](/wikidata/images/2/29/YlandsTile-441.png)](offline_stub)
+[![YlandsTile-441.png](_wikidata_images_2_29_YlandsTile-441.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when **entity** is dropped from inventory.
 
 ## On Drop
 
-[![YlandsTile-442.png](/wikidata/images/6/6c/YlandsTile-442.png)](offline_stub)
+[![YlandsTile-442.png](_wikidata_images_6_6c_YlandsTile-442.png)](offline_stub)
 
 ### Availability
 

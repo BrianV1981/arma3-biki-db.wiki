@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [X-ray](offline_stub "User:X-ray")(Redirected from [X-ray's Sandbox](index "X-ray's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

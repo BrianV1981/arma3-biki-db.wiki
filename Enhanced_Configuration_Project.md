@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
 # Enhanced Configuration Project (ECP)
@@ -135,7 +133,7 @@ In this section we'll try to credit everyone who have contributed for the ECP.
 
 ### Videos
 
-[![Alt text](/wikidata/images/thumb/d/de/ECP_logo_vid_low_res.jpg/251px-ECP_logo_vid_low_res.jpg)](http://www.youtube.com/watch?v=wffNRzJhkbs "Youtube")
+[![Alt text](_wikidata_images_thumb_d_de_ECP_logo_vid_low_res.jpg_251px-ECP_logo_vid_low_res.jpg)](http://www.youtube.com/watch?v=wffNRzJhkbs "Youtube")
 
 ### Review
 

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.02") [1.02](offline_stub "Category:Introduced with Arma 3 version 1.02")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.02") [1.02](offline_stub "Category:Introduced with Arma 3 version 1.02")
 
 Hover & click on the images for description
 
@@ -23,7 +21,7 @@ Syntax:
 
 Parameters:
 :   type: [String](String "String") - "MusicStart" or "MusicStop"
-:   function: [String](String "String") - script to be executed. Passes params array 0: class name of the sound in [CfgMusic](Description.ext#Music "Description.ext"), 1: event handler id
+:   function: [String](String "String") - script to be executed. Passes params array 0: class name of the sound in [CfgMusic](Description.ext#music-descriptionext), 1: event handler id
 
 Return Value:
 :   [Number](Number "Number") - id of the event handler

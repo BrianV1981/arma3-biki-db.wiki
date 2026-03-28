@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Acebanner.jpg](/wikidata/images/b/bf/Acebanner.jpg)](File_Acebanner.jpg)
+[![Acebanner.jpg](_wikidata_images_b_bf_Acebanner.jpg)](File_Acebanner.jpg)
 
 ## General
 
@@ -133,6 +131,6 @@ Create a game logic and add the following to it is init line.
 
 ### How do I add items to a unit's rucksack?
 
-See the [ACE Features section on Rucksacks](ACE_Features#Rucksack_System "ACE Features").
+See the [ACE Features section on Rucksacks](ACE_Features#rucksack-system-ace-features).
 
 Retrieved from "<https://community.bistudio.com/wiki?title=ACE_FAQ&oldid=349846>"

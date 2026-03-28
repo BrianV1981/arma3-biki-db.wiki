@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [EPJArmored Sheep's Sandbox](index "EPJArmored Sheep's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

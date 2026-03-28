@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Salisan](offline_stub "User:Salisan")(Redirected from [Salisan's Sandbox](index "Salisan's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

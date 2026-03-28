@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array index of](index "Ylands Tile - Array index of"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

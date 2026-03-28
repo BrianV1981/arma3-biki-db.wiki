@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller - get key action](index "Ylands Tile - Controller - get key action"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

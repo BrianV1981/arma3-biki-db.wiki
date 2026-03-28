@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Addon Editing](offline_stub "Category:ArmA: Armed Assault: Addon Editing")[Particle System](offline_stub "Category:Particle System")
 
 Shape names that can be used in conjunction with particle commands (e.g. [drop](drop "drop")).

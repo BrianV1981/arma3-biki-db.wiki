@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Dedicated Server](index "Arma 3 Dedicated Server"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
@@ -8,7 +6,7 @@ Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Tutorials](offline_st
 | --- | --- |
 | [Arma 2](offline_stub "Arma 2")  For Arma 2/Arma 2:OA, see [Arma 2: Dedicated Server](Arma_2__Dedicated_Server "Arma 2: Dedicated Server"). | ⓘ  For other titles, see [Dedicated Server](Dedicated_Server "Dedicated Server"). |
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/200px-Arma_3_logo_black.png)](offline_stub)
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_200px-Arma_3_logo_black.png)](offline_stub)
 
 This page contains useful information on how to install and configure an Arma 3 server and includes step by step guides of the install process. Also information on how to configure and run a server.
 The majority of directories and paths are customisable, however those defined are all consistent with the tutorial instructions.
@@ -20,7 +18,7 @@ Much of the tutorial here was created using [this forum guide](https://forums.bo
 About steamCMD utility: if you are using it on a dedicated host to install and update Arma 3 dedicated server, it is a good practice to create a separate steam account for that.
 Arma 3 Dedicated server package is available for free (does not require regular Arma 3 to be purchased).
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
 
 ## Simple Setup
 
@@ -68,8 +66,8 @@ The following instructions will guide you through setting up one Arma 3 server o
    * D:\Games\Arma3\A3Files
 3. Download [steamcmd.exe](https://developer.valvesoftware.com/wiki/SteamCMD) and save it to your targetted Steam install directory (E.g D:\Apps\Steam)
 4. Run the steamcmd.exe. (This will download and install the required steam files to your custom steam directory)
-5. Create an [Arma3server_steamcmd_example.cmd](#Arma3server_steamcmd_example.cmd) file and save it to D:\Games\Arma3\A3Files
-6. Run the [Arma3server_steamcmd_example.cmd](#Arma3server_steamcmd_example.cmd) file
+5. Create an [Arma3server_steamcmd_example.cmd](#arma3server-steamcmd-examplecmd) file and save it to D:\Games\Arma3\A3Files
+6. Run the [Arma3server_steamcmd_example.cmd](#arma3server-steamcmd-examplecmd) file
 7. Just after logging into Steam, the console window will hang and ask for a validation key
    * Steam will have automatically sent you an email with this validation code, which you then need to input at the command prompt
    * The Update console window should then continue to run and install Arma 3 ((DEV or STABLE) version to the target directory as defined in the .cmd file) eg (D:\Games\Arma3\A3Master)
@@ -81,7 +79,7 @@ The following instructions will guide you through setting up one Arma 3 server o
    * -world=empty
      + so it looks something similar to the following
      + "D:\Games\Arma3\A3Master\arma3server.exe" **"-profiles=D:\Games\Arma3\A3Master" -port=2302 -config=CONFIG_server.cfg -world=empty**
-10. Setup the [Port Forwarding](#Port_Forwarding) in your firewall and/or router accordingly, also doesn't seems like implemented in some routers Port Trigger feature works with Arma 3 Server (tested with ASUS RT-N66U)
+10. Setup the [Port Forwarding](#port-forwarding) in your firewall and/or router accordingly, also doesn't seems like implemented in some routers Port Trigger feature works with Arma 3 Server (tested with ASUS RT-N66U)
 11. Make sure you have:
     * Network Discovery enabled for your network type (the setting can be found in [Control Panel\Network and Internet\Network and Sharing Center\Advanced sharing settings]. If you have problem with its state reset on the interface reopen, check if all of the required for this feature services are running: DNS Client, Function Discovery Resource Publication, SSDP Discovery, UPnP Device Host; this makes the server accessible from internet
     * Windows Media Player Network Sharing Service enabled (makes server joinable) ;
@@ -92,7 +90,7 @@ I can say it is not related to: Windows services, Windows network settings, netw
 
 Device Host:
 (note: Changes to the above 2 settings require Arma relaunch to be applied, as for server same for client machines;)
-Create a simple Notepad document called "[CONFIG_server.cfg](#CONFIG_server.cfg)" and save it to the root folder of your Arma 3 install on the server D:\Games\Arma3\A3Master
+Create a simple Notepad document called "[CONFIG_server.cfg](#config-servercfg)" and save it to the root folder of your Arma 3 install on the server D:\Games\Arma3\A3Master
 
 1. Start up your shortcut, check the server runs. (You will see a console pop up in your desktop after a few seconds)
 2. Close the console window down, then you will need to edit the following files which will have been automatically created
@@ -100,7 +98,7 @@ Create a simple Notepad document called "[CONFIG_server.cfg](#CONFIG_server.cfg)
    * D:\Games\Arma3\A3Master\Users\Administrator\Arma3.cfg
 3. Restart the server
 4. Start up your client Arma3.exe (Running the same branch as the server, (eg Stable or DEV) and you should then be able to see your server in the server browser (Filters are available to reduce the server list)
-5. Login to your server using the password you defined in [CONFIG_server.cfg](#CONFIG_server.cfg) by pressing `/` to open the chat window and then type #login *ADMINPASSWORD* followed by `Return ↵`.
+5. Login to your server using the password you defined in [CONFIG_server.cfg](#config-servercfg) by pressing `/` to open the chat window and then type #login *ADMINPASSWORD* followed by `Return ↵`.
 
    ⚠
 
@@ -396,7 +394,7 @@ and leave at least **100** ports between the next 3rd server set, etc.
 #### NAT traversal
 
 UPnP allows you to automatically create port forwarding on your router to bypass NAT (UPnP enabled routers are required).
-The functionality can be easily enabled in server config as described in the [server.cfg](Arma_3__Server_Config_File#Server_Options "Arma 3: Server Config File") page.
+The functionality can be easily enabled in server config as described in the [server.cfg](Arma_3__Server_Config_File#server-options-arma-3-server-config-file) page.
 
 ### Configuring for stable or Dev branch
 
@@ -477,12 +475,12 @@ As may times as you have space for
 This uses 1 master install folder and has renamed arma3server.exe's in sub folders of the master
 see THIS POST for more detailed information
 
-**Pros** (Compared to [Method 1](#Method_1))
+**Pros** (Compared to [Method 1](#method-1))
 
 * Uses less space than Method 1
 * Updating will be easier
 
-**Cons** (Compared to [Method 1](#Method_1))
+**Cons** (Compared to [Method 1](#method-1))
 
 * Not very robust
 * Shares MPMissions folders with all the other exe's (Will create a very cluttered MpMissions folder and allows admins to select addon required missions for a mod this server instance isn't running
@@ -495,14 +493,14 @@ This is a hybrid of method 1, in that it is essentially a "Virtual" copy of the 
 the difference being that many folders are [symlinked](https://en.wikipedia.org/wiki/Symbolic_link) to the initial Master directory
 symlink GUI:
 
-**Pros** (Compared to [Method 1](#Method_1))
+**Pros** (Compared to [Method 1](#method-1))
 
 * Uses less drive space (As you wont have multiple copies of the addons folder)
 * Allows for unique MpMissions folder if desired
 * Allows for unique "keys" folder if desired
 * Updating will be easier
 
-**Cons** (Compared to [Method 1](#Method_1))
+**Cons** (Compared to [Method 1](#method-1))
 
 * Requires more effort to initially create the symlinks and directories
 * Will not allow you to run separate instances of different branches of the game at the same time, (E.g Dev or Stable)
@@ -519,7 +517,7 @@ mods # folder where you keep your mods
 arma3server
 ...
 
-Instead of copying the folders as directed in (Compared to [Method 1](#Method_1)), run the following commands:
+Instead of copying the folders as directed in (Compared to [Method 1](#method-1)), run the following commands:
 
 ```
 cd ~/game_servers/
@@ -835,8 +833,8 @@ Especially these channels:
 
 ## See Also
 
-* [Server Options](Arma_3__Startup_Parameters#Server_Options "Arma 3: Startup Parameters")
-* [Battleye's RCON](BattlEye#RCon "BattlEye")
+* [Server Options](Arma_3__Startup_Parameters#server-options-arma-3-startup-parameters)
+* [Battleye's RCON](BattlEye#rcon-battleye)
 * [Arma 3: Headless Client](Arma_3__Headless_Client "Arma 3: Headless Client")
 * [Multiplayer Server Commands](Multiplayer_Server_Commands "Multiplayer Server Commands")
 * [Armed Assault Server Configuration](ArmA__Armed_Assault__Server_configuration "ArmA: Armed Assault: Server configuration")

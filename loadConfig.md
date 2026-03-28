@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 Hover & click on the images for description
@@ -11,8 +9,8 @@ Description:
 
     ⚠
 
-    * Config loading can be very slow; the config should only be loaded once and cached, e.g in a [HashMap](HashMap "HashMap") of File Path → Config pairs (see [Example 3](#Example_3)).
-    * It is advised to store the generated config in a variable, otherwise it will get destroyed if it is not being referenced directly (see [Example 2](#Example_2)).
+    * Config loading can be very slow; the config should only be loaded once and cached, e.g in a [HashMap](HashMap "HashMap") of File Path → Config pairs (see [Example 3](#example-3)).
+    * It is advised to store the generated config in a variable, otherwise it will get destroyed if it is not being referenced directly (see [Example 2](#example-2)).
 
 Groups:
 :   [Config](offline_stub "Category:Command Group: Config")

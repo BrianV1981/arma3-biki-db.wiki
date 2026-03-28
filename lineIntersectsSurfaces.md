@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -27,8 +25,8 @@ Syntax:
 :   lineIntersectsSurfaces [begPosASL, endPosASL, ignoreObj1, ignoreObj2, sortMode, maxResults, LOD1, LOD2, returnUnique]
 
 Parameters:
-:   begPosASL: [PositionASL](Position#PositionASL "Position") - virtual line start
-:   endPosASL: [PositionASL](Position#PositionASL "Position") - virtual line end
+:   begPosASL: [PositionASL](Position#positionasl-position) - virtual line start
+:   endPosASL: [PositionASL](Position#positionasl-position) - virtual line end
 :   ignoreObj1: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) first object to ignore
 :   ignoreObj2: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) second object to ignore
 :   sortMode: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) [true](true "true"): closest to furthest, [false](false "false"): furthest to closest
@@ -71,8 +69,8 @@ Syntax:
 Parameters:
 :   elementN: [Array](Array "Array") with [begPosASL, endPosASL, ignoreObj1, ignoreObj2, sortMode, maxResults, LOD1, LOD2, returnUnique]
 
-    * begPosASL: [PositionASL](Position#PositionASL "Position") - virtual line start
-    * endPosASL: [PositionASL](Position#PositionASL "Position") - virtual line end
+    * begPosASL: [PositionASL](Position#positionasl-position) - virtual line start
+    * endPosASL: [PositionASL](Position#positionasl-position) - virtual line end
     * ignoreObj1: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) first object to ignore
     * ignoreObj2: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) second object to ignore
     * sortMode: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) [true](true "true"): closest to furthest, [false](false "false"): furthest to closest
@@ -152,9 +150,9 @@ Example 4:
     <drawIcon3D> [
     "\a3\ui_f\data\gui\cfg\cursors\add_gs.paa",
     [0, 1, 0, 1],
-    <ASLToAGL> (<eyePos> (_enemies[#](a_hash_b)[_forEachIndex](Magic_Variables#forEachIndex))),
+    <ASLToAGL> (<eyePos> (_enemies[#](a_hash_b)[_forEachIndex](Magic_Variables#foreachindex))),
     0.5, 0.5, 0,
-    <str> (_enemies[#](a_hash_b)[_forEachIndex](Magic_Variables#forEachIndex))
+    <str> (_enemies[#](a_hash_b)[_forEachIndex](Magic_Variables#foreachindex))
     ];
     } <else> {
     <private> _firstIntersection [=](a___b) [_x](Magic_Variables#x)[#](a_hash_b)0;
@@ -164,7 +162,7 @@ Example 4:
     [1, 0, 0, 1],
     <ASLToAGL> (_firstIntersection[#](a_hash_b)0),
     0.5, 0.5, 0,
-    <str> (_enemies[#](a_hash_b)[_forEachIndex](Magic_Variables#forEachIndex)) [+](_) "- Blocked by " [+](_) <str> (_firstIntersection[#](a_hash_b)2)
+    <str> (_enemies[#](a_hash_b)[_forEachIndex](Magic_Variables#foreachindex)) [+](_) "- Blocked by " [+](_) <str> (_firstIntersection[#](a_hash_b)2)
     ];
     <drawLine3D> [
     <ASLToAGL> (<eyePos> <player>),

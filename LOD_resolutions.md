@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 In Arma 3 the following numbers are used to identify LODs by resolution:
 
 ⓘ

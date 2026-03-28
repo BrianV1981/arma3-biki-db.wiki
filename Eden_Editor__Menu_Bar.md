@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Interface](offline_stub "Category:Eden Editor: Interface")
 
 [![3den menubar.jpg](/wikidata/images/1/1b/3den_menubar.jpg)](offline_stub)
@@ -62,17 +60,17 @@ The **Menu Bar** is displayed at the top of the Workspace. It contains almost al
 
 | Option | Description |
 | --- | --- |
-| **General** | Open general [scenario attributes](Eden_Editor__Scenario_Attributes#General "Eden Editor: Scenario Attributes") |
-| **Environment** | Open environment [scenario attributes](Eden_Editor__Scenario_Attributes#Environment "Eden Editor: Scenario Attributes") |
-| **Multiplayer** | Open multiplayer [scenario attributes](Eden_Editor__Scenario_Attributes#Multiplayer "Eden Editor: Scenario Attributes") |
-| **Garbage Collection** | Open garbage collection [scenario attributes](Eden_Editor__Scenario_Attributes#Garbage_Collection "Eden Editor: Scenario Attributes") |
+| **General** | Open general [scenario attributes](Eden_Editor__Scenario_Attributes#general-eden-editor-scenario-attributes) |
+| **Environment** | Open environment [scenario attributes](Eden_Editor__Scenario_Attributes#environment-eden-editor-scenario-attributes) |
+| **Multiplayer** | Open multiplayer [scenario attributes](Eden_Editor__Scenario_Attributes#multiplayer-eden-editor-scenario-attributes) |
+| **Garbage Collection** | Open garbage collection [scenario attributes](Eden_Editor__Scenario_Attributes#garbage-collection-eden-editor-scenario-attributes) |
 
 ## Tools
 
 | Option | Description |
 | --- | --- |
 | **Debug Console** | Open [debug console](Arma_3__Debug_Console "Arma 3: Debug Console"). |
-| **Functions Viewer** | Open the [functions viewer](Arma_3__Functions_Library#Finding_a_Function "Arma 3: Functions Library"). |
+| **Functions Viewer** | Open the [functions viewer](Arma_3__Functions_Library#finding-a-function-arma-3-functions-library). |
 | **Config Viewer** | Open the config viewer. |
 
 ## Play

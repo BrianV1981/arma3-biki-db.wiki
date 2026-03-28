@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoint: FAQ")
 
 ## Alongside my mission score, sometimes there are red X's, sometimes there are studs that look like pearls and sometimes there are gold stars.
@@ -275,13 +273,13 @@ You should be able to find and download Ebud's Jungle Everon and Simonpro's Jung
 
 Yes, there are a few but if you're looking for an invincible god mode cheat - sorry - there isn't one. Besides, God doesn't cheat.
 
-The following cheats are built into OFP by BIS and do not trigger [FADE](Operation_Flashpoint__FAQ__Troubleshooting#I.27m_getting_a_message_.22Original_games_do_not_fade.22._What.27s_going_on_here.3F "Operation Flashpoint: FAQ: Troubleshooting"):
+The following cheats are built into OFP by BIS and do not trigger [FADE](Operation_Flashpoint__FAQ__Troubleshooting#i27m-getting-a-message-22original-games-do-not-fade22-what27s-going-on-here3f-operation-flashpoint-faq-troubleshooting):
 
 Hold the left SHIFT key and press the MINUS ("-") key on your keyboard's numeric keypad. Once you have done so, type in one of the following codes to activate the respective cheat:
 
-savegame - Type during gameplay. This will save your game's retry position. Each time you save your retry position, your previous retry position will be overwritten. For other alternatives to performing multiple saves, read [this FAQ item](Operation_Flashpoint__FAQ__SinglePlayer#Is_there_any_way_I_can_do_multiple_saves_during_a_single_mission.3F "Operation Flashpoint: FAQ: SinglePlayer").
+savegame - Type during gameplay. This will save your game's retry position. Each time you save your retry position, your previous retry position will be overwritten. For other alternatives to performing multiple saves, read [this FAQ item](Operation_Flashpoint__FAQ__SinglePlayer#is-there-any-way-i-can-do-multiple-saves-during-a-single-mission3f-operation-flashpoint-faq-singleplayer).
 
-endmission - Type during gameplay. This will let you end your mission before completion and, in a campaign, will let you continue to the next mission. All this comes [at a price](Operation_Flashpoint__FAQ__Campaigns__1985_Cold_War_Crisis#Can_I_skip_to_the_next_campaign_mission_without_completing_the_current_one.3F "Operation Flashpoint: FAQ: Campaigns: 1985 Cold War Crisis"), however.
+endmission - Type during gameplay. This will let you end your mission before completion and, in a campaign, will let you continue to the next mission. All this comes [at a price](Operation_Flashpoint__FAQ__Campaigns__1985_Cold_War_Crisis#can-i-skip-to-the-next-campaign-mission-without-completing-the-current-one3f-operation-flashpoint-faq-campaigns-1985-cold-war-crisis), however.
 
 campaign - Type during the main menu. This will display all the missions in a campaign and let you play them out of sequence as individual single player missions.
 
@@ -315,7 +313,7 @@ As another example, if you're playing the Red Hammer campaign, you'll find the W
 
 Open file WEAPONS.CFG with any text file editor, such as Windows NotePad. Inside you will find your weapons and ammo amounts when the mission started. Your primary weapon should be the one listed as "class Item0". Just change the weapons type and/or ammo count and save.
 
-For a full list of weapon and their matching ammo names, see [this FAQ item](Operation_Flashpoint__FAQ__Mission_Editing#Where_can_I_found_a_list_of_all_weapon_and_ammo_names.3F "Operation Flashpoint: FAQ: Mission Editing").
+For a full list of weapon and their matching ammo names, see [this FAQ item](Operation_Flashpoint__FAQ__Mission_Editing#where-can-i-found-a-list-of-all-weapon-and-ammo-names3f-operation-flashpoint-faq-mission-editing).
 
 After saving your changes to the WEAPONS.CFG file, go back to the paused mission and begin the mission again by clicking on REPLAY. This will cause the modified WEAPONS.CFG file to be read by OFP and be used in the mission.
 

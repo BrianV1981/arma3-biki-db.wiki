@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")[Arma 2](offline_stub "Category:Arma 2")[Arma 3](offline_stub "Category:Arma 3")
 
 High Dynamic Range Lighting (**HDR Lighting**) refers to all of the lighting values which are rendered in Armed Assault can consist of real world ranges.

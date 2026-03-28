@@ -1,10 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Operation Flashpoint: Cold War Crisis](index "Operation Flashpoint: Cold War Crisis"))
 
-[![OFP CWC Fcover.jpg](/wikidata/images/thumb/8/8e/OFP_CWC_Fcover.jpg/250px-OFP_CWC_Fcover.jpg)](offline_stub)
+[![OFP CWC Fcover.jpg](_wikidata_images_thumb_8_8e_OFP_CWC_Fcover.jpg_250px-OFP_CWC_Fcover.jpg)](offline_stub)
 
 Released: Jun 22, 2001  
 Latest version: [1.99 / Arma: Cold War Assault](Operation_Flashpoint__Upgrade_to_Arma__Cold_War_Assault "Operation Flashpoint: Upgrade to Arma: Cold War Assault")
@@ -16,7 +14,7 @@ Codemasters then produced and published an add-on campaign for the original titl
 Then in 2002, BI produced another version of the game (as an expansion pack) called [Operation Flashpoint: Resistance](offline_stub "Category:Operation Flashpoint: Resistance").
 Later, a "Game of the Year" (GOTY) edition was published by Codemasters, which included the two BI works, plus Codemasters' Red Hammer campaign.
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/250px-Logo_A0.png)](offline_stub)
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_250px-Logo_A0.png)](offline_stub)
 
 ⓘ
 
@@ -50,9 +48,9 @@ Cold War Crisis includes 41 missions contained in a file called 1985.pbo within 
 
 ### Gallery
 
-* [![OFP editor advanced.jpg](/wikidata/images/thumb/0/04/OFP_editor_advanced.jpg/160px-OFP_editor_advanced.jpg)](offline_stub)
-* [![ofp 1.jpg](/wikidata/images/thumb/7/75/ofp_1.jpg/160px-ofp_1.jpg)](offline_stub)
-* [![ofp 2.jpg](/wikidata/images/thumb/2/27/ofp_2.jpg/160px-ofp_2.jpg)](offline_stub)
+* [![OFP editor advanced.jpg](_wikidata_images_thumb_0_04_OFP_editor_advanced.jpg_160px-OFP_editor_advanced.jpg)](offline_stub)
+* [![ofp 1.jpg](_wikidata_images_thumb_7_75_ofp_1.jpg_160px-ofp_1.jpg)](offline_stub)
+* [![ofp 2.jpg](_wikidata_images_thumb_2_27_ofp_2.jpg_160px-ofp_2.jpg)](offline_stub)
 
 ### DLCs
 

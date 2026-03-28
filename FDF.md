@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [FDF](index "FDF"))  
 
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Total Conversions](offline_stub "Category:ArmA: Armed Assault: Total Conversions")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Show bubble](index "Ylands Tile - Show bubble"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

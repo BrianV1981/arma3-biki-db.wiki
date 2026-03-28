@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Is character online](index "Ylands Tile - Is character online"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Is Online(Player)
 
-[![YlandsTile-1154.png](/wikidata/images/7/7c/YlandsTile-1154.png)](offline_stub)
+[![YlandsTile-1154.png](_wikidata_images_7_7c_YlandsTile-1154.png)](offline_stub)
 
 ```
 static isOnline(player: YCharacter): boolean;

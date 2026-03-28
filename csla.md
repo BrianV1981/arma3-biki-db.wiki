@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [csla](index "csla"))  
 
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")

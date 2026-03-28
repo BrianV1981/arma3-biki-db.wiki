@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
@@ -28,7 +26,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [-filePatching](Arma_3__Startup_Parameters#Developer_Options "Arma 3: Startup Parameters")
+:   [-filePatching](Arma_3__Startup_Parameters#developer-options-arma-3-startup-parameters)
 
 ### Notes
 

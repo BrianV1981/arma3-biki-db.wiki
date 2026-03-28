@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Oyman](offline_stub "User:Oyman")(Redirected from [Oyman's Sandbox](index "Oyman's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

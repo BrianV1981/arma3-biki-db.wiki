@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [MX Maximus](offline_stub "User:MX Maximus")(Redirected from [MX Maximus's Sandbox](index "MX Maximus's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

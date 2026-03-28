@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character get-set resource](index "Ylands Tile - Character get-set resource"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Active Resources(Player)
 
-[![YlandsTile-1097.png](/wikidata/images/7/7d/YlandsTile-1097.png)](offline_stub)
+[![YlandsTile-1097.png](_wikidata_images_7_7d_YlandsTile-1097.png)](offline_stub)
 
 ```
 static getActive(player: YCharacter): YResource[];
@@ -32,7 +30,7 @@ Returns array of all active resources used by target player.
 
 ## Get Active Resources()
 
-[![YlandsTile-1217.png](/wikidata/images/f/fe/YlandsTile-1217.png)](offline_stub)
+[![YlandsTile-1217.png](_wikidata_images_f_fe_YlandsTile-1217.png)](offline_stub)
 
 ```
 static getActive(): YResource[];

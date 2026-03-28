@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Restart game](index "Ylands Tile - Restart game"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 Hover & click on the images for description
 
@@ -19,7 +17,7 @@ Groups:
 ### Syntax
 
 Syntax:
-:   [Custom Waypoint arguments](Custom_Waypoints#Function "Custom Waypoints"): [limitHeight, winchID, crewman, failCode, loadCode]
+:   [Custom Waypoint arguments](Custom_Waypoints#function-custom-waypoints): [limitHeight, winchID, crewman, failCode, loadCode]
 
 Parameters:
 :   limitHeight: [Number](Number "Number") - height tolerance from waypoint's height (default: 10m)

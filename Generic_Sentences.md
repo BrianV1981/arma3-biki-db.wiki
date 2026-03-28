@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 ## Usage

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 An [SQF](SQF_Syntax "SQF Syntax") [bytecode](https://en.wikipedia.org/wiki/Bytecode) is a file that contains the instructions to be executed in an SQF script.
@@ -46,7 +44,7 @@ To compile an SQF script into SQF Bytecode using Arma Script Compiler:
    ```
 
    * inputDirs: List of folders that should be searched for .sqf scripts. Search is performed recursively (sub-folders are searched as well)
-   * includePaths: list of paths that contain the [#included](PreProcessor_Commands#.23include "PreProcessor Commands") files into the scripts. This should be set the same as the P drive path P:\ to work correctly. If an external file is being [#included](PreProcessor_Commands#.23include "PreProcessor Commands") by the .sqf script, such as `#include "\a3\ui_f\hpp\definedikcodes.inc"`, you need to create that file on the P drive, such as: P:\a3\ui_f\hpp\definedikcodes.inc
+   * includePaths: list of paths that contain the [#included](PreProcessor_Commands#23include-preprocessor-commands) files into the scripts. This should be set the same as the P drive path P:\ to work correctly. If an external file is being [#included](PreProcessor_Commands#23include-preprocessor-commands) by the .sqf script, such as `#include "\a3\ui_f\hpp\definedikcodes.inc"`, you need to create that file on the P drive, such as: P:\a3\ui_f\hpp\definedikcodes.inc
    * outputDir: Set this the same as P drive if you want the .sqfc files to be created next to each .sqf file.
    * excludeList: List of folders to be excluded from searching.
    * workerThreads: How many threads will compile the scripts. Each thread will compile one file at a time

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")
 
 Rvmat files are the texture (material) files introduced with Armed Assault. Their syntax is similar to that of a [config file](Config.cpp_bin_File_Format "Config.cpp/bin File Format").
 
 ## Base Format
 
-The minimum construct of an rvmat file is as below; however, it is recommended to use [TexGen](#TexGen_Usage) as described below to save on uvTransform declarations.
+The minimum construct of an rvmat file is as below; however, it is recommended to use [TexGen](#texgen-usage) as described below to save on uvTransform declarations.
 
 ```
 // rgba values being replaced by the value of your choice

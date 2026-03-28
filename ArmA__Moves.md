@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Moves](index "ArmA: Moves"))  
 
 Category: [Moves](offline_stub "Category:Moves")

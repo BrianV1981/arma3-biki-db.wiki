@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Description:
 
     ⓘ
 
-    This command attempts to move the given [crew](crew "crew") member out before deleting it. Made especially for deleting dead crew members, as using conventional [deleteVehicle](deleteVehicle "deleteVehicle") leads to all sorts of bugs and ghost objects. While the argument is global, you should take extra steps and execute this where vehicle is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") as moving units out of the vehicle happens where vehicle is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") and you want this to always precede deletion.
+    This command attempts to move the given [crew](crew "crew") member out before deleting it. Made especially for deleting dead crew members, as using conventional [deleteVehicle](deleteVehicle "deleteVehicle") leads to all sorts of bugs and ghost objects. While the argument is global, you should take extra steps and execute this where vehicle is [local](Multiplayer_Scripting#locality-multiplayer-scripting) as moving units out of the vehicle happens where vehicle is [local](Multiplayer_Scripting#locality-multiplayer-scripting) and you want this to always precede deletion.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")
@@ -30,7 +28,7 @@ Parameters:
 Return Value:
 :   [Nothing](Nothing "Nothing")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### Alternative Syntax
 
@@ -61,7 +59,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   [createVehicleCrew](createVehicleCrew "createVehicleCrew") [moveInDriver](moveInDriver "moveInDriver") [moveInGunner](moveInGunner "moveInGunner") [moveInCommander](moveInCommander "moveInCommander") [moveInTurret](moveInTurret "moveInTurret") [moveInCargo](moveInCargo "moveInCargo")  [Deleted EH](Arma_3__Event_Handlers#Deleted "Arma 3: Event Handlers")
+:   [createVehicleCrew](createVehicleCrew "createVehicleCrew") [moveInDriver](moveInDriver "moveInDriver") [moveInGunner](moveInGunner "moveInGunner") [moveInCommander](moveInCommander "moveInCommander") [moveInTurret](moveInTurret "moveInTurret") [moveInCargo](moveInCargo "moveInCargo")  [Deleted EH](Arma_3__Event_Handlers#deleted-arma-3-event-handlers)
 
 ### Notes
 

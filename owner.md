@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   On server machine, returns the  [machine network ID](Multiplayer_Scripting#Machine_network_ID "Multiplayer Scripting") of the client to which the object is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting"). Otherwise returns 0. For use on clients [clientOwner](clientOwner "clientOwner") command is available. To find out the owner of a [Group](Group "Group"), use [groupOwner](groupOwner "groupOwner").
+:   On server machine, returns the  [machine network ID](Multiplayer_Scripting#machine-network-id-multiplayer-scripting) of the client to which the object is [local](Multiplayer_Scripting#locality-multiplayer-scripting). Otherwise returns 0. For use on clients [clientOwner](clientOwner "clientOwner") command is available. To find out the owner of a [Group](Group "Group"), use [groupOwner](groupOwner "groupOwner").
 
 Groups:
 :   [Multiplayer](offline_stub "Category:Command Group: Multiplayer")

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Play sound effect](index "Ylands Tile - Play sound effect"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Play Sound 2D(Player, Sound, Volume)
 
-[![YlandsTile-876.png](/wikidata/images/1/1f/YlandsTile-876.png)](offline_stub)
+[![YlandsTile-876.png](_wikidata_images_1_1f_YlandsTile-876.png)](offline_stub)
 
 ```
 static play2D(player: YCharacter, sound2D: YCustomMusic | YSound, Volume: number): void;
@@ -30,7 +28,7 @@ Plays a **2D sound** of a given **volume** for the target **player**.
 
 ## Play Sound 2D(Sound, Volume)
 
-[![YlandsTile-875.png](/wikidata/images/f/fb/YlandsTile-875.png)](offline_stub)
+[![YlandsTile-875.png](_wikidata_images_f_fb_YlandsTile-875.png)](offline_stub)
 
 ```
 static play2D(sound2D: YCustomMusic | YSound, volume: number): void;

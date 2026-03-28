@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Briefing](index "Arma 3 Briefing"))  
 
 Category: [Briefing](offline_stub "Category:Briefing")
 
-[![](/wikidata/images/thumb/7/74/A3_CreateTaskModule_Attributes.jpg/400px-A3_CreateTaskModule_Attributes.jpg)](offline_stub)
+[![](_wikidata_images_thumb_7_74_A3_CreateTaskModule_Attributes.jpg_400px-A3_CreateTaskModule_Attributes.jpg)](offline_stub)
 
 The create task module has many options to customize tasks
 
@@ -29,7 +27,7 @@ Make sure that your briefing and task texts are free from spelling errors. If in
 In Arma 3 briefings can be created either by using editor modules like the **Create Diary Module** or [scripting commands](offline_stub "Category:Command Group: Briefing").
 Furthermore, to create tasks, one can either use the **Create Task Module** or [scripting commands](offline_stub "Category:Command Group: Briefing") and [functions](offline_stub "Category:Function Group: Tasks").
 
-To find more information about how to create tasks see [Arma 3: Task Framework - Task Overhaul](Arma_3__Task_Framework#Task_Overhaul "Arma 3: Task Framework") or [Arma 3: Task Framework Tutorial](Arma_3__Task_Framework_Tutorial "Arma 3: Task Framework Tutorial").
+To find more information about how to create tasks see [Arma 3: Task Framework - Task Overhaul](Arma_3__Task_Framework#task-overhaul-arma-3-task-framework) or [Arma 3: Task Framework Tutorial](Arma_3__Task_Framework_Tutorial "Arma 3: Task Framework Tutorial").
 
 ### Formatting tags for tasks and briefings
 
@@ -43,7 +41,7 @@ There are many formatting tags that can be incorporated in the strings for tasks
 
 #### Example
 
-[![A3 Briefing Formatting Example.jpg](/wikidata/images/thumb/8/87/A3_Briefing_Formatting_Example.jpg/150px-A3_Briefing_Formatting_Example.jpg)](offline_stub)
+[![A3 Briefing Formatting Example.jpg](_wikidata_images_thumb_8_87_A3_Briefing_Formatting_Example.jpg_150px-A3_Briefing_Formatting_Example.jpg)](offline_stub)
 
 ```
 <img image='\A3\weapons_F\Rifles\Khaybar\Data\UI\gear_Khaybar_GL_X_CA.paa' width='300' height='200'/>

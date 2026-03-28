@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [ISVRaDa](offline_stub "User:ISVRaDa")(Redirected from [ISVRaDa's Sandbox](index "ISVRaDa's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

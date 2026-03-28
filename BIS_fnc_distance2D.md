@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -25,8 +23,8 @@ Syntax:
 :   [param1, param2] call BIS_fnc_distance2D
 
 Parameters:
-:   param1: [Object](Object "Object") or [Array](Array "Array") in format [Position](Position "Position") or [Position2D](Position#Introduction "Position")
-:   param2: [Object](Object "Object") or [Array](Array "Array") in format [Position](Position "Position") or [Position2D](Position#Introduction "Position")
+:   param1: [Object](Object "Object") or [Array](Array "Array") in format [Position](Position "Position") or [Position2D](Position#introduction-position)
+:   param2: [Object](Object "Object") or [Array](Array "Array") in format [Position](Position "Position") or [Position2D](Position#introduction-position)
 
 Return Value:
 :   [Number](Number "Number") - distance in meters or 1e10 if distance cannot be calculated

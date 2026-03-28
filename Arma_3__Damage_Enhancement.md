@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
 [Arma 3 Tanks](Arma_3_Tanks "Arma 3 Tanks") brought with it an overhaul, or rather enhancement of the vehicle damage model as part of the free platform upgrade.

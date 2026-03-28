@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
-[![Ffur.jpg](/wikidata/images/f/fa/Ffur.jpg)](offline_stub)
+[![Ffur.jpg](_wikidata_images_f_fa_Ffur.jpg)](offline_stub)
 
 The **FlashFX Units Replacement Pack** (FFUR) is a set of modifications for  [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") that aims to add realism to OFP and bring it into the 21st century. FFUR features many of the communities best modifications.
 

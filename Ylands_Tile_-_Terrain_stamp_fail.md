@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Terrain stamp fail](index "Ylands Tile - Terrain stamp fail"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

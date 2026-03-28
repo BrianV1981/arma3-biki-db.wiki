@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Vigilante's Sandbox](index "Vigilante's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Ylands](index "Ylands"))
 
 [![Ylands 3D Logo.png](/wikidata/images/thumb/f/ff/Ylands_3D_Logo.png/350px-Ylands_3D_Logo.png)](offline_stub)

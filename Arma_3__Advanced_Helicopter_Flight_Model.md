@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 This document relates to [Helicopter_Flight_Model_Config_(XML)](Helicopter_Flight_Model_Config__XML_ "Helicopter Flight Model Config (XML)")

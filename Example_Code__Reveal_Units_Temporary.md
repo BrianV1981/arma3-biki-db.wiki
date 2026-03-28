@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Example Code: Reveal Units Temporary](index "Example Code: Reveal Units Temporary"))  
 
 Category: [Example Code](offline_stub "Category:Example Code")
@@ -32,7 +30,7 @@ BOOLEAN - true
 "areaBorderTemp" <setMarkerSize> [_radius, _radius];
 "areaBorderTemp" <setMarkerBrush> "Border";
 {
-<private> _marker [=](a___b) <createMarker> [<format> ["tempMarker_%1", [_forEachIndex](Magic_Variables#forEachIndex)], [_x](Magic_Variables#x) <getPos> [_tolerance, <random> 360]];
+<private> _marker [=](a___b) <createMarker> [<format> ["tempMarker_%1", [_forEachIndex](Magic_Variables#foreachindex)], [_x](Magic_Variables#x) <getPos> [_tolerance, <random> 360]];
 _marker <setMarkerType> "o_unknown";
 _marker <setMarkerColor> "ColorUNKNOWN";
 _marker <setMarkerSize> [0.5, 0.5];

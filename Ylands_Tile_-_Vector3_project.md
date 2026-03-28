@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 project](index "Ylands Tile - Vector3 project"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Project(A, B)
 
-[![YlandsTile-154.png](/wikidata/images/d/de/YlandsTile-154.png)](offline_stub)
+[![YlandsTile-154.png](_wikidata_images_d_de_YlandsTile-154.png)](offline_stub)
 
 ```
 static project(a: YVector3, b: YVector3): YVector3;

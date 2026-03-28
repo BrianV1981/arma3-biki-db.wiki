@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![European Combat League](/wikidata/images/b/b6/eclbanner.jpg)](offline_stub "European Combat League")
+[![European Combat League](_wikidata_images_b_b6_eclbanner.jpg)](offline_stub "European Combat League")
 
 ### Our mission
 

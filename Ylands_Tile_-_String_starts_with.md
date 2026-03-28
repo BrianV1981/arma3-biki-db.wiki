@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String starts with](index "Ylands Tile - String starts with"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Starts With(Source, Text)
 
-[![YlandsTile-81.png](/wikidata/images/8/8c/YlandsTile-81.png)](offline_stub)
+[![YlandsTile-81.png](_wikidata_images_8_8c_YlandsTile-81.png)](offline_stub)
 
 ```
 startsWith(text: any): boolean;

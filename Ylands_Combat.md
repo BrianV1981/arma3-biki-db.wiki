@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Combat](index "Ylands Combat"))
 
 New version of Combat, includes light attack, heavy attack, block, jump attack and dodge.

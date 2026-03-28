@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Extinguish Entity Event](index "Ylands Tile - On Extinguish Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Extinguish
 
-[![YlandsTile-60.png](/wikidata/images/d/d7/YlandsTile-60.png)](offline_stub)
+[![YlandsTile-60.png](_wikidata_images_d_d7_YlandsTile-60.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called whenever a antity is extinquished.
 
 ## On Extinguish
 
-[![YlandsTile-370.png](/wikidata/images/1/10/YlandsTile-370.png)](offline_stub)
+[![YlandsTile-370.png](_wikidata_images_1_10_YlandsTile-370.png)](offline_stub)
 
 ### Availability
 

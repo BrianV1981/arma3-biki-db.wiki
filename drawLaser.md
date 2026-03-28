@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
 
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -10,7 +8,7 @@ Hover & click on the images for description
 
 Description:
 :   Draws a laserbeam and a lightpoint at the impact location of the laser.  
-    This command has to be executed every frame - see [Arma 3: Mission Event Handlers - Draw3D](Arma_3__Mission_Event_Handlers#Draw3D "Arma 3: Mission Event Handlers").  
+    This command has to be executed every frame - see [Arma 3: Mission Event Handlers - Draw3D](Arma_3__Mission_Event_Handlers#draw3d-arma-3-mission-event-handlers).  
     Lasers drawn with this command are subject to the same limitations as weapon attachment lasers. These limitations are defined in the CfgIRLaserSettings config class.
 
 Groups:
@@ -22,7 +20,7 @@ Syntax:
 :   drawLaser [position, direction, beamColor, dotColor, dotSize, beamThickness, beamMaxLength, isIR]
 
 Parameters:
-:   position: [PositionASL](Position#PositionASL "Position") - the laser's origin position
+:   position: [PositionASL](Position#positionasl-position) - the laser's origin position
 :   direction: [Array](Array "Array") of [Vector3D](Vector3D "Vector3D") - the laser's direction vector
 :   beamColor: [Color (RGB)](Color "Color") - laser beam color. The values can go way above the usual 0..1 range as they also act as emissivity brightness
 :   dotColor: [Color (RGB)](Color "Color") or [Empty Array](Array "Array") - impact dot color. Set to [] to use the same value as *beamColor*.
@@ -55,7 +53,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [drawIcon3D](drawIcon3D "drawIcon3D") [drawLine3D](drawLine3D "drawLine3D") [Arma 3: Mission Event Handlers - Draw3D](Arma_3__Mission_Event_Handlers#Draw3D "Arma 3: Mission Event Handlers")
+:   [drawIcon3D](drawIcon3D "drawIcon3D") [drawLine3D](drawLine3D "drawLine3D") [Arma 3: Mission Event Handlers - Draw3D](Arma_3__Mission_Event_Handlers#draw3d-arma-3-mission-event-handlers)
 
 ### Notes
 

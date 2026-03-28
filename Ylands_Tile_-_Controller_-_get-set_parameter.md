@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller - get-set parameter](index "Ylands Tile - Controller - get-set parameter"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Controller Parameter(Object, Variable)
 
-[![YlandsTile-1022.png](/wikidata/images/3/3a/YlandsTile-1022.png)](offline_stub)
+[![YlandsTile-1022.png](_wikidata_images_3_3a_YlandsTile-1022.png)](offline_stub)
 
 ```
 static getControllerParameterVariable(obj: YEntity | YLogic | YGroup, variableName: String): any;

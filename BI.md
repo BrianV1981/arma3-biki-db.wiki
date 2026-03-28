@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [BI](index "BI"))  
 
 Category: [Bohemia Interactive](offline_stub "Category:Bohemia Interactive")

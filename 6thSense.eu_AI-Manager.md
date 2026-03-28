@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addons](Category_ArmA__Armed_Assault__Addons "Category:ArmA: Armed Assault: Addons")
 
 by [6thSense.eu](6thSense.eu "6thSense.eu")
@@ -213,8 +211,8 @@ Have fun,
 
 #### Configuration
 
-* AI-M Configuration: SIX_AIM\c\cfg_AIM.sqf. [Help](6thSense.eu_AI-Manager#Help "6thSense.eu:AI-Manager") is further down below.
-* Zone Configuration: SIX_AIM\c\cfg_Zones.sqf. [Help](6thSense.eu_AI-Manager#Help "6thSense.eu:AI-Manager") is further down below.
+* AI-M Configuration: SIX_AIM\c\cfg_AIM.sqf. [Help](6thSense.eu_AI-Manager#help-6thsenseeuai-manager) is further down below.
+* Zone Configuration: SIX_AIM\c\cfg_Zones.sqf. [Help](6thSense.eu_AI-Manager#help-6thsenseeuai-manager) is further down below.
 * NAI Configuration: SIX_NAI\c\NAI_Settings.sqf. Help soon
 * Mission Configuration: init.sqf. Use BEGinner mission as reference. The ADVanced missions have more complicated scripting
 

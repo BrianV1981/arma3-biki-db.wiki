@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Player Connected](index "Ylands Tile - On Player Connected"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Player Connected
 
-[![YlandsTile-228.png](/wikidata/images/2/28/YlandsTile-228.png)](offline_stub)
+[![YlandsTile-228.png](_wikidata_images_2_28_YlandsTile-228.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when player connects to the server.
 
 ## On Player Connected
 
-[![YlandsTile-919.png](/wikidata/images/d/dc/YlandsTile-919.png)](offline_stub)
+[![YlandsTile-919.png](_wikidata_images_d_dc_YlandsTile-919.png)](offline_stub)
 
 ### Availability
 
@@ -30,7 +28,7 @@ Called when a player connects to the session.
 
 ## On Player Connected
 
-[![YlandsTile-1180.png](/wikidata/images/0/04/YlandsTile-1180.png)](offline_stub)
+[![YlandsTile-1180.png](_wikidata_images_0_04_YlandsTile-1180.png)](offline_stub)
 
 ### Availability
 

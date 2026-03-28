@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [My Shortcoming](offline_stub "User:My Shortcoming")(Redirected from [My Shortcoming's Sandbox](index "My Shortcoming's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

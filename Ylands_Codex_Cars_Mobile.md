@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Cars Mobile](index "Ylands Codex Cars Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

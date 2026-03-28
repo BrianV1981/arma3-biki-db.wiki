@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [SILENTWAR](index "SILENTWAR"))  
 
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
-[![silentwar mini1.png](/wikidata/images/c/c8/silentwar_mini1.png)](offline_stub)
+[![silentwar mini1.png](_wikidata_images_c_c8_silentwar_mini1.png)](offline_stub)
 
 SILENT WAR is a successor of [Silent War Mod](Silent_War_Mod "Silent War Mod") - a modification for [Operation Flashpoint (ARMA:CWA)](Operation_Flashpoint "Operation Flashpoint") which was under development in 2001 - 2006. The mod was never finished.
 
@@ -14,7 +12,7 @@ The project was revived by [RozekPoland](offline_stub "User:RozekPoland") in 201
 
 ## SILENT WAR UNIVERSE
 
-[![silentwar u mini1.png](/wikidata/images/3/3d/silentwar_u_mini1.png)](offline_stub)
+[![silentwar u mini1.png](_wikidata_images_3_3d_silentwar_u_mini1.png)](offline_stub)
 
 The new idea behind SILENT WAR has evolved into a universe (SILENT WAR UNIVERSE) of military conflicts that take place in different parts of the world. SILENT WAR consists of a number of projects that focus on a specific conflict. The conflicts will be shown with high fidelity by taking into account such elements as history, politics and culture. The base of the projects is the same - [OFP / ARMA:CWA](Operation_Flashpoint "Operation Flashpoint").
 
@@ -22,9 +20,9 @@ The new idea behind SILENT WAR has evolved into a universe (SILENT WAR UNIVERSE)
 
 ### Call of Bug River
 
-[![silentwar cobr mini1.png](/wikidata/images/8/8a/silentwar_cobr_mini1.png)](offline_stub)
+[![silentwar cobr mini1.png](_wikidata_images_8_8a_silentwar_cobr_mini1.png)](offline_stub)
 
-The first project of SILENT WAR is titled *Call of Bug River*. It is the successor of Silent War Mod revival project from 2010. The story sticks to [the original one](Silent_War_Mod#Introduction "Silent War Mod") (moved to 2005) from the unreleased mod. The story has been explained in [this video](https://www.youtube.com/watch?v=lCMSF_AWtZo) .
+The first project of SILENT WAR is titled *Call of Bug River*. It is the successor of Silent War Mod revival project from 2010. The story sticks to [the original one](Silent_War_Mod#introduction-silent-war-mod) (moved to 2005) from the unreleased mod. The story has been explained in [this video](https://www.youtube.com/watch?v=lCMSF_AWtZo) .
 
 "*It’s year 2005. After long winter and frosty spring comes sweltering summer. Floods, appearing each year in the whole Europe, don’t avoid Poland too. Vistula, Oder and other big rivers overflow. But the worst situation is on the east of the country, where additional factor assisting flood are heavy rains. They cause the Bug river – border river between Poland and Belarus – to change its line. The river "moves" to the west - to its old bed. And now part of Poland is under water. Journalists are joking about the fourth partition of Poland. But one rainy day, a group of Polish soldiers, removing the flood effects, have been attacked from the eastern side of Bug river, by unknown military forces.*"
 

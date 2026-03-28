@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Mission Editor: Synchronization](index "Mission Editor: Synchronization"))  
 
 Category: [2D Editor](offline_stub "Category:2D Editor")

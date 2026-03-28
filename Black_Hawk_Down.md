@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## **[*]======------BLACK HAWK DOWN MOD------======[*]**
 
 ---

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String length](index "Ylands Tile - String length"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Length
 
-[![YlandsTile-710-get.png](/wikidata/images/8/88/YlandsTile-710-get.png)](offline_stub)
+[![YlandsTile-710-get.png](_wikidata_images_8_88_YlandsTile-710-get.png)](offline_stub)
 
 ```
 get length(): number;

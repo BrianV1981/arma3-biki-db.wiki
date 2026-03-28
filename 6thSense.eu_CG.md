@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addon Configuration](Category_ArmA__Armed_Assault__Addon_Configuration "Category:ArmA: Armed Assault: Addon Configuration")
 
 by [6thSense.eu](6thSense.eu "6thSense.eu")

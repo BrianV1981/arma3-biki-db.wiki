@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Path global rotation-position](index "Ylands Tile - Path global rotation-position"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Global Rotation(Path, Distance)
 
-[![YlandsTile-776.png](/wikidata/images/c/cb/YlandsTile-776.png)](offline_stub)
+[![YlandsTile-776.png](_wikidata_images_c_cb_YlandsTile-776.png)](offline_stub)
 
 ```
 getGlobalRotation(distance: number): YVector3;

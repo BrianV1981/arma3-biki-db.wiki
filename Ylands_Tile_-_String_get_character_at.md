@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String get character at](index "Ylands Tile - String get character at"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

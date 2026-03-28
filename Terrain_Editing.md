@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Terrain Editing](offline_stub "Category:Operation Flashpoint: Terrain Editing")[ArmA: Armed Assault: Addon Editing](offline_stub "Category:ArmA: Armed Assault: Addon Editing")
 
 Terrain editing is a great way to add content to BI games. Creating a new terrain can take several months, it will also involve a great deal of knowledge about addons and modelling. Don't let this discourage you, many great maps are available created by fans from all around the world.

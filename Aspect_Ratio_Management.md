@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 
 The **Aspect Ratio** is the ratio of the pixel width of your display to the height of the display.

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 Hover & click on the images for description
 
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   CHECKPOINT [custom waypoint](Custom_Waypoints "Custom Waypoints").
-    Player has to reach waypoint position with certain precision (as opposed to normal [Move](Mission_Editor__Waypoints#Move "Mission Editor: Waypoints") waypoint, which became completed in around 500m).
+    Player has to reach waypoint position with certain precision (as opposed to normal [Move](Mission_Editor__Waypoints#move-mission-editor-waypoints) waypoint, which became completed in around 500m).
 
 Execution:
 :   **[spawn](spawn "spawn")**
@@ -19,7 +17,7 @@ Groups:
 ### Syntax
 
 Syntax:
-:   [Custom Waypoint arguments](Custom_Waypoints#Function "Custom Waypoints"): [posLimit]
+:   [Custom Waypoint arguments](Custom_Waypoints#function-custom-waypoints): [posLimit]
 
 Parameters:
 :   posLimit: [Code](Code "Code") - time in seconds unit is required to stay withing waypoint completion radius (default: -1)

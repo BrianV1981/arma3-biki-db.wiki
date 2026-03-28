@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Gonk](offline_stub "User:Gonk")(Redirected from [Gonk's Sandbox](index "Gonk's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

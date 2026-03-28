@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Terrains](offline_stub "Category:ArmA: Armed Assault: Terrains")
 
 [![](/wikidata/images/thumb/0/08/RMap.JPG/300px-RMap.JPG)](offline_stub)

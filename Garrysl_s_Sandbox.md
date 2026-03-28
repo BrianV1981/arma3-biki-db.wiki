@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Garrysl](offline_stub "User:Garrysl")(Redirected from [Garrysl's Sandbox](index "Garrysl's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

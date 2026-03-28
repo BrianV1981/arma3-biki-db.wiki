@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Armed Assault: Bug List-version xxx](index "Armed Assault: Bug List-version xxx"))
 
 ⚠

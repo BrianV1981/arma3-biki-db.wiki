@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Has entity storage](index "Ylands Tile - Has entity storage"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Has Storage(Entity, Storage)
 
-[![YlandsTile-164.png](/wikidata/images/c/cd/YlandsTile-164.png)](offline_stub)
+[![YlandsTile-164.png](_wikidata_images_c_cd_YlandsTile-164.png)](offline_stub)
 
 ```
 hasStorage(storage: YEntityStorage): boolean;

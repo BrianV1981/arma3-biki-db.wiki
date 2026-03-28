@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
 
-[![OFP RES Cover.jpg](/wikidata/images/thumb/e/ed/OFP_RES_Cover.jpg/250px-OFP_RES_Cover.jpg)](offline_stub)
+[![OFP RES Cover.jpg](_wikidata_images_thumb_e_ed_OFP_RES_Cover.jpg_250px-OFP_RES_Cover.jpg)](offline_stub)
 
 ### Introduction
 
@@ -16,10 +14,10 @@ The character of James Gastovski makes a return in this story. He and Troska ser
 
 ### Gallery
 
-* [![ofpr screenshot 1.jpg](/wikidata/images/thumb/1/18/ofpr_screenshot_1.jpg/160px-ofpr_screenshot_1.jpg)](offline_stub)
-* [![ofpr screenshot 2.jpg](/wikidata/images/thumb/a/ac/ofpr_screenshot_2.jpg/160px-ofpr_screenshot_2.jpg)](offline_stub)
-* [![ofpr screenshot 3.jpg](/wikidata/images/thumb/a/ae/ofpr_screenshot_3.jpg/160px-ofpr_screenshot_3.jpg)](offline_stub)
-* [![ofpr screenshot 4.jpg](/wikidata/images/thumb/8/87/ofpr_screenshot_4.jpg/160px-ofpr_screenshot_4.jpg)](offline_stub)
+* [![ofpr screenshot 1.jpg](_wikidata_images_thumb_1_18_ofpr_screenshot_1.jpg_160px-ofpr_screenshot_1.jpg)](offline_stub)
+* [![ofpr screenshot 2.jpg](_wikidata_images_thumb_a_ac_ofpr_screenshot_2.jpg_160px-ofpr_screenshot_2.jpg)](offline_stub)
+* [![ofpr screenshot 3.jpg](_wikidata_images_thumb_a_ae_ofpr_screenshot_3.jpg_160px-ofpr_screenshot_3.jpg)](offline_stub)
+* [![ofpr screenshot 4.jpg](_wikidata_images_thumb_8_87_ofpr_screenshot_4.jpg_160px-ofpr_screenshot_4.jpg)](offline_stub)
 
 ### Getting Started
 

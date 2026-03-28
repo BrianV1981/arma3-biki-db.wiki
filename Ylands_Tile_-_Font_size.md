@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Font size](index "Ylands Tile - Font size"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

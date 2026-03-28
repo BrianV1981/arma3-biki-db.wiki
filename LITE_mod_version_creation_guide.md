@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Texturing](offline_stub "Category:ArmA: Armed Assault: Texturing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma: Tutorials](offline_stub "Category:Arma: Tutorials")[ArmA: Armed Assault: Editing Tutorials](offline_stub "Category:ArmA: Armed Assault: Editing Tutorials")[Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
 This guide describes briefly the process to create a LITE version of a pbo.

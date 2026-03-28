@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - AI - Get-set agresivity distance](index "Ylands Tile - AI - Get-set agresivity distance"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Aggressivity Level Increase Factor
 
-[![YlandsTile-746-get.png](/wikidata/images/b/b7/YlandsTile-746-get.png)](offline_stub)
+[![YlandsTile-746-get.png](_wikidata_images_b_b7_YlandsTile-746-get.png)](offline_stub)
 
-[![YlandsTile-746-set.png](/wikidata/images/c/cd/YlandsTile-746-set.png)](offline_stub)
+[![YlandsTile-746-set.png](_wikidata_images_c_cd_YlandsTile-746-set.png)](offline_stub)
 
 ```
 get aggressivityLevelIncreaseFactor(): number;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntax](offline_stub "Category:Syntax")
 
 An **expression** is a piece of code that returns a value.

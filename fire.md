@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Description:
 
     ⓘ
 
-    Just like with [forceWeaponFire](forceWeaponFire "forceWeaponFire") it is possible to pass remote unit as argument, but this could be unreliable. Considering this command might need to be used in combination with [selectWeapon](selectWeapon "selectWeapon"), which takes only [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") arguments, it would make sense to execute the fire command where the unit is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") as well.
+    Just like with [forceWeaponFire](forceWeaponFire "forceWeaponFire") it is possible to pass remote unit as argument, but this could be unreliable. Considering this command might need to be used in combination with [selectWeapon](selectWeapon "selectWeapon"), which takes only [local](Multiplayer_Scripting#locality-multiplayer-scripting) arguments, it would make sense to execute the fire command where the unit is [local](Multiplayer_Scripting#locality-multiplayer-scripting) as well.
 
 Groups:
 :   [Unit Control](offline_stub "Category:Command Group: Unit Control")[Weapons](offline_stub "Category:Command Group: Weapons")
@@ -64,7 +62,7 @@ Example 4:
 ### Additional Information
 
 See also:
-:   [BIS_fnc_fire](BIS_fnc_fire "BIS fnc fire") [doFire](doFire "doFire") [commandFire](commandFire "commandFire") [canFire](canFire "canFire") [fireAtTarget](fireAtTarget "fireAtTarget") [forceWeaponFire](forceWeaponFire "forceWeaponFire") [commandArtilleryFire](commandArtilleryFire "commandArtilleryFire") [commandSuppressiveFire](commandSuppressiveFire "commandSuppressiveFire") [doArtilleryFire](doArtilleryFire "doArtilleryFire") [doSuppressiveFire](doSuppressiveFire "doSuppressiveFire") [isManualFire](isManualFire "isManualFire") [selectWeapon](selectWeapon "selectWeapon") [action ["UseWeapon"]](ArmA__Actions#USEWEAPON "ArmA: Actions") [Category:Weapons](offline_stub "Category:Weapons")
+:   [BIS_fnc_fire](BIS_fnc_fire "BIS fnc fire") [doFire](doFire "doFire") [commandFire](commandFire "commandFire") [canFire](canFire "canFire") [fireAtTarget](fireAtTarget "fireAtTarget") [forceWeaponFire](forceWeaponFire "forceWeaponFire") [commandArtilleryFire](commandArtilleryFire "commandArtilleryFire") [commandSuppressiveFire](commandSuppressiveFire "commandSuppressiveFire") [doArtilleryFire](doArtilleryFire "doArtilleryFire") [doSuppressiveFire](doSuppressiveFire "doSuppressiveFire") [isManualFire](isManualFire "isManualFire") [selectWeapon](selectWeapon "selectWeapon") [action ["UseWeapon"]](ArmA__Actions#useweapon-arma-actions) [Category:Weapons](offline_stub "Category:Weapons")
 
 ### Notes
 
@@ -80,7 +78,7 @@ See also:
 :   Posted on 2007-02-02
 
 [Ceeeb](offline_stub "User:Ceeeb")
-:   In **OFP v1.96**, when a [man](Operation_Flashpoint__CfgVehicles#Man_Class_Vehicles "Operation Flashpoint: CfgVehicles") class unit is given this command, he will aim up in the air before firing his weapon. This makes it rather useless if you want to make him shoot a target. It does work with vehicles, when the vehicle is first given a [doWatch](doWatch "doWatch") or [doTarget](doTarget "doTarget") command.
+:   In **OFP v1.96**, when a [man](Operation_Flashpoint__CfgVehicles#man-class-vehicles-operation-flashpoint-cfgvehicles) class unit is given this command, he will aim up in the air before firing his weapon. This makes it rather useless if you want to make him shoot a target. It does work with vehicles, when the vehicle is first given a [doWatch](doWatch "doWatch") or [doTarget](doTarget "doTarget") command.
 
 :   Posted on 2007-01-20
 
@@ -93,7 +91,7 @@ See also:
 :   To place a satchel (pipebomb) the syntax is:  
     **OFP**: unitname Fire ["put", "pipebomb"]  
     **ArmA**: unitname Fire ["pipebombmuzzle", "pipebombmuzzle", "pipebomb"];  
-    *The triggering is done via a "[TOUCHOFF](Armed_Assault__Actions_List#TOUCHOFF "Armed Assault: Actions List")" action.*
+    *The triggering is done via a "[TOUCHOFF](Armed_Assault__Actions_List#touchoff-armed-assault-actions-list)" action.*
 
 :   Posted on 2010-03-18
 
@@ -103,7 +101,7 @@ See also:
 :   Posted on 2010-11-24
 
 [Mikhail](offline_stub "User:Mikhail (page does not exist)")
-:   Command is broken - confirmed. Use action ["USEWEAPON"](ArmA__Actions#USEWEAPON "ArmA: Actions") instead.
+:   Command is broken - confirmed. Use action ["USEWEAPON"](ArmA__Actions#useweapon-arma-actions) instead.
     Place a game logic in the editor. Name it **MyGameLogic**.
     Use this code to make **unit1** fire his primaryweapon:
 

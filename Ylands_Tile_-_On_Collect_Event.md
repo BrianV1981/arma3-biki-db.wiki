@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Collect Event](index "Ylands Tile - On Collect Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Collect
 
-[![YlandsTile-363.png](/wikidata/images/6/6a/YlandsTile-363.png)](offline_stub)
+[![YlandsTile-363.png](_wikidata_images_6_6a_YlandsTile-363.png)](offline_stub)
 
 ### Availability
 
@@ -23,7 +21,7 @@ Called when a player **collects** resources from an **entity** s.a. Grass, Bush 
 
 ## On Collect
 
-[![YlandsTile-364.png](/wikidata/images/3/31/YlandsTile-364.png)](offline_stub)
+[![YlandsTile-364.png](_wikidata_images_3_31_YlandsTile-364.png)](offline_stub)
 
 ### Availability
 

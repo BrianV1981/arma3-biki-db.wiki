@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 The **Weather** module creates clouds in the sky around the player. This is often used for planes missions so you can go through some clouds.

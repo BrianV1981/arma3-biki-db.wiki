@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - AI - Get-set combat range](index "Ylands Tile - AI - Get-set combat range"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Combat Range
 
-[![YlandsTile-743-get.png](/wikidata/images/3/37/YlandsTile-743-get.png)](offline_stub)
+[![YlandsTile-743-get.png](_wikidata_images_3_37_YlandsTile-743-get.png)](offline_stub)
 
-[![YlandsTile-743-set.png](/wikidata/images/3/3a/YlandsTile-743-set.png)](offline_stub)
+[![YlandsTile-743-set.png](_wikidata_images_3_3a_YlandsTile-743-set.png)](offline_stub)
 
 ```
 get combatRange(): number;

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Banner biki.jpg](_wikidata_images_2_25_Banner_biki.jpg)](offline_stub)
 
-[![Banner biki.jpg](/wikidata/images/2/25/Banner_biki.jpg)](offline_stub)
-
-by the [OAC Project Team](OAC_Project#OAC_Project_Team "OAC:Project")
+by the [OAC Project Team](OAC_Project#oac-project-team-oacproject)
 
 ## Project info
 
@@ -183,9 +181,9 @@ mapping in different ways or add new mappings for yet missing OFP addons or MODs
 ### Subpage link overview
 
 * [I. Download and play](OAC_DownloadAndPlay "OAC:DownloadAndPlay")
-  + [Update OAC](OAC_DownloadAndPlay#Update_OAC "OAC:DownloadAndPlay")
-  + [Replacement addons](OAC_DownloadAndPlay#Replacement_addons "OAC:DownloadAndPlay")
-  + [Play OAC with CWR](OAC_DownloadAndPlay#Play_OAC_with_CWR "OAC:DownloadAndPlay")
+  + [Update OAC](OAC_DownloadAndPlay#update-oac-oacdownloadandplay)
+  + [Replacement addons](OAC_DownloadAndPlay#replacement-addons-oacdownloadandplay)
+  + [Play OAC with CWR](OAC_DownloadAndPlay#play-oac-with-cwr-oacdownloadandplay)
 * [II. Tell us about promotions](offline_stub "OAC:TellsUsAboutPromotions (page does not exist)")
 * [III. Where to post feedback](OAC_WhereToPostFeedback "OAC:WhereToPostFeedback")
 * [IV. Where to post bugs](OAC_WhereToPostBugs "OAC:WhereToPostBugs")
@@ -232,7 +230,7 @@ Add yourself if you want to contribute.
   + Yoma (Yoma Addon Sync developer)
 
 * Contact:
-  + Mail: [kju@dev-heaven.net](mailto:kju@dev-heaven.net)
+  + Mail: [kju@dev-heaven.net](mailto_kju_dev-heaven.net)
   + Account @ dev-heaven.net: *kju* (dead link)
   + *project page* (dead link)
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math pow](index "Ylands Tile - Math pow"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

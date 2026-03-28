@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
 
 | [Logo A0.png](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") Operation Flashpoint Soundtrack | [ofpr version.gif](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.75") [1.75](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.75") Operation Flashpoint: Resistance Soundtrack |

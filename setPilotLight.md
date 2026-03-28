@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Switches headlights of a vehicle on/off. Note that the vehicle has to be [local](Multiplayer_Scripting#Locality "Multiplayer Scripting"), for global variant use [Arma 3: Actions](Arma_3__Actions "Arma 3: Actions") "[LightOn](Arma_3_Actions#LightOn "Arma 3 Actions")"/"[LightOff](Arma_3_Actions#LightOff "Arma 3 Actions")"
+:   Switches headlights of a vehicle on/off. Note that the vehicle has to be [local](Multiplayer_Scripting#locality-multiplayer-scripting), for global variant use [Arma 3: Actions](Arma_3__Actions "Arma 3: Actions") "[LightOn](Arma_3_Actions#lighton-arma-3-actions)"/"[LightOff](Arma_3_Actions#lightoff-arma-3-actions)"
 
 Groups:
 :   [Lights](offline_stub "Category:Command Group: Lights")
@@ -48,9 +46,9 @@ See also:
 :   This command will not work when using [enableSimulation](enableSimulation "enableSimulation") FALSE before this command is executed. However collision lights still do using [setCollisionLight](setCollisionLight "setCollisionLight").
 
     // Workaround - Put in object init field
-    [this](Magic_Variables#this_2) setPilotLight <true>;
-    [this](Magic_Variables#this_2) <setCollisionLight> <true>;
-    [[this](Magic_Variables#this_2)] <spawn> {
+    [this](Magic_Variables#this-2) setPilotLight <true>;
+    [this](Magic_Variables#this-2) <setCollisionLight> <true>;
+    [[this](Magic_Variables#this-2)] <spawn> {
     <sleep> 0.001;
     ([_this](Magic_Variables#this) <select> 0) <enableSimulation> <false>;
     };

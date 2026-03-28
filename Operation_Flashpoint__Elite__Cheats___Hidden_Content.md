@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Elite](offline_stub "Category:Operation Flashpoint: Elite")
 
 ## Enemy units into the same vehicle

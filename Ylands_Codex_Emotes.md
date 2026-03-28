@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Emotes](index "Ylands Codex Emotes"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

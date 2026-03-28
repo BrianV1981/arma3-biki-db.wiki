@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -12,7 +10,7 @@ Description:
 :   From server machine, change the ownership of an object to a given client. Using command in an unintended way will log a message to .rpt file. To transfer ownership of all AI units in a group properly, use [setGroupOwner](setGroupOwner "setGroupOwner") instead.
 
 Problems:
-:   [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+:   [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
     Since Arma 3 v1.40, this command should not be used to transfer ownership of units with AI with the exception of [agents](agents "agents").
 
@@ -30,7 +28,7 @@ Syntax:
 
 Parameters:
 :   object: [Object](Object "Object") - object to transfer
-:   clientID: [Number](Number "Number") - the  [machine network ID](Multiplayer_Scripting#Machine_network_ID "Multiplayer Scripting") of the new [owner](owner "owner").
+:   clientID: [Number](Number "Number") - the  [machine network ID](Multiplayer_Scripting#machine-network-id-multiplayer-scripting) of the new [owner](owner "owner").
 
 Return Value:
 :   [Boolean](Boolean "Boolean") - returns [true](true "true") if ownership was successfully transferred, otherwise [false](false "false")
@@ -59,7 +57,7 @@ See also:
 [Demellion](offline_stub "User:Demellion")
 :   **NOTE**: There are some interesting behaviour about the specific owner digits like **0** **-2** and **2**:
 
-    1. Any mission objects (generated from SQM) initially have **0** owner state, but it is not [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") to ANYONE (0) like it is expected to be, but actually only to a SERVER (2). You can't make any object owner to be 0 once it was changed.
+    1. Any mission objects (generated from SQM) initially have **0** owner state, but it is not [local](Multiplayer_Scripting#locality-multiplayer-scripting) to ANYONE (0) like it is expected to be, but actually only to a SERVER (2). You can't make any object owner to be 0 once it was changed.
     2. Trying to change ownership to any negative digit will always result in attempt to transfer ownership to SERVER (2). Once it is unit (non-agent) it will fail and revert* to initial ownership.
     3. *Changing ownership of a unit (non-agent) actually gives a result for a brief time after this action is performed. What actually happens next - ownership is getting reverted with a message to RPT of a server. This can be seen by reading results of (owner _object) in really fast cycle.
 

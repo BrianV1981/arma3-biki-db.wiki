@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Public Data](offline_stub "Category:Public Data")
 
 ## Description

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Remove array](index "Ylands Tile - Remove array"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Remove(Array, Object)
 
-[![YlandsTile-788.png](/wikidata/images/5/50/YlandsTile-788.png)](offline_stub)
+[![YlandsTile-788.png](_wikidata_images_5_50_YlandsTile-788.png)](offline_stub)
 
 ```
 static remove(array: any[], object: any): void;
@@ -32,7 +30,7 @@ Allows to **remove** selected **object** from **array**.
 
 ## Remove(Array, Object)
 
-[![YlandsTile-1149.png](/wikidata/images/0/02/YlandsTile-1149.png)](offline_stub)
+[![YlandsTile-1149.png](_wikidata_images_0_02_YlandsTile-1149.png)](offline_stub)
 
 ```
 static remove(array: any[], object: any[]): void;

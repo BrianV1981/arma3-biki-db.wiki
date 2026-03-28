@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Timer type literal](index "Ylands Tile - Timer type literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Timer Type Literal
 
-[![YlandsTile-291.png](/wikidata/images/e/e5/YlandsTile-291.png)](offline_stub)
+[![YlandsTile-291.png](_wikidata_images_e_e5_YlandsTile-291.png)](offline_stub)
 
 ### Availability
 

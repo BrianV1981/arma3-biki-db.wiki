@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 literal](index "Ylands Tile - Vector3 literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Vector3 Literal
 
-[![YlandsTile-11.png](/wikidata/images/2/27/YlandsTile-11.png)](offline_stub)
+[![YlandsTile-11.png](_wikidata_images_2_27_YlandsTile-11.png)](offline_stub)
 
 ### Availability
 

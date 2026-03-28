@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Countermeasures](index "Arma 3 Countermeasures"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
@@ -14,8 +12,8 @@ Ground vehicles with Incoming Missile Detection ability use the same SENS displa
 
 |  |  |  |
 | --- | --- | --- |
-| [Different types of targets on the radar](offline_stub "Different types of targets on the radar") | Player's vehicle is being locked by an enemy | ammo [weaponLockSystem](A3_Targeting_config_reference#weaponLockSystem "A3 Targeting config reference") *matches*  vehicle [lockDetectionSystem](A3_Targeting_config_reference#lockDetectionSystem "A3 Targeting config reference") |
-| [Different types of targets on the radar](offline_stub "Different types of targets on the radar") | A guided munition is homing on the player's vehicle | ammo [weaponLockSystem](A3_Targeting_config_reference#weaponLockSystem "A3 Targeting config reference") *matches*  vehicle [incomingMissileDetectionSystem](A3_Targeting_config_reference#incomingMissileDetectionSystem "A3 Targeting config reference") |
+| [Different types of targets on the radar](offline_stub "Different types of targets on the radar") | Player's vehicle is being locked by an enemy | ammo [weaponLockSystem](A3_Targeting_config_reference#weaponlocksystem-a3-targeting-config-reference) *matches*  vehicle [lockDetectionSystem](A3_Targeting_config_reference#lockdetectionsystem-a3-targeting-config-reference) |
+| [Different types of targets on the radar](offline_stub "Different types of targets on the radar") | A guided munition is homing on the player's vehicle | ammo [weaponLockSystem](A3_Targeting_config_reference#weaponlocksystem-a3-targeting-config-reference) *matches*  vehicle [incomingMissileDetectionSystem](A3_Targeting_config_reference#incomingmissiledetectionsystem-a3-targeting-config-reference) |
 
 ## Configuration
 
@@ -25,7 +23,7 @@ BI uses the following convention
 
 |  | ammo | ammo (countermeasure) | weapon | vehicle | |
 | --- | --- | --- | --- | --- | --- |
-| System | [weaponLockSystem](A3_Targeting_config_reference#weaponLockSystem "A3 Targeting config reference") | [weaponLockSystem](A3_Targeting_config_reference#weaponLockSystem "A3 Targeting config reference") | [weaponLockSystem](A3_Targeting_config_reference#weaponLockSystem_2 "A3 Targeting config reference") | [lockDetectionSystem](A3_Targeting_config_reference#lockDetectionSystem "A3 Targeting config reference") | [incomingMissileDetectionSystem](A3_Targeting_config_reference#incomingMissileDetectionSystem "A3 Targeting config reference") |
+| System | [weaponLockSystem](A3_Targeting_config_reference#weaponlocksystem-a3-targeting-config-reference) | [weaponLockSystem](A3_Targeting_config_reference#weaponlocksystem-a3-targeting-config-reference) | [weaponLockSystem](A3_Targeting_config_reference#weaponlocksystem-2-a3-targeting-config-reference) | [lockDetectionSystem](A3_Targeting_config_reference#lockdetectionsystem-a3-targeting-config-reference) | [incomingMissileDetectionSystem](A3_Targeting_config_reference#incomingmissiledetectionsystem-a3-targeting-config-reference) |
 | 0 - N/A | Checked | Checked | Checked | Checked | Checked |
 | 1 - Visual | Checked | Checked | Checked | Unchecked | Unchecked |
 | 2 - IR | Checked | Checked | Checked | Unchecked | Unchecked |

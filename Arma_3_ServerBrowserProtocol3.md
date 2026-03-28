@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 ServerBrowserProtocol3](index "Arma 3 ServerBrowserProtocol3"))  
 
 Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
 [STEAMWORKSquery](Arma_3__STEAMWORKSquery "Arma 3: STEAMWORKSquery") Server Browser Protocol
 
-[![WMSBPv3 02.png](/wikidata/images/c/c7/WMSBPv3_02.png)](offline_stub)
+[![WMSBPv3 02.png](_wikidata_images_c_c7_WMSBPv3_02.png)](offline_stub)
 
 ### DLC Flags
 

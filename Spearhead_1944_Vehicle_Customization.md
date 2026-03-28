@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 The [Spearhead 1944](Spearhead_1944 "Spearhead 1944") Vehicle Customization Menu was first introduced in the scenario **Panzerkampfwagen**. In order to add the feature to your scenario follow the steps on this page.
@@ -16,13 +14,13 @@ In addition to that, each vehicle can have a custom *Vehicle Description* displa
 
 Lastly, each vehicle will have a *Vehicle Strength*. This value is calculated from the vehicles config *cost* property and set into relation of all vehicles that can be selected.
 
-* [![spe vehicle customization 0.jpg](/wikidata/images/thumb/8/8a/spe_vehicle_customization_0.jpg/120px-spe_vehicle_customization_0.jpg)](offline_stub)
-* [![spe vehicle customization 1.jpg](/wikidata/images/thumb/7/7c/spe_vehicle_customization_1.jpg/120px-spe_vehicle_customization_1.jpg)](offline_stub)
-* [![spe vehicle customization 2.jpg](/wikidata/images/thumb/3/3a/spe_vehicle_customization_2.jpg/120px-spe_vehicle_customization_2.jpg)](offline_stub)
-* [![spe vehicle customization 3.jpg](/wikidata/images/thumb/f/f7/spe_vehicle_customization_3.jpg/120px-spe_vehicle_customization_3.jpg)](offline_stub)
-* [![spe vehicle customization 4.jpg](/wikidata/images/thumb/4/4a/spe_vehicle_customization_4.jpg/120px-spe_vehicle_customization_4.jpg)](offline_stub)
-* [![spe vehicle customization 5.jpg](/wikidata/images/thumb/2/28/spe_vehicle_customization_5.jpg/120px-spe_vehicle_customization_5.jpg)](offline_stub)
-* [![spe vehicle customization 6.jpg](/wikidata/images/thumb/b/b4/spe_vehicle_customization_6.jpg/120px-spe_vehicle_customization_6.jpg)](offline_stub)
+* [![spe vehicle customization 0.jpg](_wikidata_images_thumb_8_8a_spe_vehicle_customization_0.jpg_120px-spe_vehicle_customization_0.jpg)](offline_stub)
+* [![spe vehicle customization 1.jpg](_wikidata_images_thumb_7_7c_spe_vehicle_customization_1.jpg_120px-spe_vehicle_customization_1.jpg)](offline_stub)
+* [![spe vehicle customization 2.jpg](_wikidata_images_thumb_3_3a_spe_vehicle_customization_2.jpg_120px-spe_vehicle_customization_2.jpg)](offline_stub)
+* [![spe vehicle customization 3.jpg](_wikidata_images_thumb_f_f7_spe_vehicle_customization_3.jpg_120px-spe_vehicle_customization_3.jpg)](offline_stub)
+* [![spe vehicle customization 4.jpg](_wikidata_images_thumb_4_4a_spe_vehicle_customization_4.jpg_120px-spe_vehicle_customization_4.jpg)](offline_stub)
+* [![spe vehicle customization 5.jpg](_wikidata_images_thumb_2_28_spe_vehicle_customization_5.jpg_120px-spe_vehicle_customization_5.jpg)](offline_stub)
+* [![spe vehicle customization 6.jpg](_wikidata_images_thumb_b_b4_spe_vehicle_customization_6.jpg_120px-spe_vehicle_customization_6.jpg)](offline_stub)
 
 ## Setup
 

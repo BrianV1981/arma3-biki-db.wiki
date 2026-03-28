@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
 
 | Operation Reality Gaming OprealGaming  [OprealGaming.jpg](offline_stub) |
@@ -15,7 +13,7 @@ Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA:
 
 This page is out of date please visit [Operation Reality Gaming aka Opreal Gaming](http://gaming.operationreality.org) official site for more info.
 
-[![](/wikidata/images/thumb/a/a4/OprealGaming.jpg/300px-OprealGaming.jpg)](offline_stub)
+[![](_wikidata_images_thumb_a_a4_OprealGaming.jpg_300px-OprealGaming.jpg)](offline_stub)
 
 Operation Reailty Gaming OprealGaming
 

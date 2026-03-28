@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 FTL system means **F**riendly **T**o **L**ocal system.
@@ -17,7 +15,7 @@ In every mission we can divide this system to two categories.
 * What affects FTL - means the acts which will be increasing or decreasing the FTL value
 * What depends on FTL - means the actions which will happen depending on the FTL value
 
-[![FTL system](/wikidata/images/thumb/9/91/FTL_system.jpg/384px-FTL_system.jpg)](offline_stub "FTL system")
+[![FTL system](_wikidata_images_thumb_9_91_FTL_system.jpg_384px-FTL_system.jpg)](offline_stub "FTL system")
 
 ## How it Works
 

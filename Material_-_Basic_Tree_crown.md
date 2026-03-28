@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ### Material for trees
 
 Applies to branches and also for polyplanes therewith branches have set amount of light passing thru as 0 (or very low value if You want that reverse sides were bit plastic).

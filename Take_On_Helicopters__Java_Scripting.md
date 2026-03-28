@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Scripting Topics](offline_stub "Category:Scripting Topics")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 [Patch 3 (1.04)](Take_On_Helicopters__Patches "Take On Helicopters: Patches") for [Take On Helicopters](offline_stub "Category:Take On Helicopters") introduces the ability to use Java scripting in the [Real Virtuality](Real_Virtuality "Real Virtuality") engine.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Spawn game logic](index "Ylands Tile - Spawn game logic"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

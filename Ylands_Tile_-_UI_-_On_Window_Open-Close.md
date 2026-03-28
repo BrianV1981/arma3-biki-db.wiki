@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - UI - On Window Open-Close](index "Ylands Tile - UI - On Window Open-Close"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

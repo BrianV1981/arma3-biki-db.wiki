@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
 Eden Entity is an entity which can be created, edited or deleted in the [Eden Editor](offline_stub "Category:Eden Editor").

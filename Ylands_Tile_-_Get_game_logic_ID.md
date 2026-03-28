@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get game logic ID](index "Ylands Tile - Get game logic ID"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2: Operation Arrowhead: Version History](index "ArmA 2: Operation Arrowhead: Version History"))  
 
 Categories: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")[Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")
 
 ## Health
@@ -37,7 +35,7 @@ When you fall from certain heights, you suffer damage according to your gained m
 
 ### Injury
 
-A few hits usually result in death, but for now you are just injured [![a3 fm unitbleeding.png](/wikidata/images/thumb/8/88/a3_fm_unitbleeding.png/24px-a3_fm_unitbleeding.png)](offline_stub). Your condition affects your view, aim and speed, but it is treatable. Now, call for a medic:
+A few hits usually result in death, but for now you are just injured [![a3 fm unitbleeding.png](_wikidata_images_thumb_8_88_a3_fm_unitbleeding.png_24px-a3_fm_unitbleeding.png)](offline_stub). Your condition affects your view, aim and speed, but it is treatable. Now, call for a medic:
 
 * Press **[~]** to open fast commands.
 * Report **Injured**.

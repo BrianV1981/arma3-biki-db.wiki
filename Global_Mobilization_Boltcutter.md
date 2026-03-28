@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![gm module boltcutter.jpg](/wikidata/images/thumb/a/ab/gm_module_boltcutter.jpg/300px-gm_module_boltcutter.jpg)](offline_stub)
+[![gm module boltcutter.jpg](_wikidata_images_thumb_a_ab_gm_module_boltcutter.jpg_300px-gm_module_boltcutter.jpg)](offline_stub)
 
 **[Global Mobilization](Global_Mobilization "Global Mobilization")** introduces Bolt Cutters. These work straight out of the box and do not need any special enabling.
 
@@ -43,7 +41,7 @@ To tag any of your objects with the "Prepare Bolt Cutter" user action, you'll wa
 
 Alternatively you can do this same interaction via [addAction](addAction "addAction") to any object you like:
 
-[this](Magic_Variables#this_2) <addAction>
+[this](Magic_Variables#this-2) <addAction>
 [
 <localize> "STR_DN_GM_BOLTCUTTER_PREPARE",
 { ([_this](Magic_Variables#this) <select> 0) <call> gm_boltcutter_fnc_addAction },
@@ -63,7 +61,7 @@ The exact behaviour of the bolt-cutting event is controlled by specific config p
 ##### gm_boltcutAction
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   This parameter controls what happens to the environment after using the cutters:
@@ -82,7 +80,7 @@ gm_boltcutAction = powerbox;
 ##### gm_replaceObject
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Specifies a CfgVehicles object that is spawned in place for the old one
@@ -94,7 +92,7 @@ gm_replaceObject = "myDestroyedFenceObject";
 ##### gm_fenceCutAnimationSource
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Specifies a the animation source that is animated to phase 1 using [animateSource](animateSource "animateSource")
@@ -106,7 +104,7 @@ gm_fenceCutAnimationSource = "hide_fence_hole_source";
 ##### gm_boltcut_code
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Specifies string containing code that will be executed once the bolt cut action is finished.
@@ -150,7 +148,7 @@ Overwrites the config-specified `gm_boltcutAction` value.
 
 MyPowerBox <setVariable> ["gm_boltcutAction", "code"];
 
-See [Global_Mobilization_Boltcutter#gm_boltcutAction](Global_Mobilization_Boltcutter#gm_boltcutAction "Global Mobilization Boltcutter") for possible values.
+See [Global_Mobilization_Boltcutter#gm_boltcutAction](Global_Mobilization_Boltcutter#gm-boltcutaction-global-mobilization-boltcutter) for possible values.
 
 #### gm_fenceCutAnimationSource
 

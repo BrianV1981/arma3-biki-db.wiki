@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 (Redirected from [LMS](index "LMS"))
 
-[![](/wikidata/images/8/8c/LMS_Photo.jpg)](offline_stub)
+[![](_wikidata_images_8_8c_LMS_Photo.jpg)](offline_stub)
 
 Photo made in 2005
 

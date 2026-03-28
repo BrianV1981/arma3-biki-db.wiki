@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity label On Count Changed](index "Ylands Tile - Entity label On Count Changed"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Entity Label Count Changed
 
-[![YlandsTile-884.png](/wikidata/images/3/39/YlandsTile-884.png)](offline_stub)
+[![YlandsTile-884.png](_wikidata_images_3_39_YlandsTile-884.png)](offline_stub)
 
 ### Availability
 

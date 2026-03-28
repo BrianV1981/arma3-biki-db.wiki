@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands MIDI track](index "Ylands MIDI track"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")
@@ -44,7 +42,7 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 3. Go to Input / Codecs -> Audio Codecs -> FluidSynth
 4. Click browse next to the "SoundFont" editbox and select the MIDI bank SF2 file.
 
-* [![VLC](/wikidata/images/thumb/a/ab/Ylands-Editor-MIDI_1.png/120px-Ylands-Editor-MIDI_1.png)](offline_stub "VLC")
+* [![VLC](_wikidata_images_thumb_a_ab_Ylands-Editor-MIDI_1.png_120px-Ylands-Editor-MIDI_1.png)](offline_stub "VLC")
 
   VLC
 
@@ -59,14 +57,14 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * This is a notation based program so you will input notes into staves. This is recommended for those who have music theory knowledge.
 * First off, you can select a MIDI bank that the program will use. Folder that contains MIDI bank (unzipped) should be copied into C:\Users\admin\Documents\MuseScore3\SoundFonts. Or you can change folder where the program searches for MIDI bank in Edit - Preferences - General and there you will see SoundFonts row.
 
-* [![Settings](/wikidata/images/thumb/0/05/Ylands-Editor-MuseScore1.png/120px-Ylands-Editor-MuseScore1.png)](offline_stub "Settings")
+* [![Settings](_wikidata_images_thumb_0_05_Ylands-Editor-MuseScore1.png_120px-Ylands-Editor-MuseScore1.png)](offline_stub "Settings")
 
   Settings
 
 * Set up your instruments via Edit - Instruments. Simply find and add the desired instrument and select a proper clef for it.
 * Next, it is important to have a mixer opened. Open it via View - Mixer or F10. It is opened on the right side and it shares a window with Inspector. Inspector is used only occasionally and contains info about a note. You can either close it or collapse its rows (if you have a note selected). I recommend doing it so that you can see name of tracks in the bottom of mixer.
 
-* [![Mixer](/wikidata/images/thumb/5/54/Ylands-Editor-MuseScore2.png/55px-Ylands-Editor-MuseScore2.png)](offline_stub "Mixer")
+* [![Mixer](_wikidata_images_thumb_5_54_Ylands-Editor-MuseScore2.png_55px-Ylands-Editor-MuseScore2.png)](offline_stub "Mixer")
 
   Mixer
 
@@ -82,7 +80,7 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * It's a piano roll based program, inserted notes are "boxes". It is more friendly to those who don't know note names and don't know basic music theory.
 * Open your MIDI file and set up your instruments - click on the Channels tab on the right side.
 
-* [![Instruments](/wikidata/images/thumb/7/7c/Ylands-Editor-MidiEditor1.png/92px-Ylands-Editor-MidiEditor1.png)](offline_stub "Instruments")
+* [![Instruments](_wikidata_images_thumb_7_7c_Ylands-Editor-MidiEditor1.png_92px-Ylands-Editor-MidiEditor1.png)](offline_stub "Instruments")
 
   Instruments
 
@@ -90,27 +88,27 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * In case of this editor, percussion channel is number 9. So if you want to use percussion, you this channel and leave the default sound there.
 * Then add and edit tracks. Each track can have its custom name and a specified colour. When you select a track, you can specify its channel in the bottom right corner.
 
-* [![Events](/wikidata/images/thumb/3/33/Ylands-Editor-MidiEditor2.png/120px-Ylands-Editor-MidiEditor2.png)](offline_stub "Events")
+* [![Events](_wikidata_images_thumb_3_33_Ylands-Editor-MidiEditor2.png_120px-Ylands-Editor-MidiEditor2.png)](offline_stub "Events")
 
   Events
 
 * Then you can start typing in notes (events). Be sure to have selected the track that you want your notes in.
 * In the top, you have the tools to either create new events (notes) or delete them. You can also turn on "Magnet". This will ensure that when you switch to "Standard tool" and you move with notes, they will snap to beats.
 
-* [![Tools](/wikidata/images/e/e8/Ylands-Editor-MidiEditor3.png)](offline_stub "Tools")
+* [![Tools](_wikidata_images_e_e8_Ylands-Editor-MidiEditor3.png)](offline_stub "Tools")
 
   Tools
 
 * If you want all your new notes played exactly on beats, you can do so by selecting the group of notes ("Select Events" tool) and then clicking on "Quantify selection". This will move notes to the closest half-beat border.
 * You can change note's track routing by clicking on the note and then in the right section double click on "Track".
 
-* [![Events](/wikidata/images/thumb/c/c8/Ylands-Editor-MidiEditor4.png/114px-Ylands-Editor-MidiEditor4.png)](offline_stub "Events")
+* [![Events](_wikidata_images_thumb_c_c8_Ylands-Editor-MidiEditor4.png_114px-Ylands-Editor-MidiEditor4.png)](offline_stub "Events")
 
   Events
 
 * Below your piano roll is a place for MIDI parameters. These parameters are either for the whole song or for individual notes.
 
-* [![Piano roll](/wikidata/images/thumb/1/1a/Ylands-Editor-MidiEditor5.png/120px-Ylands-Editor-MidiEditor5.png)](offline_stub "Piano roll")
+* [![Piano roll](_wikidata_images_thumb_1_1a_Ylands-Editor-MidiEditor5.png_120px-Ylands-Editor-MidiEditor5.png)](offline_stub "Piano roll")
 
   Piano roll
 
@@ -124,13 +122,13 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * Free version supports only VST1 plug-in interface, not VST2 and VST3. I will elaborate more on a very useful plug-in for you further down.
 * In Music Maker, you can have only one tempo and beat signature for your composition. It can be set up in the transport control.
 
-* [![Transport control](/wikidata/images/thumb/4/4e/Ylands-Editor-MAGIX1.png/120px-Ylands-Editor-MAGIX1.png)](offline_stub "Transport control")
+* [![Transport control](_wikidata_images_thumb_4_4e_Ylands-Editor-MAGIX1.png_120px-Ylands-Editor-MAGIX1.png)](offline_stub "Transport control")
 
   Transport control
 
 * Right clicking in a track will give you an option to create a new MIDI object.
 
-* [![New MIDI](/wikidata/images/thumb/7/7b/Ylands-Editor-MAGIX2.png/120px-Ylands-Editor-MAGIX2.png)](offline_stub "New MIDI")
+* [![New MIDI](_wikidata_images_thumb_7_7b_Ylands-Editor-MAGIX2.png_120px-Ylands-Editor-MAGIX2.png)](offline_stub "New MIDI")
 
   New MIDI
 
@@ -138,27 +136,27 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * In the top, you have the option to change grid quantization value - it will divide each bar into specified number of beats. The second button indicates how short or long notes you want to put in, if you leave it with hash tag, you will place the same length of notes as the grid.
 * The Q number means quantization - if you recorded notes that are off the beat, it will automatically move all selected notes into nearest beat border, depending on your grid quantization value. If no note is selected, then quantization will apply to whole MIDI object.
 
-* [![Quantization](/wikidata/images/thumb/b/b7/Ylands-Editor-MAGIX3.png/120px-Ylands-Editor-MAGIX3.png)](offline_stub "Quantization")
+* [![Quantization](_wikidata_images_thumb_b_b7_Ylands-Editor-MAGIX3.png_120px-Ylands-Editor-MAGIX3.png)](offline_stub "Quantization")
 
   Quantization
 
 * Then you have multiple tools for putting in notes.
 * Most useful are the first two - Selection and Note Pencil. With Selection you can select multiple notes and then copy or duplicate them, move, quantize, delete or transpose up or down (with keyboard arrows). Note Pencil makes notes of a specified length but if you hold down left mouse button and slide your mouse, you can prolong the note.
 
-* [![Tools](/wikidata/images/thumb/d/d4/Ylands-Editor-MAGIX4.png/120px-Ylands-Editor-MAGIX4.png)](offline_stub "Tools")
+* [![Tools](_wikidata_images_thumb_d_d4_Ylands-Editor-MAGIX4.png_120px-Ylands-Editor-MAGIX4.png)](offline_stub "Tools")
 
   Tools
 
 * You can also open Velocity/Controller Editor in the top. This will bring up a window, where you can specify various MIDI parameters. Under the piano roll you can switch tools for controlling MIDI parameters and also change which parameter is shown.
 * Most important are Velocity, which controls how loud is the note from the beginning and Volume. With that you can change note volume during its progress. If any parameter was altered in the selected MIDI object, a star * will be shown next to the parameter.
 
-* [![Parameters](/wikidata/images/thumb/6/65/Ylands-Editor-MAGIX5.png/120px-Ylands-Editor-MAGIX5.png)](offline_stub "Parameters")
+* [![Parameters](_wikidata_images_thumb_6_65_Ylands-Editor-MAGIX5.png_120px-Ylands-Editor-MAGIX5.png)](offline_stub "Parameters")
 
   Parameters
 
 * You can work with MIDI objects in the track view freely as you want. They show a representation of MIDI notes inside of them. After selecting it, you can copy paste it, duplicate (Ctrl + D), move or delete it. You can also prolong or shorten the MIDI object by going with your mouse on the beginning or end of the object. It is also possible to open a MIDI object, select any or all (Ctrl + A) notes, copy them and then open a different MIDI object and paste these notes in.
 
-* [![MIDI object](/wikidata/images/thumb/c/c7/Ylands-Editor-MAGIX6.png/120px-Ylands-Editor-MAGIX6.png)](offline_stub "MIDI object")
+* [![MIDI object](_wikidata_images_thumb_c_c7_Ylands-Editor-MAGIX6.png_120px-Ylands-Editor-MAGIX6.png)](offline_stub "MIDI object")
 
   MIDI object
 
@@ -172,7 +170,7 @@ It is possible to import MIDI music tracks using the [**Music library**](Ylands_
 * Before mentioned Music Maker will see this plug-in and you will be able to use it when composing in Music Maker.
 * However it's still only a sound. In order to write in the MIDI file which instrument it should always play, it needs to be saved in the file. If your DAW cannot do it, you have to open your MIDI file in one of the above mentioned MIDI editors and assign instruments to channels. Some DAWs, like any version of MAGIX Samplitude ( <https://www.magix.com/int/music/samplitude/> ) is able to do it. In the Track editor under MIDI, you can specify MIDI program:
 
-* [![Track editor](/wikidata/images/thumb/e/e5/Ylands-Editor-Sforzando1.png/120px-Ylands-Editor-Sforzando1.png)](offline_stub "Track editor")
+* [![Track editor](_wikidata_images_thumb_e_e5_Ylands-Editor-Sforzando1.png_120px-Ylands-Editor-Sforzando1.png)](offline_stub "Track editor")
 
   Track editor
 

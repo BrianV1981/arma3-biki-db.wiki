@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ARMA2 PackageCombination](index "ARMA2 PackageCombination"))  
 
 Categories: [Arma 2](Category_Arma_2 "Category:Arma 2")[Arma 2: Operation Arrowhead](Category_Arma_2__Operation_Arrowhead "Category:Arma 2: Operation Arrowhead")
@@ -82,7 +80,7 @@ Table of Arma 2 distributions and their MP compatibility (default content)
 | Mission Editing | Checked | Checked | Checked |
 | High Definition Graphics | Checked | Checked | Unchecked |
 | User modifications | Checked | Checked | Unchecked |
-| Story Driven Campaign [[1]](#cite_note-1) | Checked | Checked | Unchecked |
+| Story Driven Campaign [[1]](#cite-note-1) | Checked | Checked | Unchecked |
 | A2:OA content | Checked | Unchecked | Unchecked |
 | A2:BAF & A2:PMC content | Checked | Unchecked | Unchecked |
 | Buy needed | Checked | Checked | Unchecked |
@@ -94,7 +92,7 @@ Table of Arma 2 distributions and their MP compatibility (default content)
 'Lite' - SinglePlayer content mostly removed, lowered quality of textures and sounds, MP compatible with Full  
 'Full' - Full version of game including both MP and SP content and maximal quality
 
-1. [↑](#cite_ref-1) Custom Campaigns are considered addons thus don't work
+1. [↑](#cite-ref-1) Custom Campaigns are considered addons thus don't work
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_2_Package_Combinations&oldid=376922>"
 

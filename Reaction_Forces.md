@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Reaction Forces](offline_stub "Category:Reaction Forces")[Arma 3: CDLCs](offline_stub "Category:Arma 3: CDLCs")
 
 | [Arma 3 Creator DLCs](offline_stub "Category:Arma 3: CDLCs") | | | | | | |
@@ -112,17 +110,17 @@ Launch Trailer
 
 ## Gallery
 
-* [![rf screenshot 01.jpg](/wikidata/images/thumb/7/77/rf_screenshot_01.jpg/120px-rf_screenshot_01.jpg)](offline_stub)
-* [![rf screenshot 02.jpg](/wikidata/images/thumb/0/03/rf_screenshot_02.jpg/120px-rf_screenshot_02.jpg)](offline_stub)
-* [![rf screenshot 03.jpg](/wikidata/images/thumb/2/27/rf_screenshot_03.jpg/120px-rf_screenshot_03.jpg)](offline_stub)
-* [![rf screenshot 04.jpg](/wikidata/images/thumb/9/9d/rf_screenshot_04.jpg/120px-rf_screenshot_04.jpg)](offline_stub)
-* [![rf screenshot 05.jpg](/wikidata/images/thumb/b/bc/rf_screenshot_05.jpg/120px-rf_screenshot_05.jpg)](offline_stub)
-* [![rf screenshot 06.jpg](/wikidata/images/thumb/1/17/rf_screenshot_06.jpg/120px-rf_screenshot_06.jpg)](offline_stub)
-* [![rf screenshot 07.jpg](/wikidata/images/thumb/a/a3/rf_screenshot_07.jpg/120px-rf_screenshot_07.jpg)](offline_stub)
-* [![rf screenshot 08.jpg](/wikidata/images/thumb/c/ce/rf_screenshot_08.jpg/120px-rf_screenshot_08.jpg)](offline_stub)
-* [![rf screenshot 09.jpg](/wikidata/images/thumb/5/5c/rf_screenshot_09.jpg/120px-rf_screenshot_09.jpg)](offline_stub)
-* [![rf screenshot 10.jpg](/wikidata/images/thumb/4/4a/rf_screenshot_10.jpg/120px-rf_screenshot_10.jpg)](offline_stub)
-* [![rf screenshot 11.jpg](/wikidata/images/thumb/3/3c/rf_screenshot_11.jpg/120px-rf_screenshot_11.jpg)](offline_stub)
+* [![rf screenshot 01.jpg](_wikidata_images_thumb_7_77_rf_screenshot_01.jpg_120px-rf_screenshot_01.jpg)](offline_stub)
+* [![rf screenshot 02.jpg](_wikidata_images_thumb_0_03_rf_screenshot_02.jpg_120px-rf_screenshot_02.jpg)](offline_stub)
+* [![rf screenshot 03.jpg](_wikidata_images_thumb_2_27_rf_screenshot_03.jpg_120px-rf_screenshot_03.jpg)](offline_stub)
+* [![rf screenshot 04.jpg](_wikidata_images_thumb_9_9d_rf_screenshot_04.jpg_120px-rf_screenshot_04.jpg)](offline_stub)
+* [![rf screenshot 05.jpg](_wikidata_images_thumb_b_bc_rf_screenshot_05.jpg_120px-rf_screenshot_05.jpg)](offline_stub)
+* [![rf screenshot 06.jpg](_wikidata_images_thumb_1_17_rf_screenshot_06.jpg_120px-rf_screenshot_06.jpg)](offline_stub)
+* [![rf screenshot 07.jpg](_wikidata_images_thumb_a_a3_rf_screenshot_07.jpg_120px-rf_screenshot_07.jpg)](offline_stub)
+* [![rf screenshot 08.jpg](_wikidata_images_thumb_c_ce_rf_screenshot_08.jpg_120px-rf_screenshot_08.jpg)](offline_stub)
+* [![rf screenshot 09.jpg](_wikidata_images_thumb_5_5c_rf_screenshot_09.jpg_120px-rf_screenshot_09.jpg)](offline_stub)
+* [![rf screenshot 10.jpg](_wikidata_images_thumb_4_4a_rf_screenshot_10.jpg_120px-rf_screenshot_10.jpg)](offline_stub)
+* [![rf screenshot 11.jpg](_wikidata_images_thumb_3_3c_rf_screenshot_11.jpg_120px-rf_screenshot_11.jpg)](offline_stub)
 
 ## About the Developers
 

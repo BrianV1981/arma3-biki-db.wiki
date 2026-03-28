@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Elite: Editing](offline_stub "Category:Operation Flashpoint: Elite: Editing")
 
 ChangeUser is a tool designed to swap out the profile/user name in a mission.

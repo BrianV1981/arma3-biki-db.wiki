@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Mandoble](offline_stub "User:Mandoble")(Redirected from [Mandoble's Sandbox](index "Mandoble's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

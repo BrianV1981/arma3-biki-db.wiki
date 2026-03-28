@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Unary minus](index "Ylands Tile - Unary minus"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Unary Minus
 
-[![YlandsTile-248.png](/wikidata/images/4/46/YlandsTile-248.png)](offline_stub)
+[![YlandsTile-248.png](_wikidata_images_4_46_YlandsTile-248.png)](offline_stub)
 
 ### Availability
 

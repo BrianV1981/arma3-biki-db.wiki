@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Spectrum Device](index "Arma 3 Spectrum Device"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")

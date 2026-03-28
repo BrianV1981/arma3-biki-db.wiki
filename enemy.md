@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.75") [1.75](offline_stub "Category:Introduced with Operation Flashpoint version 1.75")
 
 Hover & click on the images for description
@@ -27,7 +25,7 @@ Return Value:
 ### Examples
 
 Example 1:
-:   [?](SQS_Syntax#Conditional) _side [==](a____b) enemy [:](SQS_Syntax#Conditional) <hint> "ouch"
+:   [?](SQS_Syntax#conditional) _side [==](a____b) enemy [:](SQS_Syntax#conditional) <hint> "ouch"
 
 ### Additional Information
 

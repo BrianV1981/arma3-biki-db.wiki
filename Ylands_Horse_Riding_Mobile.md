@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Horse Riding Mobile](index "Ylands Horse Riding Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Take On Mars - Beta Patches](index "Take On Mars - Beta Patches"))  
 
 Category: [Take On Mars](offline_stub "Category:Take On Mars")

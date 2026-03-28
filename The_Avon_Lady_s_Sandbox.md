@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [The Avon Lady](offline_stub "User:The Avon Lady")(Redirected from [The Avon Lady's Sandbox](index "The Avon Lady's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

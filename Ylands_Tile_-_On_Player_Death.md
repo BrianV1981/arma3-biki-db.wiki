@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Player Death](index "Ylands Tile - On Player Death"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Player Death
 
-[![YlandsTile-168.png](/wikidata/images/b/b0/YlandsTile-168.png)](offline_stub)
+[![YlandsTile-168.png](_wikidata_images_b_b0_YlandsTile-168.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called on player death.
 
 ## On Player Death
 
-[![YlandsTile-918.png](/wikidata/images/6/62/YlandsTile-918.png)](offline_stub)
+[![YlandsTile-918.png](_wikidata_images_6_62_YlandsTile-918.png)](offline_stub)
 
 ### Availability
 
@@ -30,7 +28,7 @@ Called on player death.
 
 ## On Player Death
 
-[![YlandsTile-1178.png](/wikidata/images/6/6a/YlandsTile-1178.png)](offline_stub)
+[![YlandsTile-1178.png](_wikidata_images_6_6a_YlandsTile-1178.png)](offline_stub)
 
 ### Availability
 

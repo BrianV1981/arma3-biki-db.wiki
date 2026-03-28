@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 # How to make a Userconfig:

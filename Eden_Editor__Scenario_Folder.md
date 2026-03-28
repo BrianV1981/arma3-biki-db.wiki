@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Scenario](offline_stub "Category:Eden Editor: Scenario")
 
 The scenario folder can contain various scripts, but also images used during the mission. Commonly used are:

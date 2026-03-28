@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
 
 Hover & click on the images for description
 
@@ -54,7 +52,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   [missionNamespace](missionNamespace "missionNamespace") [uiNamespace](uiNamespace "uiNamespace") [parsingNamespace](parsingNamespace "parsingNamespace") [profileNamespace](profileNamespace "profileNamespace") [localNamespace](localNamespace "localNamespace") [allVariables](allVariables "allVariables") [with](with "with") [Forward Compatibility](ArmA__Editing#Forward_Compatibility "ArmA: Editing")
+:   [missionNamespace](missionNamespace "missionNamespace") [uiNamespace](uiNamespace "uiNamespace") [parsingNamespace](parsingNamespace "parsingNamespace") [profileNamespace](profileNamespace "profileNamespace") [localNamespace](localNamespace "localNamespace") [allVariables](allVariables "allVariables") [with](with "with") [Forward Compatibility](ArmA__Editing#forward-compatibility-arma-editing)
 
 ### Notes
 

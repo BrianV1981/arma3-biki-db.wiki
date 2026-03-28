@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Revert Color Event](index "Ylands Tile - On Revert Color Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

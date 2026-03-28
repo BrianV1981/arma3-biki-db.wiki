@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Llauma](offline_stub "User:Llauma")(Redirected from [Llauma's Sandbox](index "Llauma's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

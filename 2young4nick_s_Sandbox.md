@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [2young4nick](User_2young4nick "User:2young4nick")(Redirected from [2young4nick's Sandbox](index "2young4nick's Sandbox"))  
 
 Category: [Sandbox](Category_Sandbox "Category:Sandbox")

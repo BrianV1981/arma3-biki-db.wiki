@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [HappyG](offline_stub "User:HappyG")(Redirected from [HappyG's Sandbox](index "HappyG's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

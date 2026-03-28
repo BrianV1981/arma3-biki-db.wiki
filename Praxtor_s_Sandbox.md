@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Praxtor](offline_stub "User:Praxtor")(Redirected from [Praxtor's Sandbox](index "Praxtor's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

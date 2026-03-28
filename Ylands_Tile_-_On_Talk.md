@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Talk](index "Ylands Tile - On Talk"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

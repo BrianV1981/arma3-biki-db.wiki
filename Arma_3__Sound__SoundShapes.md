@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 SoundShapes allow sounds to have different volumes depending on whether the listener is inside or outside a soundShape with a transition inbetween. You can direct and point these shapes so that a sound is only heard in front of a vehicle for example.
 Underlying tech in Arma 3 - [Microsoft XAudio2 SoundCone](https://msdn.microsoft.com/en-us/library/windows/desktop/ee418803(v=vs.85).aspx)
 

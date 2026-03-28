@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 # Campaigns
@@ -46,55 +44,55 @@ The campaign offers seven historically accurate battles throughout **seven CO-OP
 
 The prologue cinematics will introduce you to Operation Cobra and provides essential information about this legendary operation that changed the battlefield situation in Western Europe during the summer of 1944.
 
-[![spe loading m00b.jpg](/wikidata/images/thumb/0/01/spe_loading_m00b.jpg/500px-spe_loading_m00b.jpg)](offline_stub)
+[![spe loading m00b.jpg](_wikidata_images_thumb_0_01_spe_loading_m00b.jpg_500px-spe_loading_m00b.jpg)](offline_stub)
 
 #### [01] Liberation of Saint-Gilles
 
 Following an initial assault by Allied infantry, the 2nd Armored Division's first objective is to liberate the town of Saint-Gilles.
 
-[![spe loading m01b.jpg](/wikidata/images/thumb/f/f4/spe_loading_m01b.jpg/500px-spe_loading_m01b.jpg)](offline_stub)
+[![spe loading m01b.jpg](_wikidata_images_thumb_f_f4_spe_loading_m01b.jpg_500px-spe_loading_m01b.jpg)](offline_stub)
 
 #### [02] Liberation of Canisy
 
 The next goal for the 2nd Armored Division is to take the town of Canisy.
 
-[![spe loading m02b.jpg](/wikidata/images/thumb/c/c2/spe_loading_m02b.jpg/500px-spe_loading_m02b.jpg)](offline_stub)
+[![spe loading m02b.jpg](_wikidata_images_thumb_c_c2_spe_loading_m02b.jpg_500px-spe_loading_m02b.jpg)](offline_stub)
 
 #### [03] Quibou Dangy March
 
 To reach their objectives, the 2nd Armored Division must make its way through Quibou and Dangy.
 
-[![spe loading m03b.jpg](/wikidata/images/thumb/1/1e/spe_loading_m03b.jpg/500px-spe_loading_m03b.jpg)](offline_stub)
+[![spe loading m03b.jpg](_wikidata_images_thumb_1_1e_spe_loading_m03b.jpg_500px-spe_loading_m03b.jpg)](offline_stub)
 
 #### [04] Defense of Pont-Brocard
 
 After making rapid progress, the Division's leading elements are vulnerable to German counterattacks. The bridge at Pont-Brocard could be a high-value target for the enemy.
 
-[![spe loading m04b.jpg](/wikidata/images/thumb/c/cd/spe_loading_m04b.jpg/500px-spe_loading_m04b.jpg)](offline_stub)
+[![spe loading m04b.jpg](_wikidata_images_thumb_c_cd_spe_loading_m04b.jpg_500px-spe_loading_m04b.jpg)](offline_stub)
 
 #### [05] Villebaudon March
 
 To continue further south, the 2nd Armored Division first needs to liberate the town of Villebaudon.
 
-[![spe loading m05b.jpg](/wikidata/images/thumb/0/09/spe_loading_m05b.jpg/500px-spe_loading_m05b.jpg)](offline_stub)
+[![spe loading m05b.jpg](_wikidata_images_thumb_0_09_spe_loading_m05b.jpg_500px-spe_loading_m05b.jpg)](offline_stub)
 
 #### [06] Liberation of Saint Denis-le-Gast
 
 The 2nd Armored Division must take positions in Saint-Denis-le-Gast to prevent the enemy from escaping to the south.
 
-[![spe loading m07b.jpg](/wikidata/images/thumb/2/22/spe_loading_m07b.jpg/500px-spe_loading_m07b.jpg)](offline_stub)
+[![spe loading m07b.jpg](_wikidata_images_thumb_2_22_spe_loading_m07b.jpg_500px-spe_loading_m07b.jpg)](offline_stub)
 
 #### [07] Defense of Saint Denis-le-Gast
 
 The Germans are surrounded in the Roncey area. The 2nd Armored Division must prevent them from breaking through to the south.
 
-[![spe loading m08b.jpg](/wikidata/images/thumb/0/04/spe_loading_m08b.jpg/500px-spe_loading_m08b.jpg)](offline_stub)
+[![spe loading m08b.jpg](_wikidata_images_thumb_0_04_spe_loading_m08b.jpg_500px-spe_loading_m08b.jpg)](offline_stub)
 
 #### [08] Epilogue
 
 The epilogue cinematics explains the aftermath and conclusion of Operation Cobra, along with laying out the overall impact the operation had on the following Allied advance during the liberation of France and Western Europe.
 
-[![spe loading m09b.jpg](/wikidata/images/thumb/5/54/spe_loading_m09b.jpg/500px-spe_loading_m09b.jpg)](offline_stub)
+[![spe loading m09b.jpg](_wikidata_images_thumb_5_54_spe_loading_m09b.jpg_500px-spe_loading_m09b.jpg)](offline_stub)
 
 ### Singleplayer
 
@@ -108,13 +106,13 @@ Spearhead 1944 comes with a custom Arsenal. It automatically filters out non WW2
 
 ## WW2 Arsenal
 
-[![spe loading ww2 arsenal.jpg](/wikidata/images/thumb/2/2d/spe_loading_ww2_arsenal.jpg/500px-spe_loading_ww2_arsenal.jpg)](offline_stub)
+[![spe loading ww2 arsenal.jpg](_wikidata_images_thumb_2_2d_spe_loading_ww2_arsenal.jpg_500px-spe_loading_ww2_arsenal.jpg)](offline_stub)
 
 Try every weapon and item WW2 has to offer.
 
 ## WW2 Garage
 
-[![spe loading ww2 garage.jpg](/wikidata/images/thumb/d/d8/spe_loading_ww2_garage.jpg/500px-spe_loading_ww2_garage.jpg)](offline_stub)
+[![spe loading ww2 garage.jpg](_wikidata_images_thumb_d_d8_spe_loading_ww2_garage.jpg_500px-spe_loading_ww2_garage.jpg)](offline_stub)
 
 Try every vehicle WW2 has to offer.
 
@@ -126,7 +124,7 @@ Hint: To explore the showcases easily, use the Strategic Map, accessible from wo
 
 ## US Faction Showcase
 
-[![spe faction showcase us.jpg](/wikidata/images/thumb/7/71/spe_faction_showcase_us.jpg/500px-spe_faction_showcase_us.jpg)](offline_stub)
+[![spe faction showcase us.jpg](_wikidata_images_thumb_7_71_spe_faction_showcase_us.jpg_500px-spe_faction_showcase_us.jpg)](offline_stub)
 
 Familiarize yourself with the Allied armory and help push through Normandy during Operation Cobra. Visit designated areas to learn more about the units, weapons, and vehicles of the American forces.
 
@@ -142,7 +140,7 @@ Tasks:
 
 ## German Faction Showcase
 
-[![spe faction showcase ger.jpg](/wikidata/images/thumb/9/9e/spe_faction_showcase_ger.jpg/500px-spe_faction_showcase_ger.jpg)](offline_stub)
+[![spe faction showcase ger.jpg](_wikidata_images_thumb_9_9e_spe_faction_showcase_ger.jpg_500px-spe_faction_showcase_ger.jpg)](offline_stub)
 
 Set up defenses and support the retreating forces. Visit designated areas to learn more about the units, weapons, and vehicles of Wehrmacht forces.
 
@@ -158,7 +156,7 @@ Tasks:
 
 ## Battle of St. Barthélemy
 
-[![spe loading battle of st barthelemy.jpg](/wikidata/images/thumb/2/2a/spe_loading_battle_of_st_barthelemy.jpg/500px-spe_loading_battle_of_st_barthelemy.jpg)](offline_stub)
+[![spe loading battle of st barthelemy.jpg](_wikidata_images_thumb_2_2a_spe_loading_battle_of_st_barthelemy.jpg_500px-spe_loading_battle_of_st_barthelemy.jpg)](offline_stub)
 
 *Defend against an armored onslaught with the 30th Infantry Division.*
 
@@ -166,7 +164,7 @@ Intense singleplayer experience as US tank hunter specialist to hold off the sur
 
 ## Prizefighter
 
-[![spe loading prizefighter.jpg](/wikidata/images/thumb/4/4b/spe_loading_prizefighter.jpg/500px-spe_loading_prizefighter.jpg)](offline_stub)
+[![spe loading prizefighter.jpg](_wikidata_images_thumb_4_4b_spe_loading_prizefighter.jpg_500px-spe_loading_prizefighter.jpg)](offline_stub)
 
 *Lead a daring armored reconnaissance patrol during Operation Cobra.*
 
@@ -176,13 +174,13 @@ In singleplayer command your crew of a M8 light armored car on a recon patrol in
 
 ## COOP 04 Der Zahnarzt
 
-[![spe loading derzahnarzt.jpg](/wikidata/images/thumb/5/55/spe_loading_derzahnarzt.jpg/500px-spe_loading_derzahnarzt.jpg)](offline_stub)
+[![spe loading derzahnarzt.jpg](_wikidata_images_thumb_5_55_spe_loading_derzahnarzt.jpg_500px-spe_loading_derzahnarzt.jpg)](offline_stub)
 
 *Members of the French Resistance were ordered by the SOE to eliminate Standartenführer Konrad Dentist Hoffmann at the occupied Château near Marigny.*
 
 ## COOP 06 Attack on Mortain
 
-[![spe loading attack on mortain.jpg](/wikidata/images/thumb/c/c8/spe_loading_attack_on_mortain.jpg/500px-spe_loading_attack_on_mortain.jpg)](offline_stub)
+[![spe loading attack on mortain.jpg](_wikidata_images_thumb_c_c8_spe_loading_attack_on_mortain.jpg_500px-spe_loading_attack_on_mortain.jpg)](offline_stub)
 
 *Support the 2nd Panzer Division on the first day of Operation Lüttich.*
 
@@ -190,7 +188,7 @@ Infantry COOP mission for up to six players to make your way into Mortain as the
 
 ## COOP 06 Panzerkampfwagen
 
-[![spe loading panzerkampfwagen.jpg](/wikidata/images/thumb/1/1a/spe_loading_panzerkampfwagen.jpg/500px-spe_loading_panzerkampfwagen.jpg)](offline_stub)
+[![spe loading panzerkampfwagen.jpg](_wikidata_images_thumb_1_1a_spe_loading_panzerkampfwagen.jpg_500px-spe_loading_panzerkampfwagen.jpg)](offline_stub)
 
 *Command a German tank and destroy the Allied Armored Forces.*
 
@@ -200,25 +198,25 @@ Tank COOP mission for up to six players in two tanks of your choice from the wid
 
 ## COOP 10 Combat Patrol
 
-[![spe loading ww2 combatpatrol mortain.jpg](/wikidata/images/thumb/1/1c/spe_loading_ww2_combatpatrol_mortain.jpg/500px-spe_loading_ww2_combatpatrol_mortain.jpg)](offline_stub)
+[![spe loading ww2 combatpatrol mortain.jpg](_wikidata_images_thumb_1_1c_spe_loading_ww2_combatpatrol_mortain.jpg_500px-spe_loading_ww2_combatpatrol_mortain.jpg)](offline_stub)
 
 Spearhead version with faction selection, more tasks, wide customization via mission parameters and automatic support for WW2 mods.
 
 ## COOP 10 Escape
 
-[![spe loading ww2 escape mortain.jpg](/wikidata/images/thumb/8/85/spe_loading_ww2_escape_mortain.jpg/500px-spe_loading_ww2_escape_mortain.jpg)](offline_stub)
+[![spe loading ww2 escape mortain.jpg](_wikidata_images_thumb_8_85_spe_loading_ww2_escape_mortain.jpg_500px-spe_loading_ww2_escape_mortain.jpg)](offline_stub)
 
 Spearhead version with faction selection, a tougher experience and automatic support for WW2 mods.
 
 ## WL 16 Warlords
 
-[![spe loading ww2 warlords.jpg](/wikidata/images/thumb/7/70/spe_loading_ww2_warlords.jpg/500px-spe_loading_ww2_warlords.jpg)](offline_stub)
+[![spe loading ww2 warlords.jpg](_wikidata_images_thumb_7_70_spe_loading_ww2_warlords.jpg_500px-spe_loading_ww2_warlords.jpg)](offline_stub)
 
 Spearhead version with faction selection, more customization via mission parameters and automatic support for WW2 mods.
 
 ## ZGM 18 Zeus GameMaster
 
-[![spe loading ww2 zeus mortain.jpg](/wikidata/images/thumb/b/b8/spe_loading_ww2_zeus_mortain.jpg/500px-spe_loading_ww2_zeus_mortain.jpg)](offline_stub)
+[![spe loading ww2 zeus mortain.jpg](_wikidata_images_thumb_b_b8_spe_loading_ww2_zeus_mortain.jpg_500px-spe_loading_ww2_zeus_mortain.jpg)](offline_stub)
 
 Create your own missions and play your own way, with both US and German CO-OP scenarios pre-made and ready to go.
 

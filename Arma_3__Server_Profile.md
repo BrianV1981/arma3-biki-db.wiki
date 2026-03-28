@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
 | Arma 3 Server Configuration Overview | | | | |
@@ -24,14 +22,14 @@ User created profiles with a different naming are found at: C:\Users\%UserName%\
 
 ### Linux
 
-The name depends upon the [-name](Arma_3__Startup_Parameters#Profile_Options "Arma 3: Startup Parameters") parameter when starting the Arma 3 server.
+The name depends upon the [-name](Arma_3__Startup_Parameters#profile-options-arma-3-startup-parameters) parameter when starting the Arma 3 server.
 Having started the server with "./server -name=server" (-profiles seems to be useless on Linux) you'll find it as a subfolder of your arma-server directory, for example "/usr/home/arma-server/server/server.armaprofile".
 
 If you're not using the -name parameter, the default name "player" will be used and you'll find the Arma 3 profile in player/player.armaprofile.
 
 # Example Configuration File
 
-With [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") the difficulty levels were transformed to true presets (Recruit, Regular, Veteran). Each preset has exactly defined value for each difficulty option. If any of the options doesn't match the preset, the preset is changed to Custom. The particular flags stored in profile are only for the Custom preset, since Recruit, Regular and Veteran are fixed ones and predefined in the CfgDifficultyPresets config class.
+With [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") the difficulty levels were transformed to true presets (Recruit, Regular, Veteran). Each preset has exactly defined value for each difficulty option. If any of the options doesn't match the preset, the preset is changed to Custom. The particular flags stored in profile are only for the Custom preset, since Recruit, Regular and Veteran are fixed ones and predefined in the CfgDifficultyPresets config class.
 
 * Documentation of presets and data config as well as a list of the most significant changes in 1.58: [Arma 3: Difficulty Settings](Arma_3__Difficulty_Settings "Arma 3: Difficulty Settings")
 * Related forum thread: [Difficulty Overhaul](https://forums.bistudio.com/topic/188661-difficulty-overhaul/)

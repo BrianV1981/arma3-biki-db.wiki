@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set loaded ammo](index "Ylands Tile - Get-Set loaded ammo"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Loaded Ammo(Entity, Value)
 
-[![YlandsTile-1069.png](/wikidata/images/6/61/YlandsTile-1069.png)](offline_stub)
+[![YlandsTile-1069.png](_wikidata_images_6_61_YlandsTile-1069.png)](offline_stub)
 
 ```
 static setAmmo(target: YEntity, value: number): void;

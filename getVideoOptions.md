@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 
 Hover & click on the images for description
@@ -18,7 +16,7 @@ Syntax:
 :   getVideoOptions
 
 Return Value:
-:   [HashMap](HashMap "HashMap") - all video settings, the key is always a [String](String "String"), the value can be a [String](String "String"), [Number](Number "Number"), [Boolean](Boolean "Boolean") or [Array](Array "Array") (see [Example 1](#Example_1)).
+:   [HashMap](HashMap "HashMap") - all video settings, the key is always a [String](String "String"), the value can be a [String](String "String"), [Number](Number "Number"), [Boolean](Boolean "Boolean") or [Array](Array "Array") (see [Example 1](#example-1)).
 
     ⚠
 

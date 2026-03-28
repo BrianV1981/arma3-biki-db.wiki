@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Modding License](index "Arma 3 Modding License"))  
 
 Category: [Public Data](offline_stub "Category:Public Data")
@@ -34,7 +32,7 @@ Please, note that license summaries have no legal effect and are only of an info
 Our community is encouraged to use Bohemia Interactive's licenses for their own works. In some cases (usage of works which are released under any of the Share Alike licenses), usage of appropriate license is even mandatory.
 The flowchart below may help you in selecting the right license for your work.
 
-[![Licence Selection.jpg](/wikidata/images/thumb/1/11/Licence_Selection.jpg/1200px-Licence_Selection.jpg)](offline_stub)
+[![Licence Selection.jpg](_wikidata_images_thumb_1_11_Licence_Selection.jpg_1200px-Licence_Selection.jpg)](offline_stub)
 
 ### Embed the license banners
 

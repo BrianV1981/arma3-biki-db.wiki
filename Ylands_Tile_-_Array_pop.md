@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array pop](index "Ylands Tile - Array pop"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Pop(Array)
 
-[![YlandsTile-193.png](/wikidata/images/1/15/YlandsTile-193.png)](offline_stub)
+[![YlandsTile-193.png](_wikidata_images_1_15_YlandsTile-193.png)](offline_stub)
 
-[![YlandsTile-193-rv.png](/wikidata/images/2/2c/YlandsTile-193-rv.png)](offline_stub)
+[![YlandsTile-193-rv.png](_wikidata_images_2_2c_YlandsTile-193-rv.png)](offline_stub)
 
 ```
 pop(): T;
@@ -24,7 +22,7 @@ This instruction **removes** the last element of an array. This instruction chan
 
 ## Pop(Array)
 
-[![YlandsTile-900.png](/wikidata/images/0/0e/YlandsTile-900.png)](offline_stub)
+[![YlandsTile-900.png](_wikidata_images_0_0e_YlandsTile-900.png)](offline_stub)
 
 ```
 pop(): T[];

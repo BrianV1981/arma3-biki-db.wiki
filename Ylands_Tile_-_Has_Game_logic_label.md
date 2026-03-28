@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Has Game logic label](index "Ylands Tile - Has Game logic label"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

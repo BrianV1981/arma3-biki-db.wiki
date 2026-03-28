@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [OFP: Infantry](index "OFP: Infantry"))  
 
 Category: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")

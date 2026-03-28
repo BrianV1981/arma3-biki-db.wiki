@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -17,7 +15,7 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 Sideways listbox with only one entry visible at a time. More similar to [CT_COMBO](CT_COMBO "CT COMBO"). This control should probably not be used at all because of its poor usability. The user has to click through all entries to find the correct one. Use [CT_TOOLBOX](CT_TOOLBOX "CT TOOLBOX"), [CT_COMBO](CT_COMBO "CT COMBO") or [CT_LISTBOX](CT_LISTBOX "CT LISTBOX") instead.
 
-* [![A CT_XLISTBOX.](/wikidata/images/thumb/6/68/WuChaoRen_ctXListBox.png/240px-WuChaoRen_ctXListBox.png)](offline_stub "A CT_XLISTBOX.")
+* [![A CT_XLISTBOX.](_wikidata_images_thumb_6_68_WuChaoRen_ctXListBox.png_240px-WuChaoRen_ctXListBox.png)](offline_stub "A CT_XLISTBOX.")
 
   A CT_XLISTBOX.
 
@@ -29,14 +27,14 @@ Sideways listbox with only one entry visible at a time. More similar to [CT_COMB
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [Events: Listbox](User_Interface_Event_Handlers#Listbox_events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [Events: Listbox](User_Interface_Event_Handlers#listbox-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -255,7 +253,7 @@ soundSelect[] = {"\A3\ui_f\data\sound\RscListbox\soundSelect",0.09,1};
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

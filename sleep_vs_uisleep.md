@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [sleep vs uisleep](index "sleep vs uisleep"))
 
 [sleep](sleep "sleep") pauses the waiting when the game is paused, where [uiSleep](uiSleep "uiSleep") does not.

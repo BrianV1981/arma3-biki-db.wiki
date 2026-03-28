@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[ArmA: Armed Assault: Terrain Editing](offline_stub "Category:ArmA: Armed Assault: Terrain Editing")
 
 A terrain in Armed Assault is based on a regular grid network. Cell size can be freely set for every map but it is generally expected to be in range of meters or tens of metres.

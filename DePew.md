@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Mikero Tools](offline_stub "Category:Mikero Tools")
 
 DePew Version 3.xx by Mikero

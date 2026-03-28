@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Data Set row count](index "Ylands Tile - Data Set row count"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

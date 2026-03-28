@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Fish Event](index "Ylands Tile - On Fish Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Fish
 
-[![YlandsTile-431.png](/wikidata/images/e/ee/YlandsTile-431.png)](offline_stub)
+[![YlandsTile-431.png](_wikidata_images_e_ee_YlandsTile-431.png)](offline_stub)
 
 ### Availability
 
@@ -23,7 +21,7 @@ Called when a **player** uses a fishing rod to "fish".
 
 ## On Fish
 
-[![YlandsTile-432.png](/wikidata/images/c/c3/YlandsTile-432.png)](offline_stub)
+[![YlandsTile-432.png](_wikidata_images_c_c3_YlandsTile-432.png)](offline_stub)
 
 ### Availability
 

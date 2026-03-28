@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Voice Chat Channel](index "Ylands Game logic - Voice Chat Channel"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.5](offline_stub "Category:Ylands 1.5")

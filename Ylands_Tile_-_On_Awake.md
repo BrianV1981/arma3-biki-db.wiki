@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Awake](index "Ylands Tile - On Awake"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

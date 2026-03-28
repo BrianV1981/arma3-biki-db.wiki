@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [US Armed Forces (Arma 2)](index "US Armed Forces (Arma 2)"))  
 
 Categories: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")[Armaverse](offline_stub "Category:Armaverse")

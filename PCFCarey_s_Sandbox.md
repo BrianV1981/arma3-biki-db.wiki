@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [PCFCarey](offline_stub "User:PCFCarey")(Redirected from [PCFCarey's Sandbox](index "PCFCarey's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

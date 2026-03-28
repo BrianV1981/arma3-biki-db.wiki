@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 by [6thSense.eu](6thSense.eu "6thSense.eu")   
 Class lists for [6thSense.eu:Mod](6thSense.eu_Mod "6thSense.eu:Mod")
 

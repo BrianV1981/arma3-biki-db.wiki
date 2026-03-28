@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Custom instructions](index "Ylands Tutorial - Custom instructions"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Damage Entity Event](index "Ylands Tile - On Damage Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Damage
 
-[![YlandsTile-537.png](/wikidata/images/e/e3/YlandsTile-537.png)](offline_stub)
+[![YlandsTile-537.png](_wikidata_images_e_e3_YlandsTile-537.png)](offline_stub)
 
 ### Availability
 

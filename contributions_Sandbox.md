@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=contributions/Sandbox&oldid=107303>"

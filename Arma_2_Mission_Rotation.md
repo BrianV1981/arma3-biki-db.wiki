@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 2 Mission Rotation](index "Arma 2 Mission Rotation"))  
 
 Category: [Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")

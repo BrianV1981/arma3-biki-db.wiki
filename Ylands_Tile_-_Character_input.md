@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character input](index "Ylands Tile - Character input"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Vertical Input()
 
-[![YlandsTile-939.png](/wikidata/images/6/60/YlandsTile-939.png)](offline_stub)
+[![YlandsTile-939.png](_wikidata_images_6_60_YlandsTile-939.png)](offline_stub)
 
 ```
 static getPrimaryVerticalInput(): number;

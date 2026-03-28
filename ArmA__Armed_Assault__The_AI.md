@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Armed Assault: The AI](index "ArmA: Armed Assault: The AI"))
 
 ## Pages in category "AI"

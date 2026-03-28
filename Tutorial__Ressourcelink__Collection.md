@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma: Tutorials](offline_stub "Category:Arma: Tutorials")
 
 This Collection is supposed to provide all the information which are needed for all thinkable cases.
@@ -7,19 +5,19 @@ So it containes user created Tutorials as well as Developer provided ones. Also 
 
 ## Contents
 
-* [History Update History](Tutorial__Ressourcelink__Collection#Update "Tutorial (Ressourcelink) Collection")
-* [Resources Official Resources](Tutorial__Ressourcelink__Collection#Official "Tutorial (Ressourcelink) Collection")
-* [Documents Reference Documents](Tutorial__Ressourcelink__Collection#Reference "Tutorial (Ressourcelink) Collection")
-* [and suggested Tools required and suggested Tools](Tutorial__Ressourcelink__Collection#required "Tutorial (Ressourcelink) Collection")
-* [Tutorials Complete Tutorials](Tutorial__Ressourcelink__Collection#Complete "Tutorial (Ressourcelink) Collection")
-* [preperations common preperations](Tutorial__Ressourcelink__Collection#common "Tutorial (Ressourcelink) Collection")
-* [heightmap generating heightmap](Tutorial__Ressourcelink__Collection#generating "Tutorial (Ressourcelink) Collection")
-* [Sat and Mask Map creating Sat and Mask Map](Tutorial__Ressourcelink__Collection#creating "Tutorial (Ressourcelink) Collection")
-* [about configs and scriptfiles all about configs and scriptfiles](Tutorial__Ressourcelink__Collection#all "Tutorial (Ressourcelink) Collection")
-* [Objects handling Objects](Tutorial__Ressourcelink__Collection#handling "Tutorial (Ressourcelink) Collection")
-* [processes and packing final processes and packing](Tutorial__Ressourcelink__Collection#final "Tutorial (Ressourcelink) Collection")
-* [errors and their reasons know errors and their reasons](Tutorial__Ressourcelink__Collection#know "Tutorial (Ressourcelink) Collection")
-* [Troubleshooting](Tutorial__Ressourcelink__Collection#Troubleshooting "Tutorial (Ressourcelink) Collection")
+* [History Update History](Tutorial__Ressourcelink__Collection#update-tutorial-ressourcelink) Collection")
+* [Resources Official Resources](Tutorial__Ressourcelink__Collection#official-tutorial-ressourcelink) Collection")
+* [Documents Reference Documents](Tutorial__Ressourcelink__Collection#reference-tutorial-ressourcelink) Collection")
+* [and suggested Tools required and suggested Tools](Tutorial__Ressourcelink__Collection#required-tutorial-ressourcelink) Collection")
+* [Tutorials Complete Tutorials](Tutorial__Ressourcelink__Collection#complete-tutorial-ressourcelink) Collection")
+* [preperations common preperations](Tutorial__Ressourcelink__Collection#common-tutorial-ressourcelink) Collection")
+* [heightmap generating heightmap](Tutorial__Ressourcelink__Collection#generating-tutorial-ressourcelink) Collection")
+* [Sat and Mask Map creating Sat and Mask Map](Tutorial__Ressourcelink__Collection#creating-tutorial-ressourcelink) Collection")
+* [about configs and scriptfiles all about configs and scriptfiles](Tutorial__Ressourcelink__Collection#all-tutorial-ressourcelink) Collection")
+* [Objects handling Objects](Tutorial__Ressourcelink__Collection#handling-tutorial-ressourcelink) Collection")
+* [processes and packing final processes and packing](Tutorial__Ressourcelink__Collection#final-tutorial-ressourcelink) Collection")
+* [errors and their reasons know errors and their reasons](Tutorial__Ressourcelink__Collection#know-tutorial-ressourcelink) Collection")
+* [Troubleshooting](Tutorial__Ressourcelink__Collection#troubleshooting-tutorial-ressourcelink) Collection")
 
 ---
 

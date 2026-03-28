@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character get-set skill](index "Ylands Tile - Character get-set skill"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Active Skills(Player)
 
-[![YlandsTile-1098.png](/wikidata/images/6/66/YlandsTile-1098.png)](offline_stub)
+[![YlandsTile-1098.png](_wikidata_images_6_66_YlandsTile-1098.png)](offline_stub)
 
 ```
 static getActive(player: YCharacter): YSkill[];

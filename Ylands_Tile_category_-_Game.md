@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Game](index "Ylands Tile category - Game"))
 
 # Common

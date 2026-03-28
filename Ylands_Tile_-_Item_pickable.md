@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Item pickable](index "Ylands Tile - Item pickable"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

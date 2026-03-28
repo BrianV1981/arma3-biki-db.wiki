@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 Hover & click on the images for description
 
@@ -9,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Set effectivity of wings.
 
-    [![Advanced Helicopter Flight Model](/wikidata/images/thumb/8/85/BIS_Helicopter_DLC_Icon_v2.png/35px-BIS_Helicopter_DLC_Icon_v2.png)](Arma_3__Advanced_Helicopter_Flight_Model "Advanced Helicopter Flight Model")
+    [![Advanced Helicopter Flight Model](_wikidata_images_thumb_8_85_BIS_Helicopter_DLC_Icon_v2.png_35px-BIS_Helicopter_DLC_Icon_v2.png)](Arma_3__Advanced_Helicopter_Flight_Model "Advanced Helicopter Flight Model")
 
     For this command to have any effect, the [Advanced Flight Model](Arma_3__Advanced_Helicopter_Flight_Model "Arma 3: Advanced Helicopter Flight Model") (AFM) has to be enabled. AFM status can be checked with [difficultyEnabledRTD](difficultyEnabledRTD "difficultyEnabledRTD").
 

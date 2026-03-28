@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")
 
 The [Armory](Armory "Armory") can have its parameters set in various configs.

@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [ukf](index "ukf"))  
 
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![P:UKF Logo](/wikidata/images/6/6e/Ukflogo.gif)](offline_stub "P:UKF Logo")
+[![P:UKF Logo](_wikidata_images_6_6e_Ukflogo.gif)](offline_stub "P:UKF Logo")
 
 | Project UK Forces | |
 | --- | --- |
@@ -17,7 +15,7 @@ Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:O
 | External | Huey (aka Tankieboy), PE4, Jonny_LI, [da12thMonkey](offline_stub "User:Da12thMonkey") |
 | Released | N/A |
 | Version | N/A |
-| Link | [See below](Project_UK_Forces#Operation_Flashpoint:_Resistance "Project UK Forces") |
+| Link | [See below](Project_UK_Forces#operation-flashpoint-resistance-project-uk-forces) |
 
 ## Introduction
 
@@ -74,7 +72,7 @@ Project UK Forces have now ceased project work for Operation Flashpoint and have
 
 ### Introduction
 
-[![ukf aalogosml.jpg](/wikidata/images/4/47/ukf_aalogosml.jpg)](offline_stub)
+[![ukf aalogosml.jpg](_wikidata_images_4_47_ukf_aalogosml.jpg)](offline_stub)
   
   
 UKF is currently, making progress with content for Armed Assault. Rest assured that we've already made significant steps towards our first few planned releases, and that the team believes the graphical and scripting capabilities of the ArmA engine will allow us to create British equipment with a level of detail detail and functionality that could only be imagined in OFP.

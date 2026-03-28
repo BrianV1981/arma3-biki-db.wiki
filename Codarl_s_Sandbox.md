@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Codarl](offline_stub "User:Codarl")(Redirected from [Codarl's Sandbox](index "Codarl's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

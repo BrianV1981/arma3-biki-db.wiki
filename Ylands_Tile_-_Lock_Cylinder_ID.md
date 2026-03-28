@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Lock Cylinder ID](index "Ylands Tile - Lock Cylinder ID"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Lock Cylinder Id(Entity, Value)
 
-[![YlandsTile-1073.png](/wikidata/images/c/ca/YlandsTile-1073.png)](offline_stub)
+[![YlandsTile-1073.png](_wikidata_images_c_ca_YlandsTile-1073.png)](offline_stub)
 
 ```
 static setCylinderId(target: YEntity, value: number): void;

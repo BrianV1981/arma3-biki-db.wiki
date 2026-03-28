@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character team](index "Ylands Tile - Character team"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Players
 
-[![YlandsTile-541-get.png](/wikidata/images/c/cf/YlandsTile-541-get.png)](offline_stub)
+[![YlandsTile-541-get.png](_wikidata_images_c_cf_YlandsTile-541-get.png)](offline_stub)
 
 ```
 get players(): YCharacter[];

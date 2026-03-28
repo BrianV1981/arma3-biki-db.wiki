@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Feersum](offline_stub "User:Feersum")(Redirected from [Feersum's Sandbox](index "Feersum's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

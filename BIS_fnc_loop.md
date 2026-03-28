@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Loop stacked code/function with timing and conditional control. Code and conditions are executed in [non-scheduled environment](Scheduler#Unscheduled_Environment "Scheduler").
+:   Loop stacked code/function with timing and conditional control. Code and conditions are executed in [non-scheduled environment](Scheduler#unscheduled-environment-scheduler).
 
 Execution:
 :   [call](call "call")

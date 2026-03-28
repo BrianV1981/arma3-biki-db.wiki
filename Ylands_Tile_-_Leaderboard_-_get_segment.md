@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Leaderboard - get segment](index "Ylands Tile - Leaderboard - get segment"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Segment(Scope, Leaderboard, Period, From, To, On result)
 
-[![YlandsTile-1013.png](/wikidata/images/d/dd/YlandsTile-1013.png)](offline_stub)
+[![YlandsTile-1013.png](_wikidata_images_d_dd_YlandsTile-1013.png)](offline_stub)
 
 ```
 static getLeaderboardSegment(dataScope: YServerDataScope, leaderboardUid: String, leaderboardPeriod: YLeaderboardPeriod, from: number, to: number, onResult: (result: YLeaderboardSegmentResult) => void): void;

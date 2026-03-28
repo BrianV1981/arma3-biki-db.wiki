@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array shift](index "Ylands Tile - Array shift"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

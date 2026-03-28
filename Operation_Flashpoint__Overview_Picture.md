@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Mission Editing](offline_stub "Category:ArmA: Armed Assault: Mission Editing")
 
 ## Creating a picture for mission overviews
@@ -15,7 +13,7 @@ There are many different ones available, but the most popular ones in the gaming
 
 You can also take a single screenshot by using the [Print Screen / SysRq] button. This will put an image into the clipboard, which you can then paste into an image editing program.
 
-[![](/wikidata/images/thumb/3/35/Overview_tut_org.jpg/300px-Overview_tut_org.jpg)](offline_stub)
+[![](_wikidata_images_thumb_3_35_Overview_tut_org.jpg_300px-Overview_tut_org.jpg)](offline_stub)
 
 original, undistorted image (512x315px)
 
@@ -26,7 +24,7 @@ So - an image 315 pixels high should be 512 pixels wide.
 
 You can use different proportions, but these are the ones that fill out the menu frame in the mission preview the best.
 
-[![](/wikidata/images/thumb/6/6a/Overview_tut_formatted.jpg/300px-Overview_tut_formatted.jpg)](offline_stub)
+[![](_wikidata_images_thumb_6_6a_Overview_tut_formatted.jpg_300px-Overview_tut_formatted.jpg)](offline_stub)
 
 formatted (distorted) image (512x256px)
 
@@ -39,7 +37,7 @@ When you do distort the image it is normally better to make it bigger, rather th
 
 Save the picture in .JPG format.
 
-[![](/wikidata/images/thumb/f/fb/Overview_tut_menu.jpg/300px-Overview_tut_menu.jpg)](offline_stub)
+[![](_wikidata_images_thumb_f_fb_Overview_tut_menu.jpg_300px-Overview_tut_menu.jpg)](offline_stub)
 
 image visible in game menu (overview size:155x95px)
 

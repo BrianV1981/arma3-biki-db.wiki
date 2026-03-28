@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Universel](offline_stub "User:Universel")(Redirected from [Universel's Sandbox](index "Universel's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

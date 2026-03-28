@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [AI](Category_AI "Category:AI")
 
 In addition to [behaviour](AI_Behaviour "AI Behaviour") and [combat modes](Combat_Modes "Combat Modes"), there are other factors they may affect the overall activity of AI.

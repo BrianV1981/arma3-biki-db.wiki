@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 [Spearhead 1944](Spearhead_1944 "Spearhead 1944") adds some custom waypoints that help with controlling AI movement.
@@ -23,7 +21,7 @@ The waypoint has no effect if a [player](player "player") is [effective](effecti
 # Vehicle Path Calculated
 
 Sets vehicle to drive calculated path without stopping. Behaviour and speed setting affects the path.
-Vehicle path is first calculated, see  [PathCalculated Event Handler](Arma_3__Event_Handlers#PathCalculated "Arma 3: Event Handlers") for more information.
+Vehicle path is first calculated, see  [PathCalculated Event Handler](Arma_3__Event_Handlers#pathcalculated-arma-3-event-handlers) for more information.
 Only group leader vehicle follows the path.
 
 **Script File:** WW2\SPE_Core_f\System_Curator_f\waypoints\fn_wptankpathcalculated.sqf

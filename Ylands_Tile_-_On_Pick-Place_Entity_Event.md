@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Pick-Place Entity Event](index "Ylands Tile - On Pick-Place Entity Event"))
 
 -Obsolete-

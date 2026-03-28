@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.74") [1.74](offline_stub "Category:Introduced with Arma 3 version 1.74")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.74") [1.74](offline_stub "Category:Introduced with Arma 3 version 1.74")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Draws a static arrow (outline or color filled) on map. See [Example 4](#Example_4) for arrow removal.
+:   Draws a static arrow (outline or color filled) on map. See [Example 4](#example-4) for arrow removal.
 
     ⓘ
 
@@ -33,7 +31,7 @@ Parameters:
     * arrowThickness: [Number](Number "Number") - (Optional, default 10) arrow thickness in meters
     * arrowHeadLengthCoef: [Number](Number "Number") - (Optional, default 1/3) arrow head length compared to the total length of the arrow
     * arrowHeadWidthCoef: [Number](Number "Number") - (Optional, default 2) arrow head width compared to the arrow thickness
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98") arrowBaseWidthCoef: [Number](Number "Number") - (Optional, default 1) arrow base width compared to the arrow thickness
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98") arrowBaseWidthCoef: [Number](Number "Number") - (Optional, default 1) arrow base width compared to the arrow thickness
 :   fill: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) [true](true "true") to draw color filled arrow, [false](false "false") to draw outline
 :   map: [Control](Control "Control") - (Optional, default [display](findDisplay "findDisplay") 12 [displayCtrl](displayCtrl "displayCtrl") 51) map control
 
@@ -41,7 +39,7 @@ Return Value:
 :   [Array](Array "Array") - arrow reference for removal in format [idd, idc, ehId] or empty array [] on removal operation
       
       
-    [![fnc drawArrow.jpg](/wikidata/images/thumb/9/95/fnc_drawArrow.jpg/448px-fnc_drawArrow.jpg)](offline_stub) [![BIS fnc drawArrow2.jpg](/wikidata/images/thumb/c/c0/BIS_fnc_drawArrow2.jpg/400px-BIS_fnc_drawArrow2.jpg)](offline_stub)
+    [![fnc drawArrow.jpg](_wikidata_images_thumb_9_95_fnc_drawArrow.jpg_448px-fnc_drawArrow.jpg)](offline_stub) [![BIS fnc drawArrow2.jpg](_wikidata_images_thumb_c_c0_BIS_fnc_drawArrow2.jpg_400px-BIS_fnc_drawArrow2.jpg)](offline_stub)
 
 ### Examples
 
@@ -61,7 +59,7 @@ Example 3:
     myArrow3 [=](a___b) [_pos1, _pos2, [1,0,0,1], [1,1[/](a___b)5,5]] <call> BIS_fnc_drawArrow;
 
 Example 4:
-:   Remove the arrow created in [Example 3](#Example_3):
+:   Remove the arrow created in [Example 3](#example-3):
 
     myArrow3 <call> BIS_fnc_drawArrow;
 

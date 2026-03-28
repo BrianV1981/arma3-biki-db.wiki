@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Fixed Update](index "Ylands Tile - On Fixed Update"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Fixed Update
 
-[![YlandsTile-940.png](/wikidata/images/c/c7/YlandsTile-940.png)](offline_stub)
+[![YlandsTile-940.png](_wikidata_images_c_c7_YlandsTile-940.png)](offline_stub)
 
 ### Availability
 

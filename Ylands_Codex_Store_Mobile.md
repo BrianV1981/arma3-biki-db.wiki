@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Store Mobile](index "Ylands Codex Store Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

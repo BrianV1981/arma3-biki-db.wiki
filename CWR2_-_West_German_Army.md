@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [CWR2](offline_stub "Category:CWR2")[ArmA: Armed Assault: Extensions](offline_stub "Category:ArmA: Armed Assault: Extensions")
 
 | CWR2 - West German Army | |
@@ -106,49 +104,49 @@ Some Vehicles also included in winter and NATO camo.
 
 ## Gallery
 
-* [![Soldiers](/wikidata/images/thumb/f/f9/CWR2_BW_soldiers.jpg/120px-CWR2_BW_soldiers.jpg)](offline_stub "Soldiers")
+* [![Soldiers](_wikidata_images_thumb_f_f9_CWR2_BW_soldiers.jpg_120px-CWR2_BW_soldiers.jpg)](offline_stub "Soldiers")
 
   Soldiers
-* [![G3 series](/wikidata/images/thumb/c/c0/CWR2_bw_G3series.jpg/120px-CWR2_bw_G3series.jpg)](offline_stub "G3 series")
+* [![G3 series](_wikidata_images_thumb_c_c0_CWR2_bw_G3series.jpg_120px-CWR2_bw_G3series.jpg)](offline_stub "G3 series")
 
   G3 series
-* [![Targets](/wikidata/images/thumb/4/4d/cwr2_bw_targets.jpg/77px-cwr2_bw_targets.jpg)](offline_stub "Targets")
+* [![Targets](_wikidata_images_thumb_4_4d_cwr2_bw_targets.jpg_77px-cwr2_bw_targets.jpg)](offline_stub "Targets")
 
   Targets
-* [![Crates](/wikidata/images/thumb/0/04/cwr2_bw_crate.jpg/120px-cwr2_bw_crate.jpg)](offline_stub "Crates")
+* [![Crates](_wikidata_images_thumb_0_04_cwr2_bw_crate.jpg_120px-cwr2_bw_crate.jpg)](offline_stub "Crates")
 
   Crates
-* [![Weapons](/wikidata/images/thumb/4/4f/CWR2_bw_mg_mp_gren.jpg/120px-CWR2_bw_mg_mp_gren.jpg)](offline_stub "Weapons")
+* [![Weapons](_wikidata_images_thumb_4_4f_CWR2_bw_mg_mp_gren.jpg_120px-CWR2_bw_mg_mp_gren.jpg)](offline_stub "Weapons")
 
   Weapons
-* [![VW Iltis Jeep (with Milan)](/wikidata/images/thumb/2/21/cwr2_bw_vw_iltis_milan.jpg/120px-cwr2_bw_vw_iltis_milan.jpg)](offline_stub "VW Iltis Jeep (with Milan)")
+* [![VW Iltis Jeep (with Milan)](_wikidata_images_thumb_2_21_cwr2_bw_vw_iltis_milan.jpg_120px-cwr2_bw_vw_iltis_milan.jpg)](offline_stub "VW Iltis Jeep (with Milan)")
 
   VW Iltis Jeep (with Milan)
-* [![Unimog](/wikidata/images/thumb/7/73/cwr2_unimog.jpg/120px-cwr2_unimog.jpg)](offline_stub "Unimog")
+* [![Unimog](_wikidata_images_thumb_7_73_cwr2_unimog.jpg_120px-cwr2_unimog.jpg)](offline_stub "Unimog")
 
   Unimog
-* [![M113A1](/wikidata/images/thumb/1/15/cwr2_bw_m113.jpg/120px-cwr2_bw_m113.jpg)](offline_stub "M113A1")
+* [![M113A1](_wikidata_images_thumb_1_15_cwr2_bw_m113.jpg_120px-cwr2_bw_m113.jpg)](offline_stub "M113A1")
 
   M113A1
-* [![MAN 630 L2AE](/wikidata/images/thumb/0/0c/cwr2_de_MAN_630.jpg/120px-cwr2_de_MAN_630.jpg)](offline_stub "MAN 630 L2AE")
+* [![MAN 630 L2AE](_wikidata_images_thumb_0_0c_cwr2_de_MAN_630.jpg_120px-cwr2_de_MAN_630.jpg)](offline_stub "MAN 630 L2AE")
 
   MAN 630 L2AE
-* [![Leopard 2 at Eilte](/wikidata/images/thumb/0/0e/cwr2_bw_leo2.jpg/120px-cwr2_bw_leo2.jpg)](offline_stub "Leopard 2 at Eilte")
+* [![Leopard 2 at Eilte](_wikidata_images_thumb_0_0e_cwr2_bw_leo2.jpg_120px-cwr2_bw_leo2.jpg)](offline_stub "Leopard 2 at Eilte")
 
   Leopard 2 at Eilte
-* [![Marder 1A1](/wikidata/images/thumb/b/b8/cwr2_marder_1A1.jpg/120px-cwr2_marder_1A1.jpg)](offline_stub "Marder 1A1")
+* [![Marder 1A1](_wikidata_images_thumb_b_b8_cwr2_marder_1A1.jpg_120px-cwr2_marder_1A1.jpg)](offline_stub "Marder 1A1")
 
   Marder 1A1
-* [![UH1-D](/wikidata/images/thumb/d/de/cwr2_bw_uh1d_olive.jpg/120px-cwr2_bw_uh1d_olive.jpg)](offline_stub "UH1-D")
+* [![UH1-D](_wikidata_images_thumb_d_de_cwr2_bw_uh1d_olive.jpg_120px-cwr2_bw_uh1d_olive.jpg)](offline_stub "UH1-D")
 
   UH1-D
-* [![Medical Unimog](/wikidata/images/thumb/f/f7/cwr2_bw_unimog_krkw.jpg/120px-cwr2_bw_unimog_krkw.jpg)](offline_stub "Medical Unimog")
+* [![Medical Unimog](_wikidata_images_thumb_f_f7_cwr2_bw_unimog_krkw.jpg_120px-cwr2_bw_unimog_krkw.jpg)](offline_stub "Medical Unimog")
 
   Medical Unimog
-* [![SpPz Luchs A1](/wikidata/images/thumb/4/42/Luchs_A1_Bundeswehr.jpeg/120px-Luchs_A1_Bundeswehr.jpeg)](offline_stub "SpPz Luchs A1")
+* [![SpPz Luchs A1](_wikidata_images_thumb_4_42_Luchs_A1_Bundeswehr.jpeg_120px-Luchs_A1_Bundeswehr.jpeg)](offline_stub "SpPz Luchs A1")
 
   SpPz Luchs A1
-* [![G.91 Gina bomber](/wikidata/images/thumb/5/54/cwr2_bw_g91g.jpg/120px-cwr2_bw_g91g.jpg)](offline_stub "G.91 Gina bomber")
+* [![G.91 Gina bomber](_wikidata_images_thumb_5_54_cwr2_bw_g91g.jpg_120px-cwr2_bw_g91g.jpg)](offline_stub "G.91 Gina bomber")
 
   G.91 Gina bomber
 

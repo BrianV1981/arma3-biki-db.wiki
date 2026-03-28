@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Scripting Topics](offline_stub "Category:Scripting Topics")[Introduced with Arma 3 version 2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
@@ -109,7 +107,7 @@ And the result, after executing <findDisplay> 46 <createDisplay> "MyRscDisplayEm
 
 ## Check Imported Classes
 
-In debug console type [utils 2](Arma_3__Utilities#Print_Config "Arma 3: Utilities"), LOCAL EXEC, and select mission config from drop down menu. The mission config will be displayed including imported classes
+In debug console type [utils 2](Arma_3__Utilities#print-config-arma-3-utilities), LOCAL EXEC, and select mission config from drop down menu. The mission config will be displayed including imported classes
 
 Retrieved from "<https://community.bistudio.com/wiki?title=import_(Config)&oldid=352475>"
 

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,11 +11,11 @@ Description:
 
     ⚠
 
-    The backpack added with this command will be created on the PC [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") to the unit you are adding it to, even if executed on the server.
+    The backpack added with this command will be created on the PC [local](Multiplayer_Scripting#locality-multiplayer-scripting) to the unit you are adding it to, even if executed on the server.
 
     Because of this, if non-local unit is the target and one tries to immediately access added backpack, the backpack returned will be [null](objNull "objNull").
 
-    When adding backpack dynamically to a remote unit, [wait until](waitUntil "waitUntil") the backpack is added (See [Example 2](#Example_2)).
+    When adding backpack dynamically to a remote unit, [wait until](waitUntil "waitUntil") the backpack is added (See [Example 2](#example-2)).
 
 Groups:
 :   [Unit Inventory](offline_stub "Category:Command Group: Unit Inventory")

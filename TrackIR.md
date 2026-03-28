@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")[Arma 2](offline_stub "Category:Arma 2")[Arma 3](offline_stub "Category:Arma 3")[Take On Helicopters](offline_stub "Category:Take On Helicopters")
 
 TrackIR is a virtual reality personal computer control device developed by NaturalPoint. It can track the user's head movements in full 6DOF, on the X-, Y- and Z-axis and, using this data, can communicate with an arbitrary program where the user's head is pointing and thus update the screen as if they were looking around. For example, with a flight simulator, the player can look around the cockpit.

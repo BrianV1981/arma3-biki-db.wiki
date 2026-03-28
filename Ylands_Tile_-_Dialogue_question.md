@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Dialogue question](index "Ylands Tile - Dialogue question"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Question
 
-[![YlandsTile-222-get.png](/wikidata/images/5/5f/YlandsTile-222-get.png)](offline_stub)
+[![YlandsTile-222-get.png](_wikidata_images_5_5f_YlandsTile-222-get.png)](offline_stub)
 
-[![YlandsTile-222-set.png](/wikidata/images/3/37/YlandsTile-222-set.png)](offline_stub)
+[![YlandsTile-222-set.png](_wikidata_images_3_37_YlandsTile-222-set.png)](offline_stub)
 
 ```
 get question(): string;

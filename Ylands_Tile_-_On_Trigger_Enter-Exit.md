@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Trigger Enter-Exit](index "Ylands Tile - On Trigger Enter-Exit"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Trigger Exit
 
-[![YlandsTile-5.png](/wikidata/images/3/3c/YlandsTile-5.png)](offline_stub)
+[![YlandsTile-5.png](_wikidata_images_3_3c_YlandsTile-5.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called whenever an entity exit the Trigger Zone.
 
 ## On Trigger Exit
 
-[![YlandsTile-556.png](/wikidata/images/5/5b/YlandsTile-556.png)](offline_stub)
+[![YlandsTile-556.png](_wikidata_images_5_5b_YlandsTile-556.png)](offline_stub)
 
 ### Availability
 

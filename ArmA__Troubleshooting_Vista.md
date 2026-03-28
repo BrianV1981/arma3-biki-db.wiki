@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Troubleshooting Vista](index "ArmA: Troubleshooting Vista"))  
 
 Category: [ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")
@@ -36,11 +34,11 @@ If you are not comfortable installing beta patched and you prefer to wait for a 
 * You could add this selection by using command-line tool (administrator-privileges needed) BCDEdit with following commands:
   + bcdedit /copy {current} /d "Limited to 3GB"
   + bcdedit /set {Insert given new entry ID here} truncatememory 3221225472
-* More info on boot parameters available below, in the [Related Links](#Related_Links) section
+* More info on boot parameters available below, in the [Related Links](#related-links) section
 
 ## D3DX9_30.dll Not Found
 
-* Check [above](ArmA__Armed_Assault__Troubleshooting_Vista#Getting_ArmA_to_run_properly_on_Vista "ArmA: Armed Assault: Troubleshooting Vista") for the DirectX9/10 redistributable, this resolves this issue.
+* Check [above](ArmA__Armed_Assault__Troubleshooting_Vista#getting-arma-to-run-properly-on-vista-arma-armed-assault-troubleshooting-vista) for the DirectX9/10 redistributable, this resolves this issue.
 
 ## When shutting down the game, you get a bluescreen "Process has locked Pages"
 

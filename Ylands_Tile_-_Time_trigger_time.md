@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Time trigger time](index "Ylands Tile - Time trigger time"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

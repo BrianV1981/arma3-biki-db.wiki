@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -16,18 +14,18 @@ Category: [Control Types](offline_stub "Category:Control Types")
 ## Introduction
 
 The CT_TREE, also referred to as tree view (tv), is a control with similar functionality as the [CT_LISTBOX](CT_LISTBOX "CT LISTBOX"). In addition to that it supports multiple levels of entries as well as a search functionality.  
-Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.01") [2.01](offline_stub "Category:Introduced with Arma 3 version 2.01 (page does not exist)"): Multiple selections are now also supported via commands.
+Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.01") [2.01](offline_stub "Category:Introduced with Arma 3 version 2.01 (page does not exist)"): Multiple selections are now also supported via commands.
 
 ⚠
 
 The engine driven search is very slow. Searching a tree view with many entries can freeze the game.
 
-* [![A CT_TREE in 1.96.](/wikidata/images/thumb/a/a6/CT_TREE.png/207px-CT_TREE.png)](offline_stub "A CT_TREE in 1.96.")
+* [![A CT_TREE in 1.96.](_wikidata_images_thumb_a_a6_CT_TREE.png_207px-CT_TREE.png)](offline_stub "A CT_TREE in 1.96.")
 
-  A CT_TREE in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96").
-* [![A CT_TREE with search in 1.96.](/wikidata/images/thumb/1/16/CT_TREE_SEARCH.jpg/190px-CT_TREE_SEARCH.jpg)](offline_stub "A CT_TREE with search in 1.96.")
+  A CT_TREE in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96").
+* [![A CT_TREE with search in 1.96.](_wikidata_images_thumb_1_16_CT_TREE_SEARCH.jpg_190px-CT_TREE_SEARCH.jpg)](offline_stub "A CT_TREE with search in 1.96.")
 
-  A CT_TREE with search in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96").
+  A CT_TREE with search in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96").
 
 ### Related commands & functions
 
@@ -37,14 +35,14 @@ The engine driven search is very slow. Searching a tree view with many entries c
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [Events: Tree View](User_Interface_Event_Handlers#Tree_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [Events: Tree View](User_Interface_Event_Handlers#tree-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -106,10 +104,10 @@ Type
 Description
 :   These lines connect the different entries for better clarity.
 
-* [![colorLines[] = {1,1,1,1};](/wikidata/images/thumb/b/b6/CT_TREE_Lines.jpg/120px-CT_TREE_Lines.jpg)](offline_stub "colorLines[] = {1,1,1,1};")
+* [![colorLines[] = {1,1,1,1};](_wikidata_images_thumb_b_b6_CT_TREE_Lines.jpg_120px-CT_TREE_Lines.jpg)](offline_stub "colorLines[] = {1,1,1,1};")
 
   colorLines[] = {1,1,1,1};
-* [![colorLines[] = {0,0,0,0};](/wikidata/images/thumb/a/a1/CT_TREE_NoLines.jpg/120px-CT_TREE_NoLines.jpg)](offline_stub "colorLines[] = {0,0,0,0};")
+* [![colorLines[] = {0,0,0,0};](_wikidata_images_thumb_a_a1_CT_TREE_NoLines.jpg_120px-CT_TREE_NoLines.jpg)](offline_stub "colorLines[] = {0,0,0,0};")
 
   colorLines[] = {0,0,0,0};
 
@@ -413,7 +411,7 @@ Description
 
 ⓘ
 
-Commands to retrieve all selected entries in a multi selection tv are only available after [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.01") [2.01](offline_stub "Category:Introduced with Arma 3 version 2.01 (page does not exist)").
+Commands to retrieve all selected entries in a multi selection tv are only available after [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.01") [2.01](offline_stub "Category:Introduced with Arma 3 version 2.01 (page does not exist)").
 
 ```
 multiselectEnabled = 1;
@@ -421,7 +419,7 @@ multiselectEnabled = 1;
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

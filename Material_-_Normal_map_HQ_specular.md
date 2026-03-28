@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 **Material with high quality Normal map and specular map, per pixel specularity**
 
 ```

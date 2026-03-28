@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set position animator](index "Ylands Tile - Get-Set position animator"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

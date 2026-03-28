@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Shuffle array](index "Ylands Tile - Shuffle array"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

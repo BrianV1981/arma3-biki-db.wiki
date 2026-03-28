@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![TargetBootcampHumanSimple F.jpg](/wikidata/images/thumb/5/5e/TargetBootcampHumanSimple_F.jpg/270px-TargetBootcampHumanSimple_F.jpg)](offline_stub)
+[![TargetBootcampHumanSimple F.jpg](_wikidata_images_thumb_5_5e_TargetBootcampHumanSimple_F.jpg_270px-TargetBootcampHumanSimple_F.jpg)](offline_stub)
 
 Arma 3 comes with a variety of shooting targets. Most of these targets come with a somewhat hidden functionality which is explained on this page.
 
@@ -29,7 +27,7 @@ popUpTarget <animateSource> ["terc", 0]; // target will have an angle of 90° e.
 ## Example mission with "noPop" and "terc"
 
 1. Open a new mission in [Eden Editor](offline_stub "Category:Eden Editor") and save it.
-2. Place three pop-up targets. Make sure they are compatible. See [Arma 3: Shooting Targets - Targets](Arma_3__Shooting_Targets#Targets "Arma 3: Shooting Targets").
+2. Place three pop-up targets. Make sure they are compatible. See [Arma 3: Shooting Targets - Targets](Arma_3__Shooting_Targets#targets-arma-3-shooting-targets).
 3. Name the pop-up targets target_0, target_1, target_2.
 4. Place any object you would like to use to control the targets' states and name it flag_control_targets.
 5. Navigate to *Menu Strip* → *Scenario* → *Open Scenario Folder*.
@@ -194,7 +192,7 @@ The following targets all possess some sort of animation source. One can use [an
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_Shooting_Targets "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-shooting-targets-biki-export-scripts) page.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Shooting_Targets&oldid=352061>"
 

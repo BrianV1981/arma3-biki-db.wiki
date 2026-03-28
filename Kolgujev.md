@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Terrains](offline_stub "Category:Operation Flashpoint: Terrains")
 
 Kolgujev looks like a mountain peak coming out from the sea. It is littered with destroyed villages and dead trees, lending it a somewhat dark atmosphere.
@@ -10,13 +8,13 @@ Kolgujev looks like a mountain peak coming out from the sea. It is littered with
 
 A noticeable thing about Kolgujev is that the towns on the map have no names at all. The towns to the east are all destroyed. There are no large towns on Kolgujev, but the island has many military bases. Most bases look identical, being only different in size.
 
-[![](/wikidata/images/thumb/0/08/kolgujev_1.jpg/200px-kolgujev_1.jpg)](offline_stub)
+[![](_wikidata_images_thumb_0_08_kolgujev_1.jpg_200px-kolgujev_1.jpg)](offline_stub)
 
 A destroyed village
 
-On the most eastern part of Kolgujev, protected by towers and 2 layers of fencing there is [Guba's](Operation_Flashpoint__Main_Characters#General_Guba "Operation Flashpoint: Main Characters") residence.
+On the most eastern part of Kolgujev, protected by towers and 2 layers of fencing there is [Guba's](Operation_Flashpoint__Main_Characters#general-guba-operation-flashpoint-main-characters) residence.
 
-[![](/wikidata/images/thumb/5/5e/kolgujev_2.jpg/200px-kolgujev_2.jpg)](offline_stub)
+[![](_wikidata_images_thumb_5_5e_kolgujev_2.jpg_200px-kolgujev_2.jpg)](offline_stub)
 
 Guba's Residence
 

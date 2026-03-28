@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 There are three animation types in Arma/Ofp
 
 * [Island Animations](Island_Anims_-_Care_and_feeding "Island Anims - Care and feeding")

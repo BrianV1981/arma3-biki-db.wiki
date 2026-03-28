@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
@@ -9,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Returns the value of the given entity's [attribute](Eden_Editor__Entity_Attributes "Eden Editor: Entity Attributes") in [Eden Editor](offline_stub "Category:Eden Editor").  
       
-    An attribute is identified by its property (data when it is engine-drive attribute) value in config. For the list of all attributes with their properties, see [Setting Attributes](Eden_Editor__Setting_Attributes#Attributes "Eden Editor: Setting Attributes").
+    An attribute is identified by its property (data when it is engine-drive attribute) value in config. For the list of all attributes with their properties, see [Setting Attributes](Eden_Editor__Setting_Attributes#attributes-eden-editor-setting-attributes).
 
     ⚠
 

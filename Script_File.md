@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
 A script file is multiple commands and arguments defining wanted behaviour from the game, all grouped together in a textfile. This code does a specific task handled by the game engine. The common extensions for Arma scripts are **.sqf** and **.sqs**, depending on the used syntax: [SQF](SQF_Syntax "SQF Syntax") or (deprecated) [SQS Syntax](SQS_Syntax "SQS Syntax").

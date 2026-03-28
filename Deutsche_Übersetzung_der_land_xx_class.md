@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 **disclaimer**
 
 This Article is no individual content written in another than the allowed english language. It is a translation of an existing english content which can be found [here](The_Land_xx_class "The Land xx class") on this Wiki Board. The only purpose is to make this original content readable for people with less English skills.

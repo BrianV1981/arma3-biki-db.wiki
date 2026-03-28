@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Category: [GUI Topics](offline_stub "Category:GUI Topics")
 
 ## Example
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 You can check some of the grid systems on an interactive test menu ingame:
 
 * Open [Eden Editor](offline_stub "Category:Eden Editor")
@@ -21,7 +19,7 @@ Or
 
 This will create a menu where you can see how all grid systems react to specific resolutions, aspect ratios and interface sizes.
 
-:   [![a3 GUI grids.png](/wikidata/images/thumb/c/c5/a3_GUI_grids.png/320px-a3_GUI_grids.png)](offline_stub)
+:   [![a3 GUI grids.png](_wikidata_images_thumb_c_c5_a3_GUI_grids.png_320px-a3_GUI_grids.png)](offline_stub)
 
 * Hovering over each grid will show a detailed description in tooltip.
 * Data for each grid shows the current size and max number of grids horizontally and vertically. Useful for making sure your menu proportions will work in all combinations.
@@ -50,7 +48,7 @@ The following table contains some scenarios and which grid to choose accordingly
 
 ### Absolute
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 The absolute grid refers to a 4:3 screen with UI size "Very Large". It is the oldest of the three grids (absolute, safeZone and pixelGrid). Because of this it is never advisable to use it. Config example:
 
 ```
@@ -66,9 +64,9 @@ class TextAbsolute : RscText
 
 ### SafeZone
 
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
+[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
 
-[![](/wikidata/images/thumb/6/6b/UI_12-3.jpg/500px-UI_12-3.jpg)](offline_stub)
+[![](_wikidata_images_thumb_6_6b_UI_12-3.jpg_500px-UI_12-3.jpg)](offline_stub)
 
 safeZone values and their position on a triple screen setup.
 
@@ -104,9 +102,9 @@ class TextboxFullTripleScreen : RscText
 
 ### GUI_GRID
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![](/wikidata/images/thumb/7/76/GUI_GRID_defines.png/500px-GUI_GRID_defines.png)](offline_stub)
+[![](_wikidata_images_thumb_7_76_GUI_GRID_defines.png_500px-GUI_GRID_defines.png)](offline_stub)
 
 GUI_GRIDs on "Very Large", "Normal" and "Very Small" (from top to bottom) on a 1920x1080 (16:9) screen. Not shown here are the pictures for the UI sizes "Small" and "Large".
 
@@ -254,7 +252,7 @@ class MyDialog
 
 ### [Pixel Grid](Pixel_Grid_System "Pixel Grid System")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 The pixel grid system was introduced to resolve issues with UI elements which appeared not as they should be because of the fact that the computer can't draw in between pixels. For a more in depth explanation of the grid go to the [dedicated BIKI page](Pixel_Grid_System "Pixel Grid System"). The base controls from which to inherit from usually start with ctrl, eg. ctrlPicture, ctrlStrucuturedText, etc.. Mixing controls with different grids on the same dialog might lead to undesired visuals.
 
 #### Commands
@@ -390,7 +388,7 @@ The currently used grid in the GUI editor is the GUI_GRID but only in name. It a
 | Variable: | GUI_GRID | Variable when grid is exported | GUI_GRID |
 
 To fix this you can press `Ctrl` + `G` to define your own grid. Be aware that it is not saved when closing the GUI editor. This is what it should be like:  
-[![guieditorgrid.png](/wikidata/images/thumb/2/2b/guieditorgrid.png/900px-guieditorgrid.png)](offline_stub)
+[![guieditorgrid.png](_wikidata_images_thumb_2_2b_guieditorgrid.png_900px-guieditorgrid.png)](offline_stub)
 
 To use other grids you have to replace all macros. For GUI_GRID this would mean:
 

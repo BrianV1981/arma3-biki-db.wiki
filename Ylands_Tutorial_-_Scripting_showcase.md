@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Scripting showcase](index "Ylands Tutorial - Scripting showcase"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

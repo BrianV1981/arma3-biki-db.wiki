@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -37,8 +35,8 @@ Parameters:
 :   **description**:
 
     * [Array](Array "Array") - Task description in the format ["description", "title", "marker"] - "marker" is depreciated, functionally does nothing
-      + Description and Title can also be a [format](format "format") array [ "Text", var1, var2, ... ] where Text will be localized and then formatted per client, see [Example 4](#Example_4)
-    * [String](String "String") - [CfgTaskDescriptions](Description.ext#CfgTaskDescriptions "Description.ext") class name, if empty string is used then [CfgTaskDescriptions](Description.ext#CfgTaskDescriptions "Description.ext") is searched for a class matching the tasks TaskID
+      + Description and Title can also be a [format](format "format") array [ "Text", var1, var2, ... ] where Text will be localized and then formatted per client, see [Example 4](#example-4)
+    * [String](String "String") - [CfgTaskDescriptions](Description.ext#cfgtaskdescriptions-descriptionext) class name, if empty string is used then [CfgTaskDescriptions](Description.ext#cfgtaskdescriptions-descriptionext) is searched for a class matching the tasks TaskID
 :   **destination** (Optional): Task destination
 
     * [Object](Object "Object") - Use [objNull](objNull "objNull") to set no position
@@ -62,7 +60,7 @@ Parameters:
       + > 0 as [true](true "true")
 :   **priority**: [Number](Number "Number") - (Optional) priority. When the current task is completed, the system selects the one with the largest priority >= 0. To avoid auto assignment of that task, give it a priority of -1.
 :   **showNotification**: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) true to show notification, false to disable it
-:   **type**: [String](String "String") - (Optional, default "") [vanilla](Arma_3__Task_Framework#Task_Icons "Arma 3: Task Framework") or [custom](Description.ext#CfgTaskTypes "Description.ext") task type; if not defined, empty (no) type is used
+:   **type**: [String](String "String") - (Optional, default "") [vanilla](Arma_3__Task_Framework#task-icons-arma-3-task-framework) or [custom](Description.ext#cfgtasktypes-descriptionext) task type; if not defined, empty (no) type is used
 :   **visibleIn3D**: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) true to make task always visible in 3D
 
 Return Value:
@@ -132,7 +130,7 @@ See also:
 
 [Lou Montana](offline_stub "User:Lou Montana") - [c](offline_stub "Special:Contributions/Lou Montana")
 :   Posted on Feb 02, 2018 - 13:15 (UTC)
-:   You can define a [CfgTaskDescriptions](Description.ext#CfgTaskDescriptions "Description.ext") part in [description.ext](Description.ext "Description.ext"), such as:
+:   You can define a [CfgTaskDescriptions](Description.ext#cfgtaskdescriptions-descriptionext) part in [description.ext](Description.ext "Description.ext"), such as:
 
     ```
     class CfgTaskDescriptions

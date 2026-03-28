@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arrays](offline_stub "Category:Arrays")
 
 Default [Mission Editor](Mission_Editor "Mission Editor") [Terrains](offline_stub "Category:Arma: Terrains") dates
@@ -44,7 +42,7 @@ Default [Mission Editor](Mission_Editor "Mission Editor") [Terrains](offline_stu
 
 ⚠
 
-Please note that this array format does not contain seconds. See [daytime examples](dayTime#Examples "dayTime") for an alternative.
+Please note that this array format does not contain seconds. See [daytime examples](dayTime#examples-daytime) for an alternative.
 
 **Description:**
 all values are [Numbers](Number "Number"). *month* and *day* start at 1:

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
 ⓘ
@@ -93,7 +91,7 @@ TODO
 
 # ČSLA 3
 
-[![CSLA3](/wikidata/images/c/cb/csla3.jpg)](offline_stub "CSLA3")
+[![CSLA3](_wikidata_images_c_cb_csla3.jpg)](offline_stub "CSLA3")
 
 | Czechoslovak Peoples Army | |
 | --- | --- |
@@ -200,35 +198,35 @@ Edge, bxbx, Str, Jennik, Gugla, Armored Sheep
 
 ## Screenshots
 
-* [![Infantry with OT-64 SKOT](/wikidata/images/thumb/8/80/csla3_scr1.jpg/360px-csla3_scr1.jpg)](offline_stub "Infantry with OT-64 SKOT")
+* [![Infantry with OT-64 SKOT](_wikidata_images_thumb_8_80_csla3_scr1.jpg_360px-csla3_scr1.jpg)](offline_stub "Infantry with OT-64 SKOT")
 
   Infantry with OT-64 SKOT
-* [![Tatra T-813 Kolos](/wikidata/images/thumb/7/78/csla3_scr2.jpg/377px-csla3_scr2.jpg)](offline_stub "Tatra T-813 Kolos")
+* [![Tatra T-813 Kolos](_wikidata_images_thumb_7_78_csla3_scr2.jpg_377px-csla3_scr2.jpg)](offline_stub "Tatra T-813 Kolos")
 
   Tatra T-813 Kolos
-* [![UK-59 on tripod](/wikidata/images/thumb/b/b5/csla3_scr3.jpg/315px-csla3_scr3.jpg)](offline_stub "UK-59 on tripod")
+* [![UK-59 on tripod](_wikidata_images_thumb_b_b5_csla3_scr3.jpg_315px-csla3_scr3.jpg)](offline_stub "UK-59 on tripod")
 
   UK-59 on tripod
-* [![Sa-58 with Meopta](/wikidata/images/thumb/2/23/csla3_scr4.jpg/315px-csla3_scr4.jpg)](offline_stub "Sa-58 with Meopta")
+* [![Sa-58 with Meopta](_wikidata_images_thumb_2_23_csla3_scr4.jpg_315px-csla3_scr4.jpg)](offline_stub "Sa-58 with Meopta")
 
   Sa-58 with Meopta
 
-* [![Paratroopers](/wikidata/images/thumb/2/29/csla3_scr5.jpg/304px-csla3_scr5.jpg)](offline_stub "Paratroopers")
+* [![Paratroopers](_wikidata_images_thumb_2_29_csla3_scr5.jpg_304px-csla3_scr5.jpg)](offline_stub "Paratroopers")
 
   Paratroopers
-* [![Depth recon](/wikidata/images/thumb/6/68/csla3_scr6.jpg/300px-csla3_scr6.jpg)](offline_stub "Depth recon")
+* [![Depth recon](_wikidata_images_thumb_6_68_csla3_scr6.jpg_300px-csla3_scr6.jpg)](offline_stub "Depth recon")
 
   Depth recon
-* [![Mi-24 Hind](/wikidata/images/thumb/e/e6/csla3_scr7.jpg/300px-csla3_scr7.jpg)](offline_stub "Mi-24 Hind")
+* [![Mi-24 Hind](_wikidata_images_thumb_e_e6_csla3_scr7.jpg_300px-csla3_scr7.jpg)](offline_stub "Mi-24 Hind")
 
   Mi-24 Hind
-* [![MiG-29 Fulcrum](/wikidata/images/thumb/f/fd/csla3_scr8.jpg/300px-csla3_scr8.jpg)](offline_stub "MiG-29 Fulcrum")
+* [![MiG-29 Fulcrum](_wikidata_images_thumb_f_fd_csla3_scr8.jpg_300px-csla3_scr8.jpg)](offline_stub "MiG-29 Fulcrum")
 
   MiG-29 Fulcrum
 
 # ČSLA 2
 
-[![CSLA](/wikidata/images/d/da/Csla.jpg)](offline_stub "CSLA")
+[![CSLA](_wikidata_images_d_da_Csla.jpg)](offline_stub "CSLA")
 
 | Czechoslovak Peoples Army | |
 | --- | --- |
@@ -301,16 +299,16 @@ Along with many Czechoslovak community members, CSLA takes part in preparation o
 
 ## Screenshots
 
-* [![Mig-21](/wikidata/images/thumb/f/fc/Csla2upd1_wallpaper_a.jpg/400px-Csla2upd1_wallpaper_a.jpg)](offline_stub "Mig-21")
+* [![Mig-21](_wikidata_images_thumb_f_fc_Csla2upd1_wallpaper_a.jpg_400px-Csla2upd1_wallpaper_a.jpg)](offline_stub "Mig-21")
 
   Mig-21
-* [![NBC Troopers](/wikidata/images/thumb/a/a0/Csla2upd1_wallpaper_b.jpg/400px-Csla2upd1_wallpaper_b.jpg)](offline_stub "NBC Troopers")
+* [![NBC Troopers](_wikidata_images_thumb_a_a0_Csla2upd1_wallpaper_b.jpg_400px-Csla2upd1_wallpaper_b.jpg)](offline_stub "NBC Troopers")
 
   NBC Troopers
-* [![Guerilla units](/wikidata/images/thumb/9/9f/Csla2upd1_wallpaper_c.jpg/400px-Csla2upd1_wallpaper_c.jpg)](offline_stub "Guerilla units")
+* [![Guerilla units](_wikidata_images_thumb_9_9f_Csla2upd1_wallpaper_c.jpg_400px-Csla2upd1_wallpaper_c.jpg)](offline_stub "Guerilla units")
 
   Guerilla units
-* [![BMP](/wikidata/images/thumb/2/20/Csla2upd1_wallpaper_d.jpg/400px-Csla2upd1_wallpaper_d.jpg)](offline_stub "BMP")
+* [![BMP](_wikidata_images_thumb_2_20_Csla2upd1_wallpaper_d.jpg_400px-Csla2upd1_wallpaper_d.jpg)](offline_stub "BMP")
 
   BMP
 

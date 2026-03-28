@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character hotbar slot](index "Ylands Tile - Character hotbar slot"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Hotbar Slot(Player, Slot, Item)
 
-[![YlandsTile-626.png](/wikidata/images/7/7d/YlandsTile-626.png)](offline_stub)
+[![YlandsTile-626.png](_wikidata_images_7_7d_YlandsTile-626.png)](offline_stub)
 
 ```
 setHotbarSlot(slot: number, item: YEntity): void;

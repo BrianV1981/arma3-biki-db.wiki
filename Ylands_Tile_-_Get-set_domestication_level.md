@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set domestication level](index "Ylands Tile - Get-set domestication level"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Domesticated By(Entity, Player)
 
-[![YlandsTile-1044.png](/wikidata/images/d/d4/YlandsTile-1044.png)](offline_stub)
+[![YlandsTile-1044.png](_wikidata_images_d_d4_YlandsTile-1044.png)](offline_stub)
 
 ```
 static setDomesticatedBy(target: YEntity, player: YCharacter): void;

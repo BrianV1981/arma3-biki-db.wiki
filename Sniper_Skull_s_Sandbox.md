@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Sniper Skull](offline_stub "User:Sniper Skull")(Redirected from [Sniper Skull's Sandbox](index "Sniper Skull's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

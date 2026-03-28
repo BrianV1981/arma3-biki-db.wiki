@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")[Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multiplayer Squads")
 
 | [PFC] Polish Flashpoint Community  [pfclogo.png](offline_stub) |

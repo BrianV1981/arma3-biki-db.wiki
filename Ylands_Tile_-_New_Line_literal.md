@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - New Line literal](index "Ylands Tile - New Line literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

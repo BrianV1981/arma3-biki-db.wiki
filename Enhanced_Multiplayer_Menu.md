@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Enhanced Multiplayer Menu](index "Enhanced Multiplayer Menu"))
 
 **Enhanced Multiplayer Menu** (or **EMM**) is an alternative **in-game server browser** for Arma 3.
@@ -97,7 +95,7 @@ See [server config](Arma_3__Server_Config_File "Arma 3: Server Config File") for
 
 Anyone can submit a new game mode definition. Required are:
 
-* Identifier (max 7 characters - gameType used in [description.ext](Description.ext#Mission_information "Description.ext"))
+* Identifier (max 7 characters - gameType used in [description.ext](Description.ext#mission-information-descriptionext))
 * Name
 * Image (1024x512 and 1024x256 as png)
 * Short description (max 156)
@@ -143,7 +141,7 @@ In a second step you can get to join a randomly selected server, or choose yours
 
 #### Game Mode Selection
 
-[![arma3 emm 1 qp overview.jpg](/wikidata/images/thumb/8/83/arma3_emm_1_qp_overview.jpg/800px-arma3_emm_1_qp_overview.jpg)](offline_stub)
+[![arma3 emm 1 qp overview.jpg](_wikidata_images_thumb_8_83_arma3_emm_1_qp_overview.jpg_800px-arma3_emm_1_qp_overview.jpg)](offline_stub)
 
 1. Game Type: Select your preferred play
    * All
@@ -168,7 +166,7 @@ In a second step you can get to join a randomly selected server, or choose yours
 
 #### Game Mode Servers
 
-[![arma3 emm 2 qp list.jpg](/wikidata/images/thumb/8/8c/arma3_emm_2_qp_list.jpg/800px-arma3_emm_2_qp_list.jpg)](offline_stub)
+[![arma3 emm 2 qp list.jpg](_wikidata_images_thumb_8_8c_arma3_emm_2_qp_list.jpg_800px-arma3_emm_2_qp_list.jpg)](offline_stub)
 
 1. Game Type: Select your preferred play and brings you back to the Game Mode Selection
    * All
@@ -212,7 +210,7 @@ If you just want to play a quick game without hassle and you are open to try a n
 
 Aside from basic filtering (Official/Vanilla, Game Type, Difficulty) the main focus is to provide a simple server list of recommended, active servers to join from with your current CDLC/mod selection.
 
-[![arma3 emm 3 ssb.jpg](/wikidata/images/thumb/c/c9/arma3_emm_3_ssb.jpg/800px-arma3_emm_3_ssb.jpg)](offline_stub)
+[![arma3 emm 3 ssb.jpg](_wikidata_images_thumb_c_c9_arma3_emm_3_ssb.jpg_800px-arma3_emm_3_ssb.jpg)](offline_stub)
 
 1. Server Type: Choose between Official and Community (Vanilla) servers
 2. Game Type: Select your preferred play and brings you back to the Game Mode Selection
@@ -251,7 +249,7 @@ The Advanced Server Browser is a full featured server selection. If you are look
 Aside from basic filtering (Official/Vanilla/Modded/Recent/Favorites/Friends, Game Type, Difficulty) the main focus is to provide as many filter options to narrow down the server list to what you are looking for.
 In addition it is to offer convenience features to master the complex filtering options.
 
-[![arma3 emm 4 asb.jpg](/wikidata/images/thumb/6/6b/arma3_emm_4_asb.jpg/800px-arma3_emm_4_asb.jpg)](offline_stub)
+[![arma3 emm 4 asb.jpg](_wikidata_images_thumb_6_6b_arma3_emm_4_asb.jpg_800px-arma3_emm_4_asb.jpg)](offline_stub)
 
 1. Server Type: Choose between:
 2. Official: Servers hosted by BI/CDLCs
@@ -294,7 +292,7 @@ In addition it is to offer convenience features to master the complex filtering 
     * Advanced Flight Model
 19. Region filter: Select one or multiple regions or sub-regions to show only the servers located in those regions
 20. Quality filter: Select one or multiple quality levels show only the servers within those quality levels
-21. Server settings toggles: Switch between Show Any, Show Disabled and Show Active modes to show servers only with the respective server settings. See more at: [Server Options](Arma_3__Server_Config_File#Server_Options "Arma 3: Server Config File")
+21. Server settings toggles: Switch between Show Any, Show Disabled and Show Active modes to show servers only with the respective server settings. See more at: [Server Options](Arma_3__Server_Config_File#server-options-arma-3-server-config-file)
     * Passworded
     * Locked
     * BattlEye
@@ -317,7 +315,7 @@ In addition it is to offer convenience features to master the complex filtering 
 
 Note: Connect, Favorite and Details are also available via Right Mouse Button menu on a row in the server list and selecting the desired option
 
-[![arma3 emm 4b asb.jpg](/wikidata/images/thumb/7/7f/arma3_emm_4b_asb.jpg/800px-arma3_emm_4b_asb.jpg)](offline_stub)
+[![arma3 emm 4b asb.jpg](_wikidata_images_thumb_7_7f_arma3_emm_4b_asb.jpg_800px-arma3_emm_4b_asb.jpg)](offline_stub)
 
 1. Warning icon: Indicates that you may not join this specific server due to mod mismatch
 2. Warning message: Tooltip over the warning icon - provides more information as to why the warning is shown for the given server
@@ -329,7 +327,7 @@ It can be helpful, if you want to have your friends join the same server or to s
 
 In addition the menu exposed some additional information like Player List, Population History and Mod List.
 
-[![arma3 emm 5 sd.jpg](/wikidata/images/thumb/9/91/arma3_emm_5_sd.jpg/800px-arma3_emm_5_sd.jpg)](offline_stub)
+[![arma3 emm 5 sd.jpg](_wikidata_images_thumb_9_91_arma3_emm_5_sd.jpg_800px-arma3_emm_5_sd.jpg)](offline_stub)
 
 Server Information:
 
@@ -351,7 +349,7 @@ Server Information:
 The Last Servers elements in the Multiplayer menu are to allow you to rejoin servers easily you last played on.
 If you wanna continue where you left of last time or get back to your preferred server, this is made even easier now.
 
-[![arma3 emm 6 ls.jpg](/wikidata/images/thumb/1/17/arma3_emm_6_ls.jpg/800px-arma3_emm_6_ls.jpg)](offline_stub)
+[![arma3 emm 6 ls.jpg](_wikidata_images_thumb_1_17_arma3_emm_6_ls.jpg_800px-arma3_emm_6_ls.jpg)](offline_stub)
 
 1. Last PvP/PvE/PvPvE Server: Show the server you had joined successfully the last time for the respective game type
 2. Server Type
@@ -368,25 +366,25 @@ If you wanna continue where you left of last time or get back to your preferred 
 
 Lists the servers you last played on.
 
-[![arma3 emm 7 recent.jpg](/wikidata/images/thumb/b/b6/arma3_emm_7_recent.jpg/800px-arma3_emm_7_recent.jpg)](offline_stub)
+[![arma3 emm 7 recent.jpg](_wikidata_images_thumb_b_b6_arma3_emm_7_recent.jpg_800px-arma3_emm_7_recent.jpg)](offline_stub)
 
 ### Favorites
 
 Lists the servers you have bookmarked/set as favorite. Favorited servers are shown with a yellow text color.
 
-[![arma3 emm 8 favs.jpg](/wikidata/images/thumb/e/ef/arma3_emm_8_favs.jpg/800px-arma3_emm_8_favs.jpg)](offline_stub)
+[![arma3 emm 8 favs.jpg](_wikidata_images_thumb_e_ef_arma3_emm_8_favs.jpg_800px-arma3_emm_8_favs.jpg)](offline_stub)
 
 ### Friends
 
 Lists the servers your Steam friends are playing on currently.
 
-[![arma3 emm 9 friends.jpg](/wikidata/images/thumb/9/95/arma3_emm_9_friends.jpg/800px-arma3_emm_9_friends.jpg)](offline_stub)
+[![arma3 emm 9 friends.jpg](_wikidata_images_thumb_9_95_arma3_emm_9_friends.jpg_800px-arma3_emm_9_friends.jpg)](offline_stub)
 
 ### Direct Connect
 
 Allows you to join a specific server via IP and Port.
 
-[![arma3 emm 10 dc.jpg](/wikidata/images/thumb/2/2b/arma3_emm_10_dc.jpg/800px-arma3_emm_10_dc.jpg)](offline_stub)
+[![arma3 emm 10 dc.jpg](_wikidata_images_thumb_2_2b_arma3_emm_10_dc.jpg_800px-arma3_emm_10_dc.jpg)](offline_stub)
 
 1. IP Address: Enter the IP address of the server to search for
 2. Port: Enter the port of the server to search for
@@ -398,7 +396,7 @@ Allows you to join a specific server via IP and Port.
 
 Host your own local server to play by yourself multiplayer missions or to play together with your friends without a dedicated server.
 
-[![arma3 emm 11 host.jpg](/wikidata/images/thumb/6/60/arma3_emm_11_host.jpg/800px-arma3_emm_11_host.jpg)](offline_stub)
+[![arma3 emm 11 host.jpg](_wikidata_images_thumb_6_60_arma3_emm_11_host.jpg_800px-arma3_emm_11_host.jpg)](offline_stub)
 
 1. Name: Set the name your server should be listed in the server list
 2. Port: Set the port to be used for the your server
@@ -410,8 +408,8 @@ Host your own local server to play by yourself multiplayer missions or to play t
 
 ⚠
 
-Activating UPnP on your router **can pose a security risk** - it is recommended to use [Port Forwarding](Arma_3__Dedicated_Server#Port_Forwarding "Arma 3: Dedicated Server").
-For more information on UPnP check [Server Behaviour](Arma_3__Server_Config_File#Server_Behaviour "Arma 3: Server Config File").
+Activating UPnP on your router **can pose a security risk** - it is recommended to use [Port Forwarding](Arma_3__Dedicated_Server#port-forwarding-arma-3-dedicated-server).
+For more information on UPnP check [Server Behaviour](Arma_3__Server_Config_File#server-behaviour-arma-3-server-config-file).
 
 ### LAN
 
@@ -423,7 +421,7 @@ Note: EMM uses the standard Arma 3 menu and native engine functionality for LAN.
 
 Lists all the servers you have successfully joined in the past.
 
-[![arma3 emm 12 history.jpg](/wikidata/images/thumb/a/a9/arma3_emm_12_history.jpg/800px-arma3_emm_12_history.jpg)](offline_stub)
+[![arma3 emm 12 history.jpg](_wikidata_images_thumb_a_a9_arma3_emm_12_history.jpg_800px-arma3_emm_12_history.jpg)](offline_stub)
 
 * Server Name
 * Mission Name (when you played - not real time information)
@@ -450,7 +448,7 @@ There might be a new bikey for every release to allow server admins to discontin
 
 ### Server Name Links
 
-To have your Website/Teamspeak/Discord/QQ/YY be shown in Server Details, as Server Admin you can modify the [server name](Arma_3__Server_Config_File#Server_Options "Arma 3: Server Config File") for the custom tags to be recognized:
+To have your Website/Teamspeak/Discord/QQ/YY be shown in Server Details, as Server Admin you can modify the [server name](Arma_3__Server_Config_File#server-options-arma-3-server-config-file) for the custom tags to be recognized:
 
 Website:
 

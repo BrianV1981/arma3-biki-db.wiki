@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 *Discuss existing and proposed policies.*
 
 |  |  |  |  |  |  |  |

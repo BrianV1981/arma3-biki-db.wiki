@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 magnitude](index "Ylands Tile - Vector3 magnitude"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

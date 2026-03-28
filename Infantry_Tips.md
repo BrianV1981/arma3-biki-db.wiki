@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 
 There are many tips on being part of a multiplayer squad. some in this article range from roles as privates, corporals, and sergeants to officers such as lieutenants, and captains. This article is focused more on the combat side and playing. For easy use I have divided these sections into smaller parts based on the role or rank you play.
@@ -70,7 +68,7 @@ When you make contact with a traveling force while traveling determine where the
 
 ### Platoon Sergeant
 
-You have more experience than a squad leader and have made your way up the chain of command to be assistant to a lieutenant or platoon commander. You actions are to advise and help the commander plan small unit operations. You also are expected to take his position if he were to be killed. I would suggest reading the "[platoon commander section](#Platoon_Commander)" to let you have a basic understanding of what to do.
+You have more experience than a squad leader and have made your way up the chain of command to be assistant to a lieutenant or platoon commander. You actions are to advise and help the commander plan small unit operations. You also are expected to take his position if he were to be killed. I would suggest reading the "[platoon commander section](#platoon-commander)" to let you have a basic understanding of what to do.
 
 ### First Sergeant
 
@@ -118,7 +116,7 @@ Always go for the heart (i.e. the objective, supplies, etc.). Identify it and at
 
 ### Executive Officer
 
-Usually a Second Lieutenant. People who acts as the assistant for a company-sized force. I suggest reading up on [what CC do](#section:Company_Commander). You will basically be doing "secretary work" for the CC.
+Usually a Second Lieutenant. People who acts as the assistant for a company-sized force. I suggest reading up on [what CC do](#sectioncompany-commander). You will basically be doing "secretary work" for the CC.
 
 ## Company Commander
 

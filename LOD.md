@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Operation Flashpoint: Elite: Modelling](offline_stub "Category:Operation Flashpoint: Elite: Modelling")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 |  |  |
@@ -40,7 +38,7 @@ When using alpha textures inside the model, sometimes Ambient-Shadows of other o
 This is a LOD that you can use for temporarily storing models / model parts in the p3d. They are stored regulary like any other LOD.
 Please note that these LODs will be included when binarizing, so before you release your mod, delete all edit LODs in your models.
 
-[![Truck-GeoLOD.gif](/wikidata/images/thumb/0/0b/Truck-GeoLOD.gif/150px-Truck-GeoLOD.gif)](offline_stub)
+[![Truck-GeoLOD.gif](_wikidata_images_thumb_0_0b_Truck-GeoLOD.gif_150px-Truck-GeoLOD.gif)](offline_stub)
 
 ## Geometry
 
@@ -73,7 +71,7 @@ Oxygen2/Objectbuilder can do ComponentXX naming automatically. [Structures->Topo
 
 When creating terrain objects that have to be navigated or used by infantry, it is good to keep the [infantry metrics](https://forums.bistudio.com/topic/201408-info-infantry-metrics/) in mind.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ## Geometry PhysX
 
@@ -87,7 +85,7 @@ For tanks or other vehicles with turrets/ large cannons it is best practice not 
 ⓘ
 
 * Requires Objectbuilder to be selectable in the LOD list. Oxygen2 does not have this capability.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") Grenades are currently PhysX objects, that means they do use this LOD instead of Fire Geometry.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") Grenades are currently PhysX objects, that means they do use this LOD instead of Fire Geometry.
 
 ## Fire Geometry
 
@@ -102,7 +100,7 @@ Should be simplified as much as possible, but can be a bit more complex then Geo
 
 * Object must have less than 3500 points
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 Arma 3 only
 
@@ -133,7 +131,7 @@ If we apply armour_plate_30mm.rvmat, it will behave like a 30mm thick armorpanel
 
 For more details on how Damage & Penetration interact see [Arma 3 Damage Description](Arma_3_Damage_Description "Arma 3 Damage Description")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ## Geometry Buoyancy
 
@@ -205,7 +203,7 @@ If this LOD is not present the Geometry LOD will be used instead.
 
 ## View - Cargo
 
-[![Truck-View-Cargo.jpg](/wikidata/images/thumb/5/54/Truck-View-Cargo.jpg/150px-Truck-View-Cargo.jpg)](offline_stub)
+[![Truck-View-Cargo.jpg](_wikidata_images_thumb_5_54_Truck-View-Cargo.jpg_150px-Truck-View-Cargo.jpg)](offline_stub)
 
 What a cargo passenger can see of the model.
 
@@ -238,7 +236,7 @@ LOD **must** be:
 * Triangulated
 * Sharp Edges
 
-[![Armed Assault](/wikidata/images/thumb/e/ef/Logo_A1_black.png/48px-Logo_A1_black.png)](offline_stub "Armed Assault")
+[![Armed Assault](_wikidata_images_thumb_e_ef_Logo_A1_black.png_48px-Logo_A1_black.png)](offline_stub "Armed Assault")
 
 **Armed Assault/Operation Flashpoint: Elite only:** Typically named ShadowVolume 0.000 (Few features) and ShadowVolume 0.100 (same amount of features as the main visual model (i.e. equipment, weapon systems, etc).(Also see [this article](Creating_Shadow_LODs "Creating Shadow LODs"))
 

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character forced immunity](index "Ylands Tile - Character forced immunity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Forced Immunity(Character, Immunity)
 
-[![YlandsTile-484.png](/wikidata/images/a/a6/YlandsTile-484.png)](offline_stub)
+[![YlandsTile-484.png](_wikidata_images_a_a6_YlandsTile-484.png)](offline_stub)
 
 ```
 getForcedImmunity(immunity: YImmunityType): YForcedBool;

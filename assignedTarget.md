@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
-
 [![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns the target assigned to an unit or the vehicle's [effectiveCommander](effectiveCommander "effectiveCommander"). The target can be assigned by the group/vehicle/formation leader (as player via [quick command menu](Arma_3__Field_Manual_-_Commanding#Target_Assignment "Arma 3: Field Manual - Commanding") or ["target" complex command menu](Operation_Flashpoint__Commander_Guide#TARGET_.282.29 "Operation Flashpoint: Commander Guide")).  
-    To unassign the target use [doWatch](doWatch "doWatch") [objNull](objNull "objNull") or [commandWatch](commandWatch "commandWatch") [objNull](objNull "objNull") or as player and group leader order "no target" in the ["target" complex command menu](Operation_Flashpoint__Commander_Guide#TARGET_.282.29 "Operation Flashpoint: Commander Guide").
+:   Returns the target assigned to an unit or the vehicle's [effectiveCommander](effectiveCommander "effectiveCommander"). The target can be assigned by the group/vehicle/formation leader (as player via [quick command menu](Arma_3__Field_Manual_-_Commanding#target-assignment-arma-3-field-manual---commanding) or ["target" complex command menu](Operation_Flashpoint__Commander_Guide#target-28229-operation-flashpoint-commander-guide)).  
+    To unassign the target use [doWatch](doWatch "doWatch") [objNull](objNull "objNull") or [commandWatch](commandWatch "commandWatch") [objNull](objNull "objNull") or as player and group leader order "no target" in the ["target" complex command menu](Operation_Flashpoint__Commander_Guide#target-28229-operation-flashpoint-commander-guide).
 
     ⓘ
 

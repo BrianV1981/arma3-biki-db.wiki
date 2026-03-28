@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Instantly set weather conditions and share it across network. Must be executed in [scheduled environment](Scheduler#Scheduled_Environment "Scheduler").
+:   Instantly set weather conditions and share it across network. Must be executed in [scheduled environment](Scheduler#scheduled-environment-scheduler).
 
 Execution:
 :   [call](call "call")

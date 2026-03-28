@@ -1,10 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [3DEN](index "3DEN"))
 
-[![edenEditor logo.png](/wikidata/images/thumb/0/0a/edenEditor_logo.png/256px-edenEditor_logo.png)](File_edenEditor_logo.png)
+[![edenEditor logo.png](_wikidata_images_thumb_0_0a_edenEditor_logo.png_256px-edenEditor_logo.png)](File_edenEditor_logo.png)
 
 ## [Getting Started](Category_Eden_Editor__Getting_Started "Category:Eden Editor: Getting Started")
 
@@ -62,11 +60,11 @@ From Bohemia Interactive Community
 | --- | --- | --- | --- | --- | --- |
 | **See Also**: | [Commands](Category_Scripting_Commands_Arma_3 "Category:Scripting Commands Arma 3") | [Functions](Category_Arma_3__Functions "Category:Arma 3: Functions") | [Event Handlers](Arma_3__Event_Handlers "Arma 3: Event Handlers") | [Waypoints](Waypoints "Waypoints") | [Modules](Modules "Modules") |
 
-[![3den promo 1.jpg](/wikidata/images/thumb/8/8a/3den_promo_1.jpg/280px-3den_promo_1.jpg)](File_3den_promo_1.jpg)
+[![3den promo 1.jpg](_wikidata_images_thumb_8_8a_3den_promo_1.jpg_280px-3den_promo_1.jpg)](File_3den_promo_1.jpg)
 
-[![3den promo 2.jpg](/wikidata/images/thumb/0/06/3den_promo_2.jpg/280px-3den_promo_2.jpg)](File_3den_promo_2.jpg)
+[![3den promo 2.jpg](_wikidata_images_thumb_0_06_3den_promo_2.jpg_280px-3den_promo_2.jpg)](File_3den_promo_2.jpg)
 
-[![3den promo 3.jpg](/wikidata/images/thumb/9/9b/3den_promo_3.jpg/280px-3den_promo_3.jpg)](File_3den_promo_3.jpg)
+[![3den promo 3.jpg](_wikidata_images_thumb_9_9b_3den_promo_3.jpg_280px-3den_promo_3.jpg)](File_3den_promo_3.jpg)
 
 ## Subcategories
 

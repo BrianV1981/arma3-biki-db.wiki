@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [HowTo](index "HowTo"))  
 
 Category: [Community Wiki](offline_stub "Category:Community Wiki")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -10,7 +8,7 @@ Description:
 :   Suspends execution of [scheduled](Scheduler "Scheduler") script until the given condition satisfied.
 
     * This command will loop and call the code inside {} **mostly every frame**, depends on complexity of the condition and the overall engine load, until the [code](Code "Code") returns [true](true "true")
-    * If the very first execution of the code returns [true](true "true") the command will exit immediately, therefore it will not produce any "Suspending not allowed in this context" error when used inside [non-scheduled](Scheduler#Unscheduled_Environment "Scheduler") script. For all other uses it must be executed in environment that allows [suspension](Scheduler#Suspension "Scheduler") ([canSuspend](canSuspend "canSuspend")), such as [spawned](spawn "spawn") or [execVMed](execVM "execVM") code
+    * If the very first execution of the code returns [true](true "true") the command will exit immediately, therefore it will not produce any "Suspending not allowed in this context" error when used inside [non-scheduled](Scheduler#unscheduled-environment-scheduler) script. For all other uses it must be executed in environment that allows [suspension](Scheduler#suspension-scheduler) ([canSuspend](canSuspend "canSuspend")), such as [spawned](spawn "spawn") or [execVMed](execVM "execVM") code
     * Avoid doing waitUntil { <time> [>](a_greater_b) 20 }; and use <sleep> 20; instead!
     * If you can, add a [sleep](sleep "sleep") to the condition to save some cpu cycles waitUntil { <sleep> 1; [!](__a)<alive> <player> };
 
@@ -63,7 +61,7 @@ Parameters:
 :   scriptHandle: [Script Handle](Script_Handle "Script Handle") - a script handle or [promise](Script_Handle "Script Handle") to wait on
 
 Return Value:
-:   [Anything](Anything "Anything") - The result of the script or [Promise](Script_Handle#Promise_Handles "Script Handle")
+:   [Anything](Anything "Anything") - The result of the script or [Promise](Script_Handle#promise-handles-script-handle)
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
@@ -77,7 +75,7 @@ Parameters:
 :   timeout: [Number](Number "Number") - a timeout in seconds of game time ([sleep](sleep "sleep") vs [uiSleep](uiSleep "uiSleep"))
 
 Return Value:
-:   [Anything](Anything "Anything") - the result of the script or [Promise](Script_Handle#Promise_Handles "Script Handle"). Or [Nothing](Nothing "Nothing") if timed out.
+:   [Anything](Anything "Anything") - the result of the script or [Promise](Script_Handle#promise-handles-script-handle). Or [Nothing](Nothing "Nothing") if timed out.
 
 ### Examples
 
@@ -105,7 +103,7 @@ Example 4:
     };
     };
 
-    Although it may be better to use [onEachFrame](onEachFrame "onEachFrame") ([stacked](BIS_fnc_addStackedEventHandler "BIS fnc addStackedEventHandler")) [mission Event Handler](Arma_3__Mission_Event_Handlers#EachFrame "Arma 3: Mission Event Handlers"), depending on the application.
+    Although it may be better to use [onEachFrame](onEachFrame "onEachFrame") ([stacked](BIS_fnc_addStackedEventHandler "BIS fnc addStackedEventHandler")) [mission Event Handler](Arma_3__Mission_Event_Handlers#eachframe-arma-3-mission-event-handlers), depending on the application.
 
 Example 5:
 :   Use [getVariable](getVariable "getVariable") with default value to prevent unexcepted script errors:

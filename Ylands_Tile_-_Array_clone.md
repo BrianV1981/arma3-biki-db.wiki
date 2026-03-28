@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array clone](index "Ylands Tile - Array clone"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Clone(Array)
 
-[![YlandsTile-197.png](/wikidata/images/2/27/YlandsTile-197.png)](offline_stub)
+[![YlandsTile-197.png](_wikidata_images_2_27_YlandsTile-197.png)](offline_stub)
 
 ```
 slice(): T[];

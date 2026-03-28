@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2: DLC](offline_stub "Category:Arma 2: DLC")[Armaverse](offline_stub "Category:Armaverse")
 
 |  |  |
@@ -57,7 +55,7 @@ Categories: [Arma 2: DLC](offline_stub "Category:Arma 2: DLC")[Armaverse](offlin
 
 ### Sgt. Bohuslav Kouba
 
-Bohuslav Kouba is the son of the Main Character in the [ČSLA 2 Mod](Czechoslovak_Peoples_Army#ČSLA_2 "Czechoslovak Peoples Army") Campaign in Operation Flashpoint.
+Bohuslav Kouba is the son of the Main Character in the [ČSLA 2 Mod](Czechoslovak_Peoples_Army#sla-2-czechoslovak-peoples-army) Campaign in Operation Flashpoint.
 
 ## Footnotes
 

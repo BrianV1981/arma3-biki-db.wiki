@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity label On Entity Added-Removed](index "Ylands Tile - Entity label On Entity Added-Removed"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Entity Removed From Label
 
-[![YlandsTile-883.png](/wikidata/images/6/67/YlandsTile-883.png)](offline_stub)
+[![YlandsTile-883.png](_wikidata_images_6_67_YlandsTile-883.png)](offline_stub)
 
 ### Availability
 

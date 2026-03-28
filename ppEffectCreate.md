@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -10,15 +8,15 @@ Description:
 :   Creates [Post Process Effects](Post_Process_Effects "Post Process Effects") specified by effect name and priority.  
     Supported effects:
 
-    * ["RadialBlur"](Post_Process_Effects#RadialBlur "Post Process Effects")
-    * ["ChromAberration"](Post_Process_Effects#ChromAberration "Post Process Effects")
-    * ["WetDistortion"](Post_Process_Effects#WetDistortion "Post Process Effects")
-    * ["ColorCorrections"](Post_Process_Effects#ColorCorrections "Post Process Effects")
-    * ["DynamicBlur"](Post_Process_Effects#DynamicBlur "Post Process Effects")
-    * ["FilmGrain"](Post_Process_Effects#FilmGrain "Post Process Effects")
-    * ["ColorInversion"](Post_Process_Effects#ColorInversion "Post Process Effects")
-    * ["SSAO"](Post_Process_Effects#SSAO "Post Process Effects")
-    * ["Resolution"](Post_Process_Effects#Resolution "Post Process Effects")
+    * ["RadialBlur"](Post_Process_Effects#radialblur-post-process-effects)
+    * ["ChromAberration"](Post_Process_Effects#chromaberration-post-process-effects)
+    * ["WetDistortion"](Post_Process_Effects#wetdistortion-post-process-effects)
+    * ["ColorCorrections"](Post_Process_Effects#colorcorrections-post-process-effects)
+    * ["DynamicBlur"](Post_Process_Effects#dynamicblur-post-process-effects)
+    * ["FilmGrain"](Post_Process_Effects#filmgrain-post-process-effects)
+    * ["ColorInversion"](Post_Process_Effects#colorinversion-post-process-effects)
+    * ["SSAO"](Post_Process_Effects#ssao-post-process-effects)
+    * ["Resolution"](Post_Process_Effects#resolution-post-process-effects)
 
 Groups:
 :   [Camera Control](offline_stub "Category:Command Group: Camera Control")
@@ -92,7 +90,7 @@ See also:
 
 [Raymix (DayZ)](offline_stub "User:Raymix (DayZ) (page does not exist)") - [c](offline_stub "Special:Contributions/Raymix (DayZ)")
 :   Posted on Jun 24, 2015 - 04:08 (UTC)
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
+:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
 
     "wetDistortion" only works if handle is used.
 

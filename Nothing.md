@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Magic Types](offline_stub "Category:Magic Types")
 
 An expression of type **Nothing** is no value. It cannot be assigned to a variable. It exists because each expression needs to return some value and needs to have some clearly identified [type](offline_stub "Category:Data Types").

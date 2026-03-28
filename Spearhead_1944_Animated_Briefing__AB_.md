@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [WIP](offline_stub "Category:WIP")[Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 🏗

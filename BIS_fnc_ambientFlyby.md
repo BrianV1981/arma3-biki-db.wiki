@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
@@ -26,7 +24,7 @@ Syntax:
 
 Parameters:
 :   startPos: [Position](Position "Position") - start position of the air unit. The Z value does not matter and is replaced by *altitude*
-:   endPos: [Array](Array "Array") format [PositionAGL](Position#PositionAGL "Position") - end position where the air unit moves to and despawns (through [addWaypoint](addWaypoint "addWaypoint"))
+:   endPos: [Array](Array "Array") format [PositionAGL](Position#positionagl-position) - end position where the air unit moves to and despawns (through [addWaypoint](addWaypoint "addWaypoint"))
 :   altitude: [Number](Number "Number") - (Optional, default 100) height at which air unit will spawn and fly above ground level
 :   speedMode: [String](String "String") - (Optional, default "NORMAL") [speed mode](speedMode "speedMode") at which air unit travels. Possible values are "LIMITED", "NORMAL" and "FULL"
 :   classname: [String](String "String") - (Optional, default "B_Heli_Light_01_F") vehicle classname defined in [CfgVehicles](CfgVehicles "CfgVehicles")

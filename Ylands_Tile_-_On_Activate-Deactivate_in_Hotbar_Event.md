@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Activate-Deactivate in Hotbar Event](index "Ylands Tile - On Activate-Deactivate in Hotbar Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Deactivate In Hotbar
 
-[![YlandsTile-478.png](/wikidata/images/e/e2/YlandsTile-478.png)](offline_stub)
+[![YlandsTile-478.png](_wikidata_images_e_e2_YlandsTile-478.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when **entity** is **deactivated** in player's hotbar.
 
 ## On Deactivate In Hotbar
 
-[![YlandsTile-479.png](/wikidata/images/f/f4/YlandsTile-479.png)](offline_stub)
+[![YlandsTile-479.png](_wikidata_images_f_f4_YlandsTile-479.png)](offline_stub)
 
 ### Availability
 

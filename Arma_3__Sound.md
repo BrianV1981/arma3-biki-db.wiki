@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 
-[![A3 SoundMainScheme.jpg](/wikidata/images/4/4c/A3_SoundMainScheme.jpg)](offline_stub)
+[![A3 SoundMainScheme.jpg](_wikidata_images_4_4c_A3_SoundMainScheme.jpg)](offline_stub)
 
 ## General Sound Configuration
 
@@ -23,7 +21,7 @@ Process of sound configuration unification is still in progress (not all gamepla
 ⓘ
 
 You may at some point find volume defined with **db** (e.g db-40). The formula for db-based volume is: 10^(*number**(1/20)).  
-The db value is expressed in dBFS ([Decibels relative to full scale](https://en.wikipedia.org/wiki/DBFS)). See also [Arma 3 Sound: cfgSoundShaders - volume](Arma_3_Sound__cfgSoundShaders#volume "Arma 3 Sound: cfgSoundShaders").
+The db value is expressed in dBFS ([Decibels relative to full scale](https://en.wikipedia.org/wiki/DBFS)). See also [Arma 3 Sound: cfgSoundShaders - volume](Arma_3_Sound__cfgSoundShaders#volume-arma-3-sound-cfgsoundshaders).
 
 ### See Also
 

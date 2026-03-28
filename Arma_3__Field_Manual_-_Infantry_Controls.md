@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")[Arma 3: Controls](offline_stub "Category:Arma 3: Controls")
 
 ## Infantry Controls

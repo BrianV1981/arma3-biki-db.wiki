@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -10,7 +8,7 @@ Hover & click on the images for description
 
 Description:
 :   This function changes the textures, animation sources and/or mass of a given vehicle.  
-    Unless explicitly mentioned , the function will restore the initial state of every animation sources of the given object (see [Example 3](#Example_3)).
+    Unless explicitly mentioned , the function will restore the initial state of every animation sources of the given object (see [Example 3](#example-3)).
 
 Execution:
 :   [call](call "call")
@@ -29,7 +27,7 @@ Parameters:
 
     * [Boolean](Boolean "Boolean") - [true](true "true") to restore default texture source, [false](false "false") to skip texture source change
     * [Array](Array "Array") - texture sources with their probability in format ["textureSource1", 0.5, "textureSource2", 0.5]
-    * [String](String "String") - variant class name - from <configFile> [>>](config_greater_greater_name) "CfgVehicles" or <missionConfigFile> [>>](config_greater_greater_name) "CfgVehicleTemplates" (see [CfgVehicleTemplates](Description.ext#CfgVehicleTemplates "Description.ext"))
+    * [String](String "String") - variant class name - from <configFile> [>>](config_greater_greater_name) "CfgVehicles" or <missionConfigFile> [>>](config_greater_greater_name) "CfgVehicleTemplates" (see [CfgVehicleTemplates](Description.ext#cfgvehicletemplates-descriptionext))
     * [Number](Number "Number") - index of the texture source (same as the old system)
 :   animations: (Optional, default [false](false "false"))
 
@@ -39,7 +37,7 @@ Parameters:
       ⚠
 
       If the first element is wrong, it will skip the rest of the animation sources!
-    * [String](String "String") - variant class name - from <configFile> [>>](config_greater_greater_name) "CfgVehicles" or <missionConfigFile> [>>](config_greater_greater_name) "CfgVehicleTemplates" (see [CfgVehicleTemplates](Description.ext#CfgVehicleTemplates "Description.ext"))
+    * [String](String "String") - variant class name - from <configFile> [>>](config_greater_greater_name) "CfgVehicles" or <missionConfigFile> [>>](config_greater_greater_name) "CfgVehicleTemplates" (see [CfgVehicleTemplates](Description.ext#cfgvehicletemplates-descriptionext))
 :   mass: (Optional, default [false](false "false"))
 
     * [Boolean](Boolean "Boolean") - [true](true "true") to set the default mass, [false](false "false") to disable the mass change
@@ -51,13 +49,13 @@ Return Value:
 ### Examples
 
 Example 1:
-:   result [=](a___b) [[this](Magic_Variables#this_2), "", []] <call> BIS_fnc_initVehicle;
+:   result [=](a___b) [[this](Magic_Variables#this-2), "", []] <call> BIS_fnc_initVehicle;
 
 Example 2:
-:   result [=](a___b) [[this](Magic_Variables#this_2), ["MyTextureSource1", 0.5, "MyTextureSource2", 0.6], []] <call> BIS_fnc_initVehicle;
+:   result [=](a___b) [[this](Magic_Variables#this-2), ["MyTextureSource1", 0.5, "MyTextureSource2", 0.6], []] <call> BIS_fnc_initVehicle;
 
 Example 3:
-:   result [=](a___b) [[this](Magic_Variables#this_2), <nil>, ["MyAnimationSource1", 0.5, "MyAnimationSource2", 0.7]] <call> BIS_fnc_initVehicle;
+:   result [=](a___b) [[this](Magic_Variables#this-2), <nil>, ["MyAnimationSource1", 0.5, "MyAnimationSource2", 0.7]] <call> BIS_fnc_initVehicle;
 
 Example 4:
 :   // randomise camo net options with 50% probability

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Sailing Mobile](index "Ylands Codex Sailing Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

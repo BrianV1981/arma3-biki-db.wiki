@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
-[![Dk logo.gif](/wikidata/images/7/7f/Dk_logo.gif)](offline_stub)
+[![Dk logo.gif](_wikidata_images_7_7f_Dk_logo.gif)](offline_stub)
 
 **Dragon Knights**
 

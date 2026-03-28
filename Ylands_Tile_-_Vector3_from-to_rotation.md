@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 from-to rotation](index "Ylands Tile - Vector3 from-to rotation"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

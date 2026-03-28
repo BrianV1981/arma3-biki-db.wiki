@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 spatial query](index "Ylands Tile - Vector3 spatial query"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Overlap Capsule Non Alloc(Center, Height, Radius, Rotation, Array for results)
 
-[![YlandsTile-851.png](/wikidata/images/c/c1/YlandsTile-851.png)](offline_stub)
+[![YlandsTile-851.png](_wikidata_images_c_c1_YlandsTile-851.png)](offline_stub)
 
 ```
 static overlapCapsuleNonAlloc(center: YVector3, height: number, radius: number, rotation: YVector3, results: YEntity[]): number;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 [Gunter Severloh](https://forums.bohemia.net/profile/755553-gunter-severloh/) has created a fantastic guide on how to create a whitelisted [Arsenal](Arsenal "Arsenal") for [Spearhead 1944](Spearhead_1944 "Spearhead 1944").

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 Hover & click on the images for description
 
@@ -9,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Returns the owner of the first rope - the transport to which other entities are attached with [ropes](ropes "ropes"). This command is the opposite of [ropeAttachedObjects](ropeAttachedObjects "ropeAttachedObjects"). To return all owners see [ropesAttachedTo](ropesAttachedTo "ropesAttachedTo").  
       
-    [![ropeAttachedTo.jpg](/wikidata/images/thumb/d/d9/ropeAttachedTo.jpg/400px-ropeAttachedTo.jpg)](offline_stub)
+    [![ropeAttachedTo.jpg](_wikidata_images_thumb_d_d9_ropeAttachedTo.jpg_400px-ropeAttachedTo.jpg)](offline_stub)
 
 Groups:
 :   [Ropes and Sling Loading](offline_stub "Category:Command Group: Ropes and Sling Loading")

@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [CfgIdentities](index "CfgIdentities"))
 
 ## Pages in category "CfgIdentities"

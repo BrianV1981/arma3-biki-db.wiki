@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Entity interactions](index "Ylands Tutorial - Entity interactions"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

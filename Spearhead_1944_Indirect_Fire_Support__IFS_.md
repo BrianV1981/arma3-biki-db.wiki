@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 ⚠
@@ -78,7 +76,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -88,7 +86,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**["spe_flak_30","spe_flak_38","spe_us_m16_halftrack","spe_m45_quadmount"]
 
@@ -98,7 +96,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**2
 
@@ -108,7 +106,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**["b_spe_ger_radio","b_spe_us_radio","b_spe_us_radio_alt","b_spe_us_radio_packboard","b_spe_us_radio_packboard_light"]
 
@@ -118,7 +116,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -128,7 +126,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -138,7 +136,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -148,7 +146,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -158,7 +156,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**6
 
@@ -168,7 +166,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[1,1,1],[0.33,0.5,1]]
 
@@ -178,7 +176,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -188,7 +186,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -198,7 +196,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -208,7 +206,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[WEST,EAST,GUER]
 
@@ -218,7 +216,7 @@ Red aiming helpers visible on the screen while holding an action can also be dis
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**
 
@@ -279,7 +277,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[50,25,5,5,5]
 
@@ -289,7 +287,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[-1,-1,-1],[-1,-1,-1],[-1,-1,-1],[-1,-1,-1]]
 
@@ -299,7 +297,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -309,7 +307,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[EAST,WEST,GUER,CIV]
 
@@ -319,7 +317,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -329,7 +327,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[],[],[],[]]
 
@@ -339,7 +337,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[180,180]
 
@@ -349,7 +347,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[3000,3000,3000]
 
@@ -359,7 +357,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**400
 
@@ -369,7 +367,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -379,7 +377,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[0,60,300,0,0,[],[],0],[0.1,60,300,1,2,["SPE_FW190F8",1],[],0],[0.25,10,300,1,-1,["SPE_P47",1],[],0],[0,60,300,0,0,[],[],0]]
 
@@ -389,7 +387,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -399,7 +397,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -409,7 +407,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -419,7 +417,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -429,7 +427,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -439,7 +437,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -449,7 +447,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**5
 
@@ -459,7 +457,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[30,45,60,90,45],[30,45,60,90,45],[30,45,60,90,45],[30,45,60,90,45]]
 
@@ -469,7 +467,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[30,45,60,90,45],[30,45,60,90,45],[30,45,60,90,45],[30,45,60,90,45]]
 
@@ -479,7 +477,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[-1,5,3,1,3],[-1,5,3,1,3],[-1,5,3,1,3],[-1,5,3,1,3]]
 
@@ -489,7 +487,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**5
 
@@ -499,7 +497,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -509,7 +507,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -519,7 +517,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -529,7 +527,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**["spe_us_rangers_radioman","spe_us_rangers_sniper","spe_us_radioman","spe_us_sniper","spe_fr_sniper","spe_fr_radioman","spe_ger_radioman","spe_ger_scout_assist_squadlead","spe_ger_scout_ober_grenadier","spe_ger_scout_lieutenant","spe_ger_scout_mgunner2","spe_ger_scout_mgunner","spe_ger_scout_ober_rifleman","spe_ger_scout_rifleman","spe_ger_scout_squadlead","spe_ger_scout_sniper","spe_sturmtrooper_radioman","spe_sturmtrooper_sniper"]
 
@@ -539,7 +537,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[50,150,250]
 
@@ -549,7 +547,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -559,7 +557,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**1000
 
@@ -569,7 +567,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**300
 
@@ -579,7 +577,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**2
 
@@ -589,7 +587,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**["spe_m1_81","spe_grw278_1"]
 
@@ -599,7 +597,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -609,7 +607,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -619,7 +617,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -629,7 +627,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**["spe_m1_81","spe_grw278_1"]
 
@@ -639,7 +637,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -649,7 +647,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -659,7 +657,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -669,7 +667,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**["SPE_P47",1]
 
@@ -679,7 +677,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**["SPE_FW190F8",1]
 
@@ -689,7 +687,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<true>
 
@@ -699,7 +697,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**["SPE_60Rnd_M8","SPE_20x_Shell_105L28_Gr38_HE","SPE_60Rnd_M8","SPE_60Rnd_M8"]
 
@@ -709,7 +707,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**6
 
@@ -719,7 +717,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**30
 
@@ -729,7 +727,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[1,3,1,1]
 
@@ -739,7 +737,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[0.5,5,0.5,0.5]
 
@@ -749,7 +747,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**150
 
@@ -759,7 +757,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**["SPE_8Rnd_81mmHE_M1_M43A1","SPE_8Rnd_81mm_FA_Mle_1932_HE","SPE_8Rnd_81mmHE_M1_M43A1","SPE_8Rnd_81mmHE_M1_M43A1"]
 
@@ -769,7 +767,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**6
 
@@ -779,7 +777,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**15
 
@@ -789,7 +787,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[3,3,3,3]
 
@@ -799,7 +797,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[2,2,2,2]
 
@@ -809,7 +807,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**100
 
@@ -819,7 +817,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[60,180,60],[60,180,60],[60,180,60],[60,180,60]]
 
@@ -829,7 +827,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[50,50,50,50]
 
@@ -839,7 +837,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[100,100,100,100]
 
@@ -849,7 +847,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[25,25,25,25]
 
@@ -859,7 +857,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -869,7 +867,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[EAST,WEST,GUER]
 
@@ -879,7 +877,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[EAST,WEST,GUER]
 
@@ -889,7 +887,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[]
 
@@ -899,7 +897,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[10,30]
 
@@ -909,7 +907,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[30,30,30,30],[30,30,30,30],[30,30,30,30],[30,30,30,30]]
 
@@ -919,7 +917,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[100,150,25],[100,150,25],[100,150,25],[100,150,25]]
 
@@ -929,7 +927,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[[2,4,0],[2,4,0],[2,4,0],[2,4,0]]
 
@@ -941,7 +939,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -951,7 +949,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Boolean](Boolean "Boolean")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**<false>
 
@@ -961,7 +959,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**10
 
@@ -971,7 +969,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**["spe_m4a1_t34_calliope"]
 
@@ -981,7 +979,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**30
 
@@ -991,7 +989,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Array](Array "Array")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**[WEST,EAST,GUER]
 
@@ -1001,7 +999,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**500
 
@@ -1011,7 +1009,7 @@ For performance reasons it's recommended to put less performance intense conditi
 
 **Data Type:** [Number](Number "Number")
 
-**Locality:** [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+**Locality:** [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 **Default Value:**10
 

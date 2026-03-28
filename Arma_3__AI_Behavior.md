@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: AI Behavior](index "Arma 3: AI Behavior"))  
 
 Category: [AI](offline_stub "Category:AI")
 
-[![](/wikidata/images/thumb/0/01/Behaviour_paths.gif/600px-Behaviour_paths.gif)](offline_stub)
+[![](_wikidata_images_thumb_0_01_Behaviour_paths.gif_600px-Behaviour_paths.gif)](offline_stub)
 
 Difference in path between different behaviours
 
-A group's [behaviour](behaviour "behaviour") determines how its units move from one point to another, behave when idle, and how they engage an enemy. This setting can override [Combat Mode](2D_Editor__Waypoints#Combat_Mode "2D Editor: Waypoints"), [Formation](2D_Editor__Waypoints#Formation "2D Editor: Waypoints"), and [Speed](2D_Editor__Waypoints#Speed "2D Editor: Waypoints"). As with those three modes, this setting also takes effect as the waypoint becomes active. Behaviour effects are most obvious in infantry groups.
+A group's [behaviour](behaviour "behaviour") determines how its units move from one point to another, behave when idle, and how they engage an enemy. This setting can override [Combat Mode](2D_Editor__Waypoints#combat-mode-2d-editor-waypoints), [Formation](2D_Editor__Waypoints#formation-2d-editor-waypoints), and [Speed](2D_Editor__Waypoints#speed-2d-editor-waypoints). As with those three modes, this setting also takes effect as the waypoint becomes active. Behaviour effects are most obvious in infantry groups.
 
 The [setBehaviour](setBehaviour "setBehaviour") and [setWaypointBehaviour](setWaypointBehaviour "setWaypointBehaviour") commands can be used to change group behaviour.
 

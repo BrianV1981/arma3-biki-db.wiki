@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Missions](offline_stub "Category:Operation Flashpoint: Missions")[ArmA: Armed Assault: Mission Editing](offline_stub "Category:ArmA: Armed Assault: Mission Editing")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 Information regarding missions for each of the Bohemia Interactive games is available from the appropriate link below.

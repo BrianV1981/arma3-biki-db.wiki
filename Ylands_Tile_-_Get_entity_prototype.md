@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get entity prototype](index "Ylands Tile - Get entity prototype"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## To Entity Type(Definition ID)
 
-[![YlandsTile-779.png](/wikidata/images/e/ea/YlandsTile-779.png)](offline_stub)
+[![YlandsTile-779.png](_wikidata_images_e_ea_YlandsTile-779.png)](offline_stub)
 
 ```
 static get(id: number): YEntityType;

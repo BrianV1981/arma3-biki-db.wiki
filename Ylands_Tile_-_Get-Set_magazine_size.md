@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set magazine size](index "Ylands Tile - Get-Set magazine size"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

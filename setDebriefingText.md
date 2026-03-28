@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Sets debriefing title, text, subtitle, picture and background for a mission ending.
-    The end type could be the engine-defined ("CONTINUE", "KILLED", "LOSER", "END1", "END2", "END3", "END4", "END5", "END6"), config-defined (see [CfgDebriefing](Debriefing#Configuration "Debriefing")) or, with an alternative syntax of this command, any [String](String "String").
+    The end type could be the engine-defined ("CONTINUE", "KILLED", "LOSER", "END1", "END2", "END3", "END4", "END5", "END6"), config-defined (see [CfgDebriefing](Debriefing#configuration-debriefing)) or, with an alternative syntax of this command, any [String](String "String").
     Given texts will be used to replace the corresponding texts on the debriefing screen.
 
     ⚠

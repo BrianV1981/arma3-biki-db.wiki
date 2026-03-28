@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Grow Event](index "Ylands Tile - On Grow Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Grow
 
-[![YlandsTile-401.png](/wikidata/images/8/86/YlandsTile-401.png)](offline_stub)
+[![YlandsTile-401.png](_wikidata_images_8_86_YlandsTile-401.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when a **plant** grows (thus changes it's model).
 
 ## On Grow
 
-[![YlandsTile-458.png](/wikidata/images/b/bb/YlandsTile-458.png)](offline_stub)
+[![YlandsTile-458.png](_wikidata_images_b_bb_YlandsTile-458.png)](offline_stub)
 
 ### Availability
 

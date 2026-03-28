@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Diving](index "Ylands Diving"))
 
 Diving is a big part of exploration in Ylands. In the ocean, you will find many resources for crafting and interesting places.

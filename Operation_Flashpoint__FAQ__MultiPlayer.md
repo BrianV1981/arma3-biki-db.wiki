@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoint: FAQ")
 
 ## Danger! OFP can delete your entire disk partition.
@@ -97,7 +95,7 @@ OFP palyer RN Malboeuf provides the following detailed instruction you'll need i
 6. In the lower right-hand corner of the NEW PLAYER or EDIT PLAYER screen you'll see a SQUAD URL field. You must specify here the full URL of your squad's SQUAD.XML page. As an example, if you belong to a squad named The OFP FAQ Squad, you might enter a URL similar to this: <http://kronzky.info/theofpfaq/squadxml/squad.xml> (try the link - it works). Check with your squad's WEB master or administrator to get the exact URL. Everyone in your squad should be specifying the same URL in their OFP installation's SQUAD URL field.
 7. Click OK to save your changes. Quit OFP from OFP's main menu.
 8. The previous steps should be performed by each member of the squad. The remaining steps are to be performed by the squad's WEB master or administrator. Download [this file](http://kronzky.info/theofpfaq/downloads/OFP_XML_Squad.zip). It contains all the files you'll need to place on your squad's WEB site to support your squad logo's display. Extract the files to a folder on your PC. You will only have to edit the SQUAD.XML file and replace the enclosed sample logo file with your squad's own.
-9. Use your favorite graphics editor to create your squad logo picture file. The logo file must be a non-progressive (zero progressive passes) 32x32, 64x64, 128x128 or 256x256 pixel 24 bit color JPG file with a maximum of 300 pixels per inch. The logo can contain transparent color. Read more about that [here](Operation_Flashpoint__FAQ__MultiPlayer#Can_I_use_transparency_in_my_squad.27s_logo_image.3F "Operation Flashpoint: FAQ: MultiPlayer").
+9. Use your favorite graphics editor to create your squad logo picture file. The logo file must be a non-progressive (zero progressive passes) 32x32, 64x64, 128x128 or 256x256 pixel 24 bit color JPG file with a maximum of 300 pixels per inch. The logo can contain transparent color. Read more about that [here](Operation_Flashpoint__FAQ__MultiPlayer#can-i-use-transparency-in-my-squad27s-logo-image3f-operation-flashpoint-faq-multiplayer).
 10. Using your favorite text editor, open the SQUAD.XML file. If you're not comfortable editing WEB page code, you might want someone who is to assist you with this. If you make any mistakes, you can always extract a fresh copy of the SQUAD.XML file. Towards the top of the file, you'll find the squad properties section, as follows:
 
     ```
@@ -334,7 +332,7 @@ Lots of people would like to see OFP offer an option to simply drop a soldier fr
 
 ## OFP won't let me connect to host or play MP games!
 
-The first thing to check is if you're behind any type of [firewall](Operation_Flashpoint__FAQ__MultiPlayer#I.27m_behind_a_firewall._Can_I_host_or_join_MP_games.3F "Operation Flashpoint: FAQ: MultiPlayer").
+The first thing to check is if you're behind any type of [firewall](Operation_Flashpoint__FAQ__MultiPlayer#i27m-behind-a-firewall-can-i-host-or-join-mp-games3f-operation-flashpoint-faq-multiplayer).
 
 If you're sure that's not the problem and you're using OFP's DirectPlay MP interface, run the DirectX DXDiag utility on your system and click on the NETWORK tab. Make sure that the entries (especially the TCP/IP related entries) in the left-hand Registered DirectPlay Service Providers list are all marked OK in the list's REGISTRY column.
 
@@ -364,7 +362,7 @@ Follow these steps:
 2. Create an alpha channel.
 3. Save the logo as a TGA formatted file.
 4. Open the TGA file with TextView and save.
-5. Update the <picture> statement in your squad's SQUAD.XML page and upload the modified [SQUAD.XML](Operation_Flashpoint__FAQ__MultiPlayer#How_can_I_put_my_squad.27s_name_and_logo_on_vehicles_in_OFP.3F "Operation Flashpoint: FAQ: MultiPlayer")  and logo files to your squad's WEB site.
+5. Update the <picture> statement in your squad's SQUAD.XML page and upload the modified [SQUAD.XML](Operation_Flashpoint__FAQ__MultiPlayer#how-can-i-put-my-squad27s-name-and-logo-on-vehicles-in-ofp3f-operation-flashpoint-faq-multiplayer)  and logo files to your squad's WEB site.
 
 ### Davie Crock's transparency logo tutorial for Paint Shop Pro 7
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Donnervogel](offline_stub "User:Donnervogel")(Redirected from [Donnervogel's Sandbox](index "Donnervogel's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

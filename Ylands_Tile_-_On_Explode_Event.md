@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Explode Event](index "Ylands Tile - On Explode Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Explode
 
-[![YlandsTile-459.png](/wikidata/images/5/57/YlandsTile-459.png)](offline_stub)
+[![YlandsTile-459.png](_wikidata_images_5_57_YlandsTile-459.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called in the moment when an **entity** explodes.
 
 ## On Explode
 
-[![YlandsTile-460.png](/wikidata/images/9/9f/YlandsTile-460.png)](offline_stub)
+[![YlandsTile-460.png](_wikidata_images_9_9f_YlandsTile-460.png)](offline_stub)
 
 ### Availability
 

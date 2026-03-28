@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Modification to Warfare mission contributed by [Whisper](offline_stub "User:Whisper").
 
 The goal of the mod is to change Ka-50 Vikhr missile behavior and give it more realistic capabilities.

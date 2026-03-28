@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 < [ArmAtec](offline_stub "User:ArmAtec")(Redirected from [ArmAtec's Sandbox](index "ArmAtec's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")
 
 ## About Me
 
-[![alt text](/wikidata/images/0/00/Armatech.gif)](offline_stub "alt text")
+[![alt text](_wikidata_images_0_00_Armatech.gif)](offline_stub "alt text")
 
 |  |  |  |
 | --- | --- | --- |
@@ -32,7 +30,7 @@ Payed for arma: December 06
 
 ### Armatech ArmA Dedicated Server Manager
 
-[![ArmatechDS.gif](/wikidata/images/4/4a/ArmatechDS.gif)](offline_stub)
+[![ArmatechDS.gif](_wikidata_images_4_4a_ArmatechDS.gif)](offline_stub)
 
 This is a tool for all your dedicated server needs
 
@@ -42,7 +40,7 @@ Website: [:Armatech ArmA Dedicated Server Manager](http://armatechsquad.com/inde
 
 ### ArmedAssault.eu Server Watch And Direct play Launcher
 
-[![ArmedAssault.eu 1 0 0 10.gif](/wikidata/images/9/95/ArmedAssault.eu_1_0_0_10.gif)](offline_stub)
+[![ArmedAssault.eu 1 0 0 10.gif](_wikidata_images_9_95_ArmedAssault.eu_1_0_0_10.gif)](offline_stub)
 
 This tool is a custom made MP Launcher for ArmedAssault.eu
 

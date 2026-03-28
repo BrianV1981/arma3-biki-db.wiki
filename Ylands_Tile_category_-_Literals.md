@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Literals](index "Ylands Tile category - Literals"))
 
 # Literals

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
 
 [![Red hammer logo.jpg](/wikidata/images/9/9a/Red_hammer_logo.jpg)](offline_stub)

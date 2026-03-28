@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Equipment slot literal](index "Ylands Tile - Equipment slot literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Equipment Slot Literal
 
-[![YlandsTile-330.png](/wikidata/images/2/24/YlandsTile-330.png)](offline_stub)
+[![YlandsTile-330.png](_wikidata_images_2_24_YlandsTile-330.png)](offline_stub)
 
 ### Availability
 

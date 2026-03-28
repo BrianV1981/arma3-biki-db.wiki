@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Common Scripting Errors](offline_stub "Category:Common Scripting Errors")
 
 If variables don't exist, their value as string is generally a "scalar bool array string 0xe0ffffef" error.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2: Multiplayer Squads](offline_stub "Category:Arma 2: Multiplayer Squads")[ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
 | LOL Clan  [lol clan logo.jpg](offline_stub) |

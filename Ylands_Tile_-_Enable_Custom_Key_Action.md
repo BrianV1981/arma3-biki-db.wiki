@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Enable Custom Key Action](index "Ylands Tile - Enable Custom Key Action"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Is Custom Key Action Enabled(Custom controls, Player, Action)
 
-[![YlandsTile-865.png](/wikidata/images/6/6a/YlandsTile-865.png)](offline_stub)
+[![YlandsTile-865.png](_wikidata_images_6_6a_YlandsTile-865.png)](offline_stub)
 
 ```
 isCustomKeyActionEnabled(player: YCharacter, action: number): boolean;

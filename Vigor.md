@@ -1,10 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Vigor](index "Vigor"))
 
-[![vigor logo.png](/wikidata/images/thumb/7/71/vigor_logo.png/350px-vigor_logo.png)](offline_stub)
+[![vigor logo.png](_wikidata_images_thumb_7_71_vigor_logo.png_350px-vigor_logo.png)](offline_stub)
 
 Released: Aug 08, 2019
 
@@ -35,10 +33,10 @@ Play on your own or fight together
 
 ### Gallery
 
-* [![vigor screenshot-1.jpg](/wikidata/images/thumb/e/e9/vigor_screenshot-1.jpg/214px-vigor_screenshot-1.jpg)](offline_stub)
-* [![vigor screenshot-2.jpg](/wikidata/images/thumb/1/1b/vigor_screenshot-2.jpg/214px-vigor_screenshot-2.jpg)](offline_stub)
-* [![vigor screenshot-3.jpg](/wikidata/images/thumb/0/0e/vigor_screenshot-3.jpg/214px-vigor_screenshot-3.jpg)](offline_stub)
-* [![vigor screenshot-4.jpg](/wikidata/images/thumb/0/0a/vigor_screenshot-4.jpg/214px-vigor_screenshot-4.jpg)](offline_stub)
+* [![vigor screenshot-1.jpg](_wikidata_images_thumb_e_e9_vigor_screenshot-1.jpg_214px-vigor_screenshot-1.jpg)](offline_stub)
+* [![vigor screenshot-2.jpg](_wikidata_images_thumb_1_1b_vigor_screenshot-2.jpg_214px-vigor_screenshot-2.jpg)](offline_stub)
+* [![vigor screenshot-3.jpg](_wikidata_images_thumb_0_0e_vigor_screenshot-3.jpg_214px-vigor_screenshot-3.jpg)](offline_stub)
+* [![vigor screenshot-4.jpg](_wikidata_images_thumb_0_0a_vigor_screenshot-4.jpg_214px-vigor_screenshot-4.jpg)](offline_stub)
 
 Trailer
 

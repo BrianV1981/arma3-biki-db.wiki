@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [GeoStar](offline_stub "User:GeoStar")(Redirected from [GeoStar's Sandbox](index "GeoStar's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

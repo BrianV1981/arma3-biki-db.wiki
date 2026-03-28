@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Visual Scripting](index "Ylands Visual Scripting"))
 
 Welcome to Visual scripting documentation.

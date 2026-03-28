@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Les Corpus](offline_stub "User:Les Corpus")(Redirected from [Les Corpus's Sandbox](index "Les Corpus's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

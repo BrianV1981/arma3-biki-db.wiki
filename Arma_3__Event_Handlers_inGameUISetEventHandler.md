@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Introduced with Armed Assault version 1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 In Game UI Event Handlers trigger when user scrolls or activates in game action menu. Additionally a [Boolean](Boolean "Boolean") or [Nothing](Nothing "Nothing") is expected to be returned by the assigned code. If the assigned EH code returns [true](true "true"), default engine action is overridden. For all other available EHs see the [main page](Arma_3__Event_Handlers "Arma 3: Event Handlers").
 
 ⚠
 
-Arguments were introduced with [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50").
+Arguments were introduced with [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50").
 
 ## Related Commands
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [External Scripting Quickstart (Arma 2)](index "External Scripting Quickstart (Arma 2)"))  
 
 Category: [Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")

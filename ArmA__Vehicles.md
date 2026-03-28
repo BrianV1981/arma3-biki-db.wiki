@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Vehicles](index "ArmA: Vehicles"))  
 
 Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")
@@ -8,7 +6,7 @@ Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Ar
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** | **Commander** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** | **Commander** |
 | M1Abrams | M1A1 | [M1abrams.jpg](offline_stub) | 900 | 3 | 0 | 1 | Y |
 | M113 | M113 | [M113.jpg](offline_stub) | 150 | 13 | 11 | 1 | N |
 | M113_RACS | M113 (RACS) | [M113 racs.jpg](offline_stub) | 150 | 13 | 11 | 1 | N |
@@ -24,7 +22,7 @@ Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Ar
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | HMMWV | [HMMWV](HMMWV "HMMWV") | [Hmmwv.jpg](offline_stub) | 70 | 4 | 3 | 0 |
 | HMMWV50 | [HMMWV M2](HMMWV_M2 "HMMWV M2") | [Hmmwv50.jpg](offline_stub) | 70 | 5 | 3 | 1 |
 | HMMWVTOW | [HMMWV TOW](HMMWV_TOW "HMMWV TOW") | [Hmmwvtow.jpg](offline_stub) | 70 | 5 | 3 | 1 |
@@ -80,7 +78,7 @@ Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Ar
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | AH6 | AH-6 | [Ah6.jpg](offline_stub) | 30 | 2 | 1 | 0 |
 | AH6_RACS | AH-6 | [Ah6 racs.jpg](offline_stub) | 30 | 2 | 1 | 0 |
 | AH1W | AH-1Z | [Ah1w.jpg](offline_stub) | 60 | 2 | 0 | 1 |
@@ -110,7 +108,7 @@ Category: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Ar
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | Zodiac | CRRC | [Zodiac.jpg](offline_stub) | 20 | 5 | 4 | 0 |
 | Zodiac2 | CRRC | [Zodiac2.jpg](offline_stub) | 20 | 5 | 4 | 0 |
 | RHIB | RHIB | [Rhib.jpg](offline_stub) | 30 | 12 | 10 | 1 |

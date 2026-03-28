@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Flea](offline_stub "User:Flea")(Redirected from [Flea's Sandbox](index "Flea's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

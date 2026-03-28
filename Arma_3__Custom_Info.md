@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 UI window elements that encompass various display modules and gadgets (Navigation, Camera feeds, Radar...)
@@ -8,7 +6,7 @@ Forum topic: [Main thread](https://forums.bistudio.com/topic/200468-jets-custom-
 
 ## User Interface
 
-[![Arma 3 Custom Info overview.jpeg](/wikidata/images/thumb/e/ec/Arma_3_Custom_Info_overview.jpeg/450px-Arma_3_Custom_Info_overview.jpeg)](offline_stub)
+[![Arma 3 Custom Info overview.jpeg](_wikidata_images_thumb_e_ec_Arma_3_Custom_Info_overview.jpeg_450px-Arma_3_Custom_Info_overview.jpeg)](offline_stub)
 
 ### Action keybinds (default)
 
@@ -29,7 +27,7 @@ Forum topic: [Main thread](https://forums.bistudio.com/topic/200468-jets-custom-
 | --- | --- | --- |
 | **NAV** | Navigation - requires either a GPS item or GPS-equipped vehicle | rotation |
 | **SLA** | Sling-load Assistant - only available in vehicles capable of slingloading | N/A |
-| **SENS** | Sensors Display - tactical awareness display that combines information about tracked targets from all sensors and about threats ([Arma 3 Sensors - User Interface](Arma_3_Sensors#User_Interface "Arma 3 Sensors")) | ranges |
+| **SENS** | Sensors Display - tactical awareness display that combines information about tracked targets from all sensors and about threats ([Arma 3 Sensors - User Interface](Arma_3_Sensors#user-interface-arma-3-sensors)) | ranges |
 | **CAM Drone** | Drone Feed - requires UAV terminal item | spectrum |
 | **CAM Driver** | Driver Feed - usually available for commanders and gunners in tanks and for pilots (as a Targeting Pod or a Sling-load camera feed) | spectrum |
 | **CAM Gunner** | Gunner Feed - usually available for pilots and drivers and commanders in tanks | spectrum |
@@ -61,7 +59,7 @@ class MyVehicle_F : MyBaseVehicle_F
 };
 ```
 
-For simplicity the class can inherit from one of the [defaults](#Automatic_usage_.26_backwards_compatibility).
+For simplicity the class can inherit from one of the [defaults](#automatic-usage-26-backwards-compatibility).
 You can also inherit from one of the premade templates that are available in the configFile root.
 
 For tank roles - each template adds camera feeds from the other two positions
@@ -75,7 +73,7 @@ VehicleSystemsTemplateLeftGunner
 VehicleSystemsTemplateRightGunner
 ```
 
-For (some) pilots and copilots - template adds a Sensors display and a Driver feed camera (e.g. [pilotCamera](A3_Targeting_config_reference#class_pilotCamera "A3 Targeting config reference"))
+For (some) pilots and copilots - template adds a Sensors display and a Driver feed camera (e.g. [pilotCamera](A3_Targeting_config_reference#class-pilotcamera-a3-targeting-config-reference))
 
 ```
 VehicleSystemsTemplateLeftPilot
@@ -94,7 +92,7 @@ DefaultVehicleSystemsDisplayManagerLeftSensors
 DefaultVehicleSystemsDisplayManagerRightSensors
 ```
 
-The pair of defaults with Sensors suffix is used whenever the vehicle had [radarType](A3_Targeting_config_reference#radarType "A3 Targeting config reference") defined as *air radar* or *ground radar*.
+The pair of defaults with Sensors suffix is used whenever the vehicle had [radarType](A3_Targeting_config_reference#radartype-a3-targeting-config-reference) defined as *air radar* or *ground radar*.
 It adds Sensors display in addition to the normal default displays.
 
 ### Properties

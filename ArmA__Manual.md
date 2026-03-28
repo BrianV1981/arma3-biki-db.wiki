@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Manual](index "ArmA: Manual"))  
 
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
@@ -10,7 +8,7 @@ When first entering the user profile menu, you are given the option to select a 
 
 ## Controls
 
-Various types of key presses are recognized by the game: single tap, double tap and hold. This document refers to default controls, please note that you can view and configure controls freely in Options - Controls at any time in the game (see [Controls](#Controls_2) below).
+Various types of key presses are recognized by the game: single tap, double tap and hold. This document refers to default controls, please note that you can view and configure controls freely in Options - Controls at any time in the game (see [Controls](#controls-2) below).
 
 #### Character Controls
 

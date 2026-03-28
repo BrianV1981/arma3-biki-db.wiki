@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String ends with](index "Ylands Tile - String ends with"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

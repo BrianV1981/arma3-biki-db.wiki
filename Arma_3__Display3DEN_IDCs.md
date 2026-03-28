@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")[GUI Topics](offline_stub "Category:GUI Topics")
 
 ⓘ
@@ -129,7 +127,7 @@ See also: [Arma 3: IDD List](Arma_3__IDD_List "Arma 3: IDD List"), [Arma 3: Inve
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_Display3DEN_IDCs "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-display3den-idcs-biki-export-scripts) page.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Display3DEN_IDCs&oldid=378066>"
 

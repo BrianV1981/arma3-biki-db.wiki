@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Talkingtoaj](offline_stub "User:Talkingtoaj")(Redirected from [Talkingtoaj's Sandbox](index "Talkingtoaj's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math sqrt](index "Ylands Tile - Math sqrt"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Square Root(Number)
 
-[![YlandsTile-114.png](/wikidata/images/c/c9/YlandsTile-114.png)](offline_stub)
+[![YlandsTile-114.png](_wikidata_images_c_c9_YlandsTile-114.png)](offline_stub)
 
 ```
 static sqrt(number: number): number;

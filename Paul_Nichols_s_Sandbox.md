@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Paul Nichols](offline_stub "User:Paul Nichols")(Redirected from [Paul Nichols's Sandbox](index "Paul Nichols's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Flashpoint K](offline_stub "User:Flashpoint K")(Redirected from [Flashpoint K's Sandbox](index "Flashpoint K's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -10,11 +8,11 @@ Hover & click on the images for description
 
 Description:
 :   Simple handling of the Support Team's scripted IFF.  
-    [![BIS fnc EXP camp IFF.png](/wikidata/images/thumb/4/47/BIS_fnc_EXP_camp_IFF.png/350px-BIS_fnc_EXP_camp_IFF.png)](offline_stub)
+    [![BIS fnc EXP camp IFF.png](_wikidata_images_thumb_4_47_BIS_fnc_EXP_camp_IFF.png_350px-BIS_fnc_EXP_camp_IFF.png)](offline_stub)
 
     ⓘ
 
-    See [Example 2](#Example_2) for icon and name options.
+    See [Example 2](#example-2) for icon and name options.
 
 Execution:
 :   [call](call "call")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
 This article covers the basic setup and troubleshooting of Arma 3 on Proton. Using Proton, it is possible to run the latest version of Arma 3 on a Linux client.
@@ -24,19 +22,19 @@ Open Steam client, click on "Steam" on the top-left, click on "Settings" then cl
 Check the box for "Enable Steam Play for all other titles" and select a version of Proton. Avoid Proton Experimental as that can change overtime.
 A recommended version of Proton is Proton 7.0-1.
 
-[![arma3 proton-steamplay.png](/wikidata/images/0/0e/arma3_proton-steamplay.png)](offline_stub)
+[![arma3 proton-steamplay.png](_wikidata_images_0_0e_arma3_proton-steamplay.png)](offline_stub)
 
 To enable Proton for Arma 3, go to Steam, right-click on Arma 3, and click on "Properties" to see the game's properties.
 Go to "Compatibility", check the box for "Force the use of a specific Steam Play compatibility tool" and select Proton again.
 
-[![arma3 proton-compatibility.png](/wikidata/images/e/e4/arma3_proton-compatibility.png)](offline_stub)
+[![arma3 proton-compatibility.png](_wikidata_images_e_e4_arma3_proton-compatibility.png)](offline_stub)
 
 ## Launch Options
 
 At the time of writing, the default Arma 3 game launcher works with Proton, but some glitches may occur.
 To run the game smoothly, add -noLauncher to the Launch Options under "Properties" → "General".
 
-[![arma3 proton-launch-options.png](/wikidata/images/1/1b/arma3_proton-launch-options.png)](offline_stub)
+[![arma3 proton-launch-options.png](_wikidata_images_1_1b_arma3_proton-launch-options.png)](offline_stub)
 
 It is now possible to run Arma 3 under Proton.
 
@@ -101,7 +99,7 @@ You can skip #4 by entering `export LD_LIBRARY_PATH="/home/user/.steam/ubuntu12_
 
 ### Method 2
 
-[Arma 3: Dedicated Server - Instructions (Linux o/s)](Arma_3__Dedicated_Server#Instructions_(Linux_o/s) "Arma 3: Dedicated Server")
+[Arma 3: Dedicated Server - Instructions (Linux o/s)](Arma_3__Dedicated_Server#instructions-linux-os) "Arma 3: Dedicated Server")
 
 ## See Also
 

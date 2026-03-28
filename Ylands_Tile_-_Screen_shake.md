@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Screen shake](index "Ylands Tile - Screen shake"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Screen Shake At(Position, Radius, Fall off distance, Intensity, Frequency, Duration, Sound)
 
-[![YlandsTile-823.png](/wikidata/images/5/53/YlandsTile-823.png)](offline_stub)
+[![YlandsTile-823.png](_wikidata_images_5_53_YlandsTile-823.png)](offline_stub)
 
 ```
 static screenShakeAt(position: YVector3, radius: number, fallOffDistance: number, intensity: number, frequency: number, duration: number, sound: YSound): void;

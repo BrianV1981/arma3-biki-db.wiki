@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # What is Capture The Base?
 
 This is a project maturing since now half a year

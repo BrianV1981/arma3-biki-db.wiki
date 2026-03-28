@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2: Free Public Beta](index "ArmA 2: Free Public Beta"))  
 
 Category: [Arma 2](offline_stub "Category:Arma 2")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Placing](index "Ylands Codex Placing"))
 
 Everything that you can put into your hotbar and activate can be placed into the world.

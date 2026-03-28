@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Pennywise](offline_stub "User:Pennywise")(Redirected from [Pennywise's Sandbox](index "Pennywise's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

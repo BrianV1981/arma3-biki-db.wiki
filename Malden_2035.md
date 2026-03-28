@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Terrains](offline_stub "Category:Arma 3: Terrains")
 
 [![A3 Malden2035 birdView.jpg](/wikidata/images/thumb/1/16/A3_Malden2035_birdView.jpg/400px-A3_Malden2035_birdView.jpg)](offline_stub)

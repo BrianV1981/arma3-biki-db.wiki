@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Vehicle Weapon Switching](index "Arma 3 Vehicle Weapon Switching"))  
 
 Categories: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")[Introduced with Arma 3 version 1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
 As part of Arma 3 release 1.54, four actions were added offering the ability to switch between vehicle weapons based on categorization, which avoided the need to cycle through every weapon.
 The system was made fully configurable so developers can specify exactly where they want their weapons.
 

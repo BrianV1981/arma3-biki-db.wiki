@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Player Disconnected](index "Ylands Tile - On Player Disconnected"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Player Disconnected
 
-[![YlandsTile-229.png](/wikidata/images/d/d8/YlandsTile-229.png)](offline_stub)
+[![YlandsTile-229.png](_wikidata_images_d_d8_YlandsTile-229.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when player disconnects from the server.
 
 ## On Player Disconnected
 
-[![YlandsTile-920.png](/wikidata/images/c/c1/YlandsTile-920.png)](offline_stub)
+[![YlandsTile-920.png](_wikidata_images_c_c1_YlandsTile-920.png)](offline_stub)
 
 ### Availability
 
@@ -30,7 +28,7 @@ Called when a player disconnects from the session.
 
 ## On Player Disconnected
 
-[![YlandsTile-1181.png](/wikidata/images/1/17/YlandsTile-1181.png)](offline_stub)
+[![YlandsTile-1181.png](_wikidata_images_1_17_YlandsTile-1181.png)](offline_stub)
 
 ### Availability
 

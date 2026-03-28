@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [XIII Compañia](index "XIII Compañia"))  
 
 Category: [Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multiplayer Squads")

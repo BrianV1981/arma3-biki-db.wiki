@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.10") [1.10](offline_stub "Category:Introduced with Arma 3 version 1.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.10") [1.10](offline_stub "Category:Introduced with Arma 3 version 1.10")
 
 Hover & click on the images for description
 
@@ -18,7 +16,7 @@ Syntax:
 :   setDefaultCamera [position, direction]
 
 Parameters:
-:   position: [PositionASL](Position#PositionASL "Position") - position of the camera
+:   position: [PositionASL](Position#positionasl-position) - position of the camera
 :   direction: [Vector3D](Vector3D "Vector3D") - direction of the camera
 
 Return Value:

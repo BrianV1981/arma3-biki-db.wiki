@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [AfrographX](offline_stub "User:AfrographX")(Redirected from [AfrographX's Sandbox](index "AfrographX's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

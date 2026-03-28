@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Storage owner literal](index "Ylands Tile - Storage owner literal"))  
 
 Categories: [Literals](offline_stub "Category:Literals")[Ylands 0.10](offline_stub "Category:Ylands 0.10")

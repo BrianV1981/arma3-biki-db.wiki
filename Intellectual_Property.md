@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Public Data](offline_stub "Category:Public Data")
 
 This page covers many questions some users may have about what they can and cannot do about Bohemia Interactive's or other licenses **for a free, non-commercial use**.
@@ -154,7 +152,7 @@ All the models are made from the ground up, so I can use the universe of my favo
 :   **No.** Using **copyrighted material** (the universe, terms, lore) without permission is not allowed. Ask for permission or do not, there is no try.
 
 I use models for a free videogame usage, this goes under Fair Use?
-:   **No.** In short, Fair Use is valid for a creation's **criticism** or **studying** and not for public release of any sort. Refer to [Fair Use](#Fair_Use) to know more about why claiming Fair Use is wrong regarding modding.
+:   **No.** In short, Fair Use is valid for a creation's **criticism** or **studying** and not for public release of any sort. Refer to [Fair Use](#fair-use) to know more about why claiming Fair Use is wrong regarding modding.
 
 So, in order to do anything, what do I need?
 :   **Two** conditions are required:

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Time Trigger On Trigger](index "Ylands Tile - Time Trigger On Trigger"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Time Trigger
 
-[![YlandsTile-929.png](/wikidata/images/1/1c/YlandsTile-929.png)](offline_stub)
+[![YlandsTile-929.png](_wikidata_images_1_1c_YlandsTile-929.png)](offline_stub)
 
 ### Availability
 

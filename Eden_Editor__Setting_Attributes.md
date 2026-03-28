@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Eden Editor: Asset Types](offline_stub "Category:Eden Editor: Asset Types")[Eden Editor: Editing](offline_stub "Category:Eden Editor: Editing")[Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
-While Eden Editor [Workspace](Eden_Editor__Modding#Workspace "Eden Editor: Modding") behaves like a normal scenario and it is possible to modify entities using existing commands (e.g., [setPosATL](setPosATL "setPosATL")), such changes would be invisible for the editor and not saved to the scenario file.
+While Eden Editor [Workspace](Eden_Editor__Modding#workspace-eden-editor-modding) behaves like a normal scenario and it is possible to modify entities using existing commands (e.g., [setPosATL](setPosATL "setPosATL")), such changes would be invisible for the editor and not saved to the scenario file.
 
 Instead, the editor is using attributes to store all entity and scenario settings. Most commonly, the scenario designer can edit them using Attributes window available after double-clicking on an entity. Some are also edited directly, like position when dragging entities around.
 
@@ -159,7 +157,7 @@ Vertical mode defines how the composition will be placed.
 * [![3den vertical mode atl.png](/wikidata/images/7/7f/3den_vertical_mode_atl.png)](offline_stub) **Terrain Level** - composition will be snapped to the surface underneath. Please note that objects which are placed on another objects may no longer be positioned precisely.
 * [![3den vertical mode asl.png](/wikidata/images/c/c6/3den_vertical_mode_asl.png)](offline_stub) **Sea Level** - the composition will be placed exactly as it was saved, ignoring surface slope. This option may work better for complex compositions, especially when manually lowering the entities after placing.
 
-If you need to correct the position or rotation of a placed composition it is recommended to use the [Translation Widget](Eden_Editor__Transformation_Widget#Translation_Widget "Eden Editor: Transformation Widget") and [Rotation Widget](Eden_Editor__Transformation_Widget#Rotation_Widget "Eden Editor: Transformation Widget").
+If you need to correct the position or rotation of a placed composition it is recommended to use the [Translation Widget](Eden_Editor__Transformation_Widget#translation-widget-eden-editor-transformation-widget) and [Rotation Widget](Eden_Editor__Transformation_Widget#rotation-widget-eden-editor-transformation-widget).
 This way, relative position and orientation of all entities in the composition will be preserved.
 
 If you do not want each composition to be placed in its own layer turn off Automatic Composition Layering which can be found in Settings... -> Preferences... -> Misc.
@@ -217,7 +215,7 @@ They can be shared freely - if you pack a composition folder into a *.zip file a
 ## Modding Compositions
 
 It is possible for mods to add their own compositions.
-The mod needs to register them in config (see the [Example](#Example) below) for them to be loaded and displayed in groups tabs in Eden and Zeus.
+The mod needs to register them in config (see the [Example](#example) below) for them to be loaded and displayed in groups tabs in Eden and Zeus.
 
 ⓘ
 
@@ -310,7 +308,7 @@ _compositionLayers <pushBack> [_name, [_x](Magic_Variables#x)];
 | Name | Category | Description | Property | Type |
 | **Variable Name** | Init | Unique system name. Can contain only letters, numbers and underscore. The name is not case sensitive, so 'someName' and 'SOMENAME' are treated as the same variables. | name | [String](String "String") |
 | **Text** | Init | Trigger description. Players can see it in the radio menu when its activation is set to 'Radio'. Also visible in tooltip when hovering over the trigger in the editor. | text | [String](String "String") |
-| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#Introduction "Position") |
+| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#introduction-position) |
 | **Rotation** | Transformation | Local rotation in degrees. X is pitch, Y is roll and Z is yaw. | rotation | [Number](Number "Number") |
 | **Size** | Transformation | Area size in meters in format [a, b, c]. | size3 | [Array](Array "Array") |
 | **Shape** | Transformation | Area shape. Available options:   * **Ellipse** * **Rectangle** | IsRectangle | [Boolean](Boolean "Boolean") |
@@ -343,7 +341,7 @@ _compositionLayers <pushBack> [_name, [_x](Magic_Variables#x)];
 | **Description** | Init | Text visible for the player next to the waypoint icon in the scene. | description | [String](String "String") |
 | **Order** | Init | Order in which waypoints follow. When changing order, the waypoint will take position of the selected one, pushing all other further down. | order |  |
 | **Identified** | Init | System name of the waypoint, used for identification in scripts. | name | [String](String "String") |
-| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#Introduction "Position") |
+| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#introduction-position) |
 | **Placement Radius** | Transformation | Placement radius in meters. The entity will start at a random position within the radius. | placementRadius | [Number](Number "Number") |
 | **Completion Radius** | Transformation | Distance in meters in which a group member has to be in order for the waypoint to be considered completed. | completionRadius | [Number](Number "Number") |
 | **Combat Mode** | State | Controls how and when the group will choose to engage enemy targets. Available options:   * **Unchanged** - No change compared to the previous state. * **Forced Hold Fire** - The group will never fire under any circumstances. * **Do Not Fire Unless Fired Upon, Keep Formation** - Group members will hold fire unless directly threatened. * **Do Not Fire Unless Fired Upon** - Group members will move into positions from which they can shoot at the enemy, but will hold fire unless directly threatened. * **Open Fire, Keep Formation** - Default combat mode. Group members will fire upon any target in range, while staying in formation. The group leader may order individual members to engage specific targets. * **Open Fire** - Group members will fire at any suitable target in range, leaving the formation to find a suitable shooting position. | combatMode | [String](String "String") |
@@ -371,7 +369,7 @@ _compositionLayers <pushBack> [_name, [_x](Magic_Variables#x)];
 | **Type** | Type |  | itemClass | [String](String "String") |
 | **Variable Name** | Init | Unique system name. Can contain only letters, numbers and underscore. The name is not case sensitive, so 'someName' and 'SOMENAME' are treated as the same variables. | Name | [String](String "String") |
 | **Init** | Init | Expression called upon at start. In multiplayer, it is called on every machine and for each player who joins in the progress. The variable 'this' refers to the affected object. | Init | [String](String "String") |
-| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#Introduction "Position") |
+| **Position** | Transformation | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above terrain. | position | [Position3D](Position#introduction-position) |
 | **Rotation** | Transformation | Local rotation in degrees. X is pitch, Y is roll and Z is yaw. | rotation | [Array](Array "Array") |
 | **Size** | Transformation | Area size in meters. | size2 | [Array](Array "Array") |
 | **Size** | Transformation | Area size in meters. | size3 | [Array](Array "Array") |
@@ -391,7 +389,7 @@ _compositionLayers <pushBack> [_name, [_x](Magic_Variables#x)];
 | **Type** | Type | Icon texture. | itemClass | [String](String "String") | [markerType](markerType "markerType") |
 | **Variable Name** | Init | Unique system name. Can contain any characters. The name is not case sensitive, so 'someName' and 'SOMENAME' are treated as the same variables. | markerName | [String](String "String") | [createMarker](createMarker "createMarker") |
 | **Text** | Init | Text displayed right from the marker. | text | [String](String "String") | [markerText](markerText "markerText") |
-| **Position** | Transformation | World coordinates in meters. X goes from West to East and Y from South to North. | position | [Position3D](Position#Introduction "Position") | [markerPos](markerPos "markerPos") |
+| **Position** | Transformation | World coordinates in meters. X goes from West to East and Y from South to North. | position | [Position3D](Position#introduction-position) | [markerPos](markerPos "markerPos") |
 | **Size** | Transformation | Marker A and B size. | size2 | [Array](Array "Array") | [markerSize](markerSize "markerSize") |
 | **Rotation** | Transformation | Rotation in degrees. | rotation | [Number](Number "Number") | [markerDir](markerDir "markerDir") |
 | **Shape** | Style | Marker shape. The marker has to be created as shape marker, for this use "" empty string as class name with [create3DENEntity](create3DENEntity "create3DENEntity"), this will create rectangular marker. Available options:   * 0 - rectangle * 1 - ellipse | markerType | [Number](Number "Number") | [markerShape](markerShape "markerShape") |
@@ -523,7 +521,7 @@ _compositionLayers <pushBack> [_name, [_x](Magic_Variables#x)];
 | Name | Category | Description | Property | Type |
 | **Title** | Init | Text displayed above the comment icon. | Name | [String](String "String") |
 | **Tooltip** | Init | Text displayed as a tooltip when hovering over the comment icon. | Description | [String](String "String") |
-| **Position** | Init | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above sea level. | position | [Position3D](Position#Introduction "Position") |
+| **Position** | Init | World coordinates in meters. X goes from West to East, Y from South to North and Z is height above sea level. | position | [Position3D](Position#introduction-position) |
 | **Rotation** | Init | Local rotation in degrees. X is pitch, Y is roll and Z is yaw. | rotation | [Number](Number "Number") |
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Eden_Editor:_Setting_Attributes&oldid=364857>"

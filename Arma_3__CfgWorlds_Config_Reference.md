@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
 ⚠
@@ -61,8 +59,8 @@ class AnomalyPars
 
 #### aroundSunCoefExponent
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Modifiers of around sun coefficient for pixel shader computations.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Modifiers of around sun coefficient for pixel shader computations.
 
 ```
 // coef = pow(coef * _aroundSunCoefMultiplier, _aroundSunCoefExponent);
@@ -71,8 +69,8 @@ aroundSunCoefExponent = "12.0f"; //value used by BI in all A3 terrains
 
 #### aroundSunCoefMultiplier
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Modifiers of around sun coefficient for pixel shader computations.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Modifiers of around sun coefficient for pixel shader computations.
 
 ```
 // coef = pow(coef * _aroundSunCoefMultiplier, _aroundSunCoefExponent);
@@ -81,7 +79,7 @@ aroundSunCoefMultiplier = "1.4f"; //value used by BI in all A3 terrains
 
 #### author
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Defines the author of the world, which is shown in the loading screen
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Defines the author of the world, which is shown in the loading screen
 
 ```
 author = "$STR_A3_Bohemia_Interactive"; //value used by Tanoa, $STR_A3_Bohemia_Interactive corresponds to a stringtable entry
@@ -91,7 +89,7 @@ author = "$STR_A3_Bohemia_Interactive"; //value used by Tanoa, $STR_A3_Bohemia_I
 
 #### causticsBrightnessCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Brightness coefficient
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Brightness coefficient
 
 ```
 aroundSunCoefMultiplier = "1.4f"; //value used by BI in all A3 terrains
@@ -99,7 +97,7 @@ aroundSunCoefMultiplier = "1.4f"; //value used by BI in all A3 terrains
 
 #### causticsDepthFadeCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Coef used for caustics intensity fading with depth (how fast the intensity fades with depth), 1.0 = linear, 2.0 = quadratic,...
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Coef used for caustics intensity fading with depth (how fast the intensity fades with depth), 1.0 = linear, 2.0 = quadratic,...
 
 ```
 causticsDepthFadeCoef = "0.05f"; //value used by Tanoa
@@ -107,7 +105,7 @@ causticsDepthFadeCoef = "0.05f"; //value used by Tanoa
 
 #### causticsDepthLimit
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Depth limit (under water) for caustics drawing (in m)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Depth limit (under water) for caustics drawing (in m)
 
 ```
 causticsDepthLimit = "80.0f"; //value used by Tanoa
@@ -115,7 +113,7 @@ causticsDepthLimit = "80.0f"; //value used by Tanoa
 
 #### causticsDistanceLimit
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Distance limit for caustics drawing (in m)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Distance limit for caustics drawing (in m)
 
 ```
 causticsDistanceLimit = "200.0f"; //value used by Tanoa
@@ -123,7 +121,7 @@ causticsDistanceLimit = "200.0f"; //value used by Tanoa
 
 #### causticsEnabled
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Enable/disable caustics
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Enable/disable caustics
 
 ```
 causticsEnabled = 1; //value used by Tanoa
@@ -131,7 +129,7 @@ causticsEnabled = 1; //value used by Tanoa
 
 #### causticsTexture
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Caustics texture path
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Caustics texture path
 
 ```
 causticsTexture = "A3\data_f\caustics\caustic_anim_ca.paa"; //value used by Tanoa
@@ -139,7 +137,7 @@ causticsTexture = "A3\data_f\caustics\caustic_anim_ca.paa"; //value used by Tano
 
 #### causticsTextureArea
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Length of the side of the rectangle, that covers one caustics texture (in meters) in zero depth
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Length of the side of the rectangle, that covers one caustics texture (in meters) in zero depth
 
 ```
 causticsTextureArea = "2.0f"; //value used by Tanoa
@@ -147,7 +145,7 @@ causticsTextureArea = "2.0f"; //value used by Tanoa
 
 #### causticsTextureAreaDeep
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Length of the side of the rectangle, that covers one caustics texture (in meters) in max depth [causticsDepthLimit](CfgWorlds_Config_Reference#causticsDepthLimit "CfgWorlds Config Reference")(causticsDepthLimit)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Length of the side of the rectangle, that covers one caustics texture (in meters) in max depth [causticsDepthLimit](CfgWorlds_Config_Reference#causticsdepthlimit-cfgworlds-config-reference)(causticsDepthLimit)
 
 ```
 causticsTextureAreaDeep = "156.0f"; //value used by Tanoa
@@ -155,7 +153,7 @@ causticsTextureAreaDeep = "156.0f"; //value used by Tanoa
 
 #### causticsTextureChangeInterval
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Interval of texture change (in s)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Interval of texture change (in s)
 
 ```
 causticsTextureChangeInterval = "0.04f"; //value used by Tanoa
@@ -163,7 +161,7 @@ causticsTextureChangeInterval = "0.04f"; //value used by Tanoa
 
 #### causticsTextureCount
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Number of caustics textures
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Number of caustics textures
 
 ```
 causticsTextureCount = 32; //value used by Tanoa
@@ -171,7 +169,7 @@ causticsTextureCount = 32; //value used by Tanoa
 
 #### causticsTextureDepthGranularity
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Distance (in meters) over which we interpolate two caustics textures (in different depth)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Distance (in meters) over which we interpolate two caustics textures (in different depth)
 
 ```
 causticsTextureDepthGranularity = "2.5f"; //value used by Tanoa
@@ -179,7 +177,7 @@ causticsTextureDepthGranularity = "2.5f"; //value used by Tanoa
 
 #### causticsTextureMask
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Caustics texture mask path
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Caustics texture mask path
 
 ```
 causticsTextureMask = "A3\data_f\caustics\caustics_anim_%03d.paa"; //value used by Tanoa
@@ -187,7 +185,7 @@ causticsTextureMask = "A3\data_f\caustics\caustics_anim_%03d.paa"; //value used 
 
 #### causticsTextureNumRows
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Number of textures in one row in caustic texture (we suppose that number of rows and columns is the same)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Number of textures in one row in caustic texture (we suppose that number of rows and columns is the same)
 
 ```
 causticsTextureNumRows = 4; //value used by Tanoa
@@ -195,7 +193,7 @@ causticsTextureNumRows = 4; //value used by Tanoa
 
 #### centerPosition[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Default center position
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Default center position
 
 ```
 centerPosition[] = {7228, 6987, 0}; //value used by Tanoa
@@ -203,7 +201,7 @@ centerPosition[] = {7228, 6987, 0}; //value used by Tanoa
 
 #### clouds[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 clouds[] = {"A3\data_f\mrak1.p3d", "A3\data_f\mrak2.p3d", "A3\data_f\mrak3.p3d", "A3\data_f\mrak4.p3d"}; //value used by Tanoa
@@ -234,7 +232,7 @@ class clutter
 
 #### clutterColoringFarCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Max coef for clutter coloring at far distance (must be >=1, large coef means we can colorize more)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Max coef for clutter coloring at far distance (must be >=1, large coef means we can colorize more)
 
 ```
 clutterColoringFarCoef = "5.0f"; //value used by Tanoa
@@ -242,7 +240,7 @@ clutterColoringFarCoef = "5.0f"; //value used by Tanoa
 
 #### clutterColoringFarSpeed
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Speed of far clutter coloration (1 = linear, 2 = quadratic, etc.)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Speed of far clutter coloration (1 = linear, 2 = quadratic, etc.)
 
 ```
 clutterColoringFarSpeed = "2.0f"; //value used by Tanoa
@@ -250,7 +248,7 @@ clutterColoringFarSpeed = "2.0f"; //value used by Tanoa
 
 #### clutterColoringFarStart
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Distance (in m) when [clutterColoringFarCoef](CfgWorlds_Config_Reference#clutterColoringFarCoef "CfgWorlds Config Reference") when we start to interpolate to [clutterColoringFarCoef](CfgWorlds_Config_Reference#clutterColoringFarCoef "CfgWorlds Config Reference")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Distance (in m) when [clutterColoringFarCoef](CfgWorlds_Config_Reference#cluttercoloringfarcoef-cfgworlds-config-reference) when we start to interpolate to [clutterColoringFarCoef](CfgWorlds_Config_Reference#cluttercoloringfarcoef-cfgworlds-config-reference)
 
 ```
 clutterColoringFarStart = "20.0f"; //value used by Tanoa
@@ -258,7 +256,7 @@ clutterColoringFarStart = "20.0f"; //value used by Tanoa
 
 #### clutterDist
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): How far clutter is visible
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): How far clutter is visible
 
 ```
 clutterDist = 100; //value used by Tanoa
@@ -266,7 +264,7 @@ clutterDist = 100; //value used by Tanoa
 
 #### clutterGrid
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Controls density of clutters (size of square where single clutter is present)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Controls density of clutters (size of square where single clutter is present)
 
 ```
 clutterGrid = 0.8; //value used by Tanoa
@@ -274,7 +272,7 @@ clutterGrid = 0.8; //value used by Tanoa
 
 #### clutterRadius
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Maximal size of clutters (for clipping)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Maximal size of clutters (for clipping)
 
 ```
 clutterRadius = 1; //value used by Tanoa
@@ -282,7 +280,7 @@ clutterRadius = 1; //value used by Tanoa
 
 #### clutterRoadwayCheckRadiusCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Coefficient for clutter radius to check against roadways (0 = check only center, 1 = check whole radius)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Coefficient for clutter radius to check against roadways (0 = check only center, 1 = check whole radius)
 
 ```
 clutterRoadwayCheckRadiusCoef = "0.8f"; //value used by Tanoa
@@ -290,7 +288,7 @@ clutterRoadwayCheckRadiusCoef = "0.8f"; //value used by Tanoa
 
 #### cutscenes[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 cutscenes[] = {"Tanoa_intro1"}; //value used by Tanoa
@@ -300,7 +298,7 @@ cutscenes[] = {"Tanoa_intro1"}; //value used by Tanoa
 
 #### description
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Name of the terrain
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Name of the terrain
 
 ```
 description = "$STR_A3_CFGWORLDS_TANOA0"; //value used by Tanoa, corresponds to a stringtable entry
@@ -332,7 +330,7 @@ class DOFPars
 
 #### drawTaxiway
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 drawTaxiway = 0; //value used by Tanoa
@@ -340,7 +338,7 @@ drawTaxiway = 0; //value used by Tanoa
 
 #### dynLightMinBrightnessAbsolute
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): These constants are used to determine the radius of dynamic lights. Radius is computed based on minimal brightness. Minimal brightness is computed: max(dynLightMinBrightnessAbsolute, sceneAmbient * dynLightMinBrightnessAmbientCoef) where sceneAmbient is current brightness of scene ambient light.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): These constants are used to determine the radius of dynamic lights. Radius is computed based on minimal brightness. Minimal brightness is computed: max(dynLightMinBrightnessAbsolute, sceneAmbient * dynLightMinBrightnessAmbientCoef) where sceneAmbient is current brightness of scene ambient light.
 
 ```
 dynLightMinBrightnessAbsolute = 0.05; //value used by Tanoa
@@ -348,7 +346,7 @@ dynLightMinBrightnessAbsolute = 0.05; //value used by Tanoa
 
 #### dynLightMinBrightnessAmbientCoef
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): These constants are used to determine the radius of dynamic lights. Radius is computed based on minimal brightness. Minimal brightness is computed: max(dynLightMinBrightnessAbsolute, sceneAmbient * dynLightMinBrightnessAmbientCoef) where sceneAmbient is current brightness of scene ambient light.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): These constants are used to determine the radius of dynamic lights. Radius is computed based on minimal brightness. Minimal brightness is computed: max(dynLightMinBrightnessAbsolute, sceneAmbient * dynLightMinBrightnessAmbientCoef) where sceneAmbient is current brightness of scene ambient light.
 
 ```
 dynLightMinBrightnessAmbientCoef = 0.5; //value used by Tanoa
@@ -358,7 +356,7 @@ dynLightMinBrightnessAmbientCoef = 0.5; //value used by Tanoa
 
 #### elevationOffset
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
 ```
 elevationOffset = 0; //value used by Tanoa
@@ -366,7 +364,7 @@ elevationOffset = 0; //value used by Tanoa
 
 #### enableBloodSplashes
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Enable blood splashes
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Enable blood splashes
 
 ```
 enableBloodSplashes = 1; //value used by Tanoa
@@ -374,7 +372,7 @@ enableBloodSplashes = 1; //value used by Tanoa
 
 #### enableFootsteps
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Enable footsteps
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Enable footsteps
 
 ```
 enableFootsteps = 1; //value used by Tanoa
@@ -382,7 +380,7 @@ enableFootsteps = 1; //value used by Tanoa
 
 #### enableTracks
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Enable vehicle tracks
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Enable vehicle tracks
 
 ```
 enableTracks = 1; //value used by Tanoa
@@ -416,7 +414,7 @@ class EnvMaps
 
 #### envTexture
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Set global envTexture to be used instead of assets specific one if defined for the world.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Set global envTexture to be used instead of assets specific one if defined for the world.
 
 ```
 envTexture = ""; //value used by Tanoa
@@ -426,7 +424,7 @@ envTexture = ""; //value used by Tanoa
 
 #### fogBeta0Max
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): beta0 (macroscopic cross-section of atmospheric scatterers at base level) for fog value 1
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): beta0 (macroscopic cross-section of atmospheric scatterers at base level) for fog value 1
 
 ```
 fogBeta0Max = 0.05; //value used by Tanoa
@@ -434,7 +432,7 @@ fogBeta0Max = 0.05; //value used by Tanoa
 
 #### fogBeta0Min
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): beta0 (macroscopic cross-section of atmospheric scatterers at base level) for fog value 0
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): beta0 (macroscopic cross-section of atmospheric scatterers at base level) for fog value 0
 
 ```
 fogBeta0Min = 0; //value used by Tanoa
@@ -442,7 +440,7 @@ fogBeta0Min = 0; //value used by Tanoa
 
 #### fogHeight
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Max height of the Arma fog for clouds (in meters)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Max height of the Arma fog for clouds (in meters)
 
 ```
 fogHeight = 2000; //value used by Tanoa
@@ -452,7 +450,7 @@ Related commands: [fog](fog "fog"), [setFog](setFog "setFog"), [fogParams](fogPa
 
 #### forecastFog
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 forecastFog = 0; //value used by Tanoa
@@ -462,7 +460,7 @@ Related commands: [fog](fog "fog"), [setFog](setFog "setFog"), [fogParams](fogPa
 
 #### forecastFogBase
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Base forecasted altitude for fog computations (in meters)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Base forecasted altitude for fog computations (in meters)
 
 ```
 forecastFogBase = 250; //value used by Tanoa
@@ -472,7 +470,7 @@ Related commands: [fog](fog "fog"), [setFog](setFog "setFog"), [fogParams](fogPa
 
 #### forecastFogDecay
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Forecasted decay coefficient - decay of fog with altitude
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Forecasted decay coefficient - decay of fog with altitude
 
 ```
 forecastFogDecay = 0.014; //value used by Tanoa
@@ -482,7 +480,7 @@ Related commands: [fog](fog "fog"), [setFog](setFog "setFog"), [fogParams](fogPa
 
 #### forecastGusts
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Forecasted gusts
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Forecasted gusts
 
 ```
 forecastGusts = 0; //value used by Tanoa
@@ -492,7 +490,7 @@ Related commands: [gusts](gusts "gusts"), [setGusts](setGusts "setGusts")
 
 #### forecastLightnings
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Forecasted lightning
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Forecasted lightning
 
 ```
 forecastLightnings = 0; //value used by Tanoa
@@ -502,7 +500,7 @@ Related commands: [lightnings](lightnings "lightnings"), [setLightnings](setLigh
 
 #### forecastRain
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 forecastRain = 0; //value used by Tanoa
@@ -512,7 +510,7 @@ Related commands: [rain](rain "rain"), [setRain](setRain "setRain")
 
 #### forecastWaves
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Forecasted waves
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Forecasted waves
 
 ```
 forecastWaves = 0.1; //value used by Tanoa
@@ -522,7 +520,7 @@ Related commands: [waves](waves "waves"), [setWaves](setWaves "setWaves")
 
 #### forecastWeather
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Forecasted weather
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Forecasted weather
 
 ```
 forecastWeather = 0; //value used by Tanoa
@@ -530,7 +528,7 @@ forecastWeather = 0; //value used by Tanoa
 
 #### forecastWind
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Forecasted wind
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Forecasted wind
 
 ```
 forecastWind = 0.1; //value used by Tanoa
@@ -540,7 +538,7 @@ Related commands: [wind](wind "wind"), [setWind](setWind "setWind")
 
 #### forecastWindDir
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Forecasted wind direction
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Forecasted wind direction
 
 ```
 forecastWindDir = 0; //value used by Tanoa
@@ -550,7 +548,7 @@ Related commands: [windDir](windDir "windDir"), [windDir](windDir "windDir")
 
 #### fullDetailDist
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Distance where ground detail texture is fully visible (begin fading out)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Distance where ground detail texture is fully visible (begin fading out)
 
 ```
 fullDetailDist = 5; //value used by Tanoa
@@ -560,7 +558,7 @@ fullDetailDist = 5; //value used by Tanoa
 
 #### gridNumbersOverLines
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Displays Numbering over Grid lines instead between
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Displays Numbering over Grid lines instead between
 
 ```
 gridNumbersOverLines = 1; //value used by Tanoa
@@ -570,7 +568,7 @@ gridNumbersOverLines = 1; //value used by Tanoa
 
 #### haloObject
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to halo object model
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to halo object model
 
 ```
 haloObject = "A3\data_f\sunhalo.p3d"; //value used by Tanoa
@@ -578,7 +576,7 @@ haloObject = "A3\data_f\sunhalo.p3d"; //value used by Tanoa
 
 #### hazeBaseBeta0
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Linear regression according to the base height. [More information](Arma_3__Visual_Upgrade#Haze_Setup "Arma 3: Visual Upgrade")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Linear regression according to the base height. [More information](Arma_3__Visual_Upgrade#haze-setup-arma-3-visual-upgrade)
 
 ```
 hazeBaseBeta0 = 8e-005; //value used by Tanoa
@@ -586,7 +584,7 @@ hazeBaseBeta0 = 8e-005; //value used by Tanoa
 
 #### hazeBaseHeight
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Base height for the haze computation (in meters). [More information](Arma_3__Visual_Upgrade#Haze_Setup "Arma 3: Visual Upgrade")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Base height for the haze computation (in meters). [More information](Arma_3__Visual_Upgrade#haze-setup-arma-3-visual-upgrade)
 
 ```
 hazeBaseHeight = 0; //value used by Tanoa
@@ -594,7 +592,7 @@ hazeBaseHeight = 0; //value used by Tanoa
 
 #### hazeDensityDecay
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Density decay based on height. [More information](Arma_3__Visual_Upgrade#Haze_Setup "Arma 3: Visual Upgrade")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Density decay based on height. [More information](Arma_3__Visual_Upgrade#haze-setup-arma-3-visual-upgrade)
 
 ```
 hazeDensityDecay = 0.00036; //value used by Tanoa
@@ -602,7 +600,7 @@ hazeDensityDecay = 0.00036; //value used by Tanoa
 
 #### hazeDistCoef
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Coefficient used to compute haze distance (haze distance = fogFar * hazeDistCoef), can be > 1. If the value is negative, then standard haze computation is used.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Coefficient used to compute haze distance (haze distance = fogFar * hazeDistCoef), can be > 1. If the value is negative, then standard haze computation is used.
 
 ```
 hazeDistCoef = 0.1; //value used by Tanoa
@@ -610,7 +608,7 @@ hazeDistCoef = 0.1; //value used by Tanoa
 
 #### hazeFogCoef
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Fog value, that we want to have at haze distance (=distance computed using hazeDistCoef), 0 = full fog, 1 = no fog. If the value is negative, then standard haze computation is used
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Fog value, that we want to have at haze distance (=distance computed using hazeDistCoef), 0 = full fog, 1 = no fog. If the value is negative, then standard haze computation is used
 
 ```
 hazeFogCoef = 0.98; //value used by Tanoa
@@ -707,7 +705,7 @@ class HDRNewPars
 
 #### horizonFogColorationStart
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Starting vertical texture coordinate for horizon coloration with fog (use 1 to disable coloration)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Starting vertical texture coordinate for horizon coloration with fog (use 1 to disable coloration)
 
 ```
 horizonFogColorationStart = "0.8f"; //value used by Tanoa
@@ -715,7 +713,7 @@ horizonFogColorationStart = "0.8f"; //value used by Tanoa
 
 #### horizonParallaxCoef
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Parallax coef used for shifting horizon - the higher the camera, the lower we want the horizon range to be placed use 0 to switch off shifting
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Parallax coef used for shifting horizon - the higher the camera, the lower we want the horizon range to be placed use 0 to switch off shifting
 
 ```
 horizonParallaxCoef = 0; //value used by Tanoa
@@ -723,7 +721,7 @@ horizonParallaxCoef = 0; //value used by Tanoa
 
 #### horizonSunColorationIntensity
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Intensity coefficient for horizon coloration by Sun
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Intensity coefficient for horizon coloration by Sun
 
 ```
 horizonSunColorationIntensity = "0.001f"; //value used by Tanoa
@@ -731,7 +729,7 @@ horizonSunColorationIntensity = "0.001f"; //value used by Tanoa
 
 #### horizonSunColorationScale
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Scale coefficient for horizon coloration by Sun
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Scale coefficient for horizon coloration by Sun
 
 ```
 horizonSunColorationScale = 10; //value used by Tanoa
@@ -739,7 +737,7 @@ horizonSunColorationScale = 10; //value used by Tanoa
 
 #### horizontObject
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to model used for horizon object
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to model used for horizon object
 
 ```
 horizontObject = "A3\Map_Tanoabuka\data\horizon.p3d"; //value used by Tanoa
@@ -747,7 +745,7 @@ horizontObject = "A3\Map_Tanoabuka\data\horizon.p3d"; //value used by Tanoa
 
 #### humidityDownCoef
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 humidityDownCoef = 0.05; //value used by Tanoa
@@ -755,7 +753,7 @@ humidityDownCoef = 0.05; //value used by Tanoa
 
 #### humidityUpCoef
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 humidityUpCoef = 0.1; //value used by Tanoa
@@ -765,7 +763,7 @@ humidityUpCoef = 0.1; //value used by Tanoa
 
 #### icon
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 icon = ""; //value used by Tanoa
@@ -773,7 +771,7 @@ icon = ""; //value used by Tanoa
 
 #### ilsDirection[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 ilsDirection[] = {-0.2002, 0.087, 0.9798}; //value used by Tanoa
@@ -781,7 +779,7 @@ ilsDirection[] = {-0.2002, 0.087, 0.9798}; //value used by Tanoa
 
 #### ilsPosition[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 ilsPosition[] = {7085.57, 7681.84}; //value used by Tanoa
@@ -789,7 +787,7 @@ ilsPosition[] = {7085.57, 7681.84}; //value used by Tanoa
 
 #### ilsTaxiIn[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 ilsTaxiIn[] = {6942.61, 7386.26, 6933.84, 7429.14, 6971.82, 7500.5, 7039.36, 7652, 7043.89, 7676.38, 7057.89, 7705.92, 7073.11, 7708.36, 7085.32, 7700.25, 7087.86, 7688.26}; //value used by Tanoa
@@ -797,7 +795,7 @@ ilsTaxiIn[] = {6942.61, 7386.26, 6933.84, 7429.14, 6971.82, 7500.5, 7039.36, 765
 
 #### ilsTaxiOff[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 ilsTaxiOff[] = {7220.87, 7017.23, 7198.22, 7021.06, 6985.25, 7287.09, 6955.16, 7323.2, 6942.61, 7386.26}; //value used by Tanoa
@@ -805,7 +803,7 @@ ilsTaxiOff[] = {7220.87, 7017.23, 7198.22, 7021.06, 6985.25, 7287.09, 6955.16, 7
 
 #### interpolateClutterColoring
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): If we should use interpolation of clutter coloring coef based on distance of clutter from camera. (0 = false, 1 = true)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): If we should use interpolation of clutter coloring coef based on distance of clutter from camera. (0 = false, 1 = true)
 
 ```
 interpolateClutterColoring = 1; //value used by Tanoa
@@ -815,7 +813,7 @@ interpolateClutterColoring = 1; //value used by Tanoa
 
 #### landGrid
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Grid size
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Grid size
 
 ```
 landGrid = 50; //value used by Tanoa
@@ -823,7 +821,7 @@ landGrid = 50; //value used by Tanoa
 
 #### latitude
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Latitude on globe, positive is south
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Latitude on globe, positive is south
 
 ```
 latitude = 17.698; //value used by Tanoa
@@ -831,7 +829,7 @@ latitude = 17.698; //value used by Tanoa
 
 #### layerMask
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 layerMask = ""; //value used by Tanoa
@@ -839,7 +837,7 @@ layerMask = ""; //value used by Tanoa
 
 #### lightningsForced
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): (0 = false, 1 = true)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): (0 = false, 1 = true)
 
 ```
 lightningsForced = 0; //value used by Tanoa
@@ -847,7 +845,7 @@ lightningsForced = 0; //value used by Tanoa
 
 #### loadingTexts[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Random text shown during loading screens
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Random text shown during loading screens
 
 ```
 loadingTexts[] = {"The mining and heavy ship industry have already devastated many areas of the Tanoan paradise archipelago.", "During the hottest summers, there are many occurrences of native men missing in the jungle.", "Local tribes claim that huge reptilian creatures can be encountered at the foot of the volcano.", "The native people have turned many parts of the wild jungle into fertile fields and plantations.", "Around the Tanoa archipelago, the native people worship a god of fertility and festivity called Darkon.", "The name of the archipelago comes from the Fijian word tanoa which means a bowl (the main island resembles a large bowl).", "Once upon a time, there was a living, fire-breathing volcano..."}; //value used by Tanoa
@@ -855,7 +853,7 @@ loadingTexts[] = {"The mining and heavy ship industry have already devastated ma
 
 #### longitude
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Longitude on globe, positive is east
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Longitude on globe, positive is east
 
 ```
 longitude = 178.783; //value used by Tanoa
@@ -865,7 +863,7 @@ longitude = 178.783; //value used by Tanoa
 
 #### mapArea[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Lon/lat coordinates (not in UTM to assure .kml precision). Looks in Arma 3 this parameter is not used anyhow. *[verify required]*
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Lon/lat coordinates (not in UTM to assure .kml precision). Looks in Arma 3 this parameter is not used anyhow. *[verify required]*
 
 ```
 mapArea[] = {
@@ -876,7 +874,7 @@ mapArea[] = {
 
 #### mapDrawingBrightnessModifier
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Modifier for brightness of satellite map textures drawn on the map display view
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Modifier for brightness of satellite map textures drawn on the map display view
 
 ```
 mapDrawingBrightnessModifier = "1.0f"; //value used by Tanoa
@@ -884,7 +882,7 @@ mapDrawingBrightnessModifier = "1.0f"; //value used by Tanoa
 
 #### mapSize
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Size of the map in meters
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Size of the map in meters
 
 ```
 mapSize = 15360; //value used by Tanoa
@@ -892,7 +890,7 @@ mapSize = 15360; //value used by Tanoa
 
 #### mapZone
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): UTM Zone
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): UTM Zone
 
 ```
 mapZone = 60; //value used by Tanoa
@@ -900,7 +898,7 @@ mapZone = 60; //value used by Tanoa
 
 #### maxHillsAltitude
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 maxHillsAltitude = 450; //value used by Tanoa
@@ -908,7 +906,7 @@ maxHillsAltitude = 450; //value used by Tanoa
 
 #### midDetailTexture
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to mid detail texture used
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to mid detail texture used
 
 ```
 midDetailTexture = "A3\Map_Tanoabuka\Data\L_middle_mco.paa"; //value used by Tanoa
@@ -916,7 +914,7 @@ midDetailTexture = "A3\Map_Tanoabuka\Data\L_middle_mco.paa"; //value used by Tan
 
 #### minHeight
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Min. height - used to clamp data inside of the map during rendering
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Min. height - used to clamp data inside of the map during rendering
 
 ```
 minHeight = -10; //value used by Tanoa
@@ -924,7 +922,7 @@ minHeight = -10; //value used by Tanoa
 
 #### minHillsAltitude
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 minHillsAltitude = 80; //value used by Tanoa
@@ -932,7 +930,7 @@ minHillsAltitude = 80; //value used by Tanoa
 
 #### minRocksInRockSquare
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Minimum rocks needed in a square to show rock polygons on 2D map
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Minimum rocks needed in a square to show rock polygons on 2D map
 
 ```
 minRocksInRockSquare = 2; //value used by Tanoa
@@ -940,7 +938,7 @@ minRocksInRockSquare = 2; //value used by Tanoa
 
 #### minTreesInForestSquare
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Minimum trees needed in a square to show forest polygons on 2D map
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Minimum trees needed in a square to show forest polygons on 2D map
 
 ```
 minTreesInForestSquare = 3; //value used by Tanoa
@@ -948,7 +946,7 @@ minTreesInForestSquare = 3; //value used by Tanoa
 
 #### minObjInTownSquare
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Unknown
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Unknown
 
 ```
 minObjInTownSquare = 1.4; //value used by Tanoa
@@ -956,7 +954,7 @@ minObjInTownSquare = 1.4; //value used by Tanoa
 
 #### moonObject
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to model used for moon object
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to model used for moon object
 
 ```
 moonObject = "A3\data_f\moon.p3d"; //value used by Tanoa
@@ -984,7 +982,7 @@ class Names
 
 #### newRoadsShape
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to roads shape file
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to roads shape file
 
 ```
 newRoadsShape = "A3\Map_Tanoabuka\data\roads\roads.shp"; //value used by Tanoa
@@ -992,7 +990,7 @@ newRoadsShape = "A3\Map_Tanoabuka\data\roads\roads.shp"; //value used by Tanoa
 
 #### noDetailDist
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Where ground detail texture is no longer visible (end fading out)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Where ground detail texture is no longer visible (end fading out)
 
 ```
 noDetailDist = 50; //value used by Tanoa
@@ -1014,7 +1012,7 @@ class NVGPars
 
 #### outsideHeight
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Height used outside of the map
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Height used outside of the map
 
 ```
 outsideHeight = -10; //value used by Tanoa
@@ -1022,7 +1020,7 @@ outsideHeight = -10; //value used by Tanoa
 
 #### outsideMaterial
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 outsideMaterial = ""; //value used by Tanoa
@@ -1055,7 +1053,7 @@ class OutsideTerrain
 
 #### peakWaveBottom
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Point where water peaks should start appearing
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Point where water peaks should start appearing
 
 ```
 peakWaveBottom = -5; //value used by Tanoa
@@ -1063,7 +1061,7 @@ peakWaveBottom = -5; //value used by Tanoa
 
 #### peakWaveTop
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Point where water peaks should be max. visible before going offshore
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Point where water peaks should be max. visible before going offshore
 
 ```
 peakWaveTop = -1; //value used by Tanoa
@@ -1071,7 +1069,7 @@ peakWaveTop = -1; //value used by Tanoa
 
 #### pictureMap
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to map picture shown on world selection screen and background of loading screen for that terrain.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to map picture shown on world selection screen and background of loading screen for that terrain.
 
 ```
 pictureMap = "A3\Map_Tanoabuka\data\pictureMap_ca.paa"; //value used by Tanoa
@@ -1079,7 +1077,7 @@ pictureMap = "A3\Map_Tanoabuka\data\pictureMap_ca.paa"; //value used by Tanoa
 
 #### plateFormat
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 plateFormat = "T#$-####"; //value used by Tanoa
@@ -1087,7 +1085,7 @@ plateFormat = "T#$-####"; //value used by Tanoa
 
 #### plateLetters
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 plateLetters = "ABCDEGHIKLMNOPRSTVXZ"; //value used by Tanoa
@@ -1095,7 +1093,7 @@ plateLetters = "ABCDEGHIKLMNOPRSTVXZ"; //value used by Tanoa
 
 #### pointObject
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to model used for point object
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to model used for point object
 
 ```
 pointObject = "A3\data_f\point.p3d"; //value used by Tanoa
@@ -1103,7 +1101,7 @@ pointObject = "A3\data_f\point.p3d"; //value used by Tanoa
 
 #### previewVideo
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to video used for video preview in main menu for the terrain
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to video used for video preview in main menu for the terrain
 
 ```
 previewVideo = "A3\Map_Tanoa_Scenes_F\Video\previewVideo.ogv"; //value used by Tanoa
@@ -1125,7 +1123,7 @@ class Rain
 
 #### rainbowObject
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to model used for rainbow object
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to model used for rainbow object
 
 ```
 rainbowObject = "A3\data_f\rainbow.p3d"; //value used by Tanoa
@@ -1133,7 +1131,7 @@ rainbowObject = "A3\data_f\rainbow.p3d"; //value used by Tanoa
 
 #### rainForced
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): (0 = false, 1 = true)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): (0 = false, 1 = true)
 
 ```
 rainForced = 0; //value used by Tanoa
@@ -1198,7 +1196,7 @@ class RainParticles
 
 #### safePositionAnchor[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Used for random safe position finding.
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Used for random safe position finding.
 
 ```
 safePositionAnchor[] = {9158, 9962}; //value used by Tanoa
@@ -1206,7 +1204,7 @@ safePositionAnchor[] = {9158, 9962}; //value used by Tanoa
 
 #### safePositionRadius
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Used for random safe position finding.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Used for random safe position finding.
 
 ```
 safePositionRadius = 100; //value used by Tanoa
@@ -1214,7 +1212,7 @@ safePositionRadius = 100; //value used by Tanoa
 
 #### satelliteMap
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 satelliteMap = ""; //value used by Tanoa
@@ -1222,7 +1220,7 @@ satelliteMap = ""; //value used by Tanoa
 
 #### satelliteNormalBlendEnd
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Distance, where blending of detail normal ends (satellite normal is fully visible)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Distance, where blending of detail normal ends (satellite normal is fully visible)
 
 ```
 satelliteNormalBlendEnd = 100; //value used by Tanoa
@@ -1230,7 +1228,7 @@ satelliteNormalBlendEnd = 100; //value used by Tanoa
 
 #### satelliteNormalBlendStart
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Distance, where ground detail normal is starts to blend to satellite normal texture
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Distance, where ground detail normal is starts to blend to satellite normal texture
 
 ```
 satelliteNormalBlendStart = 10; //value used by Tanoa
@@ -1238,7 +1236,7 @@ satelliteNormalBlendStart = 10; //value used by Tanoa
 
 #### satelliteNormalOnDetail
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): If the satellite normal map on detail maps is enabled. (0 = false, 1 = true)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): If the satellite normal map on detail maps is enabled. (0 = false, 1 = true)
 
 ```
 satelliteNormalOnDetail = 1; //value used by Tanoa
@@ -1246,7 +1244,7 @@ satelliteNormalOnDetail = 1; //value used by Tanoa
 
 #### seaBedUnderwaterDepth
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Depth of sea bed plane under water, positive value means depth under water, negative value means autodetection.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Depth of sea bed plane under water, positive value means depth under water, negative value means autodetection.
 
 ```
 seaBedUnderwaterDepth = 52; //value used by Tanoa
@@ -1254,7 +1252,7 @@ seaBedUnderwaterDepth = 52; //value used by Tanoa
 
 #### seagullPos[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 seagullPos[] = {1024, 130, 1024}; //value used by Tanoa
@@ -1262,7 +1260,7 @@ seagullPos[] = {1024, 130, 1024}; //value used by Tanoa
 
 #### seaMaterial
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Water material is used for sea landscape parts
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Water material is used for sea landscape parts
 
 ```
 seaMaterial = "#water"; //value used by Tanoa
@@ -1270,7 +1268,7 @@ seaMaterial = "#water"; //value used by Tanoa
 
 #### seaTexture
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Wave detection texture expected by the shaders
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Wave detection texture expected by the shaders
 
 ```
 seaTexture = "#(rgb,8,8,3)color(0,0,0,1)"; //value used by Tanoa
@@ -1297,11 +1295,11 @@ class SeaWaterShaderPars
 };
 ```
 
-For more information see the [Visual update documentation.](Arma_3__Visual_Upgrade#Ocean_Shader "Arma 3: Visual Upgrade")
+For more information see the [Visual update documentation.](Arma_3__Visual_Upgrade#ocean-shader-arma-3-visual-upgrade)
 
 #### shoreFoamMaterial
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Shore material is used for sea and landscape interface parts - the foam part
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Shore material is used for sea and landscape interface parts - the foam part
 
 ```
 shoreFoamMaterial = "#shoreFoam"; //value used by Tanoa
@@ -1309,7 +1307,7 @@ shoreFoamMaterial = "#shoreFoam"; //value used by Tanoa
 
 #### shoreMaterial
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Shore material is used for sea and landscape interface parts
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Shore material is used for sea and landscape interface parts
 
 ```
 shoreMaterial = "#shore"; //value used by Tanoa
@@ -1317,7 +1315,7 @@ shoreMaterial = "#shore"; //value used by Tanoa
 
 #### shoreTop
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Top point where water is considered off-shore
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Top point where water is considered off-shore
 
 ```
 shoreTop = 0; //value used by Tanoa
@@ -1325,7 +1323,7 @@ shoreTop = 0; //value used by Tanoa
 
 #### shoreWetMaterial
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Shore wet material is used for sea and landscape interface parts - the wet part
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Shore wet material is used for sea and landscape interface parts - the wet part
 
 ```
 shoreWetMaterial = "#shoreWet"; //value used by Tanoa
@@ -1333,8 +1331,8 @@ shoreWetMaterial = "#shoreWet"; //value used by Tanoa
 
 #### skyColorInfluencesFogColor
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): If sky color influences fog color. (0 = false, 1 = true) [More information](Arma_3__Visual_Upgrade#Lighting_Setup "Arma 3: Visual Upgrade")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): If sky color influences fog color. (0 = false, 1 = true) [More information](Arma_3__Visual_Upgrade#lighting-setup-arma-3-visual-upgrade)
 
 ```
 skyColorInfluencesFogColor = 0; //value used by Tanoa
@@ -1342,7 +1340,7 @@ skyColorInfluencesFogColor = 0; //value used by Tanoa
 
 #### skyFogColorationStart
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Starting vertical texture coordinate for skybox coloration with fog (use 1 to disable coloration)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Starting vertical texture coordinate for skybox coloration with fog (use 1 to disable coloration)
 
 ```
 skyFogColorationStart = "0.7f"; //value used by Tanoa
@@ -1350,7 +1348,7 @@ skyFogColorationStart = "0.7f"; //value used by Tanoa
 
 #### skyObject
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to model used for sky object
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to model used for sky object
 
 ```
 skyObject = "A3\Map_Tanoabuka\data\skydome.p3d"; //value used by Tanoa
@@ -1358,7 +1356,7 @@ skyObject = "A3\Map_Tanoabuka\data\skydome.p3d"; //value used by Tanoa
 
 #### skyTexture
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to sky texture
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to sky texture
 
 ```
 skyTexture = "A3\Map_Tanoabuka\data\sky_semicloudy_sky.paa"; //value used by Tanoa
@@ -1366,7 +1364,7 @@ skyTexture = "A3\Map_Tanoabuka\data\sky_semicloudy_sky.paa"; //value used by Tan
 
 #### skyTextureR
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to sky reflection texture, used only as default when there is no weather
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to sky reflection texture, used only as default when there is no weather
 
 ```
 skyTextureR = "A3\Map_Tanoabuka\data\sky_semicloudy_lco.paa"; //value used by Tanoa
@@ -1374,7 +1372,7 @@ skyTextureR = "A3\Map_Tanoabuka\data\sky_semicloudy_lco.paa"; //value used by Ta
 
 #### soundMapSizeCoef
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Defines size of soundMap as multiplier of landRange (soundMap.dimX = landRange * soundMapCoef). In more simple terms how detailed/rough the environment sounds areas are to be computed (trees, houses, sea, meadows).
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Defines size of soundMap as multiplier of landRange (soundMap.dimX = landRange * soundMapCoef). In more simple terms how detailed/rough the environment sounds areas are to be computed (trees, houses, sea, meadows).
 
 ```
 soundMapSizeCoef = 4; //value used by Tanoa
@@ -1394,7 +1392,7 @@ class SpriteRefractionPars
 
 #### starsObject
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to model used for stars object
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to model used for stars object
 
 ```
 starsObject = "A3\data_f\stars.p3d"; //value used by Tanoa
@@ -1402,7 +1400,7 @@ starsObject = "A3\data_f\stars.p3d"; //value used by Tanoa
 
 #### startDate
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Start date when terrain is loaded without a date preset (e.g. loading into editor)
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Start date when terrain is loaded without a date preset (e.g. loading into editor)
 
 ```
 startDate = "6/6/2035"; //value used by Tanoa
@@ -1410,7 +1408,7 @@ startDate = "6/6/2035"; //value used by Tanoa
 
 #### startFog
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Start fog
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Start fog
 
 ```
 startFog = 0; //value used by Tanoa
@@ -1420,7 +1418,7 @@ Related commands: [fog](fog "fog"), [setFog](setFog "setFog"), [fogParams](fogPa
 
 #### startFogBase
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Start base altitude for fog computations (in meters)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Start base altitude for fog computations (in meters)
 
 ```
 startFogBase = 250; //value used by Tanoa
@@ -1430,7 +1428,7 @@ Related commands: [fog](fog "fog"), [setFog](setFog "setFog"), [fogParams](fogPa
 
 #### startFogDecay
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Start decay coefficient - decay of fog with altitude
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Start decay coefficient - decay of fog with altitude
 
 ```
 startFogDecay = 0.014; //value used by Tanoa
@@ -1440,7 +1438,7 @@ Related commands: [fog](fog "fog"), [setFog](setFog "setFog"), [fogParams](fogPa
 
 #### startGusts
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Start gusts
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Start gusts
 
 ```
 startGusts = 0; //value used by Tanoa
@@ -1450,7 +1448,7 @@ Related commands: [gusts](gusts "gusts"), [setGusts](setGusts "setGusts")
 
 #### startLightnings
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Start lightning
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Start lightning
 
 ```
 startLightnings = 0; //value used by Tanoa
@@ -1460,7 +1458,7 @@ Related commands: [lightnings](lightnings "lightnings"), [setLightnings](setLigh
 
 #### startRain
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Start rain
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Start rain
 
 ```
 startRain = 0; //value used by Tanoa
@@ -1470,7 +1468,7 @@ Related commands: [rain](rain "rain"), [setRain](setRain "setRain")
 
 #### startTime
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Start time (military time)
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Start time (military time)
 
 ```
 startTime = "12:00"; //value used by Tanoa
@@ -1478,7 +1476,7 @@ startTime = "12:00"; //value used by Tanoa
 
 #### startWaves
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Start waves
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Start waves
 
 ```
 startWaves = 0.1; //value used by Tanoa
@@ -1488,7 +1486,7 @@ Related commands: [waves](waves "waves"), [setWaves](setWaves "setWaves")
 
 #### startWeather
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 startWeather = 0.3; //value used by Tanoa
@@ -1496,7 +1494,7 @@ startWeather = 0.3; //value used by Tanoa
 
 #### startWind
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 startWind = 0.1; //value used by Tanoa
@@ -1506,7 +1504,7 @@ Related commands: [wind](wind "wind"), [setWind](setWind "setWind")
 
 #### startWindDir
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 startWindDir = 0; //value used by Tanoa
@@ -1556,7 +1554,7 @@ class Subdivision
 
 #### sunObject
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to model used for sun object
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to model used for sun object
 
 ```
 sunObject = "A3\data_f\sun.p3d"; //value used by Tanoa
@@ -1566,7 +1564,7 @@ sunObject = "A3\data_f\sun.p3d"; //value used by Tanoa
 
 #### terrainBlendMaxBrightenCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Maximal brightening coef for blending of satellite map and detail map on terrain (default = 1.0f, no brightening = 0.0f)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Maximal brightening coef for blending of satellite map and detail map on terrain (default = 1.0f, no brightening = 0.0f)
 
 ```
 terrainBlendMaxBrightenCoef = "0.0f"; //value used by Tanoa
@@ -1574,7 +1572,7 @@ terrainBlendMaxBrightenCoef = "0.0f"; //value used by Tanoa
 
 #### terrainBlendMaxDarkenCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Maximal darkening coef for blending of satellite map and detail map on terrain (default = 0.0f, no darkening = 1.0f)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Maximal darkening coef for blending of satellite map and detail map on terrain (default = 0.0f, no darkening = 1.0f)
 
 ```
 terrainBlendMaxDarkenCoef = "1.0f"; //value used by Tanoa
@@ -1582,7 +1580,7 @@ terrainBlendMaxDarkenCoef = "1.0f"; //value used by Tanoa
 
 #### terrainMaterial
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Terrain material is used for terrain solid ground, by default load from CfgMaterials
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Terrain material is used for terrain solid ground, by default load from CfgMaterials
 
 ```
 terrainMaterial = "#terrain"; //value used by Tanoa
@@ -1592,7 +1590,7 @@ terrainMaterial = "#terrain"; //value used by Tanoa
 
 Default time (in seconds) over which the weather changes. BI terrains usually have this set to 30 mins (i.e. 1800s). Mission maker can change this value from the weather settings window in the Eden editor.
   
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 timeOfChanges = 1800; //value used by Tanoa
@@ -1636,11 +1634,11 @@ class Underwater
 };
 ```
 
-For more information see the [Visual update documentation](Arma_3__Visual_Upgrade#Ocean_Shader "Arma 3: Visual Upgrade").
+For more information see the [Visual update documentation](Arma_3__Visual_Upgrade#ocean-shader-arma-3-visual-upgrade).
 
 #### underwaterOcclusionObject
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to model used for underwater occlusion object
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to model used for underwater occlusion object
 
 ```
 underwaterOcclusionObject = "A3\data_f\horizont_sphere.p3d"; //value used by Tanoa
@@ -1749,11 +1747,11 @@ class WaterExPars
 };
 ```
 
-For more information see the [Visual update documentation](Arma_3__Visual_Upgrade#Ocean_Shader "Arma 3: Visual Upgrade").
+For more information see the [Visual update documentation](Arma_3__Visual_Upgrade#ocean-shader-arma-3-visual-upgrade).
 
 #### waterTexture
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 waterTexture = "#(argb,8,8,3)color(0.35,0.47,0.66,1)"; //value used by Tanoa
@@ -1761,7 +1759,7 @@ waterTexture = "#(argb,8,8,3)color(0.35,0.47,0.66,1)"; //value used by Tanoa
 
 #### wavesForced
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): (0 = false, 1 = true)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): (0 = false, 1 = true)
 
 ```
 wavesForced = 0; //value used by Tanoa
@@ -1769,7 +1767,7 @@ wavesForced = 0; //value used by Tanoa
 
 #### windForced
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): (0 = false, 1 = true)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): (0 = false, 1 = true)
 
 ```
 windForced = 0; //value used by Tanoa
@@ -1777,7 +1775,7 @@ windForced = 0; //value used by Tanoa
 
 #### worldName
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to WRP
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to WRP
 
 ```
 worldName = "A3\Map_Tanoabuka\Tanoa.wrp"; //value used by Tanoa

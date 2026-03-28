@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Feed Animal Event](index "Ylands Tile - On Feed Animal Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Feed Animal
 
-[![YlandsTile-371.png](/wikidata/images/f/fb/YlandsTile-371.png)](offline_stub)
+[![YlandsTile-371.png](_wikidata_images_f_fb_YlandsTile-371.png)](offline_stub)
 
 ### Availability
 
@@ -23,7 +21,7 @@ Called when an **animal** (tool) is fed by a **player**.
 
 ## On Feed Animal
 
-[![YlandsTile-372.png](/wikidata/images/4/40/YlandsTile-372.png)](offline_stub)
+[![YlandsTile-372.png](_wikidata_images_4_40_YlandsTile-372.png)](offline_stub)
 
 ### Availability
 

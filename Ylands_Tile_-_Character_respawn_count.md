@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character respawn count](index "Ylands Tile - Character respawn count"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Respawn Count
 
-[![YlandsTile-261-get.png](/wikidata/images/7/78/YlandsTile-261-get.png)](offline_stub)
+[![YlandsTile-261-get.png](_wikidata_images_7_78_YlandsTile-261-get.png)](offline_stub)
 
 ```
 get respawnCount(): number;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
 [STEAMWORKSquery](Arma_3__STEAMWORKSquery "Arma 3: STEAMWORKSquery") Server Browser Protocol

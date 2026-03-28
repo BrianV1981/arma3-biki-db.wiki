@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [createSimpleObject/objects](index "createSimpleObject/objects"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
@@ -8,7 +6,7 @@ Ancillary sub-page of [createSimpleObject](createSimpleObject "createSimpleObjec
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_createSimpleObject/objects "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-createsimpleobjectobjects-biki-export-scripts) page.
 
 See also: [addonFiles](addonFiles "addonFiles"), [getModelInfo](getModelInfo "getModelInfo").
 

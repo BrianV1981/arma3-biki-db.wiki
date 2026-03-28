@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
 ## Introduction
@@ -30,10 +28,10 @@ This article lists token names, their value ranges, and their type.
 
 | Token Type | Description | Example |
 | --- | --- | --- |
-| [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes") | A signed value that will be held in 4 bytes. | ``` token = 1; ``` |
-| [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes") | An [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes") value of 0 or 1. This is a 'convenience type' in humanly readable text. The engine stores it as an integer. For Elite only: **All strings must be enclosed in quotes**. | ``` token = true; ``` |
-| [String](TokenNameValueTypes#Strings "TokenNameValueTypes") | Any string value | ``` token = "SomeString"; ``` |
-| [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") | An array | ``` token[] = { ... }; ``` |
+| [Integer](TokenNameValueTypes#integers-tokennamevaluetypes) | A signed value that will be held in 4 bytes. | ``` token = 1; ``` |
+| [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes) | An [Integer](TokenNameValueTypes#integers-tokennamevaluetypes) value of 0 or 1. This is a 'convenience type' in humanly readable text. The engine stores it as an integer. For Elite only: **All strings must be enclosed in quotes**. | ``` token = true; ``` |
+| [String](TokenNameValueTypes#strings-tokennamevaluetypes) | Any string value | ``` token = "SomeString"; ``` |
+| [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) | An array | ``` token[] = { ... }; ``` |
 | Float Array | An array of floats | ``` token[] = { 0.5, 0.3, 0.05 }; ``` |
 | String Array | An array of strings | ``` token[] = { "String1", "String2" }; ``` |
 | Integer Array | An array of integers | ``` token[] = { 0, 1, 2 }; ``` |
@@ -122,7 +120,7 @@ The engine unconditionally converts text files to raP encoding before it uses it
 
 #### ...Action
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes") : defaults ManActCargo
+[String](TokenNameValueTypes#strings-tokennamevaluetypes) : defaults ManActCargo
 
 ```
 commanderAction =	"ManActM60CommanderOut";
@@ -137,7 +135,7 @@ getOutAction =		ManActGetOutTank;	// default
 
 ##### cargoAction
 
-Variable String [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): default {ManActCargo}
+Variable String [Array](TokenNameValueTypes#arrays-tokennamevaluetypes): default {ManActCargo}
 
 ```
 cargoAction[] = { "ManActM113Medic", "ManActM113Medic", "ManActM113Injured" };
@@ -151,7 +149,7 @@ see <#cargoIsCoDriver>
 
 #### ...AngleX/Y
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes") Degrees
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes) Degrees
 
 ```
 initAngleX = 0;
@@ -175,17 +173,17 @@ used by car.ViewPilot class
 
 #### angle
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Degrees
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Degrees
 
 ```
 angle = -240;
 ```
 
-see [#Indicator... Class](#Indicator..._Class) Or [#Hatch... Class](#Hatch..._Class)
+see [#Indicator... Class](#indicator-class) Or [#Hatch... Class](#hatch-class)
 
 #### access
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Determines the manipulability of the class.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Determines the manipulability of the class.
 
 ```
 access = 1;
@@ -200,7 +198,7 @@ All *BIS* classes are **ReadOnlyVerified** and can only be inherited into a new 
 
 #### accuracy
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default value = 0.02.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default value = 0.02.
 
 Determines how easy an object is to identify. Smaller values are easier to detect.
 
@@ -228,7 +226,7 @@ Related TokenNames
 
 #### acceleration
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): metres per second
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): metres per second
 
 ```
 acceleration = 7;
@@ -236,7 +234,7 @@ acceleration = 7;
 
 #### airFriction
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): 3 separate tokens, airFriction0[], airFriction1[], airFriction2[] that define the X Y and Z component respectively.
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): 3 separate tokens, airFriction0[], airFriction1[], airFriction2[] that define the X Y and Z component respectively.
 
 ```
 airFriction2[] = { 25, 12, 2.500000 };
@@ -244,7 +242,7 @@ airFriction2[] = { 25, 12, 2.500000 };
 
 #### airFrictionCoefs...
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): tokens for defining the friction behaviour of planes, introduced with Arma 3 Jets DLC. They define the airfriction for planes with simulation = "PlaneX". Untested if applicable to other objects as well. The values in each array define the X, Y and Z coefficients respectively. The friction force in a certain axis is calculated ingame by F_friction = v * abs( v ) * airFrictionCoefs2+ v * airFrictionCoefs1+ (sign of v) * airFrictionCoefs0; where "v" is the speed of the plane in that particular axis.
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): tokens for defining the friction behaviour of planes, introduced with Arma 3 Jets DLC. They define the airfriction for planes with simulation = "PlaneX". Untested if applicable to other objects as well. The values in each array define the X, Y and Z coefficients respectively. The friction force in a certain axis is calculated ingame by F_friction = v * abs( v ) * airFrictionCoefs2+ v * airFrictionCoefs1+ (sign of v) * airFrictionCoefs0; where "v" is the speed of the plane in that particular axis.
 
 ```
 airFrictionCoefs2[] = { 0.00100, 0.00050, 0.00006};
@@ -254,17 +252,17 @@ airFrictionCoefs0[] = { 0.0, 0.0, 0.0 };
 
 #### ambient
 
-Float [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+Float [Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 ambient[] = { 0.07, 0.07, 0.07, 1.0 };
 ```
 
-See [#Reflectors Class](#Reflectors_Class), [#Light Class](#Light_Class), [#CargoLight Class](#CargoLight_Class)
+See [#Reflectors Class](#reflectors-class), [#Light Class](#light-class), [#CargoLight Class](#cargolight-class)
 
 #### animated
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes") : Default Value true
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes) : Default Value true
 
 Used by class models that inherit an animated 'vehicle' to turn those aspects of the vehicle off.
 
@@ -280,7 +278,7 @@ see animations class
 
 #### animPeriod
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Seconds.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Seconds.
 
 This TokenName is generally used inside AnimationSources class (ArmA only). It's use in OFP:R is as follows
 
@@ -290,7 +288,7 @@ animPeriod = 1.33; // a fountain
 
 #### animation...
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): These animation strings point to rtm files to create the movement.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): These animation strings point to rtm files to create the movement.
 
 ```
 animationFlag = "\AnyAddon\AnyRTM(.rtm)";	// to wiggle flag in wind
@@ -300,11 +298,11 @@ animationDrop = "\AnyAddon\AnyRTM(.rtm)";
 
 #### animationList[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") format [[String](TokenNameValueTypes#Strings "TokenNameValueTypes"), [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")]
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes) format [[String](TokenNameValueTypes#strings-tokennamevaluetypes), [Float](TokenNameValueTypes#floats-tokennamevaluetypes)]
 
 (possibly introduced in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24") when other randomisation features were added)
 
-Array of animation sources to randomize the vehicle with similar to facewear/headgear randomization for characters (See [Arma 3: Characters And Gear Encoding Guide - FIA headgear and facewear randomization](Arma_3__Characters_And_Gear_Encoding_Guide#FIA_headgear_and_facewear_randomization "Arma 3: Characters And Gear Encoding Guide"); format is:
+Array of animation sources to randomize the vehicle with similar to facewear/headgear randomization for characters (See [Arma 3: Characters And Gear Encoding Guide - FIA headgear and facewear randomization](Arma_3__Characters_And_Gear_Encoding_Guide#fia-headgear-and-facewear-randomization-arma-3-characters-and-gear-encoding-guide); format is:
 
 ```
 animationList[] = { "animation1", weight1, "animation2", weight2, etc. };
@@ -330,7 +328,7 @@ class MyAPC : B_APC_Wheeled_01_cannon_F
 
 #### animationSource...
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 animationSourceBody = "Turret_2";
@@ -342,7 +340,7 @@ animationSourceCamElevation =""; // new in Arma 3
 
 #### armor (integer)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): A strength value of the object, how much external damage can be taken before 'destruction'. It is calculated together with object volume size! (bounding sphere calculated in geometry) Below are general ranges to give some idea.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): A strength value of the object, how much external damage can be taken before 'destruction'. It is calculated together with object volume size! (bounding sphere calculated in geometry) Below are general ranges to give some idea.
 
 ```
 approx strength = (0.27/tgtRadius)^2 / armorInConfig
@@ -366,18 +364,18 @@ If unspecified (or not inherited) the default value is 30
 
 #### armor (float)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): The floating version of armor type is only used in Hit... classes, eg HitTurret HitBody
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): The floating version of armor type is only used in Hit... classes, eg HitTurret HitBody
 
 ```
 armor = 1.4;	// a bee
 armor = 0.8;	// a turret
 ```
 
-Related TokenNames: [#armor (float)](#armor_(float)), <#material>, <#name>, <#passThrough>
+Related TokenNames: [#armor (float)](#armor-float)), <#material>, <#name>, <#passThrough>
 
 #### armor...
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
 ```
 // for vehicles general
@@ -457,7 +455,7 @@ Note: Vehicle keeps track which second part (tripod) was used when it was assemb
 
 #### attendant
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 Used for 'vehicles' to repair other 'vehicles'. Thus a hospital has an attendant that can repair soldiers. Adds the action "Heal at XXX"
 
@@ -469,7 +467,7 @@ Related TokenNames: <#hiddenSelections>
 
 #### audible
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default Value 1
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default Value 1
 
 ```
 audible = .05;	// man
@@ -483,7 +481,7 @@ see <#camouflage>
 
 #### autocenter
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true
 
 ```
 autocenter = false;	// man
@@ -491,29 +489,29 @@ autocenter = false;	// man
 
 #### axis
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 axis = "osa_poklop_driver";
 ```
 
-see [#Indicator... Class](#Indicator..._Class) Or [#Hatch... Class](#Hatch..._Class), [IndicatorWatch Class](#hour)
+see [#Indicator... Class](#indicator-class) Or [#Hatch... Class](#hatch-class), [IndicatorWatch Class](#hour)
 
 ### B
 
 #### body
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 body = "mainTurret";
 ```
 
-see [#Turret Class](#Turret_Class)
+see [#Turret Class](#turret-class)
 
 #### brakeDistance
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): default 5 meters per sec
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): default 5 meters per sec
 
 ```
 brakeDistance = 1;	// man
@@ -524,7 +522,7 @@ brakeDistance = 50;	// boat
 
 #### bounding
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Memorypoint which extends vehicle bounding box depending on position of this point. Defined for base class of Tanks. Default memorypoint is the tip of the tank's barrel (usti hlavne) - this means that when tank is pointing to the left, its bounding box is extended. You can observe bounding box extending in i.e. Zeus.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Memorypoint which extends vehicle bounding box depending on position of this point. Defined for base class of Tanks. Default memorypoint is the tip of the tank's barrel (usti hlavne) - this means that when tank is pointing to the left, its bounding box is extended. You can observe bounding box extending in i.e. Zeus.
 
 ```
 bounding = "usti hlavne";
@@ -532,19 +530,19 @@ bounding = "usti hlavne";
 
 #### brightness
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
 ```
 brightness = 1.0;
 ```
 
-See [#Reflectors Class](#Reflectors_Class), [#Light Class](#Light_Class), [#CargoLight Class](#CargoLight_Class)
+See [#Reflectors Class](#reflectors-class), [#Light Class](#light-class), [#CargoLight Class](#cargolight-class)
 
 ### C
 
 #### ...CanSee
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Used to describe which sensory inputs are available to which crew members.
 
@@ -584,7 +582,7 @@ driverCanSee = CanSeeEye + CanSeeEar + CanSeeCompass;
 
 #### ...CargoAngleY
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes") Degrees
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes) Degrees
 
 Found within vehicle classes.
 
@@ -603,7 +601,7 @@ maxCargoAngleY = 120;
 
 #### camouflage
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default Value = 2.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default Value = 2.
 
 how difficult to spot. bigger = easier
 
@@ -627,7 +625,7 @@ Related TokenNames
 
 ##### canBeShot
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Declares whether bullets have any effect
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Declares whether bullets have any effect
 
 ```
 canBeShot = true;
@@ -635,7 +633,7 @@ canBeShot = true;
 
 ##### canDeactivateMines
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 part of the man class.
 
@@ -645,7 +643,7 @@ canDeactivateMines= true;	// SoldierEngineer
 
 ##### canFloat
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default value: false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default value: false
 
 Used to allow vehicles (such as BMP) not to sink !
 
@@ -655,7 +653,7 @@ canFloat = true;
 
 ##### canHideBodies
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 part of the man class.
 
@@ -665,7 +663,7 @@ canHideBodies = true;	// SoldierWSaboteur
 
 #### cargoIsCoDriver
 
-Variable [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes") [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") : Default {false};
+Variable [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes) [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) : Default {false};
 
 This token declares which (if any) cargo positions are 'in the front' (Ie front windscreen)
 
@@ -679,7 +677,7 @@ The number of elements in **this** array correspond to the <#transportSoldier> v
 
 #### cargoReversedGetOut
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 **Description:** Settings this to 0 will force the unit to face the vehicle when getting out of a vehicle. 1 is the default behaviour where the facing direction is opposit of the get in direction.
 
 ```
@@ -688,7 +686,7 @@ cargoReversedGetOut[] = { 0 };
 
 #### cast...Shadow
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 ```
 castCargoShadow = false;
@@ -701,7 +699,7 @@ Normally used to shadow 'soldiers' standing up in vehicle objects, such as the M
 
 #### Classes Embedded
 
-see [#Embedded ClassNames](#Embedded_ClassNames)
+see [#Embedded ClassNames](#embedded-classnames)
 
 #### cloud...
 
@@ -722,11 +720,11 @@ cloudletShape = "\ca\data\cl_basic";
 cloudletColor[] = { 1, 1, 1, 0 };
 ```
 
-See [#Smoke Class](#Smoke_Class)
+See [#Smoke Class](#smoke-class)
 
 #### cobraLight
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes") : Used as a core model for all other 'air' craft.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes) : Used as a core model for all other 'air' craft.
 
 ```
 cobraLight = "AnyAddon\AnyP3d(.p3d)";
@@ -734,7 +732,7 @@ cobraLight = "AnyAddon\AnyP3d(.p3d)";
 
 #### coefInside...
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
 ```
 coefInside = 2;			// cost for movement inside buildings
@@ -751,7 +749,7 @@ coefInsideHeur = 0.25;
 
 #### collisionLight
 
-Float [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default: false.
+Float [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default: false.
 
 Default state of collision lights
 
@@ -761,7 +759,7 @@ collisionLight = true; // spawn vehicle with collision lights on
 
 #### color
 
-Float [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): of floats.
+Float [Array](TokenNameValueTypes#arrays-tokennamevaluetypes): of floats.
 
 ```
 color[] = { 0.8, 0.8, 1.0, 1.0 };
@@ -769,11 +767,11 @@ color[] = { 0.8, 0.8, 1.0, 1.0 };
 
 This is a fixed four dimension array consisting of the color values for a RGBA model.
 
-See [#Reflectors Class](#Reflectors_Class), [#Light Class](#Light_Class), [#CargoLight Class](#CargoLight_Class), [#Smoke Class](#Smoke_Class)
+See [#Reflectors Class](#reflectors-class), [#Light Class](#light-class), [#CargoLight Class](#cargolight-class), [#Smoke Class](#smoke-class)
 
 #### commanding
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): part of Turret class
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): part of Turret class
 
 ```
 commanding = -1;
@@ -781,7 +779,7 @@ commanding = -1;
 
 #### cost
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default Value 50.0000
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default Value 50.0000
 
 This value reflects the attractiveness of the target to the enemy AI. When *all other considerations are equal*.
 A soldier eg is not interested in Air, despite it is highly attractive cost values.
@@ -795,7 +793,7 @@ cost = 4;			// an officer
 cost = 0;			// most buildings;
 ```
 
-Related TokenNames: [type](#type_(threat)), <#cost>, <#threat>
+Related TokenNames: [type](#type-threat)), <#cost>, <#threat>
 
 #### count
 
@@ -819,7 +817,7 @@ See [At the End of the Day](TokenNameValueTypes "TokenNameValueTypes") in the To
 
 #### crew
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default Civilian
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default Civilian
 
 Reflects whether vehicle is manned, and what with.
 
@@ -832,7 +830,7 @@ crew = "SoldierWPilot";
 
 #### crewCrashProtection
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Multiplier of damage to crew of the vehicle. Lower number means better protection.
 
@@ -844,7 +842,7 @@ crewCrashProtection = 0.05;
 
 #### dammage[sic](offline_stub "Template:sic")...
 
-Variable String [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+Variable String [Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 dammageHalf[] = { "\AnyAddon\AnyPAA.paa", "\AnyAddon\AnyOtherPAA.paa", ... };
@@ -863,7 +861,7 @@ Only for AI, to know when to shoot and when not.
 damageResistance = 0.004;
 ```
 
-It can be calculated from vehicle armor and hit value of weapon that should be able to harm the vehicle. tgtRadius is radius of virtual bounding sphere calculated in vehicle geometry. [CfgVehicles_Config_Reference#armor_.28integer.29](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")
+It can be calculated from vehicle armor and hit value of weapon that should be able to harm the vehicle. tgtRadius is radius of virtual bounding sphere calculated in vehicle geometry. [CfgVehicles_Config_Reference#armor_.28integer.29](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)
 
 ```
 damageResistance = (HIT*HIT)/Armor*((0.27/tgtRadius)*(0.27/tgtRadius))
@@ -879,7 +877,7 @@ driveThroughEnabled			= 1; // test parameter for AI knowing they can drive throu
 
 #### damper...
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
 ```
 damperSize = 0.1;	// default
@@ -888,27 +886,27 @@ damperForce = 3;	// default
 
 #### deltaT
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 deltaT = -500;
 ```
 
-See [#Smoke Class](#Smoke_Class)
+See [#Smoke Class](#smoke-class)
 
 #### density
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 density = 0.5;
 ```
 
-See [#Smoke Class](#Smoke_Class)
+See [#Smoke Class](#smoke-class)
 
 #### destrType
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default Value = "DestructDefault"
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default Value = "DestructDefault"
 
 Used for animation, sound, and final 'look' of vehicle.
 
@@ -927,7 +925,7 @@ Tent and Tree are no longer identifiable when destroyed if not class 'things'
 
 #### disappearAtContact
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false;
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false;
 
 ```
 disappearAtContact = true;	// FxCartridge
@@ -935,17 +933,17 @@ disappearAtContact = true;	// FxCartridge
 
 #### direction
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 direction = "konec L svetla";
 ```
 
-see [#Reflectors Class](#Reflectors_Class)
+see [#Reflectors Class](#reflectors-class)
 
 #### displayName
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default value = "Unknown" or "Vehicle"
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default value = "Unknown" or "Vehicle"
 
 Selects object uniquely in the Mission Editor, and separately, is used to identify object in game according to <#accuracy>. For instance when pointing your men to an object while in a mission, it is this *displayName* that is used.
 
@@ -967,7 +965,7 @@ Related TokenNames
 
 ##### displayNameShort
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 displayNameShort = "$STR_DN_UH60";
@@ -975,7 +973,7 @@ displayNameShort = "$STR_DN_UH60";
 
 #### driverIsCommander
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes") : Default false. When not set, the turret [commanding](CfgVehicles_Config_Reference#commanding "CfgVehicles Config Reference") values are used to determine who is the commander. (*source* (dead link))
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes) : Default false. When not set, the turret [commanding](CfgVehicles_Config_Reference#commanding-cfgvehicles-config-reference) values are used to determine who is the commander. (*source* (dead link))
 
 ```
 driverIsCommander = true;
@@ -987,7 +985,7 @@ see <#has...>
 
 #### driverForceOptics
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 **Description:** Determines if the driver can freely look around inside the vehicle or if he is locked to looking forward through the hatch/optics.
 
 ```
@@ -998,7 +996,7 @@ driverForceOptics = true;
 
 #### driverReversedGetOut
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 **Description:** setting this to 0 will force the unit to face the vehicle when getting out of a vehicle. 1 is the default behaviour where the facing direction is opposit of the get in direction.
 
@@ -1008,7 +1006,7 @@ driverReversedGetOut = 0;
 
 #### ...DustEffect
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Defines the effect that will be spawned at the position of the LandContact points.
 
@@ -1047,7 +1045,7 @@ editorSubcategory = "EdSubcat_Drones";
 
 #### enableGPS
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): If enabled vehicle will allow crew to use Minimap even if they do not posses GPS terminal.
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): If enabled vehicle will allow crew to use Minimap even if they do not posses GPS terminal.
 
 ```
 enableGPS = 1;
@@ -1055,7 +1053,7 @@ enableGPS = 1;
 
 #### ...Elev
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Degrees
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Degrees
 
 **Description:** How far the mounted weapon and viewpoint (through optics only) can be lowered or raised, and how much the initial elevation is. Values of max and min = 90 effectively allows a weapon to be lowered into the ground/straight into the air.
 
@@ -1065,11 +1063,11 @@ minElev = -60;
 maxElev = 10;
 ```
 
-part of any [#Turret Class](#Turret_Class) (tanks eg)
+part of any [#Turret Class](#turret-class) (tanks eg)
 
 #### ejectDamageLimit
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): If the damage value of the vehicle is higher than the ejectDamageLimit, AI will disembark the vehicle.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): If the damage value of the vehicle is higher than the ejectDamageLimit, AI will disembark the vehicle.
 
 ```
 ejectDamageLimit = 0.75;
@@ -1077,7 +1075,7 @@ ejectDamageLimit = 0.75;
 
 #### ejectDead...
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes") : Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes) : Default false
 
 ```
 ejectDeadGunner = false;
@@ -1090,7 +1088,7 @@ Causes that unit to 'unmount' the vehicle. Such as an MG nest, or motorcycle.
 
 #### ejectSpeed
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Speed vector of ejection seat. Therefore only applies to planes.
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Speed vector of ejection seat. Therefore only applies to planes.
 
 ```
 ejectSpeed[] = { 0, 0, 0 };	// cannot eject in a Cessna
@@ -1296,7 +1294,7 @@ Some time ago BIS made changes to the lighting system to allow for higher light 
 color[] and ambient[] seem to have changed from RGB from 0-1 to way higher values - see example.
 
 See [setLightAttenuation](setLightAttenuation "setLightAttenuation") notes for explanation of attenuation values.  
-See also [Arma 3 Cars Config Guidelines - Reflectors](Arma_3_Cars_Config_Guidelines#Reflectors "Arma 3 Cars Config Guidelines")  
+See also [Arma 3 Cars Config Guidelines - Reflectors](Arma_3_Cars_Config_Guidelines#reflectors-arma-3-cars-config-guidelines)  
 aggregateReflectors are described here [link](https://manuals.bisimulations.com/vbs3/3-6/devref/Content/Config_Manual/CfgVehicles/A_cpp/cpp_aggregateReflectors.htm)
 
 ##### Smoke Class
@@ -1373,11 +1371,11 @@ For details see [Turret Config Reference](Turret_Config_Reference "Turret Config
 
 #### Embedded TokenNames
 
-see [#Embedded ClassNames](#Embedded_ClassNames)
+see [#Embedded ClassNames](#embedded-classnames)
 
 #### enableSweep
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true. Used by Helicopter class
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true. Used by Helicopter class
 
 ```
 enableSweep = false;	// UH60MG
@@ -1387,7 +1385,7 @@ Is sweeping over the target a valid technique for given helicopter?
 
 #### envelope
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes") [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes) [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 // lift (G) based on speed
@@ -1456,7 +1454,7 @@ class EventHandlers
 
 #### extCameraPosition[]
 
-float [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): { X, Z, Y }; Default { 0, 2, -20 };
+float [Array](TokenNameValueTypes#arrays-tokennamevaluetypes): { X, Z, Y }; Default { 0, 2, -20 };
 
 External (third-person) camera offset relative to the vehicle's aimpoint memory point, around which the camera orbits.
 
@@ -1469,7 +1467,7 @@ extCameraPosition[] = { 0, 0.300000, -3.500000 };	// man
 
 #### extCameraParams[]
 
-float [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Default { 0.5, 10, 50, 0.5, 1, 10, 30, 0, 1 };
+float [Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Default { 0.5, 10, 50, 0.5, 1, 10, 30, 0, 1 };
 
 Smoothing of external camera movement
 
@@ -1497,7 +1495,7 @@ extCameraParams[] = { -1 }
 
 #### featureType
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 0. 1 means the object is always visible within object view distance, 2 means always visible within terrain view distance. Same as [setFeatureType](setFeatureType "setFeatureType").
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 0. 1 means the object is always visible within object view distance, 2 means always visible within terrain view distance. Same as [setFeatureType](setFeatureType "setFeatureType").
 
 ```
 featureType = 2;
@@ -1505,7 +1503,7 @@ featureType = 2;
 
 #### minFireTime
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 20 seconds
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 20 seconds
 
 ```
 minFireTime = 20;
@@ -1515,7 +1513,7 @@ Minimal time spent firing on single target.
 
 #### fired
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): [Event Handlers](offline_stub "Category:Event Handlers")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): [Event Handlers](offline_stub "Category:Event Handlers")
 
 ```
 fired = "_this exec ""\AnyAddon\AnySQS.sqs""";	// note the ""
@@ -1523,7 +1521,7 @@ fired = "_this exec ""\AnyAddon\AnySQS.sqs""";	// note the ""
 
 #### flapsFrictionCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default 0.5
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default 0.5
 
 ```
 flapsFrictionCoef = 2;	// can be integer too.
@@ -1531,7 +1529,7 @@ flapsFrictionCoef = 2;	// can be integer too.
 
 #### forceHide...
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes") : Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes) : Default false
 
 ```
 forceHideDriver = true;	// shilka
@@ -1543,7 +1541,7 @@ Disables the turnout option for that particular crew member
 
 #### forceSupply
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes") : Default
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes) : Default
 
 ```
 forceSupply = true;
@@ -1553,7 +1551,7 @@ Found only in Weapon holders. Is used to make the weaponholder disappear when em
 
 #### formation...
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 formationX = 10;	// default meters
@@ -1566,7 +1564,7 @@ wedge, echelon, V, single line, formations.
 
 #### fov
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 fov = 0.85;	// Cessna
@@ -1576,7 +1574,7 @@ fov = 1.0;	// truck
 
 #### ...Fov
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 minFov = 0.420000;	// man
@@ -1585,11 +1583,11 @@ minFov = 0.600000;	// truck
 maxFov = 1.400000;
 ```
 
-also used by [ViewPilot Classes](#...AngleX/Y)
+also used by [ViewPilot Classes](#anglexy)
 
 #### fuelCapacity
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default Value 0. Has nothing to do with liters.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default Value 0. Has nothing to do with liters.
 
 Arma 3: for a vehicle using tankX simulation consumption seems to be exclusively determined by engine rpm. With a 700 idle-rpm and 3000 max-rpm engine - a fuelCapacity of 1 will give you 640 seconds operation time at idle rpm, and 300 seconds of operation at maximum rpm. If the idle rpm was 200, you would get 865 seconds of operation, the max rpm time would not change. The amount of thrust from controllerinput is completely irrelevant.
 
@@ -1610,13 +1608,13 @@ fuelCapacity = (8E-7 * RPM + 0.001) * TIME
 
 #### fuelConsumptionRate
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default Value 0.01. Has no units. Works only on helicopters.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default Value 0.01. Has no units. Works only on helicopters.
 
 ### G
 
 #### _generalMacro
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): in Arma 3. Has no purpose whatsoever. It is generated automatically by BI developer tools for debugging.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): in Arma 3. Has no purpose whatsoever. It is generated automatically by BI developer tools for debugging.
 
 «
 
@@ -1624,7 +1622,7 @@ fuelCapacity = (8E-7 * RPM + 0.001) * TIME
 
 #### getIn....ActionNamedSel
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Named selection for get in actions working in same principle as actionNamedSel in UserActions. Available variants:
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Named selection for get in actions working in same principle as actionNamedSel in UserActions. Available variants:
 
 ```
 getInDriverActionNamedSel
@@ -1637,7 +1635,7 @@ getInUnitActionNamedSel
 
 #### ...Gun...
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):degrees
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):degrees
 
 ```
 minGunElev = -60;
@@ -1650,7 +1648,7 @@ maxGunTurnAI = 30;
 
 #### ...GunnerMayFire
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 ```
 outGunnerMayFire = true;	// m113
@@ -1700,7 +1698,7 @@ class MGunFire : WeaponFireMGun {};
 
 #### gearbox[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 **Description:** Changes acceleration and max speed values of certain Vehicles. If changed, impact to the acceleration is minor (if notable at all!) to catastrophic (worsened acceleration/maxspeed). Best to leave as-is.
 
@@ -1710,7 +1708,7 @@ gearbox[] = { -18, 0, 110, 16.15, 14.44, 13.33 };
 
 #### gearRetracting
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true
 
 ```
 gearRetracting = false;	// Cessna
@@ -1720,7 +1718,7 @@ more correctly viewed as HasRetractingGear.
 
 #### gestures
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 Same as moves but refers to a gestures class
 
@@ -1730,17 +1728,17 @@ gestures = "CfgGesturesMale";
 
 #### gun
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 gun = "OtocHlaven";
 ```
 
-see [#Turret Class](#Turret_Class)
+see [#Turret Class](#turret-class)
 
 #### gunAimDown
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 **Description:** Aircraft only. How far a hardpoint-mounted gun "aims down"; high values allow for strafing runs without the need to nose-dive down too much, but also shift the targeting reticle in the aircraft's HUD; if too high, targeting reticle is only visible in 3rd Person (if available).
 
@@ -1754,11 +1752,11 @@ gunAimDown = 0.07;
 
 #### gunEnd
 
-see [#Turret Class](#Turret_Class)
+see [#Turret Class](#turret-class)
 
 #### gunnerHasFlares
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 gunnerHasFlares = false;
@@ -1766,7 +1764,7 @@ gunnerHasFlares = false;
 
 #### gunnerName
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 gunnerName = "$STR_POSITION_CREWCHIEF";
@@ -1774,25 +1772,25 @@ gunnerName = "$STR_POSITION_CREWCHIEF";
 
 #### gunnerOutOptics...
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 gunnerOutOpticsModel = "";
 ```
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 gunnerOutOpticsColor[] = { 0, 0, 0, 1 };
 ```
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 gunnerOutForceOptics = false;
 ```
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 gunnerOutOpticsShowCursor = false;
@@ -1800,9 +1798,9 @@ gunnerOutOpticsShowCursor = false;
 
 #### gunnerType
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
-Part of [#Turret class](#Turret_class).
+Part of [#Turret class](#turret-class).
 
 Defines the character class that inhabits this turret by default, replaces the pilot which would usually be in this turret. Used primarily to add helicopter crewmen to helicopter turrets.
 
@@ -1825,7 +1823,7 @@ Because turrets are sub-members of the Turrets class of the base vehicle, all th
 
 #### HeadAimDown
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default: 0.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default: 0.
 
 How much to tilt the driver's head forward in degrees.
 
@@ -1835,7 +1833,7 @@ HeadAimDown = 10;	// tilt driver's head forward 10 degrees.
 
 #### ...Height
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 minHeight = 5;	// Min height in metres above sea-level.
@@ -1845,7 +1843,7 @@ avgHeight = 10;
 
 #### has...
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"):
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes):
 
 ```
 hasDriver = true;		// default
@@ -1869,7 +1867,7 @@ see <#driverIsCommander>
 
 #### ...HeadTurnAI
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes") Degrees
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes) Degrees
 
 ```
 minHeadTurnAI = -70;	// man class
@@ -1878,7 +1876,7 @@ maxHeadTurnAI = 70;
 
 #### hiddenSelections
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes") [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Default none.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes) [Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Default none.
 
 Here you can define selections on the model, which are not shown at mission startup. This is useful for creating variations of one model, where the different selections are left out with hiddenSelections. (ex: Soldiers have the hidden selection "medic", as they should not have a red cross at their body):
 
@@ -1888,13 +1886,13 @@ Aside from this, the hidden selections are used for runtime texture assignment. 
 hiddenSelections[] = { "pruh" }; // bmp/tank
 ```
 
-Try [this](Magic_Variables#this_2) <setObjectTexture> [0, "\data\duha.pac"]; in the initline of a BMP and you'll see which parts are meant by the selection "pruh".
+Try [this](Magic_Variables#this-2) <setObjectTexture> [0, "\data\duha.pac"]; in the initline of a BMP and you'll see which parts are meant by the selection "pruh".
 
 Don't forget to add the model and the selections in the [CfgModels](CfgModels "CfgModels"), as the hidden selections won't work otherwise (at least not after [binarizing](Binarize "Binarize")).
 
 #### hide...
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 hideProxyInCombat		= false;	// default (true for tanks); if true, disables turn-in option for all crew
@@ -1907,13 +1905,13 @@ hideWeaponsGunner		= true;		// default
 
 #### hitpoint
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 hitpoint = "L svetlo";
 ```
 
-See [#Reflectors Class](#Reflectors_Class)
+See [#Reflectors Class](#reflectors-class)
 
 #### hitSound...
 
@@ -1945,7 +1943,7 @@ class IndicatorWatch
 
 #### hullExplosionDelay
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Time ranage when catastrophic explosion (when HitHull > 0.9 & hullDamageCauseExplosion is set to 1) happens. First number is minimum time in seconds & 2nd - maximum
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Time ranage when catastrophic explosion (when HitHull > 0.9 & hullDamageCauseExplosion is set to 1) happens. First number is minimum time in seconds & 2nd - maximum
 
 ```
 hullExplosionDelay[] = { 10, 20 };
@@ -1953,7 +1951,7 @@ hullExplosionDelay[] = { 10, 20 };
 
 #### hullDamageCauseExplosion
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Determines if vehicle explodes after HitHull is above 0.9
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Determines if vehicle explodes after HitHull is above 0.9
 
 ```
 hullDamageCauseExplosion = 1; // vehicle will explode if HitHull is above 0.9
@@ -1963,7 +1961,7 @@ hullDamageCauseExplosion = 1; // vehicle will explode if HitHull is above 0.9
 
 #### icon
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default Value = "unknown_object.paa"
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default Value = "unknown_object.paa"
 
 This value us used by the map editor to show the building or vehicle when editing. It is not normally visible during game play. (but can be)
 
@@ -1977,7 +1975,7 @@ Related TokenName(s): <#mapSize>
 
 #### in/out
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): These TokenNames are used inside the [#Smoke Class](#Smoke_Class)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): These TokenNames are used inside the [#Smoke Class](#smoke-class)
 
 ```
 in = 0.0;
@@ -1986,7 +1984,7 @@ out = 0.0;
 
 #### init
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): [Event Handlers](offline_stub "Category:Event Handlers")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): [Event Handlers](offline_stub "Category:Event Handlers")
 The Event Handler receives an array **_this** (the exact content of which still has to be documented), of which the first element contains the vehicle (e.g. _this select 0).
 
 ```
@@ -1995,7 +1993,7 @@ init = "[(_this select 0)] exec ""\AnyAddon\AnySqs.sqs""";
 
 #### initT
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): This TokenName is used inside the [#Smoke Class](#Smoke_Class)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): This TokenName is used inside the [#Smoke Class](#smoke-class)
 
 ```
 initT = 1000;
@@ -2003,7 +2001,7 @@ initT = 1000;
 
 #### initYSpeed
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): This TokenName is used inside the [#Smoke Class](#Smoke_Class)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): This TokenName is used inside the [#Smoke Class](#smoke-class)
 
 ```
 initYSpeed = 1.7;
@@ -2011,7 +2009,7 @@ initYSpeed = 1.7;
 
 #### insideSoundCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): default 0.5
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): default 0.5
 
 ```
 insideSoundCoef = 0.05;	// air vehicles are 2%
@@ -2019,7 +2017,7 @@ insideSoundCoef = 0.05;	// air vehicles are 2%
 
 #### interval
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): This TokenName is used inside the [#Smoke Class](#Smoke_Class)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): This TokenName is used inside the [#Smoke Class](#smoke-class)
 
 ```
 interval = 0.01;
@@ -2027,7 +2025,7 @@ interval = 0.01;
 
 #### irScanGround
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true.
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true.
 
 Probaly used to stop ai looking down
 
@@ -2037,7 +2035,7 @@ irScanGround = false;	// tanks
 
 #### irScanRange...
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 0
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 0
 
 ```
 irScanRange = 4000;		// outdated (since Resistance)
@@ -2051,7 +2049,7 @@ irScanRangeMax = 10000;
 
 #### irScanToEyeFactor
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 1
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 1
 
 ```
 irScanToEyeFactor = 2;	// air
@@ -2060,7 +2058,7 @@ irScanToEyeFactor = 5;	// shilka
 
 #### irTarget
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true.
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true.
 
 Used for (some) buildings so that they don't show up on tank radar. Save for very limited exceptions, this token should be enabled for all vehicle units.
 
@@ -2072,13 +2070,13 @@ irTarget = false;	// man
 
 #### isBicycle
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false.
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false.
 
 this value inside the motorcycle class is used to turn it on when inheriting to a real bicycle
 
 #### isMan
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true.
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true.
 
 ```
 isMan = 1;
@@ -2090,7 +2088,7 @@ Defined within the man class
 
 #### killed
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): [Event Handlers](offline_stub "Category:Event Handlers")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): [Event Handlers](offline_stub "Category:Event Handlers")
 
 ```
 killed = "[(_this select 0), 1, 1, 0, 0] exec ""\AnyAddon\AnySQS.sqs""";	// note the ""
@@ -2100,7 +2098,7 @@ killed = "[(_this select 0), 1, 1, 0, 0] exec ""\AnyAddon\AnySQS.sqs""";	// note
 
 #### ladders
 
-Embedded [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): The ladders array is used to declare one or more ladder pairs inside the model.
+Embedded [Array](TokenNameValueTypes#arrays-tokennamevaluetypes): The ladders array is used to declare one or more ladder pairs inside the model.
 
 ```
 ladders[] = { {"start", "end" } };							// a building with one ladder
@@ -2119,7 +2117,7 @@ ladders[] = { { "Ladder_1_start", "Ladder_1_end", 2.5, "Ladder_1_action" }, { "L
 
 #### laser...
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 Determines if a vehicle has laser capability.
 
@@ -2130,7 +2128,7 @@ laserTarget = true;	// used as a generic class of All {} to default things true
 
 #### landingAoa
 
-MathFormula [String](TokenNameValueTypes#Strings "TokenNameValueTypes") Default 10*3.1415/180
+MathFormula [String](TokenNameValueTypes#strings-tokennamevaluetypes) Default 10*3.1415/180
 
 Landing Angle of Approach. Used by plane class
 
@@ -2140,7 +2138,7 @@ landingAoa = 7*3.1415/180;	// Cessna
 
 #### landingSpeed
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 0 Kph.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 0 Kph.
 
 ```
 landingSpeed = 75;	// plane vehicles
@@ -2148,7 +2146,7 @@ landingSpeed = 75;	// plane vehicles
 
 #### library
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): This TokenName is associated with the library class of a vehicle (if any). It is used to give a 'memo' style full screen info on the given object. Example of use:
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): This TokenName is associated with the library class of a vehicle (if any). It is used to give a 'memo' style full screen info on the given object. Example of use:
 
 ```
 class Library
@@ -2159,7 +2157,7 @@ class Library
 
 #### LODDriverTurnedIn
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes") Defines the LOD that is to be used when the Driver is turned in. Value = -1 seems to default to the standard LOD (for Turret's that is Gunnerview).
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes) Defines the LOD that is to be used when the Driver is turned in. Value = -1 seems to default to the standard LOD (for Turret's that is Gunnerview).
 
 ```
 LODDriverTurnedIn = -1
@@ -2175,7 +2173,7 @@ Value:
 
 #### LODDriverTurnedOut
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes") Defines the LOD that is to be used when the Driveris turned out. The same rules as with LODDriverTurnedIn apply.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes) Defines the LOD that is to be used when the Driveris turned out. The same rules as with LODDriverTurnedIn apply.
 
 ```
 LODDriverTurnedOut = -1
@@ -2185,7 +2183,7 @@ LODDriverTurnedOut = -1
 
 #### magazine
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): used in TransportMagazines class this specifies the type of ammo in the magazine and the amount.
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): used in TransportMagazines class this specifies the type of ammo in the magazine and the amount.
 
 ```
 {
@@ -2218,13 +2216,13 @@ class TransportMagazines
 
 #### magazines
 
-Variable string [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): default {}
+Variable string [Array](TokenNameValueTypes#arrays-tokennamevaluetypes): default {}
 
 see <#weapons> for proper description
 
 #### mapSize
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default Value = 10 (meters).
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default Value = 10 (meters).
 
 Used for the map editor to show the [icon](#icon) associated with this model class.
 
@@ -2243,7 +2241,7 @@ Later Oem addons, *generally* are better and more specific in this regard, makin
 
 #### marker
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes") : used as a core for all other air craft when looking on map.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes) : used as a core for all other air craft when looking on map.
 
 ```
 marker = "\AnyAddon\AnyP3d.(p3d")";
@@ -2251,7 +2249,7 @@ marker = "\AnyAddon\AnyP3d.(p3d")";
 
 #### material
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 Used in Hit... classes, eg HitTurret HitBody
 
@@ -2259,7 +2257,7 @@ Used in Hit... classes, eg HitTurret HitBody
 material = 50;
 ```
 
-Related TokenNames: [#armor (float)](#armor_(float)), <#material>, <#name>, <#passThrough>
+Related TokenNames: [#armor (float)](#armor-float)), <#material>, <#name>, <#passThrough>
 
 #### maximumLoad
 
@@ -2286,7 +2284,7 @@ transportMaxBackpacks
 
 #### maxT
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): This TokenName is used inside the [#Smoke Class](#Smoke_Class)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): This TokenName is used inside the [#Smoke Class](#smoke-class)
 
 ```
 maxT = 0;
@@ -2294,7 +2292,7 @@ maxT = 0;
 
 #### min/max
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes") Degrees Math Formula
+[String](TokenNameValueTypes#strings-tokennamevaluetypes) Degrees Math Formula
 
 ```
 min = 0;
@@ -2307,7 +2305,7 @@ see [Indicator Class](#selection)
 
 #### memoryPointExhaust...
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 memoryPointExhaust = "exhaust_start";
@@ -2316,7 +2314,7 @@ memoryPointExhaustDir = "exhaust_end";
 
 #### memoryPointGun
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 memoryPointGun = "machinegun";
@@ -2324,7 +2322,7 @@ memoryPointGun = "machinegun";
 
 #### memoryPointGunnerOptics
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 memoryPointGunnerOptics = "gunnerview";
@@ -2332,7 +2330,7 @@ memoryPointGunnerOptics = "gunnerview";
 
 #### memoryPointGunnerOutOptics
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 memoryPointGunnerOutOptics = "commander_weapon_view";
@@ -2340,7 +2338,7 @@ memoryPointGunnerOutOptics = "commander_weapon_view";
 
 #### memoryPoint...Missile
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 memoryPointLMissile = "Missile_1";
@@ -2349,7 +2347,7 @@ memoryPointRMissile = "Missile_2";
 
 #### memoryPoint...Rocket
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 memoryPointLRocket = "Rocket_1";
@@ -2358,7 +2356,7 @@ memoryPointRRocket = "Rocket_2";
 
 #### memoryPointsGetIn...
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 memoryPointsGetInCargo = "pos_cargo";
@@ -2370,7 +2368,7 @@ memoryPointsGetInGunner = "pos gunner";
 
 ##### memoryPointsGetIn...Dir
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 memoryPointsGetInCargoDir = "pos_cargo_dir";
@@ -2382,7 +2380,7 @@ memoryPointsGetInGunnerDir = "pos gunner dir";
 
 #### memoryPointSupply
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 memoryPointSupply = "supply";
@@ -2390,7 +2388,7 @@ memoryPointSupply = "supply";
 
 #### memoryPointTrack...
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 memoryPointTrackFLL = "tyreTrack_1_1l";
@@ -2405,7 +2403,7 @@ memoryPointTrackBRR = "tyreTrack_2_2r";
 
 #### microMimics
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Man class
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Man class
 
 This token refers to the class within the external cfgMimics class
 
@@ -2421,7 +2419,7 @@ see <#hour>
 
 #### model
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default Value= "empty.p3d"
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default Value= "empty.p3d"
 
 Location in the addon where the p3d model resides.
 
@@ -2441,7 +2439,7 @@ Related TokenName: <#simulation>, <#reversed>
 
 #### moves
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default = "NoDefaultMoves"
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default = "NoDefaultMoves"
 
 applies to the man class and refers to a cfgMoves class
 
@@ -2453,7 +2451,7 @@ moves = "CfgMovesMC";	// civilian, in fact, there isn't another
 
 #### ...NightLights...
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
 ```
 spotableNightLightsOff = 0.05;	// default
@@ -2464,7 +2462,7 @@ visibleNightLightsOn = 0.2;		// default
 
 #### name
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 name = "motor";
@@ -2472,11 +2470,11 @@ name = "motor";
 
 Used in Hit... classes, eg HitTurret HitBody
 
-Related TokenNames: [#armor (float)](#armor_(float)), <#material>, <#name>, <#passThrough>
+Related TokenNames: [#armor (float)](#armor-float)), <#material>, <#name>, <#passThrough>
 
 #### nameSound
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default value: "Target"
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default value: "Target"
 
 Namesound is used by the AI audio to indicate verbally where to go, what 'vehicle' to attack. Thus the audio speech "move to 'rock' 3 o'clock' is derived from the *nameSound*.
 
@@ -2517,7 +2515,7 @@ Related TokenNames
 
 #### noseDownCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default 1.0 used by Plane class
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default 1.0 used by Plane class
 
 ```
 noseDownCoef = 0.025;	// Cessna
@@ -2529,7 +2527,7 @@ How much the nose drops when banking.
 
 #### nightVision
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 ```
 nightVision = true;
@@ -2543,7 +2541,7 @@ present in lawsoldier, sniper, saboteur, tank, and air crew
 
 #### ...OpticsColor
 
-Float [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") : Default {0, 0, 0, 1};
+Float [Array](TokenNameValueTypes#arrays-tokennamevaluetypes) : Default {0, 0, 0, 1};
 
 ```
 driverOpticsColor[] = { 0, 0, 0, 1 };
@@ -2553,7 +2551,7 @@ commanderOpticsColor[] = { 0.910000, 0.230000, 0.230000, 1 };
 
 #### ...OpticsModel
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default ""
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default ""
 
 ```
 commanderOpticsModel= "\AnyPbo\AnyP3d(.p3d)";
@@ -2563,7 +2561,7 @@ gunnerOpticsModel= "\AnyPbo\AnyP3d(.p3d)";
 
 #### gunnerOpticsShowCursor
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 gunnerOpticsShowCursor = true;
@@ -2573,7 +2571,7 @@ gunnerOpticsShowCursor = true;
 
 #### passThrough
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true
 
 If true, destroying this part of the vehicle will destroy the whole vehicle. If false, damage will only affect this part of the vehicle.
 
@@ -2585,11 +2583,11 @@ passThrough = 1;
 
 Used in Hit... classes, eg HitTurret HitBody
 
-Related TokenNames: [#armor (float)](#armor_(float)), <#material>, <#name>, <#passThrough>
+Related TokenNames: [#armor (float)](#armor-float)), <#material>, <#name>, <#passThrough>
 
 #### picture
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default: iaston.paa
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default: iaston.paa
 
 I think this is for briefing Information icon click
 
@@ -2605,7 +2603,7 @@ RGB 255, 0, 255. Pink is invisible in .pac file.
 
 #### pilotLight
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default: false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default: false
 
 Default state of headlights on vehicle.
 
@@ -2615,14 +2613,14 @@ pilotLight = true; // spawn vehicle with headlights on
 
 #### position
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 position = "ohniste";
 position = "L svetlo";
 ```
 
-See [#Reflectors Class](#Reflectors_Class), [#Light Class](#Light_Class)
+See [#Reflectors Class](#reflectors-class), [#Light Class](#light-class)
 
 #### precision
 
@@ -2634,7 +2632,7 @@ precision = 50;		// boat
 
 #### ...preciseGetInOut
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Defines location of getin point. 0 = use memoryPointGetIn , 1 = use model center as get in point, 2 = use proxy of crew position as get in point. Default is 0.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Defines location of getin point. 0 = use memoryPointGetIn , 1 = use model center as get in point, 2 = use proxy of crew position as get in point. Default is 0.
 
 ```
 preciseGetInOut = 0;		// for vehicle crew
@@ -2643,7 +2641,7 @@ cargoPreciseGetInOut = 0;	// for passengers
 
 #### preferRoads
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 ```
 preferRoads = true;	// all vehicles
@@ -2651,7 +2649,7 @@ preferRoads = true;	// all vehicles
 
 #### primary
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): For models that can have, (but don't necessarily do have) multiple internal objects of the same type (turrets eg). One of them, is declared the main, or primary turret. There may indeed be only one 'turret'. (Note: this entry has been replaced by the **primary..**. entries. Please use those for your turret definitions to ensure maximal compatibility.)
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): For models that can have, (but don't necessarily do have) multiple internal objects of the same type (turrets eg). One of them, is declared the main, or primary turret. There may indeed be only one 'turret'. (Note: this entry has been replaced by the **primary..**. entries. Please use those for your turret definitions to ensure maximal compatibility.)
 
 ```
 primary = true;
@@ -2659,7 +2657,7 @@ primary = true;
 
 #### primary...
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes") A vehicle can have multiple turrets, but one of them normally is the primary gunner turret and one the primary vehicle commander turret (this can be the same turret or two different turrets, but you cannot have several primary gunner or commander turrets). Please use these entries instead of the more general **primary** entry.
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes) A vehicle can have multiple turrets, but one of them normally is the primary gunner turret and one the primary vehicle commander turret (this can be the same turret or two different turrets, but you cannot have several primary gunner or commander turrets). Please use these entries instead of the more general **primary** entry.
 
 ```
 primaryGunner = false;
@@ -2668,7 +2666,7 @@ primaryObserver = true;	// Commander
 
 #### proxyIndex
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 proxyIndex = 2;
@@ -2676,7 +2674,7 @@ proxyIndex = 2;
 
 #### proxyType
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 proxyType = "CPCommander";
@@ -2686,7 +2684,7 @@ proxyType = "CPCommander";
 
 #### ...Radius
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
 Represents a circular area (radius in meters from **centre** of object for action to take place
 
@@ -2700,7 +2698,7 @@ supplyRadius = 2.5;	// for fuel dumps ammo trucks etc
 
 #### ...RotorSpeed
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Helicopters
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Helicopters
 
 ```
 mainRotorSpeed = 1.0;	// default
@@ -2712,7 +2710,7 @@ backRotorSpeed = -1.0;
 
 #### ...RotorDive
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Helicopters, Default 0.0
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Helicopters, Default 0.0
 
 ```
 minMainRotorDive = -9;	// CH47D
@@ -2772,7 +2770,7 @@ upDownR[] = { koloL1, podkoloL1, koloL2, podkoloL2, koloL3, podkoloL3, koloL4, p
 
 #### reversed
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true
 
 Normally, models ARE reversed with respect to how they present on the screen after editing with tools like oxygen (eg) This overrides the default. See <#model>
 
@@ -2782,7 +2780,7 @@ reversed = false;	// class thing
 
 #### rotor...
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Helicopters
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Helicopters
 
 ```
 rotorBig = "vrtule_velka";	// cobra
@@ -2795,7 +2793,7 @@ rotorSmallBlend = "vrtule_mala_bl";
 
 #### ...Sensitivity
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default 1.0 Used by Plane Class
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default 1.0 Used by Plane Class
 
 ```
 aileronSensitivity = 0.33;		// Cessna
@@ -2805,7 +2803,7 @@ wheelSteeringSensitivity = 1.0;	// default
 
 #### ...Simul/Plan
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): in meters
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): in meters
 
 ```
 steerAheadSimul = 0.5;	// default
@@ -2821,7 +2819,7 @@ predictTurnPlan = 3;
 
 #### scope
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default value is 0 (private).
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default value is 0 (private).
 
 ```
 scope = 2;
@@ -2829,7 +2827,7 @@ scope = 2;
 
 Scope is used to limit access to the class in the Mission Editor (such as [Eden Editor](offline_stub "Category:Eden Editor")) and scripts. The value can be one of **0** (private), **1** (protected/hidden), and **2** (public).
 
-[Defines](PreProcessor_Commands#.23define "PreProcessor Commands") normally exist at the top of a well written config.cpp to make meanings clearer.
+[Defines](PreProcessor_Commands#23define-preprocessor-commands) normally exist at the top of a well written config.cpp to make meanings clearer.
 
 ```
 #define private 0
@@ -2908,7 +2906,7 @@ Related TokenNames
 
 #### secondaryExplosion
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default disabled (-1)
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default disabled (-1)
 
 ```
 secondaryExplosion = -1;
@@ -2916,7 +2914,7 @@ secondaryExplosion = -1;
 
 #### sensitivity
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default 1.0
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default 1.0
 
 ```
 sensitivity = 0.6;	// cars
@@ -2962,7 +2960,7 @@ class Ka137_Base_PMC : Helicopter
 
 #### sensitivityEar
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default 0.0075
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default 0.0075
 
 Sets how well can the given unit hear others.
 The bigger the value, the better the hearing.
@@ -2973,17 +2971,17 @@ sensitivityEar = 0.13;	// man
 
 #### selection
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 selection = "L svetlo";
 ```
 
-See [#Reflectors Class](#Reflectors_Class), [#ReloadAnimations Class](#ReloadAnimations_Class) (Arma Only), [#Hatch... Class](#Hatch..._Class), [#Indicator Class](#Indicator_Class)
+See [#Reflectors Class](#reflectors-class), [#ReloadAnimations Class](#reloadanimations-class) (Arma Only), [#Hatch... Class](#hatch-class), [#Indicator Class](#indicator-class)
 
 #### selection...
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 selectionBackLights = "light_back";
@@ -3007,17 +3005,17 @@ are used to animate tank track textures. You must have the appropriate [Named Se
 
 #### shape
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): This TokenName is used inside the [#Light Class](#Light_Class)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): This TokenName is used inside the [#Light Class](#light-class)
 
 ```
 shape = "koulesvetlo";
 ```
 
-See [#Light Class](#Light_Class), [#Reflectors Class](#Reflectors_Class)
+See [#Light Class](#light-class), [#Reflectors Class](#reflectors-class)
 
 #### showgunneroptics
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"):
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes):
 
 ```
 showgunneroptics = 0;
@@ -3025,7 +3023,7 @@ showgunneroptics = 0;
 
 #### showWeaponCargo
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"):Default ?
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes):Default ?
 
 ```
 showWeaponCargo = true;
@@ -3036,7 +3034,7 @@ OFP: If it is set to true player won't be able to put weapons/magazines to conta
 
 #### sound
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 Used by animated objects (campfire eg) to give sound effect. Or, simply by ambients(wolves)
 
 ```
@@ -3094,13 +3092,13 @@ snow[] = {
 };
 ```
 
-snow is a Variable length Sound [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+snow is a Variable length Sound [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
-see [sounds[]](#Sounds_Various)
+see [sounds[]](#sounds-various)
 
 #### Sounds Various
 
-Complex [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+Complex [Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 All the following use
 
@@ -3154,7 +3152,7 @@ sound[] = { "\anyPbo\AnySound(.wss)", 10.000000, 1 };
 
 #### side
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default Value: NEUTRAL.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default Value: NEUTRAL.
 
 The side, when declared, sets the 'vehicle' to east, west, resistance, civilian. The effect differs according to the 'vehicle' itself. Eg soldiers, versus hospitals or repair trucks that can only be used by same side, if specifically sided.
 
@@ -3180,7 +3178,7 @@ NO_SIDE is used for ambient seagulls and wolves (see <#sound>). It differs from 
 
 #### simulation
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default value: invisible.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default value: invisible.
 
 The engine behaviour with this <#model>.
 
@@ -3197,7 +3195,7 @@ Related TokenName: <#model>
 
 #### size
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): This TokenName is used inside the Smoke class and Reflector class
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): This TokenName is used inside the Smoke class and Reflector class
 
 ```
 size = 0.1;
@@ -3207,7 +3205,7 @@ part of [Reflectors class](#direction)
 
 #### source
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): found in animationSources
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): found in animationSources
 
 ```
 source = "reload";
@@ -3216,7 +3214,7 @@ source = "time";
 
 #### sourceAddress
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): found in animationSources
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): found in animationSources
 
 ```
 sourceAddress = "loop";
@@ -3224,7 +3222,7 @@ sourceAddress = "loop";
 
 #### sourceSize
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): This TokenName is used inside the [#Light Class](#Light_Class)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): This TokenName is used inside the [#Light Class](#light-class)
 
 ```
 sourceSize = 0.015;
@@ -3232,7 +3230,7 @@ sourceSize = 0.015;
 
 #### ...Speed
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): In Kph.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): In Kph.
 
 Setting maxSpeed for infantry units too low might cause problems when working with waypoints (units won't be able to fully complete them or won't move towards them).
 
@@ -3245,7 +3243,7 @@ maxSpeed = 60;		// boat
 
 #### scud...
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default ""
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default ""
 
 ```
 scudLaunch = "scudlunch.rtm";
@@ -3256,7 +3254,7 @@ scudModelFire = "scud_strela_ohen";
 
 #### straightDistance
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 straightDistance = 50;
@@ -3264,7 +3262,7 @@ straightDistance = 50;
 
 #### submerged..
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): default 0.0
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): default 0.0
 
 Almost all 'objects' are **not** submerged. This parameter is used to hide objects such as effects
 
@@ -3277,7 +3275,7 @@ submergeSpeed = 0.25;	// positive value makes it go deeper (sound goes quieter)
 
 #### ...Turn
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes") Degrees
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes) Degrees
 
 ```
 initTurn = 90;
@@ -3291,11 +3289,11 @@ see<#gun>
 
 #### TokenNames Embedded
 
-see [#Embedded ClassNames](#Embedded_ClassNames)
+see [#Embedded ClassNames](#embedded-classnames)
 
 ##### turning
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"):
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes):
 
 ```
 turning = 1;
@@ -3303,7 +3301,7 @@ turning = 1;
 
 ##### turnCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default 2.0
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default 2.0
 
 ```
 turnCoef = 6.0;	// truck
@@ -3312,7 +3310,7 @@ turnCoef = 9.0;	// tractor
 
 #### terrainCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default 3.0
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default 3.0
 
 * Pre A3: multiplier to torque and speed (pForce)
 * A3: multiplier to maxSpeedCoef (1 - maxSpeedCoef) [cfgSurfaces parameter] for speedCoef
@@ -3360,11 +3358,11 @@ A3:
 
 #### textureList[]
 
-Complex (string, float) [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+Complex (string, float) [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Introduced with [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24"), the Bootcamp Update, along with a lot of other randomization features.
 
-Array of texture sources to randomize the vehicle with similar to facewear/headgear randomization for characters (See [Arma 3: Characters And Gear Encoding Guide#FIA headgear and facewear randomization](Arma_3__Characters_And_Gear_Encoding_Guide#FIA_headgear_and_facewear_randomization "Arma 3: Characters And Gear Encoding Guide")); format is:
+Array of texture sources to randomize the vehicle with similar to facewear/headgear randomization for characters (See [Arma 3: Characters And Gear Encoding Guide#FIA headgear and facewear randomization](Arma_3__Characters_And_Gear_Encoding_Guide#fia-headgear-and-facewear-randomization-arma-3-characters-and-gear-encoding-guide)); format is:
 
 ```
 textureList[] = { "texture1", weight1, "texture2", weight2, etc. };
@@ -3383,9 +3381,9 @@ class MyPlane : C_Plane_Civil_01_F
 
 #### threat
 
-float [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Default Value {0.700000, 0.500000, 0.300000};
+float [Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Default Value {0.700000, 0.500000, 0.300000};
 
-How threatening you are to unit [types](#type_(threat)) {Soft, Armor, Air}, respectively.
+How threatening you are to unit [types](#type-threat)) {Soft, Armor, Air}, respectively.
 
 The ai for this model selects targets of opportunity, based on these values.
 
@@ -3395,24 +3393,24 @@ threat[] = { 1, 0.900000, 0.100000 };			// law soldier
 threat[] = { 0.900000, 0.700000, 0.300000 };	// bmp
 ```
 
-Related TokenNames: [type](#type_(threat)), <#cost>, <#threat>
+Related TokenNames: [type](#type-threat)), <#cost>, <#threat>
 
 #### timeToLive
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default 10 000 000 000.0; // seconds?
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default 10 000 000 000.0; // seconds?
 
 ```
 timeToLive = 20;	// thing effects (bullets)
 timeToLive = 100000002004087730000.0;	// campfire
 ```
 
-See [#Smoke Class](#Smoke_Class)
+See [#Smoke Class](#smoke-class)
 
 #### transport...
 
 ##### transportAmmo
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Used by supply 'vehicles' to determine total amount available for entire mission. Once depleted...
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Used by supply 'vehicles' to determine total amount available for entire mission. Once depleted...
 
 A 'vehicle' in this case can be a genuine repair truck, or, a building.
 
@@ -3426,7 +3424,7 @@ transportRepair = 200000000;	// repairtruck
 
 ##### transportMax...
 
-These parameters appear not to be used in Arma 3 and are only included for backwards compatibility. See [maximumLoad](#maximumLoad) to define a vehicle's storage capacity.
+These parameters appear not to be used in Arma 3 and are only included for backwards compatibility. See [maximumLoad](#maximumload) to define a vehicle's storage capacity.
 
 ```
 transportMaxMagazines = 50;		// car
@@ -3457,7 +3455,7 @@ These TokenNames ate used to indicate how many units of each type an object can 
 
 ##### transportSoldier
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default Value= 0.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default Value= 0.
 
 Number of 'passengers' this vehicle can carry. The value does **not** include the driver, **nor** any vehicle positions such as gunner (if any) or commander(if any). See the JeepMg below for a 3 person vehicle which can only transport ONE soldier.
 
@@ -3478,7 +3476,7 @@ to make the game 'interesting', similar vehicles on different sides, can carry n
 
 #### transportVehiclesCount
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes") : default 0
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes) : default 0
 
 ```
 transportVehiclesCount = 15; // a Carrier (big ship)
@@ -3488,7 +3486,7 @@ transportVehiclesCount = 15; // a Carrier (big ship)
 
 #### transportVehiclesMass
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 0
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 0
 
 ```
 transportVehiclesMass = 0;	// not used by any model
@@ -3498,7 +3496,7 @@ transportVehiclesMass = 0;	// not used by any model
 
 #### tracksSpeed
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 1
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 1
 
 Speed of tracks UV animation. Use negative number to move tracks in opossite direction
 
@@ -3510,17 +3508,17 @@ tracksSpeed = 1.4;
 
 #### turretAxis
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 turretAxis = "OsaVeze";
 ```
 
-see [#Turret Class](#Turret_Class)
+see [#Turret Class](#turret-class)
 
 #### type (threat)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default Value: Armored
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default Value: Armored
 
 This indicates the threat type of the 'vehicle'.
 
@@ -3536,7 +3534,7 @@ type = VAir;
 
 Vehicles (and buildings) are armoured, humans are 'soft' and aircraft (obviously) are air
 
-Related TokenNames: [type](#type_(threat)), <#cost>, <#threat>
+Related TokenNames: [type](#type-threat)), <#cost>, <#threat>
 
 #### type (animation)
 
@@ -3550,7 +3548,7 @@ type = "rotation";
 
 #### typicalCargo
 
-Variable String [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):Array of units classes which are assumed to be onboard of vehicle. Used by AI to determine potential threat of vehicle in case they are not able to see units inside vehicle.
+Variable String [Array](TokenNameValueTypes#arrays-tokennamevaluetypes):Array of units classes which are assumed to be onboard of vehicle. Used by AI to determine potential threat of vehicle in case they are not able to see units inside vehicle.
 
 This array can have zero or more strings.
 
@@ -3564,7 +3562,7 @@ Note that these are *ClassNames* of soldiers.
 
 #### ...UsesPilotView
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): : Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): : Default false
 
 ```
 gunnerUsesPilotView = false;	// some choppers (mi17)
@@ -3573,7 +3571,7 @@ commanderUsesPilotView = true;
 
 #### uavHacker
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 Allows unit to hack UAVs. Used on UAV operators in vanilla (Arma 3)
 
 ```
@@ -3582,7 +3580,7 @@ uavHacker = 1;
 
 #### unitInfoType
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 unitInfoType = "UnitInfoSoldier";
@@ -3590,11 +3588,11 @@ unitInfoType = "UnitInfoSoldier";
 
 Certain 'vehicles' hide this information.
 
-see [#hideUnitInfo](#hide...)
+see [#hideUnitInfo](#hide)
 
 #### unloadInCombat
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): default true
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): default true
 
 ```
 unloadInCombat = false;
@@ -3611,7 +3609,7 @@ see <#rotL/R>
 
 #### vehicleClass
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default Value= "Objects"
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default Value= "Objects"
 
 Used for Mission Editor basic category selection
 
@@ -3626,7 +3624,7 @@ Related TokenNames
 
 #### vehicleClass[]
 
-String [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+String [Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 vehicleClass[] = { "Men", "Car", "Armored", "Air", "Support", "Camera", "Objects", "Ammo", "Sounds", "Mines" };
@@ -3634,7 +3632,7 @@ vehicleClass[] = { "Men", "Car", "Armored", "Air", "Support", "Camera", "Objects
 
 #### view...Shadow
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"):
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes):
 
 ```
 viewCargoShadow = true;
@@ -3643,7 +3641,7 @@ viewGunnerShadow = true;
 
 #### viewDriverInExternal
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): default false
 
 ```
 viewDriverInExternal = true;	// Show the driver in third person view
@@ -3651,7 +3649,7 @@ viewDriverInExternal = true;	// Show the driver in third person view
 
 #### viewGunnerInExternal
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): default false
 
 ```
 viewGunnerInExternal = true;	// for some turrets and M113
@@ -3661,7 +3659,7 @@ viewGunnerInExternal = true;	// for some turrets and M113
 
 #### ...WaterEffect
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Defines the effect that will be spawned at the position of the LandContact points when vehicle is in/on the water.
 
@@ -3674,7 +3672,7 @@ see <#...DustEffect>
 
 #### weapon
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 weapon = "M197";
@@ -3684,7 +3682,7 @@ Selects a weapon from the CfgWeapons class
 
 #### weapons
 
-Variable String [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): default {};
+Variable String [Array](TokenNameValueTypes#arrays-tokennamevaluetypes): default {};
 
 Weapons and Magazines contain individual description of what a 'vehicle' IS carrying.
 
@@ -3702,7 +3700,7 @@ The names M21, Carhorn etc are external references to the cfgWeapons / cfgMagazi
 
 #### weaponsGroup
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 The weapons grouping for a vehicle, determined by enumerated weapon category definitions.
 
@@ -3726,7 +3724,7 @@ weaponsGroup4 = WEAPONGROUP_BOMBS + WEAPONGROUP_SPECIAL;								// Adds Bombs an
 
 #### weaponSlots
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 Weaponslots apply to man class (soldier, civilian, etc)
 
@@ -3747,7 +3745,7 @@ weaponSlots = 1 + 4 + 8 * 256 + 2 * 4096 + 2 + 4 * 16;	// medics
 
 #### wheelCircumference
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes") Default 2.513 meters
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes) Default 2.513 meters
 
 ```
 wheelCircumference = 8;	// tractor
@@ -3755,7 +3753,7 @@ wheelCircumference = 8;	// tractor
 
 #### wounds
 
-string [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"):
+string [Array](TokenNameValueTypes#arrays-tokennamevaluetypes):
 
 ```
 wounds[] = { "xicht_a.paa", "xicht_a_zranen", ... };

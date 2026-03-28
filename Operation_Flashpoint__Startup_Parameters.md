@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 
 Note that the following items are startup parameters for use only with the original Operation Flashpoint game series for the PC. These parameters can be configured by creating a new shortcut on your desktop and then adding the appropriate option.

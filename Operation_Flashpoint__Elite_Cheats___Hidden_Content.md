@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Operation Flashpoint: Elite Cheats & Hidden Content](index "Operation Flashpoint: Elite Cheats & Hidden Content"))  
 
 Category: [Operation Flashpoint: Elite](offline_stub "Category:Operation Flashpoint: Elite")

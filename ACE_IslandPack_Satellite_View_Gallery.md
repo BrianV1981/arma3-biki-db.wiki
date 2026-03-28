@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 <http://public.acemod.net/download/aceip/ACEIP_Satellite_View_Gallery/p001.jpg>
 
 <http://public.acemod.net/download/aceip/ACEIP_Satellite_View_Gallery/p002.jpg>

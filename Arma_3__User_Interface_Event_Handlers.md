@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: User Interface Event Handlers](index "Arma 3: User Interface Event Handlers"))  
 
 Categories: [Event Handlers](offline_stub "Category:Event Handlers")[GUI Topics](offline_stub "Category:GUI Topics")
@@ -26,7 +24,7 @@ onButtonClick = "_this spawn { ctrlDelete (_this select 0); systemChat 'Bye bye 
 
 * **Use on:** Display, Control
 * **Fired on:** Fires when UI container is created, but no action is taken. The onLoad event for display fires **after** the onLoad events for all controls it contains are fired.
-* **Returns:** Display or control, for controls it also returns the control's config (since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")).
+* **Returns:** Display or control, for controls it also returns the control's config (since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")).
 
 <params> ["_displayOrControl", ["_config", <configNull>]];
 
@@ -63,7 +61,7 @@ Code or function should be [called](call "call"), otherwise controls might be de
 
 <params> ["_display", "_closedChildDisplay", "_exitCode"];
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 #### onCommitted
 
@@ -73,7 +71,7 @@ Code or function should be [called](call "call"), otherwise controls might be de
 
 <params> ["_control", "_animType", "_animTime"];
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 #### onEditChanged
 
@@ -94,7 +92,7 @@ Code or function should be [called](call "call"), otherwise controls might be de
 ⓘ
 
 The onMouseEnter event only fires on enabled buttons (see [ctrlEnable](ctrlEnable "ctrlEnable")).  
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") This event handler type seems to only work on controls that can be interacted with. For example buttons, listboxes and so on.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") This event handler type seems to only work on controls that can be interacted with. For example buttons, listboxes and so on.
 
 #### onMouseExit
 
@@ -106,7 +104,7 @@ The onMouseEnter event only fires on enabled buttons (see [ctrlEnable](ctrlEnabl
 
 ⓘ
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") This event handler type seems to only work on controls that can be interacted with. For example buttons, listboxes and so on.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") This event handler type seems to only work on controls that can be interacted with. For example buttons, listboxes and so on.
 
 #### onSetFocus
 
@@ -137,7 +135,7 @@ This feature has yet to be implemented.
 #### onKeyDown
 
 * **Use on:** Display, Control
-* **Fired on:** Pressing any keyboard key. Fired before the [onKeyUp](#onKeyUp) event.
+* **Fired on:** Pressing any keyboard key. Fired before the [onKeyUp](#onkeyup) event.
 * **Returns:** Returns the display or control, the [keyboard code](DIK_KeyCodes "DIK KeyCodes") and the state of `⇧ Shift`, `Ctrl` and `Alt`.
 
 <params> ["_displayOrControl", "_key", "_shift", "_ctrl", "_alt"];
@@ -156,7 +154,7 @@ Pressing and holding key triggers 'autorepeat' action on Windows, which in turn 
 #### onKeyUp
 
 * **Use on:** Display, Control
-* **Fired on:** Releasing any keyboard key. Fired after the [onKeyDown](#onKeyDown) event.
+* **Fired on:** Releasing any keyboard key. Fired after the [onKeyDown](#onkeydown) event.
 * **Returns:** Returns the display or control, the [keyboard code](DIK_KeyCodes "DIK KeyCodes") and the state of `⇧ Shift`, `Ctrl` and `Alt`.
 
 <params> ["_displayOrControl", "_key", "_shift", "_ctrl", "_alt"];
@@ -188,7 +186,7 @@ Pressing and holding key triggers 'autorepeat' action on Windows, which in turn 
 #### onMouseButtonDown
 
 * **Use on:** Display, Control
-* **Fired on:** Pressing a mouse button. Followed by the [onMouseButtonUp](#onMouseButtonUp) event.
+* **Fired on:** Pressing a mouse button. Followed by the [onMouseButtonUp](#onmousebuttonup) event.
 * **Returns:** Returns the display or control, the pressed button, the x and y coordinates and the state of `⇧ Shift`, `Ctrl` and `Alt`.
 
 <params> ["_displayOrControl", "_button", "_xPos", "_yPos", "_shift", "_ctrl", "_alt"];
@@ -196,7 +194,7 @@ Pressing and holding key triggers 'autorepeat' action on Windows, which in turn 
 #### onMouseButtonUp
 
 * **Use on:** Display, Control
-* **Fired on:** Releasing a mouse button. Follows the [onMouseButtonDown](#onMouseButtonDown) event.
+* **Fired on:** Releasing a mouse button. Follows the [onMouseButtonDown](#onmousebuttondown) event.
 * **Returns:** Returns the display or control, the pressed button, the x and y coordinates and the state of `⇧ Shift`, `Ctrl` and `Alt`.
 
 <params> ["_displayOrControl", "_button", "_xPos", "_yPos", "_shift", "_ctrl", "_alt"];
@@ -289,7 +287,7 @@ Pressing and holding key triggers 'autorepeat' action on Windows, which in turn 
 
 <params> ["_control"];
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### onButtonDblClick
 
@@ -328,7 +326,7 @@ This EH will fire even if no new selection was made and the user clicked on exis
 
 ⓘ
 
-Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.11") [2.11](offline_stub "Category:Introduced with Arma 3 version 2.11 (page does not exist)") controls with the LB_MULTI style pass an additional _lbSelection parameter to the EH script (see [lbCurSel](lbCurSel "lbCurSel"), [lbSelection](lbSelection "lbSelection")).
+Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.11") [2.11](offline_stub "Category:Introduced with Arma 3 version 2.11 (page does not exist)") controls with the LB_MULTI style pass an additional _lbSelection parameter to the EH script (see [lbCurSel](lbCurSel "lbCurSel"), [lbSelection](lbSelection "lbSelection")).
 
 * **Returns:** Returns the control and the selected element index.
 
@@ -449,7 +447,7 @@ Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.pn
 
 <params> ["_control"];
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 
 #### onTreeFilterUpdated
 
@@ -461,7 +459,7 @@ Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.pn
 
 ### Checkbox Events
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### onChecked
 
@@ -473,7 +471,7 @@ Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.pn
 
 This feature has yet to be implemented.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### onCheckedChanged
 
@@ -535,7 +533,7 @@ This feature has yet to be implemented.
 
 #### onDraw
 
-* **Use on:** Map, Display (only on [UIOnTexture](Procedural_Textures#UI_On_Texture "Procedural Textures") Display [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12"))
+* **Use on:** Map, Display (only on [UIOnTexture](Procedural_Textures#ui-on-texture-procedural-textures) Display [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12"))
 * **Fired on:** Fires when the map is drawn or the UI On Texture Display received a [draw request](displayUpdate "displayUpdate") (can occur more than once per second).
 * **Returns:** Returns the map control.
 
@@ -545,7 +543,7 @@ This event handler gets destroyed when the mission it was executed in ends.
 
 <params> ["_controlOrDisplay"];
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56") [1.56](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56") [1.56](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.56")
 
 #### onVideoStopped
 
@@ -565,8 +563,8 @@ The Event Handlers receive parameters through the [magic variable](Magic_Variabl
 
 ## Scope
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00") In Armed Assault, most control-specific events ONLY work for controls and never for displays. The two exceptions being: onKeyDown and onKeyUp.  
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00") Since Arma 2, most control-specific events work for both displays and controls.
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00") In Armed Assault, most control-specific events ONLY work for controls and never for displays. The two exceptions being: onKeyDown and onKeyUp.  
+[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00") Since Arma 2, most control-specific events work for both displays and controls.
 
 ## Defining Events
 

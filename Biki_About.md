@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Biki:About](index "Biki:About"))  
 
 Category: [Community Wiki](offline_stub "Category:Community Wiki")
 
-[![bohemia interactive logo black.png](/wikidata/images/thumb/b/b9/bohemia_interactive_logo_black.png/360px-bohemia_interactive_logo_black.png)](offline_stub)
+[![bohemia interactive logo black.png](_wikidata_images_thumb_b_b9_bohemia_interactive_logo_black.png_360px-bohemia_interactive_logo_black.png)](offline_stub)
 
 ## About the Community Wiki
 

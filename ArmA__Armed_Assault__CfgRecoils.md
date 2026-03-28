@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 For the Arma 3 version of this page, see [Arma 3: CfgRecoils](Arma_3__CfgRecoils "Arma 3: CfgRecoils").
 

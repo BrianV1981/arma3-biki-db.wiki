@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Sniping-Jack](offline_stub "User:Sniping-Jack")(Redirected from [Sniping-Jack's Sandbox](index "Sniping-Jack's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

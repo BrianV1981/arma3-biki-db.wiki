@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## DCEnemyDetected (0)
 
 The first enemy detected.

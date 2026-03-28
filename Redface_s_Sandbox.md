@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Redface](offline_stub "User:Redface")(Redirected from [Redface's Sandbox](index "Redface's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

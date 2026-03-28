@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2](offline_stub "Category:Arma 2")
 
 Help [BI](BI "BI") to get ideas for **Arma 2** by contributing to this wish list! Before you begin editing, read over the **Make A Wish** section. Its very important to provide accurate detail in posting your wish.
@@ -351,7 +349,7 @@ Some required Event Handlers:
 
 * **Collision** eventhandler, added to hitObjectA: [[hitObjectA, hitPartA, damageObjectA, hitVelocityA], [hitObjectB, hitPartB, damageObjectB, hitVelocityB]]. [zGuba](offline_stub "User:ZGuba") 22:12, 18 June 2008 (CEST)
 
-* **[Killed](Armed_Assault__EventHandlers_List#Killed "Armed Assault: EventHandlers List")** eventhandler should include the [sides](Side "Side") of the unit & killer.
+* **[Killed](Armed_Assault__EventHandlers_List#killed-armed-assault-eventhandlers-list)** eventhandler should include the [sides](Side "Side") of the unit & killer.
   + If one or both are dead, you cannot reliably determine their true side. Even looking up their class side can be inaccurate in advanced cases, (like mixed joins).
   + Another solution would be to provide a new **unitSide <_unit>** command to return the original starting side of the unit, which would work similarly to the [playerSide](playerSide "playerSide") command. [Dr Eyeball](offline_stub "User:Dr Eyeball") 06:11, 11 March 2009 (CET)
 

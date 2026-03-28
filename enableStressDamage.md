@@ -1,17 +1,15 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Toggles stress damage in  [Advanced Flight Model](Description.ext#forceRotorLibSimulation "Description.ext"), which otherwise could be manually toggles in game setting: Options > Game > Helicopter Flight Model > Advanced > Stress Damage.
+:   Toggles stress damage in  [Advanced Flight Model](Description.ext#forcerotorlibsimulation-descriptionext), which otherwise could be manually toggles in game setting: Options > Game > Helicopter Flight Model > Advanced > Stress Damage.
 
-    [![Advanced Helicopter Flight Model](/wikidata/images/thumb/8/85/BIS_Helicopter_DLC_Icon_v2.png/35px-BIS_Helicopter_DLC_Icon_v2.png)](Arma_3__Advanced_Helicopter_Flight_Model "Advanced Helicopter Flight Model")
+    [![Advanced Helicopter Flight Model](_wikidata_images_thumb_8_85_BIS_Helicopter_DLC_Icon_v2.png_35px-BIS_Helicopter_DLC_Icon_v2.png)](Arma_3__Advanced_Helicopter_Flight_Model "Advanced Helicopter Flight Model")
 
     For this command to have any effect, the [Advanced Flight Model](Arma_3__Advanced_Helicopter_Flight_Model "Arma 3: Advanced Helicopter Flight Model") (AFM) has to be enabled. AFM status can be checked with [difficultyEnabledRTD](difficultyEnabledRTD "difficultyEnabledRTD").
 
@@ -37,7 +35,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [forceRotorLibSimulation](Description.ext#forceRotorLibSimulation "Description.ext") [difficultyEnabledRTD](difficultyEnabledRTD "difficultyEnabledRTD") [isStressDamageEnabled](isStressDamageEnabled "isStressDamageEnabled")
+:   [forceRotorLibSimulation](Description.ext#forcerotorlibsimulation-descriptionext) [difficultyEnabledRTD](difficultyEnabledRTD "difficultyEnabledRTD") [isStressDamageEnabled](isStressDamageEnabled "isStressDamageEnabled")
 
 ### Notes
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [CrashDome](offline_stub "User:CrashDome")(Redirected from [CrashDome's Sandbox](index "CrashDome's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

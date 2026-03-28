@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [XSparky's Sandbox](index "XSparky's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

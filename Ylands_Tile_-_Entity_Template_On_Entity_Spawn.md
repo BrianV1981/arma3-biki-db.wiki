@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity Template On Entity Spawn](index "Ylands Tile - Entity Template On Entity Spawn"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Entity Spawn
 
-[![YlandsTile-234.png](/wikidata/images/a/a1/YlandsTile-234.png)](offline_stub)
+[![YlandsTile-234.png](_wikidata_images_a_a1_YlandsTile-234.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when **entity** is **spawned** from **Entity Template**.
 
 ## On Entity Spawn
 
-[![YlandsTile-913.png](/wikidata/images/0/04/YlandsTile-913.png)](offline_stub)
+[![YlandsTile-913.png](_wikidata_images_0_04_YlandsTile-913.png)](offline_stub)
 
 ### Availability
 

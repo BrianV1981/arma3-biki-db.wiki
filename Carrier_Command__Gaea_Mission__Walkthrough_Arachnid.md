@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Carrier Command: Gaea Mission: Walkthrough](offline_stub "Category:Carrier Command: Gaea Mission: Walkthrough")
 
 This is the second island visited in the Tutorial campaign

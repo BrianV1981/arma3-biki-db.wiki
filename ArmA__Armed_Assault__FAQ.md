@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2: Troubleshooting](offline_stub "Category:Arma 2: Troubleshooting")[ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")
 
 **Editors Note:** This list needs to be broken into smaller sections. I plunked the information from the forum in here and did a quick format job on it. Further information is welcomed. [hoz](offline_stub "User:Hoz")

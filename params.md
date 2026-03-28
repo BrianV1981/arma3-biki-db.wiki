@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Parses input argument into array of [private](private "private") variables. When used without argument, as shown in main syntax, internal variable [_this](Magic_Variables#this "Magic Variables"), which is usually available inside functions and event handlers, is used as argument.  
+:   Parses input argument into array of [private](private "private") variables. When used without argument, as shown in main syntax, internal variable [_this](Magic_Variables#this-magic-variables), which is usually available inside functions and event handlers, is used as argument.  
       
     In addition to simple parsing directly into variables, input can be tested in case it is undefined, of the wrong type or of the wrong size (if array) and substituted if necessary with default values. Since Arma 3 v1.54, onscreen errors are displayed for when the input is of the wrong type or size.
 
@@ -192,7 +190,7 @@ See also:
 
 [7erra](offline_stub "User:7erra") - [c](offline_stub "Special:Contributions/7erra")
 :   Posted on Jul 04, 2019 - 16:54 (UTC)
-:   It is valid to redefine the [_this](Magic_Variables#this "Magic Variables") variable and use params again like this:
+:   It is valid to redefine the [_this](Magic_Variables#this-magic-variables) variable and use params again like this:
 
     [1, 2, [3, 4]] <call> {
     params ["_one", "_two", "_this"];

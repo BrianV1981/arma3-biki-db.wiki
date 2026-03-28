@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: Respawn: New Respawn Screen](index "Arma 3: Respawn: New Respawn Screen"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-* [![Respawn screen](/wikidata/images/thumb/4/46/A3_RespawnScreen.jpg/534px-A3_RespawnScreen.jpg)](offline_stub "Respawn screen")
+* [![Respawn screen](_wikidata_images_thumb_4_46_A3_RespawnScreen.jpg_534px-A3_RespawnScreen.jpg)](offline_stub "Respawn screen")
 
   Respawn screen
-* [![Respawn settings in Eden Editor](/wikidata/images/thumb/9/9a/A3_EdenEditor_Respawn.jpg/534px-A3_EdenEditor_Respawn.jpg)](offline_stub "Respawn settings in Eden Editor")
+* [![Respawn settings in Eden Editor](_wikidata_images_thumb_9_9a_A3_EdenEditor_Respawn.jpg_534px-A3_EdenEditor_Respawn.jpg)](offline_stub "Respawn settings in Eden Editor")
 
   Respawn settings in [Eden Editor](offline_stub "Category:Eden Editor")
 
@@ -119,8 +117,8 @@ respawnTemplates[] = { "MenuPosition", "Spectator" };
 | **TicketsSpawn** | ? |  |
 | **Counter** | Show a simple respawn countdown. |  |
 | **EndMission** | Automatically fail the mission once all players are dead (for NONE, BIRD, GROUP and SIDE respawn types) or when all respawn tickets are exceeded (for INSTANT and BASE respawn types with *Tickets* template) |  |
-| **MenuPosition** | Lets players select from available respawn positions defined either by *respawn markers*, see [Respawn Types](#Respawn_Types), by [BIS_fnc_addRespawnPosition](BIS_fnc_addRespawnPosition "BIS fnc addRespawnPosition") function or by the *Respawn Position* module. A new screen was released with [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") and brings new functionalities together with a new design. **Item disabling**   * Respawn positions can be disabled automatically (e.g., unit used as respawn point is dead) or manually by calling [BIS_fnc_showRespawnMenuDisableItem](BIS_fnc_showRespawnMenuDisableItem "BIS fnc showRespawnMenuDisableItem") | [A3 respawnSelectPosition.jpg](offline_stub) |
-| **MenuInventory** | Lets players pick a respawn loadout defined in [CfgRespawnInventory](Description.ext#CfgRespawnInventory "Description.ext"). Loadouts can be added using [BIS_fnc_addRespawnInventory](BIS_fnc_addRespawnInventory "BIS fnc addRespawnInventory") function. A new screen was released with [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") and brings new functionalities together with a new design.  **Role selection**   * Respawn inventories are sorted in to Roles which can be defined in [CfgRoles](#Loadouts_and_Roles).   **Item disabling**   * Roles and loadouts can be disabled. This can happen automatically (e.g., Role/loadout limit was reached) or can be manually by calling [BIS_fnc_showRespawnMenuDisableItem](BIS_fnc_showRespawnMenuDisableItem "BIS fnc showRespawnMenuDisableItem").   **Limits**   * Roles and loadouts can be limited. This way only limited number of player can use given role/loadout in a mission. For details on how to do that see [BIS_fnc_addRespawnInventory](BIS_fnc_addRespawnInventory "BIS fnc addRespawnInventory"). | [A3 respawnSelectInventory.jpg](offline_stub) |
+| **MenuPosition** | Lets players select from available respawn positions defined either by *respawn markers*, see [Respawn Types](#respawn-types), by [BIS_fnc_addRespawnPosition](BIS_fnc_addRespawnPosition "BIS fnc addRespawnPosition") function or by the *Respawn Position* module. A new screen was released with [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") and brings new functionalities together with a new design. **Item disabling**   * Respawn positions can be disabled automatically (e.g., unit used as respawn point is dead) or manually by calling [BIS_fnc_showRespawnMenuDisableItem](BIS_fnc_showRespawnMenuDisableItem "BIS fnc showRespawnMenuDisableItem") | [A3 respawnSelectPosition.jpg](offline_stub) |
+| **MenuInventory** | Lets players pick a respawn loadout defined in [CfgRespawnInventory](Description.ext#cfgrespawninventory-descriptionext). Loadouts can be added using [BIS_fnc_addRespawnInventory](BIS_fnc_addRespawnInventory "BIS fnc addRespawnInventory") function. A new screen was released with [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") and brings new functionalities together with a new design.  **Role selection**   * Respawn inventories are sorted in to Roles which can be defined in [CfgRoles](#loadouts-and-roles).   **Item disabling**   * Roles and loadouts can be disabled. This can happen automatically (e.g., Role/loadout limit was reached) or can be manually by calling [BIS_fnc_showRespawnMenuDisableItem](BIS_fnc_showRespawnMenuDisableItem "BIS fnc showRespawnMenuDisableItem").   **Limits**   * Roles and loadouts can be limited. This way only limited number of player can use given role/loadout in a mission. For details on how to do that see [BIS_fnc_addRespawnInventory](BIS_fnc_addRespawnInventory "BIS fnc addRespawnInventory"). | [A3 respawnSelectInventory.jpg](offline_stub) |
 
 **Options shared by *MenuInventory* and *MenuPosition***  
 Both templates feature a similar respawn UI and therefore share the following options:
@@ -340,7 +338,7 @@ Loadouts are only available after they were added with the [BIS_fnc_addRespawnIn
 
 In order to let players respawn with the gear with which they started the mission, create an [initPlayerLocal.sqf](Event_Scripts "Event Scripts") file in the mission directory (if it does not exist already) and add the following code:
 
-[initPlayerLocal.sqf](Event_Scripts#initPlayerLocal.sqf "Event Scripts")
+[initPlayerLocal.sqf](Event_Scripts#initplayerlocalsqf-event-scripts)
 
 <player> <setVariable> ["TAG_StartLoadout", <getUnitLoadout> <player>];
 <player> <addEventHandler> ["Respawn", { <private> _loadout [=](a___b) <player> <getVariable> "TAG_StartLoadout"; <if> ([!](__a)<isNil> "_loadout") <then> { <player> <setUnitLoadout> _loadout; }; }];
@@ -349,7 +347,7 @@ In order to let players respawn with the gear with which they started the missio
 
 The following code makes the player respawn with the loadout they had on death:
 
-[initPlayerLocal.sqf](Event_Scripts#initPlayerLocal.sqf "Event Scripts")
+[initPlayerLocal.sqf](Event_Scripts#initplayerlocalsqf-event-scripts)
 
 <player> <addEventHandler> ["Killed", { <player> <setVariable> ["TAG_DeathLoadout", <getUnitLoadout> <player>]; }];
 <player> <addEventHandler> ["Respawn", { <private> _loadout [=](a___b) <player> <getVariable> "TAG_DeathLoadout"; <if> ([!](__a)<isNil> "_loadout") <then> { <player> <setUnitLoadout> _loadout; }; }];

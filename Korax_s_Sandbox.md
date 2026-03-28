@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Korax](offline_stub "User:Korax")(Redirected from [Korax's Sandbox](index "Korax's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

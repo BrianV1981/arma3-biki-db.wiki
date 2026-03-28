@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [MaHuJa](offline_stub "User:MaHuJa")(Redirected from [MaHuJa's Sandbox](index "MaHuJa's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

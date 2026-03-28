@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Mystery Ylands](index "Mystery Ylands"))
 
 Mystery Ylands are special locations with a hidden adventure that can be found while Exploring the world of Ylands.

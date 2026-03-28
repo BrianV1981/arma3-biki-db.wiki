@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [EMSI](offline_stub "User:EMSI")(Redirected from [EMSI's Sandbox](index "EMSI's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On bow charge](index "Ylands Tile - On bow charge"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Bow Charge Start
 
-[![YlandsTile-812.png](/wikidata/images/f/f6/YlandsTile-812.png)](offline_stub)
+[![YlandsTile-812.png](_wikidata_images_f_f6_YlandsTile-812.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when a **player** starts **drawing** a bow for a **charged attack**.
 
 ## On Bow Charge Start
 
-[![YlandsTile-813.png](/wikidata/images/b/b2/YlandsTile-813.png)](offline_stub)
+[![YlandsTile-813.png](_wikidata_images_b_b2_YlandsTile-813.png)](offline_stub)
 
 ### Availability
 

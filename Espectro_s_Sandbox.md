@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Espectro](offline_stub "User:Espectro")(Redirected from [Espectro's Sandbox](index "Espectro's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

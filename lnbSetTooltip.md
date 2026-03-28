@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
 Hover & click on the images for description
 
@@ -13,9 +11,9 @@ Description:
 
     By default, tooltips are added for all columns no matter what column index is provided.
 
-    This behaviour can be overwritten since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") by setting the control's property tooltipPerColumn to [true](true "true").
+    This behaviour can be overwritten since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") by setting the control's property tooltipPerColumn to [true](true "true").
 
-    See [CT_LISTNBOX documentation](CT_LISTNBOX#tooltipPerColumn "CT LISTNBOX").
+    See [CT_LISTNBOX documentation](CT_LISTNBOX#tooltippercolumn-ct-listnbox).
 
 Groups:
 :   [GUI Control - ListNBox](offline_stub "Category:Command Group: GUI Control - ListNBox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
 | German Armed Forces | |

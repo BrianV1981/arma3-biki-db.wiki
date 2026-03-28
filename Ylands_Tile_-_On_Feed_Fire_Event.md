@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Feed Fire Event](index "Ylands Tile - On Feed Fire Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

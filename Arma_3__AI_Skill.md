@@ -1,26 +1,24 @@
-From Bohemia Interactive Community
-
 Category: [AI](offline_stub "Category:AI")
 
 ⓘ
 
 Some information on this page were not confirmed by Bohemia Interactive!
 
-[![](/wikidata/images/thumb/a/a5/AI_skill_and_level.png/300px-AI_skill_and_level.png)](offline_stub)
+[![](_wikidata_images_thumb_a_a5_AI_skill_and_level.png_300px-AI_skill_and_level.png)](offline_stub)
 
 AI skill/level/final skill
 
 ## AI Skill
 
-The AI is characterized by a set of [sub-skills](#Sub-Skills).
-The [final AI skill](skillFinal "skillFinal") is unfluenced by [several factors](#Changing_AI_Skill).
+The AI is characterized by a set of [sub-skills](#sub-skills).
+The [final AI skill](skillFinal "skillFinal") is unfluenced by [several factors](#changing-ai-skill).
 Additionally each sub-skill is then interpolated with the values set in CfgAISkill.
 
 ## Changing AI Skill
 
 ### Players
 
-[![](/wikidata/images/thumb/e/e8/A3_AISkill_Options.jpg/300px-A3_AISkill_Options.jpg)](offline_stub)
+[![](_wikidata_images_thumb_e_e8_A3_AISkill_Options.jpg_300px-A3_AISkill_Options.jpg)](offline_stub)
 
 Difficulty Menu
 
@@ -34,23 +32,23 @@ Changing the AI difficulty settings during a scenario will have no effect until 
 
 ### Scenario Designers
 
-[![](/wikidata/images/thumb/f/f9/A3_AISkill_EdenEditor.jpg/300px-A3_AISkill_EdenEditor.jpg)](offline_stub)
+[![](_wikidata_images_thumb_f_f9_A3_AISkill_EdenEditor.jpg_300px-A3_AISkill_EdenEditor.jpg)](offline_stub)
 
 Skill setting in [Eden Editor](offline_stub "Category:Eden Editor")
 
 * A scenario designer has four ways to influence the AI skill:
-  + By changing the skill slider in [Eden Editor](Eden_Editor__Object#Attributes "Eden Editor: Object") for each individual unit.
+  + By changing the skill slider in [Eden Editor](Eden_Editor__Object#attributes-eden-editor-object) for each individual unit.
   + By using functions like [BIS_fnc_EXP_camp_setSkill](BIS_fnc_EXP_camp_setSkill "BIS fnc EXP camp setSkill") or [BIS_fnc_EXP_camp_dynamicAISkill](BIS_fnc_EXP_camp_dynamicAISkill "BIS fnc EXP camp dynamicAISkill") to set the skill of multiple AI entities at once.
   + By using commands like [setSkill](setSkill "setSkill").
   + By using the **Set Skill** module which allows to change the skill of AI entities for example when a trigger was activated.
 
 ### Modders
 
-* A modder can influence the AI skill by overwriting [CfgAISkill](#CfgAISkill).
+* A modder can influence the AI skill by overwriting [CfgAISkill](#cfgaiskill).
 
 ### Server Admins
 
-* Server admins can change the AI skill by changing the **aiLevelPreset** config parameter found in server config. See [Arma 3 Server Profile](server.armaprofile#Arma_3 "server.armaprofile") for more information.
+* Server admins can change the AI skill by changing the **aiLevelPreset** config parameter found in server config. See [Arma 3 Server Profile](server.armaprofile#arma-3-serverarmaprofile) for more information.
 
 ## Sub-Skills
 
@@ -71,12 +69,12 @@ Sub-skills are a set of parameters ultimately defining the individual AI unit pe
 
 ## CfgAISkill
 
-CfgAISkill is a set of arrays, related to [Sub-Skills](#Sub-Skills), defining the interpolation curve of each of the sub-skill.
+CfgAISkill is a set of arrays, related to [Sub-Skills](#sub-skills), defining the interpolation curve of each of the sub-skill.
 They can be changed by a mod for example.
 
 ### Example
 
-[![](/wikidata/images/thumb/b/b0/CfgAISkill.jpg/300px-CfgAISkill.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_b0_CfgAISkill.jpg_300px-CfgAISkill.jpg)](offline_stub)
 
 Interpolation with vanilla A3 CfgAISkill
 

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
-[![3den editorPreview.gif](/wikidata/images/f/f8/3den_editorPreview.gif)](offline_stub)
+[![3den editorPreview.gif](_wikidata_images_f_f8_3den_editorPreview.gif)](offline_stub)
 
 ### Picture Production
 
@@ -54,7 +52,7 @@ Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
    This operation can take several minutes. If you wish to cancel it, exit the editor.
 7. Resize all images to 455x256 and save them in **JPG** format.
 8. Move pictures to your addon.
-9. Add [editorPreview](CfgVehicles_Config_Reference#editorPreview "CfgVehicles Config Reference") config property to all your objects. Let it point to a picture which belongs to the object.
+9. Add [editorPreview](CfgVehicles_Config_Reference#editorpreview-cfgvehicles-config-reference) config property to all your objects. Let it point to a picture which belongs to the object.
 
    ```
    class CfgVehicles

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")[ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
 
 | [GER] Global Earth Re-Union  [GER-logo3.png](offline_stub) |
@@ -15,7 +13,7 @@ Categories: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Op
 | Website |
 | <http://www.globalearth.de/> |
 
-[![[GER] Logo](/wikidata/images/b/b7/GER-logo3.png)](offline_stub "[GER] Logo")
+[![[GER] Logo](_wikidata_images_b_b7_GER-logo3.png)](offline_stub "[GER] Logo")
 
 ## About
 

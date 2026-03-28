@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## The Confed Crew
 
 | TCC  [ArmA The Confed Decal.gif](offline_stub) |

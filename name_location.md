@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [name location](index "name location"))
 
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
@@ -45,7 +43,7 @@ Parameters:
 :   location: [Location](Location "Location")
 
 Return Value:
-:   [String](String "String") - the location's *name*. To get its textual value, use [text](text "text") (see [Example 3](#Example_3))
+:   [String](String "String") - the location's *name*. To get its textual value, use [text](text "text") (see [Example 3](#example-3))
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
@@ -81,7 +79,7 @@ Parameters:
 :   scriptHandle: [Script Handle](Script_Handle "Script Handle")
 
 Return Value:
-:   [String](String "String") - The name given to the script via [scriptName](scriptName "scriptName") or the name passed to [spawn](spawn "spawn") when creating a ["Empty Handle"](Script_Handle#Promise_Handles "Script Handle")
+:   [String](String "String") - The name given to the script via [scriptName](scriptName "scriptName") or the name passed to [spawn](spawn "spawn") when creating a ["Empty Handle"](Script_Handle#promise-handles-script-handle)
 
 ### Examples
 
@@ -115,7 +113,7 @@ See also:
 
 [Alef](offline_stub "User:Alef") - [c](offline_stub "Special:Contributions/Alef")
 :   Posted on Apr 14, 2009 - 01:41 (UTC)
-:   Will return Error: No vehicle for [JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") players in [init.sqf](init.sqf "init.sqf"), if no [sleep](sleep "sleep") were performed.
+:   Will return Error: No vehicle for [JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) players in [init.sqf](init.sqf "init.sqf"), if no [sleep](sleep "sleep") were performed.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=name&oldid=373980>"
 

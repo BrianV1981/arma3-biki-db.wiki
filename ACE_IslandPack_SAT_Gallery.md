@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## Download pictures
 
 ## Embedded pictures

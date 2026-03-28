@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character velocity](index "Ylands Tile - Character velocity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Velocity
 
-[![YlandsTile-298-get.png](/wikidata/images/0/03/YlandsTile-298-get.png)](offline_stub)
+[![YlandsTile-298-get.png](_wikidata_images_0_03_YlandsTile-298-get.png)](offline_stub)
 
-[![YlandsTile-298-set.png](/wikidata/images/7/7a/YlandsTile-298-set.png)](offline_stub)
+[![YlandsTile-298-set.png](_wikidata_images_7_7a_YlandsTile-298-set.png)](offline_stub)
 
 ```
 get velocity(): YVector3;

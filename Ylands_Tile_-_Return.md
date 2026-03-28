@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Return](index "Ylands Tile - Return"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Return Value List
 
-[![YlandsTile-327.png](/wikidata/images/6/61/YlandsTile-327.png)](offline_stub)
+[![YlandsTile-327.png](_wikidata_images_6_61_YlandsTile-327.png)](offline_stub)
 
 ### Availability
 

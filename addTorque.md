@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.72") [1.72](offline_stub "Category:Introduced with Arma 3 version 1.72")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![addTorque correct.jpg](/wikidata/images/thumb/3/39/addTorque_correct.jpg/400px-addTorque_correct.jpg)](offline_stub)
+:   [![addTorque correct.jpg](_wikidata_images_thumb_3_39_addTorque_correct.jpg_400px-addTorque_correct.jpg)](offline_stub)
 
     Applies torque (rotation momentum) to the  [center of mass](getCenterOfMass "getCenterOfMass") of the given object. Torque force is defined as vector [x, y, z] applied in world space. If you need to define torque in model space, convert the torque vector first by [vectorModelToWorld](vectorModelToWorld "vectorModelToWorld") or [vectorModelToWorldVisual](vectorModelToWorldVisual "vectorModelToWorldVisual") command. The torque applied as impulse. Diagram below explain which way the object would rotate. For more information see [NVIDIA docs](http://docs.nvidia.com/gameworks/content/gameworkslibrary/physx/apireference/files/classPxRigidBody#acb04ffc816d45afff2d04e93d7446e79)
 

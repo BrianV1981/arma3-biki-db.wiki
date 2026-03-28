@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 [Spearhead 1944](Spearhead_1944 "Spearhead 1944") comes with a custom [Arsenal](Arma_3__Arsenal "Arma 3: Arsenal"). It automatically filters out non WW2 content (based on author tag, modfolder name and cfgPatches class naming).

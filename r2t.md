@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [r2t](index "r2t"))  
 
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Texturing](offline_stub "Category:ArmA: Armed Assault: Texturing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
@@ -133,7 +131,7 @@ Examples:
 
 ⓘ
 
-see [Super shader - Fresnel function](Super_shader#6._Fresnel_function "Super shader").
+see [Super shader - Fresnel function](Super_shader#6-fresnel-function-super-shader).
 
 Example:
 
@@ -236,7 +234,7 @@ Creates a text texture.
 
 * vAlign - from 0(top), 1(center), 2(bottom)
 * hAlign - from 0(left), 1(center), 2(right)
-* fontName - [Available fonts](FXY_File_Format#Arma_3 "FXY File Format")
+* fontName - [Available fonts](FXY_File_Format#arma-3-fxy-file-format)
 * fontSize - number
 * backgroundColor - in format #RRGGBB or #RRGGBBAA
 * textColor - in format #RRGGBB or #RRGGBBAA
@@ -283,7 +281,7 @@ Related commands:
 
 ### UI On Texture Advanced
 
-Same as [UI On Texture](#UI_On_Texture) but has a different way of providing arguments and supports more advanced arguments.
+Same as [UI On Texture](#ui-on-texture) but has a different way of providing arguments and supports more advanced arguments.
 String values can be quoted in " or '. If no whitespace is in the string, quotes are not required.
 
 ```
@@ -313,7 +311,7 @@ Examples:
 
 ### Extension
 
-See [Extensions - Extension_Texture_Source](Extensions#Extension_Texture_Source "Extensions").
+See [Extensions - Extension_Texture_Source](Extensions#extension-texture-source-extensions).
 The texture data is provided by an [Extension](Extensions "Extensions").
 
 ```

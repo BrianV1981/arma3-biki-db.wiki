@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Erentar](offline_stub "User:Erentar")(Redirected from [Erentar/Sandbox](index "Erentar/Sandbox"))
 
 |  |  |  |

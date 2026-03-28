@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Planck](offline_stub "User:Planck")(Redirected from [Planck's Sandbox](index "Planck's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

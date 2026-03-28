@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Disambiguation Pages](Category_Disambiguation_Pages "Category:Disambiguation Pages")
 
-![Disambiguation](/wikidata/images/6/69/Disambig.png "Disambiguation")
+![Disambiguation](_wikidata_images_6_69_Disambig.png "Disambiguation")
 
 This [disambiguation page](Category_Disambiguation_Pages "Category:Disambiguation Pages") lists articles associated with the same title.
 

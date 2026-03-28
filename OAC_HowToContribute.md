@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Banner biki.jpg](/wikidata/images/2/25/Banner_biki.jpg)](offline_stub)
+[![Banner biki.jpg](_wikidata_images_2_25_Banner_biki.jpg)](offline_stub)
 
 # # V. How to contribute
 
@@ -13,10 +11,10 @@ Examples:
 
 Basically any help besides play-testing and development.
 
-Check [contact](OAC_Project#Project_team "OAC:Project") if you feel like contributing!
+Check [contact](OAC_Project#project-team-oacproject) if you feel like contributing!
 
 # Back to OAC Home
 
-[The seven roads to OAC - subpage link overview](OAC_Project#Subpage_link_overview "OAC:Project")
+[The seven roads to OAC - subpage link overview](OAC_Project#subpage-link-overview-oacproject)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=OAC:HowToContribute&oldid=349824>"

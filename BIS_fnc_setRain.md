@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
-
-[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   A helper function for setting [rainParams](rainParams "rainParams") in multiplayer. The call to the function could be placed in [init.sqf](Event_Scripts#init.sqf "Event Scripts") to sync [rainParams](rainParams "rainParams") between all clients and JIP. Alternatively execute on server.
+:   A helper function for setting [rainParams](rainParams "rainParams") in multiplayer. The call to the function could be placed in [init.sqf](Event_Scripts#initsqf-event-scripts) to sync [rainParams](rainParams "rainParams") between all clients and JIP. Alternatively execute on server.
 
 Execution:
 :   [call](call "call")
@@ -23,7 +21,7 @@ Syntax:
 :   rainParams [call](call "call") BIS_fnc_setRain
 
 Parameters:
-:   rainParams: [Array](Array "Array") or [Config](Config "Config") - custom  [RainParticles](Arma_3__CfgWorlds_Config_Reference#class_RainParticles "Arma 3: CfgWorlds Config Reference") params, see [rainParams](rainParams "rainParams"). Use empty array [] or [configNull](configNull "configNull") to reset to default values
+:   rainParams: [Array](Array "Array") or [Config](Config "Config") - custom  [RainParticles](Arma_3__CfgWorlds_Config_Reference#class-rainparticles-arma-3-cfgworlds-config-reference) params, see [rainParams](rainParams "rainParams"). Use empty array [] or [configNull](configNull "configNull") to reset to default values
 
 Return Value:
 :   [Boolean](Boolean "Boolean")

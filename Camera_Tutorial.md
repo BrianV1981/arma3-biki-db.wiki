@@ -1,11 +1,9 @@
-From Bohemia Interactive Community
-
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 
 ## Basics
 
 A cinematic camera is what is commonly known as a "cutscene"; the player's input are dismissed and events happen during the video.  
-A camera is **[local](Multiplayer_Scripting#Locality "Multiplayer Scripting")** to the computer where the script has been called; one player could see a cutscene but still get killed by another player that didn't trigger the video.
+A camera is **[local](Multiplayer_Scripting#locality-multiplayer-scripting)** to the computer where the script has been called; one player could see a cutscene but still get killed by another player that didn't trigger the video.
 
 ## How to
 
@@ -84,13 +82,13 @@ _camera <cameraEffect> ["terminate", "back"];
 
 | [SQF Syntax](SQF_Syntax "SQF Syntax") | [SQS Syntax](SQS_Syntax "SQS Syntax") |
 | --- | --- |
-| <private> _camera [=](a___b) "camera" <camCreate> [0, 0, 0]; _camera <camPrepareTarget> <player>; _camera <camCommitPrepared> 0; // needed for relative position _camera <camPrepareRelPos> [0, -5, 10]; _camera <cameraEffect> ["internal", "back"]; _camera <camCommitPrepared> 0; <waitUntil> { <camCommitted> _camera }; _camera <camPrepareRelPos> [90, 25, 8]; _camera <camCommitPrepared> 5; <waitUntil> { <camCommitted> _camera }; _camera <camPrepareRelPos> [-90, -5, 5]; _camera <camCommitPrepared> 3; <waitUntil> { <camCommitted> _camera }; <sleep> 3; _camera <cameraEffect> ["terminate", "back"]; <camDestroy> _camera; | _camera [=](a___b) "camera" <camCreate> [0, 0, 0] _camera <camSetTarget> <player> _camera <camSetRelPos> [0, -5, 10] _camera <cameraEffect> ["internal", "back"] _camera <camCommit> 0 [@](SQS_Syntax#@)<camCommitted> _camera _camera <camSetRelPos> [90, 25, 8] _camera <camCommit> 5 [@](SQS_Syntax#@)<camCommitted> _camera _camera <camSetRelPos> [-90, -5, 5] _camera <camCommit> 3 [@](SQS_Syntax#@)<camCommitted> _camera [~](SQS_Syntax#Tilde)3 _camera <cameraEffect> ["terminate", "back"] <camDestroy> _camera |
+| <private> _camera [=](a___b) "camera" <camCreate> [0, 0, 0]; _camera <camPrepareTarget> <player>; _camera <camCommitPrepared> 0; // needed for relative position _camera <camPrepareRelPos> [0, -5, 10]; _camera <cameraEffect> ["internal", "back"]; _camera <camCommitPrepared> 0; <waitUntil> { <camCommitted> _camera }; _camera <camPrepareRelPos> [90, 25, 8]; _camera <camCommitPrepared> 5; <waitUntil> { <camCommitted> _camera }; _camera <camPrepareRelPos> [-90, -5, 5]; _camera <camCommitPrepared> 3; <waitUntil> { <camCommitted> _camera }; <sleep> 3; _camera <cameraEffect> ["terminate", "back"]; <camDestroy> _camera; | _camera [=](a___b) "camera" <camCreate> [0, 0, 0] _camera <camSetTarget> <player> _camera <camSetRelPos> [0, -5, 10] _camera <cameraEffect> ["internal", "back"] _camera <camCommit> 0 [@](SQS_Syntax#)<camCommitted> _camera _camera <camSetRelPos> [90, 25, 8] _camera <camCommit> 5 [@](SQS_Syntax#)<camCommitted> _camera _camera <camSetRelPos> [-90, -5, 5] _camera <camCommit> 3 [@](SQS_Syntax#)<camCommitted> _camera [~](SQS_Syntax#tilde)3 _camera <cameraEffect> ["terminate", "back"] <camDestroy> _camera |
 
 ## Picture-in-Picture
 
 ### Create Source
 
-The Picture-in-Picture (PiP) RTT (or R2T, Render to Texture) source can be defined at the [Enter the camera](#Enter_the_camera) step; instead of
+The Picture-in-Picture (PiP) RTT (or R2T, Render to Texture) source can be defined at the [Enter the camera](#enter-the-camera) step; instead of
 
 _camera <cameraEffect> ["internal", "back"];
 

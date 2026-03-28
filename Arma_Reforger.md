@@ -1,10 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Arma Reforger](index "Arma Reforger"))
 
-[![armareforger-logo black.png](/wikidata/images/thumb/6/63/armareforger-logo_black.png/350px-armareforger-logo_black.png)](offline_stub)
+[![armareforger-logo black.png](_wikidata_images_thumb_6_63_armareforger-logo_black.png_350px-armareforger-logo_black.png)](offline_stub)
 
 Early Access: May 17, 2022  
 Released:
@@ -38,10 +36,10 @@ platform for the future, offering a glimpse of things to come.
 
 ### Gallery
 
-* [![armareforger-screenshot 1.jpg](/wikidata/images/thumb/e/e5/armareforger-screenshot_1.jpg/214px-armareforger-screenshot_1.jpg)](offline_stub)
-* [![armareforger-screenshot 2.jpg](/wikidata/images/thumb/9/97/armareforger-screenshot_2.jpg/214px-armareforger-screenshot_2.jpg)](offline_stub)
-* [![armareforger-screenshot 3.jpg](/wikidata/images/thumb/c/c5/armareforger-screenshot_3.jpg/214px-armareforger-screenshot_3.jpg)](offline_stub)
-* [![armareforger-screenshot 4.jpg](/wikidata/images/thumb/e/ea/armareforger-screenshot_4.jpg/214px-armareforger-screenshot_4.jpg)](offline_stub)
+* [![armareforger-screenshot 1.jpg](_wikidata_images_thumb_e_e5_armareforger-screenshot_1.jpg_214px-armareforger-screenshot_1.jpg)](offline_stub)
+* [![armareforger-screenshot 2.jpg](_wikidata_images_thumb_9_97_armareforger-screenshot_2.jpg_214px-armareforger-screenshot_2.jpg)](offline_stub)
+* [![armareforger-screenshot 3.jpg](_wikidata_images_thumb_c_c5_armareforger-screenshot_3.jpg_214px-armareforger-screenshot_3.jpg)](offline_stub)
+* [![armareforger-screenshot 4.jpg](_wikidata_images_thumb_e_ea_armareforger-screenshot_4.jpg_214px-armareforger-screenshot_4.jpg)](offline_stub)
 
 Trailer
 

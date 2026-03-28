@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
 [![A3 Diary v2.jpg](/wikidata/images/thumb/7/7c/A3_Diary_v2.jpg/350px-A3_Diary_v2.jpg)](offline_stub)

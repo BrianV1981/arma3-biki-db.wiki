@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -41,7 +39,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [forceRotorLibSimulation](Description.ext#forceRotorLibSimulation "Description.ext") [Advanced Helicopter Flight Model](Advanced_Helicopter_Flight_Model_in_Arma3 "Advanced Helicopter Flight Model in Arma3") [RotorLib commands](offline_stub "Category:Command Group: RTD") [systemOfUnits](systemOfUnits "systemOfUnits")
+:   [forceRotorLibSimulation](Description.ext#forcerotorlibsimulation-descriptionext) [Advanced Helicopter Flight Model](Advanced_Helicopter_Flight_Model_in_Arma3 "Advanced Helicopter Flight Model in Arma3") [RotorLib commands](offline_stub "Category:Command Group: RTD") [systemOfUnits](systemOfUnits "systemOfUnits")
 
 ### Notes
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")[CfgWeapons](offline_stub "Category:CfgWeapons")
 
 ⓘ
@@ -11,7 +9,7 @@ Because it appears that the South Sahrani army use 'west' equipment a separate s
 
 ### Personal Weapons
 
-| Weapon Classname | Muzzle Classname(s) | Magazine Classname(s) | Ammo Classname(s) | [Hit](CfgAmmo_Config_Reference#hit "CfgAmmo Config Reference") Damage | Sights leveling |
+| Weapon Classname | Muzzle Classname(s) | Magazine Classname(s) | Ammo Classname(s) | [Hit](CfgAmmo_Config_Reference#hit-cfgammo-config-reference) Damage | Sights leveling |
 | --- | --- | --- | --- | --- | --- |
 | [M16A2](https://en.wikipedia.org/wiki/M16A2) | M16A2 | 30Rnd_556x45_Stanag 20Rnd_556x45_Stanag 30Rnd_556x45_StanagSD | B_556x45_Ball B_556x45_Ball B_556x45_SD | 8 8 8 | 300 |
 | M16A2GL | M16Muzzle    M203Muzzle | 30Rnd_556x45_Stanag 20Rnd_556x45_Stanag 30Rnd_556x45_StanagSD  FlareWhite_M203 FlareGreen_M203 FlareRed_M203 FlareYellow_M203 1Rnd_HE_M203 | B_556x45_Ball B_556x45_Ball B_556x45_SD  F_40mm_White F_40mm_Green F_40mm_Red F_40mm_Yellow G_40mm_HE | 8 8 8  - - - - 12 | 300 |
@@ -45,7 +43,7 @@ Because it appears that the South Sahrani army use 'west' equipment a separate s
 
 ### Personal Weapons
 
-| Weapon Classname | Muzzle Classname(s) | Magazine Classname(s) | Ammo Classname(s) | [Hit](CfgAmmo_Config_Reference#hit "CfgAmmo Config Reference") Damage | Sights leveling |
+| Weapon Classname | Muzzle Classname(s) | Magazine Classname(s) | Ammo Classname(s) | [Hit](CfgAmmo_Config_Reference#hit-cfgammo-config-reference) Damage | Sights leveling |
 | --- | --- | --- | --- | --- | --- |
 | [AK74](https://en.wikipedia.org/wiki/AK74) | AK74 | 30Rnd_545x39_AK | B_545x39_Ball | 8 | 300 |
 | AK74GL | AK74Muzzle  GP25Muzzle | 30Rnd_545x39_AK  FlareWhite_GP25 FlareGreen_GP25 FlareRed_GP25 FlareYellow_GP25 1Rnd_HE_GP25 | B_545x39_Ball  F_40mm_White F_40mm_Green F_40mm_Red F_40mm_Yellow G_30mm_HE | 8  - - - - 13 | 300 |
@@ -62,7 +60,7 @@ Because it appears that the South Sahrani army use 'west' equipment a separate s
 
 ### Queen's Gambit exclusive
 
-| Weapon Classname | Muzzle Classname(s) | Magazine Classname(s) | Ammo Classname(s) | [Hit](CfgAmmo_Config_Reference#hit "CfgAmmo Config Reference") Damage | Sights leveling |
+| Weapon Classname | Muzzle Classname(s) | Magazine Classname(s) | Ammo Classname(s) | [Hit](CfgAmmo_Config_Reference#hit-cfgammo-config-reference) Damage | Sights leveling |
 | --- | --- | --- | --- | --- | --- |
 | 6G30 | 6G30 | 6Rnd_HE_6G30 | G_40mm_HE_6G30 | 15 | - |
 
@@ -70,7 +68,7 @@ Because it appears that the South Sahrani army use 'west' equipment a separate s
 
 ### Personal Weapons
 
-| Weapon Classname | Muzzle Classname(s) | Magazine Classname(s) | Ammo Classname(s) | [Hit](CfgAmmo_Config_Reference#hit "CfgAmmo Config Reference") Damage |
+| Weapon Classname | Muzzle Classname(s) | Magazine Classname(s) | Ammo Classname(s) | [Hit](CfgAmmo_Config_Reference#hit-cfgammo-config-reference) Damage |
 | --- | --- | --- | --- | --- |
 | Put | PipeBombMuzzle TimeBombMuzzle MineMuzzle MineEMuzzle | PipeBomb TimeBomb Mine MineE | PipeBomb TimeBomb Mine MineE | 1200 1200 1200 1200 |
 | Throw | SmokeShellRedMuzzle SmokeShellGreenMuzzle SmokeShellMuzzle HandGrenadeTimedMuzzle HandGrenadeMuzzle | SmokeShellRed SmokeShellGreen SmokeShell HandGrenadeTimed HandGrenade | SmokeShellRed SmokeShellGreen SmokeShell GrenadeHandTimed GrenadeHand | - - - 20 20 |
@@ -85,7 +83,7 @@ Because it appears that the South Sahrani army use 'west' equipment a separate s
 
 ### Vehicle Weapons
 
-| Weapon Classnames | Magazine Classnames | Ammo Classnames | [Hit](CfgAmmo_Config_Reference#hit "CfgAmmo Config Reference") Damage | Vehicle Classnames |
+| Weapon Classnames | Magazine Classnames | Ammo Classnames | [Hit](CfgAmmo_Config_Reference#hit-cfgammo-config-reference) Damage | Vehicle Classnames |
 | --- | --- | --- | --- | --- |
 | M134 | 2000Rnd_762x51_M134 | B_762x51_Ball | 12 | UH60MG |
 | M134_2 | 2000Rnd_762x51_M134 | B_762x51_Ball | 12 | UH60MG |
@@ -128,7 +126,7 @@ Because it appears that the South Sahrani army use 'west' equipment a separate s
 
 ### Queens Gambit Vehicle Weapons
 
-| Weapon Classnames | Magazine Classnames | Ammo Classnames | [Hit](CfgAmmo_Config_Reference#hit "CfgAmmo Config Reference") Damage | Vehicle Classnames |
+| Weapon Classnames | Magazine Classnames | Ammo Classnames | [Hit](CfgAmmo_Config_Reference#hit-cfgammo-config-reference) Damage | Vehicle Classnames |
 | --- | --- | --- | --- | --- |
 | M134 | 2000Rnd_762x51_M134 | B_762x51_Ball | 12 | UH60MGRACS |
 | M134_2 | 2000Rnd_762x51_M134 | B_762x51_Ball | 12 | UH60MGRACS |

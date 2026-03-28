@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller - get secondary input](index "Ylands Tile - Controller - get secondary input"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

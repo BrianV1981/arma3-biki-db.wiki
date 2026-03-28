@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Data Types](offline_stub "Category:Data Types")
 
 **Object** refers to a building block within a scenario. In general when using this term the author refers to the representation of an object (soldier, house, crate, etc.) that can be manipulated when in the 3D environment via the scripting language. As there is a special representation that is used in the mission editor, one might distinguish between a 'game object' (this article) and an 'editor object' (see [Editor Object](Editor_Object "Editor Object")).

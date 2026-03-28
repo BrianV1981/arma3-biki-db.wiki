@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -21,11 +19,11 @@ Syntax:
 :   [target, maxDistance, minDistance, minHeightAbove, searchCentre] call BIS_fnc_findOverwatch
 
 Parameters:
-:   target: [Position3D](Position#Introduction "Position") - **not** an object
+:   target: [Position3D](Position#introduction-position) - **not** an object
 :   maxDistance: [Number](Number "Number") - (Optional, default 500) maximum distance from target in meters
 :   minDistance: [Number](Number "Number") - (Optional, default 100) minimum distance from target in meters
 :   minHeightAbove: [Number](Number "Number") - (Optional, default 50) minimum height in relation to target in meters
-:   searchCentre: [Position3D](Position#Introduction "Position") - (Optional, default *target*) position to start looking from, if different from target pos
+:   searchCentre: [Position3D](Position#introduction-position) - (Optional, default *target*) position to start looking from, if different from target pos
 
 Return Value:
 :   [Position](Position "Position") - *target* position if no result were found

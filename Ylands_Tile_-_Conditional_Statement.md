@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Conditional Statement](index "Ylands Tile - Conditional Statement"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## If No Else
 
-[![YlandsTile-530.png](/wikidata/images/0/06/YlandsTile-530.png)](offline_stub)
+[![YlandsTile-530.png](_wikidata_images_0_06_YlandsTile-530.png)](offline_stub)
 
 ### Availability
 

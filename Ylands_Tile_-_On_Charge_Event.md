@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Charge Event](index "Ylands Tile - On Charge Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Charge
 
-[![YlandsTile-355.png](/wikidata/images/f/fe/YlandsTile-355.png)](offline_stub)
+[![YlandsTile-355.png](_wikidata_images_f_fe_YlandsTile-355.png)](offline_stub)
 
 ### Availability
 
@@ -24,7 +22,7 @@ Called when **entity** is **charged up** by a player.
 
 ## On Charge
 
-[![YlandsTile-356.png](/wikidata/images/7/78/YlandsTile-356.png)](offline_stub)
+[![YlandsTile-356.png](_wikidata_images_7_78_YlandsTile-356.png)](offline_stub)
 
 ### Availability
 

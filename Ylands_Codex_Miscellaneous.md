@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Miscellaneous](index "Ylands Codex Miscellaneous"))
 
 ##### Screenshots:

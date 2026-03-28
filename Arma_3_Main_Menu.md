@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Main Menu](index "Arma 3 Main Menu"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 [Arma 3 Apex](Arma_3_Apex "Arma 3 Apex") introduces a new main menu defined in the RscDisplayMain ressource.
 
-[![a3 mainMenu.jpg](/wikidata/images/thumb/6/68/a3_mainMenu.jpg/512px-a3_mainMenu.jpg)](offline_stub)
+[![a3 mainMenu.jpg](_wikidata_images_thumb_6_68_a3_mainMenu.jpg_512px-a3_mainMenu.jpg)](offline_stub)
 
 ## World Scene
 
-World scene is a scenario shown behind main menu when a specific terrain is loaded and [-skipIntro](Arma_3__Startup_Parameters#Game_Loading_Speedup "Arma 3: Startup Parameters") is not used.
+World scene is a scenario shown behind main menu when a specific terrain is loaded and [-skipIntro](Arma_3__Startup_Parameters#game-loading-speedup-arma-3-startup-parameters) is not used.
 If you're playing on Altis and leave to main menu, Altis scene will be used.
 
 The scene must be defined in an addon either in the terrain configuration or later by overwriting the existing configurations.

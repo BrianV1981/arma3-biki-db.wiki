@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Editing](index "ArmA: Editing"))  
 
 Category: [ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")

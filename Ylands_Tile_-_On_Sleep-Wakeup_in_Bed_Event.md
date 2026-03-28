@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Sleep-Wakeup in Bed Event](index "Ylands Tile - On Sleep-Wakeup in Bed Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

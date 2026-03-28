@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Interact With Workstation Entity Event](index "Ylands Tile - On Interact With Workstation Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Workstation Interaction
 
-[![YlandsTile-62.png](/wikidata/images/1/13/YlandsTile-62.png)](offline_stub)
+[![YlandsTile-62.png](_wikidata_images_1_13_YlandsTile-62.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called whenever player interacts with a workstation.
 
 ## On Workstation Interaction
 
-[![YlandsTile-374.png](/wikidata/images/e/ef/YlandsTile-374.png)](offline_stub)
+[![YlandsTile-374.png](_wikidata_images_e_ef_YlandsTile-374.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Modal Dialogue On Open-Close](index "Ylands Tile - Modal Dialogue On Open-Close"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

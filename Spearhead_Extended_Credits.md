@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [SPEX - Spearhead Extended](offline_stub "Category:SPEX - Spearhead Extended")
 
 |  |  |

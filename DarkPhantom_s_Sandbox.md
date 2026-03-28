@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [DarkPhantom](offline_stub "User:DarkPhantom")(Redirected from [DarkPhantom's Sandbox](index "DarkPhantom's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

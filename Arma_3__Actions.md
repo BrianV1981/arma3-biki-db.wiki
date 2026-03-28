@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Actions](offline_stub "Category:Actions")
 
 ⓘ
@@ -15,7 +13,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | *unit*: | [Object](Object#Unit "Object"). Can be any occupied [vehicle](Object#Vehicle "Object") or [person](Object#Person "Object") that is not in a vehicle or also a [Game Logic](Game_Logic "Game Logic"). |
+    | *unit*: | [Object](Object#unit-object). Can be any occupied [vehicle](Object#vehicle-object) or [person](Object#person-object) that is not in a vehicle or also a [Game Logic](Game_Logic "Game Logic"). |
     | *"actionType"*: | [String](String "String"). Name of the action, found in the CfgActions class. Not case sensitive. |
     | *parameter(s)*: | Various [data types](Data_Types "Data Types"), dependant on the action used. The number of required parameters depends on the action type. |
 
@@ -305,7 +303,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Instantly moves a person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the primary gunner. If the gunner position is already occupied by another living person or it does not exist, the boarding will fail. Also see [getInTurret](#GetInTurret). |
+    | Description | Instantly moves a person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the primary gunner. If the gunner position is already occupied by another living person or it does not exist, the boarding will fail. Also see [getInTurret](#getinturret). |
     | Syntax | *unit* action ["GetInGunner", *targetVehicle*] |
     |  | Where *unit* is the person to board, and *targetVehicle* is the vehicle to be boarded. |
     | Example | soldierOne <action> ["GetInGunner", mySpotlight]; |
@@ -314,7 +312,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | This action is identical to [getInDriver](#GetInDriver). It instantly moves an person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the driver/pilot. The boarding will fail if the position is already occupied or does not exist. |
+    | Description | This action is identical to [getInDriver](#getindriver). It instantly moves an person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the driver/pilot. The boarding will fail if the position is already occupied or does not exist. |
     | Syntax | *unit* action ["GetInPilot", *targetVehicle*] |
     |  | Where *unit* is the person to board, and *targetVehicle* is the vehicle to be boarded. |
     | Example | pilotOne <action> ["GetInPilot", chopperOne]; |
@@ -323,7 +321,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Instantly moves a person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the specified turret user. If the turret position is already occupied by another living person the boarding will fail. If the turret position does not exist, ArmA may crash. See also [getInGunner](#GetInGunner). |
+    | Description | Instantly moves a person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the specified turret user. If the turret position is already occupied by another living person the boarding will fail. If the turret position does not exist, ArmA may crash. See also [getInGunner](#getingunner). |
     | Syntax | *unit* action ["GetInTurret", *targetVehicle*, *turretArray*] |
     |  | Where *unit* is the person to board, and *targetVehicle* is the vehicle to be boarded, and *turretArray* is an array defining the turret. For example, *[1]* would be a vehicle's second turret, and *[0, 2, 1]* is the second turret of the third turret of the first turret. A vehicle's turret order is defined in it is class CfgVehicles of the Config. |
     | Examples | gunnerTwo <action> ["GetInTurret", myUH60MG, [1]]; |
@@ -333,7 +331,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Causes a person to disembark from a vehicle, without a parachute in the case of aircraft. See also [eject](#Eject). |
+    | Description | Causes a person to disembark from a vehicle, without a parachute in the case of aircraft. See also [eject](#eject). |
     | Syntax | *unit* action ["GetOut", *targetVehicle*] |
     |  | Where *unit* is the person to disembark, and *targetVehicle* is the vehicle to disembark from. |
     | Example | soldierOne <action> ["GetOut", carOne]; |
@@ -405,7 +403,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Causes a person to play an animation as if mounting the top of a ladder, then instantly teleport onto the specified ladder in the specified position. If the person is controlled by AI, they will automatically climb up or down the ladder. If the 2 parameter syntax is used, the person will become stuck in the ladder mounting animation state until the [ladderOff](#ladderOff) action is executed upon them. It may also crash ArmA (pre 1.09). |
+    | Description | Causes a person to play an animation as if mounting the top of a ladder, then instantly teleport onto the specified ladder in the specified position. If the person is controlled by AI, they will automatically climb up or down the ladder. If the 2 parameter syntax is used, the person will become stuck in the ladder mounting animation state until the [ladderOff](#ladderoff) action is executed upon them. It may also crash ArmA (pre 1.09). |
     | Syntax | *unit* action ["LadderDown", *targetObject*] |
     |  | *unit* action ["LadderDown", *targetObject*, *ladderNumber*, *positionNumber*] |
     |  | Where *unit* is any person unit, *targetObject* is an object with a ladder, *ladderNumber* is a number defining the desired ladder, and *positionNumber* is a number defining the desired position. |
@@ -415,7 +413,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Causes a person to play an animation as if mounting the bottom of a ladder, then instantly teleport onto the specified ladder in the specified position. If the person is controlled by AI, they will automatically climb up or down the ladder. If the 2 parameter syntax is used, the person will become stuck in the ladder mounting animation state until the [ladderOff](#ladderOff) action is executed upon them. It may also crash ArmA (pre 1.09). |
+    | Description | Causes a person to play an animation as if mounting the bottom of a ladder, then instantly teleport onto the specified ladder in the specified position. If the person is controlled by AI, they will automatically climb up or down the ladder. If the 2 parameter syntax is used, the person will become stuck in the ladder mounting animation state until the [ladderOff](#ladderoff) action is executed upon them. It may also crash ArmA (pre 1.09). |
     | Syntax | *unit* action ["LadderUp", *targetObject*] **!!!Warning!!! This syntax causes Arma 3 to freeze** |
     |  | *unit* action ["LadderUp", *targetObject*, *ladderNumber*, *positionNumber*] |
     |  | Where *unit* is any person unit, *targetObject* is an object with a ladder, *ladderNumber* is a number defining the desired ladder, and *positionNumber* is a number defining the desired position (0 - bottom, 1 - top). All numbers in between get rounded towards 1 or 0. |
@@ -435,13 +433,13 @@ unit action ["actionType", parameter(s)]
 
 :   |  |
     | --- |
-    | **Description**: This action appears to be identical to [LadderDown](#LadderDown). |
+    | **Description**: This action appears to be identical to [LadderDown](#ladderdown). |
 
 ## LadderOnUp
 
 :   |  |
     | --- |
-    | **Description**: This action appears to be identical to [LadderUp](#LadderUp). |
+    | **Description**: This action appears to be identical to [LadderUp](#ladderup). |
 
 ## Land
 
@@ -483,7 +481,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Turns on the headlights of an empty vehicle. If vehicle is AI-controlled, see notes under the [LightOff](#LightOff) action. |
+    | Description | Turns on the headlights of an empty vehicle. If vehicle is AI-controlled, see notes under the [LightOff](#lightoff) action. |
     | Syntax | *unit* action ["LightOn", *targetVehicle*] |
     |  | Where *unit* is any unit (no action animation is performed) and *targetVehicle* is a vehicle with lights. |
     | Example | <player> <action> ["LightOn", <vehicle> <player>]; |
@@ -507,7 +505,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Locks co-pilot controls, removes [TakeVehicleControl](#TakeVehicleControl) action. [enableCopilot](enableCopilot "enableCopilot") must be set true to function. |
+    | Description | Locks co-pilot controls, removes [TakeVehicleControl](#takevehiclecontrol) action. [enableCopilot](enableCopilot "enableCopilot") must be set true to function. |
     | Syntax | *unit* action ["LockVehicleControl", *vehicle*] |
     |  | Where *unit* is any unit, and *vehicle* is any vehicle with co-pilot controls. |
     | Example | <player> <action> ["LockVehicleControl", <vehicle> <player>]; |
@@ -534,7 +532,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Use and effects unknown. Same as [MarkWeapon](#MarkWeapon) action. |
+    | Description | Use and effects unknown. Same as [MarkWeapon](#markweapon) action. |
     | Syntax | *unit* action ["MarkEntity", <target>] |
     |  |  |
     | Example |  |
@@ -570,7 +568,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Move a unit to the primary gunner's position within a vehicle. If another unit is already in that position, the units will swap positions. See also [moveToTurret](#MoveToTurret). |
+    | Description | Move a unit to the primary gunner's position within a vehicle. If another unit is already in that position, the units will swap positions. See also [moveToTurret](#movetoturret). |
     | Syntax | *unit* action ["MoveToGunner", *targetVehicle*] |
     |  | Where *unit* is a unit within *targetVehicle*. |
     | Example | <player> <action> ["MoveToGunner", <vehicle> <player>]; |
@@ -579,7 +577,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |
     | --- |
-    | **Description**: Identical to [moveToDriver](#MoveToDriver). |
+    | **Description**: Identical to [moveToDriver](#movetodriver). |
 
 ## MoveToTurret
 
@@ -723,7 +721,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Turns off the vehicle's searchlight. ⓘ  Out of all the vanilla vehicles, only the [WY-55 Hellcat](Arma_3__CfgVehicles_GUER#I_Heli_light_03_F "Arma 3: CfgVehicles GUER") has a searchlight and the action should be used on the copilot seat. See [Arma 3: Lights - Search Light](Arma_3__Lights#Search_Light "Arma 3: Lights"). |
+    | Description | Turns off the vehicle's searchlight. ⓘ  Out of all the vanilla vehicles, only the [WY-55 Hellcat](Arma_3__CfgVehicles_GUER#i-heli-light-03-f-arma-3-cfgvehicles-guer) has a searchlight and the action should be used on the copilot seat. See [Arma 3: Lights - Search Light](Arma_3__Lights#search-light-arma-3-lights). |
     | Syntax | *unit* action ["SearchlightOff", *vehicle*] |
     | Example | hellcatCopilot action ["SearchlightOff", vehicle hellcatCopilot] |
 
@@ -731,7 +729,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Turns on the searchlight. ⓘ  Out of all the vanilla vehicles, only the [WY-55 Hellcat](Arma_3__CfgVehicles_GUER#I_Heli_light_03_F "Arma 3: CfgVehicles GUER") has a searchlight and the action should be used on the copilot seat. See [Arma 3: Lights - Search Light](Arma_3__Lights#Search_Light "Arma 3: Lights"). |
+    | Description | Turns on the searchlight. ⓘ  Out of all the vanilla vehicles, only the [WY-55 Hellcat](Arma_3__CfgVehicles_GUER#i-heli-light-03-f-arma-3-cfgvehicles-guer) has a searchlight and the action should be used on the copilot seat. See [Arma 3: Lights - Search Light](Arma_3__Lights#search-light-arma-3-lights). |
     | Syntax | *unit* action ["SearchlightOn", *vehicle*] |
     | Example | hellcatCopilot action ["SearchlightOn", vehicle hellcatCopilot] |
 
@@ -868,7 +866,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |  |
     | --- | --- | --- |
-    | Description | In case of a helicopter, copilot will take flying controls, even if [enableCopilot](enableCopilot "enableCopilot") is disabled and [isCopilotEnabled](isCopilotEnabled "isCopilotEnabled") is [false](false "false"). | Use [SuspendVehicleControl](#SuspendVehicleControl) action to release control. |
+    | Description | In case of a helicopter, copilot will take flying controls, even if [enableCopilot](enableCopilot "enableCopilot") is disabled and [isCopilotEnabled](isCopilotEnabled "isCopilotEnabled") is [false](false "false"). | Use [SuspendVehicleControl](#suspendvehiclecontrol) action to release control. |
     | Syntax | *unit* action ["TakeVehicleControl", *vehicle*] |
     |  | Where *unit* is any unit, and *vehicle* is any vehicle with co-pilot controls. |
     | Example | <player> <action> ["TakeVehicleControl", <vehicle> <player>]; |
@@ -952,7 +950,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | Description | Unlocks co-pilot controls, shows [Take Control](#TakeVehicleControl) action. enableCopilot must be set true to function. |
+    | Description | Unlocks co-pilot controls, shows [Take Control](#takevehiclecontrol) action. enableCopilot must be set true to function. |
     | Syntax | *unit* action ["UnlockVehicleControl", *vehicle*] |
     |  | Where *unit* is any unit, and *vehicle* is any vehicle with co-pilot controls. |
     | Example | <player> <action> ["UnlockVehicleControl", <vehicle> <player>]; |
@@ -1145,7 +1143,7 @@ unit action ["actionType", parameter(s)]
 
 :   |  |  |
     | --- | --- |
-    | **Description**: Redundant even if works, use [TakeMagazine](#TakeMagazine) |  |
+    | **Description**: Redundant even if works, use [TakeMagazine](#takemagazine) |  |
     | Syntax |  |
     |  |  |
     | Example |  |

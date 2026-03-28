@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
 ## Scripting Commands
@@ -57,7 +55,7 @@ handlesArray <ppEffectCommit> _duration;
 handle <ppEffectEnable> _OnOrOff;
 handlesArray <ppEffectEnable> _OnOrOff;
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 ### Check if Enabled
 
@@ -78,15 +76,15 @@ Priority defines sequence in which post effects are applied. The higher priority
 
 | Base Priority | Effect |
 | --- | --- |
-| 2500 | [ColorInversion](#ColorInversion) |
-| 2000 | [FilmGrain](#FilmGrain) |
-| 1500 | [ColorCorrections](#ColorCorrections) |
-| 400 | [DynamicBlur](#DynamicBlur) |
-| 300 | [WetDistortion](#WetDistortion) |
-| 200 | [ChromaticAberration](#ChromaticAberration) |
-| 100 | [RadialBlur](#RadialBlur) |
-| 0 | [SSAO](#SSAO) |
-| 0 | [Resolution](#Resolution) |
+| 2500 | [ColorInversion](#colorinversion) |
+| 2000 | [FilmGrain](#filmgrain) |
+| 1500 | [ColorCorrections](#colorcorrections) |
+| 400 | [DynamicBlur](#dynamicblur) |
+| 300 | [WetDistortion](#wetdistortion) |
+| 200 | [ChromaticAberration](#chromaticaberration) |
+| 100 | [RadialBlur](#radialblur) |
+| 0 | [SSAO](#ssao) |
+| 0 | [Resolution](#resolution) |
 
 ## Parameters of Individual Effects
 
@@ -318,7 +316,7 @@ _handle <ppEffectEnable> <false>;
 
 Title: "FilmGrain"; Base Priority: 2000
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 In Arma 3 the **monochromatic** parameter is [numeric](Number "Number"). Use **0** for monochrome, any other value for colour.
 
@@ -396,7 +394,7 @@ _handle <ppEffectEnable> <false>;
 <ppEffectDestroy> _handle;
 };
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 ### SSAO
 
@@ -457,7 +455,7 @@ _handle <ppEffectEnable> <false>;
 <ppEffectDestroy> _handle;
 };
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ### Resolution
 
@@ -496,7 +494,7 @@ _handle <ppEffectEnable> <false>;
 <ppEffectDestroy> _handle;
 };
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 ### Sharpness
 

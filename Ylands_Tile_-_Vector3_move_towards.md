@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 move towards](index "Ylands Tile - Vector3 move towards"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

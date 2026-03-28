@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntax](offline_stub "Category:Syntax")
 
 A **statement** is a piece of scripting code. It is an **instruction** to the script Interpreter and tells it to do something.
@@ -8,7 +6,7 @@ A **statement** is a piece of scripting code. It is an **instruction** to the sc
 
 ### Value Assignment
 
-A [value assignment](Operators#Assignment_Operators "Operators") to a [variable](Variables "Variables").
+A [value assignment](Operators#assignment-operators-operators) to a [variable](Variables "Variables").
 
 _variable [=](a___b) 5;
 

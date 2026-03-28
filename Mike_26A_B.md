@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 * Nato radar-post @ Stratis
 * M26B in relation to [RandalHubb92](RandalHubb92 "RandalHubb92")
 

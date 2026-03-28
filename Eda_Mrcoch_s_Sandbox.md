@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Eda Mrcoch](offline_stub "User:Eda Mrcoch")(Redirected from [Eda Mrcoch's Sandbox](index "Eda Mrcoch's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

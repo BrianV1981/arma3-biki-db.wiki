@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
@@ -22,7 +20,7 @@ Description:
     * The control can also be part of a [CT_CONTROLS_GROUP](CT_CONTROLS_GROUP "CT CONTROLS GROUP"). If that is the case, the buttons will be created as children of that group.
     * To keep a uniform style between vanilla and custom controls it is recommended to create a background with [CT_STATIC](CT_STATIC "CT STATIC") behind **ctrlFilter** with `colorBackground[] = { 0, 0, 0, 1 };`.
 
-    See [CT LISTNBOX - BIS_fnc_initListNBoxSorting Example](CT_LISTNBOX#BIS_fnc_initListNBoxSorting_Example "CT LISTNBOX") for a full example including a config.
+    See [CT LISTNBOX - BIS_fnc_initListNBoxSorting Example](CT_LISTNBOX#bis-fnc-initlistnboxsorting-example-ct-listnbox) for a full example including a config.
 
 Execution:
 :   [call](call "call")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -11,7 +9,7 @@ Description:
 
     ⚠
 
-    To change a *unit*'s side, see [Notes](#Notes).
+    To change a *unit*'s side, see [Notes](#notes).
 
 Groups:
 :   [Sides](offline_stub "Category:Command Group: Sides")[Locations](offline_stub "Category:Command Group: Locations")
@@ -46,7 +44,7 @@ See also:
 
 [Ondřejkuzel](offline_stub "User:Ondřejkuzel (page does not exist)") - [c](offline_stub "Special:Contributions/Ondřejkuzel")
 :   Posted on Dec 03, 2013 - 16:00 (UTC)
-:   For units, vehicles you can use: _unitsArray <joinSilent> <createGroup> _side, e.g. in init: [[this](Magic_Variables#this_2)] <joinSilent> <createGroup> EAST; *described in the note below*
+:   For units, vehicles you can use: _unitsArray <joinSilent> <createGroup> _side, e.g. in init: [[this](Magic_Variables#this-2)] <joinSilent> <createGroup> EAST; *described in the note below*
 
 [Jtgibson](offline_stub "User:Jtgibson") - [c](offline_stub "Special:Contributions/Jtgibson")
 :   Posted on Aug 06, 2009 - 19:05 (UTC)

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 This article explains useful Modules and Functions you can use in your mission making.
 
 ## Modules
@@ -50,7 +48,7 @@ If the simulation is disabled ([enableSimulation](enableSimulation "enableSimula
 
 #### See also
 
-[lxRF_fnc_wildfire](#lxRF_fnc_wildfire)
+[lxRF_fnc_wildfire](#lxrf-fnc-wildfire)
 
 ### Hit Indicator
 
@@ -107,7 +105,7 @@ Use in a condition of a trigger so the trigger will detect a water drop from a b
 
 * In a trigger's Condition:
 
-  [thisTrigger](Magic_Variables#thisTrigger) <call> lxRF_fnc_triggerWater;
+  [thisTrigger](Magic_Variables#thistrigger) <call> lxRF_fnc_triggerWater;
 
 ### lxRF_fnc_wildFire
 
@@ -138,8 +136,8 @@ Controls Wildfire module's functionalities.
 * arguments - (Optional) Array.
   + intensity - (Optional) Number. Sets the initial intensity in 0 to 1. Default: 0.3
   + area - (Optional) Number. Sets the fire area in 1 to 50 in meters. Default: 5
-  + onExtinguishedScript - (Optional) String. See [On Intensity Changed](#On_Intensity_Changed). Default: "true"
-  + onIntensityChangedScript - (Optional) String. See [On Extinguishment](#On_Extinguishment). Default: "true"
+  + onExtinguishedScript - (Optional) String. See [On Intensity Changed](#on-intensity-changed). Default: "true"
+  + onIntensityChangedScript - (Optional) String. See [On Extinguishment](#on-extinguishment). Default: "true"
 
 ##### Return Value
 
@@ -244,7 +242,7 @@ Gets or sets the custom game options in RF's custom game options framework.
 
 #### See also
 
-[Custom Game Options Framework](#Custom_Game_Options_Framework)
+[Custom Game Options Framework](#custom-game-options-framework)
 
 ### lxRF_fnc_openCustomConfig
 
@@ -254,7 +252,7 @@ Use this to update the Dedicated server's setting to overwrite everyone's settin
 
 ### lxRF_fnc_triggerWater
 
-[thisTrigger](Magic_Variables#thisTrigger) <call> lxRF_fnc_triggerWater
+[thisTrigger](Magic_Variables#thistrigger) <call> lxRF_fnc_triggerWater
 
 Use this code as a condition of a trigger to detect a water drop in the area.
 

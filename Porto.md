@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Terrains](offline_stub "Category:ArmA: Armed Assault: Terrains")
 
-[![](/wikidata/images/thumb/5/55/Porto_island.jpg/300px-Porto_island.jpg)](offline_stub)
+[![](_wikidata_images_thumb_5_55_Porto_island.jpg_300px-Porto_island.jpg)](offline_stub)
 
 Porto (aerial view)
 

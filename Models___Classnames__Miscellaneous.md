@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
 This lists all the p3d filenames and their associated classnames that are configured under class *cfgEffects* and
@@ -46,7 +44,7 @@ Files from *Res\Addons\O.pbo* are marked in **bold**.
 | kompas | Compass |
 | KOSEI | Watch |
 | notebook | Laptop PC |
-| optika_dalekohled also used in cfgWeapons - [modelOptics](Models___Classnames__Weapons#modelOptics "Models & Classnames: Weapons") | Binocular Optics |
+| optika_dalekohled also used in cfgWeapons - [modelOptics](Models___Classnames__Weapons#modeloptics-models--classnames-weapons) | Binocular Optics |
 | O\Misc\Resistance_logo | Resistance Logo |
 | vysilacka | Walkie Talkie |
 

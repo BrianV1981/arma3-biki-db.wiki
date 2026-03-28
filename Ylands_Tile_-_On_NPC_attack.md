@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On NPC attack](index "Ylands Tile - On NPC attack"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Attack
 
-[![YlandsTile-697.png](/wikidata/images/4/45/YlandsTile-697.png)](offline_stub)
+[![YlandsTile-697.png](_wikidata_images_4_45_YlandsTile-697.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when an **NPC** performs an attack.
 
 ## On Attack
 
-[![YlandsTile-698.png](/wikidata/images/3/31/YlandsTile-698.png)](offline_stub)
+[![YlandsTile-698.png](_wikidata_images_3_31_YlandsTile-698.png)](offline_stub)
 
 ### Availability
 

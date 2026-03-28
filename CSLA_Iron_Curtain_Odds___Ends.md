@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [CSLA: Iron Curtain](offline_stub "Category:CSLA: Iron Curtain")
 
 This page contains assets not directly implemented and accessible from the game (3ditor) for various reasons. Additionally, information that does not fit in the other categories might be put in here.

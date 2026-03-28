@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ambient Combat Manager - Functions](index "Ambient Combat Manager - Functions"))  
 
 Categories: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")

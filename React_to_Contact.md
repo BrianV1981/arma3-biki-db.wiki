@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 
 When your squad/platoon receives fire from the enemy the following drill should be executed:

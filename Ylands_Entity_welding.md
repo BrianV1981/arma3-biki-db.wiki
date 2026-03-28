@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Entity welding](index "Ylands Entity welding"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")
@@ -10,10 +8,10 @@ Entity **welding** is feature, which allows to **merge multiple entities** in to
 
 Images below show comparison between welded and unwelded entity, **improvement** in this particular case is **62%**. **Note:** These are not actual entity colors, but collision visualization.
 
-* [![Colliders before weld](/wikidata/images/thumb/b/bf/Ylands-Editor-entity_welding_before.jpg/120px-Ylands-Editor-entity_welding_before.jpg)](offline_stub "Colliders before weld")
+* [![Colliders before weld](_wikidata_images_thumb_b_bf_Ylands-Editor-entity_welding_before.jpg_120px-Ylands-Editor-entity_welding_before.jpg)](offline_stub "Colliders before weld")
 
   Colliders before weld
-* [![Colliders after weld](/wikidata/images/thumb/d/d4/Ylands-Editor-entity_welding_after.jpg/120px-Ylands-Editor-entity_welding_after.jpg)](offline_stub "Colliders after weld")
+* [![Colliders after weld](_wikidata_images_thumb_d_d4_Ylands-Editor-entity_welding_after.jpg_120px-Ylands-Editor-entity_welding_after.jpg)](offline_stub "Colliders after weld")
 
   Colliders after weld
 
@@ -37,10 +35,10 @@ When valid entities are selected, **Weld entities** option in object selection m
 
 ### Example
 
-* [![Entities to weld](/wikidata/images/thumb/1/11/Ylands-Editor-entity_welding_example1.png/120px-Ylands-Editor-entity_welding_example1.png)](offline_stub "Entities to weld")
+* [![Entities to weld](_wikidata_images_thumb_1_11_Ylands-Editor-entity_welding_example1.png_120px-Ylands-Editor-entity_welding_example1.png)](offline_stub "Entities to weld")
 
   Entities to weld
-* [![Weld + excluded entities](/wikidata/images/thumb/c/c3/Ylands-Editor-entity_welding_example2.png/120px-Ylands-Editor-entity_welding_example2.png)](offline_stub "Weld + excluded entities")
+* [![Weld + excluded entities](_wikidata_images_thumb_c_c3_Ylands-Editor-entity_welding_example2.png_120px-Ylands-Editor-entity_welding_example2.png)](offline_stub "Weld + excluded entities")
 
   Weld + excluded entities
 
@@ -48,7 +46,7 @@ When valid entities are selected, **Weld entities** option in object selection m
 
 It is also possible to perform **global welding**, which will divide the world in small chunks and will **merge all eligible objects** in each chunks in to one weld. Global welding can be performed via **Export -> Optimize** in editor main menu. Depending on the size of map and number of used objects, this process can take up to **several minutes or even hours**. Optimized scenario then has to be saved in order to preserve newly created entity welds.
 
-* [![Ylands-Editor-entity welding optimize.png](/wikidata/images/thumb/c/ca/Ylands-Editor-entity_welding_optimize.png/120px-Ylands-Editor-entity_welding_optimize.png)](offline_stub)
+* [![Ylands-Editor-entity welding optimize.png](_wikidata_images_thumb_c_ca_Ylands-Editor-entity_welding_optimize.png_120px-Ylands-Editor-entity_welding_optimize.png)](offline_stub)
 
 # Vehicle construction mode
 
@@ -56,7 +54,7 @@ Entity welding is also utilized for **optimization of vehicles**. Vehicles are b
 
 Switching construction mode on / off is done via vehicle **properties panel**.
 
-* [![Ylands-Editor-entity welding vehicles.png](/wikidata/images/thumb/4/4f/Ylands-Editor-entity_welding_vehicles.png/92px-Ylands-Editor-entity_welding_vehicles.png)](offline_stub)
+* [![Ylands-Editor-entity welding vehicles.png](_wikidata_images_thumb_4_4f_Ylands-Editor-entity_welding_vehicles.png_92px-Ylands-Editor-entity_welding_vehicles.png)](offline_stub)
 
 ---
 

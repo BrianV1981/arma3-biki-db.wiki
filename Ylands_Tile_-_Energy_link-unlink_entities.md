@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Energy link-unlink entities](index "Ylands Tile - Energy link-unlink entities"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Unlink All Energy Ports(Entity)
 
-[![YlandsTile-339.png](/wikidata/images/1/16/YlandsTile-339.png)](offline_stub)
+[![YlandsTile-339.png](_wikidata_images_1_16_YlandsTile-339.png)](offline_stub)
 
 ```
 static unlinkEnergy(entity: YEntity): void;

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 rotation angle axis](index "Ylands Tile - Vector3 rotation angle axis"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Rotation Angle Axis(Angle, Axis)
 
-[![YlandsTile-1004.png](/wikidata/images/0/0b/YlandsTile-1004.png)](offline_stub)
+[![YlandsTile-1004.png](_wikidata_images_0_0b_YlandsTile-1004.png)](offline_stub)
 
 ```
 static rotationAngleAxis(angle: number, axis: YVector3): YVector3;

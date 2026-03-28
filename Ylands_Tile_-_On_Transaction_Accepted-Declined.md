@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Transaction Accepted-Declined](index "Ylands Tile - On Transaction Accepted-Declined"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Transaction Declined
 
-[![YlandsTile-645.png](/wikidata/images/a/a2/YlandsTile-645.png)](offline_stub)
+[![YlandsTile-645.png](_wikidata_images_a_a2_YlandsTile-645.png)](offline_stub)
 
 ### Availability
 

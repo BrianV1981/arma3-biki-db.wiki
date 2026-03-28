@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Custom Post Process](index "Ylands Game logic - Custom Post Process"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.1](offline_stub "Category:Ylands 1.1")

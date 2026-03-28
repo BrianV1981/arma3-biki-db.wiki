@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Briefing](offline_stub "Category:Briefing")
 
 The Arma 3: Animated Briefing framework allows you to create a briefing using the in-game map which features timeline-based,

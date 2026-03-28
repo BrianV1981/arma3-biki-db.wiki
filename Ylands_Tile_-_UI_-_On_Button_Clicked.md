@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - UI - On Button Clicked](index "Ylands Tile - UI - On Button Clicked"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Button Clicked
 
-[![YlandsTile-690.png](/wikidata/images/1/17/YlandsTile-690.png)](offline_stub)
+[![YlandsTile-690.png](_wikidata_images_1_17_YlandsTile-690.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when player **clicks** on a button.
 
 ## On Button Clicked
 
-[![YlandsTile-1355.png](/wikidata/images/6/6b/YlandsTile-1355.png)](offline_stub)
+[![YlandsTile-1355.png](_wikidata_images_6_6b_YlandsTile-1355.png)](offline_stub)
 
 ### Availability
 
@@ -26,7 +24,7 @@ Called when player **clicks** on a button.
 
 ## On Button Clicked
 
-[![YlandsTile-1404.png](/wikidata/images/6/6b/YlandsTile-1404.png)](offline_stub)
+[![YlandsTile-1404.png](_wikidata_images_6_6b_YlandsTile-1404.png)](offline_stub)
 
 ### Availability
 

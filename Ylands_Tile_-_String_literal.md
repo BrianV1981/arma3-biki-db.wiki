@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String literal](index "Ylands Tile - String literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## String Literal
 
-[![YlandsTile-10.png](/wikidata/images/a/a3/YlandsTile-10.png)](offline_stub)
+[![YlandsTile-10.png](_wikidata_images_a_a3_YlandsTile-10.png)](offline_stub)
 
 ### Availability
 

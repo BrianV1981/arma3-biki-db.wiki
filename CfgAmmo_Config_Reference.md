@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Clarification needed](offline_stub "Category:Clarification needed")[Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
 
 ## Introduction
@@ -39,7 +37,7 @@ New to *[Arma 3](offline_stub "Category:Arma 3")* is the ability to introduce *c
 
 :   **CamShakeFire** applies to anyone within the specified *distance* of the shooter.
 :   **CamShakePlayerFire** applies to the shooter directly, instead of the proximity effect.
-:   **CamShakeHit** applies to anyone struck by or within the area of effect ([indirectHitRange](#indirectHit)) of the projectile. Parameters are the same as the *[addCamShake](addCamShake "addCamShake")* command.
+:   **CamShakeHit** applies to anyone struck by or within the area of effect ([indirectHitRange](#indirecthit)) of the projectile. Parameters are the same as the *[addCamShake](addCamShake "addCamShake")* command.
 
 Example:
 
@@ -77,7 +75,7 @@ class myAmmo : BulletCore
 #### affectedByWind
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   For flares. Default false. If set to true, the flare will be carried away by the wind instead of falling down in a straight line.
@@ -85,7 +83,7 @@ Description
 #### aiAmmoUsageFlags
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Tells the AI how to use this Ammo. NOTE: Feature still WIP, some functions may not work yet or be removed later. See: [AI Devbranch](http://forums.bistudio.com/showthread.php?159711-Development-Branch-Captain-s-AI-Log&p=2945231&viewfull=1#post2945231)
@@ -114,7 +112,7 @@ aiAmmoUsageFlags = "64 + 128"; //against infantry and light vehicles
 #### airFriction
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   How much the air friction slows down the projectile (applies to the Y component of [model-space velocity](velocityModelSpace "velocityModelSpace")). Tiny negative values for bullets and bigger positive values for self-propelled missiles and rockets.
@@ -131,7 +129,7 @@ Description
 #### airLock
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Declares if ammo can lock on air targets. Also makes *AI* to decide whether to engage air units with the particular ammo.
@@ -139,7 +137,7 @@ Description
 #### allowAgainstInfantry
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Default 1. If 0, the *AI* will not (deliberately) employ this weapon against infantry targets. Used to override *[cost](#cost)* behaviour.
@@ -149,7 +147,7 @@ Description
 #### audibleFire
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   How much can *AI* hear when given weapon is fired.
@@ -168,7 +166,7 @@ Description
 #### brightness
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   The intensity of the light source. Used in *illuminating flares*.
@@ -182,7 +180,7 @@ brightness = 2;
 #### caliber
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Acts as penetration multiplier for the projectile.
@@ -199,7 +197,7 @@ caliber = 1.5;
 This config parameter does not exist for *CfgAmmo* in Arma 3 (only for *CfgWeapons*).
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Declares if ammo is able to lock (necessary for *airLock*, *irLock* and *laserLock*).
@@ -214,7 +212,7 @@ canLock = 0;
 #### cartridge
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Points to a CfgVehicles classname of which the model is used as ejected cartridge onn each shot. The model:
@@ -229,7 +227,7 @@ cartridge = "FxCartridge";
 #### cmImmunity
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Specifies a missile's resistance to countermeasures (such as *chaff* and *flares*).
@@ -244,7 +242,7 @@ cmImmunity = 0.9;
 #### coefGravity
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Undocumented feature. Multiplier for gravity influence (0 = no gravity, 0.5 = half gravity). Unknown if it works for all simulation classes.
@@ -256,7 +254,7 @@ coefGravity = 1.0; //default value
 #### cost
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   *Cost-gain* evaluation is performed to choose an appropriate weapon.
@@ -272,7 +270,7 @@ cost = 5000;
 #### CraterEffects
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Declares which crater effect to spawn on *hit on ground*.
@@ -289,7 +287,7 @@ CraterEffects = "ExploAmmoCrater";
 #### dangerRadiusBulletClose
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Defines how far in meters the AI gets alerted by the bullet's pass. Default value -1 disables the detection. (works only for bullets, no other projectiles).
@@ -301,7 +299,7 @@ deflecting = -1;
 #### dangerRadiusHit
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Defines how far in meters the AI gets alerted by the projectile's impact or explosion. Default value -1 makes this distance be automatically derived from the hit and indirectHit properties (hit * 0.5 + indirectHit * indirectHitRange * 0.5 - but there's also an energy factor).
@@ -313,7 +311,7 @@ deflecting = -1;
 #### deflecting
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Declares if ammo is deflecting and thus its deflection angle.
@@ -325,7 +323,7 @@ deflecting = 10;
 #### deflectionSlowDown
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Modifier applied to projectile velocity after a deflection occurred.
@@ -337,7 +335,7 @@ deflectionSlowDown=1.0;
 #### deflectionDirDistribution
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Parameter for deflection direction randomization
@@ -357,7 +355,7 @@ deflectionDirDistribution=0.5;
 #### explosionEffects
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Declares which explosion effect to spawn on *hit*.
@@ -368,7 +366,7 @@ Possible values
 #### explosionTime
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Declares after how many seconds ammo will explode (*e.g.* used on *timed hand grenades*). If set to -1, grenade will act as impact grenade.
@@ -380,7 +378,7 @@ explosionTime = 5;
 #### explosive
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Declares if ammo is explosive, and if it is, how much of the damage is done using explosion. The rest is assumed to be caused by kinetic impact.
@@ -391,7 +389,7 @@ Description
 #### flareAirFriction
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Controls the descent rate of flares as though they are suspended by parachute. Default -0.5.
@@ -403,7 +401,7 @@ flareAirFriction = 0; // Flare in free fall.
 #### fuseDistance
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   The *minimum* distance any *explosive projectile* has to travel, before it becomes *armed* and thus explodes on impact.
@@ -417,7 +415,7 @@ Grenades will stick into the ground for *x* amount of time and then disappear ca
 #### hit
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Damage on hit. In OFP total damage is calculated as: *Total damage* = *Hit damage* - *Indirect damage* (while hit value is larger than *indirectHit*). Note that in Arma 3 damage calculation is different. For bullets with caliber=0 the standard damage is dealt. For bullets with caliber > 0 only a fraction of the "hit" value is dealt when the bullet completely penetrates the firegeometry. The damage behaviour in this case is nonlinear (depending on firegeometry thickness) and currently not possible to predict.
@@ -439,7 +437,7 @@ class HitEffects
 #### hit...[]
 
 Description
-:   The list of sound effects, themselves defined as [sound...[]](#sound....5B.5D) arrays, to play whenever the specified events occur, with the loudness or intensity of the sound following.
+:   The list of sound effects, themselves defined as [sound...[]](#sound5b5d) arrays, to play whenever the specified events occur, with the loudness or intensity of the sound following.
 
 All array values are defaulted to:
 
@@ -506,7 +504,7 @@ Description
 #### indirectHit
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Damage in *indirectHitRange*.
@@ -518,10 +516,10 @@ indirectHit = 8;
 #### indirectHitRange
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
-:   Radius in metres where *indirectHit* damage is caused. See [Arma 3 Damage Description](Arma_3_Damage_Description#IndirectHit "Arma 3 Damage Description") fore detailed description.
+:   Radius in metres where *indirectHit* damage is caused. See [Arma 3 Damage Description](Arma_3_Damage_Description#indirecthit-arma-3-damage-description) fore detailed description.
 
 ```
 indirectHitRange = 75;
@@ -530,7 +528,7 @@ indirectHitRange = 75;
 #### initTime
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   How long (in seconds) the projectile waits before starting it is *motor*.
@@ -542,7 +540,7 @@ initTime = 0.2;
 #### irLock
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Declares if ammo can lock on *IR-targets*.
@@ -552,7 +550,7 @@ Description
 #### laserLock
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Declares if ammo can lock on *laser designator*.
@@ -560,7 +558,7 @@ Description
 #### lightColor[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Declares color of light (*e.g.* on *flares*).
@@ -574,7 +572,7 @@ lightColor[] = {1, 1, 1, 0};
 #### maneuvrability
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Declares maneuvrability of guided missiles.
@@ -590,7 +588,7 @@ manueuvrability = 30;
 #### manualControl
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   If 1, causes the projectile to be guided towards the firer's crosshairs.
@@ -604,7 +602,7 @@ manualControl = 0;
 #### maxControlRange
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Declares in which distance to player ammo can be controlled during flight.
@@ -624,7 +622,7 @@ maxControlRange = 5000;
 #### maxSpeed
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Declares the maximum speed (metres per second).
@@ -636,7 +634,7 @@ maxSpeed = 241;
 #### model
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Declares path to model. For simulation="shotShell" the model gets displayed, but only up to a limit of somewhere between 390 and 450 m/s initspeed. Unknown if other simulationclasses behave different. The model does not get displayed when tracers are created [via the cfgmagazine token tracersevery=<number>; ]. Models for tracers get hardcode-deformed and scaled based on speed and ammo hit strength.
@@ -657,7 +655,7 @@ Description
 ##### mineTrigger
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   is a in [CfgMineTriggers](CfgMineTriggers_Config_Reference "CfgMineTriggers Config Reference") defined class
@@ -665,7 +663,7 @@ Description
 ##### minRange
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Minimum* engagement range for the *AI*.
@@ -679,7 +677,7 @@ Minrange = 5;
 ##### minRangeProbab
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Probability* declaring how ***high*** the chance is that the *AI* will engage a target at *minRange* using *this (current)* firing mode.
@@ -693,7 +691,7 @@ minRangeProbab = 0.02;
 ##### midRange
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Mid-Range* engagement range for *AI'*s using *this (current)* firing mode.
@@ -705,7 +703,7 @@ midRange = 150;
 ##### midRangeProbab
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Probability* declaring how ***high*** the chance is that the *AI* will engage a target at *midRange*.
@@ -719,7 +717,7 @@ midRangeProbab = 0.7;
 ##### maxRange
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Maximum* range possible for the *AI*.
@@ -733,7 +731,7 @@ maxRange = 500;
 ##### maxRangeProbab
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Probability* declaring how ***high*** the chance is that the *AI* will engage a target at *maxRange* (or slightly below).
@@ -749,7 +747,7 @@ maxRangeProbab = 0.51;
 #### proxyShape
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Declares the model of *this weapon* used in *proxies* on *vehicles*. Note that *proxies* can be used **only** with air units.
@@ -761,7 +759,7 @@ proxyShape = "\ca\air\sidewinder_proxy";
 #### penetrationDirDistribution
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Parameter for penetration direction randomization
@@ -775,7 +773,7 @@ penetrationDirDistribution = 0.25;
 #### shootDistraction
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   below 0 means it decreases dynamic error (DCE) which each shot, above 0 increases DCE which each shot, if the parameter is -1, the value will be calculated as 0.01 * (audibleFire^2 + visibleFire^2)
@@ -787,7 +785,7 @@ shootDistraction = 1.0;
 #### sideAirFriction
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Adjusts the drag of a projectile (applies to the X and Z components of [model-space velocity](velocityModelSpace "velocityModelSpace")). Lower values decrease drag, higher values increase drag.
@@ -801,7 +799,7 @@ sideAirFriction = 0.5;
 #### simulation
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Declares simulation type.
@@ -821,7 +819,7 @@ simulation = "shotShell";
 #### simulationStep
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 #### shadow
 
@@ -840,7 +838,7 @@ Sound gets played while the rocket engine is running
 #### supersonicCrackNear[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Declares sound and volume of the *supersonic crack* (**near the player**). Supersonic crack will only occur if ammo is flying with supersonic speed.
@@ -852,7 +850,7 @@ supersonicCrackNear[] = {"\ca\Weapons\Data\Sound\supersonic_crack_close.wss", 1,
 #### supersonicCrackFar[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Declares sound and volume of the supersonic crack (**far**). Supersonic crack will only occur if ammo is flying with supersonic speed.
@@ -864,7 +862,7 @@ supersonicCrackFar[] = {"\ca\Weapons\Data\Sound\supersonic_crack_50meters.wss", 
 #### suppressionRadiusBulletClose
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Defines the max. distance in meters at which the AI becomes suppressed by the bullet's pass. Default value -1 disables the suppressive effect (works only for bullets, no other projectiles).
@@ -876,7 +874,7 @@ suppressionRadiusBulletClose = -1;
 #### suppressionRadiusHit
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Defines the max. distance in meters at which the AI becomes suppressed by the projectile's impact or explosion. Default value -1 disables the suppressive effect.
@@ -890,7 +888,7 @@ suppressionRadiusHit = -1;
 #### thrust
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Engine power for *missiles* and *rockets*. Thrust is acceleration in m/s². Thrust is at 100% for the first 75% of thrustTime. Then it linearly drops.
@@ -901,7 +899,7 @@ In other words: thrust * (1 min (remainingThrustTime * 4 / thrustTime)), where r
 #### thrustTime
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Engine burn time for *missiles* and *rockets*. See [thrust](#thrust).
@@ -913,7 +911,7 @@ thrustTime = 0.200000;
 #### timeToLive
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Time before the ammo *vanishes*, used as optimization to avoid having to simulate stray bullets.
@@ -927,7 +925,7 @@ timeToLive = 4;
 #### tracerColor[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Declares *tracer colour* with "*easy*" settings (tracers enabled), format is {Red, Green, Blue, Transparency}.
@@ -935,7 +933,7 @@ Description
 #### tracerColorR[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Declares *tracer colour* with "*realistic*" settings (tracers disabled), format is {Red, Green, Blue, Transparency}.
@@ -943,7 +941,7 @@ Description
 #### trackLead
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   The amount of *lead*[Clarify](offline_stub "Category:Clarification needed") a guided weapon will use when tracking a target.
@@ -951,7 +949,7 @@ Description
 #### trackOversteer
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   The factor at which a guided weapon will *steer* to meet *trackLead*[Clarify](offline_stub "Category:Clarification needed").
@@ -959,7 +957,7 @@ Description
 #### triggerTime
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Used in *illumination flares*. The time in seconds before the projectile *begins emitting* light.
@@ -967,7 +965,7 @@ Description
 #### typicalSpeed
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Hit value is valid when projectile moves at *this speed*. With lower speed, the hit caused by *the ammo* is lower as well.
@@ -977,7 +975,7 @@ Description
 #### visibleFire
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   How much does *AI* see a unit firing this weapon.
@@ -989,7 +987,7 @@ visibleFire = 18;
 #### visibleFireTime
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   How long is one shot assumed to be noticeable by the *AI*.
@@ -1005,7 +1003,7 @@ visibleFireTime = 18;
 #### weaponLockSystem
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes") or [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes) or [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   For *countermeasures*, this defines the types of enemy countermeasures that it is effective against.
@@ -1029,7 +1027,7 @@ weaponLockSystem = "2 + 8"; //infra-red and radar guided
 #### weaponType
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Overrides the engine determination of weapon type based on ammo simulation, for vehicle weapon grouping.
 
@@ -1053,7 +1051,7 @@ Definitions:
 #### whistleDist
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   The range at which *the projectile* is audible when moving through the air. Used for *mortar shells* and *artillery shells*. Unknown units.
@@ -1061,7 +1059,7 @@ Description
 #### whistleOnFire
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   If 1, *the projectile* should begin *whistling* immediately after launch.

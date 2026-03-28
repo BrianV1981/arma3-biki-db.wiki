@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [General](index "General"))  
 
 Category: [ArmA: Armed Assault: Official Tools](offline_stub "Category:ArmA: Armed Assault: Official Tools")
@@ -81,7 +79,7 @@ _dirs=nil;
 
 ### GetCD
 
-See [SetCD](#SetCD) below.
+See [SetCD](#setcd) below.
 
 ### SetCD
 

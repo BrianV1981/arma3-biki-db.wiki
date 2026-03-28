@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Magazine Proxies](index "Magazine Proxies"))  
 
 Category: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")
@@ -15,7 +13,7 @@ Magazines in all LODs (shadow & geometry too) need to be replaced with new proxy
 
 ⓘ
 
-See [Object Builder manual](Oxygen_2_-_Manual#Proxy_objects "Oxygen 2 - Manual") for some tips regarding handling of proxies.
+See [Object Builder manual](Oxygen_2_-_Manual#proxy-objects-oxygen-2---manual) for some tips regarding handling of proxies.
 
 [![magazineProxies MX profile.png](/wikidata/images/thumb/6/6a/magazineProxies_MX_profile.png/800px-magazineProxies_MX_profile.png)](offline_stub)
 

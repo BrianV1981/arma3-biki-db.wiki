@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Clarification needed](offline_stub "Category:Clarification needed")[Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")[AI](offline_stub "Category:AI")
 
 *This article is a [Stub](offline_stub "Category:Stubs"). You can help BI Community Wiki by [expanding it](https://community.bistudio.com/wiki?title=Arma_3:_AI_Config_Reference&action=edit).*
@@ -10,7 +8,7 @@ Note that this is the relevant page for Arma 3 AI configuration. Implementations
 
 # [CfgBrains Config Reference](Arma_3_CfgBrains_Config_Reference "Arma 3 CfgBrains Config Reference")
 
-As of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") it contains three classes
+As of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") it contains three classes
 
 * DefaultAnimalBrain
 * DefaultCivilianBrain
@@ -40,7 +38,7 @@ Description
 ##### bestDecreaseTime
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.2
@@ -48,7 +46,7 @@ Default
 ##### worstDecreaseTime
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   2
@@ -58,7 +56,7 @@ Default
 #### damageCoef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   10
@@ -71,7 +69,7 @@ Description
 #### fatigueCoef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   10
@@ -84,7 +82,7 @@ Description
 #### lostTargetCoef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   3
@@ -95,7 +93,7 @@ Description
 #### lostTargetTimeMax
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   3
@@ -106,7 +104,7 @@ Description
 #### lostTargetTimeMin
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.5
@@ -119,7 +117,7 @@ Description
 #### maxAngularError
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.1309
@@ -130,7 +128,7 @@ Description
 #### maxAngularErrorTurrets
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   ? (*0.0872*, but sources do not all match)
@@ -141,7 +139,7 @@ Description
 #### movingInfluence
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1
@@ -154,7 +152,7 @@ Description
 #### shootingInfluence
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.4
@@ -165,7 +163,7 @@ Description
 #### suppressionCoef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.5
@@ -178,7 +176,7 @@ Description
 #### turningInfluence
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1
@@ -193,7 +191,7 @@ Description
 #### CMCheckDelay
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.8
@@ -201,7 +199,7 @@ Default
 #### CMOnTargettedProbability
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.1
@@ -211,7 +209,7 @@ Default
 #### nonLeaderSmokeProbability
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.1
@@ -223,7 +221,7 @@ Default
 [Clarify](offline_stub "Category:Clarification needed")
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Default
 :   900
@@ -231,7 +229,7 @@ Default
 #### minReactionTime
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.1
@@ -239,7 +237,7 @@ Default
 #### maxReactionTime
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   3
@@ -249,7 +247,7 @@ Default
 #### randomReactionTimePercent
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.2
@@ -259,7 +257,7 @@ Default
 #### suppressionThreshold
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.8
@@ -267,7 +265,7 @@ Default
 #### suppressionTimerMax
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   2
@@ -277,7 +275,7 @@ Default
 #### useSmokeGrenadeDelay
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Default
 :   20
@@ -289,7 +287,7 @@ Default
 #### cause...
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   How much impact different danger causes will have on suppression
@@ -297,7 +295,7 @@ Description
 ##### causeBulletCloseWeight
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.5
@@ -309,7 +307,7 @@ Source 1 and 2 provides conflicting default values of 0.5 and 0.15
 ##### causeExplosionWeight
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.5
@@ -321,7 +319,7 @@ Source 1 and 2 provides conflicting default values of 0.5 and 0.15
 ##### causeFireWeight
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.5
@@ -329,7 +327,7 @@ Default
 ##### causeHitWeight
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.5
@@ -339,7 +337,7 @@ Default
 #### ...DecreaseTime
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   How long it will take for a unit to loose suppression
@@ -347,7 +345,7 @@ Description
 ##### bestDecreaseTime
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1
@@ -358,7 +356,7 @@ Description
 ##### worstDecreaseTime
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   10
@@ -371,7 +369,7 @@ Description
 #### maxSuppression
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1.0
@@ -382,7 +380,7 @@ Description
 #### suppressionRange
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1.0 / 20.0 ?
@@ -397,7 +395,7 @@ Source 1 and 2 provides conflicting default values of 1.0 and 20.0
 #### suppressionThreshold
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   0.7
@@ -407,7 +405,7 @@ Description
 
 ## AIBrainTargetSelectorComponent
 
-As of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") this component appears to be unimplemented and empty.
+As of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00") this component appears to be unimplemented and empty.
 
 # [AI Skill Config Reference](Arma_3_AI_Skill "Arma 3 AI Skill")
 
@@ -427,7 +425,7 @@ Each of which feature the following properties
 #### displayName
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Text displayed in the dropdown menu
@@ -441,7 +439,7 @@ displayName = "Custom"
 #### precisionAI
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Coefficient applied to all accuracy skills
@@ -451,19 +449,19 @@ Description
 #### skillAI
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Coefficient applied to all utility skills
 
-## [CfgAISkill](Arma_3_AI_Skill#CfgAISkill "Arma 3 AI Skill")
+## [CfgAISkill](Arma_3_AI_Skill#cfgaiskill-arma-3-ai-skill)
 
 ### A
 
 #### aimingAccuracy
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {0,0,1,1}
@@ -471,7 +469,7 @@ Default
 #### aimingShake
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {0,0,1,1}
@@ -479,7 +477,7 @@ Default
 #### aimingSpeed
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {0,0.5,1,1}
@@ -489,7 +487,7 @@ Default
 #### commanding
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {0,0,1,1}
@@ -497,7 +495,7 @@ Default
 #### courage
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {0,0,1,1}
@@ -511,7 +509,7 @@ Default
 This tokenName is no longer available in Arma 3.
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {0,0,1,1}
@@ -521,7 +519,7 @@ Default
 #### general
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {0,0,1,1}
@@ -531,7 +529,7 @@ Default
 #### reloadSpeed
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {0,0,1,1}
@@ -541,7 +539,7 @@ Default
 #### spotDistance
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {0,0,1,1}
@@ -549,22 +547,22 @@ Default
 #### spotTime
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {0,0,1,1}
 
-## [CfgDifficultyPresets](Arma_3__Difficulty_Settings#Configuration "Arma 3: Difficulty Settings")
+## [CfgDifficultyPresets](Arma_3__Difficulty_Settings#configuration-arma-3-difficulty-settings)
 
 ### L
 
 #### levelAI
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   Refers to [CfgAILevelPresets](#CfgAILevelPresets)
+:   Refers to [CfgAILevelPresets](#cfgailevelpresets)
 
 # AI Steering Components
 
@@ -600,7 +598,7 @@ commandTurnFactor = 1.0;
 
 #### convoyPIDWeights[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 convoyPIDWeights[] = {1,0.01,0.01};
@@ -620,7 +618,7 @@ differenceAngleCoef = 1.0;
 
 Prediction ahead is used for both steering and analysing of shape to modify the speed
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 doPredictForward = true;
@@ -628,7 +626,7 @@ doPredictForward = true;
 
 ##### predictForwardRange[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 predictForwardRange[] = { 1, 20 };
@@ -638,7 +636,7 @@ predictForwardRange[] = { 1, 20 };
 
 Steer ahead is a point to steer to, saturated down to given range, in meters
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 steerAheadSaturation[] = { 0.01, 0.4 };
@@ -648,7 +646,7 @@ steerAheadSaturation[] = { 0.01, 0.4 };
 
 Remapping of maxSpeed of vehicle, for fast vehicles we want to lower the used speed
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 doRemapSpeed = true;
@@ -656,7 +654,7 @@ doRemapSpeed = true;
 
 ##### remapSpeedRange
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 remapSpeedRange[] = { 30.0, 70.0 };
@@ -664,7 +662,7 @@ remapSpeedRange[] = { 30.0, 70.0 };
 
 ##### remapSpeedScalar
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 remapSpeedScalar[] = { 1.0, 0.35 };
@@ -676,7 +674,7 @@ remapSpeedScalar[] = { 1.0, 0.35 };
 
 Controls working parameters of speed PID controller (Kp, Ki, Kd)
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 speedPIDWeights[] = { 0.7, 0.2, 0.0 };
@@ -684,7 +682,7 @@ speedPIDWeights[] = { 0.7, 0.2, 0.0 };
 
 #### speedPredictionMethod
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Determines the manipulability of the class.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Determines the manipulability of the class.
 
 | Value | Type |
 | --- | --- |
@@ -700,7 +698,7 @@ speedPredictionMethod = 2;
 
 Four coef's to determine how much given angle should influence slowing down
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 wheelAngleCoef = 0.7;
@@ -713,7 +711,7 @@ differenceAngleCoef = 0.4;
 
 Parameter of predictionMethod = 1
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 minSpeedToKeep = 0.1;
@@ -723,7 +721,7 @@ minSpeedToKeep = 0.1;
 
 Parameter of predictionMethod = 1
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 maxWheelAngleDiff = 0.2616;
@@ -733,7 +731,7 @@ maxWheelAngleDiff = 0.2616;
 
 Controls working parameters of steering PID controller (Kp, Ki, Kd)
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 steeringPIDWeights[] = { 1.2, 0.1, 0.2 };
@@ -780,7 +778,7 @@ commandTurnFactor = 1.0;
 
 #### convoyPIDWeights[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 convoyPIDWeights[] = {1,0,0};
@@ -800,7 +798,7 @@ differenceAngleCoef = 1.0;
 
 Prediction ahead is used for both steering and analysing of shape to modify the speed
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 doPredictForward = true;
@@ -808,7 +806,7 @@ doPredictForward = true;
 
 ##### predictForwardRange[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 predictForwardRange[] = { 1, 20 };
@@ -818,7 +816,7 @@ predictForwardRange[] = { 1, 20 };
 
 Steer ahead is a point to steer to, saturated down to given range, in meters
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 steerAheadSaturation[] = { 0.01, 0.4 };
@@ -828,7 +826,7 @@ steerAheadSaturation[] = { 0.01, 0.4 };
 
 Remapping of maxSpeed of vehicle, for fast vehicles we want to lower the used speed
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 doRemapSpeed = false;
@@ -836,7 +834,7 @@ doRemapSpeed = false;
 
 ##### remapSpeedRange
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 remapSpeedRange[] = { 30.0, 70.0 };
@@ -844,7 +842,7 @@ remapSpeedRange[] = { 30.0, 70.0 };
 
 ##### remapSpeedScalar
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 remapSpeedScalar[] = { 1.0, 0.35 };
@@ -856,7 +854,7 @@ remapSpeedScalar[] = { 1.0, 0.35 };
 
 Parameter of predictionMethod = 1
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 maxWheelAngleDiff = 0.2616;
@@ -866,7 +864,7 @@ maxWheelAngleDiff = 0.2616;
 
 Parameter of predictionMethod = 1
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 minSpeedToKeep = 0.1;
@@ -876,7 +874,7 @@ minSpeedToKeep = 0.1;
 
 #### predictForwardMaxSpeed
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 minSpeedToKeep = 15;
@@ -888,7 +886,7 @@ minSpeedToKeep = 15;
 
 Controls working parameters of speed PID controller (Kp, Ki, Kd)
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 speedPIDWeights[] = { 0.7, 0.2, 0.0 };
@@ -896,7 +894,7 @@ speedPIDWeights[] = { 0.7, 0.2, 0.0 };
 
 #### speedPredictionMethod
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Determines the manipulability of the class.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Determines the manipulability of the class.
 
 | Value | Type |
 | --- | --- |
@@ -912,7 +910,7 @@ speedPredictionMethod = 3; // ?
 
 Four coef's to determine how much given angle should influence slowing down
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 wheelAngleCoef = 0.7;
@@ -925,7 +923,7 @@ differenceAngleCoef = 1.0;
 
 Controls working parameters of steering PID controller (Kp, Ki, Kd)
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 steeringPIDWeights[] = { 1.2, 0.1, 0.2 };
@@ -950,7 +948,7 @@ stuckMaxTime = 3.0;
 #### aiAmmoUsageFlags
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Tells the AI how to use this Ammo. NOTE: Feature still WIP, some functions may not work yet or be removed later. See: [AI Devbranch](http://forums.bistudio.com/showthread.php?159711-Development-Branch-Captain-s-AI-Log&p=2945231&viewfull=1#post2945231)
@@ -979,7 +977,7 @@ aiAmmoUsageFlags = "64 + 128"; //against infantry and light vehicles
 #### airLock
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Declares if ammo can lock on air targets. Also makes *AI* to decide whether to engage air units with the particular ammo.
@@ -987,7 +985,7 @@ Description
 #### allowAgainstInfantry
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Default true. If false, the *AI* will not (deliberately) employ this weapon against infantry targets. Used to override *[cost](#cost)* behaviour.
@@ -995,7 +993,7 @@ Description
 #### audibleFire
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   How much can *AI* hear when given weapon is fired.
@@ -1009,7 +1007,7 @@ audibleFire = 5.0;
 #### cost
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   *Cost-gain* evaluation is performed to choose an appropriate weapon.
@@ -1027,7 +1025,7 @@ cost = 5000;
 #### dangerRadiusBulletClose
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Defines how far in meters the AI gets alerted by the bullet's pass. Default value -1 disables the detection. (works only for bullets, no other projectiles).
@@ -1039,7 +1037,7 @@ deflecting = -1;
 #### dangerRadiusHit
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Defines how far in meters the AI gets alerted by the projectile's impact or explosion. Default value -1 makes this distance be automatically derived from the hit and indirectHit properties (hit * 0.5 + indirectHit * indirectHitRange * 0.5 - but there's also an energy factor).
@@ -1062,7 +1060,7 @@ Description
 ##### minRange
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Minimum* engagement range for the *AI*.
@@ -1076,7 +1074,7 @@ Minrange = 5;
 ##### minRangeProbab
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Probability* declaring how ***high*** the chance is that the *AI* will engage a target at *minRange* using *this (current)* firing mode.
@@ -1090,7 +1088,7 @@ minRangeProbab = 0.02;
 ##### midRange
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Mid-Range* engagement range for *AI'*s using *this (current)* firing mode.
@@ -1102,7 +1100,7 @@ midRange = 150;
 ##### midRangeProbab
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Probability* declaring how ***high*** the chance is that the *AI* will engage a target at *midRange*.
@@ -1116,7 +1114,7 @@ midRangeProbab = 0.7;
 ##### maxRange
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Maximum* range possible for the *AI*.
@@ -1130,7 +1128,7 @@ maxRange = 500;
 ##### maxRangeProbab
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   *Probability* declaring how ***high*** the chance is that the *AI* will engage a target at *maxRange* (or slightly below).
@@ -1144,7 +1142,7 @@ maxRangeProbab = 0.51;
 #### mineTrigger
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   is a in [CfgMineTriggers](CfgMineTriggers_Config_Reference "CfgMineTriggers Config Reference") defined class
@@ -1154,7 +1152,7 @@ Description
 #### suppressionRadiusBulletClose
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Defines the max. distance in meters at which the AI becomes suppressed by the bullet's pass. Default value -1 disables the suppressive effect (works only for bullets, no other projectiles).
@@ -1166,7 +1164,7 @@ suppressionRadiusBulletClose = -1;
 #### suppressionRadiusHit
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Defines the max. distance in meters at which the AI becomes suppressed by the projectile's impact or explosion. Default value -1 disables the suppressive effect.
@@ -1180,7 +1178,7 @@ suppressionRadiusHit = -1;
 #### visibleFire
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   How much does *AI* see a unit firing this weapon.
@@ -1192,7 +1190,7 @@ visibleFire = 18;
 #### visibleFireTime
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   How long is one shot assumed to be noticeable by the *AI*.
@@ -1207,62 +1205,62 @@ visibleFireTime = 18;
 
 ### A
 
-#### [aiBurstTerminable](CfgWeapons_Config_Reference#aiBurstTerminable.3Dfalse "CfgWeapons Config Reference")
+#### [aiBurstTerminable](CfgWeapons_Config_Reference#aiburstterminable3dfalse-cfgweapons-config-reference)
 
 Class
 :   ModeClass
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   AI firemode parameter, when true, AI will terminate burst when target is dead or out of sight
 
-#### [aiDispersionCoefX](CfgWeapons_Config_Reference#aiDispersionCoefX.3D1.0 "CfgWeapons Config Reference")
+#### [aiDispersionCoefX](CfgWeapons_Config_Reference#aidispersioncoefx3d10-cfgweapons-config-reference)
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Dispersion multiplier for *AI* units (axis X - left to right).
 
-#### [aiDispersionCoefY](CfgWeapons_Config_Reference#aiDispersionCoefY.3D1.0 "CfgWeapons Config Reference")
+#### [aiDispersionCoefY](CfgWeapons_Config_Reference#aidispersioncoefy3d10-cfgweapons-config-reference)
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Dispersion multiplier for *AI* units (axis Y - top-down).
 
-#### [aiRateOfFire](CfgWeapons_Config_Reference#aiRateOfFire.3D5.0 "CfgWeapons Config Reference")
+#### [aiRateOfFire](CfgWeapons_Config_Reference#airateoffire3d50-cfgweapons-config-reference)
 
 Class
 :   ModeClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Delay between shots at given *aiRateOfFireDistance*.
 
-#### [aiRateOfFireDistance](CfgWeapons_Config_Reference#aiRateOfFireDistance.3D500 "CfgWeapons Config Reference")
+#### [aiRateOfFireDistance](CfgWeapons_Config_Reference#airateoffiredistance3d500-cfgweapons-config-reference)
 
 Class
 :   ModeClass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   At shorter distance delay (*aiRateOfFire*) goes linearly to zero.
 
-#### [aiRateOfFireDispersion](CfgWeapons_Config_Reference#aiRateOfFireDispersion.3D1 "CfgWeapons Config Reference")
+#### [aiRateOfFireDispersion](CfgWeapons_Config_Reference#airateoffiredispersion3d1-cfgweapons-config-reference)
 
 Class
 :   ModeClass
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Property that affects the randomness of delay between shots. Value sets the maximum of the range in which a random number influencing the delay between shots is generated. 0 means the delay between shots will be the same (with given actual distance). The bigger the value the longer delay can be generated.
@@ -1278,7 +1276,7 @@ Class
 :   ModeClass
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   If true, weapon will fire repeatedly all the while you hold the fire button down.
@@ -1287,59 +1285,59 @@ And if true the gunner can use the weapon on his own discretion (no *commander* 
 
 ### M
 
-#### [min/mid/maxRange...](CfgWeapons_Config_Reference#min.2Fmid.2FmaxRange... "CfgWeapons Config Reference")
+#### [min/mid/maxRange...](CfgWeapons_Config_Reference#min2fmid2fmaxrange-cfgweapons-config-reference)
 
 Class
 :   ArmaModeClass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Together with *range* and *rangeProbab* values, defines probability to use this weapon for *AI* units at given distance.
 
-#### [minRange](CfgWeapons_Config_Reference#minRange.3D1 "CfgWeapons Config Reference")
+#### [minRange](CfgWeapons_Config_Reference#minrange3d1-cfgweapons-config-reference)
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
-#### [minRangeProbab](CfgWeapons_Config_Reference#minRangeProbab.3D0.3 "CfgWeapons Config Reference")
-
-Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
-
-#### [midRange](CfgWeapons_Config_Reference#midRange.3D150 "CfgWeapons Config Reference")
+#### [minRangeProbab](CfgWeapons_Config_Reference#minrangeprobab3d03-cfgweapons-config-reference)
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
-#### [midRangeProbab](CfgWeapons_Config_Reference#midRangeProbab.3D_0.58 "CfgWeapons Config Reference")
-
-Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
-
-#### [maxRange](CfgWeapons_Config_Reference#maxRange.3D500 "CfgWeapons Config Reference")
+#### [midRange](CfgWeapons_Config_Reference#midrange3d150-cfgweapons-config-reference)
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
-#### [maxRangeProbab](CfgWeapons_Config_Reference#maxRangeProbab.3D0.04 "CfgWeapons Config Reference")
+#### [midRangeProbab](CfgWeapons_Config_Reference#midrangeprobab3d-058-cfgweapons-config-reference)
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
+
+#### [maxRange](CfgWeapons_Config_Reference#maxrange3d500-cfgweapons-config-reference)
+
+Type
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
+
+#### [maxRangeProbab](CfgWeapons_Config_Reference#maxrangeprobab3d004-cfgweapons-config-reference)
+
+Type
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ### O
 
-#### [opticType](Arma_3__ItemInfo_Config_Reference#opticType "Arma 3: ItemInfo Config Reference")
+#### [opticType](Arma_3__ItemInfo_Config_Reference#optictype-arma-3-iteminfo-config-reference)
 
 Class
 :   ItemInfo
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
-:   Parameter which defines opticType of given optics. It is used together [requiredOpticType](CfgWeapons_Config_Reference#requiredOpticType.3D-1 "CfgWeapons Config Reference") to create additional fire modes with higher engagement ranges
+:   Parameter which defines opticType of given optics. It is used together [requiredOpticType](CfgWeapons_Config_Reference#requiredoptictype3d-1-cfgweapons-config-reference) to create additional fire modes with higher engagement ranges
 
 ```
 opticType = 0; // Typically used for optics without magnification (Default)
@@ -1349,16 +1347,16 @@ opticType = 2; // Typically used for scopes with high magnification (>5x)
 
 ### R
 
-#### [requiredOpticType](CfgWeapons_Config_Reference#requiredOpticType.3D-1 "CfgWeapons Config Reference")
+#### [requiredOpticType](CfgWeapons_Config_Reference#requiredoptictype3d-1-cfgweapons-config-reference)
 
 Class
 :   ModeClass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
-:   Required [opticType](Arma_3_ItemInfo_Config_Reference#opticType "Arma 3 ItemInfo Config Reference") for AI to be able to use this fire mode. It is mainly use to increase maximum engagement distance of AI depending on the optics it has mount on its rifle
+:   Required [opticType](Arma_3_ItemInfo_Config_Reference#optictype-arma-3-iteminfo-config-reference) for AI to be able to use this fire mode. It is mainly use to increase maximum engagement distance of AI depending on the optics it has mount on its rifle
 
 ```
 		class single_close_optics1 : Single // This optic mode will be used if AI unit has optic mounted on this weapon with opticType >= 1. AI will engage between 
@@ -1401,13 +1399,13 @@ Description
 
 ### S
 
-#### [showToPlayer](CfgWeapons_Config_Reference#showToPlayer.3Dtrue "CfgWeapons Config Reference")
+#### [showToPlayer](CfgWeapons_Config_Reference#showtoplayer3dtrue-cfgweapons-config-reference)
 
 Class
 :   ModeClass
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Some modes defined for *AI* usage (*e.g.* burst modes for full auto weapons) can be hidden from player with this parameter.
@@ -1416,9 +1414,9 @@ Description
 
 ### A
 
-#### [accuracy](CfgVehicles_Config_Reference#accuracy "CfgVehicles Config Reference")
+#### [accuracy](CfgVehicles_Config_Reference#accuracy-cfgvehicles-config-reference)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default value = 0.02.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default value = 0.02.
 
 Determines how easy an object is to identify. Smaller values are easier to detect.
 
@@ -1441,9 +1439,9 @@ Relationship to <#camouflage>:
 
 **camouflage** defines how hard it is for the AI to *see* that the unit is there.
 
-#### [attendant](CfgVehicles_Config_Reference#attendant "CfgVehicles Config Reference")
+#### [attendant](CfgVehicles_Config_Reference#attendant-cfgvehicles-config-reference)
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 Used for 'vehicles' to repair other 'vehicles'. Thus a hospital has an attendant that can repair soldiers. Adds the action "Heal at XXX"
 
@@ -1453,13 +1451,13 @@ attendant = true;
 
 #### AttributeValues
 
-[![Eden Editor](/wikidata/images/thumb/0/0a/edenEditor_logo.png/48px-edenEditor_logo.png)](offline_stub "Eden Editor")
+[![Eden Editor](_wikidata_images_thumb_0_0a_edenEditor_logo.png_48px-edenEditor_logo.png)](offline_stub "Eden Editor")
 
 Editing the *AttributeValues* class of objects allows you to change the default values.
 
 ##### Skill
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default 0.5
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default 0.5
 
 Changes the default Skill slider value of the unit
 
@@ -1472,7 +1470,7 @@ class AttributeValues
 
 ##### UnitPos
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 0
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 0
 
 Changes the default [setUnitPos](setUnitPos "setUnitPos") toolbox value of the unit
 
@@ -1490,7 +1488,7 @@ class AttributeValues
 };
 ```
 
-#### [audible](CfgVehicles_Config_Reference#audible "CfgVehicles Config Reference")
+#### [audible](CfgVehicles_Config_Reference#audible-cfgvehicles-config-reference)
 
 [float](TokenNameValueTypes "TokenNameValueTypes"): Default Value 1
 
@@ -1506,9 +1504,9 @@ see <#camouflage>
 
 ### C
 
-#### [...CanSee](CfgVehicles_Config_Reference#...CanSee "CfgVehicles Config Reference")
+#### [...CanSee](CfgVehicles_Config_Reference#cansee-cfgvehicles-config-reference)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Used to describe which sensory inputs are available to which crew members.
 
@@ -1546,9 +1544,9 @@ gunnerCanSee = CanSeeOptics+CanSeeEar+CanSeeCompass;
 driverCanSee = CanSeeEye+CanSeeEar+CanSeeCompass;
 ```
 
-#### [camouflage](CfgVehicles_Config_Reference#camouflage "CfgVehicles Config Reference")
+#### [camouflage](CfgVehicles_Config_Reference#camouflage-cfgvehicles-config-reference)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default Value = 2.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default Value = 2.
 
 how difficult to spot. bigger = easier
 
@@ -1568,9 +1566,9 @@ Relationship to <#accuracy>:
 Related TokenNames
 <#accuracy>, <#nameSound>, <#camouflage>
 
-#### [canDeactivateMines](CfgVehicles_Config_Reference#canDeactivateMines "CfgVehicles Config Reference")
+#### [canDeactivateMines](CfgVehicles_Config_Reference#candeactivatemines-cfgvehicles-config-reference)
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 part of the man class.
 
@@ -1578,9 +1576,9 @@ part of the man class.
 canDeactivateMines= true;	// SoldierEngineer
 ```
 
-#### [coefInside...](CfgVehicles_Config_Reference#coefInside... "CfgVehicles Config Reference")
+#### [coefInside...](CfgVehicles_Config_Reference#coefinside-cfgvehicles-config-reference)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
 ```
 coefInside = 2;			// cost for movement inside buildings
@@ -1595,9 +1593,9 @@ coefInside = 1;	// forest
 coefInsideHeur = 0.25;
 ```
 
-#### [cost](CfgVehicles_Config_Reference#cost "CfgVehicles Config Reference")
+#### [cost](CfgVehicles_Config_Reference#cost-cfgvehicles-config-reference)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default Value 50,0000
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default Value 50,0000
 
 This value reflects the attractiveness of the target to the enemy AI. When *all other considerations are equal*. A soldier eg is not interested in Air, despite it is highly attractive cost values. On the other hand, he is interested in a medic, since a medic (in normal configs) has a (while small) a higher cost, than others in the group, including the officer.
 
@@ -1609,11 +1607,11 @@ cost = 4;			// an officer
 cost = 0;			// most buildings;
 ```
 
-Related TokenNames: [type](#type_(threat)), <#cost>, <#threat>
+Related TokenNames: [type](#type-threat)), <#cost>, <#threat>
 
 ### D
 
-#### [driveThroughEnabled](CfgVehicles_Config_Reference#driveThroughEnabled "CfgVehicles Config Reference")
+#### [driveThroughEnabled](CfgVehicles_Config_Reference#drivethroughenabled-cfgvehicles-config-reference)
 
 Determines if AI can decide to go through the object. This parameter skips regular mass checking if object can smashed through
 
@@ -1621,9 +1619,9 @@ Determines if AI can decide to go through the object. This parameter skips regul
 driveThroughEnabled			= 1; // test parameter for AI knowing they can drive through the object
 ```
 
-#### [ejectDamageLimit](CfgVehicles_Config_Reference#ejectDamageLimit "CfgVehicles Config Reference")
+#### [ejectDamageLimit](CfgVehicles_Config_Reference#ejectdamagelimit-cfgvehicles-config-reference)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): If the damage value of the vehicle is higher than the ejectDamageLimit, AI will disembark the vehicle.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): If the damage value of the vehicle is higher than the ejectDamageLimit, AI will disembark the vehicle.
 
 ```
 ejectDamageLimit = 0.75;
@@ -1631,9 +1629,9 @@ ejectDamageLimit = 0.75;
 
 ### E
 
-#### [enableSweep](CfgVehicles_Config_Reference#enableSweep "CfgVehicles Config Reference")
+#### [enableSweep](CfgVehicles_Config_Reference#enablesweep-cfgvehicles-config-reference)
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true. Used by Helicopter class
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true. Used by Helicopter class
 
 ```
 enableSweep = false;	/ /UH60MG
@@ -1643,9 +1641,9 @@ Is sweeping over the target a valid technique for given helicopter?
 
 ### F
 
-#### [formation...](CfgVehicles_Config_Reference#formation... "CfgVehicles Config Reference")
+#### [formation...](CfgVehicles_Config_Reference#formation-cfgvehicles-config-reference)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 formationX = 10;	// default meters
@@ -1658,7 +1656,7 @@ wedge, echelon, V, single line, formations.
 
 #### [fsmDanger](Arma_2__Operation_Arrowhead__AI_FSM "Arma 2: Operation Arrowhead: AI FSM")
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to FSM file or CfgFSMs class
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to FSM file or CfgFSMs class
 
 Files can be found at:
 
@@ -1672,7 +1670,7 @@ fsmDanger = "A3\characters_f\scripts\formationCDanger.fsm"; // Civilian_F
 
 #### [fsmFormation](Arma_2__Operation_Arrowhead__AI_FSM "Arma 2: Operation Arrowhead: AI FSM")
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Path to FSM file or CfgFSMs class
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Path to FSM file or CfgFSMs class
 
 Files can be found at:
 
@@ -1685,9 +1683,9 @@ fsmDanger = "A3\characters_f\scripts\formationCDanger.fsm"; // Civilian_F
 
 ### G
 
-#### [...Gun...](CfgVehicles_Config_Reference#...Gun... "CfgVehicles Config Reference")
+#### [...Gun...](CfgVehicles_Config_Reference#gun-cfgvehicles-config-reference)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):degrees
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):degrees
 
 ```
 minGunElev = -60;
@@ -1700,9 +1698,9 @@ maxGunTurnAI = 30;
 
 ### H
 
-#### [...HeadTurnAI](CfgVehicles_Config_Reference#...HeadTurnAI "CfgVehicles Config Reference")
+#### [...HeadTurnAI](CfgVehicles_Config_Reference#headturnai-cfgvehicles-config-reference)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes") Degrees
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes) Degrees
 
 ```
 minHeadTurnAI = -70;	// man class
@@ -1711,9 +1709,9 @@ maxHeadTurnAI = 70;
 
 ### I
 
-#### [irScanGround](CfgVehicles_Config_Reference#irScanGround "CfgVehicles Config Reference")
+#### [irScanGround](CfgVehicles_Config_Reference#irscanground-cfgvehicles-config-reference)
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true.
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true.
 
 Probaly used to stop ai looking down
 
@@ -1721,9 +1719,9 @@ Probaly used to stop ai looking down
 irScanGround = false;	// tanks
 ```
 
-#### [irScanRange...](CfgVehicles_Config_Reference#irScanRange... "CfgVehicles Config Reference")
+#### [irScanRange...](CfgVehicles_Config_Reference#irscanrange-cfgvehicles-config-reference)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 0
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 0
 
 ```
 irScanRange = 4000;		// outdated (since Resistance)
@@ -1735,18 +1733,18 @@ irScanRangeMin = 4000;	// a vulcan
 irScanRangeMax = 10000;
 ```
 
-#### [irScanToEyeFactor](CfgVehicles_Config_Reference#irScanToEyeFactor "CfgVehicles Config Reference")
+#### [irScanToEyeFactor](CfgVehicles_Config_Reference#irscantoeyefactor-cfgvehicles-config-reference)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 1
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 1
 
 ```
 irScanToEyeFactor = 2;	// air
 irScanToEyeFactor = 5;	// shilka
 ```
 
-#### [irTarget](CfgVehicles_Config_Reference#irTarget "CfgVehicles Config Reference")
+#### [irTarget](CfgVehicles_Config_Reference#irtarget-cfgvehicles-config-reference)
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default true.
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default true.
 
 Used for (some) buildings so that they don't show up on tank radar. Save for very limited exceptions, this token should be enabled for all vehicle units.
 
@@ -1758,9 +1756,9 @@ irTarget = false;	// man
 
 ### M
 
-#### [minFireTime](CfgVehicles_Config_Reference#minFireTime "CfgVehicles Config Reference")
+#### [minFireTime](CfgVehicles_Config_Reference#minfiretime-cfgvehicles-config-reference)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default 20 seconds
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default 20 seconds
 
 ```
 minFireTime = 20;
@@ -1770,9 +1768,9 @@ Minimal time spent firing on single target.
 
 ### N
 
-#### [nameSound](CfgVehicles_Config_Reference#nameSound "CfgVehicles Config Reference")
+#### [nameSound](CfgVehicles_Config_Reference#namesound-cfgvehicles-config-reference)
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Default value: "Target"
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Default value: "Target"
 
 Namesound is used by the AI audio to indicate verbally where to go, what 'vehicle' to attack. Thus the audio speech "move to 'rock' 3 o'clock' is derived from the *nameSound*.
 
@@ -1811,9 +1809,9 @@ Related TokenNames
 
 ### P
 
-#### [preferRoads](CfgVehicles_Config_Reference#preferRoads "CfgVehicles Config Reference")
+#### [preferRoads](CfgVehicles_Config_Reference#preferroads-cfgvehicles-config-reference)
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): Default false
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): Default false
 
 ```
 preferRoads = true;	// all vehicles
@@ -1821,9 +1819,9 @@ preferRoads = true;	// all vehicles
 
 ### S
 
-#### [sensitivityEar](CfgVehicles_Config_Reference#sensitivityEar "CfgVehicles Config Reference")
+#### [sensitivityEar](CfgVehicles_Config_Reference#sensitivityear-cfgvehicles-config-reference)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Default 0.0075
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Default 0.0075
 
 Sets how well can the given unit hear others.
 The bigger the value, the better the hearing.
@@ -1832,9 +1830,9 @@ The bigger the value, the better the hearing.
 sensitivityEar = 0.13;	// man
 ```
 
-#### [...Speed](CfgVehicles_Config_Reference#...Speed "CfgVehicles Config Reference")
+#### [...Speed](CfgVehicles_Config_Reference#speed-cfgvehicles-config-reference)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): In Kph.
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): In Kph.
 
 Setting maxSpeed for infantry units too low might cause problems when working with waypoints (units won't be able to fully complete them or won't move towards them).
 
@@ -1847,13 +1845,13 @@ maxSpeed = 60;		// boat
 
 ### T
 
-Related TokenNames: [type](#type_(threat)), <#cost>, <#threat>
+Related TokenNames: [type](#type-threat)), <#cost>, <#threat>
 
-#### [threat](CfgVehicles_Config_Reference#threat "CfgVehicles Config Reference")
+#### [threat](CfgVehicles_Config_Reference#threat-cfgvehicles-config-reference)
 
-float [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Default Value {0.700000, 0.500000, 0.300000};
+float [Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Default Value {0.700000, 0.500000, 0.300000};
 
-How threatening you are to unit [types](#type_(threat)) {Soft, Armor, Air}, respectively.
+How threatening you are to unit [types](#type-threat)) {Soft, Armor, Air}, respectively.
 
 The ai for this model selects targets of opportunity, based on these values.
 
@@ -1863,11 +1861,11 @@ threat[] = {1, 0.900000, 0.100000};			// law soldier
 threat[] = {0.900000, 0.700000, 0.300000};	// bmp
 ```
 
-Related TokenNames: [type](#type_(threat)), <#cost>, <#threat>
+Related TokenNames: [type](#type-threat)), <#cost>, <#threat>
 
-#### [type](CfgVehicles_Config_Reference#type_.28threat.29 "CfgVehicles Config Reference")
+#### [type](CfgVehicles_Config_Reference#type-28threat29-cfgvehicles-config-reference)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Default Value: Armored
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Default Value: Armored
 
 This indicates the threat type of the 'vehicle'.
 
@@ -1883,13 +1881,13 @@ type = VAir;
 
 Vehicles (and buildings) are armoured, humans are 'soft' and aircraft (obviously) are air
 
-Related TokenNames: [type](#type_(threat)), <#cost>, <#threat>
+Related TokenNames: [type](#type-threat)), <#cost>, <#threat>
 
 ### U
 
-#### [unloadInCombat](CfgVehicles_Config_Reference#unloadInCombat "CfgVehicles Config Reference")
+#### [unloadInCombat](CfgVehicles_Config_Reference#unloadincombat-cfgvehicles-config-reference)
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"): default true
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes): default true
 
 ```
 unloadInCombat = false;
@@ -1901,10 +1899,10 @@ All true vehicles will cause ai to disembark when in combat.
 
 ### V
 
-#### [variantsAI[]](CfgMoves_Config_Reference#variantsAI.5B.5D "CfgMoves Config Reference")
+#### [variantsAI[]](CfgMoves_Config_Reference#variantsai5b5d-cfgmoves-config-reference)
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in *States* when there are several variations on the same animation (usually idles) that can be played randomly.
@@ -1936,10 +1934,10 @@ variantsAI[] = {"Mi17_Cargo02", 0.4, "Mi17_Cargo02_V1", 0.1, "Mi17_Cargo02_V2", 
 variantsAI[] = {"aidlpercmstpsraswlnrdnon_1", 0.333, "aidlpercmstpsraswlnrdnon_2", 0.333, "aidlpercmstpsraswlnrdnon_3", 0.334};
 ```
 
-#### [visibleSize](CfgMoves_Config_Reference#visibleSize "CfgMoves Config Reference")
+#### [visibleSize](CfgMoves_Config_Reference#visiblesize-cfgmoves-config-reference)
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *States*, probably used for calculating how visible a character is for the *AI*, based on his stance/animation.
@@ -1955,9 +1953,9 @@ visibleSize = 0.100123;	// AmovPpneMstpSrasWrflDnon		..when prone.
 
 ### A
 
-#### [AIAvoidStance](Arma_3_CfgSurfaces_Config_Reference#AIAvoidStance "Arma 3 CfgSurfaces Config Reference")
+#### [AIAvoidStance](Arma_3_CfgSurfaces_Config_Reference#aiavoidstance-arma-3-cfgsurfaces-config-reference)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Allows restricting the AI from entering prone with two levels of emphasis
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Allows restricting the AI from entering prone with two levels of emphasis
 
 | Value | Description |
 | --- | --- |
@@ -1971,16 +1969,16 @@ visibleSize = 0.100123;	// AmovPpneMstpSrasWrflDnon		..when prone.
 
 ### G
 
-#### [grassCover](Arma_3_CfgSurfaces_Config_Reference#grassCover "Arma 3 CfgSurfaces Config Reference")
+#### [grassCover](Arma_3_CfgSurfaces_Config_Reference#grasscover-arma-3-cfgsurfaces-config-reference)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Reduces visibleSize (taken from [CfgMovesBasic](CfgMoves_Config_Reference#visibleSize "CfgMoves Config Reference")) of unit for AI visibility movement computations (cannot make fully invisible) - it is NOT about visual drawing
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Reduces visibleSize (taken from [CfgMovesBasic](CfgMoves_Config_Reference#visiblesize-cfgmoves-config-reference)) of unit for AI visibility movement computations (cannot make fully invisible) - it is NOT about visual drawing
 
 ```
 grassCover = 0;		// Used by GdtStratisConcrete, there will be no simulated grass cover at a distance
 grassCover = 0.05;	// Used by GdtStratisGreenGrass, there will be some simulated grass cover at a distance
 ```
 
-## [CfgCloudlets](Arma_3_Particle_Effects#Definition_of_part-effect "Arma 3 Particle Effects")
+## [CfgCloudlets](Arma_3_Particle_Effects#definition-of-part-effect-arma-3-particle-effects)
 
 ### B
 
@@ -1988,13 +1986,13 @@ grassCover = 0.05;	// Used by GdtStratisGreenGrass, there will be some simulated
 
 Sets if particles are in the AI visibility tests (default true) - false for better performance but AI is able to see through particles
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 blockAIVisibility = true;
 ```
 
-## [CfgFormations](2D_Editor__Waypoints#Formation "2D Editor: Waypoints")
+## [CfgFormations](2D_Editor__Waypoints#formation-2d-editor-waypoints)
 
 This class lists the formations for each side, each side containing nine classes:
 
@@ -2017,7 +2015,7 @@ Subclass of above formation classes, contains fixed positions for formation
 
 ##### FormationPositionInfoN[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Sets fixed position from formation center for position N [*[citation needed](offline_stub "Template:cn")*]
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Sets fixed position from formation center for position N [*[citation needed](offline_stub "Template:cn")*]
 
 ```
 class Fixed // Taken from Wedge class
@@ -2033,7 +2031,7 @@ Subclass of above formation classes, contains pattern for when there are not eno
 
 ##### FormationPositionInfoN[]
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes"): Sets pattern position from previous fixed/pattern position N [*[citation needed](offline_stub "Template:cn")*]
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes): Sets pattern position from previous fixed/pattern position N [*[citation needed](offline_stub "Template:cn")*]
 
 ```
 class Pattern // Taken from Wedge class

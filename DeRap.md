@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Mikero Tools](offline_stub "Category:Mikero Tools")
 
 DeRap Version 1.xx by Mikero.

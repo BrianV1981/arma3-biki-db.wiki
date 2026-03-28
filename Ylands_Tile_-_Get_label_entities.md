@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get label entities](index "Ylands Tile - Get label entities"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

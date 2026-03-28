@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Field Manual - Multiplayer](index "Arma 3 Field Manual - Multiplayer"))  
 
 Category: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")

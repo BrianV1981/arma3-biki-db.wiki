@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Multiplayer Squads](Category_Operation_Flashpoint__Multiplayer_Squads "Category:Operation Flashpoint: Multiplayer Squads")
 
 ## Introduction

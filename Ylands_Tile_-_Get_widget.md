@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get widget](index "Ylands Tile - Get widget"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Deathguy](offline_stub "User:Deathguy")(Redirected from [Deathguy's Sandbox](index "Deathguy's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

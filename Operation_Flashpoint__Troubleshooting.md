@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Troubleshooting](offline_stub "Category:Operation Flashpoint: Troubleshooting")
 
 This article's main purpose is to document common problems and solutions to fix those problems in [Operation Flashpoint](offline_stub "Category:Operation Flashpoint").

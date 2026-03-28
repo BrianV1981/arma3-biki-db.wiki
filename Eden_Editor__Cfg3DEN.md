@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
 ```

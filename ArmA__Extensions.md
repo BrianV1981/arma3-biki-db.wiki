@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Extensions](index "ArmA: Extensions"))  
 
 Category: [ArmA: Armed Assault: Extensions](offline_stub "Category:ArmA: Armed Assault: Extensions")

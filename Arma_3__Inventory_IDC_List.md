@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [GUI Topics](offline_stub "Category:GUI Topics")
 
 ⓘ

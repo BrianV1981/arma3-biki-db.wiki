@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Labels](index "Ylands Tutorial - Labels"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

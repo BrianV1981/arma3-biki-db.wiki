@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
 |  |  |
@@ -65,28 +63,28 @@ Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
 * Special US Forces leading by Leon Ortega have to search the President of North Sahrani who is escaped to Rahmadi.
 
-* [![Leon Ortega](/wikidata/images/thumb/5/5f/Arma_rc_ortega.jpg/120px-Arma_rc_ortega.jpg)](offline_stub "Leon Ortega")
+* [![Leon Ortega](_wikidata_images_thumb_5_5f_Arma_rc_ortega.jpg_120px-Arma_rc_ortega.jpg)](offline_stub "Leon Ortega")
 
   Leon Ortega
 
 ### Mercenaries (Queen's Gambit)
 
-* [![John Wicks, Leader](/wikidata/images/thumb/9/97/Arma_merc_wicks.jpg/120px-Arma_merc_wicks.jpg)](offline_stub "John Wicks, Leader")
+* [![John Wicks, Leader](_wikidata_images_thumb_9_97_Arma_merc_wicks.jpg_120px-Arma_merc_wicks.jpg)](offline_stub "John Wicks, Leader")
 
   John Wicks, Leader
-* [![Kurt Lambowski, Grenadier](/wikidata/images/thumb/d/d9/Arma_merc_lamb.jpg/120px-Arma_merc_lamb.jpg)](offline_stub "Kurt Lambowski, Grenadier")
+* [![Kurt Lambowski, Grenadier](_wikidata_images_thumb_d_d9_Arma_merc_lamb.jpg_120px-Arma_merc_lamb.jpg)](offline_stub "Kurt Lambowski, Grenadier")
 
   Kurt Lambowski, Grenadier
-* [![Sgt Fawas, Miner](/wikidata/images/thumb/a/a0/Arma_merc_fawas.jpg/120px-Arma_merc_fawas.jpg)](offline_stub "Sgt Fawas, Miner")
+* [![Sgt Fawas, Miner](_wikidata_images_thumb_a_a0_Arma_merc_fawas.jpg_120px-Arma_merc_fawas.jpg)](offline_stub "Sgt Fawas, Miner")
 
   Sgt Fawas, Miner
-* [![Denys de Jong, Sniper](/wikidata/images/thumb/b/b7/Arma_merc_jong.jpg/120px-Arma_merc_jong.jpg)](offline_stub "Denys de Jong, Sniper")
+* [![Denys de Jong, Sniper](_wikidata_images_thumb_b_b7_Arma_merc_jong.jpg_120px-Arma_merc_jong.jpg)](offline_stub "Denys de Jong, Sniper")
 
   Denys de Jong, Sniper
-* [![Tom Larson, Repair Man](/wikidata/images/thumb/4/49/Arma_merc_larson.jpg/120px-Arma_merc_larson.jpg)](offline_stub "Tom Larson, Repair Man")
+* [![Tom Larson, Repair Man](_wikidata_images_thumb_4_49_Arma_merc_larson.jpg_120px-Arma_merc_larson.jpg)](offline_stub "Tom Larson, Repair Man")
 
   Tom Larson, Repair Man
-* [![Deyan Robinson, Machine Gunner](/wikidata/images/thumb/1/1f/Arma_merc_robin.jpg/120px-Arma_merc_robin.jpg)](offline_stub "Deyan Robinson, Machine Gunner")
+* [![Deyan Robinson, Machine Gunner](_wikidata_images_thumb_1_1f_Arma_merc_robin.jpg_120px-Arma_merc_robin.jpg)](offline_stub "Deyan Robinson, Machine Gunner")
 
   Deyan Robinson, Machine Gunner
 

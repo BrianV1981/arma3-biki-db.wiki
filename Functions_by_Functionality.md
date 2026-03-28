@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Functions by Functionality](index "Functions by Functionality"))
 
 | Function Group | Description | Examples | Only for | #Functions / #Subcategories |

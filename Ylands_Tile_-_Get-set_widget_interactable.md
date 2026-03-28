@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set widget interactable](index "Ylands Tile - Get-set widget interactable"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Interactable
 
-[![YlandsTile-670-get.png](/wikidata/images/7/7d/YlandsTile-670-get.png)](offline_stub)
+[![YlandsTile-670-get.png](_wikidata_images_7_7d_YlandsTile-670-get.png)](offline_stub)
 
-[![YlandsTile-670-set.png](/wikidata/images/7/75/YlandsTile-670-set.png)](offline_stub)
+[![YlandsTile-670-set.png](_wikidata_images_7_75_YlandsTile-670-set.png)](offline_stub)
 
 ```
 get interactable(): boolean;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [JIP](index "JIP"))  
 
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
@@ -7,9 +5,9 @@ Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutor
 This page aims to explain notions and specificities of Multiplayer Scripting and its differences with Singleplayer Scripting.  
 It features three parts:
 
-1. [Notions and general knowledge](#Notions_and_general_knowledge)
-2. [Structuring Multiplayer code](#Structuring_Multiplayer_code)
-3. [Testing locally](#Testing_locally)
+1. [Notions and general knowledge](#notions-and-general-knowledge)
+2. [Structuring Multiplayer code](#structuring-multiplayer-code)
+3. [Testing locally](#testing-locally)
 
 # Notions and general knowledge
 
@@ -23,7 +21,7 @@ Client-Server relationship
   + The server is a machine that distributes information among clients, such as unit positions, vehicle speeds, etc.
   + The server can be either a dedicated machine, or hosted by a player; in the latter it means the server can have a [player](player "player") unit.
 * A machine connected to a server is called a **client**.
-  + Clients can join a mission *after* it started: they are considered "[JIP](#Join_In_Progress)" and scripting should be adapted to them. See the [Join In Progress](#Join_In_Progress) chapter for more information.
+  + Clients can join a mission *after* it started: they are considered "[JIP](#join-in-progress)" and scripting should be adapted to them. See the [Join In Progress](#join-in-progress) chapter for more information.
 
 ⓘ
 
@@ -46,11 +44,11 @@ The other way around, some Singleplayer commands do not work in Multiplayer (e.g
 
 |  |  |
 | --- | --- |
-| [LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | a **local** argument means an argument that is processed on the machine where the command is executed |
-| [GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | a **global** argument means any argument, even a remote one |
-| [LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | a **local** effect means that the effect will only happen on the machine where the command is executed |
-| [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | a **global** effect means that all the computers will receive it |
-| [SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting") | **server exec** means that the command or function has to be executed on the server machine, either mission host or dedicated server |
+| [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting) | a **local** argument means an argument that is processed on the machine where the command is executed |
+| [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting) | a **global** argument means any argument, even a remote one |
+| [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting) | a **local** effect means that the effect will only happen on the machine where the command is executed |
+| [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting) | a **global** effect means that all the computers will receive it |
+| [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting) | **server exec** means that the command or function has to be executed on the server machine, either mission host or dedicated server |
 
 ⓘ
 
@@ -67,7 +65,7 @@ See also:
 
 ⓘ
 
-* For obvious reasons, a server cannot be [JIP](#Join_In_Progress).
+* For obvious reasons, a server cannot be [JIP](#join-in-progress).
 * Use [didJIP](didJIP "didJIP") to determine if a client joined during the game.
 
 | [Scripting Commands](offline_stub "Category:Scripting Commands") | Server | | Player client | [Headless client](Arma_3__Headless_Client "Arma 3: Headless Client") | Note |
@@ -140,20 +138,20 @@ This function doesn't make the JIP distinction and should be used along [didJIP]
 
 [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
-Since Arma 3 the ["Local" Event Handler](Arma_3__Event_Handlers#Local "Arma 3: Event Handlers") triggers when an object's locality is changed.
+Since Arma 3 the ["Local" Event Handler](Arma_3__Event_Handlers#local-arma-3-event-handlers) triggers when an object's locality is changed.
 
 ### Code examples
 
 | Code | Argu-ments | Effect | Description |
 | --- | --- | --- | --- |
-| remoteUnit <setDamage> 1; | [GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | Any unit (local or remote) will die, and all the computers will know |
-| localUnit <addMagazine> "30Rnd_556x45_STANAG"; | [LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | Only a local unit can have its inventory edited with this command, but all the machines will be notified: if a player looks into the *localUnit* inventory, the added magazine will be there |
-| remoteUnit <setFace> "Miller"; | [GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | [LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | Any unit (local or remote) can get its face changed, but the new face will not be propagated through the network. Only the local machine's player will see the effect of the command ⓘ  This command should ideally be **executed on every machine**, for example with:   [remoteUnit, "Miller"] <remoteExec> ["setFace", 0, <true>];   See the [Remote Execution](#Remote_Execution) chapter for more information. |
-| localCamera <cameraEffect> ["Internal", "Back"]; | [LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | [LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting") | Only a local camera can be entered, and of course only the local machine will see through this camera |
+| remoteUnit <setDamage> 1; | [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting) | [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting) | Any unit (local or remote) will die, and all the computers will know |
+| localUnit <addMagazine> "30Rnd_556x45_STANAG"; | [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting) | [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting) | Only a local unit can have its inventory edited with this command, but all the machines will be notified: if a player looks into the *localUnit* inventory, the added magazine will be there |
+| remoteUnit <setFace> "Miller"; | [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting) | [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting) | Any unit (local or remote) can get its face changed, but the new face will not be propagated through the network. Only the local machine's player will see the effect of the command ⓘ  This command should ideally be **executed on every machine**, for example with:   [remoteUnit, "Miller"] <remoteExec> ["setFace", 0, <true>];   See the [Remote Execution](#remote-execution) chapter for more information. |
+| localCamera <cameraEffect> ["Internal", "Back"]; | [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting) | [LELocal](Multiplayer_Scripting#locality-multiplayer-scripting) | Only a local camera can be entered, and of course only the local machine will see through this camera |
 
 ## Network ID
 
-Network IDs identify machines and network objects. They can be used to target proper machines with remote execution; see the [Remote Execution](#Remote_Execution) chapter for more information.
+Network IDs identify machines and network objects. They can be used to target proper machines with remote execution; see the [Remote Execution](#remote-execution) chapter for more information.
 
 ⚠
 
@@ -211,7 +209,7 @@ PublicVariable commands allow to send **global** variables to specified machines
 * Short variable names should be used for network performance
 * These commands shouldn't be used intensely for the same reason
 
-| Command | Effect | [JIP](#Join_In_Progress) synchronised |
+| Command | Effect | [JIP](#join-in-progress) synchronised |
 | --- | --- | --- |
 | [publicVariable](publicVariable "publicVariable") | Set/update a variable value from the local machine to all the other machines (including server) | Checked |
 | [publicVariableServer](publicVariableServer "publicVariableServer") | Set/update a variable value **from a client to the server** | Unchecked |
@@ -229,7 +227,7 @@ This sends the variable name and value to the clients.
 * If the variable is not yet declared on their machine, it will declare it as well.
 * If the variable already exists, **the value is overridden** by the server's value.
 * If the variable changes again on the server, it has to be manually [publicVariable](publicVariable "publicVariable")'d once again!
-* A [JIP](#Join_In_Progress) player will synchronise **server's** [publicVariable](publicVariable "publicVariable")'d variables **before** executing **init.sqf**. See [Initialisation Order](Initialisation_Order "Initialisation Order") for more information.
+* A [JIP](#join-in-progress) player will synchronise **server's** [publicVariable](publicVariable "publicVariable")'d variables **before** executing **init.sqf**. See [Initialisation Order](Initialisation_Order "Initialisation Order") for more information.
   + A JIP player will **not** synchronise [publicVariableClient](publicVariableClient "publicVariableClient")-received variables after he disconnects/reconnects. Only server-known public variables sent with [publicVariable](publicVariable "publicVariable") will be synchronised.
 
 ### setVariable command
@@ -242,10 +240,10 @@ In Arma 3 it is possible to broadcast the [nil](nil "nil") value, thus deleting 
 
 ## Player connection events
 
-The following commands will execute given code when a player is connecting or disconnecting. This code will run for players connecting in the lobby **and** for [JIP](#Join_In_Progress) players!
+The following commands will execute given code when a player is connecting or disconnecting. This code will run for players connecting in the lobby **and** for [JIP](#join-in-progress) players!
 
-* ["PlayerConnected" mission Event Handler](Arma_3__Mission_Event_Handlers#PlayerConnected "Arma 3: Mission Event Handlers")
-* ["PlayerDisconnected" mission Event Handler](Arma_3__Mission_Event_Handlers#PlayerDisconnected "Arma 3: Mission Event Handlers")
+* ["PlayerConnected" mission Event Handler](Arma_3__Mission_Event_Handlers#playerconnected-arma-3-mission-event-handlers)
+* ["PlayerDisconnected" mission Event Handler](Arma_3__Mission_Event_Handlers#playerdisconnected-arma-3-mission-event-handlers)
 
 ⓘ
 
@@ -287,7 +285,7 @@ A player that joined in progress will be referred to as **JIP player**.
 To disable JIP on a server:
 
 * the server admin can disable playable slots on the role selection screen
-* the mission designer can [disable AI](Description.ext#disabledAI "Description.ext") within mission config
+* the mission designer can [disable AI](Description.ext#disabledai-descriptionext) within mission config
 
 However, JIP remains available if respawn is enabled in the mission.
 
@@ -310,7 +308,7 @@ A JIP player will have a lot of information synchronised ([publicVariable](publi
 ⚠
 
 All the **initialisation fields** code get executed again for **each and every JIP connecting player**.  
-This means that code with global effect [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting") (such as [setDamage](setDamage "setDamage")) **WILL** be re-executed (depending on locality)!
+This means that code with global effect [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting) (such as [setDamage](setDamage "setDamage")) **WILL** be re-executed (depending on locality)!
 
 ### Related Commands
 
@@ -336,7 +334,7 @@ This means that code with global effect [GEGlobal](Multiplayer_Scripting#Localit
 * Once an objective is reached, **the server tells the players** via [remoteExec](remoteExec "remoteExec")/[remoteExecCall](remoteExecCall "remoteExecCall"), [publicVariable](publicVariable "publicVariable") or [setVariable](setVariable "setVariable")
 * Players can get their client-side UI code triggered by the server
 
-See [this earlier chapter](#Different_machines_and_how_to_target_them) to know how to target specific machines.
+See [this earlier chapter](#different-machines-and-how-to-target-them) to know how to target specific machines.
 
 ### Server
 
@@ -387,13 +385,13 @@ The usual four steps of coding are the following:
 * Think it well
   + If you cannot figure out how to write your code, say what you want to do out loud or write it down in your language, then replace it by code little by little.
 * Make it work
-  + use the [-showScriptErrors](Arma_3__Startup_Parameters#Developer_Options "Arma 3: Startup Parameters") startup parameter to see your code errors.
+  + use the [-showScriptErrors](Arma_3__Startup_Parameters#developer-options-arma-3-startup-parameters) startup parameter to see your code errors.
 * Make it readable
   + name your variables properly, as if you had to give it to someone that should get it without the need of explaining
 * Optimise then
   + use more performance-friendly commands, reduce your search radius and loop frequencies once everything works.
 
-See [Code Optimisation - Rules](Code_Optimisation#Rules "Code Optimisation") for advices and more information.
+See [Code Optimisation - Rules](Code_Optimisation#rules-code-optimisation) for advices and more information.
 
 ## See also
 
@@ -440,7 +438,7 @@ To properly test MP scripting locality issues, it is recommended to run a **dedi
 
 ## Player-Hosted Server
 
-While this method covers less cases than the [Dedicated Server Test](#Dedicated_Server_Test) method above, this method is faster:
+While this method covers less cases than the [Dedicated Server Test](#dedicated-server-test) method above, this method is faster:
 
 * Open the [Arma 3: Launcher](Arma_3__Launcher "Arma 3: Launcher") and disable [BattlEye](BattlEye "BattlEye")
 * Select the mods that the host will use (if any)

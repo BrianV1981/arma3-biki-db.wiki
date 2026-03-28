@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
 
-[![](/wikidata/images/b/bb/icon_map_synchro.jpg)](File_icon_map_synchro.jpg)
+[![](_wikidata_images_b_bb_icon_map_synchro.jpg)](File_icon_map_synchro.jpg)
 
 Trigger synchronised to waypoint
 

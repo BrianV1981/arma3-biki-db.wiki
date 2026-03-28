@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [sleep](sleep "sleep") pauses the waiting when the game is paused, where [uiSleep](uiSleep "uiSleep") does not.
 
 | [sleep](sleep "sleep") | [uiSleep](uiSleep "uiSleep") |

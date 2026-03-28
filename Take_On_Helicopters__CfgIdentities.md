@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[CfgIdentities](offline_stub "Category:CfgIdentities")
 
 ### Faces

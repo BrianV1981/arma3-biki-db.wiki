@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [BOOL](index "BOOL"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")

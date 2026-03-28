@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -30,7 +28,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [currentNamespace](currentNamespace "currentNamespace") [uiNamespace](uiNamespace "uiNamespace") [parsingNamespace](parsingNamespace "parsingNamespace") [profileNamespace](profileNamespace "profileNamespace") [localNamespace](localNamespace "localNamespace") [serverNamespace](serverNamespace "serverNamespace") [allVariables](allVariables "allVariables") [with](with "with") [Forward Compatibility](ArmA__Editing#Forward_Compatibility "ArmA: Editing")
+:   [currentNamespace](currentNamespace "currentNamespace") [uiNamespace](uiNamespace "uiNamespace") [parsingNamespace](parsingNamespace "parsingNamespace") [profileNamespace](profileNamespace "profileNamespace") [localNamespace](localNamespace "localNamespace") [serverNamespace](serverNamespace "serverNamespace") [allVariables](allVariables "allVariables") [with](with "with") [Forward Compatibility](ArmA__Editing#forward-compatibility-arma-editing)
 
 ### Notes
 

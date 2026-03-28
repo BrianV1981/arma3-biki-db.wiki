@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Moves](offline_stub "Category:Moves")
 
 ## Syntax

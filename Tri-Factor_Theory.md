@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 
 The **Tri-Factor Theory** (or unofficially the "Triple-S" theory) consists of doing an offensive maneuver using three principles:

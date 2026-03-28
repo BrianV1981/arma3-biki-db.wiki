@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Revellion](offline_stub "User:Revellion")(Redirected from [Revellion's Sandbox](index "Revellion's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

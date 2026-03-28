@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character get custom camera](index "Ylands Tile - Character get custom camera"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

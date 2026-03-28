@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
 
 Hover & click on the images for description
@@ -18,8 +16,8 @@ Syntax:
 :   point1 vectorDistance point2
 
 Parameters:
-:   point1: [Position3D](Position#Introduction "Position") or [Position2D](Position#Introduction "Position") - (since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"), z coordinate is defaulted to 0)
-:   point2: [Position3D](Position#Introduction "Position") or [Position2D](Position#Introduction "Position") - (since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"), z coordinate is defaulted to 0)
+:   point1: [Position3D](Position#introduction-position) or [Position2D](Position#introduction-position) - (since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"), z coordinate is defaulted to 0)
+:   point2: [Position3D](Position#introduction-position) or [Position2D](Position#introduction-position) - (since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00"), z coordinate is defaulted to 0)
 
 Return Value:
 :   [Number](Number "Number")

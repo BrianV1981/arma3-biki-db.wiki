@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 Hover & click on the images for description
@@ -20,8 +18,8 @@ Syntax:
 Parameters:
 :   code: [Code](Code "Code") to execute on each array item - available variables:
 
-    * [_x](Magic_Variables#x "Magic Variables"): iterated item
-    * [_forEachIndex](Magic_Variables#forEachIndex "Magic Variables"): item's index
+    * [_x](Magic_Variables#x-magic-variables): iterated item
+    * [_forEachIndex](Magic_Variables#foreachindex-magic-variables): item's index
 :   array: [Array](Array "Array") - the array to iterate over
 
 Return Value:
@@ -40,7 +38,7 @@ Example 2:
 
     <private> _array [=](a___b) [1, 1, 2, 2, 1, 1, 2, 2];
     {
-    <if> ([_x](Magic_Variables#x) [==](a____b) 2) <then> { _array <deleteAt> [_forEachIndex](Magic_Variables#forEachIndex) };
+    <if> ([_x](Magic_Variables#x) [==](a____b) 2) <then> { _array <deleteAt> [_forEachIndex](Magic_Variables#foreachindex) };
     } forEachReversed _array;
     // _array will be [1,1,1,1] here
 
@@ -48,7 +46,7 @@ Example 2:
 
     <private> _array [=](a___b) [1, 1, 2, 2, 1, 1, 2, 2];
     {
-    <if> ([_x](Magic_Variables#x) [==](a____b) 2) <then> { _array <deleteAt> [_forEachIndex](Magic_Variables#forEachIndex) };
+    <if> ([_x](Magic_Variables#x) [==](a____b) 2) <then> { _array <deleteAt> [_forEachIndex](Magic_Variables#foreachindex) };
     } <forEach> _array;
     // _array will be [1, 1, 2, 1, 1, 2] here
 
@@ -56,7 +54,7 @@ Example 3:
 :   Deleting items from array with more complex condition than just comparison.
 
     {
-    <if> ([!](__a)<alive> [_x](Magic_Variables#x)) <then> { _vehicles <deleteAt> [_forEachIndex](Magic_Variables#forEachIndex) };
+    <if> ([!](__a)<alive> [_x](Magic_Variables#x)) <then> { _vehicles <deleteAt> [_forEachIndex](Magic_Variables#foreachindex) };
     } forEachReversed _vehicles;
 
 ### Additional Information

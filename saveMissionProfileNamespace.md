@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -15,7 +13,7 @@ Description:
     This way each mission maker can create persistent data that is both mission and player profile specific. The file is only created when the save operation is invoked with this command.  
       
     It is also possible to share the same mission profile variables between several missions.
-    To override the default behaviour, create a missionGroup entry in [Description.ext](Description.ext#missionGroup "Description.ext"), for example `missionGroup = "TAG_MyMissionCollectionName";`.
+    To override the default behaviour, create a missionGroup entry in [Description.ext](Description.ext#missiongroup-descriptionext), for example `missionGroup = "TAG_MyMissionCollectionName";`.
     This will create TAG_MyMissionCollectionName.vars file instead of the default-named one, which would be loaded into every mission with a matching missionGroup entry.
 
 Groups:

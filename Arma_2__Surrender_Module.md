@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 **Surrender (SRRS)** module makes AI soldiers surrendering when in confusion, or outnumbered.

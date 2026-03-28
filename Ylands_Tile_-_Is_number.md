@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Is number](index "Ylands Tile - Is number"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Is Not A Number(Object)
 
-[![YlandsTile-824.png](/wikidata/images/1/12/YlandsTile-824.png)](offline_stub)
+[![YlandsTile-824.png](_wikidata_images_1_12_YlandsTile-824.png)](offline_stub)
 
 ```
 function isNaN(number: any): boolean;

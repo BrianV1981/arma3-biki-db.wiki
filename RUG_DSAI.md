@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")
 
 a Cooperation by Wolfrug and [6thSense.eu](6thSense.eu "6thSense.eu")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Johnnie walkerz](offline_stub "User:Johnnie walkerz")(Redirected from [Johnnie walkerz's Sandbox](index "Johnnie walkerz's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

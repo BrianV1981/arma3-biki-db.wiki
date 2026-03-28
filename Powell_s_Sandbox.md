@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Powell](offline_stub "User:Powell")(Redirected from [Powell's Sandbox](index "Powell's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 *Ask questions, discuss technical issues, or post useful discoveries about the MediaWiki software.*
 
 |  |  |  |  |  |  |  |

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set post process contrast](index "Ylands Tile - Get-set post process contrast"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

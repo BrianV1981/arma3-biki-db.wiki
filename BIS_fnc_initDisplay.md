@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   This function is a central part of how BI handles UIs. For a full explanation see [this page](GUI_Tutorial#BIS_fnc_initDisplay "GUI Tutorial").
+:   This function is a central part of how BI handles UIs. For a full explanation see [this page](GUI_Tutorial#bis-fnc-initdisplay-gui-tutorial).
 
 Execution:
 :   [call](call "call")
@@ -26,7 +24,7 @@ Parameters:
     * [] - Init displays during preStart
     * [mode, params, displayClass, scriptPath, register]
       + mode: [String](String "String") - Mode, can be "onLoad" or "onUnload"
-      + params: [Array](Array "Array") - Parameters passed from [onLoad](User_Interface_Event_Handlers#onLoad "User Interface Event Handlers") or [onUnload](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers") UI event handler
+      + params: [Array](Array "Array") - Parameters passed from [onLoad](User_Interface_Event_Handlers#onload-user-interface-event-handlers) or [onUnload](User_Interface_Event_Handlers#onunload-user-interface-event-handlers) UI event handler
       + displayClass: [String](String "String") - [Display](Display "Display") class, usually to format "RscDisplayXXX"
       + scriptPath: [String](String "String") - Script path from CfgScriptPaths
       + register: [Number](Number "Number") or [Boolean](Boolean "Boolean") - Save variables associated with the display to the uiNamespace. Usually this is false when the function is called from a control.

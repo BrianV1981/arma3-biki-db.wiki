@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
 This lists all the p3d filenames and their associated classnames under *class NonStrategic* in cfgVehicles that are configured in the game config files.
@@ -21,13 +19,13 @@ Files from *Res\Addons\O.pbo*, the *Addons* folder, *Dta\Misc.pbo* and other pla
 | P3d Filenames | Class Names | Description |
 |  |  |  |
 | Drevtank | "TargetGrenade" | Fake Tank |
-| empty  also used in [class Logic](Models___Classnames__CfgVehicles_-_Class_Man#class_Logic:_All "Models & Classnames: CfgVehicles - Class Man") and [class EmptyDetector](Models___Classnames__CfgNonAIVehicles#class_EmptyDetector "Models & Classnames: CfgNonAIVehicles") | "HeliHEmpty" | Invisible Helipad |
+| empty  also used in [class Logic](Models___Classnames__CfgVehicles_-_Class_Man#class-logic-all-models--classnames-cfgvehicles---class-man) and [class EmptyDetector](Models___Classnames__CfgNonAIVehicles#class-emptydetector-models--classnames-cfgnonaivehicles) | "HeliHEmpty" | Invisible Helipad |
 | Heli_H | "HeliH" | HeliPad 'H' |
 | kasna | "Fountain" | Fountain |
 | **O\Hous\kasna_new** | **"FountainNew"** | **Fountain** |
 | kostelik | "Chapel001" | Chapel |
 | ohniste | "Fire" | Fire |
-| terc  also used in [Class Strategic](Models___Classnames__CfgVehicles_-_Strategic#class_Strategic_:_Building "Models & Classnames: CfgVehicles - Strategic") | "TargetTraining" | Target |
+| terc  also used in [Class Strategic](Models___Classnames__CfgVehicles_-_Strategic#class-strategic--building-models--classnames-cfgvehicles---strategic) | "TargetTraining" | Target |
 
 #### class Church : NonStrategic
 
@@ -132,14 +130,14 @@ Files from *Res\Addons\O.pbo*, the *Addons* folder, *Dta\Misc.pbo* and other pla
 | hospital | "Househospital" | Hospital |
 | hospoda_mesto | "Househospoda_mesto" | Tavern (Ent) |
 | Hruzdum | "Househruzdum" | Damaged House (Ent) |
-| **O\Hous\invisible_house**  also used in [class HousesDataDisk](#class_HousesDataDisk_:_House) | **"ResHouseinvisible_house"** | **Invisible House** |
+| **O\Hous\invisible_house**  also used in [class HousesDataDisk](#class-housesdatadisk--house) | **"ResHouseinvisible_house"** | **Invisible House** |
 | kostel_trosky | "Housekostel_trosky" | Ruined Church |
 | **O\Hous\kostelin** | **"ResHousekostelin"** | **Church (Ent)** |
 | **O\Misc\leseni2x** | **"Houseleseni2x"** | **Scaffold** |
 | Majak | "Housemajak" | LightHouse |
 | Mesto_dum | "Housemesto_dum" | Large House |
-| **O\Hous\nabrezi**  also used in [class HousesDataDisk](#class_HousesDataDisk_:_House) | **"ResHousenabrezi"** | **Dock** |
-| **O\Hous\nabrezi_najezd**  also used in [class HousesDataDisk](#class_HousesDataDisk_:_House) | **"ResHousenabrezi_najezd"** | **Dock** |
+| **O\Hous\nabrezi**  also used in [class HousesDataDisk](#class-housesdatadisk--house) | **"ResHousenabrezi"** | **Dock** |
+| **O\Hous\nabrezi_najezd**  also used in [class HousesDataDisk](#class-housesdatadisk--house) | **"ResHousenabrezi_najezd"** | **Dock** |
 | **O\Hous\OrlHot** | **"ResHouseOrlHot"** | **Large House** |
 | PleChbud | "Houseplechbud" | Outside Toilet |
 | **O\Misc\pumpa** | **"Housepumpa"** | **Water Pump** |
@@ -172,17 +170,17 @@ Files from *Res\Addons\O.pbo*, the *Addons* folder, *Dta\Misc.pbo* and other pla
 | **O\Hous\domek_sedy** | **"Dum05"** | **Small House (Ent)** |
 | **O\Hous\domek_zluty** | **"Dum07"** | **Yellow House (Ent)** |
 | **O\Hous\Hlidac_budka** | **"Dum04"** | **Guard Hut (Ent)** |
-| **O\Hous\invisible_house**  also used in [class House](#class_House_:_NonStrategic) | **"Dum17"** | **Invisible House** |
+| **O\Hous\invisible_house**  also used in [class House](#class-house--nonstrategic) | **"Dum17"** | **Invisible House** |
 | **O\Tree\Javor01posed** | **"Dum16"** | **Guard Post In Tree** |
 | **O\Hous\Kbud** | **"Dum02"** | **Outdoor Toilet (Ent)** |
 | **O\Misc\leseni4x** | **"Dum13"** | **Scaffold** |
-| **O\Hous\nabrezi**  also used in [class House](#class_House_:_NonStrategic) | **"Dum14"** | **Dock** |
-| **O\Hous\nabrezi_najezd**  also used in [class House](#class_House_:_NonStrategic) | **"Dum15"** | **Dock** |
+| **O\Hous\nabrezi**  also used in [class House](#class-house--nonstrategic) | **"Dum14"** | **Dock** |
+| **O\Hous\nabrezi_najezd**  also used in [class House](#class-house--nonstrategic) | **"Dum15"** | **Dock** |
 | **O\Hous\Panelak** | **"Dum01"** | **Flats 2-Storey (Ent)** |
 | **O\Hous\Panelak2** | **"Dum11"** | **Flats 4-Storey (Ent)** |
 | **O\Hous\Panelak3** | **"Dum12"** | **Flats 8-Storey (Ent)** |
 | **O\Hous\posed** | **"Dum06"** | **Wooden Tower** |
-| **O\Misc\seno_balik**  also used in cfgNonAIVehicles - [Other Proxies](Models___Classnames__CfgNonAIVehicles#Other_Proxies "Models & Classnames: CfgNonAIVehicles") | **"Vec03"** | **Hay Bale** |
+| **O\Misc\seno_balik**  also used in cfgNonAIVehicles - [Other Proxies](Models___Classnames__CfgNonAIVehicles#other-proxies-models--classnames-cfgnonaivehicles) | **"Vec03"** | **Hay Bale** |
 | **O\Hous\Tovarna1** | **"Dum03"** | **Industrial Building** |
 | **O\Hous\vysilac_FM** | **"Dum08"** | **Radio Mast** |
 | **O\Hous\zluty_statek_in** | **"Dum09"** | **Cottage (Ent)** |

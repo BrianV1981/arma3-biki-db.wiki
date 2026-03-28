@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ⓘ *Did you mean: **[recursion](https://community.bistudio.com/wiki/recursion)***
 
 ---

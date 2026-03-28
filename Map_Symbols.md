@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Terrain Editing](offline_stub "Category:ArmA: Armed Assault: Terrain Editing")
 
-This is overview of 2D map features, as they appear in briefing and in-game 2D map as well as a part of the [TOPOGRAPHY](Arma_3__Cheats#TOPOGRAPHY "Arma 3: Cheats") cheat output.
+This is overview of 2D map features, as they appear in briefing and in-game 2D map as well as a part of the [TOPOGRAPHY](Arma_3__Cheats#topography-arma-3-cheats) cheat output.
 
 ### Roads
 
@@ -126,7 +124,7 @@ List of values (class - Named Property):
 * Rocks
 * Power Lines
 
-[![](/wikidata/images/thumb/0/03/Map_symbols1.jpg/200px-Map_symbols1.jpg)](offline_stub)
+[![](_wikidata_images_thumb_0_03_Map_symbols1.jpg_200px-Map_symbols1.jpg)](offline_stub)
 
 Icons for 2D map
 

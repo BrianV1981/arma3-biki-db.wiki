@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Set entity interactions](index "Ylands Tile - Set entity interactions"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

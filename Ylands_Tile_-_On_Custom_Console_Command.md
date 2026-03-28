@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Custom Console Command](index "Ylands Tile - On Custom Console Command"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Custom Console Command
 
-[![YlandsTile-425.png](/wikidata/images/5/52/YlandsTile-425.png)](offline_stub)
+[![YlandsTile-425.png](_wikidata_images_5_52_YlandsTile-425.png)](offline_stub)
 
 ### Availability
 

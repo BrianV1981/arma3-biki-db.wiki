@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![transformVectorUpAndDir.jpg](/wikidata/images/thumb/f/f0/transformVectorUpAndDir.jpg/300px-transformVectorUpAndDir.jpg)](offline_stub)
+:   [![transformVectorUpAndDir.jpg](_wikidata_images_thumb_f_f0_transformVectorUpAndDir.jpg_300px-transformVectorUpAndDir.jpg)](offline_stub)
 
     Rotates both [vectorDir](vectorDir "vectorDir") and [vectorUp](vectorUp "vectorUp") on 3 axes: z (yaw), x (pitch) and y (roll). Positive angle direction is according to the [right hand rule](https://en.wikipedia.org/wiki/Right-hand_rule).
 

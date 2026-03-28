@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Carrier Command: Gaea Mission: Walkthrough](offline_stub "Category:Carrier Command: Gaea Mission: Walkthrough")
 
 This is a race against time. Myrick is to capture the island and obtain data necessary for using the anticarrier torpedo before the Red Dragon arrives and puts an end to his efforts.

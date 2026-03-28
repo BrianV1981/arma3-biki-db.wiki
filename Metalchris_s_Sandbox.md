@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Metalchris](offline_stub "User:Metalchris")(Redirected from [Metalchris's Sandbox](index "Metalchris's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Mars](offline_stub "Category:Take On Mars")
 
 **Gravon** is an arcade mini game within the Mission Control room by The Lab entrance.

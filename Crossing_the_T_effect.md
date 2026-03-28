@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 
 The Crossing the T effect occurs when a force is firing from a flank of its enemy who are in line formation or when firing along the length of the enemy when they are in column formation.

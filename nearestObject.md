@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -13,7 +11,7 @@ Description:
     ⓘ
 
     * in Operation Flashpoint, only objects of the exact provided class are found.
-    * if an object ID is used ([Syntax 4](#Syntax_4), see [Example 2](#Example_2)) the search range is unlimited
+    * if an object ID is used ([Syntax 4](#syntax-4), see [Example 2](#example-2)) the search range is unlimited
 
 Groups:
 :   [Object Detection](offline_stub "Category:Command Group: Object Detection")
@@ -24,7 +22,7 @@ Syntax:
 :   nearestObject [position, type]
 
 Parameters:
-:   position: [Object](Object "Object") or [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position") - position to start search at
+:   position: [Object](Object "Object") or [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position) - position to start search at
 :   type: [String](String "String") - type of object (see [typeOf](typeOf "typeOf"), [class type](CfgVehicles "CfgVehicles"))
 
 Return Value:
@@ -36,7 +34,7 @@ Syntax:
 :   nearestObject position
 
 Parameters:
-:   position: [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position") - position to start search at
+:   position: [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position) - position to start search at
 
 Return Value:
 :   [Object](Object "Object") - nearest object, [objNull](objNull "objNull") otherwise
@@ -47,7 +45,7 @@ Syntax:
 :   position nearestObject typeOrId
 
 Parameters:
-:   position: [Position3D](Position#Introduction "Position") or [Position2D](Position#Introduction "Position") - position to start search at
+:   position: [Position3D](Position#introduction-position) or [Position2D](Position#introduction-position) - position to start search at
 :   typeOrId: [String](String "String") - type of object (see [typeOf](typeOf "typeOf"), [class type](CfgVehicles "CfgVehicles")) or [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") Visitor id (see [getObjectID](getObjectID "getObjectID"))
 
 Return Value:
@@ -59,7 +57,7 @@ Syntax:
 :   position nearestObject id
 
 Parameters:
-:   position: [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position") - position to start search at
+:   position: [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position) - position to start search at
 :   id: [Number](Number "Number") - object Visitor id
 
 Return Value:

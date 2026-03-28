@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Barrier](index "Ylands Codex Barrier"))
 
 When starting a new Exploration game, you are equipped with a damaged Protective Barrier Generator.

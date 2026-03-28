@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [hash](index "hash"))
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82")
@@ -13,7 +11,7 @@ Description:
 
     ⓘ
 
-    **#** has higher precedence than all binary operators, but it has lower precedence than unary operators (see [Example 3](#Example_3)).
+    **#** has higher precedence than all binary operators, but it has lower precedence than unary operators (see [Example 3](#example-3)).
 
 Groups:
 :   [Variables](offline_stub "Category:Command Group: Variables")

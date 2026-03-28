@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Impassable barrier](index "Ylands Game logic - Impassable barrier"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.12](offline_stub "Category:Ylands 0.12")

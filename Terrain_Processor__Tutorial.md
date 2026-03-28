@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Terrain Processor Manual](offline_stub "Category:Terrain Processor Manual")
 
 This tutorial explains the basic usage of Terrain Processor and publicly available vector geographic data from [OpenStreetMap](https://www.openstreetmap.org/#map=5/51.500/-0.100) (OSM) in making terrains for Arma 3, and also introduces map makers to possible use of geographic data in their work. The tutorial is accompanied with the [sample map project](Terrain_Processor__Tutorial_Sample_project "Terrain Processor: Tutorial Sample project") containing source data, [Terrain Builder](Terrain_Builder "Terrain Builder") (TB) and [Terrain Processor](Terrain_Processor "Terrain Processor") (TP) projects. Before you start, it is recommended to get acquainted with the [Terrain Processor User Manual](offline_stub "Category:Terrain Processor Manual"). Also, it is expected that user of Terrain Processor is already knowledgeable of map-making workflow in Terrain Builder.

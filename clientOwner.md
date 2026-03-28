@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns the  [machine network ID](Multiplayer_Scripting#Machine_network_ID "Multiplayer Scripting") of the client executing the command.
+:   Returns the  [machine network ID](Multiplayer_Scripting#machine-network-id-multiplayer-scripting) of the client executing the command.
 
 Groups:
 :   [Multiplayer](offline_stub "Category:Command Group: Multiplayer")

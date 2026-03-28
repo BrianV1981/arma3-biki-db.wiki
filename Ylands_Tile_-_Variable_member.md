@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Variable member](index "Ylands Tile - Variable member"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
 
-[![Ylands Tile - Variable member.png](/wikidata/images/b/b2/Ylands_Tile_-_Variable_member.png)](offline_stub)
+[![Ylands Tile - Variable member.png](_wikidata_images_b_b2_Ylands_Tile_-_Variable_member.png)](offline_stub)
 
 * Member **variable** is exclusive variable **local** to currently edited **game object** (entity or game logic).
 * Member variables can be **accessed** from everywhere **within** the **current object** script.

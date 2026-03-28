@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoint: FAQ")
 
 ## Can I fly OFP aircraft with a joystick?
 
-This is available as of the version 1.20 [US release](Operation_Flashpoint__FAQ__General#What.27s_all_this_talk_about_a_US_version_and_a_European_version.3F "Operation Flashpoint: FAQ: General") of OFP and in the equivalent [Upgrade #2 patch](http://www.codemasters.com/flashpoint/front-upgrades.htm) for those who are using earlier OFP versions 1.00 or 1.10.
+This is available as of the version 1.20 [US release](Operation_Flashpoint__FAQ__General#what27s-all-this-talk-about-a-us-version-and-a-european-version3f-operation-flashpoint-faq-general) of OFP and in the equivalent [Upgrade #2 patch](http://www.codemasters.com/flashpoint/front-upgrades.htm) for those who are using earlier OFP versions 1.00 or 1.10.
 
 ## Can I take off from Malden Island and land on Everon?
 

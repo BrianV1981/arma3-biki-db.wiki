@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns position that is given distance and relative direction away from original object. The alternative syntax available from Arma 3 v 2.14, returns the position offset of the attached object. If the animated memory point is used for attachment, the offset is calculated in  [render scope](Simulation_vs_Render_Time_Scope#Render_Time_Scope "Simulation vs Render Time Scope").
+:   Returns position that is given distance and relative direction away from original object. The alternative syntax available from Arma 3 v 2.14, returns the position offset of the attached object. If the animated memory point is used for attachment, the offset is calculated in  [render scope](Simulation_vs_Render_Time_Scope#render-time-scope-simulation-vs-render-time-scope).
 
 Groups:
 :   [Positions](offline_stub "Category:Command Group: Positions")
@@ -25,9 +23,9 @@ Parameters:
 :   direction: [Number](Number "Number") - direction relative to object's current direction
 
 Return Value:
-:   [PositionAGL](Position#PositionAGL "Position")
+:   [PositionAGL](Position#positionagl-position)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### Alternative Syntax
 
@@ -39,7 +37,7 @@ Parameters:
 :   obj2: [Object](Object "Object") - attached object
 
 Return Value:
-:   [PositionRelative](Position#PositionRelative "Position")
+:   [PositionRelative](Position#positionrelative-position)
 
 ### Examples
 

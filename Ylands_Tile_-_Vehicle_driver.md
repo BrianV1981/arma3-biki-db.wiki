@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vehicle driver](index "Ylands Tile - Vehicle driver"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Driver
 
-[![YlandsTile-572-get.png](/wikidata/images/9/94/YlandsTile-572-get.png)](offline_stub)
+[![YlandsTile-572-get.png](_wikidata_images_9_94_YlandsTile-572-get.png)](offline_stub)
 
-[![YlandsTile-572-set.png](/wikidata/images/4/46/YlandsTile-572-set.png)](offline_stub)
+[![YlandsTile-572-set.png](_wikidata_images_4_46_YlandsTile-572-set.png)](offline_stub)
 
 ```
 get driver(): YCharacter;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Tom 48 97](offline_stub "User:Tom 48 97")(Redirected from [Tom 48 97's Sandbox](index "Tom 48 97's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

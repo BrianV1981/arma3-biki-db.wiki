@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [MLOD](index "MLOD"))  
 Redirect page
 

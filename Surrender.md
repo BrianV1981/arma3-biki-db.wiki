@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Surrender](index "Surrender"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")

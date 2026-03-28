@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Jason](offline_stub "User:Jason")(Redirected from [Jason's Sandbox](index "Jason's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

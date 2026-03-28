@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Operation Flashpoint: Elite: Modelling](offline_stub "Category:Operation Flashpoint: Elite: Modelling")
 
-Objects that are used in the  [Geometry](LOD#Geometry "LOD") or  [Fire Geometry](LOD#Fire_Geometry "LOD") LOD must be closed and convex in order to work.
+Objects that are used in the  [Geometry](LOD#geometry-lod) or  [Fire Geometry](LOD#fire-geometry-lod) LOD must be closed and convex in order to work.
 
 To test for these qualities you can use the following methods:
 

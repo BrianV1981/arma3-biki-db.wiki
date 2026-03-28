@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Pets Mobile](index "Ylands Codex Pets Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

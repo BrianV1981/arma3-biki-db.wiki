@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Mission Presentation](index "Arma 3 Mission Presentation"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")

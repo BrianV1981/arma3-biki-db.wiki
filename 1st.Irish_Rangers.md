@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Multiplayer Squads](Category_Operation_Flashpoint__Multiplayer_Squads "Category:Operation Flashpoint: Multiplayer Squads")
 
-[![](/wikidata/images/b/b7/Fianoglach.jpg)](File_Fianoglach.jpg)
+[![](_wikidata_images_b_b7_Fianoglach.jpg)](File_Fianoglach.jpg)
 
 Fianóglach tag of the ARW
 
@@ -17,7 +15,7 @@ The 1st. Irish Rangers were founded back in 2001, bit after the release of Opera
 Originally for Irish members, the clan now includes members from all over Europe.
 The ball was rolling when more members from Czech Rep, England, Germany, Sweden, Poland, Netherlands and Denmark joined.
 
-[![](/wikidata/images/3/3d/IstIR.jpg)](File_IstIR.jpg)
+[![](_wikidata_images_3_3d_IstIR.jpg)](File_IstIR.jpg)
 
 1st. Irish Rangers logo
 
@@ -82,7 +80,7 @@ Preferred admins are all members of the 1st. Irish Rangers and 451st Sniperteam.
 
 Anyone who is interested in joining the 1st. Irish Rangers should submit the following:
 
-[![](/wikidata/images/thumb/c/c9/Arw_AT1.jpg/300px-Arw_AT1.jpg)](File_Arw_AT1.jpg)
+[![](_wikidata_images_thumb_c_c9_Arw_AT1.jpg_300px-Arw_AT1.jpg)](File_Arw_AT1.jpg)
 
 ARW members training CQB for antiterroristical operations
 

@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set post process weight](index "Ylands Tile - Get-set post process weight"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Weight
 
-[![YlandsTile-780-get.png](/wikidata/images/b/b4/YlandsTile-780-get.png)](offline_stub)
+[![YlandsTile-780-get.png](_wikidata_images_b_b4_YlandsTile-780-get.png)](offline_stub)
 
-[![YlandsTile-780-set.png](/wikidata/images/9/9f/YlandsTile-780-set.png)](offline_stub)
+[![YlandsTile-780-set.png](_wikidata_images_9_9f_YlandsTile-780-set.png)](offline_stub)
 
 ```
 get weight(): number;

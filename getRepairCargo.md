@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -49,7 +47,7 @@ See also:
 
 [AgentRev](offline_stub "User:AgentRev")
 :   **Prior to Arma 3 v1.94** If the vehicle is not [alive](alive "alive"), it always returns [Nothing](Nothing "Nothing"), which you should check for using [isNil](isNil "isNil").  
-    If the vehicle is unable to carry that type of cargo, it returns [-1.#IND](Number#Number_Type "Number"), which you should check for using [finite](finite "finite") or  [<](a_less_b "a less b") 0.
+    If the vehicle is unable to carry that type of cargo, it returns [-1.#IND](Number#number-type-number), which you should check for using [finite](finite "finite") or  [<](a_less_b "a less b") 0.
 
 [DreadedEntity](offline_stub "User:DreadedEntity") - [c](offline_stub "Special:Contributions/DreadedEntity")
 :   Posted on Apr 24, 2022 - 06:13 (UTC)

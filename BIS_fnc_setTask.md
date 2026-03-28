@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -49,7 +47,7 @@ Parameters:
       
     [Array](Array "Array") - Task description in the format ["description", "title", "marker"]
       
-    [String](String "String") - [CfgTaskDescriptions](Description.ext#CfgTaskDescriptions "Description.ext") class name, if empty string is used then [CfgTaskDescriptions](Description.ext#CfgTaskDescriptions "Description.ext") is searched for a class matching the tasks TaskID
+    [String](String "String") - [CfgTaskDescriptions](Description.ext#cfgtaskdescriptions-descriptionext) class name, if empty string is used then [CfgTaskDescriptions](Description.ext#cfgtaskdescriptions-descriptionext) is searched for a class matching the tasks TaskID
 :   **destination** (Optional): Task destination
       
     [Object](Object "Object")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ### Basic information
 
 Author:
@@ -24,7 +22,7 @@ Description:
     **Copy of the game maintained by [Game Updater](Game_Updater "Game Updater")*  
       
     Hereafter, the diagram of links created (source and link)  
-    [![mapFolders links.jpg](/wikidata/images/thumb/0/06/mapFolders_links.jpg/400px-mapFolders_links.jpg)](offline_stub)
+    [![mapFolders links.jpg](_wikidata_images_thumb_0_06_mapFolders_links.jpg_400px-mapFolders_links.jpg)](offline_stub)
 
 Notes:
 :   You must allow mapFolders in your settings from [Arma 3: Tools Launcher](Arma_3__Tools_Launcher "Arma 3: Tools Launcher"), "Preferences", "Settings" before running mapFolder.  

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # wglinitds script
 
 With WGL 5.1 out the door, a bug in it serves as a good reason to show you an example of how one can use the custom script **wglinitds.sqs** on a dedicated server.
@@ -34,21 +32,21 @@ On your dedicated server, create the text file *scripts/wglinitds.sqs* and put t
 ; looks for, in order, CoC NS, a game logic named "server" or a game logic
 ; named "LocalServerObject". The last one is used by many CTI missions.
 ;
-[?](SQS_Syntax#Conditional)CoC_Server[==](a____b)CoC_Server[:](SQS_Syntax#Conditional)<goto>"ns"
-[?](SQS_Syntax#Conditional)server[==](a____b)server[:](SQS_Syntax#Conditional)_server[=](a___b)server;<goto>"server"
-[?](SQS_Syntax#Conditional)LocalServerObject[==](a____b)LocalServerObject[:](SQS_Syntax#Conditional)_server[=](a___b)LocalServerObject;<goto>"server"
+[?](SQS_Syntax#conditional)CoC_Server[==](a____b)CoC_Server[:](SQS_Syntax#conditional)<goto>"ns"
+[?](SQS_Syntax#conditional)server[==](a____b)server[:](SQS_Syntax#conditional)_server[=](a___b)server;<goto>"server"
+[?](SQS_Syntax#conditional)LocalServerObject[==](a____b)LocalServerObject[:](SQS_Syntax#conditional)_server[=](a___b)LocalServerObject;<goto>"server"
 <exit>
-[#](SQS_Syntax#Label)server
-[?](SQS_Syntax#Conditional)<side> _server[!=](a____b)<sideLogic>[:](SQS_Syntax#Conditional)<exit>
-[~](SQS_Syntax#Tilde)2
-"Logic"<createVehicle>[<getPos> _server,<group> _server,{<if>(<local> [this](Magic_Variables#this_2))<then>{wgltmpgl[=](a___b)[this](Magic_Variables#this_2)};WGLfDelPropertyObj[=](a___b)<loadFile>"\wglevents\util\delPropertyObj.sqf"}]
-[~](SQS_Syntax#Tilde)2
+[#](SQS_Syntax#label)server
+[?](SQS_Syntax#conditional)<side> _server[!=](a____b)<sideLogic>[:](SQS_Syntax#conditional)<exit>
+[~](SQS_Syntax#tilde)2
+"Logic"<createVehicle>[<getPos> _server,<group> _server,{<if>(<local> [this](Magic_Variables#this-2))<then>{wgltmpgl[=](a___b)[this](Magic_Variables#this-2)};WGLfDelPropertyObj[=](a___b)<loadFile>"\wglevents\util\delPropertyObj.sqf"}]
+[~](SQS_Syntax#tilde)2
 [wgltmpgl] <join> <grpNull>
-[~](SQS_Syntax#Tilde)1
+[~](SQS_Syntax#tilde)1
 <deleteVehicle> wgltmpgl
 <exit>
-[#](SQS_Syntax#Label)ns
-[@](SQS_Syntax#@)CoC_ClientsReady
+[#](SQS_Syntax#label)ns
+[@](SQS_Syntax#)CoC_ClientsReady
 [[],{WGLfDelPropertyObj[=](a___b)<loadFile>"\wglevents\util\delPropertyObj.sqf"}] <call> fNRemoteCall
 <exit>
 

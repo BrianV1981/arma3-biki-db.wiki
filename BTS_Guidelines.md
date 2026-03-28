@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [BTS](offline_stub "Category:BTS")
 
 ## Resolving Things

@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Categories: [Introduced with Arma 3 version 2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 artofwar logo.png](/wikidata/images/thumb/c/c9/arma3_artofwar_logo.png/300px-arma3_artofwar_logo.png)](offline_stub)
+[![arma3 artofwar logo.png](_wikidata_images_thumb_c_c9_arma3_artofwar_logo.png_300px-arma3_artofwar_logo.png)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")  
+Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")  
 Released: Feb 23, 2021
 
 ### Introduction
@@ -32,10 +30,10 @@ Released: Feb 23, 2021
 
 ### Gallery
 
-* [![arma3 dlc artofwar screenshot 01.jpg](/wikidata/images/thumb/5/50/arma3_dlc_artofwar_screenshot_01.jpg/214px-arma3_dlc_artofwar_screenshot_01.jpg)](offline_stub)
-* [![arma3 dlc artofwar screenshot 02.jpg](/wikidata/images/thumb/2/27/arma3_dlc_artofwar_screenshot_02.jpg/214px-arma3_dlc_artofwar_screenshot_02.jpg)](offline_stub)
-* [![arma3 dlc artofwar screenshot 03.jpg](/wikidata/images/thumb/0/06/arma3_dlc_artofwar_screenshot_03.jpg/214px-arma3_dlc_artofwar_screenshot_03.jpg)](offline_stub)
-* [![arma3 dlc artofwar screenshot 04.jpg](/wikidata/images/thumb/0/01/arma3_dlc_artofwar_screenshot_04.jpg/214px-arma3_dlc_artofwar_screenshot_04.jpg)](offline_stub)
+* [![arma3 dlc artofwar screenshot 01.jpg](_wikidata_images_thumb_5_50_arma3_dlc_artofwar_screenshot_01.jpg_214px-arma3_dlc_artofwar_screenshot_01.jpg)](offline_stub)
+* [![arma3 dlc artofwar screenshot 02.jpg](_wikidata_images_thumb_2_27_arma3_dlc_artofwar_screenshot_02.jpg_214px-arma3_dlc_artofwar_screenshot_02.jpg)](offline_stub)
+* [![arma3 dlc artofwar screenshot 03.jpg](_wikidata_images_thumb_0_06_arma3_dlc_artofwar_screenshot_03.jpg_214px-arma3_dlc_artofwar_screenshot_03.jpg)](offline_stub)
+* [![arma3 dlc artofwar screenshot 04.jpg](_wikidata_images_thumb_0_01_arma3_dlc_artofwar_screenshot_04.jpg_214px-arma3_dlc_artofwar_screenshot_04.jpg)](offline_stub)
 
 Trailer
 

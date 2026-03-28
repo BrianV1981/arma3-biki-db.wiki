@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Animator On Cycle End](index "Ylands Tile - Animator On Cycle End"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Animator Cycle End
 
-[![YlandsTile-609.png](/wikidata/images/4/4d/YlandsTile-609.png)](offline_stub)
+[![YlandsTile-609.png](_wikidata_images_4_4d_YlandsTile-609.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called at the end of the animator cycle.
 
 ## On Animator Cycle End
 
-[![YlandsTile-610.png](/wikidata/images/5/54/YlandsTile-610.png)](offline_stub)
+[![YlandsTile-610.png](_wikidata_images_5_54_YlandsTile-610.png)](offline_stub)
 
 ### Availability
 

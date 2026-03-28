@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Stop rotation](index "Ylands Tile - Stop rotation"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Stop Rotation(Object)
 
-[![YlandsTile-602.png](/wikidata/images/f/f0/YlandsTile-602.png)](offline_stub)
+[![YlandsTile-602.png](_wikidata_images_f_f0_YlandsTile-602.png)](offline_stub)
 
 ```
 static stopRotation(obj: YEntity | YLogic | YGroup): void;

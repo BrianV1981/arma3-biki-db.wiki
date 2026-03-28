@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Dismantle Event](index "Ylands Tile - On Dismantle Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Dismantle
 
-[![YlandsTile-443.png](/wikidata/images/e/e8/YlandsTile-443.png)](offline_stub)
+[![YlandsTile-443.png](_wikidata_images_e_e8_YlandsTile-443.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when **entity** is being dismantled.
 
 ## On Dismantle
 
-[![YlandsTile-444.png](/wikidata/images/a/ac/YlandsTile-444.png)](offline_stub)
+[![YlandsTile-444.png](_wikidata_images_a_ac_YlandsTile-444.png)](offline_stub)
 
 ### Availability
 

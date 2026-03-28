@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Time](index "Ylands Tutorial - Time"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

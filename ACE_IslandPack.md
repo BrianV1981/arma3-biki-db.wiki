@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
-by the [ACE Island Pack Team](ACE_IslandPack#ACE_Island_Pack_Team "ACE:IslandPack")
+by the [ACE Island Pack Team](ACE_IslandPack#ace-island-pack-team-aceislandpack)
 
 ## Mod Info
 
-Welcome to the **ACE Island Pack (ACEIP)** project by the [ACE Island Pack Team](ACE_IslandPack#ACE_Island_Pack_Team "ACE:IslandPack").
+Welcome to the **ACE Island Pack (ACEIP)** project by the [ACE Island Pack Team](ACE_IslandPack#ace-island-pack-team-aceislandpack).
 
 ## Bug reporting
 
@@ -164,11 +162,11 @@ All islands have 50 terrain cell size.
 * OFP World
 * Uwar Desert
 
-[![](/wikidata/images/thumb/c/ce/ACE_IslandPack_OFPWorld.JPG/300px-ACE_IslandPack_OFPWorld.JPG)](File_ACE_IslandPack_OFPWorld.JPG)
+[![](_wikidata_images_thumb_c_ce_ACE_IslandPack_OFPWorld.JPG_300px-ACE_IslandPack_OFPWorld.JPG)](File_ACE_IslandPack_OFPWorld.JPG)
 
 OFP World layout
 
-[![](/wikidata/images/thumb/2/27/Aceip_singletree_forest.jpg/320px-Aceip_singletree_forest.jpg)](File_Aceip_singletree_forest.jpg)
+[![](_wikidata_images_thumb_2_27_Aceip_singletree_forest.jpg_320px-Aceip_singletree_forest.jpg)](File_Aceip_singletree_forest.jpg)
 
 Woods drawn on the map
 
@@ -384,7 +382,7 @@ A client has to do points 3 and 4 in able to play.
 
 #### Standard setup - files overview
 
-[![](/wikidata/images/a/a5/Aceip_overview_1.12.jpg)](File_Aceip_overview_1.12.jpg)
+[![](_wikidata_images_a_a5_Aceip_overview_1.12.jpg)](File_Aceip_overview_1.12.jpg)
 
 Install overview
 
@@ -486,7 +484,7 @@ No, it should be like this:
 .\arma\userconfig\aceip
 ```
 
-Please refer to [ACE:IslandPack#Standard_setup_-_files_overview](ACE_IslandPack#Standard_setup_-_files_overview "ACE:IslandPack")
+Please refer to [ACE:IslandPack#Standard_setup_-_files_overview](ACE_IslandPack#standard-setup---files-overview-aceislandpack)
 
 #### Where can we download ACE island pack vX.Y?
 
@@ -498,7 +496,7 @@ Older ACEIP versions are no longer officially supported. You are very much recom
 
 Probably not available on this mirror.
 
-Run it again or use the direct download of the patch listed on the BIKI page @ [ACE:IslandPack#Installer](ACE_IslandPack#Installer "ACE:IslandPack").
+Run it again or use the direct download of the patch listed on the BIKI page @ [ACE:IslandPack#Installer](ACE_IslandPack#installer-aceislandpack).
 
 #### How to use the SAT pack
 
@@ -508,7 +506,7 @@ and make sat-texture as default? Or how to use it together WITH Signature-checki
 ```
 
 No you have to activate them.
-Please read [Big SAT package # Installation](ACE_IslandPack#Installation_2 "ACE:IslandPack") and [HowTo_switch_ground_textures](ACE_IslandPack#HowTo_switch_ground_textures "ACE:IslandPack").
+Please read [Big SAT package # Installation](ACE_IslandPack#installation-2-aceislandpack) and [HowTo_switch_ground_textures](ACE_IslandPack#howto-switch-ground-textures-aceislandpack).
 
 The SAT and HDT pack have their own key found *here* (dead link). BIsign files are included in the download package itself.
 

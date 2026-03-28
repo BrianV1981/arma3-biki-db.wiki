@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Jimboob](offline_stub "User:Jimboob")(Redirected from [Jimboob's Sandbox](index "Jimboob's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

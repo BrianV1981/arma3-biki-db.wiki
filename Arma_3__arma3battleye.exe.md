@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 
 These parameters can be configured by creating a new shortcut on your desktop and then adding the appropriate option.

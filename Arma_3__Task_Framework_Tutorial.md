@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 
 ## Basics
@@ -110,11 +108,11 @@ _description [=](a___b) _description [+](_) "<br/><br/>UPDATE: an officer stole 
 
 ⓘ
 
-All these details can be found in the [Description.ext's Tasks chapter](Description.ext#Tasks "Description.ext").
+All these details can be found in the [Description.ext's Tasks chapter](Description.ext#tasks-descriptionext).
 
 ### Define a Task in Mission Config
 
-You can define a task in [Description.ext's CfgTaskDescriptions](Description.ext#CfgTaskDescriptions "Description.ext"):
+You can define a task in [Description.ext's CfgTaskDescriptions](Description.ext#cfgtaskdescriptions-descriptionext):
 
 ```
 class CfgTaskDescriptions

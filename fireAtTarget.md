@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -28,7 +26,7 @@ Return Value:
 ### Examples
 
 Example 1:
-:   _handle [=](a___b) [this](Magic_Variables#this_2) fireAtTarget [groundtarget1, "HellfireLauncher"];
+:   _handle [=](a___b) [this](Magic_Variables#this-2) fireAtTarget [groundtarget1, "HellfireLauncher"];
 
 Example 2:
 :   _handle [=](a___b) Igla_AA_pod_TK_EP1 fireAtTarget [_helicopter, <currentWeapon> Igla_AA_pod_TK_EP1];
@@ -53,7 +51,7 @@ See also:
 
 [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5") - [c](offline_stub "Special:Contributions/ffur2007slx2 5")
 :   Posted on Apr 08, 2014 - 16:50 (UTC)
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.14") [1.14](offline_stub "Category:Introduced with Arma 3 version 1.14")
+:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.14") [1.14](offline_stub "Category:Introduced with Arma 3 version 1.14")
 
     (Arma 3 1.14) Source vehicle is only limited to manned vehicle while any other types won’t be able to active fireAtTarget handle, e.g.
 
@@ -86,7 +84,7 @@ See also:
     | [forceWeaponFire](forceWeaponFire "forceWeaponFire") | Either unit or manned aircraft (weapon operator) | N/A | Normal shoot, can change fire mode | // e.g. unit won't shoot until he is facing the target _unit <doWatch> _tar; <waitUntil> { _dir [=](a___b) <direction> _unit; _relative [=](a___b) [_unit,_tar] <call> <BIS_fnc_relativeDirTo>; <if> (_dir [==](a____b) _relative) <exitWith> { _unit <forceWeaponFire> [<currentWeapon> _unit, "single"]; }; <false> }; |
     | [doFire](doFire "doFire") | Unit only | Either unit or vehicle | automatic aiming and shooting | No special example. |
     | [commandFire](commandFire "commandFire") | Unit only | Either unit or vehicle | automatic aiming and shooting | No special example. |
-    | [action ["UseWeapon"]](Arma_3__Actions#USEWEAPON "Arma 3: Actions") | Either unit or manned vehicle | N/A | unexpected behavior | N/A |
+    | [action ["UseWeapon"]](Arma_3__Actions#useweapon-arma-3-actions) | Either unit or manned vehicle | N/A | unexpected behavior | N/A |
 
 Retrieved from "<https://community.bistudio.com/wiki?title=fireAtTarget&oldid=369417>"
 

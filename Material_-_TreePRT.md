@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Optimized shader utilizing pre-calculated illumination from 4 directions.
 
 ### Example

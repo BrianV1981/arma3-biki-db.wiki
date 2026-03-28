@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Operation Arrowhead: Terrains](offline_stub "Category:Arma 2: Operation Arrowhead: Terrains")
 
-[![](/wikidata/images/thumb/9/97/Takistan_flag.jpg/300px-Takistan_flag.jpg)](offline_stub)
+[![](_wikidata_images_thumb_9_97_Takistan_flag.jpg_300px-Takistan_flag.jpg)](offline_stub)
 
 Flag of Takistan
 

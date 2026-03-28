@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
-
-[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Create object with given shape defined as path to .p3d model. Supported [LODs](LOD "LOD") include [Geometry](LOD#Geometry "LOD"), [Fire Geometry](LOD#Fire_Geometry "LOD"), [Roadway](LOD#Roadway "LOD"), [View Geometry](LOD#ViewGeometry "LOD") and [ShadowVolume](LOD#ShadowVolume "LOD"). Supported features include collision, texturing, animation, penetration, AI spotting occlusion, and surface specific sounds (like footsteps). Unsupported features include PhysX, damage, AI pathfinding (causes walking through walls), and built-in lights.  
+:   Create object with given shape defined as path to .p3d model. Supported [LODs](LOD "LOD") include [Geometry](LOD#geometry-lod), [Fire Geometry](LOD#fire-geometry-lod), [Roadway](LOD#roadway-lod), [View Geometry](LOD#viewgeometry-lod) and [ShadowVolume](LOD#shadowvolume-lod). Supported features include collision, texturing, animation, penetration, AI spotting occlusion, and surface specific sounds (like footsteps). Unsupported features include PhysX, damage, AI pathfinding (causes walking through walls), and built-in lights.  
       
     Given the simulation limitations, global decorative objects can be created with very little network traffic. Objects that could be exclusively created with this command are: trees, bushes, rocks, bridges, roads, vehicle wrecks, custom models in mission, and other objects without a class in config. The height of the placement position might need to be adjusted experimentally.  
 
@@ -22,9 +20,9 @@ Description:
     Please note that:
 
     * [addAction](addAction "addAction") does not work with simple objects.
-    * objects created with [Syntax 1](#Syntax_1) cannot be textured. Some objects may also have inverted default direction.
-    * objects created with [Syntax 2](#Syntax_2) can be textured. The default direction should match the direction of the object if it was created with [createVehicle](createVehicle "createVehicle").
-    * only as of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") do simple objects support [getVariable](getVariable "getVariable") and [setVariable](setVariable "setVariable").
+    * objects created with [Syntax 1](#syntax-1) cannot be textured. Some objects may also have inverted default direction.
+    * objects created with [Syntax 2](#syntax-2) can be textured. The default direction should match the direction of the object if it was created with [createVehicle](createVehicle "createVehicle").
+    * only as of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") do simple objects support [getVariable](getVariable "getVariable") and [setVariable](setVariable "setVariable").
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")
@@ -36,9 +34,9 @@ Syntax:
 
 Parameters:
 :   shapeName: [String](String "String") - path to the 3d model (can be obtained with [getModelInfo](getModelInfo "getModelInfo") command)
-:   positionWorld: [PositionASL](Position#PositionASL "Position") - placement position by the **model centre**'s position (see [getPosWorld](getPosWorld "getPosWorld"))
+:   positionWorld: [PositionASL](Position#positionasl-position) - placement position by the **model centre**'s position (see [getPosWorld](getPosWorld "getPosWorld"))
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 :   local: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to create a local instance only
 
 Return Value:
@@ -51,9 +49,9 @@ Syntax:
 
 Parameters:
 :   className: [String](String "String") - [CfgVehicles](CfgVehicles "CfgVehicles") class name
-:   positionASL: [PositionASL](Position#PositionASL "Position") - placement position
+:   positionASL: [PositionASL](Position#positionasl-position) - placement position
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 :   local: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to create a local instance only
 
 Return Value:

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
@@ -56,7 +54,7 @@ Example 3:
 ### Additional Information
 
 See also:
-:   [side](side "side") [CfgVehicles config side value](CfgVehicles_Config_Reference#side "CfgVehicles Config Reference") [Side](Side "Side") [playerSide](playerSide "playerSide") [west](west "west") [east](east "east") [resistance](resistance "resistance") [civilian](civilian "civilian") [sideLogic](sideLogic "sideLogic") [sideFriendly](sideFriendly "sideFriendly") [sideEnemy](sideEnemy "sideEnemy") [sideUnknown](sideUnknown "sideUnknown") [sideEmpty](sideEmpty "sideEmpty") [sideAmbientLife](sideAmbientLife "sideAmbientLife") [Side Relations](Side_Relations "Side Relations") [BIS_fnc_sideID](BIS_fnc_sideID "BIS fnc sideID")
+:   [side](side "side") [CfgVehicles config side value](CfgVehicles_Config_Reference#side-cfgvehicles-config-reference) [Side](Side "Side") [playerSide](playerSide "playerSide") [west](west "west") [east](east "east") [resistance](resistance "resistance") [civilian](civilian "civilian") [sideLogic](sideLogic "sideLogic") [sideFriendly](sideFriendly "sideFriendly") [sideEnemy](sideEnemy "sideEnemy") [sideUnknown](sideUnknown "sideUnknown") [sideEmpty](sideEmpty "sideEmpty") [sideAmbientLife](sideAmbientLife "sideAmbientLife") [Side Relations](Side_Relations "Side Relations") [BIS_fnc_sideID](BIS_fnc_sideID "BIS fnc sideID")
 
 ### Notes
 

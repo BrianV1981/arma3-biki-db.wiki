@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 ### Motivation, goal
@@ -413,7 +411,7 @@ Each fx-file may include multiple techniques. For alpha blending i use standalon
 
 Material can be assigned one directional and one point lighting (parameters "dir light direction" and "point light position"). Color and intensity is taken directly from light.
 
-**rest is nearly same as here:** [Super shader#Super shader inside CgFX for Autodesk Maya](Super_shader#Super_shader_inside_CgFX_for_Autodesk_Maya "Super shader")
+**rest is nearly same as here:** [Super shader#Super shader inside CgFX for Autodesk Maya](Super_shader#super-shader-inside-cgfx-for-autodesk-maya-super-shader)
 
 ### How is gained fresnel from procedural texture
 

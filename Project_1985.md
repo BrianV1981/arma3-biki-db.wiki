@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")[Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
 | Project 1985 | |

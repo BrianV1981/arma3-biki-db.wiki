@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Move to target](index "Ylands Tile - Move to target"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Move To Target(Entity, Target Position, Speed Override, Aggessivity Override, On Move End, On Move Failed)
 
-[![YlandsTile-844.png](/wikidata/images/7/71/YlandsTile-844.png)](offline_stub)
+[![YlandsTile-844.png](_wikidata_images_7_71_YlandsTile-844.png)](offline_stub)
 
 ```
 static moveToTarget(instigator: YEntity, targetPosition: YVector3, speedOverride: YSpeedOverride, aggressivityOverride: YAggressivityOverride, onMoveEnd: () => void, onMoveFailed: () => void): void;

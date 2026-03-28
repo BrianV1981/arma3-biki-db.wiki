@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Moves](offline_stub "Category:Moves")
 
 The animation name consist of series of prefixes describing the contents of the move.  

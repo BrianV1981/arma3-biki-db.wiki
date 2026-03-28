@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [DrStrangelove](offline_stub "User:DrStrangelove")(Redirected from [DrStrangelove's Sandbox](index "DrStrangelove's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

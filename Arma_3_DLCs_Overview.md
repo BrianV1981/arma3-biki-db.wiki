@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 DLCs Overview](index "Arma 3 DLCs Overview"))
 
 A list of all official DLCs; Premium contents are **Bolded**.

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Add-Remove logic storage](index "Ylands Tile - Add-Remove logic storage"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Remove Storage(Game logic, Storage)
 
-[![YlandsTile-569.png](/wikidata/images/3/3f/YlandsTile-569.png)](offline_stub)
+[![YlandsTile-569.png](_wikidata_images_3_3f_YlandsTile-569.png)](offline_stub)
 
 ```
 removeStorage(storage: YLogicStorage): void;

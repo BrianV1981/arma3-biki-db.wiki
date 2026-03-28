@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Startup Parameters](index "ArmA: Startup Parameters"))  
 
 Categories: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")[Startup Parameters](offline_stub "Category:Startup Parameters")[ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")
 
 These parameters can be configured by creating a new shortcut on your desktop and then adding the appropriate option.
 
-[![Arma 2](/wikidata/images/thumb/9/97/Logo_A2.png/48px-Logo_A2.png)](offline_stub "Arma 2")
+[![Arma 2](_wikidata_images_thumb_9_97_Logo_A2.png_48px-Logo_A2.png)](offline_stub "Arma 2")
 
 For Arma 2, see [Arma 2: Startup Parameters](Arma_2__Startup_Parameters "Arma 2: Startup Parameters").
 

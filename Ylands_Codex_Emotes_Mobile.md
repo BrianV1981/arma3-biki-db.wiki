@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Emotes Mobile](index "Ylands Codex Emotes Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

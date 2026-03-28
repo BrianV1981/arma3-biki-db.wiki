@@ -1,22 +1,20 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 ⚠
 
-If you came here because you have been told to install an extension, be warned! Extensions are just like executables. They may contain viruses etc. More on that, in the [FAQ](#FAQ) section.
+If you came here because you have been told to install an extension, be warned! Extensions are just like executables. They may contain viruses etc. More on that, in the [FAQ](#faq) section.
 
 # Historical
 
-* [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.61") [1.61](offline_stub "Category:Introduced with Arma 2 version 1.61 (page does not exist)") The first stable version of this functionality arrived.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.18") [1.18](offline_stub "Category:Introduced with Arma 3 version 1.18") Linux (server) support was introduced.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") The ability to pass multiple arguments to [callExtension](callExtension "callExtension") and the interface RVExtensionArgs got added.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70") RVExtensionVersion became available. It is called when the extension loads. Will be printed into the RPT log.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") [Callbacks](#Callback) became available.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") [Context](#Context) became available.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") [RVExtensionFeatureFlags](#Feature_Flags) and [Game Functions](#Game_Functions) became available.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [Extension UI](offline_stub "Extension UI (page does not exist)") became available.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") [Extension Texture Source](offline_stub "Extension Texture Source (page does not exist)") became available.
+* [![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.61") [1.61](offline_stub "Category:Introduced with Arma 2 version 1.61 (page does not exist)") The first stable version of this functionality arrived.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.18") [1.18](offline_stub "Category:Introduced with Arma 3 version 1.18") Linux (server) support was introduced.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") The ability to pass multiple arguments to [callExtension](callExtension "callExtension") and the interface RVExtensionArgs got added.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70") RVExtensionVersion became available. It is called when the extension loads. Will be printed into the RPT log.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96") [Callbacks](#callback) became available.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") [Context](#context) became available.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") [RVExtensionFeatureFlags](#feature-flags) and [Game Functions](#game-functions) became available.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [Extension UI](offline_stub "Extension UI (page does not exist)") became available.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") [Extension Texture Source](offline_stub "Extension Texture Source (page does not exist)") became available.
 
 # FAQ
 
@@ -76,7 +74,7 @@ You should notify the developer of said extension about this freezing issue or u
 
 #### Can I join BattlEye protected servers with my extension?
 
-If the extension is whitelisted by BattlEye, it will be allowed to load - see [Getting your extension whitelisted by BattlEye](#Getting_your_extension_whitelisted_by_BattlEye).
+If the extension is whitelisted by BattlEye, it will be allowed to load - see [Getting your extension whitelisted by BattlEye](#getting-your-extension-whitelisted-by-battleye).
 If it is not, it just will be blocked causing any [callExtension](callExtension "callExtension") attempt to fail.
 
 Generally speaking, joining BattlEye-protected servers should be no problem with or without extensions.
@@ -263,11 +261,11 @@ If you intend to use .NET instead of .NET Framework, the **UnmanagedExports** pa
 			[MarshalAs(UnmanagedType.LPArray, ArraySubType = UnmanagedType.LPStr, SizeParamIndex = 4)] string[] args, unsigned int argCount) { }
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.46") [1.46](offline_stub "Category:Introduced with Arma 3 version 1.46")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.46") [1.46](offline_stub "Category:Introduced with Arma 3 version 1.46")
 
 ## Getting your extension whitelisted by BattlEye
 
-Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.46") [1.46](offline_stub "Category:Introduced with Arma 3 version 1.46"), client extensions need to be whitelisted in order to get loaded.
+Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.46") [1.46](offline_stub "Category:Introduced with Arma 3 version 1.46"), client extensions need to be whitelisted in order to get loaded.
 
 The [SITREP #00109](https://dev.arma3.com/post/sitrep-00109) said the following on that topic:
 
@@ -649,7 +647,7 @@ export extern (Windows) void RVExtension(char* output, int output_size, const ch
 ## Utility Header
 
 This C++ header file can be used to define most of the Extension interface. It works on Windows and Linux.  
-It will be used in the following examples to keep them shorter. It also contains useful definitions for [Feature Flags](#Feature_Flags) and [Context](#Context) -
+It will be used in the following examples to keep them shorter. It also contains useful definitions for [Feature Flags](#feature-flags) and [Context](#context) -
 Its name is RVExtensionUtils.hpp
 
 Show text
@@ -836,7 +834,7 @@ inline const void* FindRVFunction(const char* name)
 
 [↑ Back to spoiler's top](#bikisp69c0fae21bbc9)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ## Feature Flags
 
@@ -849,10 +847,10 @@ Flags are checked before every RVExtension/RVExtensionArgs execution. They can b
 
 Existing flags
 
-* RVFeature_ContextArgumentsVoidPtr - RVExtensionContext takes const void** as argument, instead of the default const char**, and arguments will be passed in their custom types - see [Context Arguments](#Context_Arguments).
-* RVFeature_ContextStackTrace - RVExtensionContext will retrieve a full Stacktrace - see [Context](#Context).
+* RVFeature_ContextArgumentsVoidPtr - RVExtensionContext takes const void** as argument, instead of the default const char**, and arguments will be passed in their custom types - see [Context Arguments](#context-arguments).
+* RVFeature_ContextStackTrace - RVExtensionContext will retrieve a full Stacktrace - see [Context](#context).
 * RVFeature_ContextNoDefaultCall - RVExtensionContext will not be called automatically. It must be manually requested via RVExtensionRequestContext (This improves performance when context is not needed).
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") RVFeature_ArgumentNoEscapeString - RVExtensionArgs string arguments will not be escaped (double-quoted) and instead passed directly. Provides significant performance advantage, and removes the need to un-escape the strings after receiving them.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") RVFeature_ArgumentNoEscapeString - RVExtensionArgs string arguments will not be escaped (double-quoted) and instead passed directly. Provides significant performance advantage, and removes the need to un-escape the strings after receiving them.
 
 Setting Flags
 
@@ -868,19 +866,19 @@ extern "C"
 }
 ```
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ## Game Functions
 
 The Game exports some functions that can be retrieved, in order to call back into Game functionality.
-The [Utility Header](#Utility_Header) defines a function called FindRVFunction that can be used to retrieve their addresses.
+The [Utility Header](#utility-header) defines a function called FindRVFunction that can be used to retrieve their addresses.
 
 Available Game Functions
 
 | Name | Type | Description |
 | --- | --- | --- |
 | RVExtensionCallback | ``` typedef int (CALL_CONVENTION RVExtensionCallbackProc)(char const* name, char const* function, char const* data); ``` | Adds a callback, see #TODO |
-| RVExtensionRequestContext | ``` typedef void CALL_CONVENTION RVExtensionRequestContextProc(); ``` | Requests execution of [RVExtensionContext](#Context) |
+| RVExtensionRequestContext | ``` typedef void CALL_CONVENTION RVExtensionRequestContextProc(); ``` | Requests execution of [RVExtensionContext](#context) |
 | RVExtensionGData | ``` struct RVExtensionRenderInfo { 	ID3D11Device*            d3dDevice; 	ID3D11DeviceContext*     d3dDeviceContext; };  const RVExtensionRenderInfo* const * ``` | Acquires pointers to the DirectX 11 device and device context. |
 | RVExtensionGLock | ``` struct RVExtensionGraphicsLockGuard { 	//! Call this when done with the lock, forgetting to call this will freeze the game. 	virtual void ReleaseLock() const = 0; 	virtual ~RVExtensionGraphicsLockGuard() = default; };  typedef RVExtensionGraphicsLockGuard* (CALL_CONVENTION RVExtensionGLockProc)(); ``` | Acquires a DirectX lock, required to access DirectX functions. |
 | RVGetProjectionViewTransform | ``` struct ProjectionViewTransform { 	typedef float M4x4[4][4];     M4x4 projection;     M4x4 view; };  typedef void (CALL_CONVENTION RVGetProjectionViewTransformProc)(ProjectionViewTransform& pvTransform); ``` | Returns the projection and camera view (i.e. "look at") matrices for drawing 3D content. The matrices are row-major. The camera view matrix is left-handed. |
@@ -888,19 +886,19 @@ Available Game Functions
 | RVExtensionGSetResetHook | ``` typedef void (CALL_CONVENTION RVExtensionGSetResetHook)(void (CALL_CONVENTION *newHook)()); ``` | Sets a hook that gets called when the game 3D engine is shut down. At this point the extension must destroy its D3D resources and release the pointers to the D3D device/context. |
 | RVExtensionGGetR2TTexture [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") | ``` typedef void (CALL_CONVENTION RVExtensionGGetR2TTexture)(const char* name, void (CALLCONVENTION *onResult)(ID3D11Texture2D* texture, ID3D11ShaderResourceView* resView, ID3D11RenderTargetView* rtView, uint32_t width, uint32_t height, uint32_t lastSeenFrameID, const char* name)); ``` | Retrieves R2T texture's by name, name can be nullptr, in which case all textures are returned via the callback. |
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 
 ## Callback
 
 It is possible to call the game directly from the extension via function pointer provided when extension is called for the first time.
-Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") it can also be requested when needed, see [Game Functions](#Game_Functions).  
+Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") it can also be requested when needed, see [Game Functions](#game-functions).  
 The function pointer passed over to RVExtensionRegisterCallback method is of the following signature:
 
 ```
 int(*callbackProc)(char const *name, char const *function, char const *data)
 ```
 
-Calling this function pointer from extension will trigger ["ExtensionCallback"](Arma_3__Mission_Event_Handlers#ExtensionCallback "Arma 3: Mission Event Handlers") mission event handler with three user-supplied
+Calling this function pointer from extension will trigger ["ExtensionCallback"](Arma_3__Mission_Event_Handlers#extensioncallback-arma-3-mission-event-handlers) mission event handler with three user-supplied
 params. The params are:
 
 * name - make it unique name, for example the extension name, so that other modders can quickly filter out calls from own extensions
@@ -931,7 +929,7 @@ fncToExecute_3 [=](a___b) { <hint> <format> ["Extension Result 3: %1", [_this](M
 }];
 "test_callback" <callExtension> <str> "test data";
 
-Here is a minimal example of an extension using [extension callback](Arma_3__Mission_Event_Handlers#ExtensionCallback "Arma 3: Mission Event Handlers") (do not actually do it like this for a real extension).
+Here is a minimal example of an extension using [extension callback](Arma_3__Mission_Event_Handlers#extensioncallback-arma-3-mission-event-handlers) (do not actually do it like this for a real extension).
 *fncToExecute_X* function is called from "ExtensionCallback" event handler when it is triggered after 2 seconds of the extension call.
 
 Show text
@@ -955,7 +953,7 @@ void CALL_CONVENTION RVExtension(char *output, unsigned int outputSize, const ch
 	if (!callbackPtr)
 		return;
 
-	std::thread ([](std::string fnc)
+	std::thread ([](std__string fnc)
 	{
 		using namespace std::chrono_literals;
 		fnc = "[1,2,3," + fnc + "]";
@@ -972,17 +970,17 @@ void CALL_CONVENTION RVExtension(char *output, unsigned int outputSize, const ch
 
 [↑ Back to spoiler's top](#bikisp69c0fae415743)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 
 ## Context
 
 RVExtensionContext is called before every RVExtension/RVExtensionArgs execution, providing context about where the call came from.
-Using [Feature Flags](#Feature_Flags) can change the number of elements passed, but it does not change their order.
+Using [Feature Flags](#feature-flags) can change the number of elements passed, but it does not change their order.
 
 ### Context Arguments
 
 By default (due to backwards compatability) context receives an array of char*. Every value will be converted to a string.
-However with the RVFeature_ContextArgumentsVoidPtr [Feature Flags](#Feature_Flags), it can be switched to an array of void*, where the specific datatype per entry is defined per context element.
+However with the RVFeature_ContextArgumentsVoidPtr [Feature Flags](#feature-flags), it can be switched to an array of void*, where the specific datatype per entry is defined per context element.
 
 It will pass the following data in this order:
 
@@ -1145,7 +1143,7 @@ void CALL_CONVENTION RVExtensionContext(const void **args, unsigned int argsCnt)
 ### Manually Request Context
 
 Having RVExtensionContext be called every time before every extension execution can be a waste of performance if the context is not required every time.
-This automatic call can be disabled with the RVFeature_ContextNoDefaultCall [Feature Flag](#Feature_Flags). When the flag is set, the context must be requested.
+This automatic call can be disabled with the RVFeature_ContextNoDefaultCall [Feature Flag](#feature-flags). When the flag is set, the context must be requested.
 
 The Game is exporting a function called RVExtensionRequestContext that can be used to request it, it will then call RVExtensionContext.
 The RVExtensionContext execution will be completed when RVExtensionRequestContext returns.
@@ -1226,7 +1224,7 @@ void CALL_CONVENTION RVExtensionContext(const void **args, unsigned int argsCnt)
 
 [↑ Back to spoiler's top](#bikisp69c0fae4d1794)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 ## Extension UI
 
@@ -1245,14 +1243,14 @@ A sample is available at <https://github.com/arma3/RVExtensionImGui/blob/main/dl
 OnSizeChanged will be called before the first OnDraw call. And every time that the control's size is changed via [ctrlSetScale](ctrlSetScale "ctrlSetScale"), [ctrlSetPosition](ctrlSetPosition "ctrlSetPosition") or others.
 The passed size, will also be the size of the RenderTarget/Texture, used in OnDraw.  
   
-Inside OnDraw, DirectX functions must be used to draw into the RenderTarget/Texture. DirectX device and context are available via "RVExtensionGData", see [Game Functions](#Game_Functions).  
+Inside OnDraw, DirectX functions must be used to draw into the RenderTarget/Texture. DirectX device and context are available via "RVExtensionGData", see [Game Functions](#game-functions).  
   
 There are two methods for drawing.
 
 The default is a RenderTarget, the Game will set the active RenderTarget before the call to "OnDraw", and every DirectX render command will render into it.  
 The alternative is setting CExtensionControlInterface::Flags::DynamicTexture into the "flags" member of the interface structure. Then the Game will provide a texture allocated with D3D11_USAGE_DYNAMIC, which can be mapped using d3dDeviceContext->Map and the D3D11_MAP_WRITE_DISCARD MapType, and the CPU can then write data into the mapped memory.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ## Extension Texture Source
 

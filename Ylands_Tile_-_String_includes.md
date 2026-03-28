@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String includes](index "Ylands Tile - String includes"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Includes(Source, Text, Start index)
 
-[![YlandsTile-83.png](/wikidata/images/b/b9/YlandsTile-83.png)](offline_stub)
+[![YlandsTile-83.png](_wikidata_images_b_b9_YlandsTile-83.png)](offline_stub)
 
 ```
 includes(text: any, startIndex: number): boolean;

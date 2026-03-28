@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
 
@@ -19,12 +17,12 @@ Syntax:
 
 Parameters:
 :   array: [Array](Array "Array") of [Anything](Anything "Anything")
-:   code: [Code](Code "Code") - code to be executed on each element of the array. The current element value is stored in the magic variable [_x](Magic_Variables#x "Magic Variables").
+:   code: [Code](Code "Code") - code to be executed on each element of the array. The current element value is stored in the magic variable [_x](Magic_Variables#x-magic-variables).
 
 Return Value:
 :   [Array](Array "Array") of [Anything](Anything "Anything") - resulting array
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 ### Alternative Syntax
 
@@ -33,7 +31,7 @@ Syntax:
 
 Parameters:
 :   hashmap: [HashMap](HashMap "HashMap")
-:   code: [Code](Code "Code") - code to be executed on each key-value pair of the hashmap. The current key is stored in the magic variable [_x](Magic_Variables#x "Magic Variables"), the corresponding value is stored in [_y](Magic_Variables#y "Magic Variables").
+:   code: [Code](Code "Code") - code to be executed on each key-value pair of the hashmap. The current key is stored in the magic variable [_x](Magic_Variables#x-magic-variables), the corresponding value is stored in [_y](Magic_Variables#y-magic-variables).
 
 Return Value:
 :   [Array](Array "Array") of [Anything](Anything "Anything") - resulting array

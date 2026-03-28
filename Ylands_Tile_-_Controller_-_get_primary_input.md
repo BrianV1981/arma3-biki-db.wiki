@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller - get primary input](index "Ylands Tile - Controller - get primary input"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

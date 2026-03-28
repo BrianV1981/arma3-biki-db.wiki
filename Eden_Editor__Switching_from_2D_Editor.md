@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Getting Started](offline_stub "Category:Eden Editor: Getting Started")
 
 While Eden Editor is based on the good old 2D Editor, there are some major differences.

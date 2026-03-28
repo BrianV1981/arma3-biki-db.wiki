@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Speeder](offline_stub "User:Speeder")(Redirected from [Speeder's Sandbox](index "Speeder's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

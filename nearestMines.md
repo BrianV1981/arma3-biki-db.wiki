@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 Hover & click on the images for description
 
@@ -19,7 +17,7 @@ Syntax:
 :   nearestMines [position, types, radius, sort, 2Dmode]
 
 Parameters:
-:   position: [Object](Object "Object") or [PositionAGL](Position#PositionAGL "Position") or [Position2D](Position#Introduction "Position") - search position centre
+:   position: [Object](Object "Object") or [PositionAGL](Position#positionagl-position) or [Position2D](Position#introduction-position) - search position centre
 :   types: [Array](Array "Array") - list of class name of the objects to search for (uses [isKindOf](isKindOf "isKindOf") comparison instead of direct class name == comparison). Use an empty array [] to search for all classes
 :   radius: [Number](Number "Number") - search range
 :   sort: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) [true](true "true") to sort the results closest first, [false](false "false") to turn off sorting

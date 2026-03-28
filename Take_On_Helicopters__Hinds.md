@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters](offline_stub "Category:Take On Helicopters")
 
 [![tkoh hinds store.jpg](/wikidata/images/thumb/e/e9/tkoh_hinds_store.jpg/250px-tkoh_hinds_store.jpg)](offline_stub)

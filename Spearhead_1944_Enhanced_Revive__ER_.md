@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 # Enhanced Revive System
@@ -80,7 +78,7 @@ The available parameters include:
 
 ## Mission Parameter Config
 
-[![spe enhanced revivive parameters.jpg](/wikidata/images/thumb/d/df/spe_enhanced_revivive_parameters.jpg/500px-spe_enhanced_revivive_parameters.jpg)](offline_stub)
+[![spe enhanced revivive parameters.jpg](_wikidata_images_thumb_d_df_spe_enhanced_revivive_parameters.jpg_500px-spe_enhanced_revivive_parameters.jpg)](offline_stub)
 
 There are several parameters that can be included into the [description.ext](description.ext "description.ext") to make them available as [Mission Parameters](Mission_Parameters "Mission Parameters").
 
@@ -224,7 +222,7 @@ The __has_include is necessary to avoid the server crashing from missions in the
 If you play with an AI recruiting feature, or the mission/game spawns AI mid mission and joins them to the player group, currently the Enhanced Revive system won't handle them.
 
 1. Name the revive module in the editor **My_Revive_Module** // to access it when calling the revive params function in your scripts
-2. Add to [initPlayerLocal.sqf](Event_Scripts#initPlayerLocal.sqf "Event Scripts")
+2. Add to [initPlayerLocal.sqf](Event_Scripts#initplayerlocalsqf-event-scripts)
 
 [] <spawn>
 {

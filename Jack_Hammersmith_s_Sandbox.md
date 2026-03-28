@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Jack Hammersmith](offline_stub "User:Jack Hammersmith")(Redirected from [Jack Hammersmith's Sandbox](index "Jack Hammersmith's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

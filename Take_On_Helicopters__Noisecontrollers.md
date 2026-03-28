@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters](offline_stub "Category:Take On Helicopters")
 
-[![tkoh noisecontrollers cover.jpg](/wikidata/images/thumb/2/28/tkoh_noisecontrollers_cover.jpg/250px-tkoh_noisecontrollers_cover.jpg)](offline_stub)
+[![tkoh noisecontrollers cover.jpg](_wikidata_images_thumb_2_28_tkoh_noisecontrollers_cover.jpg_250px-tkoh_noisecontrollers_cover.jpg)](offline_stub)
 
 ### Introduction
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma: Tutorials](offline_stub "Category:Arma: Tutorials")[GUI Topics](offline_stub "Category:GUI Topics")
 
 This page will teach you how to create your very own User Interface for Arma.  
@@ -15,9 +13,9 @@ Before we begin, let us define a few words:
 | --- | --- |
 | UI | **U**ser **I**nterface. This is a general term that describes anything on a screen that can interface with the user. |
 | GUI | **G**raphical **U**ser **I**nterface. a more specific version of UI. It refers to a user interface that has a graphical appearance. |
-| Dialog/Display | Both of them refer to a Graphical User Interface, but within the context of Arma, there are small differences between the two, which is explained [later in this page](#createDialog_vs_createDisplay_vs_cutRsc). |
+| Dialog/Display | Both of them refer to a Graphical User Interface, but within the context of Arma, there are small differences between the two, which is explained [later in this page](#createdialog-vs-createdisplay-vs-cutrsc). |
 | HUD | **H**eads-**u**p-**D**isplay. A type of display meant for showing information without affecting the ability of the user to move and look around. |
-| UIEH | **U**ser **I**nterface **E**vent **H**andler. Specific events can happen inside User Interface, for example: when the mouse cursor enters a specific area of the User Interface. If a Handler for that particular event has been created, it will execute any code which has been assigned to that handler. More details about this [can be found later in this page](#User_Interface_Event_Handlers). |
+| UIEH | **U**ser **I**nterface **E**vent **H**andler. Specific events can happen inside User Interface, for example: when the mouse cursor enters a specific area of the User Interface. If a Handler for that particular event has been created, it will execute any code which has been assigned to that handler. More details about this [can be found later in this page](#user-interface-event-handlers). |
 
 ## Config
 
@@ -39,7 +37,7 @@ If you are making a mod the description.ext will be called config.cpp and there 
 
 ### Main Config Content
 
-All display classes are defined in here. Since the config can get very long we will instead include the files in one another with the #include [preprocessor](PreProcessor_Commands#.23include "PreProcessor Commands"):
+All display classes are defined in here. Since the config can get very long we will instead include the files in one another with the #include [preprocessor](PreProcessor_Commands#23include-preprocessor-commands):
 
 ```
 #include "UI\BaseControls.hpp"
@@ -52,7 +50,7 @@ Also known as base controls. They are the controls that we will be inheriting fr
 
 #### Import Classes Via import Keyword (Mission Only)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") You can use the base classes from the game config by using the [import](import__Config_ "import (Config)") keyword:
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") You can use the base classes from the game config by using the [import](import__Config_ "import (Config)") keyword:
 
 ```
 import RscObject;
@@ -249,7 +247,7 @@ To bring your dialog to life you will need to know how to influence it with sqf 
 
 ### createDialog vs createDisplay vs cutRsc
 
-[createDialog](createDialog "createDialog"), [createDisplay](createDisplay "createDisplay") and [cutRsc](cutRsc "cutRsc") (for [HUDs](#HUDs)) all have their own unique use cases. Here is an overview of what each command does or does not do:
+[createDialog](createDialog "createDialog"), [createDisplay](createDisplay "createDisplay") and [cutRsc](cutRsc "cutRsc") (for [HUDs](#huds)) all have their own unique use cases. Here is an overview of what each command does or does not do:
 
 |  | [createDialog](createDialog "createDialog") | [createDisplay](createDisplay "createDisplay") | [cutRsc](cutRsc "cutRsc") |
 | --- | --- | --- | --- |
@@ -345,7 +343,7 @@ class RscTitles
 ### BaseControls.hpp
 
 It is only necessary to import/declare the base classes that you actually intend to use.
-More usable base controls can be found in the base config of the game. Use the ingame [Config Viewer](Arma_3__Debug_Console#Buttons "Arma 3: Debug Console") to find them.
+More usable base controls can be found in the base config of the game. Use the ingame [Config Viewer](Arma_3__Debug_Console#buttons-arma-3-debug-console) to find them.
 
 #### Mission
 
@@ -607,7 +605,7 @@ In case of RscDisplayAAR:
 <params> ["_mode", "_params", "_class"];
 
 * _mode: [String](String "String") - either "onLoad" or "onUnload"
-* _params: [Array](Array "Array") - The parameters of the [onLoad](User_Interface_Event_Handlers#onLoad "User Interface Event Handlers") or [onUnload](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers") UIEH
+* _params: [Array](Array "Array") - The parameters of the [onLoad](User_Interface_Event_Handlers#onload-user-interface-event-handlers) or [onUnload](User_Interface_Event_Handlers#onunload-user-interface-event-handlers) UIEH
 * _class: [String](String "String") - The classname of the display
 
 Here is an overview of the variables that are introduced by BIS_fnc_initDisplay. All variables are updated in the onLoad and onUnload UIEH.
@@ -722,19 +720,19 @@ Now we can use the macros instead of the idcs. This makes changing the idc of a 
 
 <switch> _mode <do> - Using a [switch](switch "switch") will enable us to reuse the same script for different purposes which are all related to the same UI.
 
-<case> "onLoad" // or "onUnload" - These events are called by [BIS_fnc_initDisplay](BIS_fnc_initDisplay "BIS fnc initDisplay"). While both can be omitted, the [onLoad UIEH](User_Interface_Event_Handlers#onLoad "User Interface Event Handlers") is used to set up the UI.
+<case> "onLoad" // or "onUnload" - These events are called by [BIS_fnc_initDisplay](BIS_fnc_initDisplay "BIS fnc initDisplay"). While both can be omitted, the [onLoad UIEH](User_Interface_Event_Handlers#onload-user-interface-event-handlers) is used to set up the UI.
 
-_params <params> ["_display"]; - _params is an array which contains the arguments specific to the given case. In the case of the onLoad event it contains the arguments passed through [BIS_fnc_initDisplay](BIS_fnc_initDisplay "BIS fnc initDisplay") which are the same arguments used in the onLoad UIEH. The same applies to the [onUnload UIEH](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers") which passes a reference to the display as well as the exit code (number, 0 = OK, 2 = CANCEL).
+_params <params> ["_display"]; - _params is an array which contains the arguments specific to the given case. In the case of the onLoad event it contains the arguments passed through [BIS_fnc_initDisplay](BIS_fnc_initDisplay "BIS fnc initDisplay") which are the same arguments used in the onLoad UIEH. The same applies to the [onUnload UIEH](User_Interface_Event_Handlers#onunload-user-interface-event-handlers) which passes a reference to the display as well as the exit code (number, 0 = OK, 2 = CANCEL).
 
-_ctrlText <ctrlSetText> <str> <time>; - The [onLoad](User_Interface_Event_Handlers#onLoad "User Interface Event Handlers") event is used to set the initial state of the display and...
+_ctrlText <ctrlSetText> <str> <time>; - The [onLoad](User_Interface_Event_Handlers#onload-user-interface-event-handlers) event is used to set the initial state of the display and...
 
 _ctrlHint <ctrlAddEventHandler> ["ButtonClick", { /* ... */ }]; - ...to add [UIEHs](User_Interface_Event_Handlers "User Interface Event Handlers") to the controls.
 
-<with> <uiNamespace> <do> { ["ShowHint", [_this](Magic_Variables#this)] <call> SELF; }; - Since [BIS_fnc_initDisplay](BIS_fnc_initDisplay "BIS fnc initDisplay") compiles the script to [uiNamespace](uiNamespace "uiNamespace"), we have to [call](call "call") it there too. This [UIEH](User_Interface_Event_Handlers "User Interface Event Handlers") executes the "ShowHint" case of the script and passes the [UIEH](User_Interface_Event_Handlers "User Interface Event Handlers")'s parameters directly to the script. The code of the [UIEH "ButtonClick"](User_Interface_Event_Handlers#onButtonClick "User Interface Event Handlers") here knows nothing about the rest of the script. All local variables set beforehand are not available.
+<with> <uiNamespace> <do> { ["ShowHint", [_this](Magic_Variables#this)] <call> SELF; }; - Since [BIS_fnc_initDisplay](BIS_fnc_initDisplay "BIS fnc initDisplay") compiles the script to [uiNamespace](uiNamespace "uiNamespace"), we have to [call](call "call") it there too. This [UIEH](User_Interface_Event_Handlers "User Interface Event Handlers") executes the "ShowHint" case of the script and passes the [UIEH](User_Interface_Event_Handlers "User Interface Event Handlers")'s parameters directly to the script. The code of the [UIEH "ButtonClick"](User_Interface_Event_Handlers#onbuttonclick-user-interface-event-handlers) here knows nothing about the rest of the script. All local variables set beforehand are not available.
 
 <case> "ShowHint"[:](a___b) - You can add your own events to the script like this. Be aware that the [switch](switch "switch") is case sensitive!
 
-_params <params> ["_ctrlHint"]; - The [ButtonClick UIEH](User_Interface_Event_Handlers#onButtonClick "User Interface Event Handlers") passes a reference to the clicked button inside the [_this](Magic_Variables#this "Magic Variables") variable of the [UIEH](User_Interface_Event_Handlers "User Interface Event Handlers") (or the _params variable in the script).
+_params <params> ["_ctrlHint"]; - The [ButtonClick UIEH](User_Interface_Event_Handlers#onbuttonclick-user-interface-event-handlers) passes a reference to the clicked button inside the [_this](Magic_Variables#this-magic-variables) variable of the [UIEH](User_Interface_Event_Handlers "User Interface Event Handlers") (or the _params variable in the script).
 
 You can also take a look at \a3\ui_f\scripts\GUI\RscDisplayInterruptEditorPreview.sqf for a short and simple example from the game. Keep in mind that the [params](params "params") command was probably not available at the time the script was written so [private](private "private") and [select](select "select") were used instead.
 

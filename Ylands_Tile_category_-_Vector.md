@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Vector](index "Ylands Tile category - Vector"))
 
 # Vector

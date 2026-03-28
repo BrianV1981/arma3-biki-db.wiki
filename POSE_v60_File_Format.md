@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [POSE v60 File Format](index "POSE v60 File Format"))  
 
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -159,7 +157,7 @@ The chances or need of referencing them by something else is zilch. Hence, unlik
 
 IslandObjectPath uses the same mechanics as above.
 However, since P3D files are almost inevitable declared from multiple locations (any PBO, including the base 'CA' PBO included in the game) its use is moot.
-Be that as it may, the mechanism exists and works, identically to [IslandRvMatPath](#IslandRvMatPath).
+Be that as it may, the mechanism exists and works, identically to [IslandRvMatPath](#islandrvmatpath).
 
 PEW files are not known to contain anything in IslandObjectPath or IslandClassname.
 
@@ -521,7 +519,7 @@ The XYZ positional component is the absolute position. If a relative elevation h
 
 ⓘ
 
-See [TransformMatrix](Generic_FileFormat_Data_Types#TransformMatrices "Generic FileFormat Data Types").
+See [TransformMatrix](Generic_FileFormat_Data_Types#transformmatrices-generic-fileformat-data-types).
 
 #### ObjectID
 

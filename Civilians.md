@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Civilians](index "Civilians"))  
 
 Categories: [Arma 2](offline_stub "Category:Arma 2")[Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")[Armaverse](offline_stub "Category:Armaverse")

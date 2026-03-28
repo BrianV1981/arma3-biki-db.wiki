@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
 
 Hover & click on the images for description
 
@@ -23,7 +21,7 @@ Syntax:
 Parameters:
 :   control: [Control](Control "Control") - the control to be moved
 :   durationOrSpeed: [Number](Number "Number") - (Optional, default 2) transition duration *or* movement speed, depending on *useDuration*
-:   translationPosition: [Array](Array "Array") format [Position2D](Position#Position2D "Position") - (Optional, default [0,0])
+:   translationPosition: [Array](Array "Array") format [Position2D](Position#position2d-position) - (Optional, default [0,0])
 :   isRelativeTranslation - [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) is *translationPosition* relative to the original *control*'s position
 :   useDuration: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) if set to [false](false "false"), *durationOrSpeed* will be used as *control* speed (and effect duration will be recalculated from it)
 :   scalePosition: [Number](Number "Number") or [Array](Array "Array") of [Numbers](Number "Number") - (Optional, default 1) define X and Y scale value

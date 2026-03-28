@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 binary expression](index "Ylands Tile - Vector3 binary expression"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Vector3 Binary Expression
 
-[![YlandsTile-253.png](/wikidata/images/d/dd/YlandsTile-253.png)](offline_stub)
+[![YlandsTile-253.png](_wikidata_images_d_dd_YlandsTile-253.png)](offline_stub)
 
 ### Availability
 

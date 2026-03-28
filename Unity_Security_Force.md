@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Unity Security Force](index "Unity Security Force"))  
 
 Category: [Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multiplayer Squads")

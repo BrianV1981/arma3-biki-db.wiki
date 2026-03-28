@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Multiplayer framework](index "Multiplayer framework"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
@@ -53,7 +51,7 @@ Remote execution executes script also on calling client (if "loc" flag set, or "
 
 * "loc"...arbitrary parameter - executes remote script only on machine where *nil_or_target_object* is local
 * "per"...arbitrary parameter - executes remote script even on JIP client connectiong *after* this RE call was executed in MP game
-* script_to_execute - *usually* r + uppercase command (see [available commands](#Available_Commands)) e.g for [hint](hint "hint"): rHINT
+* script_to_execute - *usually* r + uppercase command (see [available commands](#available-commands)) e.g for [hint](hint "hint"): rHINT
 * RE...remote execution (short for remExWrite.sqf)
 
 #### Examples

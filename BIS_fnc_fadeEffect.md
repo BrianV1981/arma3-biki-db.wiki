@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -27,7 +25,7 @@ Parameters:
 :   fadeColor: [String](String "String") - (Optional, default "BLACK") **case-sensitive** can be "BLACK" or "WHITE"
 :   duration: [Number](Number "Number") - (Optional, default 3) fade duration in seconds
 :   blur: [Number](Number "Number") - (Optional, default 0) 0 to not blur, 1 to blur (blur-in for fade-in, blur-out for fade-out)
-:   music: [String](String "String") - (Optional, default "") **only for fade-out** music class name defined in [CfgMusic](Description.ext#CfgMusic "Description.ext")
+:   music: [String](String "String") - (Optional, default "") **only for fade-out** music class name defined in [CfgMusic](Description.ext#cfgmusic-descriptionext)
 :   ending: [String](String "String") - (Optional, default "") "" to not end the mission, else a value compatible with [endMission](endMission "endMission") or [failMission](failMission "failMission"). **Will end mission only for the local player**
 :   success: [Number](Number "Number") - (Optional, default 1) **if *ending* != ""** 1 to end mission with success, 0 to fail mission
 

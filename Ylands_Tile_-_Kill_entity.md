@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Kill entity](index "Ylands Tile - Kill entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Kill(Entity, Instigator)
 
-[![YlandsTile-948.png](/wikidata/images/a/ab/YlandsTile-948.png)](offline_stub)
+[![YlandsTile-948.png](_wikidata_images_a_ab_YlandsTile-948.png)](offline_stub)
 
 ```
 kill(instigator: YEntity): void;

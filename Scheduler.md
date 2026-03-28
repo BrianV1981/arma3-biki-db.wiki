@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
 The Scheduler is the part of the game engine that decides which script runs at a certain point in time. It has the ability to pause a running script, move it to the back of the running queue and start a new script.
@@ -27,11 +25,11 @@ If you spawn a scheduled script it will only start to run in the next frame when
 
 ### Where code starts scheduled
 
-* [init.sqf](Event_Scripts#init.sqf "Event Scripts")
-* [initServer.sqf](Event_Scripts#initServer.sqf "Event Scripts")
-* [initPlayerLocal.sqf](Event_Scripts#initPlayerLocal.sqf "Event Scripts")
-* [initPlayerServer.sqf](Event_Scripts#initPlayerServer.sqf "Event Scripts")
-* [functions with postInit attribute](Arma_3__Functions_Library#Pre_and_Post_Init "Arma 3: Functions Library") (although suspension is allowed, any long term suspension will halt the mission loading until suspension has finished)
+* [init.sqf](Event_Scripts#initsqf-event-scripts)
+* [initServer.sqf](Event_Scripts#initserversqf-event-scripts)
+* [initPlayerLocal.sqf](Event_Scripts#initplayerlocalsqf-event-scripts)
+* [initPlayerServer.sqf](Event_Scripts#initplayerserversqf-event-scripts)
+* [functions with postInit attribute](Arma_3__Functions_Library#pre-and-post-init-arma-3-functions-library) (although suspension is allowed, any long term suspension will halt the mission loading until suspension has finished)
 * code executed with [spawn](spawn "spawn")
 * code executed with [execVM](execVM "execVM")
 * code executed with [exec](exec "exec")
@@ -56,17 +54,17 @@ The unscheduled environment runs (as described above) in the executing instance.
 * [Debug Console](Arma_3__Debug_Console "Arma 3: Debug Console")
 * [Triggers](Eden_Editor__Trigger "Eden Editor: Trigger")
 * [Waypoints](Waypoints "Waypoints") (condition *and* activation)
-* All pre-init code executions including [functions with preInit attribute](Arma_3__Functions_Library#Pre_and_Post_Init "Arma 3: Functions Library")
+* All pre-init code executions including [functions with preInit attribute](Arma_3__Functions_Library#pre-and-post-init-arma-3-functions-library)
 * Code executed by [FSM](FSM "FSM") (actions, conditions, etc.)
 * [Event Handlers](offline_stub "Category:Event Handlers") on units and in GUI
-* *EachFrame* code ([Event Handler](Arma_3__Mission_Event_Handlers#EachFrame "Arma 3: Mission Event Handlers") / [Scripted EH](BIS_fnc_addStackedEventHandler "BIS fnc addStackedEventHandler") / [onEachFrame](onEachFrame "onEachFrame"))
+* *EachFrame* code ([Event Handler](Arma_3__Mission_Event_Handlers#eachframe-arma-3-mission-event-handlers) / [Scripted EH](BIS_fnc_addStackedEventHandler "BIS fnc addStackedEventHandler") / [onEachFrame](onEachFrame "onEachFrame"))
 * Object initialisation fields
 * Expressions of Eden Editor entity/mission attributes
 * Code execution with [call](call "call") from an unscheduled environment
 * Code executed with [remoteExecCall](remoteExecCall "remoteExecCall")
 * Code inside [isNil](isNil "isNil")
 * [SQF](SQF_Syntax "SQF Syntax") code called from [SQS](SQS_Syntax "SQS Syntax") code
-* [Conversation Event Handler](Conversations#Conversation_Event_Handler "Conversations")
+* [Conversation Event Handler](Conversations#conversation-event-handler-conversations)
 * Code inside [collect3DENHistory](collect3DENHistory "collect3DENHistory")
 
 ### while Loops

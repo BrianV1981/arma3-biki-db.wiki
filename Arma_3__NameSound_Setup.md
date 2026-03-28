@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 One can assign magazines, weapons or vehicles (units, vehicles, objects, etc) with nameSound a reference to the [radio protocol](Arma_3_Radio_Protocol "Arma 3 Radio Protocol").
@@ -8,11 +6,11 @@ So when AI, or the player, tries to name an entity via radio chat it determines 
 ## Relevant Parameters
 
 * nameSound in:
-  + [CfgMagazines](CfgMagazines_Config_Reference#nameSound.3D.22magazine.22 "CfgMagazines Config Reference")
-  + [CfgWeapons](CfgWeapons_Config_Reference#nameSound.3D.22.22 "CfgWeapons Config Reference")
-  + [CfgVehicles](CfgVehicles_Config_Reference#nameSound "CfgVehicles Config Reference")
+  + [CfgMagazines](CfgMagazines_Config_Reference#namesound3d22magazine22-cfgmagazines-config-reference)
+  + [CfgWeapons](CfgWeapons_Config_Reference#namesound3d2222-cfgweapons-config-reference)
+  + [CfgVehicles](CfgVehicles_Config_Reference#namesound-cfgvehicles-config-reference)
 * textSingular/textPlural in:
-  + [CfgVehicles](Arma_3__Radio_Protocol#Vehicle_Words "Arma 3: Radio Protocol")
+  + [CfgVehicles](Arma_3__Radio_Protocol#vehicle-words-arma-3-radio-protocol)
 
 ## Vanilla Setup
 
@@ -240,7 +238,7 @@ So when AI, or the player, tries to name an entity via radio chat it determines 
 ## See also
 
 * [Arma 3: Radio Protocol](Arma_3__Radio_Protocol "Arma 3: Radio Protocol")
-* [Radio Protocol Filters](Arma_3__Sound__Filters#Special_Filters "Arma 3: Sound: Filters")
+* [Radio Protocol Filters](Arma_3__Sound__Filters#special-filters-arma-3-sound-filters)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_NameSound_Setup&oldid=337460>"
 

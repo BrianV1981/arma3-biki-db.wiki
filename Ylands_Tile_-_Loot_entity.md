@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Loot entity](index "Ylands Tile - Loot entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Loot Bush(Entity)
 
-[![YlandsTile-44.png](/wikidata/images/4/4e/YlandsTile-44.png)](offline_stub)
+[![YlandsTile-44.png](_wikidata_images_4_4e_YlandsTile-44.png)](offline_stub)
 
 ```
 static harvest(target: YEntity): void;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Particle effect literal](index "Ylands Tile - Particle effect literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

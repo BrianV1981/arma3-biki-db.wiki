@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Alchemy](index "Ylands Codex Alchemy"))
 
 Make your game more interesting and funny - open Alchemy to yourself! Alchemy allows you make potions.

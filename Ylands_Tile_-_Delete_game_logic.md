@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Delete game logic](index "Ylands Tile - Delete game logic"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Destroy(Logic)
 
-[![YlandsTile-608.png](/wikidata/images/3/3f/YlandsTile-608.png)](offline_stub)
+[![YlandsTile-608.png](_wikidata_images_3_3f_YlandsTile-608.png)](offline_stub)
 
 ```
 destroy(): void;

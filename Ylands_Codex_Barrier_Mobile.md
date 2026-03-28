@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Barrier Mobile](index "Ylands Codex Barrier Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

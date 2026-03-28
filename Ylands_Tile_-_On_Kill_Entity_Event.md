@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Kill Entity Event](index "Ylands Tile - On Kill Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
@@ -18,7 +16,7 @@ Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Kill
 
-[![YlandsTile-538.png](/wikidata/images/8/80/YlandsTile-538.png)](offline_stub)
+[![YlandsTile-538.png](_wikidata_images_8_80_YlandsTile-538.png)](offline_stub)
 
 ### Availability
 
@@ -30,7 +28,7 @@ Called when the entity is **destroyed**.
 
 ## On Kill
 
-[![YlandsTile-539.png](/wikidata/images/4/41/YlandsTile-539.png)](offline_stub)
+[![YlandsTile-539.png](_wikidata_images_4_41_YlandsTile-539.png)](offline_stub)
 
 ### Availability
 

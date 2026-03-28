@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: Difficulty Overhaul](index "Arma 3: Difficulty Overhaul"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-The [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") update brought a lot of changes to the difficulty system. A list of the most significant ones can be found at the [bottom of the page](#Difficulty_Overhaul).  
+The [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") update brought a lot of changes to the difficulty system. A list of the most significant ones can be found at the [bottom of the page](#difficulty-overhaul).  
 There is a [related forum thread](https://forums.bistudio.com/topic/188661-difficulty-overhaul/) where the changes can be discussed.
 
-[![20170725165627 1.jpg](/wikidata/images/thumb/0/0f/20170725165627_1.jpg/450px-20170725165627_1.jpg)](offline_stub)
+[![20170725165627 1.jpg](_wikidata_images_thumb_0_0f_20170725165627_1.jpg_450px-20170725165627_1.jpg)](offline_stub)
 
 ## Difficulty Menu
 
@@ -53,7 +51,7 @@ If any of the options doesn't match the preset, it is changed to Custom. The fol
 
 ### Configuration
 
-Please note that the following information **applies to the config in game's data** (namely data_f.pbo) **not to the profile**. For profile related information please refer to [this page](server.armaprofile#Arma_3 "server.armaprofile").
+Please note that the following information **applies to the config in game's data** (namely data_f.pbo) **not to the profile**. For profile related information please refer to [this page](server.armaprofile#arma-3-serverarmaprofile).
 Since Arma 3 1.58 the game's config uses CfgDifficultyPresets class. The former CfgDifficulties is now obsolete and was left in the config only not to break scripts that might have used it.
 
 Show CfgDifficultyPresets
@@ -271,7 +269,7 @@ class CfgDifficultyPresets
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_Difficulty_Settings "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-difficulty-settings-biki-export-scripts) page.
 
 [↑ Back to spoiler's top](#bikisp69c12f02653d8)
 
@@ -297,8 +295,8 @@ Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#
 * Instead of separate options for displaying UI elements permanently, ComboBoxes with multiple values (Show, Hide, Fade out or Limited distance) will be introduced. Work on them is currently in progress and will be finished in Phase 3.
 * Indicator of required position in formation will become part of Group Indicators.
 * AI sliders will be visible on all of the AI Level presets.
-* UI helpers in the 3D space that fade out (commands, waypoints) will be able to be brought back by the J key, the same way as the [new tasks](Arma_3__Task_Framework#Task_Overhaul "Arma 3: Task Framework") do.
-* **Auto Guide AT** will be removed, since it has no impact on ammunition guidance. Moreover it influences target marker (square) and lock indicator (diamond) of various weapons, which should be part of the weapon itself not difficulty. From now on, the target marker and lock indicator will be dependent purely on [canLock](CfgWeapons_Config_Reference#canLock.3D2 "CfgWeapons Config Reference") parameter of the weapon in a following way:
+* UI helpers in the 3D space that fade out (commands, waypoints) will be able to be brought back by the J key, the same way as the [new tasks](Arma_3__Task_Framework#task-overhaul-arma-3-task-framework) do.
+* **Auto Guide AT** will be removed, since it has no impact on ammunition guidance. Moreover it influences target marker (square) and lock indicator (diamond) of various weapons, which should be part of the weapon itself not difficulty. From now on, the target marker and lock indicator will be dependent purely on [canLock](CfgWeapons_Config_Reference#canlock3d2-cfgweapons-config-reference) parameter of the weapon in a following way:
   + canLock == 0 - indicator is hidden
   + canLock == 1 - indicator is hidden (left only for backwards compatibility)
   + canLock == 2 - indicator is shown
@@ -311,7 +309,7 @@ Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#
 * Added explanatory images and descriptions of the difficulty options.
 * Added **Hide** option to Weapon Info.
 * Added **Limited distance** option to Friendly and Enemy Name Tags, Detected Mines and Group Indicators.
-* Added new server config parameter [forcedDifficulty](Arma_3__Server_Config_File#Arma_3_-_Forced_difficulty "Arma 3: Server Config File"). More details could be found in [this post](https://forums.bistudio.com/topic/188661-difficulty-overhaul/page-9#entry3020303).
+* Added new server config parameter [forcedDifficulty](Arma_3__Server_Config_File#arma-3---forced-difficulty-arma-3-server-config-file). More details could be found in [this post](https://forums.bistudio.com/topic/188661-difficulty-overhaul/page-9#entry3020303).
 * Tweaked UI in MP Create Game display to indicate more clearly which difficulty is selected, including indication of the forced difficulty.
 * Fixed unintentional disabling of the Difficulty tab in Game Options display when mission is not running.
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
 The following text can be freely used as a basis for creating [readme](https://en.wikipedia.org/wiki/README) text as part of a user made [mission](Missions "Missions") distribution.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")[Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")[ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")
 
 This article deals with the **server.armaprofile**, describing all the visual and difficulty settings in Arma, like friendly and enemy AI quality, HUD, crosshair, 3rd person view, clock indicator and so on.
@@ -57,7 +55,7 @@ D:\<game name>\Users\server\server.<file extension>
 
 ### Linux
 
-The name depends upon the [-name](Arma_3__Startup_Parameters#Profile_Options "Arma 3: Startup Parameters") parameter when starting the Arma server.
+The name depends upon the [-name](Arma_3__Startup_Parameters#profile-options-arma-3-startup-parameters) parameter when starting the Arma server.
 Having started the server with "./server -name=server" (-profiles seems to be useless on Linux) you'll find it as a subfolder of your arma-server directory, for example "/usr/home/arma-server/server/server.armaprofile".
 
 If you are not using the -name parameter, the default name "player" will be used and you'll find the Arma profile in player/player.armaprofile.

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Set Custom camera look at](index "Ylands Tile - Set Custom camera look at"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Look At(Camera, Player, Object)
 
-[![YlandsTile-702.png](/wikidata/images/3/39/YlandsTile-702.png)](offline_stub)
+[![YlandsTile-702.png](_wikidata_images_3_39_YlandsTile-702.png)](offline_stub)
 
 ```
 setLookAt(player: YCharacter, obj: YEntity | YLogic): void;

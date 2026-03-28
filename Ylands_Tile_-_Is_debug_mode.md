@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Is debug mode](index "Ylands Tile - Is debug mode"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Debug Mode()
 
-[![YlandsTile-495.png](/wikidata/images/2/2e/YlandsTile-495.png)](offline_stub)
+[![YlandsTile-495.png](_wikidata_images_2_2e_YlandsTile-495.png)](offline_stub)
 
 ```
 static isDebugMode(): boolean;

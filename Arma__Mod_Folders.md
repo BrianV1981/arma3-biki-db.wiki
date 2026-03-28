@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Tips](offline_stub "Category:ArmA: Armed Assault: Tips")[Startup Parameters](offline_stub "Category:Startup Parameters")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 While most of the following information is still valid for Arma 3, it is recommended to use the [Arma 3: Launcher](Arma_3__Launcher "Arma 3: Launcher") for mod management.
 
@@ -13,7 +11,7 @@ They were introduced with the release Operation Flashpoint: Resistance, which al
 
 It has become a common practice to start mod folder names with a "@" in front of the name to distinguish them from other files in the Arma directory. However, this is '*optional*.
 
-[![150](/wikidata/images/2/27/A3_Adding_Mod_Folders.jpg)](offline_stub "150")
+[![150](_wikidata_images_2_27_A3_Adding_Mod_Folders.jpg)](offline_stub "150")
 
 ### Making it Work
 

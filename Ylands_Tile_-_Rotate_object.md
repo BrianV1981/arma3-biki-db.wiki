@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Rotate object](index "Ylands Tile - Rotate object"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Rotate To(Object, Rotation, Time, Smoothing)
 
-[![YlandsTile-604.png](/wikidata/images/2/26/YlandsTile-604.png)](offline_stub)
+[![YlandsTile-604.png](_wikidata_images_2_26_YlandsTile-604.png)](offline_stub)
 
 ```
 static rotateToTime(obj: YEntity | YLogic | YGroup, targetRotation: YVector3, time: number, smoothing: number): void;
@@ -44,7 +42,7 @@ Rotates the animated **object** to the target **rotation** in specified **time**
 
 ## Rotate To(Object, Rotation, Speed, Smoothing)
 
-[![YlandsTile-605.png](/wikidata/images/8/86/YlandsTile-605.png)](offline_stub)
+[![YlandsTile-605.png](_wikidata_images_8_86_YlandsTile-605.png)](offline_stub)
 
 ```
 static rotateToSpeed(obj: YEntity | YLogic | YGroup, targetRotation: YVector3, speed: number, smoothing: number): void;

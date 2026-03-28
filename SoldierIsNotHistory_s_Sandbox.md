@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [SoldierIsNotHistory](offline_stub "User:SoldierIsNotHistory")(Redirected from [SoldierIsNotHistory's Sandbox](index "SoldierIsNotHistory's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

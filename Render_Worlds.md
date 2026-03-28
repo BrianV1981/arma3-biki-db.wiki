@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")[Arma 3: Terrains](offline_stub "Category:Arma 3: Terrains")
 
 ### Basic information

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Redkid](offline_stub "User:Redkid")(Redirected from [Redkid's Sandbox](index "Redkid's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

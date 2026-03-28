@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Enable Codex Page](index "Ylands Tile - Enable Codex Page"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Chapter 1: Data Structure & Modifications](index "Chapter 1: Data Structure & Modifications"))  
 
 Category: [Take On Mars](offline_stub "Category:Take On Mars")

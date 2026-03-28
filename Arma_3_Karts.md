@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Introduced with Arma 3 version 1.20](offline_stub "Category:Introduced with Arma 3 version 1.20")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
 [![arma3 karts logo.png](/wikidata/images/thumb/1/1a/arma3_karts_logo.png/250px-arma3_karts_logo.png)](offline_stub)
@@ -9,7 +7,7 @@ Released: Jun 10, 2014
 
 ### Introduction
 
-Karts is a Paid DLC for [Arma 3](offline_stub "Category:Arma 3") that was announced on the 1st of April, 2014[[1]](#cite_note-1) and has been available since 10th June 2014.[[2]](#cite_note-2)
+Karts is a Paid DLC for [Arma 3](offline_stub "Category:Arma 3") that was announced on the 1st of April, 2014[[1]](#cite-note-1) and has been available since 10th June 2014.[[2]](#cite-note-2)
 
 ### Features
 
@@ -32,8 +30,8 @@ Trailer
 
 * [Official Site](http://www.arma3.com/dlc/karts)
 
-1. [↑](#cite_ref-1) [April fools video](https://www.youtube.com/watch?v=cSAJdRpqltM)
-2. [↑](#cite_ref-2) [Arma 3 News: DLC Strategy and Karts Release](http://arma3.com/news/bohemia-interactive-presents-arma-3-dlc-strategy-releases-arma-3-karts-dlc#.VCYVJPldUdA)
+1. [↑](#cite-ref-1) [April fools video](https://www.youtube.com/watch?v=cSAJdRpqltM)
+2. [↑](#cite-ref-2) [Arma 3 News: DLC Strategy and Karts Release](http://arma3.com/news/bohemia-interactive-presents-arma-3-dlc-strategy-releases-arma-3-karts-dlc#.VCYVJPldUdA)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3_Karts&oldid=353485>"
 

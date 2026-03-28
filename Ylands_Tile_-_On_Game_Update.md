@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Game Update](index "Ylands Tile - On Game Update"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

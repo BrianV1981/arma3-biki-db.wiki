@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Pufu's Sandbox](index "Pufu's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

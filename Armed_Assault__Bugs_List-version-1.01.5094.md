@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Armed Assault: Bugs List-version-1.01.5094](index "Armed Assault: Bugs List-version-1.01.5094"))  
 
 Category: [ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")

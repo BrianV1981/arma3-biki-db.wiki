@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 {{GameCategory|arma1|Windows Error Reporting]]
 
 Thank you for sending us the error information. We aim to make the ArmA as stable as possible.

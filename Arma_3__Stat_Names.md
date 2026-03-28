@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
 List of possible values for StatName for commands [setStatValue](setStatValue "setStatValue") and [getStatValue](getStatValue "getStatValue") – data extracted from **[Steam Database](https://steamdb.info/app/107410/stats/)**.

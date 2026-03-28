@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Asset Types](offline_stub "Category:Eden Editor: Asset Types")
 
 An object is an entity with physical representation in the world. The player can see it as a model with textures, while the game recognizes its technical properties like the simulation type, collision geometry or damage.
@@ -10,19 +8,19 @@ Objects can be divided into three main categories as listed below.
 
 A **Character** is a living entity controlled either by a player, or by an **AI** (Artificial Intelligence; sometimes also known as NPC - Non-Playable Character).
 
-[![3den objectCharacters.jpg](/wikidata/images/d/d3/3den_objectCharacters.jpg)](offline_stub)
+[![3den objectCharacters.jpg](_wikidata_images_d_d3_3den_objectCharacters.jpg)](offline_stub)
 
 ## Vehicles
 
 A **Vehicle** is an object which can have a crew composed of characters. A crewed vehicle has an effective commander, who can issue orders to the rest of the crew. The vehicle also inherits the side of the commander (i.e., BLUFOR pilot will render a helicopter BLUFOR as well).
 
-[![3den objectVehicles.jpg](/wikidata/images/6/6c/3den_objectVehicles.jpg)](offline_stub)
+[![3den objectVehicles.jpg](_wikidata_images_6_6c_3den_objectVehicles.jpg)](offline_stub)
 
 ## Props
 
 A **Prop** is any other object without special functionality, for example, houses, fences or signs. Empty vehicles are not props. Animals are, mainly because they cannot be considered characters.
 
-[![3den objectProps.jpg](/wikidata/images/8/89/3den_objectProps.jpg)](offline_stub)
+[![3den objectProps.jpg](_wikidata_images_8_89_3den_objectProps.jpg)](offline_stub)
 
 The object is the entity type you will be editing the most, so make sure to familiarize yourself with all its options.
 

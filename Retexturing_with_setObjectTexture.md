@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma: Tutorials](offline_stub "Category:Arma: Tutorials")
 
 ⓘ
@@ -49,7 +47,7 @@ The WallSign_01_F_wood_CO.paa. You can see the sides of the sign on the top and 
 
 ### Editing the paa
 
-You can't directly edit paa. Instead you have to [convert paa to png using TexView 2](TexView_2_Manual#Save_as... "TexView 2 Manual") first. Then you can edit the png file and convert pack to paa with TexView 2 again.
+You can't directly edit paa. Instead you have to [convert paa to png using TexView 2](TexView_2_Manual#save-as-texview-2-manual) first. Then you can edit the png file and convert pack to paa with TexView 2 again.
 
 ### Applying the texture
 

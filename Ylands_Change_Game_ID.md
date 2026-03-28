@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Change Game ID](index "Ylands Change Game ID"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")

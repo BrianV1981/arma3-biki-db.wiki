@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Community Tools](offline_stub "Category:Community Tools")
 
 ## General
 
 Arma Script Profiler is a Mod that provides the ability to profile [unscheduled](Scheduler "Scheduler") SQF Scripts just like how [Performance_Profiling](Performance_Profiling "Performance Profiling") does it for Engine internals.
 
-Once you Capture a Frame the data is put into your Clipboard. To display it properly you need the [Profiling build](Performance_Profiling#Versions_with_performance_profiling "Performance Profiling") of Arma.  
+Once you Capture a Frame the data is put into your Clipboard. To display it properly you need the [Profiling build](Performance_Profiling#versions-with-performance-profiling-performance-profiling) of Arma.  
 When one or multiple Frames were Captured it automatically opens the captureFrame UI and you have to click on "PASTE ALL" to paste your clipboard content and display the data.
 
 ## Commands
@@ -124,7 +122,7 @@ See also:
 ### profilerCaptureTrigger
 
 Description:
-:   Captures the first frame that contains a [Trigger](ArmaScriptProfiler#profilerTrigger "ArmaScriptProfiler").
+:   Captures the first frame that contains a [Trigger](ArmaScriptProfiler#profilertrigger-armascriptprofiler).
 
 #### Syntax
 
@@ -137,7 +135,7 @@ Return Value:
 ### profilerTrigger
 
 Description:
-:   A Trigger for [profilerCaptureTrigger](ArmaScriptProfiler#profilerCaptureTrigger "ArmaScriptProfiler").
+:   A Trigger for [profilerCaptureTrigger](ArmaScriptProfiler#profilercapturetrigger-armascriptprofiler).
 
 #### Syntax
 

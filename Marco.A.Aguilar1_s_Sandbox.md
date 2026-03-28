@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Marco.A.Aguilar1](offline_stub "User:Marco.A.Aguilar1")(Redirected from [Marco.A.Aguilar1's Sandbox](index "Marco.A.Aguilar1's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2](offline_stub "Category:Arma 2")
 
-[![Arma2 logo.png](/wikidata/images/6/68/Arma2_logo.png)](offline_stub)
+[![Arma2 logo.png](_wikidata_images_6_68_Arma2_logo.png)](offline_stub)
 
 ## Overview
 
@@ -15,14 +13,14 @@ Category: [Arma 2](offline_stub "Category:Arma 2")
 
 * [ARMA 2 Steam demo](http://store.steampowered.com/app/33920/)
 * [GameUpdates.org (torrent)](http://www.gameupdates.org/details.php?file=ARMA2DEMO.zip)
-* [ARMA-Fr.net](ftp://arma-fr.net/demo/arma_2_demo_jouable_1_multi-langues_291952.zip) [![France](/wikidata/images/e/eb/flag_france.gif)](offline_stub "France")
-* [Armed-Assault.de](http://armed-assault.de/downloads/arma-2-demo-1) [![Germany](/wikidata/images/3/3d/flag_germany.gif)](offline_stub "Germany")
-* [Games.Tiscali.cz](http://stahuj.tiscali.cz/dema/ARMA2DEMO.exe) [![Czech Republic](/wikidata/images/7/79/flag_czechrep.gif)](offline_stub "Czech Republic")
-* [PCdome.hu](http://pcdome.hu/letoltes/3657/arma_2_pc) [![Hungary](/wikidata/images/5/5e/flag_hungary.gif)](offline_stub "Hungary")
-* [GamesWelt.at](http://www.gameswelt.at/downloads/demos/14126-ArmA_2_-_Demo) [![Austria](/wikidata/images/0/07/flag_austria.gif)](offline_stub "Austria")
-* [V2.fi](http://www.v2.fi/pelit/tiedostot/947/ARMA-2/) [![Finland](/wikidata/images/8/89/flag_finland.gif)](offline_stub "Finland")
-* [ComputerGames.ro](http://computergames.ro/en/downloads/viewitem/id/14355/name/arma-2-demo) [![Romania](/wikidata/images/b/b9/flag_romania.gif)](offline_stub "Romania")
-* [GameArena.com.au](http://www.gamearena.com.au/downloads/details.php/45102) [![Australia](/wikidata/images/2/22/flag_australia.gif)](offline_stub "Australia")
+* [ARMA-Fr.net](ftp___arma-fr.net_demo_arma_2_demo_jouable_1_multi-langues_291952.zip) [![France](_wikidata_images_e_eb_flag_france.gif)](offline_stub "France")
+* [Armed-Assault.de](http://armed-assault.de/downloads/arma-2-demo-1) [![Germany](_wikidata_images_3_3d_flag_germany.gif)](offline_stub "Germany")
+* [Games.Tiscali.cz](http://stahuj.tiscali.cz/dema/ARMA2DEMO.exe) [![Czech Republic](_wikidata_images_7_79_flag_czechrep.gif)](offline_stub "Czech Republic")
+* [PCdome.hu](http://pcdome.hu/letoltes/3657/arma_2_pc) [![Hungary](_wikidata_images_5_5e_flag_hungary.gif)](offline_stub "Hungary")
+* [GamesWelt.at](http://www.gameswelt.at/downloads/demos/14126-ArmA_2_-_Demo) [![Austria](_wikidata_images_0_07_flag_austria.gif)](offline_stub "Austria")
+* [V2.fi](http://www.v2.fi/pelit/tiedostot/947/ARMA-2/) [![Finland](_wikidata_images_8_89_flag_finland.gif)](offline_stub "Finland")
+* [ComputerGames.ro](http://computergames.ro/en/downloads/viewitem/id/14355/name/arma-2-demo) [![Romania](_wikidata_images_b_b9_flag_romania.gif)](offline_stub "Romania")
+* [GameArena.com.au](http://www.gamearena.com.au/downloads/details.php/45102) [![Australia](_wikidata_images_2_22_flag_australia.gif)](offline_stub "Australia")
 * [ArmedAssault.info](offline_stub "ArmedAssault.info (page does not exist)")
 * [AtomicGamer.com](http://www.atomicgamer.com/file.php?id=79213)
 * [AusGamers.com](http://www.ausgamers.com/files/details/html/45102)

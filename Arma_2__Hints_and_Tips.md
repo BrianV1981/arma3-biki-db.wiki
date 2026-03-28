@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Hints & Tips](offline_stub "Category:Hints & Tips")
 
 [Arma 2](offline_stub "Category:Arma 2") is not like other FPS's, it is a simulation. Most, if not all that you learned in other FPS's is wrong.
@@ -179,7 +177,7 @@ This is because bullets follow a parabola like a thrown ball, we get the word Ba
 #### Sights
 
 Arma 2 has several shooting modes, from the hip; with and without cross-hairs, depending on difficulty settings.
-The default `V` key, also double click ![Right Mouse Button](/wikidata/images/thumb/8/84/mouse-button-right.png/32px-mouse-button-right.png "Right Mouse Button") or `NUM 0` on the number pad all bring up or put down your main sights.
+The default `V` key, also double click ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") or `NUM 0` on the number pad all bring up or put down your main sights.
 Main sights can be of several kind from your basic iron sights, mostly in 3D nowadays unlike BI's old Operation Flashpoint and Armed Assault days, optical sights of various patterns from red dot and holographic variants magnification sights of various descriptions up to and including FLIR and zoom capabilities, the latter often also include CQB iron sight sub options using the default `NUM /` key on your Number Pad.
 
 #### Range Tables

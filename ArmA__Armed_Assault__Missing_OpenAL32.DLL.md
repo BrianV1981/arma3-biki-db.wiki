@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")[ArmA: Armed Assault: Windows Error Reporting](offline_stub "Category:ArmA: Armed Assault: Windows Error Reporting")
 
 When trying to start ArmA you receive an error [*Unable to open dynamic link library OPENAL32.DLL*](offline_stub "File:Openal32vd3.jpg")

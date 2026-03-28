@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Ships Config Guidelines](index "Arma 3 Ships Config Guidelines"))  
 
 Categories: [ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Important:**  
 Please be aware of the [Arma 3 Modding License](Licenses "Licenses").
@@ -42,10 +40,10 @@ There seems to be 3 areas of exploration within the modding community:
 * Improved support for vehicles landing on objects/vehicles (PhysX interaction)
 * Firing from Vehicles
 * Support for Buoyancy LOD
-* Picture in Picture - Render to texture (See [Arma 3: Cars Config Guidelines#Picture in Picture for screens and mirrors](Arma_3__Cars_Config_Guidelines#Picture_in_Picture_for_screens_and_mirrors "Arma 3: Cars Config Guidelines"))
-* Random visual variants (textures, accessories, doors) (See [Arma 3: Cars Config Guidelines#Random visual variants](Arma_3__Cars_Config_Guidelines#Random_visual_variants "Arma 3: Cars Config Guidelines"))
-* Reflectors, markerlights and beacons (See [Arma 3: Cars Config Guidelines#Reflectors.2C markerlights and beacons](Arma_3__Cars_Config_Guidelines#Reflectors.2C_markerlights_and_beacons "Arma 3: Cars Config Guidelines"))
-* Improved penetration materials (See [Arma 3: Tanks Config Guidelines#Armour plates setup](Arma_3__Tanks_Config_Guidelines#Armour_plates_setup "Arma 3: Tanks Config Guidelines"))
+* Picture in Picture - Render to texture (See [Arma 3: Cars Config Guidelines#Picture in Picture for screens and mirrors](Arma_3__Cars_Config_Guidelines#picture-in-picture-for-screens-and-mirrors-arma-3-cars-config-guidelines))
+* Random visual variants (textures, accessories, doors) (See [Arma 3: Cars Config Guidelines#Random visual variants](Arma_3__Cars_Config_Guidelines#random-visual-variants-arma-3-cars-config-guidelines))
+* Reflectors, markerlights and beacons (See [Arma 3: Cars Config Guidelines#Reflectors.2C markerlights and beacons](Arma_3__Cars_Config_Guidelines#reflectors2c-markerlights-and-beacons-arma-3-cars-config-guidelines))
+* Improved penetration materials (See [Arma 3: Tanks Config Guidelines#Armour plates setup](Arma_3__Tanks_Config_Guidelines#armour-plates-setup-arma-3-tanks-config-guidelines))
 * More detailed Fire Geometry LODs
 * Improved tweakability of HitPoints LODs
 
@@ -84,7 +82,7 @@ One approach is to create 4 small boxes for the bow, port side, starboard and st
 * ShadowVolume 0, 10, 1000, 1010
 * Buoyancy LOD Pictured right.
 
-  [![Buoyancy LOD](/wikidata/images/thumb/e/e7/mkv_bouy_lod.PNG/400px-mkv_bouy_lod.PNG)](offline_stub "Buoyancy LOD")
+  [![Buoyancy LOD](_wikidata_images_thumb_e_e7_mkv_bouy_lod.PNG_400px-mkv_bouy_lod.PNG)](offline_stub "Buoyancy LOD")
 
   + You must add a named property called buoyancy = 1 (to geometry lod, not to buoyancy geometry lod).
   + buoyancy LOD can contain more than one component (convex/closed/tris). but for components in the water (especially all the time), they really should be a single component with physx geometry in general, it is usually best to have no intersecting geometry. especially with the bouy lod. as it will double physx calcs in the water. Outside of that.. nothing really special about it. you want to keep the face count as low as possible. but honestly it can handle a lot before you actually see performance hits in a typical environment.
@@ -105,10 +103,10 @@ The ideal displacement LOD is built of a single component which matches (approxi
 The displacement LOD adheres to the normal rules for geometry LODs.
 ```
 
-* + Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") can have animated=1 property, which when set allows animation/movement of buoyancy components, allowing to change the floating height of ship.
+* + Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") can have animated=1 property, which when set allows animation/movement of buoyancy components, allowing to change the floating height of ship.
 * A new PhysX LOD - Pictured right
 
-  [![PhysX LOD](/wikidata/images/thumb/9/90/mkv_physx_lod.PNG/400px-mkv_physx_lod.PNG)](offline_stub "PhysX LOD")
+  [![PhysX LOD](_wikidata_images_thumb_9_90_mkv_physx_lod.PNG_400px-mkv_physx_lod.PNG)](offline_stub "PhysX LOD")
 
   + ensure this LOD is tris "/"
   + There needs to be a lod (4e13) consisting of convex components as simple as possible.
@@ -290,7 +288,7 @@ There are two values. The first one is for low speed (usually ships turn better 
 
 These are points in the memory LOD that represent the spawning points for water particle FX.
 The first ones represent bow FX, the last ones represent the foam generated by the engine propeller.
-See [Arma 3 Particle Effects: Config Parameters - leftFastWaterEffect / rightFastWaterEffect](Arma_3__Particle_Effects__Config_Parameters#leftFastWaterEffect_.2F_rightFastWaterEffect "Arma 3: Particle Effects: Config Parameters").
+See [Arma 3 Particle Effects: Config Parameters - leftFastWaterEffect / rightFastWaterEffect](Arma_3__Particle_Effects__Config_Parameters#leftfastwatereffect-2f-rightfastwatereffect-arma-3-particle-effects-config-parameters).
 
 Example Collins class submarine that uses submarinex simulation class:
 

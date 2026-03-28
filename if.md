@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint version 1.85")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   This operator creates a [If Type](If_Type "If Type") which is used in the if-construct as described [here](Control_Structures#if-Statement "Control Structures").
+:   This operator creates a [If Type](If_Type "If Type") which is used in the if-construct as described [here](Control_Structures#if-statement-control-structures).
 
 Groups:
 :   [Program Flow](offline_stub "Category:Command Group: Program Flow")
@@ -36,7 +34,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   [else](else "else") [exitWith](exitWith "exitWith") [then](then "then") [Control Structures](Control_Structures "Control Structures") [Lazy evaluation](Code_Optimisation#Lazy_evaluation "Code Optimisation")
+:   [else](else "else") [exitWith](exitWith "exitWith") [then](then "then") [Control Structures](Control_Structures "Control Structures") [Lazy evaluation](Code_Optimisation#lazy-evaluation-code-optimisation)
 
 ### Notes
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Capture The Island](index "Capture The Island"))  
 
 Categories: [Operation Flashpoint: Missions](offline_stub "Category:Operation Flashpoint: Missions")[Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")

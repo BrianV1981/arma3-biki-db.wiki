@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Costumes Mobile](index "Ylands Codex Costumes Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

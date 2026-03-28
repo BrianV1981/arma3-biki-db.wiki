@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Spearhead 1944](offline_stub "Category:Spearhead 1944")[Arma 3: CDLCs](offline_stub "Category:Arma 3: CDLCs")
 
 | [Arma 3 Creator DLCs](offline_stub "Category:Arma 3: CDLCs") | | | | | | |
@@ -84,21 +82,21 @@ Audio Feature Showcase
 
 ## Gallery
 
-* [![spe screenshot01.jpg](/wikidata/images/thumb/2/24/spe_screenshot01.jpg/120px-spe_screenshot01.jpg)](offline_stub)
-* [![spe screenshot02.jpg](/wikidata/images/thumb/4/4b/spe_screenshot02.jpg/120px-spe_screenshot02.jpg)](offline_stub)
-* [![spe screenshot03.jpg](/wikidata/images/thumb/3/32/spe_screenshot03.jpg/120px-spe_screenshot03.jpg)](offline_stub)
-* [![spe screenshot05.jpg](/wikidata/images/thumb/3/34/spe_screenshot05.jpg/120px-spe_screenshot05.jpg)](offline_stub)
-* [![spe screenshot06.jpg](/wikidata/images/thumb/7/76/spe_screenshot06.jpg/120px-spe_screenshot06.jpg)](offline_stub)
-* [![spe screenshot07.jpg](/wikidata/images/thumb/b/b8/spe_screenshot07.jpg/120px-spe_screenshot07.jpg)](offline_stub)
-* [![spe screenshot08.jpg](/wikidata/images/thumb/7/72/spe_screenshot08.jpg/120px-spe_screenshot08.jpg)](offline_stub)
-* [![spe screenshot09.jpg](/wikidata/images/thumb/9/91/spe_screenshot09.jpg/120px-spe_screenshot09.jpg)](offline_stub)
-* [![spe screenshot10.jpg](/wikidata/images/thumb/e/eb/spe_screenshot10.jpg/120px-spe_screenshot10.jpg)](offline_stub)
-* [![spe screenshot11.jpg](/wikidata/images/thumb/2/21/spe_screenshot11.jpg/120px-spe_screenshot11.jpg)](offline_stub)
-* [![spe screenshot12.jpg](/wikidata/images/thumb/e/eb/spe_screenshot12.jpg/120px-spe_screenshot12.jpg)](offline_stub)
-* [![spe screenshot13.jpg](/wikidata/images/thumb/5/59/spe_screenshot13.jpg/120px-spe_screenshot13.jpg)](offline_stub)
-* [![spe screenshot14.jpg](/wikidata/images/thumb/8/87/spe_screenshot14.jpg/120px-spe_screenshot14.jpg)](offline_stub)
-* [![spe screenshot15.jpg](/wikidata/images/thumb/3/3c/spe_screenshot15.jpg/120px-spe_screenshot15.jpg)](offline_stub)
-* [![spe screenshot16.jpg](/wikidata/images/thumb/a/a9/spe_screenshot16.jpg/120px-spe_screenshot16.jpg)](offline_stub)
+* [![spe screenshot01.jpg](_wikidata_images_thumb_2_24_spe_screenshot01.jpg_120px-spe_screenshot01.jpg)](offline_stub)
+* [![spe screenshot02.jpg](_wikidata_images_thumb_4_4b_spe_screenshot02.jpg_120px-spe_screenshot02.jpg)](offline_stub)
+* [![spe screenshot03.jpg](_wikidata_images_thumb_3_32_spe_screenshot03.jpg_120px-spe_screenshot03.jpg)](offline_stub)
+* [![spe screenshot05.jpg](_wikidata_images_thumb_3_34_spe_screenshot05.jpg_120px-spe_screenshot05.jpg)](offline_stub)
+* [![spe screenshot06.jpg](_wikidata_images_thumb_7_76_spe_screenshot06.jpg_120px-spe_screenshot06.jpg)](offline_stub)
+* [![spe screenshot07.jpg](_wikidata_images_thumb_b_b8_spe_screenshot07.jpg_120px-spe_screenshot07.jpg)](offline_stub)
+* [![spe screenshot08.jpg](_wikidata_images_thumb_7_72_spe_screenshot08.jpg_120px-spe_screenshot08.jpg)](offline_stub)
+* [![spe screenshot09.jpg](_wikidata_images_thumb_9_91_spe_screenshot09.jpg_120px-spe_screenshot09.jpg)](offline_stub)
+* [![spe screenshot10.jpg](_wikidata_images_thumb_e_eb_spe_screenshot10.jpg_120px-spe_screenshot10.jpg)](offline_stub)
+* [![spe screenshot11.jpg](_wikidata_images_thumb_2_21_spe_screenshot11.jpg_120px-spe_screenshot11.jpg)](offline_stub)
+* [![spe screenshot12.jpg](_wikidata_images_thumb_e_eb_spe_screenshot12.jpg_120px-spe_screenshot12.jpg)](offline_stub)
+* [![spe screenshot13.jpg](_wikidata_images_thumb_5_59_spe_screenshot13.jpg_120px-spe_screenshot13.jpg)](offline_stub)
+* [![spe screenshot14.jpg](_wikidata_images_thumb_8_87_spe_screenshot14.jpg_120px-spe_screenshot14.jpg)](offline_stub)
+* [![spe screenshot15.jpg](_wikidata_images_thumb_3_3c_spe_screenshot15.jpg_120px-spe_screenshot15.jpg)](offline_stub)
+* [![spe screenshot16.jpg](_wikidata_images_thumb_a_a9_spe_screenshot16.jpg_120px-spe_screenshot16.jpg)](offline_stub)
 
 ## Compatibility Data for Non-Owners
 

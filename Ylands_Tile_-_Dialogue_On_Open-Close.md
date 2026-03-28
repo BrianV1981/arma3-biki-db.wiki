@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Dialogue On Open-Close](index "Ylands Tile - Dialogue On Open-Close"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

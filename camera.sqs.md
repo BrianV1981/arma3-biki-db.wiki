@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [camera.sqs](index "camera.sqs"))  
 
 Category: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")
@@ -14,7 +12,7 @@ This script already exists within Flashpoint. By executing the script in-game yo
 
 To execute the script create an object - doesn't need to be a soldier - and in its init field type
 
-[this](Magic_Variables#this_2) <exec> "camera.sqs"
+[this](Magic_Variables#this-2) <exec> "camera.sqs"
 
 Now when you preview the mission you will see the cinematic border at the top and bottom of the screen and a view looking North from the object you created. There will be a crosshair in the centre of the screen. If you fail to execute the script from an object, or the object doesn't exist, the camera will be created at 0,0,0 on the map.
 
@@ -96,7 +94,7 @@ _camera <camPrepareTarget> [684.73,98559.95,-27662.98]
 _camera <camPreparePos> [2545.07,2486.85,9.91]
 _camera <camPrepareFov> 0.700
 _camera <camCommitPrepared> 0
-[@](SQS_Syntax#@)<camCommitted> _camera
+[@](SQS_Syntax#)<camCommitted> _camera
 
 Note that the keyboard controls above are the default settings. If you have reconfigured your keyboard controls you'll have to find the equivalent keys.
 

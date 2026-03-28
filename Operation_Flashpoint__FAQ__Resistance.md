@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoint: FAQ")
 
 # General
@@ -195,7 +193,7 @@ No. In other words, if your old OFP version was 1.00, it will remain 1.00. Of co
 
 ## Does OFP: Resistance install all official addons made available in previously released upgrade patches?
 
-Yes. New copies of all released official addons are installed by OFP: Resistance to subdirectory \RES\ADDONS. Look [here](Operation_Flashpoint__FAQ__Weapons#I_need_to_reorganize_my_ADDONS_folder._Is_there_a_list_of_the_official_addon_file_names.3F "Operation Flashpoint: FAQ: Weapons") for a full list of all official addon files.
+Yes. New copies of all released official addons are installed by OFP: Resistance to subdirectory \RES\ADDONS. Look [here](Operation_Flashpoint__FAQ__Weapons#i-need-to-reorganize-my-addons-folder-is-there-a-list-of-the-official-addon-file-names3f-operation-flashpoint-faq-weapons) for a full list of all official addon files.
 
 ## Should I do a clean reinstall of old OFP before installing OFP: Resistance?
 
@@ -205,7 +203,7 @@ However, some people report that OFP: Resistance encounters problems when you tr
 
 So, after installing OFP: Resistance, if you try running it and encounter problems such as system freezes, crashes to desktop (CTDs), extremely slow performance or other anomalies, try moving all unofficial weapon, vehicle, soldier and island addon files out of OFP's subdirectories and restart OFP: Resistance to see if removing the unofficial addons resolves the problem.
 
-If you have some other reason to reinstall old OFP, do it before installing OFP: Resistance. Here is a recommended [reinstall procedure](Operation_Flashpoint__FAQ__Troubleshooting#I.27ve_tried_everything_except_reinstalling_OFP.21 "Operation Flashpoint: FAQ: Troubleshooting").
+If you have some other reason to reinstall old OFP, do it before installing OFP: Resistance. Here is a recommended [reinstall procedure](Operation_Flashpoint__FAQ__Troubleshooting#i27ve-tried-everything-except-reinstalling-ofp21-operation-flashpoint-faq-troubleshooting).
 
 ## I've already installed OFP: Resistance but I want to upgrade my old OFP to version 1.46. Is it safe?
 
@@ -407,11 +405,11 @@ No. They are exactly the same. Note that 1.96 is the latest patch for OFP!
 
 The general answer is yes. Old OFP missions and campaigns are upward compatible.
 
-However, OFP: Resistance has instituted a [new requirement](#The_ADDONS_section_in_MISSION.SQM_files_must_be_complete.) regarding the referencing of addons in missions that use them. Missions not abiding by this standard will not be playable in OFP: Resistance until they are modified to conform to the new standard.
+However, OFP: Resistance has instituted a [new requirement](#the-addons-section-in-missionsqm-files-must-be-complete) regarding the referencing of addons in missions that use them. Missions not abiding by this standard will not be playable in OFP: Resistance until they are modified to conform to the new standard.
 
 ## Will my old island, weapon and vehicle addons work with OFP: Resistance?
 
-Most of them will but the missions that reference them may need to be modified to conform to this [addon declaration rule](#The_ADDONS_section_in_MISSION.SQM_files_must_be_complete.), introduced by OFP: Resistance.
+Most of them will but the missions that reference them may need to be modified to conform to this [addon declaration rule](#the-addons-section-in-missionsqm-files-must-be-complete), introduced by OFP: Resistance.
 
 By the way, when you play missions in OFP: Resistance that take place on the original islands, you'll still see the old textures and models being used for houses and foliage but the old island's terrain geometry will be smoother than before.
 
@@ -419,7 +417,7 @@ By the way, when you play missions in OFP: Resistance that take place on the ori
 
 It will most probably not work, if you try installing it in OFP: Resistance's separate folders. Besides, OFP: Resistance introduces its own new and improved sounds to the game.
 
-Your old soundpack will continue to work with the old version of OFP. Remember, OFP: Resistance [hardly modifies](#How_will_OFP:_Resistance's_installation_affect_my_existing_OFP_folders_and_files?) your old OFP version's folders or files.
+Your old soundpack will continue to work with the old version of OFP. Remember, OFP: Resistance [hardly modifies](#how-will-ofp-resistances-installation-affect-my-existing-ofp-folders-and-files) your old OFP version's folders or files.
 
 ## So, are there other soundpack addons available for OFP: Resistance?
 
@@ -428,7 +426,7 @@ Yes. On June 29, 2002, just a day after OFP: Resistance was officially released,
 
 Not to be outdone, in early July 2002, OFP addon maker Munger released another soundpack, Battlesounds 1.0 for Operation Flashpoint Cold War Crisis/Resistance. This pack can be installed whether you have OFP: Resistance or an older OFP version. In September, Munger released version 1.1 of his soundpack. It's essentially the same as the earlier version but borrows some sounds from Satchel's Dynamic Range soundpack for older OFP versions. You should be able to find Munger's soundpacks at reliable OFP download sites.
 
-IMPORTANT: Using a sound pack addon may affect your ability to participate in MP games. Read about it [here](#I'm_getting_a_message_"config_modified"_in_MP_games._What_does_this_mean?).
+IMPORTANT: Using a sound pack addon may affect your ability to participate in MP games. Read about it [here](#im-getting-a-message-config-modified-in-mp-games-what-does-this-mean).
 
 ## Now that I've installed OFP: Resistance, where should I place unofficial addon files?
 
@@ -436,7 +434,7 @@ They could be placed in the <Operation Flashpoint/Res/Addons> folder, but a **mu
 
 ## OFP: Resistance lets you organize your SP missions in subdirectories!
 
-Have you noticed that OFP: Resistance's [new SP missions](#Are_there_any_new_SP_missions_in_OFP:_Resistance?) are located in their own subdirectory?
+Have you noticed that OFP: Resistance's [new SP missions](#are-there-any-new-sp-missions-in-ofp-resistance) are located in their own subdirectory?
 
 Take a hint! OFP: Resistance introduces support for subdirectories in its MISSIONS subdirectory. So, if you've got a large SP mission collection, you can now organize them in separate folders, if you wish.
 
@@ -482,9 +480,9 @@ I recommend using [mod folders](Arma__Mod_Folders "Arma: Mod Folders") to instal
 
 Yes, according to new OFP player Kenneth. He's got mod folders and desktop shortcuts set up to run OFP with practically any combination of three different soundpack addons he's installed.
 
-Kenneth says combing [Satchel's Dynamic Range soundpack](Operation_Flashpoint__FAQ__Miscellaneous#What_is_Satchel.27s_Dynamic_Range_sound_pack.3F "Operation Flashpoint: FAQ: Miscellaneous") and LDD Kyllikki's soundpack is a winning combination! For lowering overhead in CPU intensive missions, he switches to Munger's Battlesounds soundpack.
+Kenneth says combing [Satchel's Dynamic Range soundpack](Operation_Flashpoint__FAQ__Miscellaneous#what-is-satchel27s-dynamic-range-sound-pack3f-operation-flashpoint-faq-miscellaneous) and LDD Kyllikki's soundpack is a winning combination! For lowering overhead in CPU intensive missions, he switches to Munger's Battlesounds soundpack.
 
-IMPORTANT: Using a sound pack addon may affect your ability to participate in MP games. Read about it [here](#I'm_getting_a_message_"config_modified"_in_MP_games._What_does_this_mean?).
+IMPORTANT: Using a sound pack addon may affect your ability to participate in MP games. Read about it [here](#im-getting-a-message-config-modified-in-mp-games-what-does-this-mean).
 
 # Single Player
 
@@ -580,7 +578,7 @@ No.
 
 Yes. As of ASE version 1.9.3, released at the end of September 2002, native support for OFP: Resistance was added to ASE. You can download ASE from [here](http://videogames.yahoo.com/multiplayer).
 
-For users with older versions of ASE who want to try to get ASE and OFP: Resistance to work together, have a look at how to try to do this the [old fashioned way](#Can_I_use_All_Seeing_Eye_(ASE)_to_find_and_play_in_OFP:_Resistance_MP_servers?).
+For users with older versions of ASE who want to try to get ASE and OFP: Resistance to work together, have a look at how to try to do this the [old fashioned way](#can-i-use-all-seeing-eye-ase)_to_find_and_play_in_OFP:_Resistance_MP_servers?).
 
 ## List of server URLs in HOST.TXT file does not display or displays incorrectly.
 
@@ -605,7 +603,7 @@ For OFP versions prior to version 1.85, you can download home-brewed instruction
 
 ## The mission list in my server.cfg file is not displaying after upgrading to OFP: Resistance version 1.85!
 
-This is a known problem, which BIS already resolved in the version 1.88 beta dedicated standalone server download for Windows. The version 1.88 beta dedicated standalone server download also deals with multiplayer lag and desync problems originally reported for version 1.85. For equivalent corrections to OFP's Linux dedicated standalone server, see [this FAQ item](#Can_OFP's_standalone_dedicated_server_run_on_Linux?).
+This is a known problem, which BIS already resolved in the version 1.88 beta dedicated standalone server download for Windows. The version 1.88 beta dedicated standalone server download also deals with multiplayer lag and desync problems originally reported for version 1.85. For equivalent corrections to OFP's Linux dedicated standalone server, see [this FAQ item](#can-ofps-standalone-dedicated-server-run-on-linux).
 
 You can get the latest available standalone dedicated server version from *BI's downloads page* (dead link).
 
@@ -723,7 +721,7 @@ In the last statement, you'll see an extra letter "a" in the name of the server 
 
 ## I'm getting an error message box that says "Out of reserved memory" and "Code change required".
 
-See [this FAQ item](Operation_Flashpoint__FAQ__Troubleshooting#I'm_getting_an_error_message_box_that_says_"Out_of_reserved_memory"_and_"Code_change_required". "Operation Flashpoint: FAQ: Troubleshooting").
+See [this FAQ item](Operation_Flashpoint__FAQ__Troubleshooting#im-getting-an-error-message-box-that-says-out-of-reserved-memory-and-code-change-required-operation-flashpoint-faq-troubleshooting).
 
 ## Argh! The AI soldiers and I have become invisible!
 
@@ -735,7 +733,7 @@ This is being reported by some OFP: Resistance players. The tentative solution i
 
 ## When I start up OFP: Resistance, my hard disk access light stays lit forever and the game never starts.
 
-Several players have reported this problem. This is not the same problem as has been reported in the past for [earlier OFP versions](Operation_Flashpoint__FAQ__Troubleshooting#When_I_run_OFP,_the_OFP_logo_displays,_my_hard_disk's_access_light_stays_on_but_OFP_does_not_start. "Operation Flashpoint: FAQ: Troubleshooting").
+Several players have reported this problem. This is not the same problem as has been reported in the past for [earlier OFP versions](Operation_Flashpoint__FAQ__Troubleshooting#when-i-run-ofp-the-ofp-logo-displays-my-hard-disks-access-light-stays-on-but-ofp-does-not-start-operation-flashpoint-faq-troubleshooting).
 
 These players have tried modifying OFP: Resistance's graphics and performance setting but to no avail. They tried removing all of their unofficial addons, campaigns and missions from OFP's folder but that didn't change anything.
 
@@ -753,7 +751,7 @@ Other players claim they resolved the problem by reducing their sound card's har
 
 ## Why is OFP: Resistance so slow and stuttery compared to the old OFP version?
 
-There could be a lot of causes for this. First of all, OFP: Resistance offers much greater graphic detail than the previous OFP version, even when playing old missions and campaigns on the old island. As a result, the [recommended system requirements](#What_are_the_system_requirements_to_play_OFP:_Resistance_or_the_GOTY_edition?) have been upped a notch or two for OFP: Resistance.
+There could be a lot of causes for this. First of all, OFP: Resistance offers much greater graphic detail than the previous OFP version, even when playing old missions and campaigns on the old island. As a result, the [recommended system requirements](#what-are-the-system-requirements-to-play-ofp-resistance-or-the-goty-edition) have been upped a notch or two for OFP: Resistance.
 
 If you're new to OFP altogether, I suggest that you search The FAQ for words such as "performance", "tweak", "lag" and "stutter" and that you make sure that all of your motherboard, BIOS, video and sound drivers are up to date.
 
@@ -765,7 +763,7 @@ I personally experienced problems of sluggishness, heavy processor and memory ut
 
 Another thing to consider is getting more RAM memory. I personally recommend a minimum of 384 MB of RAM.
 
-Some players found that removing all non-official addons, islands, missions and campaigns from OFP's subdirectories resolved the stuttering problems. Other players decided to go to the extreme of uninstalling OFP: Resistance and OFP and [reinstalling](Operation_Flashpoint__FAQ__Troubleshooting#I've_tried_everything_except_reinstalling_OFP! "Operation Flashpoint: FAQ: Troubleshooting") everything from scratch.
+Some players found that removing all non-official addons, islands, missions and campaigns from OFP's subdirectories resolved the stuttering problems. Other players decided to go to the extreme of uninstalling OFP: Resistance and OFP and [reinstalling](Operation_Flashpoint__FAQ__Troubleshooting#ive-tried-everything-except-reinstalling-ofp-operation-flashpoint-faq-troubleshooting) everything from scratch.
 
 ## Does OFP: Resistance resolve the problems of warping through buildings that was present in older versions?
 
@@ -783,9 +781,9 @@ In the BIOS program, under 'Advanced Chipset Features' (or something similar) tr
 
 (Thanks to Roland Gerschwarzenge and others for this entry).
 
-Another thing to check out is if your computer's motherboard is based on the VIA chipset, read [this FAQ item](Operation_Flashpoint__FAQ__Troubleshooting#IMPORTANT:_Advice_for_VIA_chipset_computer_owners. "Operation Flashpoint: FAQ: Troubleshooting").
+Another thing to check out is if your computer's motherboard is based on the VIA chipset, read [this FAQ item](Operation_Flashpoint__FAQ__Troubleshooting#important-advice-for-via-chipset-computer-owners-operation-flashpoint-faq-troubleshooting).
 
-Overclocking anything on your PC? Then read [this](Operation_Flashpoint__FAQ__Troubleshooting#Are_you_overclocking_your_processor_or_memory_speed? "Operation Flashpoint: FAQ: Troubleshooting").
+Overclocking anything on your PC? Then read [this](Operation_Flashpoint__FAQ__Troubleshooting#are-you-overclocking-your-processor-or-memory-speed-operation-flashpoint-faq-troubleshooting).
 
 If none of the above has resolved your problem and you're up the creek without a paddle, follow *these instructions* (dead link) for contacting BIS support directly.
 
@@ -803,13 +801,13 @@ Unfortunately no solution is known for this rare bug.
 
 You may want to try the latest version of DirectX.
 
-Got a Radeon graphics adapter? Look [here](Operation_Flashpoint__FAQ__Troubleshooting#Are_you_happy_with_your_ATI_Radeon_8500,_9500,_9700_or_9800? "Operation Flashpoint: FAQ: Troubleshooting").
+Got a Radeon graphics adapter? Look [here](Operation_Flashpoint__FAQ__Troubleshooting#are-you-happy-with-your-ati-radeon-8500-9500-9700-or-9800-operation-flashpoint-faq-troubleshooting).
 
 ## I'm seeing white terrain and windshields in OFP: Resistance!
 
-If you've selected [HW T&L](Operation_Flashpoint__FAQ__Troubleshooting#What_is_"HW_T&L"_and_should_I_set_my_DISPLAY_TYPE_to_it? "Operation Flashpoint: FAQ: Troubleshooting") as the DISPLAY TYPE setting in the OFP preferences program, try switching to Direct3D to see if that resolves the problem.
+If you've selected [HW T&L](Operation_Flashpoint__FAQ__Troubleshooting#what-is-hw-tl-and-should-i-set-my-display-type-to-it-operation-flashpoint-faq-troubleshooting) as the DISPLAY TYPE setting in the OFP preferences program, try switching to Direct3D to see if that resolves the problem.
 
-Otherwise, it might be [this problem](Operation_Flashpoint__FAQ__Troubleshooting#Why_is_all_the_island_terrain_white?_Nothing_is_green! "Operation Flashpoint: FAQ: Troubleshooting").
+Otherwise, it might be [this problem](Operation_Flashpoint__FAQ__Troubleshooting#why-is-all-the-island-terrain-white-nothing-is-green-operation-flashpoint-faq-troubleshooting).
 
 ## WARNING: continuing campaigns in older OFP versions after playing them in OFP: Resistance.
 
@@ -827,15 +825,15 @@ There are three ways to resolve this problem:
 
 If you've got OFP: Resistance, this is a known problem in versions 1.75 and 1.85. BIS' lead programmer, Ondřej Španěl, says this is a random error in OFP: Resistance's surface handling code. It was corrected as of the version 1.90 upgrade patch.
 
-If you've got an earlier version of OFP and have similar symptoms, take a look [here](Operation_Flashpoint__FAQ__Troubleshooting#Why_are_Russian_BMPs_flying_like_helicopters? "Operation Flashpoint: FAQ: Troubleshooting") and [here](Operation_Flashpoint__FAQ__Troubleshooting#Vehicles_and_other_objects_are_sometimes_hovering_above_ground_or_partially_buried_below_the_terrain's_surface. "Operation Flashpoint: FAQ: Troubleshooting") to see if either of those cases explains your problem.
+If you've got an earlier version of OFP and have similar symptoms, take a look [here](Operation_Flashpoint__FAQ__Troubleshooting#why-are-russian-bmps-flying-like-helicopters-operation-flashpoint-faq-troubleshooting) and [here](Operation_Flashpoint__FAQ__Troubleshooting#vehicles-and-other-objects-are-sometimes-hovering-above-ground-or-partially-buried-below-the-terrains-surface-operation-flashpoint-faq-troubleshooting) to see if either of those cases explains your problem.
 
 # Miscellaneous
 
 ## Where is the PDF file with the map of Nogova Island?
 
-Although OFP's old version's CD had [map files](Operation_Flashpoint__FAQ__Miscellaneous#Where_can_I_get_maps_of_OFP's_islands? "Operation Flashpoint: FAQ: Miscellaneous") in PDF format for the original three islands, the OFP: Resistance CD does not include a PDF file for the new Nogova Island.
+Although OFP's old version's CD had [map files](Operation_Flashpoint__FAQ__Miscellaneous#where-can-i-get-maps-of-ofps-islands-operation-flashpoint-faq-miscellaneous) in PDF format for the original three islands, the OFP: Resistance CD does not include a PDF file for the new Nogova Island.
 
-However, you can create a map graphics file of Nogova yourself using the TOPOGRAPHY cheat, as mentioned in [this FAQ item](Operation_Flashpoint__FAQ__SinglePlayer#Are_there_any_single-player_cheats_for_OFP? "Operation Flashpoint: FAQ: SinglePlayer").
+However, you can create a map graphics file of Nogova yourself using the TOPOGRAPHY cheat, as mentioned in [this FAQ item](Operation_Flashpoint__FAQ__SinglePlayer#are-there-any-single-player-cheats-for-ofp-operation-flashpoint-faq-singleplayer).
 
 ## Who is the voice actor for Resistance's lead character, Victor Troska?
 

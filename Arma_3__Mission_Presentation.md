@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
 In order to play a scenario from the main menu, player has to go through multiple menus. While in the scenario itself, additional user interface elements are available.

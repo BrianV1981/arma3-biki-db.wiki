@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Moves](offline_stub "Category:Moves")[Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
 ## All Human Animations
@@ -17553,7 +17551,7 @@ Categories: [Moves](offline_stub "Category:Moves")[Arma 3: Reference Lists](offl
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_Moves "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-moves-biki-export-scripts) page.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Moves&oldid=330462>"
 

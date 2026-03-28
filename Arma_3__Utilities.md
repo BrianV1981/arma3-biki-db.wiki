@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
 
 [![Utilities.jpg](/wikidata/images/thumb/3/32/Utilities.jpg/500px-Utilities.jpg)](offline_stub)

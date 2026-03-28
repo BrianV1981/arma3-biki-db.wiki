@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Captain](offline_stub "User:Captain")(Redirected from [Captain's Sandbox](index "Captain's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

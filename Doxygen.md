@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma Reforger](offline_stub "Category:Arma Reforger")/[Modding](offline_stub "Category:Arma Reforger/Modding")/[Scripting](offline_stub "Category:Arma Reforger/Modding/Scripting")/[Guidelines](offline_stub "Category:Arma Reforger/Modding/Scripting/Guidelines")[Arma 4](offline_stub "Category:Arma 4")/[Modding](offline_stub "Category:Arma 4/Modding (page does not exist)")/[Scripting](offline_stub "Category:Arma 4/Modding/Scripting (page does not exist)")/[Guidelines](offline_stub "Category:Arma 4/Modding/Scripting/Guidelines (page does not exist)")
 
 **Doxygen** is a tool that generates documentation from code comment respecting a certain format. This code documentation is used across [Enfusion](Enfusion "Enfusion") projects, starting with Arma Reforger.
@@ -34,7 +32,7 @@ Bohemia Interactive recommendations:
 * do not go too much into details (e.g //! This method does xxx if provided Y but will not do it if Z is set to true at line 246 and ...)
 * do not over-document code (e.g //! Get the name on string GetName() is of absolutely no value); again, code should be self-explanatory and a comment should explain a design decision (if needed)
 
-See [Examples](#Examples) below.
+See [Examples](#examples) below.
 
 ⚠
 

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Item stack count](index "Ylands Tile - Item stack count"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Stack Count(Entity, Value)
 
-[![YlandsTile-1079.png](/wikidata/images/7/7b/YlandsTile-1079.png)](offline_stub)
+[![YlandsTile-1079.png](_wikidata_images_7_7b_YlandsTile-1079.png)](offline_stub)
 
 ```
 static setStackCount(target: YEntity, value: number): void;

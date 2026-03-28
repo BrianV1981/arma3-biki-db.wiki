@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 | BW Retro Pack (German Army 1956 - 1980) | |
 | --- | --- |
 | [Marseille77](offline_stub "User:Marseille77") | |
@@ -25,19 +23,19 @@ This is a standalone addon. ARMA 2: Combined Operations (ARMA 2 + Operation Arro
 
 ### Early era (1956 - 1968)
 
-* [![DKW Munga](/wikidata/images/thumb/7/73/GermA_Retro_BW_Munga.jpg/120px-GermA_Retro_BW_Munga.jpg)](offline_stub "DKW Munga")
+* [![DKW Munga](_wikidata_images_thumb_7_73_GermA_Retro_BW_Munga.jpg_120px-GermA_Retro_BW_Munga.jpg)](offline_stub "DKW Munga")
 
   DKW Munga
-* [![Borgward B2000 O/A](/wikidata/images/thumb/f/f2/germa_borgward_early.jpg/120px-germa_borgward_early.jpg)](offline_stub "Borgward B2000 O/A")
+* [![Borgward B2000 O/A](_wikidata_images_thumb_f_f2_germa_borgward_early.jpg_120px-germa_borgward_early.jpg)](offline_stub "Borgward B2000 O/A")
 
   Borgward B2000 O/A
-* [![KHD (Magirus) Jupiter 6x6 Truck](/wikidata/images/thumb/b/b1/germa_bw_retro_khd.jpg/120px-germa_bw_retro_khd.jpg)](offline_stub "KHD (Magirus) Jupiter 6x6 Truck")
+* [![KHD (Magirus) Jupiter 6x6 Truck](_wikidata_images_thumb_b_b1_germa_bw_retro_khd.jpg_120px-germa_bw_retro_khd.jpg)](offline_stub "KHD (Magirus) Jupiter 6x6 Truck")
 
   KHD (Magirus) Jupiter 6x6 Truck
-* [![Ford G398 SAM Truck](/wikidata/images/thumb/4/4f/germa_bw_retro_05.jpg/120px-germa_bw_retro_05.jpg)](offline_stub "Ford G398 SAM Truck")
+* [![Ford G398 SAM Truck](_wikidata_images_thumb_4_4f_germa_bw_retro_05.jpg_120px-germa_bw_retro_05.jpg)](offline_stub "Ford G398 SAM Truck")
 
   Ford G398 SAM Truck
-* [![MAN 630L Truck](/wikidata/images/thumb/0/0c/cwr2_de_MAN_630.jpg/120px-cwr2_de_MAN_630.jpg)](offline_stub "MAN 630L Truck")
+* [![MAN 630L Truck](_wikidata_images_thumb_0_0c_cwr2_de_MAN_630.jpg_120px-cwr2_de_MAN_630.jpg)](offline_stub "MAN 630L Truck")
 
   MAN 630L Truck
 
@@ -55,13 +53,13 @@ This is a standalone addon. ARMA 2: Combined Operations (ARMA 2 + Operation Arro
 
 ### Soldier suits
 
-* [![Leibermuster (presentation 1955)](/wikidata/images/thumb/4/4f/arma2OA_2015-02-27_11-15-11-52.jpg/120px-arma2OA_2015-02-27_11-15-11-52.jpg)](offline_stub "Leibermuster (presentation 1955)")
+* [![Leibermuster (presentation 1955)](_wikidata_images_thumb_4_4f_arma2OA_2015-02-27_11-15-11-52.jpg_120px-arma2OA_2015-02-27_11-15-11-52.jpg)](offline_stub "Leibermuster (presentation 1955)")
 
   Leibermuster (presentation 1955)
-* [![Splinter Camo (1955 - 1960)](/wikidata/images/thumb/b/b9/germa_bw_retro_overview.jpg/120px-germa_bw_retro_overview.jpg)](offline_stub "Splinter Camo (1955 - 1960)")
+* [![Splinter Camo (1955 - 1960)](_wikidata_images_thumb_b_b9_germa_bw_retro_overview.jpg_120px-germa_bw_retro_overview.jpg)](offline_stub "Splinter Camo (1955 - 1960)")
 
   Splinter Camo (1955 - 1960)
-* [![First Moleskin edition (1965 - 1970)](/wikidata/images/thumb/5/53/germa_bw_retro_03.jpg/120px-germa_bw_retro_03.jpg)](offline_stub "First Moleskin edition (1965 - 1970)")
+* [![First Moleskin edition (1965 - 1970)](_wikidata_images_thumb_5_53_germa_bw_retro_03.jpg_120px-germa_bw_retro_03.jpg)](offline_stub "First Moleskin edition (1965 - 1970)")
 
   First Moleskin edition (1965 - 1970)
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Ignite-Defuse explosive](index "Ylands Tile - Ignite-Defuse explosive"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

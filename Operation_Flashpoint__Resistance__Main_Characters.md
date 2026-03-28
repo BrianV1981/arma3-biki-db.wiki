@@ -1,20 +1,18 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")[Armaverse](offline_stub "Category:Armaverse")
 
 # Resistance
 
-[![](/wikidata/images/f/f0/Troska.jpg)](offline_stub)
+[![](_wikidata_images_f_f0_Troska.jpg)](offline_stub)
 
 Victor Troska
 
 ## Victor Troska
 
-**Victor Troska** has a somewhat enigmatic background. Born on [Nogova](Nogova "Nogova"), he was exiled as a young man and forced to leave the island. He found himself serving in various foreign special forces and secret service organisations - where he met  [Major James Gastovski](Operation_Flashpoint__Resistance__Main_Characters#James_Gastovski "Operation Flashpoint: Resistance: Main Characters") - before returning to Nogova during the 1974 revolution. He played a significant role in those events, which ultimately led to the dissolution of the pro-soviet regime and the establishing of a new democratic republic.
+**Victor Troska** has a somewhat enigmatic background. Born on [Nogova](Nogova "Nogova"), he was exiled as a young man and forced to leave the island. He found himself serving in various foreign special forces and secret service organisations - where he met  [Major James Gastovski](Operation_Flashpoint__Resistance__Main_Characters#james-gastovski-operation-flashpoint-resistance-main-characters) - before returning to Nogova during the 1974 revolution. He played a significant role in those events, which ultimately led to the dissolution of the pro-soviet regime and the establishing of a new democratic republic.
 
 He then joined the police force and helped to maintain stability and order on the island, rising through the ranks and eventually becoming a judge.
 
-Then in 1982 Nogova was invaded by Soviet troops led by [Colonel Guba](Operation_Flashpoint__Resistance__Main_Characters#General_Guba "Operation Flashpoint: Resistance: Main Characters"), and Troska was forced to choose between capitulation and combat. He led the local Resistance forces in a retaliatory campaign against the invaders, and with help from his old friend Gastovski, they overthrew the invasion. Tragically, in the last battle Troska was cornered by Guba's remaining forces and was apparently killed, though no trace of his remains could be found.
+Then in 1982 Nogova was invaded by Soviet troops led by [Colonel Guba](Operation_Flashpoint__Resistance__Main_Characters#general-guba-operation-flashpoint-resistance-main-characters), and Troska was forced to choose between capitulation and combat. He led the local Resistance forces in a retaliatory campaign against the invaders, and with help from his old friend Gastovski, they overthrew the invasion. Tragically, in the last battle Troska was cornered by Guba's remaining forces and was apparently killed, though no trace of his remains could be found.
 
 ## Tasmanian Devil
 
@@ -30,7 +28,7 @@ In [Resistance](Operation_Flashpoint__Resistance "Operation Flashpoint: Resistan
 
 # West
 
-[![](/wikidata/images/9/96/Gastovski.jpg)](offline_stub)
+[![](_wikidata_images_9_96_Gastovski.jpg)](offline_stub)
 
 Major James Gastovski
 
@@ -38,7 +36,7 @@ Major James Gastovski
 
 **Appeared in:** [Operation Flashpoint](offline_stub "Category:Operation Flashpoint"), [Operation Flashpoint: Resistance](Operation_Flashpoint__Resistance "Operation Flashpoint: Resistance")
 
-When NATO heard of  [Guba's](Operation_Flashpoint__Main_Characters#General_Guba "Operation Flashpoint: Main Characters") activities on [Nogova](Nogova "Nogova"), the official line was that nothing could be done while diplomatic channels were still available. However, Major James Gastovski was sent with a small Black Ops team to lend assistance to his old friend [Victor Troska](Operation_Flashpoint__Resistance__Main_Characters#Victor_Troska "Operation Flashpoint: Resistance: Main Characters") who he served with in the Special Forces. With Gastovski's assistance, and the help he was able to summon from America,  [Guba's](Operation_Flashpoint__Main_Characters#General_Guba "Operation Flashpoint: Main Characters") plot was finally defeated though it resulted in [Troska's](Operation_Flashpoint__Resistance__Main_Characters#Victor_Troska "Operation Flashpoint: Resistance: Main Characters") death.
+When NATO heard of  [Guba's](Operation_Flashpoint__Main_Characters#general-guba-operation-flashpoint-main-characters) activities on [Nogova](Nogova "Nogova"), the official line was that nothing could be done while diplomatic channels were still available. However, Major James Gastovski was sent with a small Black Ops team to lend assistance to his old friend [Victor Troska](Operation_Flashpoint__Resistance__Main_Characters#victor-troska-operation-flashpoint-resistance-main-characters) who he served with in the Special Forces. With Gastovski's assistance, and the help he was able to summon from America,  [Guba's](Operation_Flashpoint__Main_Characters#general-guba-operation-flashpoint-main-characters) plot was finally defeated though it resulted in [Troska's](Operation_Flashpoint__Resistance__Main_Characters#victor-troska-operation-flashpoint-resistance-main-characters) death.
 
 *Appears to be a fan of 007 movies.*
 
@@ -48,7 +46,7 @@ When NATO heard of  [Guba's](Operation_Flashpoint__Main_Characters#General_Guba 
 
 # East
 
-[![](/wikidata/images/b/b3/Guba.JPG)](offline_stub)
+[![](_wikidata_images_b_b3_Guba.JPG)](offline_stub)
 
 General Aleksei Vasilii Guba
 
@@ -59,7 +57,7 @@ General Aleksei Vasilii Guba
 The little background information there is on Guba reveals that he spent five years as a Commandant in one of Stalin’s Siberian gulags, where he earned the nickname 'The Dentist'. *The origin of this nickname is still unknown.*  
 Under Brezhnev he moved to the KGB and we lost track of him. Rumor has it he was running a special interrogation unit in Moscow.
 
-As a Colonel in the Red Army, Guba was sent to occupy the island of [Nogova](Nogova "Nogova") which had recently gained its independance from the socialist Soviet Union. Only the determination of the local Resistance fighters under the leadership of [Victor Troska](Operation_Flashpoint__Resistance__Main_Characters#Victor_Troska "Operation Flashpoint: Resistance: Main Characters") held Guba at bay, and with assistance from the Americans at the eleventh hour, Guba was defeated and escaped.
+As a Colonel in the Red Army, Guba was sent to occupy the island of [Nogova](Nogova "Nogova") which had recently gained its independance from the socialist Soviet Union. Only the determination of the local Resistance fighters under the leadership of [Victor Troska](Operation_Flashpoint__Resistance__Main_Characters#victor-troska-operation-flashpoint-resistance-main-characters) held Guba at bay, and with assistance from the Americans at the eleventh hour, Guba was defeated and escaped.
 
 ⓘ
 

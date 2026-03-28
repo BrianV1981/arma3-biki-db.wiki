@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Dismount Event](index "Ylands Tile - On Dismount Event"))
 
 -obsolete-

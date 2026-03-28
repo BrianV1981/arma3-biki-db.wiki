@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Scripting Topics](offline_stub "Category:Scripting Topics")[Introduced with Arma 2 version 1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")
 
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00") [![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00") [![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Conversations is a system created to manage discussions that was introduced in **Arma 2**.
 This system allows dynamic conversations and a more fluid sentence/answer flow.
@@ -17,10 +15,10 @@ Its main advantages are:
 ## Usage
 
 * A **topic** is defined by a [String](String "String") for id and sentences defined in a **Conversation .bikb** file
-* A **[Conversation .bikb](#Conversation_.bikb)** lists all available sentences in a **topic**
+* A **[Conversation .bikb](#conversation-bikb)** lists all available sentences in a **topic**
 * A **topic** must be added to the concerned units, with eventually a **Conversation FSM** and/or a **Conversation Event Handler**
-* A **[Conversation FSM](#Conversation_FSM)** defines an **AI unit** reaction to a sentence
-* A **[Conversation Event Handler](#Conversation_Event_Handler)** defines a **[player](player "player")'s unit** reaction to a sentence, potentially defining available answers
+* A **[Conversation FSM](#conversation-fsm)** defines an **AI unit** reaction to a sentence
+* A **[Conversation Event Handler](#conversation-event-handler)** defines a **[player](player "player")'s unit** reaction to a sentence, potentially defining available answers
 * If the unit is [playable](switchableUnits "switchableUnits") (can be either player or AI), both should be present to ensure a proper reaction in every encountered scenario.
 
 ## Commands
@@ -49,10 +47,10 @@ miles <kbTell> [shaftoe, "briefing", "shaftoe_briefing_M_1"];
 ## Conversation .bikb
 
 **.bikb** extension stands for "**B**ohemia **I**nteractive **K**nowledge **B**ase" as it was originally used only for storing an AI unit's memory of what it has seen.  
-This file declares the available sentences in the topic, their sound samples and the corresponding subtitles (see [example 1](#.bikb_simple_example) and [example 2](#.bikb_advanced_example)).  
+This file declares the available sentences in the topic, their sound samples and the corresponding subtitles (see [example 1](#bikb-simple-example) and [example 2](#bikb-advanced-example)).  
 As the syntax is the same as config files ([Description.ext](Description.ext "Description.ext"), [Config.cpp](Config.cpp "Config.cpp")) [PreProcessor Commands](PreProcessor_Commands "PreProcessor Commands") can be used.
 
-Conversation sounds do **not** need to be defined in [CfgSounds](Description.ext#CfgSounds "Description.ext") or [CfgRadio](Description.ext#CfgRadio "Description.ext"), unless of course they are to be used with e.g [playSound](playSound "playSound"), [say](say "say") or [groupRadio](groupRadio "groupRadio") too.  
+Conversation sounds do **not** need to be defined in [CfgSounds](Description.ext#cfgsounds-descriptionext) or [CfgRadio](Description.ext#cfgradio-descriptionext), unless of course they are to be used with e.g [playSound](playSound "playSound"), [say](say "say") or [groupRadio](groupRadio "groupRadio") too.  
 As opposed to these commands, this new conversation system will automatically use [setRandomLip](setRandomLip "setRandomLip") during the speech if no .lip file is present. A .lip file can however still be used for a more precise animation.
 
 ⚠
@@ -117,7 +115,7 @@ startWithConsonant[] = { europe, university };
 
 ### .bikb Advanced Example
 
-See [Words configuration](Arma_3_Radio_Protocol#Words "Arma 3 Radio Protocol") and below for more details.
+See [Words configuration](Arma_3_Radio_Protocol#words-arma-3-radio-protocol) and below for more details.
 
 ```
 class Sentences
@@ -157,7 +155,7 @@ BIS_HQ, // to
 
 ### .bikb BIS_fnc_kbTell Example
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 ```
 class Sentences
@@ -310,7 +308,7 @@ See also: [FSM](FSM "FSM"), [FSM Editor](FSM_Editor "FSM Editor")
 
 ### Conversation FSM Example
 
-[![](/wikidata/images/thumb/0/09/ConversationFSM_example.png/800px-ConversationFSM_example.png)](offline_stub)
+[![](_wikidata_images_thumb_0_09_ConversationFSM_example.png_800px-ConversationFSM_example.png)](offline_stub)
 
 A simple FSM that AI uses to react to a speaker's sentences
 
@@ -348,7 +346,7 @@ There is a certain resemblance with the [kbTell](kbTell "kbTell") syntax; note t
 
 ⚠
 
-The Conversation Event Handler's code is executed in [**unscheduled** environment](Scheduler#Unscheduled_Environment "Scheduler") - be sure to not use [sleep](sleep "sleep") or any other [Scheduler](Scheduler "Scheduler")-incompatible commands.
+The Conversation Event Handler's code is executed in [**unscheduled** environment](Scheduler#unscheduled-environment-scheduler) - be sure to not use [sleep](sleep "sleep") or any other [Scheduler](Scheduler "Scheduler")-incompatible commands.
 
 ### Conversation Event Handler Example
 

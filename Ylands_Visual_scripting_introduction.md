@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Visual scripting introduction](index "Ylands Visual scripting introduction"))  
 
 Category: [Script: How To](offline_stub "Category:Script: How To")
@@ -22,10 +20,10 @@ Both Entities and Game logics can be, when placed into the scene, edited and adj
 
 Some Game logics, like Trigger zone, can't change it is color or can't be made indestructible, since the player will never see them while playing or be able to focus them. But you can change their size or shape and modify what type of objects is going to trigger them.
 
-* [![Object selection panel](/wikidata/images/thumb/a/a9/Ylands-Editor-object_selection_panel.png/100px-Ylands-Editor-object_selection_panel.png)](offline_stub "Object selection panel")
+* [![Object selection panel](_wikidata_images_thumb_a_a9_Ylands-Editor-object_selection_panel.png_100px-Ylands-Editor-object_selection_panel.png)](offline_stub "Object selection panel")
 
   Object selection panel
-* [![Object properties panel](/wikidata/images/thumb/7/76/Ylands-Editor-object_properties_panel.png/99px-Ylands-Editor-object_properties_panel.png)](offline_stub "Object properties panel")
+* [![Object properties panel](_wikidata_images_thumb_7_76_Ylands-Editor-object_properties_panel.png_99px-Ylands-Editor-object_properties_panel.png)](offline_stub "Object properties panel")
 
   Object properties panel
 
@@ -55,13 +53,13 @@ For example - doors, when opened by player, will execute **On Open** event. So, 
   + **Literal** - Tiles with fixed value, that can be placed inside instruction tiles as an input. They can contain texts, boolean values (true / false), reference to specific entity in the scene etc.
 * **Sequence** - An assembly of tiles.
 
-* [![Tiles](/wikidata/images/thumb/7/70/Ylands-Editor-VS_intro1.png/120px-Ylands-Editor-VS_intro1.png)](offline_stub "Tiles")
+* [![Tiles](_wikidata_images_thumb_7_70_Ylands-Editor-VS_intro1.png_120px-Ylands-Editor-VS_intro1.png)](offline_stub "Tiles")
 
   Tiles
-* [![Expression vs statement](/wikidata/images/thumb/7/75/Ylands-Editor-VS_intro1-1.png/120px-Ylands-Editor-VS_intro1-1.png)](offline_stub "Expression vs statement")
+* [![Expression vs statement](_wikidata_images_thumb_7_75_Ylands-Editor-VS_intro1-1.png_120px-Ylands-Editor-VS_intro1-1.png)](offline_stub "Expression vs statement")
 
   Expression vs statement
-* [![Sequence](/wikidata/images/thumb/d/db/Ylands-Editor-VS_intro2.png/120px-Ylands-Editor-VS_intro2.png)](offline_stub "Sequence")
+* [![Sequence](_wikidata_images_thumb_d_db_Ylands-Editor-VS_intro2.png_120px-Ylands-Editor-VS_intro2.png)](offline_stub "Sequence")
 
   Sequence
 
@@ -69,7 +67,7 @@ For example - doors, when opened by player, will execute **On Open** event. So, 
 
 New tiles are dragged from left panel to the working area on the right. To quickly search for desired tile, search bar can be used. Tiles can be snapped / unsnapped together via mouse dragging. Literals are inserted in instruction tiles and usually serve as input value for that instruction. **Event tiles** can be placed freely in the canvas and serve as starting point of a sequence. Already existing tiles can be **duplicated** by holding **CTR** while dragging. To pull **single** tile from sequence hold **SHIFT** while dragging. For easy navigation trough complex script, use key **F** to cycle trough top-level tiles of stacks.
 
-* [![Click to see animation](/wikidata/images/thumb/f/f9/Ylands-Editor-VS_intro3.gif/120px-Ylands-Editor-VS_intro3.gif)](offline_stub "Click to see animation")
+* [![Click to see animation](_wikidata_images_thumb_f_f9_Ylands-Editor-VS_intro3.gif_120px-Ylands-Editor-VS_intro3.gif)](offline_stub "Click to see animation")
 
   Click to see animation
 
@@ -81,7 +79,7 @@ In a simple scene, we have a wall with a torch and trigger zone. We want the tor
 
 After placing the trigger zone into the level and opening script editor (double-click the trigger zone while holding shift), specific tiles for both actions (Light and Extinguish) can be found in category **Entities** -> **Actions**. For those actions to be executed they have to be attached to corresponding events **On Trigger Enter** and **On Trigger Leave**, which can be found in **Events** category. To select target for an instruction, click the **eyedropper** in entity literal, which will then allow you to pick an entity from scene.
 
-* [![Example - trigger zone](/wikidata/images/thumb/7/72/Ylands-Editor-VS_intro_example1.png/120px-Ylands-Editor-VS_intro_example1.png)](offline_stub "Example - trigger zone")
+* [![Example - trigger zone](_wikidata_images_thumb_7_72_Ylands-Editor-VS_intro_example1.png_120px-Ylands-Editor-VS_intro_example1.png)](offline_stub "Example - trigger zone")
 
   Example - trigger zone
 
@@ -89,7 +87,7 @@ After placing the trigger zone into the level and opening script editor (double-
 
 Scripts on entities work in the same manner as on game logics. After opening script editor, list of appropriate events can be used to execute various instructions. In this scene, we want a lever to open and close doors. So we will edit lever script and add **Open** instruction to **n Switch On** event and **Close** instruction to **On Switch Off** event, both events can be found again in Events category and both instructions in Entities -> Actions.
 
-* [![Example - entity events](/wikidata/images/thumb/0/0c/Ylands-Editor-VS_intro_example2.png/120px-Ylands-Editor-VS_intro_example2.png)](offline_stub "Example - entity events")
+* [![Example - entity events](_wikidata_images_thumb_0_0c_Ylands-Editor-VS_intro_example2.png_120px-Ylands-Editor-VS_intro_example2.png)](offline_stub "Example - entity events")
 
   Example - entity events
 

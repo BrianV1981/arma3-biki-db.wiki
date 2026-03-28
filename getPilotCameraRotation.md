@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns rotation (relative to the centered camera position) of the object airplane or helicopter [pilotCamera](A3_Targeting_config_reference#class_pilotCamera "A3 Targeting config reference") .
+:   Returns rotation (relative to the centered camera position) of the object airplane or helicopter [pilotCamera](A3_Targeting_config_reference#class-pilotcamera-a3-targeting-config-reference) .
 
 Groups:
 :   [Pilot Camera](offline_stub "Category:Command Group: Pilot Camera")
@@ -23,7 +21,7 @@ Parameters:
 :   object: [Object](Object "Object")
 
 Return Value:
-:   [Array](Array "Array") of [Numbers](Number "Number") in format [yaw (turn), pitch (elevation)] - positive values are left yaw and down pitch from the center. Returns [0,0] when camera is centered but also if object has no [pilotCamera](A3_Targeting_config_reference#class_pilotCamera "A3 Targeting config reference").
+:   [Array](Array "Array") of [Numbers](Number "Number") in format [yaw (turn), pitch (elevation)] - positive values are left yaw and down pitch from the center. Returns [0,0] when camera is centered but also if object has no [pilotCamera](A3_Targeting_config_reference#class-pilotcamera-a3-targeting-config-reference).
 
 ### Examples
 

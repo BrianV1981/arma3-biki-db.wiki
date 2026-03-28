@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Mission Overview](index "Arma 3 Mission Overview"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
@@ -46,7 +44,7 @@ Two ways how to [export a mission](Mission_Export "Mission Export") exists - eit
 
 Entries defined in mission Description.ext have the largest priority and will overwrite those in Config.cpp / Campaign Description.ext
 
-Single missions can be locked using [keys](Description.ext#keys "Description.ext"). In such cases, overview image is transparent and *overviewTextLocked* is used instead of *overviewText*. This applies only to single missions, not to mission folders, campaigns or campaign missions.
+Single missions can be locked using [keys](Description.ext#keys-descriptionext). In such cases, overview image is transparent and *overviewTextLocked* is used instead of *overviewText*. This applies only to single missions, not to mission folders, campaigns or campaign missions.
 
 ### [Description.ext](Description.ext "Description.ext")
 

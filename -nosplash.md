@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [-nosplash](index "-nosplash"))
 
 ## Pages in category "Startup Parameters"

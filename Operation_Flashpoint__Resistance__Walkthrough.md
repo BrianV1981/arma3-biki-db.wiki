@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Operation Flashpoint: Walkthroughs](offline_stub "Category:Operation Flashpoint: Walkthroughs")
 
 Spoiler Warning
 
 **The following text contains game spoilers such as story details or mission walkthroughs. Read at your own risk!**
 
-This walkthrough is written for [![ofpr version.gif](/wikidata/images/f/fe/ofpr_version.gif)](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.96") [1.96](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.96 (page does not exist)").
+This walkthrough is written for [![ofpr version.gif](_wikidata_images_f_fe_ofpr_version.gif)](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.96") [1.96](offline_stub "Category:Introduced with Operation Flashpoint: Resistance version 1.96 (page does not exist)").
 
 Alternative walkthroughs are available [here](Walkthrough_Resistance-Pynaple_s "Walkthrough:Resistance-Pynaple's") and [here](https://gamefaqs.gamespot.com/pc/377887-operation-flashpoint-cold-war-crisis/faqs/19415).
 

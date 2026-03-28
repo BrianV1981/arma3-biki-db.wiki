@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [CfgSurfaces Config Reference](index "CfgSurfaces Config Reference"))  
 
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
@@ -12,7 +10,7 @@ This reference page was created for Arma 3 v1.60+, some fields may not exist in 
 
 #### access
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Determines the manipulability of the class.
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Determines the manipulability of the class.
 
 | Value | Type | Description |
 | --- | --- | --- |
@@ -29,8 +27,8 @@ access = 2; // ReadOnly
 
 #### AIAvoidStance
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Allows restricting the AI from entering prone with two levels of emphasis
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Allows restricting the AI from entering prone with two levels of emphasis
 
 | Value | Description |
 | --- | --- |
@@ -46,7 +44,7 @@ access = 2; // ReadOnly
 
 #### character
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Points to a corresponding [CfgSurfaceCharacters](offline_stub "CfgSurfaceCharacters (page does not exist)") entry, which defines the clutter on this surface.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Points to a corresponding [CfgSurfaceCharacters](offline_stub "CfgSurfaceCharacters (page does not exist)") entry, which defines the clutter on this surface.
 
 ```
 character = "Empty";		// No clutter will be used on this surface
@@ -57,7 +55,7 @@ character = "SeabedClutter";	// SeabedClutter defined in CfgSurfaceCharacters wi
 
 #### dust
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Amount of dust vehicles will create on this surface (higher value = more dust)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Amount of dust vehicles will create on this surface (higher value = more dust)
 
 ```
 dust = 0.75;	// High amount of dust, used for GdtStratisDryGrass
@@ -68,7 +66,7 @@ dust = 0.05;	// Almost no dust, used for GdtConcrete
 
 #### files
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Defines which ground texture and [roadway](LOD#Roadway "LOD") texture filenames this surface will apply to
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Defines which ground texture and [roadway](LOD#roadway-lod) texture filenames this surface will apply to
 
 ```
 files = "gdt_grass_green_*";	// Tells the ground texture what surface it corresponds to
@@ -92,7 +90,7 @@ full pattern and short pattern with ?????? omitted
 
 Seems obsolete
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Unknown
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Unknown
 
 ```
 friction = 0.9;	// Default value, used by all A3 surfaces
@@ -102,7 +100,7 @@ friction = 0.9;	// Default value, used by all A3 surfaces
 
 #### grassCover
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Reduces visibleSize (taken from CfgMovesBasic) of unit for AI visibility movement computations (cannot make fully invisible) - it is NOT about visual drawing
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Reduces visibleSize (taken from CfgMovesBasic) of unit for AI visibility movement computations (cannot make fully invisible) - it is NOT about visual drawing
 
 ```
 grassCover = 0;		// Used by GdtStratisConcrete, there will be no simulated grass cover at a distance
@@ -113,7 +111,7 @@ grassCover = 0.05;	// Used by GdtStratisGreenGrass, there will be some simulated
 
 #### impact
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Defines what particle effect is shown when the surface is hit by a bullet, points to a corresponding entry in [CfgAmmo](CfgAmmo_Config_Reference#HitEffects "CfgAmmo Config Reference")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Defines what particle effect is shown when the surface is hit by a bullet, points to a corresponding entry in [CfgAmmo](CfgAmmo_Config_Reference#hiteffects-cfgammo-config-reference)
 
 ```
 impact = "hitGroundHard";	// Used by GdtStony, particle effect will be chunks of rock flying when hit
@@ -136,7 +134,7 @@ hitGroundRed
 
 #### isWater
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Declares whether the surface is water
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Declares whether the surface is water
 
 ```
 isWater = 1;	// Used by SurfWater, declares the surface as water
@@ -147,7 +145,7 @@ isWater = 0;	// Used by Default, declares the surface is not water
 
 #### lucidity
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): how hard to detect a mine on this surface. Default: 1
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): how hard to detect a mine on this surface. Default: 1
 
 ```
 lucidity = 0.3;	// Used by GdtStratisConcrete
@@ -159,7 +157,7 @@ lucidity = 150;	// Used by GdtStratisSeabed
 
 #### maxClutterColoringCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Defines the maximal coefficient of difference between the color of the surface and clutter (must be greater than or equal to 1)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Defines the maximal coefficient of difference between the color of the surface and clutter (must be greater than or equal to 1)
 
 ```
 maxClutterColoringCoef = 1.35;	// Used by GdtStratisConcrete
@@ -168,7 +166,7 @@ maxClutterColoringCoef = 1.5;	// Used by GdtBeach
 
 #### maxSpeedCoef
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Defines the maximum speed coefficient on that surface for carEPE simulation. Default is 1
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Defines the maximum speed coefficient on that surface for carEPE simulation. Default is 1
 
 ```
 maxSpeedCoef = 1;	// Used by GdtStratisConcrete, no change in speed
@@ -184,7 +182,7 @@ For cars also limited by terrainCoef factor defined in cfgVehicles. Max reductio
 
 Seems obsolete
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Unknown
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Unknown
 
 ```
 restitution= 0;	// Used by every surface
@@ -194,7 +192,7 @@ restitution= 0;	// Used by every surface
 
 Seems disabled in A3.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Defines the roughness of the surface when driving over it in a vehicle (higher value = more bumps). Seems to limit also speed of tanks somewhat
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Defines the roughness of the surface when driving over it in a vehicle (higher value = more bumps). Seems to limit also speed of tanks somewhat
 
 ```
 rough = 0.05;	// Used by GdtStratisConcrete, minimal bumps
@@ -205,7 +203,7 @@ rough = 0.15;	// Used by GdtMud, fairly bumpy
 
 #### soundEnviron
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Defines the sound played when walking or driving a vehicle on the surface, points to sounds defined in [SoundEnvironExt](CfgVehicles_Config_Reference#SoundEnvironExt_Class "CfgVehicles Config Reference")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Defines the sound played when walking or driving a vehicle on the surface, points to sounds defined in [SoundEnvironExt](CfgVehicles_Config_Reference#soundenvironext-class-cfgvehicles-config-reference)
 
 ```
 soundEnviron = "drygrass";	// Used by GdtGrassDry, dry grass sound
@@ -213,7 +211,7 @@ soundEnviron = "gravel";	// Used by SurfRoadDirt, gravel sound
 soundEnviron = "int_wood";	// Used by SurfIntWood, weapons fired while on this surface will have a reverb effect.
 ```
 
-This value also determines the sound for footsteps inside of a building corresponding for the [roadway](LOD#Roadway "LOD") LOD. It is important to use corresponding textures for surfaces that are indoors or outdoors, as it has an effect on the sound when firing weapons on that surface.
+This value also determines the sound for footsteps inside of a building corresponding for the [roadway](LOD#roadway-lod) LOD. It is important to use corresponding textures for surfaces that are indoors or outdoors, as it has an effect on the sound when firing weapons on that surface.
 
 Relates also the [sound controllers](Arma_3_Sound__SoundControllers "Arma 3 Sound: SoundControllers")
 
@@ -293,7 +291,7 @@ int_lino_exp
 
 #### soundHit
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"): Defines the sound played when the surface is struck by a bullet
+[String](TokenNameValueTypes#strings-tokennamevaluetypes): Defines the sound played when the surface is struck by a bullet
 
 ```
 soundHit = "concrete";		// Used by GdtStratisConcrete, sound of bullet hitting concrete is played when this surface is hit
@@ -331,7 +329,7 @@ building
 
 #### surfaceFriction
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): Defines the surface friction on this surface (lower value = more friction)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): Defines the surface friction on this surface (lower value = more friction)
 
 ```
 surfaceFriction = 2.5;	// Used by SurfRoadTarmac, highest surface friction value
@@ -344,7 +342,7 @@ surfaceFriction = 1.5;	// Used by GdtMarsh, low end of surface friction values
 
 #### terrainClutterFactor
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Can enable clutter on roadway when above 0
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Can enable clutter on roadway when above 0
 
 ```
 terrainClutterFactor = 0;	// Default value used by all surfaces, except for Water = 1
@@ -354,7 +352,7 @@ terrainClutterFactor = 0;	// Default value used by all surfaces, except for Wate
 
 Seems obsolete
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"): Defines the alpha value of vehicle tracks
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes): Defines the alpha value of vehicle tracks
 
 ```
 tracksAlpha = 1;	// Default value used by all surfaces
@@ -362,14 +360,14 @@ tracksAlpha = 1;	// Default value used by all surfaces
 
 #### transparency
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes") 1: fully transparent. 0 and lower: fully opaque
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes) 1: fully transparent. 0 and lower: fully opaque
 
 ```
 transparency = -1;	// Default value used by surfaces if this property is not defined
 ```
 
 Used in the viewGeometry LOD to determine how transparent the surface is to the AI view.
-In vanilla Arma 3, this property seems to be only used by [APEX DLC vegetations](Arma_3__Vegetation_P3D#.5BViewGeometry.5D "Arma 3: Vegetation P3D"): "a3\vegetation_f_exp\data\foliage_sparse.bisurf" (`transparency = 0.2`) and "a3\vegetation_f_exp\data\foliage_dense.bisurf" (`transparency = 0.01`).
+In vanilla Arma 3, this property seems to be only used by [APEX DLC vegetations](Arma_3__Vegetation_P3D#5bviewgeometry5d-arma-3-vegetation-p3d): "a3\vegetation_f_exp\data\foliage_sparse.bisurf" (`transparency = 0.2`) and "a3\vegetation_f_exp\data\foliage_dense.bisurf" (`transparency = 0.01`).
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_CfgSurfaces_Config_Reference&oldid=373231>"
 

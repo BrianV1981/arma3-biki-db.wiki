@@ -1,10 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [ArmA](index "ArmA"))
 
-[![Arma.jpg](/wikidata/images/thumb/7/72/Arma.jpg/250px-Arma.jpg)](offline_stub)
+[![Arma.jpg](_wikidata_images_thumb_7_72_Arma.jpg_250px-Arma.jpg)](offline_stub)
 
 Released: Nov 10, 2006  
 Latest version: 1.18
@@ -31,10 +29,10 @@ It's refreshing for us to focus again on PC game development after years spent w
 
 ### Gallery
 
-* [![Beta 24.jpg](/wikidata/images/thumb/1/12/Beta_24.jpg/160px-Beta_24.jpg)](offline_stub)
-* [![Beta 25.jpg](/wikidata/images/thumb/e/ee/Beta_25.jpg/160px-Beta_25.jpg)](offline_stub)
-* [![Beta 27.jpg](/wikidata/images/thumb/0/09/Beta_27.jpg/160px-Beta_27.jpg)](offline_stub)
-* [![Beta 30.jpg](/wikidata/images/thumb/0/05/Beta_30.jpg/160px-Beta_30.jpg)](offline_stub)
+* [![Beta 24.jpg](_wikidata_images_thumb_1_12_Beta_24.jpg_160px-Beta_24.jpg)](offline_stub)
+* [![Beta 25.jpg](_wikidata_images_thumb_e_ee_Beta_25.jpg_160px-Beta_25.jpg)](offline_stub)
+* [![Beta 27.jpg](_wikidata_images_thumb_0_09_Beta_27.jpg_160px-Beta_27.jpg)](offline_stub)
+* [![Beta 30.jpg](_wikidata_images_thumb_0_05_Beta_30.jpg_160px-Beta_30.jpg)](offline_stub)
 
 ### Getting Started
 

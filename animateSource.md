@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Process an animation of the object. If [animate](animate "animate") uses class name from [CfgModels](CfgModels "CfgModels") *Animations*, animateSource uses name defined by the *source* property. AnimationSources can animate multiple [animate](animate "animate") Animations. AnimationSource is defined in [CfgVehicles](offline_stub "Category:CfgVehicles")' [AnimationSources](Model_Config#AnimationSources "Model Config") (see [Arma 3: createVehicle/vehicles](Arma_3__createVehicle_vehicles "Arma 3: createVehicle/vehicles")).
+:   Process an animation of the object. If [animate](animate "animate") uses class name from [CfgModels](CfgModels "CfgModels") *Animations*, animateSource uses name defined by the *source* property. AnimationSources can animate multiple [animate](animate "animate") Animations. AnimationSource is defined in [CfgVehicles](offline_stub "Category:CfgVehicles")' [AnimationSources](Model_Config#animationsources-model-config) (see [Arma 3: createVehicle/vehicles](Arma_3__createVehicle_vehicles "Arma 3: createVehicle/vehicles")).
 
     [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
@@ -70,10 +68,10 @@ Example 4:
     // Bar Gate init
     <if> (<isServer>) <then>
     {
-    <private> _gateTrigger [=](a___b) <createTrigger> ["EmptyDetector", <getPosWorld> [this](Magic_Variables#this_2), <false>];
-    _gateTrigger <setVariable> ["BarGateObj", [this](Magic_Variables#this_2)];
+    <private> _gateTrigger [=](a___b) <createTrigger> ["EmptyDetector", <getPosWorld> [this](Magic_Variables#this-2), <false>];
+    _gateTrigger <setVariable> ["BarGateObj", [this](Magic_Variables#this-2)];
     _gateTrigger <setTriggerActivation> ["ANYPLAYER", "PRESENT", <true>];
-    _gateTrigger <setTriggerArea> [5, 25, <getDir> [this](Magic_Variables#this_2), <true>];
+    _gateTrigger <setTriggerArea> [5, 25, <getDir> [this](Magic_Variables#this-2), <true>];
     _gateTrigger <setTriggerStatements>
     [
     "this",

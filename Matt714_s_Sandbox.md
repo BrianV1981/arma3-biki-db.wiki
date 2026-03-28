@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Matt714](offline_stub "User:Matt714")(Redirected from [Matt714's Sandbox](index "Matt714's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

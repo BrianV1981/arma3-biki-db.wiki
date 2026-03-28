@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Community Websites](offline_stub "Category:Operation Flashpoint: Community Websites")
 
 If you wish to list your OFP **HomePage**, please add it to this article in alphabetical order. Your home page must contain at least *some* [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") information.

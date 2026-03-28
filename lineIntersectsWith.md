@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62") [1.62](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.62")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns objects intersecting with the virtual line from *begPos* to *endPos*. By default, the resulting array of intersecting objects is unsorted (see *[sortByDistance](#Syntax)*).
+:   Returns objects intersecting with the virtual line from *begPos* to *endPos*. By default, the resulting array of intersecting objects is unsorted (see *[sortByDistance](#syntax)*).
 
     ⓘ
 
@@ -27,8 +25,8 @@ Syntax:
 :   lineIntersectsWith [begPos, endPos, objIgnore1, objIgnore2, sortByDistance]
 
 Parameters:
-:   begPos: [PositionASL](Position#PositionASL "Position") - virtual line start
-:   endPos: [PositionASL](Position#PositionASL "Position") - virtual line end
+:   begPos: [PositionASL](Position#positionasl-position) - virtual line start
+:   endPos: [PositionASL](Position#positionasl-position) - virtual line end
 :   objIgnore1: [Object](Object "Object") - (Optional) object to ignore. When testing intersections from an object/unit/vehicle, pass that object here to prevent intersections inside of the object.
 :   objIgnore2: [Object](Object "Object") - (Optional) another object to ignore. When testing intersections of a line between two objects, pass the second object here to prevent intersections inside of it being reported
 :   sortByDistance: [Boolean](Boolean "Boolean") - (Optional) [true](true "true"): sort by **desc**ending distance (furthermost object first, closest object last); [false](false "false"): unsorted
@@ -46,8 +44,8 @@ Syntax:
 Parameters:
 :   elementN: [Array](Array "Array") with [begPos, endPos, objIgnore1, objIgnore2, sortByDistance]
 
-    * begPos: [PositionASL](Position#PositionASL "Position") - virtual line start
-    * endPos: [PositionASL](Position#PositionASL "Position") - virtual line end
+    * begPos: [PositionASL](Position#positionasl-position) - virtual line start
+    * endPos: [PositionASL](Position#positionasl-position) - virtual line end
     * objIgnore1: [Object](Object "Object") - (Optional) object to ignore. When testing intersections from an object/unit/vehicle, pass that object here to prevent intersections inside of the object.
     * objIgnore2: [Object](Object "Object") - (Optional) another object to ignore. When testing intersections of a line between two objects, pass the second object here to prevent intersections inside of it being reported
     * sortByDistance: [Boolean](Boolean "Boolean") - (Optional) [true](true "true"): sort by **desc**ending distance (furthermost object first, closest object last); [false](false "false"): unsorted

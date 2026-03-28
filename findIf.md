@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82")
 
 Hover & click on the images for description
 
@@ -8,11 +6,11 @@ Hover & click on the images for description
 
 Description:
 :   Searches for an element within array for which the code evaluates to true. Returns the zero-based index on success or -1 if not found.  
-    Code on the right side of the command is evaluated for each element of the array, processed element can be referenced in code as [_x](Magic_Variables#x "Magic Variables").
+    Code on the right side of the command is evaluated for each element of the array, processed element can be referenced in code as [_x](Magic_Variables#x-magic-variables).
 
     ⓘ
 
-    findIf terminates as soon as it finds an element that fulfills the condition, thus it is more efficient than [count](count "count") in scenarios where a check for presence / absence of at least one element should be done (See [Example 2](#Example_2)).
+    findIf terminates as soon as it finds an element that fulfills the condition, thus it is more efficient than [count](count "count") in scenarios where a check for presence / absence of at least one element should be done (See [Example 2](#example-2)).
 
 Groups:
 :   [Arrays](offline_stub "Category:Command Group: Arrays")
@@ -24,7 +22,7 @@ Syntax:
 
 Parameters:
 :   array: [Array](Array "Array") - array to search in
-:   code: [Code](Code "Code") - code defining an element to find, processed element can be referenced within the code as [_x](Magic_Variables#x "Magic Variables")
+:   code: [Code](Code "Code") - code defining an element to find, processed element can be referenced within the code as [_x](Magic_Variables#x-magic-variables)
 
 Return Value:
 :   [Number](Number "Number") - zero-based position of the first array element for which the code evaluate to true, -1 if not found

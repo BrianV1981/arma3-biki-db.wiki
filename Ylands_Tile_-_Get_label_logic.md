@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get label logic](index "Ylands Tile - Get label logic"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Logic Objects
 
-[![YlandsTile-304-get.png](/wikidata/images/b/bc/YlandsTile-304-get.png)](offline_stub)
+[![YlandsTile-304-get.png](_wikidata_images_b_bc_YlandsTile-304-get.png)](offline_stub)
 
 ```
 get logicObjects(): YLogic[];

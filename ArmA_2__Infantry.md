@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2: Infantry](index "ArmA 2: Infantry"))  
 
 Category: [Arma 2: Reference Lists](offline_stub "Category:Arma 2: Reference Lists")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - User interface](index "Ylands Tutorial - User interface"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

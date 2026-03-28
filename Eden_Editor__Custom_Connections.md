@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
 Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") it is possible to create custom connections.
@@ -32,8 +30,8 @@ class Cfg3DEN
 | Property | Description | Data type |
 | --- | --- | --- |
 | displayName | Display name of the connection shown in the context menu | [String](String "String") |
-| condition1 | [Simple expression](#Simple_Expressions) | [String](String "String") |
-| condition2 | [Simple expression](#Simple_Expressions) | [String](String "String") |
+| condition1 | [Simple expression](#simple-expressions) | [String](String "String") |
+| condition2 | [Simple expression](#simple-expressions) | [String](String "String") |
 | conditionScript1 | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Scripted condition that needs to return a [Boolean](Boolean "Boolean"). It is only evaluated if simple expression script1 is used inside condition1 | [String](String "String") |
 | conditionScript2 | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Scripted condition that needs to return a [Boolean](Boolean "Boolean"). It is only evaluated if simple expression script2 is used inside condition2 | [String](String "String") |
 | property | Custom property name. Must be unique | [String](String "String") |

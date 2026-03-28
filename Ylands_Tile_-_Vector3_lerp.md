@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 lerp](index "Ylands Tile - Vector3 lerp"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Lerp(A, B, T)
 
-[![YlandsTile-145.png](/wikidata/images/8/86/YlandsTile-145.png)](offline_stub)
+[![YlandsTile-145.png](_wikidata_images_8_86_YlandsTile-145.png)](offline_stub)
 
 ```
 static lerp(a: YVector3, b: YVector3, t: number): YVector3;

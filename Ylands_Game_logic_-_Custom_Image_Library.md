@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Custom Image Library](index "Ylands Game logic - Custom Image Library"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.5](offline_stub "Category:Ylands 1.5")

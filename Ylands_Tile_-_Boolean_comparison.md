@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Boolean comparison](index "Ylands Tile - Boolean comparison"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

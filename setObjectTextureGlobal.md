@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.06") [1.06](offline_stub "Category:Introduced with Arma 3 version 1.06")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -18,10 +16,10 @@ Description:
     * Supported formats: .pac, .paa, .jpg, .jpeg, .ogg, .ogv
 
 Multiplayer:
-:   The effect is [JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") compatible.
+:   The effect is [JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) compatible.
 
 Problems:
-:   If executed from an object's init field (which should not be done anyway for [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting") commands), execution may happen too early and fail to broadcast over the network and to be [JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") compatible.
+:   If executed from an object's init field (which should not be done anyway for [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting) commands), execution may happen too early and fail to broadcast over the network and to be [JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) compatible.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")
@@ -33,7 +31,7 @@ Syntax:
 
 Parameters:
 :   object: [Object](Object "Object")
-:   selection: [Number](Number "Number") or [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") [String](String "String") - index of the selection. It is defined in the [hiddenSelections](CfgVehicles_Config_Reference#hiddenSelections "CfgVehicles Config Reference") array in the vehicle's config (starting with 0). If a string is given, it referes to a hiddenSelection name or clan selection instead of an index.
+:   selection: [Number](Number "Number") or [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") [String](String "String") - index of the selection. It is defined in the [hiddenSelections](CfgVehicles_Config_Reference#hiddenselections-cfgvehicles-config-reference) array in the vehicle's config (starting with 0). If a string is given, it referes to a hiddenSelection name or clan selection instead of an index.
 :   texture: [String](String "String") - path to texture. Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") using **"#reset"** would reset to default texture.
 
 Return Value:

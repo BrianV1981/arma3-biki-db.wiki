@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Data Types](offline_stub "Category:Data Types")
 
 A group is its own data type in the scripting language. All units belong to a group. If units are linked together in the editor, they are all part of the same group. If a unit is not linked to anyone else, then it belongs to its own group.

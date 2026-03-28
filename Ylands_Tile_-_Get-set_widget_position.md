@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set widget position](index "Ylands Tile - Get-set widget position"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Position Y
 
-[![YlandsTile-952-get.png](/wikidata/images/4/49/YlandsTile-952-get.png)](offline_stub)
+[![YlandsTile-952-get.png](_wikidata_images_4_49_YlandsTile-952-get.png)](offline_stub)
 
-[![YlandsTile-952-set.png](/wikidata/images/9/9d/YlandsTile-952-set.png)](offline_stub)
+[![YlandsTile-952-set.png](_wikidata_images_9_9d_YlandsTile-952-set.png)](offline_stub)
 
 ```
 get positionY(): number;

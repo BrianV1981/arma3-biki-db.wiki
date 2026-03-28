@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [CfgRemoteExecFunctions](index "CfgRemoteExecFunctions"))  
 
 Category: [Arma 3: Remote Execution](offline_stub "Category:Arma 3: Remote Execution")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Public Data](offline_stub "Category:Public Data")
 
 BIS has released several runs of sample files for their games. These packs include configuration files, material files, 3d models, and textures for users to learn from and modify.

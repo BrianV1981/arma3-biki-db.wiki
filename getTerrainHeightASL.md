@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -18,7 +16,7 @@ Syntax:
 :   getTerrainHeightASL position
 
 Parameters:
-:   position: [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position") - [Position3D](Position#Introduction "Position") the Z value is ignored
+:   position: [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position) - [Position3D](Position#introduction-position) the Z value is ignored
 
 Return Value:
 :   [Number](Number "Number")

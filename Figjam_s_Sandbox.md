@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Figjam](offline_stub "User:Figjam")(Redirected from [Figjam's Sandbox](index "Figjam's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

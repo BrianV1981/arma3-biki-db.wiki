@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")
 
 🕖
@@ -18,11 +16,11 @@ We recommend using 2 GHz machine, with 512 MB RAM and a 1 Mbps upload network ba
 
 You need a Microsoft Windows XP/2000/Vista/2008/Seven computer to run a dedicated server, yet a version of Linux server is also available.
 
-The rest of this section covers installation on a Windows computer. For installation on a Linux computer see the [Linux section](ArmA__Dedicated_Server#Linux "ArmA: Dedicated Server").
+The rest of this section covers installation on a Windows computer. For installation on a Linux computer see the [Linux section](ArmA__Dedicated_Server#linux-arma-dedicated-server).
 
 There are two possible ways to install the dedicated server. When you have installed the Arma game, you can use the main executable (arma2.exe) with the command line argument [–server](ArmA__Startup_Parameters "ArmA: Startup Parameters") to start a dedicated server. While this is easy, it requires the Arma 2 DVD to be present in the drive during server operation and also original serial number. (However with the latest patch version 1.05 the DVD is no longer needed.).If you want to run a server without the DVD and serial number, you have to use the standalone dedicated server executable.
 
-The latest version of this executable is always available from the [Downloads section](ArmA__Dedicated_Server#Downloads "ArmA: Dedicated Server").
+The latest version of this executable is always available from the [Downloads section](ArmA__Dedicated_Server#downloads-arma-dedicated-server).
 
 To install a standalone server
 
@@ -90,7 +88,7 @@ There are several settings you might want to consider which improve the security
 
 ## Server Administration
 
-You can administer the server as a player through various [Multiplayer Server Commands](Multiplayer_Server_Commands "Multiplayer Server Commands"). It is also possible to remotely administer the server through [BattlEye's RCon](BattlEye#RCon "BattlEye") administration tool
+You can administer the server as a player through various [Multiplayer Server Commands](Multiplayer_Server_Commands "Multiplayer Server Commands"). It is also possible to remotely administer the server through [BattlEye's RCon](BattlEye#rcon-battleye) administration tool
 
 ## Banning
 
@@ -218,43 +216,43 @@ Release table
 
 | Stages | Version | Downloads |
 | --- | --- | --- |
-| Official | v1.54.72898 | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.54.72898.tar.bz2) |
-| Beta | v1.55.75619 | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.55.75619.tar.bz2) |
-| Beta | v1.56.76188 | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.56.76188.tar.bz2) |
-| Official | v1.57.76894 | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.57.76894.tar.bz2) |
-| Beta | [v1.57.76934](http://forums.bistudio.com/showthread.php?112027-ARMA-2-Operation-Arrowhead-Linux-Dedicated-server-1-57-76894-amp-beta-1-57-76934) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.57.76934.tar.bz2) |
-| Beta | [v1.57.77737](http://forums.bistudio.com/showthread.php?113905-A2OA-Linux-Server-Beta-1-57-77737) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.57.77737.tar.bz2) |
-| Beta | [v1.58.78554](http://forums.bistudio.com/showthread.php?115506-A2OA-Linux-Server-beta-1-58-78554) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.58.78554.tar.bz2) |
-| Official | [v1.59.79548](http://forums.bistudio.com/showthread.php?116854-A2OA-Linux-Server-beta-1-59-79548) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.59.79548.tar.bz2) |
-| Beta | [v1.59.84216](http://forums.bistudio.com/showthread.php?124498-A2OA-Linux-Server-beta-1-59-84216) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.59.84216.tar.bz2) |
-| Beta | [v1.59.84426](http://forums.bistudio.com/showthread.php?124792-ARMA-2-OA-beta-build-84426) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.59.84426.tar.bz2) |
-| Beta | [v1.59.85663](http://forums.bistudio.com/showthread.php?124790-A2OA-Linux-Server-beta-1-59-85663) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.59.85663.tar.bz2) |
-| Beta | [v1.60.86521](http://forums.bistudio.com/showthread.php?127918-ARMA-2-OA-Linux-Server-beta-1-60-86521) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.86521.tar.bz2) |
-| Beta | [v1.60.86912](http://forums.bistudio.com/showthread.php?128289-ARMA-2-OA-Linux-Server-beta-1-60-86912) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.86912.tar.bz2) |
-| Beta | [v1.60.87345](http://forums.bistudio.com/showthread.php?128772-ARMA-2-OA-Linux-Server-beta-1-60-87345) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.87345.tar.bz2) |
-| Beta | [v1.60.87357](http://forums.bistudio.com/showthread.php?128774-ARMA-2-OA-Linux-Server-beta-1-60-87357) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.87357.tar.bz2) |
-| Official | [v1.60.87589](http://forums.bistudio.com/showthread.php?129036-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-87589) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.87589.tar.bz2) |
-| Beta | [v1.60.89986](http://forums.bistudio.com/showthread.php?132226-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-89986) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.89986.tar.bz2) |
-| Beta | [v1.60.90909](http://forums.bistudio.com/showthread.php?132719-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-90909) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.90909.tar.bz2) |
-| Beta | [v1.60.92364](http://forums.bistudio.com/showthread.php?133828-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-92364) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.92364.tar.bz2) |
-| Beta | [v1.60.93167](http://forums.bistudio.com/showthread.php?134992-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-93167) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.93167.tar.bz2) |
-| Beta | [v1.60.93400](http://forums.bistudio.com/showthread.php?135232-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-93400) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.93400.tar.bz2) |
-| Beta | [v1.60.93616](http://forums.bistudio.com/showthread.php?135616-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-93616) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.93616.tar.bz2) |
-| Beta | [v1.60.94342](http://forums.bistudio.com/showthread.php?136616-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-94342) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.94342.tar.bz2) |
-| Beta | [v1.60.94743](http://forums.bistudio.com/showthread.php?137098-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-94743) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.60.94743.tar.bz2) |
-| Alpha | [v1.62.95577](http://forums.bistudio.com/showthread.php?138230-Linux-1-62-95577-alpha) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.95577-Alpha.tar.bz2) |
-| Alpha | [v1.62.95946](http://forums.bistudio.com/showthread.php?138842-Linux-1-62-95946-alpha) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.95946.tar.bz2) |
-| Alpha | [v1.62.96458](http://forums.bistudio.com/showthread.php?139496-Linux-server-1-62-96458-alpha) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.96458.tar.bz2) |
-| Alpha | [v1.62.96687](http://forums.bistudio.com/showthread.php?139765-Linux-server-1-62-96687-alpha) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.96687.tar.bz2) |
-| Beta | [v1.62.97035](http://forums.bistudio.com/showthread.php?140211-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-97035) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.97035.tar.bz2) |
-| Beta | [v1.62.97240](http://forums.bistudio.com/showthread.php?140355-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-97240) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.97240.tar.bz2) |
-| Beta | [v1.62.97755](http://forums.bistudio.com/showthread.php?141135-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-97755) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.97755.tar.bz2) |
-| Beta | [v1.62.98099](http://forums.bistudio.com/showthread.php?141665-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-98099) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.98099.tar.bz2) |
-| Beta | [v1.62.98874](http://forums.bistudio.com/showthread.php?142421-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-98874) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.98874.tar.bz2) |
-| Beta | [v1.62.98939](http://forums.bistudio.com/showthread.php?142686-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-98939) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.98939.tar.bz2) |
-| Beta | [v1.62.100000](http://forums.bistudio.com/showthread.php?143578-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-100000) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.100000.tar.bz2) |
-| Beta | [v1.62.101906](http://forums.bistudio.com/showthread.php?146369-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-101906) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.101906.tar.bz2) |
-| Beta | [v1.62.102451](http://forums.bistudio.com/showthread.php?146816-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-102451) | [Download](ftp://downloads.bistudio.com/arma2.com/update/a2oa-server-1.62.102451.tar.bz2) |
+| Official | v1.54.72898 | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.54.72898.tar.bz2) |
+| Beta | v1.55.75619 | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.55.75619.tar.bz2) |
+| Beta | v1.56.76188 | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.56.76188.tar.bz2) |
+| Official | v1.57.76894 | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.57.76894.tar.bz2) |
+| Beta | [v1.57.76934](http://forums.bistudio.com/showthread.php?112027-ARMA-2-Operation-Arrowhead-Linux-Dedicated-server-1-57-76894-amp-beta-1-57-76934) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.57.76934.tar.bz2) |
+| Beta | [v1.57.77737](http://forums.bistudio.com/showthread.php?113905-A2OA-Linux-Server-Beta-1-57-77737) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.57.77737.tar.bz2) |
+| Beta | [v1.58.78554](http://forums.bistudio.com/showthread.php?115506-A2OA-Linux-Server-beta-1-58-78554) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.58.78554.tar.bz2) |
+| Official | [v1.59.79548](http://forums.bistudio.com/showthread.php?116854-A2OA-Linux-Server-beta-1-59-79548) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.59.79548.tar.bz2) |
+| Beta | [v1.59.84216](http://forums.bistudio.com/showthread.php?124498-A2OA-Linux-Server-beta-1-59-84216) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.59.84216.tar.bz2) |
+| Beta | [v1.59.84426](http://forums.bistudio.com/showthread.php?124792-ARMA-2-OA-beta-build-84426) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.59.84426.tar.bz2) |
+| Beta | [v1.59.85663](http://forums.bistudio.com/showthread.php?124790-A2OA-Linux-Server-beta-1-59-85663) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.59.85663.tar.bz2) |
+| Beta | [v1.60.86521](http://forums.bistudio.com/showthread.php?127918-ARMA-2-OA-Linux-Server-beta-1-60-86521) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.86521.tar.bz2) |
+| Beta | [v1.60.86912](http://forums.bistudio.com/showthread.php?128289-ARMA-2-OA-Linux-Server-beta-1-60-86912) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.86912.tar.bz2) |
+| Beta | [v1.60.87345](http://forums.bistudio.com/showthread.php?128772-ARMA-2-OA-Linux-Server-beta-1-60-87345) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.87345.tar.bz2) |
+| Beta | [v1.60.87357](http://forums.bistudio.com/showthread.php?128774-ARMA-2-OA-Linux-Server-beta-1-60-87357) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.87357.tar.bz2) |
+| Official | [v1.60.87589](http://forums.bistudio.com/showthread.php?129036-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-87589) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.87589.tar.bz2) |
+| Beta | [v1.60.89986](http://forums.bistudio.com/showthread.php?132226-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-89986) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.89986.tar.bz2) |
+| Beta | [v1.60.90909](http://forums.bistudio.com/showthread.php?132719-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-90909) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.90909.tar.bz2) |
+| Beta | [v1.60.92364](http://forums.bistudio.com/showthread.php?133828-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-92364) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.92364.tar.bz2) |
+| Beta | [v1.60.93167](http://forums.bistudio.com/showthread.php?134992-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-93167) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.93167.tar.bz2) |
+| Beta | [v1.60.93400](http://forums.bistudio.com/showthread.php?135232-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-93400) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.93400.tar.bz2) |
+| Beta | [v1.60.93616](http://forums.bistudio.com/showthread.php?135616-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-93616) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.93616.tar.bz2) |
+| Beta | [v1.60.94342](http://forums.bistudio.com/showthread.php?136616-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-94342) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.94342.tar.bz2) |
+| Beta | [v1.60.94743](http://forums.bistudio.com/showthread.php?137098-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-60-94743) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.60.94743.tar.bz2) |
+| Alpha | [v1.62.95577](http://forums.bistudio.com/showthread.php?138230-Linux-1-62-95577-alpha) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.95577-Alpha.tar.bz2) |
+| Alpha | [v1.62.95946](http://forums.bistudio.com/showthread.php?138842-Linux-1-62-95946-alpha) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.95946.tar.bz2) |
+| Alpha | [v1.62.96458](http://forums.bistudio.com/showthread.php?139496-Linux-server-1-62-96458-alpha) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.96458.tar.bz2) |
+| Alpha | [v1.62.96687](http://forums.bistudio.com/showthread.php?139765-Linux-server-1-62-96687-alpha) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.96687.tar.bz2) |
+| Beta | [v1.62.97035](http://forums.bistudio.com/showthread.php?140211-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-97035) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.97035.tar.bz2) |
+| Beta | [v1.62.97240](http://forums.bistudio.com/showthread.php?140355-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-97240) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.97240.tar.bz2) |
+| Beta | [v1.62.97755](http://forums.bistudio.com/showthread.php?141135-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-97755) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.97755.tar.bz2) |
+| Beta | [v1.62.98099](http://forums.bistudio.com/showthread.php?141665-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-98099) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.98099.tar.bz2) |
+| Beta | [v1.62.98874](http://forums.bistudio.com/showthread.php?142421-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-98874) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.98874.tar.bz2) |
+| Beta | [v1.62.98939](http://forums.bistudio.com/showthread.php?142686-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-98939) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.98939.tar.bz2) |
+| Beta | [v1.62.100000](http://forums.bistudio.com/showthread.php?143578-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-100000) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.100000.tar.bz2) |
+| Beta | [v1.62.101906](http://forums.bistudio.com/showthread.php?146369-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-101906) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.101906.tar.bz2) |
+| Beta | [v1.62.102451](http://forums.bistudio.com/showthread.php?146816-ARMA-2-Operation-Arrowhead-Linux-Server-beta-1-62-102451) | [Download](ftp___downloads.bistudio.com_arma2.com_update_a2oa-server-1.62.102451.tar.bz2) |
 
 #### Windows
 
@@ -280,7 +278,7 @@ Release table
 
 [Multiplayer Server Commands](Multiplayer_Server_Commands "Multiplayer Server Commands")
 
-[ArmA Community Tools](ArmA__Community_Tools#Multi_Player "ArmA: Community Tools")
+[ArmA Community Tools](ArmA__Community_Tools#multi-player-arma-community-tools)
 
 [ArmA Version History](ArmA__Version_History "ArmA: Version History")
 

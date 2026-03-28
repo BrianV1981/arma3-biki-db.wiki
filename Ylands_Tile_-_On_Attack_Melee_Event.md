@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Attack Melee Event](index "Ylands Tile - On Attack Melee Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Attack Melee
 
-[![YlandsTile-414.png](/wikidata/images/9/90/YlandsTile-414.png)](offline_stub)
+[![YlandsTile-414.png](_wikidata_images_9_90_YlandsTile-414.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when a **player** performs a **melee** attack.
 
 ## On Attack Melee
 
-[![YlandsTile-427.png](/wikidata/images/f/f5/YlandsTile-427.png)](offline_stub)
+[![YlandsTile-427.png](_wikidata_images_f_f5_YlandsTile-427.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Persistent Storage](index "Ylands Persistent Storage"))  
 
 Category: [Script: How To](offline_stub "Category:Script: How To")
@@ -21,13 +19,13 @@ It is possible to store custom data for any player across different instances of
   + New variable is committed to Game storage right after variable settings are confirmed
   + Once committed, storage variables cannot be deleted, only marked as "obsolete" (to assure continuous game compatibility)
 
-* [![Game storage](/wikidata/images/thumb/3/3a/Ylands-Editor-game_storage_1.png/120px-Ylands-Editor-game_storage_1.png)](offline_stub "Game storage")
+* [![Game storage](_wikidata_images_thumb_3_3a_Ylands-Editor-game_storage_1.png_120px-Ylands-Editor-game_storage_1.png)](offline_stub "Game storage")
 
   Game storage
-* [![New variable](/wikidata/images/thumb/b/b1/Ylands-Editor-game_storage_2.png/120px-Ylands-Editor-game_storage_2.png)](offline_stub "New variable")
+* [![New variable](_wikidata_images_thumb_b_b1_Ylands-Editor-game_storage_2.png_120px-Ylands-Editor-game_storage_2.png)](offline_stub "New variable")
 
   New variable
-* [![Variable settings](/wikidata/images/thumb/7/7f/Ylands-Editor-game_storage_3.png/120px-Ylands-Editor-game_storage_3.png)](offline_stub "Variable settings")
+* [![Variable settings](_wikidata_images_thumb_7_7f_Ylands-Editor-game_storage_3.png_120px-Ylands-Editor-game_storage_3.png)](offline_stub "Variable settings")
 
   Variable settings
 
@@ -36,7 +34,7 @@ It is possible to store custom data for any player across different instances of
 * Once declared, storage variables will become available in Visual scripting under Variables -> Game category
 * Game storage variables can be used in same way as entity storage variables, but in this case the owner always have to be a player
 
-* [![Storage variables](/wikidata/images/thumb/3/31/Ylands-Editor-game_storage_variables1.png/120px-Ylands-Editor-game_storage_variables1.png)](offline_stub "Storage variables")
+* [![Storage variables](_wikidata_images_thumb_3_31_Ylands-Editor-game_storage_variables1.png_120px-Ylands-Editor-game_storage_variables1.png)](offline_stub "Storage variables")
 
   Storage variables
 

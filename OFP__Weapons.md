@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [OFP: Weapons](index "OFP: Weapons"))  
 
 Categories: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")[CfgWeapons](offline_stub "Category:CfgWeapons")

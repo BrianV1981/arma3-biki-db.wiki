@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Functions Library (Arma 3)](index "Functions Library (Arma 3)"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Functions Library](offline_stub "Category:Functions Library")
@@ -9,7 +7,7 @@ Arma 3's **Functions Library** is the way to declare mission, campaign or addon'
 The advantages of using the Functions Library over e.g [execVM](execVM "execVM") an [SQF](SQF_Syntax "SQF Syntax") file are as follow:
 
 1. **Automatic compilation upon mission start** into a global variable - no need to remember direct paths to files.
-2. **Anti-hack protection** using [compileFinal](compileFinal "compileFinal") (see [Arma 3: Writing a Function - Recompiling](Arma_3__Writing_a_Function#Recompiling "Arma 3: Writing a Function") and [BIS_fnc_recompile](BIS_fnc_recompile "BIS fnc recompile"))
+2. **Anti-hack protection** using [compileFinal](compileFinal "compileFinal") (see [Arma 3: Writing a Function - Recompiling](Arma_3__Writing_a_Function#recompiling-arma-3-writing-a-function) and [BIS_fnc_recompile](BIS_fnc_recompile "BIS fnc recompile"))
 3. **Listing in the [Functions Viewer](Arma_3__Functions_Viewer "Arma 3: Functions Viewer")**
 4. **Advanced debugging options**
 5. **Optional immediate execution upon mission start**, without need for manual call
@@ -33,7 +31,7 @@ Configuration structure is the same in both cases.
 
 The root directory (noted as **<ROOT>** on this page) is the origin from which the game will try to load function files. It depends on CfgFunctions' location:
 
-* if [Description.ext](Description.ext "Description.ext"), **<ROOT>** means the [mission's root](Mission_Editor__External#Mission_Folder "Mission Editor: External") directory
+* if [Description.ext](Description.ext "Description.ext"), **<ROOT>** means the [mission's root](Mission_Editor__External#mission-folder-mission-editor-external) directory
 * if [Campaign Description.ext](Campaign_Description.ext "Campaign Description.ext"), **<ROOT>** means the campaign's root directory
 * if in config, **<ROOT>** means the **game**'s root directory. The addon path needs to be set manually.
 
@@ -148,9 +146,9 @@ The category can skip loading if a required addon is missing by setting its depe
 
 By convention, the function class should be named in **camelCase** and not have its first letter capitalised (e.g PascalCase):
 
-* ![Checked](/wikidata/images/thumb/c/c0/Ico_ok.png/24px-Ico_ok.png "Checked") TAG_fnc_myFunction
-* ![Unchecked](/wikidata/images/thumb/f/f6/Ico_none.png/24px-Ico_none.png "Unchecked") TAG_fnc_MyFunction
-* ![Checked](/wikidata/images/thumb/c/c0/Ico_ok.png/24px-Ico_ok.png "Checked") TAG_fnc_POWRescue
+* ![Checked](_wikidata_images_thumb_c_c0_Ico_ok.png_24px-Ico_ok.png "Checked") TAG_fnc_myFunction
+* ![Unchecked](_wikidata_images_thumb_f_f6_Ico_none.png_24px-Ico_none.png "Unchecked") TAG_fnc_MyFunction
+* ![Checked](_wikidata_images_thumb_c_c0_Ico_ok.png_24px-Ico_ok.png "Checked") TAG_fnc_POWRescue
 
 ```
 class CfgFunctions
@@ -189,12 +187,12 @@ class CfgFunctions
 | --- | --- | --- | --- |
 | [Description.ext](Description.ext "Description.ext") | [config.cpp](config.cpp "config.cpp") |
 | file | the file attribute can be used to manually set the file path. ⚠  The **file** entry **overrides** Category's set path and ignores it entirely (they are not merged). | Checked | Checked |
-| preInit | the preInit attribute (formerly known as "forced") can be set to 1 to call the function upon mission start, before objects are initialized. Passed arguments are ["preInit"]. The function is run in an **[unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler")**. | Checked | Checked |
-| postInit | the postInit attribute can be set to 1 to call the function upon mission start, after objects are initialized. Passed arguments are ["postInit", <didJIP>]. The function is run in a **[scheduled environment](Scheduler#Scheduled_Environment "Scheduler")** so suspension is allowed, but **any long term suspension will halt the mission loading until suspension is done**. | Checked | Checked |
+| preInit | the preInit attribute (formerly known as "forced") can be set to 1 to call the function upon mission start, before objects are initialized. Passed arguments are ["preInit"]. The function is run in an **[unscheduled environment](Scheduler#unscheduled-environment-scheduler)**. | Checked | Checked |
+| postInit | the postInit attribute can be set to 1 to call the function upon mission start, after objects are initialized. Passed arguments are ["postInit", <didJIP>]. The function is run in a **[scheduled environment](Scheduler#scheduled-environment-scheduler)** so suspension is allowed, but **any long term suspension will halt the mission loading until suspension is done**. | Checked | Checked |
 | ext | the ext attribute can be used to set function file's type; it can be one of:  * ".sqf" (default) * ".fsm" (see [FSM](FSM "FSM")) | Checked | Checked |
 | preStart | the preStart attribute can be set to 1 to call the function upon game start, before title screen, but after all addons are loaded. | Unchecked | Checked |
 | recompile | the recompile attribute can be set to 1 to recompile the function upon mission start (functions in [Description.ext](Description.ext "Description.ext") are always compiled upon mission (re)start) | Unchecked | Checked |
-| headerType | the headerType adds code to the beginning of functions that can:  * Set up the [Meta Variables](#Meta_Variables) _fnc_scriptParent and _fnc_scriptName * Name the current scope via the command [scriptName](scriptName "scriptName") * Adds debug information by saving the current execution order in the [Array](Array "Array") _fnc_scriptMap.   Possible values are:   * -1: No header - Adds nothing, literally adds a blank [String](String "String") to the beginning of functions. The functions will have no debug or [Meta Variables](#Meta_Variables) assigned for it and the scope will not be named. Useful to reduce the performance overhead or if custom debug system is used. * 0: Default header - The default header changes based on the current [Debug Mode](#Debug_Modes) * 1: System header - Incorporates the [Meta Variables](#Meta_Variables) _fnc_scriptParent. Also names the current scope. <private> [_fnc_scriptNameParent](Magic_Variables#fnc_scriptNameParent) [=](a___b) <if> (<isNil> '_fnc_scriptName') <then> { '%1' } <else> { [_fnc_scriptName](Magic_Variables#fnc_scriptName) };   <scriptName> '%1';   See the following section for more information. | Checked | Checked |
+| headerType | the headerType adds code to the beginning of functions that can:  * Set up the [Meta Variables](#meta-variables) _fnc_scriptParent and _fnc_scriptName * Name the current scope via the command [scriptName](scriptName "scriptName") * Adds debug information by saving the current execution order in the [Array](Array "Array") _fnc_scriptMap.   Possible values are:   * -1: No header - Adds nothing, literally adds a blank [String](String "String") to the beginning of functions. The functions will have no debug or [Meta Variables](#meta-variables) assigned for it and the scope will not be named. Useful to reduce the performance overhead or if custom debug system is used. * 0: Default header - The default header changes based on the current [Debug Mode](#debug-modes) * 1: System header - Incorporates the [Meta Variables](#meta-variables) _fnc_scriptParent. Also names the current scope. <private> [_fnc_scriptNameParent](Magic_Variables#fnc-scriptnameparent) [=](a___b) <if> (<isNil> '_fnc_scriptName') <then> { '%1' } <else> { [_fnc_scriptName](Magic_Variables#fnc-scriptname) };   <scriptName> '%1';   See the following section for more information. | Checked | Checked |
 
 ⚠
 
@@ -214,33 +212,33 @@ Notes about preInit and postInit defined in **config.cpp**:
 
 ### Debug Modes
 
-Developers can access several debug modes using *[BIS_fnc_functionsDebug](BIS_fnc_functionsDebug "BIS fnc functionsDebug")* function. **For this to work [function recompiling](Description.ext#allowFunctionsRecompile "Description.ext") has to be allowed!**
+Developers can access several debug modes using *[BIS_fnc_functionsDebug](BIS_fnc_functionsDebug "BIS fnc functionsDebug")* function. **For this to work [function recompiling](Description.ext#allowfunctionsrecompile-descriptionext) has to be allowed!**
 
 #### Debug Mode 0
 
-default - incorporates the [Meta Variables](#Meta_Variables) _fnc_scriptParent and _fnc_scriptName and names the current scope.
+default - incorporates the [Meta Variables](#meta-variables) _fnc_scriptParent and _fnc_scriptName and names the current scope.
 
-<private> [_fnc_scriptNameParent](Magic_Variables#fnc_scriptNameParent) [=](a___b) <if> (<isNil> "_fnc_scriptName") <then> { "%1" } <else> { [_fnc_scriptName](Magic_Variables#fnc_scriptName) };
-<private> [_fnc_scriptName](Magic_Variables#fnc_scriptName) [=](a___b) "%1";
-<scriptName> [_fnc_scriptName](Magic_Variables#fnc_scriptName);
+<private> [_fnc_scriptNameParent](Magic_Variables#fnc-scriptnameparent) [=](a___b) <if> (<isNil> "_fnc_scriptName") <then> { "%1" } <else> { [_fnc_scriptName](Magic_Variables#fnc-scriptname) };
+<private> [_fnc_scriptName](Magic_Variables#fnc-scriptname) [=](a___b) "%1";
+<scriptName> [_fnc_scriptName](Magic_Variables#fnc-scriptname);
 
 #### Debug Mode 1
 
 As per *Debug Mode 0* and also saves the current execution order in the [Array](Array "Array") _fnc_scriptMap.
 
-<private> [_fnc_scriptNameParent](Magic_Variables#fnc_scriptNameParent) [=](a___b) <if> (<isNil> "_fnc_scriptName") <then> { "%1" } <else> { [_fnc_scriptName](Magic_Variables#fnc_scriptName) };
-<private> [_fnc_scriptName](Magic_Variables#fnc_scriptName) [=](a___b) "%1";
-<scriptName> [_fnc_scriptName](Magic_Variables#fnc_scriptName);
-<private> _fnc_scriptMap [=](a___b) <if> (<isNil> "_fnc_scriptMap") <then> { [[_fnc_scriptName](Magic_Variables#fnc_scriptName)] } <else> { _fnc_scriptMap [+](_) [[_fnc_scriptName](Magic_Variables#fnc_scriptName)] };
+<private> [_fnc_scriptNameParent](Magic_Variables#fnc-scriptnameparent) [=](a___b) <if> (<isNil> "_fnc_scriptName") <then> { "%1" } <else> { [_fnc_scriptName](Magic_Variables#fnc-scriptname) };
+<private> [_fnc_scriptName](Magic_Variables#fnc-scriptname) [=](a___b) "%1";
+<scriptName> [_fnc_scriptName](Magic_Variables#fnc-scriptname);
+<private> _fnc_scriptMap [=](a___b) <if> (<isNil> "_fnc_scriptMap") <then> { [[_fnc_scriptName](Magic_Variables#fnc-scriptname)] } <else> { _fnc_scriptMap [+](_) [[_fnc_scriptName](Magic_Variables#fnc-scriptname)] };
 
 #### Debug Mode 2
 
 As per *Debug Mode 1* and also outputs execution order using [textLogFormat](textLogFormat "textLogFormat") ( textLogFormat is not available in the retail version of Arma3 ) is it available in Diagnostics exe?
 
-<private> [_fnc_scriptNameParent](Magic_Variables#fnc_scriptNameParent) [=](a___b) <if> (<isNil> "_fnc_scriptName") <then> { "%1" } <else> { [_fnc_scriptName](Magic_Variables#fnc_scriptName) };
-<private> [_fnc_scriptName](Magic_Variables#fnc_scriptName) [=](a___b) "%1";
-<scriptName> [_fnc_scriptName](Magic_Variables#fnc_scriptName);
-<private> _fnc_scriptMap [=](a___b) <if> (<isNil> "_fnc_scriptMap") <then> { [[_fnc_scriptName](Magic_Variables#fnc_scriptName)] } <else> { _fnc_scriptMap [+](_) [[_fnc_scriptName](Magic_Variables#fnc_scriptName)] };
+<private> [_fnc_scriptNameParent](Magic_Variables#fnc-scriptnameparent) [=](a___b) <if> (<isNil> "_fnc_scriptName") <then> { "%1" } <else> { [_fnc_scriptName](Magic_Variables#fnc-scriptname) };
+<private> [_fnc_scriptName](Magic_Variables#fnc-scriptname) [=](a___b) "%1";
+<scriptName> [_fnc_scriptName](Magic_Variables#fnc-scriptname);
+<private> _fnc_scriptMap [=](a___b) <if> (<isNil> "_fnc_scriptMap") <then> { [[_fnc_scriptName](Magic_Variables#fnc-scriptname)] } <else> { _fnc_scriptMap [+](_) [[_fnc_scriptName](Magic_Variables#fnc-scriptname)] };
 <textLogFormat> ["%1 : %2", _fnc_scriptMap <joinString> " >> ", [_this](Magic_Variables#this)];
 
 ## See Also

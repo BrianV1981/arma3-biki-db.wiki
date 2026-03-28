@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Retard](offline_stub "User:Retard")(Redirected from [Retard's Sandbox](index "Retard's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

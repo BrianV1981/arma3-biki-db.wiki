@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Hurricane](offline_stub "User:Hurricane")(Redirected from [Hurricane's Sandbox](index "Hurricane's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
 Armed Assault: Community Configuration Project intends to allow community to contribute to the next official update for Armed Assault directly via config files fixes and tweaks.

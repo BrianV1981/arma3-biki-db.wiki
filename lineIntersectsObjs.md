@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.10") [1.10](offline_stub "Category:Introduced with Arma 3 version 1.10")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -20,8 +18,8 @@ Syntax:
 :   lineIntersectsObjs [begPos, endPos, ignoreObj1, ignoreObj2, sortByDistance, flags]
 
 Parameters:
-:   begPos: [PositionASL](Position#PositionASL "Position") - virtual line start
-:   endPos: [PositionASL](Position#PositionASL "Position") - virtual line end
+:   begPos: [PositionASL](Position#positionasl-position) - virtual line start
+:   endPos: [PositionASL](Position#positionasl-position) - virtual line end
 :   ignoreObj1: [Object](Object "Object") - (Optional) - object to ignore
 :   ignoreObj2: [Object](Object "Object") - (Optional) - object to ignore
 :   sortByDistance: [Boolean](Boolean "Boolean") - (Optional) - [true](true "true"): furthest object first, closest object last; [false](false "false"): unsorted
@@ -49,8 +47,8 @@ Syntax:
 Parameters:
 :   elementN: [Array](Array "Array") with [begPos, endPos, ignoreObj1, ignoreObj2, sortByDistance, flags]
 
-    * begPos: [PositionASL](Position#PositionASL "Position") - virtual line start
-    * endPos: [PositionASL](Position#PositionASL "Position") - virtual line end
+    * begPos: [PositionASL](Position#positionasl-position) - virtual line start
+    * endPos: [PositionASL](Position#positionasl-position) - virtual line end
     * ignoreObj1: [Object](Object "Object") - (Optional) - object to ignore
     * ignoreObj2: [Object](Object "Object") - (Optional) - object to ignore
     * sortByDistance: [Boolean](Boolean "Boolean") - (Optional) - [true](true "true"): furthest object first, closest object last; [false](false "false"): unsorted

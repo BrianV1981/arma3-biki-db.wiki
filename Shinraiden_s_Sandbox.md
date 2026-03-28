@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Shinraiden](offline_stub "User:Shinraiden")(Redirected from [Shinraiden's Sandbox](index "Shinraiden's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

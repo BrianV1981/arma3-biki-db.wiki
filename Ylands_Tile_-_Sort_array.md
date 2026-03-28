@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Sort array](index "Ylands Tile - Sort array"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Sort(Array, Compare instruction)
 
-[![YlandsTile-755.png](/wikidata/images/e/ef/YlandsTile-755.png)](offline_stub)
+[![YlandsTile-755.png](_wikidata_images_e_ef_YlandsTile-755.png)](offline_stub)
 
 ```
 sort(comparator: (objectA: T, objectB: T) => any): void;

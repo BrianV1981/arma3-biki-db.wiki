@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -10,7 +8,7 @@ Hover & click on the images for description
 
 Description:
 :   Creates new items and stores them in given container.
-    Works with [items](Arma_3__CfgWeapons_Items "Arma 3: CfgWeapons Items"), [weapons](Arma_3__CfgWeapons_Weapons "Arma 3: CfgWeapons Weapons"), [magazines](Arma_3__CfgMagazines "Arma 3: CfgMagazines"), [equipment](Arma_3__CfgWeapons_Equipment "Arma 3: CfgWeapons Equipment") and [glasses](Arma_3__Characters_And_Gear_Encoding_Guide#Facewear_configuration "Arma 3: Characters And Gear Encoding Guide") but not backpacks.
+    Works with [items](Arma_3__CfgWeapons_Items "Arma 3: CfgWeapons Items"), [weapons](Arma_3__CfgWeapons_Weapons "Arma 3: CfgWeapons Weapons"), [magazines](Arma_3__CfgMagazines "Arma 3: CfgMagazines"), [equipment](Arma_3__CfgWeapons_Equipment "Arma 3: CfgWeapons Equipment") and [glasses](Arma_3__Characters_And_Gear_Encoding_Guide#facewear-configuration-arma-3-characters-and-gear-encoding-guide) but not backpacks.
     In the latter case use [addBackpackCargo](addBackpackCargo "addBackpackCargo") instead. For the global variant, see [addItemCargoGlobal](addItemCargoGlobal "addItemCargoGlobal").
 
 Groups:

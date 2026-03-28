@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Terrains](offline_stub "Category:Arma 2: Terrains")
 
-[![](/wikidata/images/thumb/8/8a/Chernarus_flag.jpg/300px-Chernarus_flag.jpg)](offline_stub)
+[![](_wikidata_images_thumb_8_8a_Chernarus_flag.jpg_300px-Chernarus_flag.jpg)](offline_stub)
 
 Flag of Chernarus
 
@@ -71,15 +69,15 @@ By the decision of the Soviet Union's government, not only Chernogorsk, but also
 
 **Major Cities**
 
-* 1. [Chernogorsk](#Chernogorsk)
-* 2. [Electrozavodsk](#Electrozavodsk)
-* 3. [Stary Sobor](#Stary_Sobor)
-* 4. [Zelenogorsk](#Zelenogorsk)
-* 5. [Solnichniy](#Solnichniy)
-* 6. [Vybor](#Vybor)
-* 7. [Gorka](#Gorka)
-* 8. [Berezino](#Berezino)
-* 9. [Krasnostav](#Krasnostav)
+* 1. [Chernogorsk](#chernogorsk)
+* 2. [Electrozavodsk](#electrozavodsk)
+* 3. [Stary Sobor](#stary-sobor)
+* 4. [Zelenogorsk](#zelenogorsk)
+* 5. [Solnichniy](#solnichniy)
+* 6. [Vybor](#vybor)
+* 7. [Gorka](#gorka)
+* 8. [Berezino](#berezino)
+* 9. [Krasnostav](#krasnostav)
 
 ### Major cities
 

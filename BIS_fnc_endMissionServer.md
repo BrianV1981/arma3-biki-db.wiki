@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Description:
 
     ⓘ
 
-    This function is somewhat deprecated for custom endings since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") as [remote-executing](remoteExec "remoteExec") [BIS_fnc_endMission](BIS_fnc_endMission "BIS fnc endMission") allows for more options:
+    This function is somewhat deprecated for custom endings since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") as [remote-executing](remoteExec "remoteExec") [BIS_fnc_endMission](BIS_fnc_endMission "BIS fnc endMission") allows for more options:
 
     ["MyEnding", <true>, 3] <remoteExec> ["BIS_fnc_endMission", 0, <true>];
 
@@ -29,7 +27,7 @@ Syntax:
 :   endType call BIS_fnc_endMissionServer
 
 Parameters:
-:   endType: [String](String "String") - class name of ending defined in [CfgDebriefing](Description.ext#CfgDebriefing "Description.ext").  
+:   endType: [String](String "String") - class name of ending defined in [CfgDebriefing](Description.ext#cfgdebriefing-descriptionext).  
     Can be **custom** or one of dynamically calculated ones:
 
     * "EveryoneWon" - Show "MISSION COMPLETED" to everyone

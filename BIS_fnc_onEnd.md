@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -9,9 +7,9 @@ Hover & click on the images for description
 Description:
 :   Register code to be executed after mission end.
 
-    [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
-    Replaced by ["Ended" mission event handler](Arma_3__Mission_Event_Handlers#Ended "Arma 3: Mission Event Handlers").  
+    Replaced by ["Ended" mission event handler](Arma_3__Mission_Event_Handlers#ended-arma-3-mission-event-handlers).  
     This function now exists only because of backward compatibility.
 
 Execution:
@@ -46,7 +44,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   [Event Scripts](Event_Scripts "Event Scripts") [Ended Mission Event Handler](Arma_3__Mission_Event_Handlers#Ended "Arma 3: Mission Event Handlers")
+:   [Event Scripts](Event_Scripts "Event Scripts") [Ended Mission Event Handler](Arma_3__Mission_Event_Handlers#ended-arma-3-mission-event-handlers)
 
 ### Notes
 

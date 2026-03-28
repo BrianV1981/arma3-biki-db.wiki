@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 **Two pass material**
 
 First pass draws the surface, second affects Alfa and Z-buffer to keep correct visibility and shadow casting.

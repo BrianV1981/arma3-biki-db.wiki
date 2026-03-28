@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Sleep](index "Ylands Sleep"))
 
 You can sleep in the game to pass the time.

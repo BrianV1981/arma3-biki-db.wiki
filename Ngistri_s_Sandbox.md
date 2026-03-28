@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Ngistri](offline_stub "User:Ngistri")(Redirected from [Ngistri's Sandbox](index "Ngistri's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

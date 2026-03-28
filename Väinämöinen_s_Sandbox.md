@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Väinämöinen](offline_stub "User:Väinämöinen")(Redirected from [Väinämöinen's Sandbox](index "Väinämöinen's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

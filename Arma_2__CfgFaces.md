@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Reference Lists](offline_stub "Category:Arma 2: Reference Lists")
 
 Radical surgery occurred between Armed Assault and Arma 2. These notes apply to Arma 2.
@@ -7,7 +5,7 @@ Radical surgery occurred between Armed Assault and Arma 2. These notes apply to 
 Used in conjunction with [setFace](setFace "setFace"):
 
 person <setFace> "cfgFaces.ClassName"; // quotes required
-[this](Magic_Variables#this_2) <setFace> "Marylin"
+[this](Magic_Variables#this-2) <setFace> "Marylin"
 soldier1 <setFace> "Face33"
 
 A subset of 6 Camo faces are available for each of the Face01..107 faces, named "Face**00**_camo**#**, where **#** is in range 1..6 (e.g "Face**77**_camo**2**").

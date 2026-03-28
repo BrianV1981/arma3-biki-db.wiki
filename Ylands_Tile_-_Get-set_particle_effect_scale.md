@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set particle effect scale](index "Ylands Tile - Get-set particle effect scale"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Particle Scale
 
-[![YlandsTile-777-get.png](/wikidata/images/4/40/YlandsTile-777-get.png)](offline_stub)
+[![YlandsTile-777-get.png](_wikidata_images_4_40_YlandsTile-777-get.png)](offline_stub)
 
-[![YlandsTile-777-set.png](/wikidata/images/1/1a/YlandsTile-777-set.png)](offline_stub)
+[![YlandsTile-777-set.png](_wikidata_images_1_1a_YlandsTile-777-set.png)](offline_stub)
 
 ```
 get particleScale(): number;

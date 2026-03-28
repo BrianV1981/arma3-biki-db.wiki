@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Follow object](index "Ylands Tile - Follow object"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Follow(Object, Target, Target offset, Relative offset, Max speed, Acceleration, Distance to start, Distance to end)
 
-[![YlandsTile-606.png](/wikidata/images/0/08/YlandsTile-606.png)](offline_stub)
+[![YlandsTile-606.png](_wikidata_images_0_08_YlandsTile-606.png)](offline_stub)
 
 ```
 static follow(obj: YEntity | YLogic | YGroup, targetObject: YEntity | YLogic | YGroup, offset: YVector3, offsetIsRelative: boolean, maxSpeed: number, acceleration: number, distanceToStartMovement: number, distanceToEndMovement: number): void;

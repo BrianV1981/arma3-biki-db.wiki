@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![BIS fnc textTiles.gif](/wikidata/images/thumb/2/24/BIS_fnc_textTiles.gif/400px-BIS_fnc_textTiles.gif)](offline_stub)
+:   [![BIS fnc textTiles.gif](_wikidata_images_thumb_2_24_BIS_fnc_textTiles.gif_400px-BIS_fnc_textTiles.gif)](offline_stub)
 
     Shows an animated text with background tiles.
 

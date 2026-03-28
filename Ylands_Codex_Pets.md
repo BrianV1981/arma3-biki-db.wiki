@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Pets](index "Ylands Codex Pets"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

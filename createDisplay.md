@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -10,7 +8,7 @@ Description:
 :   Creates child display of given display and loads from "resourceName". The notable difference between createDisplay and [createDialog](createDialog "createDialog") is that with createDisplay the player would be able to move around while the display is shown.  
     Displays created with createDisplay or [createDialog](createDialog "createDialog") will take control of the mouse pointer and will close when user presses `Esc`.
 
-    [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
     Since Arma 3 v1.50 createDisplay returns [Display](Display "Display") and will first look in [description.ext](Description.ext "Description.ext") for resourceName config, if not found, it will then look in main config.
 
@@ -31,7 +29,7 @@ Parameters:
 :   resourceName: [String](String "String") - custom display class defined in [description.ext](Description.ext "Description.ext") or existing display class from main config
 
 Return Value:
-:   [Display](Display "Display") (since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50"), [Nothing](Nothing "Nothing") before)
+:   [Display](Display "Display") (since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50"), [Nothing](Nothing "Nothing") before)
 
 ### Examples
 
@@ -55,7 +53,7 @@ See also:
 
 [MrPineapple](offline_stub "User:MrPineapple") - [c](offline_stub "Special:Contributions/MrPineapple")
 :   Posted on Nov 15, 2014 - 13:20 (UTC)
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
     When using createDisplay instead of [createDialog](createDialog "createDialog"), all the commands for working with the controls of the display only work with the control version, not the IDC version:
 
@@ -70,7 +68,7 @@ See also:
 
 [Target_practice](offline_stub "User:Target practice (page does not exist)") - [c](offline_stub "Special:Contributions/Target practice")
 :   Posted on Jun 21, 2020 - 17:01 (UTC)
-:   Creating a display with the same parent as an existing display will destroy the latter and all of its children. However, their [onUnload](User_Interface_Event_Handlers#onUnload "User Interface Event Handlers"), [onChildDestroyed](User_Interface_Event_Handlers#onChildDestroyed "User Interface Event Handlers"), and [onDestroy](User_Interface_Event_Handlers#onDestroy "User Interface Event Handlers") event handlers will not fire.
+:   Creating a display with the same parent as an existing display will destroy the latter and all of its children. However, their [onUnload](User_Interface_Event_Handlers#onunload-user-interface-event-handlers), [onChildDestroyed](User_Interface_Event_Handlers#onchilddestroyed-user-interface-event-handlers), and [onDestroy](User_Interface_Event_Handlers#ondestroy-user-interface-event-handlers) event handlers will not fire.
 
 [7erra](offline_stub "User:7erra") - [c](offline_stub "Special:Contributions/7erra")
 :   Posted on Feb 05, 2022 - 15:47 (UTC)

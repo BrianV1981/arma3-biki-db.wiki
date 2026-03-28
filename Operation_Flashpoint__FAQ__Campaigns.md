@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoint: FAQ")
 
 ## I'm having trouble with an official campaign
@@ -37,7 +35,7 @@ There are quite a number of campaigns that are in the making at the moment but t
 
 For starters, have a go at the popular and updated [PMC Fury Campaign](http://tactical.nekromantix.com/ofp/campaign.php). Snake Man describes the PMC Fury Campaign in a nutshell as a standard infantry combat campaign. There are no saboteur or vehicle based missions. Your job is to systematically attack the enemy occupying Everon, until they are wiped out. The campaign consists of some 60 missions and cut-scenes. Wow!
 
-I'll also give mention here to the ULOTC (University of London Officer's Corps) Campaign. While currently not compiled together as an actual campaign file (the author is considering working on that), the ULOTC Campaign is a story-lined 33 single player mission pack, produced by OFP player Challenger3. Filefront is temporarily hosting the [ULOTC Campaign file](http://files.filefront.com/OFP+Mission+ULOTC+Campaign/;3242293;/fileinfo). Get it while you can! Any questions about the ULOTC Campaign should be emailed to [Challenger3](mailto:challenger3@hotmail.com?subject=About_the_ULOTC_Campaign).
+I'll also give mention here to the ULOTC (University of London Officer's Corps) Campaign. While currently not compiled together as an actual campaign file (the author is considering working on that), the ULOTC Campaign is a story-lined 33 single player mission pack, produced by OFP player Challenger3. Filefront is temporarily hosting the [ULOTC Campaign file](http://files.filefront.com/OFP+Mission+ULOTC+Campaign/;3242293;/fileinfo). Get it while you can! Any questions about the ULOTC Campaign should be emailed to [Challenger3](mailto_challenger3_hotmail.com_subject_About_the_ULOTC_Campaign).
 
 The Avon Lady has adapted Spanky-G's popular [1969 Vietnam Campaign](http://www.modify-the-game.com/OFP/OFPR_Campaign_1969VietnamV20.zip), so that it can now be played with [SEB Nam Pack 2](http://www.modify-the-game.com/OFP/sebnampack2_full.zip). Over 30 missions. What are you waiting for!!!!
 
@@ -75,7 +73,7 @@ One of OFP's built-in cheats will allow you to do this, but it can be at a price
 
 So what's the price? By using the ENDMISSION cheat, OFP will add a penalty to your stellar record. In the 1985 Cold War Crisis Campaign, this could eventually lead to your dishonorable discharge by Colonel Blake.
 
-For an alternative solution, look [here](#How_can_I_play_any_campaign_mission_in_any_order_I_want?) to see how you can play any mission within the campaign.
+For an alternative solution, look [here](#how-can-i-play-any-campaign-mission-in-any-order-i-want) to see how you can play any mission within the campaign.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Operation_Flashpoint:_FAQ:_Campaigns&oldid=340242>"
 

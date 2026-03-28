@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [trigger](index "trigger"))  
 
 Category: [Disambiguation Pages](offline_stub "Category:Disambiguation Pages")

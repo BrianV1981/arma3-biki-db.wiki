@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
 This article describes the keyboard shortcuts found in [Oxygen Light](Oxygen_Light "Oxygen Light").

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Cleanrock](offline_stub "User:Cleanrock")(Redirected from [Cleanrock's Sandbox](index "Cleanrock's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

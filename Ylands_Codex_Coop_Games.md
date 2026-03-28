@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Coop Games](index "Ylands Codex Coop Games"))
 
 ## Co-op mode

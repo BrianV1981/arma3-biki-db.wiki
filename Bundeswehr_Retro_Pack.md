@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 | Bundeswehr Retro Pack | |
 | --- | --- |
 | [Marseille77](offline_stub "User:Marseille77") | |
@@ -58,58 +56,58 @@ After Germany has lost the Second World War, the country was divided in three pa
 
 ## Gallery
 
-* [![Soldiers (1955/56)](/wikidata/images/thumb/4/4f/arma2OA_2015-02-27_11-15-11-52.jpg/120px-arma2OA_2015-02-27_11-15-11-52.jpg)](offline_stub "Soldiers (1955/56)")
+* [![Soldiers (1955/56)](_wikidata_images_thumb_4_4f_arma2OA_2015-02-27_11-15-11-52.jpg_120px-arma2OA_2015-02-27_11-15-11-52.jpg)](offline_stub "Soldiers (1955/56)")
 
   Soldiers (1955/56)
-* [![Soldiers (1959)](/wikidata/images/thumb/f/f8/germa_bw_retro_01.JPG/120px-germa_bw_retro_01.JPG)](offline_stub "Soldiers (1959)")
+* [![Soldiers (1959)](_wikidata_images_thumb_f_f8_germa_bw_retro_01.JPG_120px-germa_bw_retro_01.JPG)](offline_stub "Soldiers (1959)")
 
   Soldiers (1959)
-* [![Borgward B2000 A/O](/wikidata/images/thumb/f/f2/germa_borgward_early.jpg/120px-germa_borgward_early.jpg)](offline_stub "Borgward B2000 A/O")
+* [![Borgward B2000 A/O](_wikidata_images_thumb_f_f2_germa_borgward_early.jpg_120px-germa_borgward_early.jpg)](offline_stub "Borgward B2000 A/O")
 
   Borgward B2000 A/O
-* [![Soldier with bazooka](/wikidata/images/thumb/e/ea/germa_bw_retro_02.JPG/120px-germa_bw_retro_02.JPG)](offline_stub "Soldier with bazooka")
+* [![Soldier with bazooka](_wikidata_images_thumb_e_ea_germa_bw_retro_02.JPG_120px-germa_bw_retro_02.JPG)](offline_stub "Soldier with bazooka")
 
   Soldier with bazooka
-* [![Tank crew](/wikidata/images/thumb/b/bd/germa_bw_retro_06.jpg/120px-germa_bw_retro_06.jpg)](offline_stub "Tank crew")
+* [![Tank crew](_wikidata_images_thumb_b_bd_germa_bw_retro_06.jpg_120px-germa_bw_retro_06.jpg)](offline_stub "Tank crew")
 
   Tank crew
-* [![Soldiers (1965)](/wikidata/images/thumb/5/53/germa_bw_retro_03.jpg/120px-germa_bw_retro_03.jpg)](offline_stub "Soldiers (1965)")
+* [![Soldiers (1965)](_wikidata_images_thumb_5_53_germa_bw_retro_03.jpg_120px-germa_bw_retro_03.jpg)](offline_stub "Soldiers (1965)")
 
   Soldiers (1965)
-* [![Ford G398 SAM](/wikidata/images/thumb/4/4f/germa_bw_retro_05.jpg/120px-germa_bw_retro_05.jpg)](offline_stub "Ford G398 SAM")
+* [![Ford G398 SAM](_wikidata_images_thumb_4_4f_germa_bw_retro_05.jpg_120px-germa_bw_retro_05.jpg)](offline_stub "Ford G398 SAM")
 
   Ford G398 SAM
-* [![VW 181](/wikidata/images/thumb/6/6d/VW_181_Bundeswehr.jpeg/120px-VW_181_Bundeswehr.jpeg)](offline_stub "VW 181")
+* [![VW 181](_wikidata_images_thumb_6_6d_VW_181_Bundeswehr.jpeg_120px-VW_181_Bundeswehr.jpeg)](offline_stub "VW 181")
 
   VW 181
-* [![Magirus-Deutz Jupiter 6x6](/wikidata/images/thumb/b/b1/germa_bw_retro_khd.jpg/120px-germa_bw_retro_khd.jpg)](offline_stub "Magirus-Deutz Jupiter 6x6")
+* [![Magirus-Deutz Jupiter 6x6](_wikidata_images_thumb_b_b1_germa_bw_retro_khd.jpg_120px-germa_bw_retro_khd.jpg)](offline_stub "Magirus-Deutz Jupiter 6x6")
 
   Magirus-Deutz Jupiter 6x6
-* [![Faun F912/21](/wikidata/images/thumb/2/25/Faun_F912_21_Bundeswehr.jpeg/120px-Faun_F912_21_Bundeswehr.jpeg)](offline_stub "Faun F912/21")
+* [![Faun F912/21](_wikidata_images_thumb_2_25_Faun_F912_21_Bundeswehr.jpeg_120px-Faun_F912_21_Bundeswehr.jpeg)](offline_stub "Faun F912/21")
 
   Faun F912/21
-* [![MAN 630L2A with G.91](/wikidata/images/thumb/4/46/MAN_Emma_Truck_with_G91.jpeg/120px-MAN_Emma_Truck_with_G91.jpeg)](offline_stub "MAN 630L2A with G.91")
+* [![MAN 630L2A with G.91](_wikidata_images_thumb_4_46_MAN_Emma_Truck_with_G91.jpeg_120px-MAN_Emma_Truck_with_G91.jpeg)](offline_stub "MAN 630L2A with G.91")
 
   MAN 630L2A with G.91
-* [![Faun L908](/wikidata/images/thumb/e/e1/Faun_L908_Truck.jpg/120px-Faun_L908_Truck.jpg)](offline_stub "Faun L908")
+* [![Faun L908](_wikidata_images_thumb_e_e1_Faun_L908_Truck.jpg_120px-Faun_L908_Truck.jpg)](offline_stub "Faun L908")
 
   Faun L908
-* [![Hotchkiss ammo carrier](/wikidata/images/thumb/c/c5/Hotchkiss_carrier_Bundeswehr.jpg/120px-Hotchkiss_carrier_Bundeswehr.jpg)](offline_stub "Hotchkiss ammo carrier")
+* [![Hotchkiss ammo carrier](_wikidata_images_thumb_c_c5_Hotchkiss_carrier_Bundeswehr.jpg_120px-Hotchkiss_carrier_Bundeswehr.jpg)](offline_stub "Hotchkiss ammo carrier")
 
   Hotchkiss ammo carrier
-* [![SPz 11-2](/wikidata/images/thumb/a/a0/SPz_11_2_Bundeswehr.jpeg/120px-SPz_11_2_Bundeswehr.jpeg)](offline_stub "SPz 11-2")
+* [![SPz 11-2](_wikidata_images_thumb_a_a0_SPz_11_2_Bundeswehr.jpeg_120px-SPz_11_2_Bundeswehr.jpeg)](offline_stub "SPz 11-2")
 
   SPz 11-2
-* [![Luchs A1](/wikidata/images/thumb/4/42/Luchs_A1_Bundeswehr.jpeg/120px-Luchs_A1_Bundeswehr.jpeg)](offline_stub "Luchs A1")
+* [![Luchs A1](_wikidata_images_thumb_4_42_Luchs_A1_Bundeswehr.jpeg_120px-Luchs_A1_Bundeswehr.jpeg)](offline_stub "Luchs A1")
 
   Luchs A1
-* [![G.91G](/wikidata/images/thumb/c/c2/germa_fiat_g_91.jpg/120px-germa_fiat_g_91.jpg)](offline_stub "G.91G")
+* [![G.91G](_wikidata_images_thumb_c_c2_germa_fiat_g_91.jpg_120px-germa_fiat_g_91.jpg)](offline_stub "G.91G")
 
   G.91G
-* [![M48A2C](/wikidata/images/thumb/6/6c/KPz_M48A2C_ArmA2.jpg/120px-KPz_M48A2C_ArmA2.jpg)](offline_stub "M48A2C")
+* [![M48A2C](_wikidata_images_thumb_6_6c_KPz_M48A2C_ArmA2.jpg_120px-KPz_M48A2C_ArmA2.jpg)](offline_stub "M48A2C")
 
   M48A2C
-* [![M42 Duster](/wikidata/images/thumb/2/20/BW_Retro_M42_ArmA2.jpeg/120px-BW_Retro_M42_ArmA2.jpeg)](offline_stub "M42 Duster")
+* [![M42 Duster](_wikidata_images_thumb_2_20_BW_Retro_M42_ArmA2.jpeg_120px-BW_Retro_M42_ArmA2.jpeg)](offline_stub "M42 Duster")
 
   M42 Duster
 

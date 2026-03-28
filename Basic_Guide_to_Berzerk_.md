@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Multiplayer Hints and Tips](offline_stub "Category:Multiplayer Hints and Tips")
 
 Berzerk! is a user made game form, often found on public servers. It is the closest Arma 2 game form to Battle Field.

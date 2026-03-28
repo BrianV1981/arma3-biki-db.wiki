@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -21,7 +19,7 @@ Syntax:
 
 Parameters:
 :   keyName: [String](String "String") - action key name; see [inputAction/actions](inputAction_actions "inputAction/actions")
-:   event: [String](String "String") - event name - see [UserAction Event Handlers](Arma_3__Event_Handlers#UserAction_Event_Handlers "Arma 3: Event Handlers"). Can be one of:
+:   event: [String](String "String") - event name - see [UserAction Event Handlers](Arma_3__Event_Handlers#useraction-event-handlers-arma-3-event-handlers). Can be one of:
 
     * "Activate"
     * "Deactivate"
@@ -39,7 +37,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [addUserActionEventHandler](addUserActionEventHandler "addUserActionEventHandler") [removeAllUserActionEventHandlers](removeAllUserActionEventHandlers "removeAllUserActionEventHandlers") [UserAction Event Handlers](Arma_3__Event_Handlers#UserAction_Event_Handlers "Arma 3: Event Handlers")
+:   [addUserActionEventHandler](addUserActionEventHandler "addUserActionEventHandler") [removeAllUserActionEventHandlers](removeAllUserActionEventHandlers "removeAllUserActionEventHandlers") [UserAction Event Handlers](Arma_3__Event_Handlers#useraction-event-handlers-arma-3-event-handlers)
 
 ### Notes
 

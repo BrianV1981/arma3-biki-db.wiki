@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Klamacz](offline_stub "User:Klamacz")(Redirected from [Klamacz's Sandbox](index "Klamacz's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

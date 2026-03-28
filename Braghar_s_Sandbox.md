@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Braghar](offline_stub "User:Braghar")(Redirected from [Braghar's Sandbox](index "Braghar's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

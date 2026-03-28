@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -15,13 +13,13 @@ Description:
 
     * Works for both AI and player entities
     * AI unit gets back in - unless is under player command or combined with other sqf commands ([orderGetIn](orderGetIn "orderGetIn") false, [allowGetIn](allowGetIn "allowGetIn") false or [leaveVehicle](leaveVehicle "leaveVehicle"))
-    * Ignores vehicle's lock state - unlike [action "Eject"](Arma_3__Actions#Eject "Arma 3: Actions") and [moveOut](moveOut "moveOut")
-    * AI waits for execution until vehicle has stopped/is no longer flying (unclear if any timeout exists for order to be discarded) - unlike [action "Eject"](Arma_3__Actions#Eject "Arma 3: Actions") and [moveOut](moveOut "moveOut")
-    * Plays the vehicle's position's get out animation (same as [action "Eject"](Arma_3__Actions#Eject "Arma 3: Actions")) - unlike [moveOut](moveOut "moveOut")
-    * When execute for multiple units, it waits till the action is completed, before the next to take his turn (same as [action "Eject"](Arma_3__Actions#Eject "Arma 3: Actions")) - unlike [moveOut](moveOut "moveOut")
+    * Ignores vehicle's lock state - unlike [action "Eject"](Arma_3__Actions#eject-arma-3-actions) and [moveOut](moveOut "moveOut")
+    * AI waits for execution until vehicle has stopped/is no longer flying (unclear if any timeout exists for order to be discarded) - unlike [action "Eject"](Arma_3__Actions#eject-arma-3-actions) and [moveOut](moveOut "moveOut")
+    * Plays the vehicle's position's get out animation (same as [action "Eject"](Arma_3__Actions#eject-arma-3-actions)) - unlike [moveOut](moveOut "moveOut")
+    * When execute for multiple units, it waits till the action is completed, before the next to take his turn (same as [action "Eject"](Arma_3__Actions#eject-arma-3-actions)) - unlike [moveOut](moveOut "moveOut")
     * AI gets back into formation afterwards
-    * Works only on alive units - unlike [action "Eject"](Arma_3__Actions#Eject "Arma 3: Actions") (one after another) or [moveOut](moveOut "moveOut") (instantly)
-    * Does not work on [unconscious](setUnconscious "setUnconscious") units - unless the AI is under player command. Unlike [moveOut](moveOut "moveOut") or [action "Eject"](Arma_3__Actions#Eject "Arma 3: Actions") (but one after another)
+    * Works only on alive units - unlike [action "Eject"](Arma_3__Actions#eject-arma-3-actions) (one after another) or [moveOut](moveOut "moveOut") (instantly)
+    * Does not work on [unconscious](setUnconscious "setUnconscious") units - unless the AI is under player command. Unlike [moveOut](moveOut "moveOut") or [action "Eject"](Arma_3__Actions#eject-arma-3-actions) (but one after another)
 
 Multiplayer:
 :   This command is only effective when used on local units. When used on a remote unit, this command will create radio dialogue on the machine the unit is local to, but the unit will not leave the vehicle.

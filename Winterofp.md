@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
-[![winterofp banner.gif](/wikidata/images/6/65/winterofp_banner.gif)](offline_stub)
+[![winterofp banner.gif](_wikidata_images_6_65_winterofp_banner.gif)](offline_stub)
 
 ## Introduction
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
 The **OGV** format is a video format that is playable in Arma 2: Operation Arrowhead and Arma 3 (through e.g [BIS_fnc_playVideo](BIS_fnc_playVideo "BIS fnc playVideo")).

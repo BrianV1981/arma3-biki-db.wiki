@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get length path](index "Ylands Tile - Get length path"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Length
 
-[![YlandsTile-774-get.png](/wikidata/images/0/0c/YlandsTile-774-get.png)](offline_stub)
+[![YlandsTile-774-get.png](_wikidata_images_0_0c_YlandsTile-774-get.png)](offline_stub)
 
 ```
 get length(): number;

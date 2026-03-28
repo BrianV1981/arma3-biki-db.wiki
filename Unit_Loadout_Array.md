@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arrays](offline_stub "Category:Arrays")
 
 | Index | Element | Description |

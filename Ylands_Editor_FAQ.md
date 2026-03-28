@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Editor FAQ](index "Ylands Editor FAQ"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")

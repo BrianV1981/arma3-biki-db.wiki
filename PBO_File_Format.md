@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
 [![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
@@ -33,7 +31,7 @@ See [Generic FileFormat Data Types](Generic_FileFormat_Data_Types "Generic FileF
 In addition to simply packaging all files and folders in a tree into a single file, some, all, or none of the files within can be compressed using Apple's method of LZSS compression.
 Which type of files are compressed is *entirely* optional. Ones that won't benefit normally are not and some files in the Arma engines cannot be because bis forgot they had this code.
 The intent behind compression **was** for internet use and, in the 'good old days', simply to reduce hard disk storage requirements.
-The *actual* use of compression is becoming less 'popular' as it does represent a small load on the engine. Operation Flashpoint: Elite cannot work with *compressed .pbo* files - see [Elite PBOs](#Operation_Flashpoint:_Elite_PBO).
+The *actual* use of compression is becoming less 'popular' as it does represent a small load on the engine. Operation Flashpoint: Elite cannot work with *compressed .pbo* files - see [Elite PBOs](#operation-flashpoint-elite-pbo).
 
 ### PboTypes
 

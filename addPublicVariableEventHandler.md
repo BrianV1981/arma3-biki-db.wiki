@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.09") [1.09](offline_stub "Category:Introduced with Armed Assault version 1.09")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -25,7 +23,7 @@ Description:
 Problems:
 :   ⚠
 
-    The [Alternative Syntax](#Alternative_Syntax) does not work as intended.
+    The [Alternative Syntax](#alternative-syntax) does not work as intended.
 
 Groups:
 :   [Broken Commands](offline_stub "Category:Command Group: Broken Commands")[Event Handlers](offline_stub "Category:Command Group: Event Handlers")[Multiplayer](offline_stub "Category:Command Group: Multiplayer")[Variables](offline_stub "Category:Command Group: Variables")
@@ -41,7 +39,7 @@ Parameters:
 
     * varName: [String](String "String") - broadcast variable name (same variable name EH is attached to)
     * value: [Anything](Anything "Anything") - broadcast variable value
-    * target: [Object](Object "Object") or [Group](Group "Group") - target the variable got set on with [setVariable](setVariable "setVariable") (see [Alternative Syntax](#Alternative_Syntax))
+    * target: [Object](Object "Object") or [Group](Group "Group") - target the variable got set on with [setVariable](setVariable "setVariable") (see [Alternative Syntax](#alternative-syntax))
 
 Return Value:
 :   [Nothing](Nothing "Nothing")
@@ -104,7 +102,7 @@ See also:
 
 [Killzone_Kid](offline_stub "User:Killzone Kid") - [c](offline_stub "Special:Contributions/Killzone Kid")
 :   Posted on Feb 27, 2014 - 08:40 (UTC)
-:   [MulleDK13](offline_stub "User:MulleDK13")'s note above needs some clarification. You don't "must" use postInit and you absolutely can use preInit function to initialise addPublicVariableEventHandler if you start [scheduled](Scheduler#Scheduled_Environment "Scheduler") script from it.  
+:   [MulleDK13](offline_stub "User:MulleDK13")'s note above needs some clarification. You don't "must" use postInit and you absolutely can use preInit function to initialise addPublicVariableEventHandler if you start [scheduled](Scheduler#scheduled-environment-scheduler) script from it.  
 
     // script with preInit = 1; in CfgFunctions
     0 <spawn> {

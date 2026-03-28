@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Immunity type literal](index "Ylands Tile - Immunity type literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Immunity Literal
 
-[![YlandsTile-482.png](/wikidata/images/c/c9/YlandsTile-482.png)](offline_stub)
+[![YlandsTile-482.png](_wikidata_images_c_c9_YlandsTile-482.png)](offline_stub)
 
 ### Availability
 

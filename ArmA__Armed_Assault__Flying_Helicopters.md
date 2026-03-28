@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Tips](offline_stub "Category:ArmA: Armed Assault: Tips")
 
 Since the flight model of helicopters in ArmA is a bit more demanding than it used to be in OFP, here are some tips for beginners and experts on how to control them efficiently.
@@ -20,7 +18,7 @@ Rudder controls the power applied to the tail rotor or the differential of power
 
 Typically, the controls in a chopper are found like shown in the picture below :
 
-[![Helicopter-controls.jpg](/wikidata/images/3/39/Helicopter-controls.jpg)](offline_stub)
+[![Helicopter-controls.jpg](_wikidata_images_3_39_Helicopter-controls.jpg)](offline_stub)
 
 ## Flight Model
 

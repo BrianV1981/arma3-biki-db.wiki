@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Zone](index "Ylands Zone"))  
 
 Category: [Game Logic Type](offline_stub "Category:Game Logic Type")

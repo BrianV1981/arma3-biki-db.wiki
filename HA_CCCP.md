@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 *HA CCCP*
 
 | HA[CCCP]  [Our-Army logo.png](offline_stub) |
@@ -41,14 +39,14 @@ HA [CCCP] consists of various structural elements that serve to fulfill various 
 
 ## Successes(Awards)
 
-[![Bl2007cup.gif](/wikidata/images/a/a6/Bl2007cup.gif)](offline_stub)
+[![Bl2007cup.gif](_wikidata_images_a_a6_Bl2007cup.gif)](offline_stub)
 
-[![Bl2007playoffs.gif](/wikidata/images/4/44/Bl2007playoffs.gif)](offline_stub)
+[![Bl2007playoffs.gif](_wikidata_images_4_44_Bl2007playoffs.gif)](offline_stub)
 
-[![Eclfirstfight2007.gif](/wikidata/images/1/14/Eclfirstfight2007.gif)](offline_stub)
+[![Eclfirstfight2007.gif](_wikidata_images_1_14_Eclfirstfight2007.gif)](offline_stub)
 
-[![DCIITrophy.gif](/wikidata/images/a/a2/DCIITrophy.gif)](offline_stub)
+[![DCIITrophy.gif](_wikidata_images_a_a2_DCIITrophy.gif)](offline_stub)
 
-[![AL2010.gif](/wikidata/images/1/12/AL2010.gif)](offline_stub)
+[![AL2010.gif](_wikidata_images_1_12_AL2010.gif)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=HA_CCCP&oldid=363392>"

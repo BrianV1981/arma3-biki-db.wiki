@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Elej](offline_stub "User:Elej")(Redirected from [Elej's Sandbox](index "Elej's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

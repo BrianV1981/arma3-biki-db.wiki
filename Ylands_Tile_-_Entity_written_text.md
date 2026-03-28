@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity written text](index "Ylands Tile - Entity written text"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Written Text(Entity, Value)
 
-[![YlandsTile-1077.png](/wikidata/images/7/72/YlandsTile-1077.png)](offline_stub)
+[![YlandsTile-1077.png](_wikidata_images_7_72_YlandsTile-1077.png)](offline_stub)
 
 ```
 static setWrittenText(target: YEntity, value: string): void;

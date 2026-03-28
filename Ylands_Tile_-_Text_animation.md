@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Text animation](index "Ylands Tile - Text animation"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Text Animation Literal
 
-[![YlandsTile-793.png](/wikidata/images/9/96/YlandsTile-793.png)](offline_stub)
+[![YlandsTile-793.png](_wikidata_images_9_96_YlandsTile-793.png)](offline_stub)
 
 ### Availability
 

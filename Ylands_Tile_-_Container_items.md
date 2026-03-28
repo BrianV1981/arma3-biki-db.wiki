@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Container items](index "Ylands Tile - Container items"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Container Items(Entity)
 
-[![YlandsTile-1045.png](/wikidata/images/c/cd/YlandsTile-1045.png)](offline_stub)
+[![YlandsTile-1045.png](_wikidata_images_c_cd_YlandsTile-1045.png)](offline_stub)
 
 ```
 static getItems(target: YEntity): YEntity[];

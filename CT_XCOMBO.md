@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -17,7 +15,7 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 Sideways [CT_COMBO](CT_COMBO "CT COMBO").
 
-* [![A CT_XCOMBO control.](/wikidata/images/thumb/4/4d/WuChaoRen004.png/240px-WuChaoRen004.png)](offline_stub "A CT_XCOMBO control.")
+* [![A CT_XCOMBO control.](_wikidata_images_thumb_4_4d_WuChaoRen004.png_240px-WuChaoRen004.png)](offline_stub "A CT_XCOMBO control.")
 
   A CT_XCOMBO control.
 
@@ -29,14 +27,14 @@ Sideways [CT_COMBO](CT_COMBO "CT COMBO").
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [Events: Listbox](User_Interface_Event_Handlers#Listbox_events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [Events: Listbox](User_Interface_Event_Handlers#listbox-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -218,7 +216,7 @@ class Title
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Bohemia Interactive Community:Policies](offline_stub "Category:Bohemia Interactive Community:Policies")
 
 The below text is a formatted version of the original text. Show original text

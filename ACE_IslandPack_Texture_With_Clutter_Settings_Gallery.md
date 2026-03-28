@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## ARMA_PISEK
 
 <http://public.acemod.net/download/aceip/ACEIP_Texture_Settings_Gallery/ACEIP_Texture_Setting_ARMA_PISEK_Clutter.jpg>

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Damage type literal](index "Ylands Tile - Damage type literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Damage Type Literal
 
-[![YlandsTile-127.png](/wikidata/images/6/69/YlandsTile-127.png)](offline_stub)
+[![YlandsTile-127.png](_wikidata_images_6_69_YlandsTile-127.png)](offline_stub)
 
 ### Availability
 

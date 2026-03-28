@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 The Splendid Animation Viewer lets you preview animations ingame. You can use some of the commands listed [here](offline_stub "Category:Command Group: Animations") to animate the character.
 
 ## Interface
 
-[![](/wikidata/images/thumb/5/51/Splendid_Animation_Viewer.png/300px-Splendid_Animation_Viewer.png)](offline_stub)
+[![](_wikidata_images_thumb_5_51_Splendid_Animation_Viewer.png_300px-Splendid_Animation_Viewer.png)](offline_stub)
 
 The interface of the Splendid Animation Viewer.
 
@@ -16,7 +14,7 @@ With the first combobox you can change which character to view. The list of unit
 
 ### A, P, M, S and W Comboboxes
 
-These comboboxes act as a filter for animations. Every animation is categorised by its name. The meaning of the name is explained on [this page](CfgMoves_Config_Reference#Namespace_of_anim_classes_and_files "CfgMoves Config Reference").
+These comboboxes act as a filter for animations. Every animation is categorised by its name. The meaning of the name is explained on [this page](CfgMoves_Config_Reference#namespace-of-anim-classes-and-files-cfgmoves-config-reference).
 
 ### Listbox
 

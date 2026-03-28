@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Public Data](offline_stub "Category:Public Data")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 ## Description

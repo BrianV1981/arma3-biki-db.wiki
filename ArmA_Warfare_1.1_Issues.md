@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA Warfare/1.1/Issues](index "ArmA Warfare/1.1/Issues"))
 
 <<[ArmA Warfare/1.1](ArmA_Warfare_1.1 "ArmA Warfare/1.1")
@@ -183,7 +181,7 @@ There's always room for more "versions" of CTI. I'd say give MM two weeks well d
 ## Maximum number of Barracks and Light veh Fact.
 
 * 5 total
-* Build strategies here for this, [this](ArmA_Warfare_1.1_Issues#Maximum_number_of_dock.2C_Heavy_veh_and_Air_Fact "ArmA Warfare/1.1/Issues") and [this](ArmA_Warfare_1.1_Issues#Maximum_number_of_Radar_towers.2C_Helipad.2C_Command_bunker "ArmA Warfare/1.1/Issues") point
+* Build strategies here for this, [this](ArmA_Warfare_1.1_Issues#maximum-number-of-dock2c-heavy-veh-and-air-fact-arma-warfare11issues) and [this](ArmA_Warfare_1.1_Issues#maximum-number-of-radar-towers2c-helipad2c-command-bunker-arma-warfare11issues) point
 
 ## Maximum number of dock, Heavy veh and Air Fact
 

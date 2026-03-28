@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 
 Defilade occurs when natural terrain or artificial objects prevent fire being placed on a position or unit.
@@ -10,7 +8,7 @@ From the french défiler - to scroll.
 
 ## Explanation
 
-In its most basic form defilade is cover. [Cover is not the same as concealment.](Arma_2__Hints_and_Tips#The_difference_between_cover_and_concealment "Arma 2: Hints and Tips")
+In its most basic form defilade is cover. [Cover is not the same as concealment.](Arma_2__Hints_and_Tips#the-difference-between-cover-and-concealment-arma-2-hints-and-tips)
 
 ### Basic Forms
 

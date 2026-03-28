@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Weather definition literal](index "Ylands Tile - Weather definition literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Weather Definition Literal
 
-[![YlandsTile-109.png](/wikidata/images/d/d6/YlandsTile-109.png)](offline_stub)
+[![YlandsTile-109.png](_wikidata_images_d_d6_YlandsTile-109.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 <<[ArmA Warfare](offline_stub "ArmA Warfare (page does not exist)")
 
 ARMA WARFARE 1.1 BETA README

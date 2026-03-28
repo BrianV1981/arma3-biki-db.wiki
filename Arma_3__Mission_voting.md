@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: Mission voting](index "Arma 3: Mission voting"))  
 
 Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")

@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Sets the object position above sea surface. The pos array uses the [PositionASLW](Position#PositionASLW "Position") format.
+:   Sets the object position above sea surface. The pos array uses the [PositionASLW](Position#positionaslw-position) format.
 
 Groups:
 :   [Positions](offline_stub "Category:Command Group: Positions")
@@ -21,7 +19,7 @@ Syntax:
 
 Parameters:
 :   obj: [Object](Object "Object")
-:   pos: [PositionASLW](Position#PositionASLW "Position")
+:   pos: [PositionASLW](Position#positionaslw-position)
 
 Return Value:
 :   [Nothing](Nothing "Nothing")

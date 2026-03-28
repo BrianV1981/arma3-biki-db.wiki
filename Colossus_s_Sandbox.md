@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Colossus](offline_stub "User:Colossus")(Redirected from [Colossus's Sandbox](index "Colossus's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

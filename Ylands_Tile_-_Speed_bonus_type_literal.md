@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Speed bonus type literal](index "Ylands Tile - Speed bonus type literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Movement Bonus Type Literal
 
-[![YlandsTile-318.png](/wikidata/images/8/8f/YlandsTile-318.png)](offline_stub)
+[![YlandsTile-318.png](_wikidata_images_8_8f_YlandsTile-318.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [CfgIdentities](offline_stub "Category:CfgIdentities")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
 
 ## Faces

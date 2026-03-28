@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Spoiler Warning
 
 **The following text contains game spoilers such as story details or mission walkthroughs. Read at your own risk!**

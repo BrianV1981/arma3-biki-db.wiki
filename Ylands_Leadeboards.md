@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Leadeboards](index "Ylands Leadeboards"))  
 
 Category: [Script: How To](offline_stub "Category:Script: How To")
@@ -24,7 +22,7 @@ Category: [Script: How To](offline_stub "Category:Script: How To")
   + New variable is **committed** to Game storage right after variable settings are **confirmed**.
   + Once committed, storage variables **cannot be deleted**, only marked as "obsolete" (to assure continuous game compatibility).
 
-* [![Game storage](/wikidata/images/thumb/0/01/Ylands-Editor-leaderboard_1.png/120px-Ylands-Editor-leaderboard_1.png)](offline_stub "Game storage")
+* [![Game storage](_wikidata_images_thumb_0_01_Ylands-Editor-leaderboard_1.png_120px-Ylands-Editor-leaderboard_1.png)](offline_stub "Game storage")
 
   Game storage
 
@@ -64,7 +62,7 @@ Once a score is committed to the database, it is possible to query for player sc
   + If there are **no** valid leaderboard **entries**, both instructions will return [**null**](Ylands_Tile_-_Null_literal "Ylands:Tile - Null literal") object.
   + **Lowest** leaderboard rank is **1**, which applies **also** for **segment** query.
 
-* [![Example](/wikidata/images/thumb/e/e4/Ylands-Editor-leaderboard_2.png/120px-Ylands-Editor-leaderboard_2.png)](offline_stub "Example")
+* [![Example](_wikidata_images_thumb_e_e4_Ylands-Editor-leaderboard_2.png_120px-Ylands-Editor-leaderboard_2.png)](offline_stub "Example")
 
   Example
 

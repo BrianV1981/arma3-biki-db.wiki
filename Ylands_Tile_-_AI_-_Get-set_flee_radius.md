@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - AI - Get-set flee radius](index "Ylands Tile - AI - Get-set flee radius"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Flee Radius
 
-[![YlandsTile-744-get.png](/wikidata/images/0/09/YlandsTile-744-get.png)](offline_stub)
+[![YlandsTile-744-get.png](_wikidata_images_0_09_YlandsTile-744-get.png)](offline_stub)
 
-[![YlandsTile-744-set.png](/wikidata/images/1/19/YlandsTile-744-set.png)](offline_stub)
+[![YlandsTile-744-set.png](_wikidata_images_1_19_YlandsTile-744-set.png)](offline_stub)
 
 ```
 get fleeRadius(): number;

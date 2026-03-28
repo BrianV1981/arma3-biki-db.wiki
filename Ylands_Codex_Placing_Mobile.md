@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Placing Mobile](index "Ylands Codex Placing Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

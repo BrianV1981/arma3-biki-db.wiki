@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Enable-disable widget](index "Ylands Tile - Enable-disable widget"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

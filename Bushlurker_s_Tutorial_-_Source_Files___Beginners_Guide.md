@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma: Tutorials](offline_stub "Category:Arma: Tutorials")
 
 This guide is primarily designed to accompany the Bush's Geotypical Microterrains series of source files packages. As such, it is not really a complete, from-scratch, teach-you-everything-you'll-ever-need-to-know-about-terrainmaking tutorial. However, there is a pretty comprehensive "beginners" section which, after some initial install and setup instructions, directs you to Sgt Ace's Tutorial - thereafter, the rest of this guide is more like a mechanics manual - the simple mechanics of getting basic terrain structures working and in-game are discussed in some detail... the files you need, what they are, what they do and where to put them.

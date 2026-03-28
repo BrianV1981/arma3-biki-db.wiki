@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Sahrani Counts a total of 41 Towns/Cities. 18 on the northern part of the island, 22 on the southern part of the island and Carazol which is Central. There are also numerous inabited [islands](Sahrani_Islands_list "Sahrani Islands list") and rocky outcrops off the coast of Sahrani.
 
 List of Towns/Cities

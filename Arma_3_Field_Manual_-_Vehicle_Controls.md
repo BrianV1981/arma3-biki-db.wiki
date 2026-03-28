@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Field Manual - Vehicle Controls](index "Arma 3 Field Manual - Vehicle Controls"))  
 
 Categories: [Arma 3: Field Manual](offline_stub "Category:Arma 3: Field Manual")[Arma 3: Controls](offline_stub "Category:Arma 3: Controls")
@@ -47,7 +45,7 @@ In ground vehicles
 
 To enter a vehicle:
 
-* Point the cursor at it until the icon [![a3 fm getindriver.png](/wikidata/images/thumb/9/95/a3_fm_getindriver.png/24px-a3_fm_getindriver.png)](offline_stub) appears.
+* Point the cursor at it until the icon [![a3 fm getindriver.png](_wikidata_images_thumb_9_95_a3_fm_getindriver.png_24px-a3_fm_getindriver.png)](offline_stub) appears.
 * Use default action **[Space]**.
 
 Alternatively:
@@ -57,14 +55,14 @@ Alternatively:
 
 You will be given a seat associated with a role in the vehicle. For example enter as a driver to drive, enter as a gunner to shoot. Certain roles might not be available for some vehicles.
 
-*Different roles in a vehicle have a different action icon indicating the default action [![a3 fm getindriver.png](/wikidata/images/thumb/9/95/a3_fm_getindriver.png/24px-a3_fm_getindriver.png)](offline_stub) [![a3 fm getincargo.png](/wikidata/images/thumb/1/14/a3_fm_getincargo.png/24px-a3_fm_getincargo.png)](offline_stub) [![a3 fm getincommander.png](/wikidata/images/thumb/4/47/a3_fm_getincommander.png/24px-a3_fm_getincommander.png)](offline_stub) [![a3 fm getingunner.png](/wikidata/images/thumb/1/19/a3_fm_getingunner.png/24px-a3_fm_getingunner.png)](offline_stub). Use them to quickly determine the role you are taking by entering the vehicle.*
+*Different roles in a vehicle have a different action icon indicating the default action [![a3 fm getindriver.png](_wikidata_images_thumb_9_95_a3_fm_getindriver.png_24px-a3_fm_getindriver.png)](offline_stub) [![a3 fm getincargo.png](_wikidata_images_thumb_1_14_a3_fm_getincargo.png_24px-a3_fm_getincargo.png)](offline_stub) [![a3 fm getincommander.png](_wikidata_images_thumb_4_47_a3_fm_getincommander.png_24px-a3_fm_getincommander.png)](offline_stub) [![a3 fm getingunner.png](_wikidata_images_thumb_1_19_a3_fm_getingunner.png_24px-a3_fm_getingunner.png)](offline_stub). Use them to quickly determine the role you are taking by entering the vehicle.*
 
 ### Get out or Eject
 
 There are two ways to exit a vehicle, both accessible from the action menu.
 
-* **Get out** [![a3 fm getout.png](/wikidata/images/thumb/4/47/a3_fm_getout.png/24px-a3_fm_getout.png)](offline_stub) stands for a proper exit, when the vehicle is at a full stop and it is safe to get out.
-* **Eject** [![a3 fm eject.png](/wikidata/images/thumb/a/a5/a3_fm_eject.png/24px-a3_fm_eject.png)](offline_stub) can be used to exit anytime, including when moving or in the air. Obviously, **Eject** might come with some situational consequences.
+* **Get out** [![a3 fm getout.png](_wikidata_images_thumb_4_47_a3_fm_getout.png_24px-a3_fm_getout.png)](offline_stub) stands for a proper exit, when the vehicle is at a full stop and it is safe to get out.
+* **Eject** [![a3 fm eject.png](_wikidata_images_thumb_a_a5_a3_fm_eject.png_24px-a3_fm_eject.png)](offline_stub) can be used to exit anytime, including when moving or in the air. Obviously, **Eject** might come with some situational consequences.
 
 *Like falling from the plane without a parachute.*
 
@@ -87,11 +85,11 @@ Most vehicles contain a top-down radar, which provides information on the orient
 * The relative heading of the turret is displayed with a light cone.
 
 Targets are marked as colored icons.   
-Red [![a3 fm targetTexture enemy.png](/wikidata/images/thumb/8/8d/a3_fm_targetTexture_enemy.png/24px-a3_fm_targetTexture_enemy.png)](offline_stub) – enemy  
-Green [![a3 fm targetTexture ally.png](/wikidata/images/thumb/e/e2/a3_fm_targetTexture_ally.png/24px-a3_fm_targetTexture_ally.png)](offline_stub) – ally  
-Grey [![a3 fm targetTexture unknown.png](/wikidata/images/thumb/9/9e/a3_fm_targetTexture_unknown.png/24px-a3_fm_targetTexture_unknown.png)](offline_stub) – unknown  
-Square [![a3 fm targetTexture.png](/wikidata/images/thumb/a/ae/a3_fm_targetTexture.png/24px-a3_fm_targetTexture.png)](offline_stub) – ground  
-Triangle [![a3 fm targetAirTexture.png](/wikidata/images/thumb/e/e2/a3_fm_targetAirTexture.png/24px-a3_fm_targetAirTexture.png)](offline_stub) – air
+Red [![a3 fm targetTexture enemy.png](_wikidata_images_thumb_8_8d_a3_fm_targetTexture_enemy.png_24px-a3_fm_targetTexture_enemy.png)](offline_stub) – enemy  
+Green [![a3 fm targetTexture ally.png](_wikidata_images_thumb_e_e2_a3_fm_targetTexture_ally.png_24px-a3_fm_targetTexture_ally.png)](offline_stub) – ally  
+Grey [![a3 fm targetTexture unknown.png](_wikidata_images_thumb_9_9e_a3_fm_targetTexture_unknown.png_24px-a3_fm_targetTexture_unknown.png)](offline_stub) – unknown  
+Square [![a3 fm targetTexture.png](_wikidata_images_thumb_a_ae_a3_fm_targetTexture.png_24px-a3_fm_targetTexture.png)](offline_stub) – ground  
+Triangle [![a3 fm targetAirTexture.png](_wikidata_images_thumb_e_e2_a3_fm_targetAirTexture.png_24px-a3_fm_targetAirTexture.png)](offline_stub) – air
 
 ### Switching Seats
 
@@ -116,7 +114,7 @@ Usually you can choose from driver, commander and gunner. When in a vehicle, rem
 
 ### Guided Missiles
 
-Guided missiles are only useful when a target is locked. As a gunner, point at the target and press **[T]** to lock the target. Normal targets have a square sign [![a3 fm known target.png](/wikidata/images/thumb/6/65/a3_fm_known_target.png/24px-a3_fm_known_target.png)](offline_stub), the locked target has an additional diamond mark [![a3 fm lock target.png](/wikidata/images/thumb/4/44/a3_fm_lock_target.png/24px-a3_fm_lock_target.png)](offline_stub). To switch to the next target, press **[R]**.
+Guided missiles are only useful when a target is locked. As a gunner, point at the target and press **[T]** to lock the target. Normal targets have a square sign [![a3 fm known target.png](_wikidata_images_thumb_6_65_a3_fm_known_target.png_24px-a3_fm_known_target.png)](offline_stub), the locked target has an additional diamond mark [![a3 fm lock target.png](_wikidata_images_thumb_4_44_a3_fm_lock_target.png_24px-a3_fm_lock_target.png)](offline_stub). To switch to the next target, press **[R]**.
 
 *Guided missiles are best fired from a distance. Flying over the target is not necessary.*
 
@@ -129,7 +127,7 @@ Some vehicles come with different ammunition types for varying uses. To change t
 
 ### Vehicle Info
 
-In the top left corner is the vehicle info panel. It displays the name of the vehicle, damage indications [![a3 fm eng.png](/wikidata/images/thumb/8/88/a3_fm_eng.png/24px-a3_fm_eng.png)](offline_stub) [![a3 fm hull.png](/wikidata/images/thumb/e/ef/a3_fm_hull.png/24px-a3_fm_hull.png)](offline_stub) [![a3 fm whl.png](/wikidata/images/thumb/b/be/a3_fm_whl.png/24px-a3_fm_whl.png)](offline_stub), fuel bar and current speed, heading and altitude.
+In the top left corner is the vehicle info panel. It displays the name of the vehicle, damage indications [![a3 fm eng.png](_wikidata_images_thumb_8_88_a3_fm_eng.png_24px-a3_fm_eng.png)](offline_stub) [![a3 fm hull.png](_wikidata_images_thumb_e_ef_a3_fm_hull.png_24px-a3_fm_hull.png)](offline_stub) [![a3 fm whl.png](_wikidata_images_thumb_b_be_a3_fm_whl.png_24px-a3_fm_whl.png)](offline_stub), fuel bar and current speed, heading and altitude.
 
 *Damage indicators are split between vehicle hull, instruments, tracks, wheel, engine or rotors. Damage is indicated by a color. Once the icon turns red, the corresponding part of the vehicle is no longer functional. If a gas tank is damaged, the vehicle might even explode.*
 
@@ -197,7 +195,7 @@ Turret machine-guns and grenade launchers are support weapons to provide coverin
 
 Vertical take-off and landing aircraft are easy to operate.
 
-* Select **Auto hover** [![a3 fm autohover.png](/wikidata/images/thumb/2/26/a3_fm_autohover.png/24px-a3_fm_autohover.png)](offline_stub) from the action menu. This will stabilize the vehicle.
+* Select **Auto hover** [![a3 fm autohover.png](_wikidata_images_thumb_2_26_a3_fm_autohover.png_24px-a3_fm_autohover.png)](offline_stub) from the action menu. This will stabilize the vehicle.
 * Use **[Left Shift]** to increase thrust and go up.
 * Use **[Z]** to decrease thrust and go down.
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Weapon Collimator Sights](index "Arma 3 Weapon Collimator Sights"))  
 
 Categories: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
@@ -18,11 +16,11 @@ This tutorial assumes you already have a sight you want to modify. It also assum
 All of the following (except specifically noted) is done with the PILOT view of the model. You do not need to add anything to the non-PILOT views.
 In order to hide the reticule from view, it is placed at the end of a long transparent tube that will obstruct any vision of the reticule and nothing else. Assume the following Holo sight:
 
-[![screen 1.jpg](/wikidata/images/thumb/2/2d/screen_1.jpg/300px-screen_1.jpg)](offline_stub)
+[![screen 1.jpg](_wikidata_images_thumb_2_2d_screen_1.jpg_300px-screen_1.jpg)](offline_stub)
 
 Grab the indicated edge loop, duplicate it (Control-D in Blender), then extrude a long, slightly tapered tunnel from it (Press 'E' in Blender). The result should look something like this
 
-[![screen 2.jpg](/wikidata/images/thumb/0/02/screen_2.jpg/300px-screen_2.jpg)](offline_stub)
+[![screen 2.jpg](_wikidata_images_thumb_0_02_screen_2.jpg_300px-screen_2.jpg)](offline_stub)
 
 Make sure that the normals are correctly pointing outside. At the end of the tunnel, place a quad with your reticule mapped onto it. If you had a previous reticule, you can translate that to the end of the tunnel. You will likely have to scale it up a bit since it is now pretty far away from the viewer. A factor of 2 should do, but that is something that needs experimenting. Make sure to assign the right texture to it, and uv-unwrap it. Also, make very sure that the reticule is on the same axis as your 'eye' selection in the Memory LOD, or the weapon will not shoot correctly.
 
@@ -32,11 +30,11 @@ Export your model as normal, and load into Oxygen 2.
 
 With the first LOD selected, add the named property 'forcenotalpha' and make it a value of 1. If you cannot find the named property window, press Control-1 to open it. If your model has a geometry LOD, repeat this step with that one as well, setting the 'forcenotalpha' property to 1.
 
-[![screen 3.jpg](/wikidata/images/thumb/4/41/screen_3.jpg/300px-screen_3.jpg)](offline_stub)
+[![screen 3.jpg](_wikidata_images_thumb_4_41_screen_3.jpg_300px-screen_3.jpg)](offline_stub)
 
 Switch to the pilot view LOD. Select the polygons that make up the tube, and press 'E' to get the Face properties. Refer to the following image:
 
-[![screen 4.jpg](/wikidata/images/thumb/3/3c/screen_4.jpg/300px-screen_4.jpg)](offline_stub)
+[![screen 4.jpg](_wikidata_images_thumb_3_3c_screen_4.jpg_300px-screen_4.jpg)](offline_stub)
 
 Make sure to enable "Position" in Lighting and Shadow, and make sure that "Enable Shadow" is off. You might need to click the checkbox twice. Next, you need a texture of any size that has a very low alpha channel value. The easiest way to get this is by entering "#(argb,8,8,3)color(0,0,0,0.01,co)" in the texture field, but if you have a file texture, that will also do. Click "OK" to dismiss the window.
 

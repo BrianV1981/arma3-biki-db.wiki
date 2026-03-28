@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Energy generated](index "Ylands Tile - Energy generated"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

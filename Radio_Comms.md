@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Multiplayer Hints and Tips](offline_stub "Category:Multiplayer Hints and Tips")
 
 Communications is the key to good team play. Good comms whether it is over VON or TeamSpeak, Mumble or some other comms package is a great tool in promoting team player.

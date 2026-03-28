@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns the provided object's, model centre position in render version in format [PositionASL](Position#PositionASL "Position"), rather than transformed [boundingCenter](boundingCenter "boundingCenter") or [LandContact](Oxygen_2_-_Manual#LandContact "Oxygen 2 - Manual") vertices.
+:   Returns the provided object's, model centre position in render version in format [PositionASL](Position#positionasl-position), rather than transformed [boundingCenter](boundingCenter "boundingCenter") or [LandContact](Oxygen_2_-_Manual#landcontact-oxygen-2---manual) vertices.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")[Render Time Scope](offline_stub "Category:Command Group: Render Time Scope")
@@ -23,7 +21,7 @@ Parameters:
 :   object: [Object](Object "Object")
 
 Return Value:
-:   [PositionASL](Position#PositionASL "Position") - **the model centre**'s position (see [getPosWorld](getPosWorld "getPosWorld")) in render scope
+:   [PositionASL](Position#positionasl-position) - **the model centre**'s position (see [getPosWorld](getPosWorld "getPosWorld")) in render scope
 
 ### Examples
 

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 (Redirected from [isnil](index "isnil"))
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -11,9 +9,9 @@ Hover & click on the images for description
 Description:
 :   Tests whether a variable is [nil](nil "nil") or undefined from its [identifier](Identifier "Identifier"), or whether the given expression evaluates to [nil](nil "nil") or [Nothing](Nothing "Nothing").
 
-    [![Operation Flashpoint](/wikidata/images/thumb/0/04/Logo_A0.png/48px-Logo_A0.png)](offline_stub "Operation Flashpoint")
+    [![Operation Flashpoint](_wikidata_images_thumb_0_04_Logo_A0.png_48px-Logo_A0.png)](offline_stub "Operation Flashpoint")
 
-    This command does not exist in Operation Flashpoint/Arma: Cold War Assault but can be emulated (see [Example 5](#Example_5)).
+    This command does not exist in Operation Flashpoint/Arma: Cold War Assault but can be emulated (see [Example 5](#example-5)).
 
 Groups:
 :   [Variables](offline_stub "Category:Command Group: Variables")
@@ -38,12 +36,12 @@ Parameters:
 :   code: [Code](Code "Code") - code to evaluate:
 
     * the code **will** be executed; isNil { <player> <setDamage> 1 }; *will* kill the player
-    * the code will not be allowed to [suspend](canSuspend "canSuspend") while expression is evaluated, even if the parent scope allows it (see [Example 4](#Example_4)).
+    * the code will not be allowed to [suspend](canSuspend "canSuspend") while expression is evaluated, even if the parent scope allows it (see [Example 4](#example-4)).
 
 Return Value:
 :   [Boolean](Boolean "Boolean") - [true](true "true") if *code* returns [Nothing](Nothing "Nothing"), [false](false "false") otherwise
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### Syntax 3
 
@@ -51,7 +49,7 @@ Syntax:
 :   namespace isNil variableName
 
 Parameters:
-:   namespace: [Namespace](Namespace "Namespace"), [Object](Object "Object"), [Group](Group "Group"), [HashMap](HashMap "HashMap"), [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [Control](Control "Control") and [Display](Display "Display")
+:   namespace: [Namespace](Namespace "Namespace"), [Object](Object "Object"), [Group](Group "Group"), [HashMap](HashMap "HashMap"), [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [Control](Control "Control") and [Display](Display "Display")
 :   variableName: [String](String "String")
 
 Return Value:
@@ -86,7 +84,7 @@ Example 5:
     [SQS Syntax](SQS_Syntax "SQS Syntax"):
 
     _nil [=](a___b) <format> ["%1", _undefinedVariable]
-    [?](SQS_Syntax#Conditional) (<format> ["%1", variableToTest] [==](a____b) _nil) [:](SQS_Syntax#Conditional) <hint> "variableToTest is nil"
+    [?](SQS_Syntax#conditional) (<format> ["%1", variableToTest] [==](a____b) _nil) [:](SQS_Syntax#conditional) <hint> "variableToTest is nil"
 
     [SQF Syntax](SQF_Syntax "SQF Syntax"):
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Painting Mobile](index "Ylands Codex Painting Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

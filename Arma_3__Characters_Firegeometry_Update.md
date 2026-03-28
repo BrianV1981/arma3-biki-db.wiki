@@ -1,11 +1,9 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Introduced with Arma 3 version 1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")  
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.98") [1.98](offline_stub "Category:Introduced with Arma 3 version 1.98")  
 With this update, characters received updated fire geometries that aim to improve hit detection. To make the transition from old geometries to the new ones easier, an *o2script* was created (bundled with Arma 3 Tools), which allows for a quick update of any character p3d files.
 
-[![](/wikidata/images/thumb/4/42/Firegeometry_comparision.png/300px-Firegeometry_comparision.png)](offline_stub)
+[![](_wikidata_images_thumb_4_42_Firegeometry_comparision.png_300px-Firegeometry_comparision.png)](offline_stub)
 
 Left (new) Right (old)
 
@@ -39,7 +37,7 @@ Finally, batch file will run that new o2script and process the p3d:
 * In next step, new Fire Geometry will be merged from **NewFireGeometryTemplate.p3d**
 * If everything succeed, file will be saved with all above modifications
 
-[![Drag & Drop.gif](/wikidata/images/e/ea/Drag_%26_Drop.gif)](offline_stub)
+[![Drag & Drop.gif](_wikidata_images_e_ea_Drag___Drop.gif)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Characters_Firegeometry_Update&oldid=352174>"
 

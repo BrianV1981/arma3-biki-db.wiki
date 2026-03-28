@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [P3D File Format - ODOL](index "P3D File Format - ODOL"))  
 Redirect page
 

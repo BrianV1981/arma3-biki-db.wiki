@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![](/wikidata/images/thumb/e/e9/arma3_object-vectors.jpg/300px-arma3_object-vectors.jpg)](offline_stub)
+:   [![](_wikidata_images_thumb_e_e9_arma3_object-vectors.jpg_300px-arma3_object-vectors.jpg)](offline_stub)
 
     An object with its [vectorDirVisual](vectorDirVisual "vectorDirVisual"), [vectorUpVisual](vectorUpVisual "vectorUpVisual") and vectorSideVisual (vectors not to scale)
 

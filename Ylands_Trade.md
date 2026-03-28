@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Trade](index "Ylands Trade"))
 
 You are able to trade with other players and even with NPC.

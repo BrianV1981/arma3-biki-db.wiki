@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 Overview is simple text describing game content in menu list.
@@ -10,7 +8,7 @@ Overview is simple text describing game content in menu list.
 
 The overview.html contains simple mission description and picture visible in main menu mission selection.
 
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
 ## Config
 
@@ -31,10 +29,10 @@ It is compatible with:
 
 Config overview cannot be used where no config exists, such as missions or campaigns placed directly in *Missions* or *Campaigns* folders.
 
-* [![Config overview](/wikidata/images/thumb/3/38/tkoh_mission_overview_config.jpg/120px-tkoh_mission_overview_config.jpg)](offline_stub "Config overview")
+* [![Config overview](_wikidata_images_thumb_3_38_tkoh_mission_overview_config.jpg_120px-tkoh_mission_overview_config.jpg)](offline_stub "Config overview")
 
   Config overview
-* [![HTML overview](/wikidata/images/thumb/f/f7/tkoh_mission_overview_html.jpg/120px-tkoh_mission_overview_html.jpg)](offline_stub "HTML overview")
+* [![HTML overview](_wikidata_images_thumb_f_f7_tkoh_mission_overview_html.jpg_120px-tkoh_mission_overview_html.jpg)](offline_stub "HTML overview")
 
   HTML overview
 

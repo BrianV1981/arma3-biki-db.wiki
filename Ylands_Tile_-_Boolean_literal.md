@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Boolean literal](index "Ylands Tile - Boolean literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Boolean Literal
 
-[![YlandsTile-8.png](/wikidata/images/6/6e/YlandsTile-8.png)](offline_stub)
+[![YlandsTile-8.png](_wikidata_images_6_6e_YlandsTile-8.png)](offline_stub)
 
 ### Availability
 

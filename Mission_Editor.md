@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Disambiguation Pages](offline_stub "Category:Disambiguation Pages")
 
 ![Disambiguation](/wikidata/images/6/69/Disambig.png "Disambiguation")

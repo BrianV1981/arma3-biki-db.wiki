@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: Tools](index "Arma 3: Tools"))
 
 This category contains official tools created by Bohemia Interactive. These tools are provided to the community under the terms that allows free use of the tools for any non commercial purposes. Any commercial use of the tools is strictly prohibited without permission from BI. You must agree to the terms of [End User License Agreement](End_User_License_Agreement_for_BI_s_Tools "End User License Agreement for BI's Tools") for BI's Tools before using any of the tools.

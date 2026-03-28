@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [A3 MFD config reference](index "A3 MFD config reference"))  
 
 Categories: [Stubs](Category_Stubs "Category:Stubs")[Arma 3: Editing](Category_Arma_3__Editing "Category:Arma 3: Editing")
@@ -54,7 +52,7 @@ class MFD
 };
 ```
 
-Since ARMA 3 version 1.69 it is also possible to define a MFD class in CfgMagazine. This allows for the creation of dynamic MFD screens with info on the screen corresponding to current loadout applied through dynamic loadout system. See [PylonIcon](#PylonIcon) for more details.
+Since ARMA 3 version 1.69 it is also possible to define a MFD class in CfgMagazine. This allows for the creation of dynamic MFD screens with info on the screen corresponding to current loadout applied through dynamic loadout system. See [PylonIcon](#pylonicon) for more details.
 
 # Global HUD Properties
 
@@ -91,10 +89,10 @@ class material
 # Bones
 
 A bone defines the position of a graphic element's points. The modification applied by a bone can be changed by a source.
-Bones have no hierarchy, hierarchical geometry is available by using a [Transformation Chain](#Transformation_Chain).
+Bones have no hierarchy, hierarchical geometry is available by using a [Transformation Chain](#transformation-chain).
 A bone's type is defined by the type property in bone class (e.g.: `type = fixed;`).
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20")
 
 Note, Rotational and Linear both inherit from the same base, which adds min/max/sourceScale/sourceIndex.
 
@@ -133,9 +131,9 @@ Fixed represents a fixed position on HUD plane. It can be use for static HUD-Ele
 
 ## Linear
 
-Linear represents a linear transformation depend on [float source](#Float) value. It can be used for some linear indicator (e.g.: fuel bar). Properties:
+Linear represents a linear transformation depend on [float source](#float) value. It can be used for some linear indicator (e.g.: fuel bar). Properties:
 
-* **source** (string): name of [float source](#Float) value.
+* **source** (string): name of [float source](#float) value.
 * **min** (float): minimal valid source value. Lower source value will be forced to minimal
 * **max** (float): maximal valid source value. Higher source value will be forced to maximal
 * **sourceScale** (float): multiplier of source value. It is optional, default is 1
@@ -144,9 +142,9 @@ Linear represents a linear transformation depend on [float source](#Float) value
 
 ## Rotational
 
-Rotational represents a rotational transformation depend on [float source](#Float) value. It can be used for some rotational indicator (e.g.: analog speedometer). Properties:
+Rotational represents a rotational transformation depend on [float source](#float) value. It can be used for some rotational indicator (e.g.: analog speedometer). Properties:
 
-* **source** (string): name of [float source](#Float) value.
+* **source** (string): name of [float source](#float) value.
 * **min** (float): minimal valid source value. Lower source value will be forced to minimal
 * **max** (float): maximal valid source value. Higher source value will be forced to maximal
 * **sourceScale** (float): multiplier of source value. It is optional, default is 1
@@ -160,31 +158,31 @@ Rotational represents a rotational transformation depend on [float source](#Floa
 Horizon represents a transformation for a horizon indicator. Properties:
 
 * **angle** (float): elevation angle of horizon line (degrees)
-* **pos0** ([x, y]): scene to HUD plane transformation. For more details, see [here](#Scene_To_HUD_Transformation).
-* **pos10** ([x, y]): scene to HUD plane transformation. For more details, see [here](#Scene_To_HUD_Transformation).
+* **pos0** ([x, y]): scene to HUD plane transformation. For more details, see [here](#scene-to-hud-transformation).
+* **pos10** ([x, y]): scene to HUD plane transformation. For more details, see [here](#scene-to-hud-transformation).
 
 ## HorizonToView
 
 HorizonToView (for HMD only) represents a transformation for a horizon indicator. Properties:
 
 * **angle** (float): elevation angle of horizon line (degrees)
-* **pos0** ([x, y]): scene to HUD plane transformation. For more details, see [here](#Scene_To_HUD_Transformation).
-* **pos10** ([x, y]): scene to HUD plane transformation. For more details, see [here](#Scene_To_HUD_Transformation).
+* **pos0** ([x, y]): scene to HUD plane transformation. For more details, see [here](#scene-to-hud-transformation).
+* **pos10** ([x, y]): scene to HUD plane transformation. For more details, see [here](#scene-to-hud-transformation).
 
 ## Vector
 
 Vector represents a transformation from scene position (depend on source type) to HUD plane. Properties:
 
-* **source** (string): name of [3D Vector source](#3D_Vector) source value.
-* **pos0** ([x, y]): scene to HUD plane transformation. For more details, see [here](#Scene_To_HUD_Transformation).
-* **pos10** ([x, y]): scene to HUD plane transformation. For more details, see [here](#Scene_To_HUD_Transformation).
+* **source** (string): name of [3D Vector source](#3d-vector) source value.
+* **pos0** ([x, y]): scene to HUD plane transformation. For more details, see [here](#scene-to-hud-transformation).
+* **pos10** ([x, y]): scene to HUD plane transformation. For more details, see [here](#scene-to-hud-transformation).
 
 ## ILS
 
 ILS represents transformation for ILS (Instrument landing system). Properties:
 
-* **pos0** ([x, y]): scene to HUD plane transformation. For more details, see [here](#Scene_To_HUD_Transformation).
-* **pos3** ([x, y]): scene to HUD plane transformation. For more details, see [here](#Scene_To_HUD_Transformation).
+* **pos0** ([x, y]): scene to HUD plane transformation. For more details, see [here](#scene-to-hud-transformation).
+* **pos3** ([x, y]): scene to HUD plane transformation. For more details, see [here](#scene-to-hud-transformation).
 
 ## Limit
 
@@ -201,7 +199,7 @@ A HUD Element's type is defined by type property in HUD Element class (e.g.: typ
 
 Lines (or multi-lines - line with more segments) are defined by an array of points.
 
-* **points** (array): An array of points. For more details on how to define a point, see [here](#Point_Definition).
+* **points** (array): An array of points. For more details on how to define a point, see [here](#point-definition).
 * **width** (float): width of line segments.
 * **lineType**  (float): Set type of line - supported values:
   + 0 - full line
@@ -232,23 +230,23 @@ Draws the value defined as the source in text. Properties:
 
 * **align** (string): text alignment. Valid options: left, right, center.
 * **scale** (float): font size
-* **source** (string): name of string source value. See [String sources](#String) for more details
+* **source** (string): name of string source value. See [String sources](#string) for more details
 * **sourceScale** (float): multiplier of source value. For non static source only
 * **sourceLength**: format source value: number of characters to draw , rest is filled with "0"
 * **sourceIndex**: used with weapon & ammo sources. i.e. `sourceindex = 0;` with `source = "weapon";` to get name of first weapon from vehicles `weapons[]` array in config. It also works with ammo.
 * **sourcePrecision**: format source value: number of characters afters decimal dot.
 * **refreshRate**: refresh rate of source ranging from 0 to 1 seconds. Can be used to simulate old MFDs with low FPS
 * **text** (string): static text to draw. For `static` source, or the format specification for the `time` source.
-* **pos** ([point](#Point_Definition)): position of text. It is the same as one point in line definition.
-* **right** ([point](#Point_Definition)): right direction of text. It is the same as one point in line definition.
-* **down** ([point](#Point_Definition)): down direction of text. It is the same as one point in line definition.
+* **pos** ([point](#point-definition)): position of text. It is the same as one point in line definition.
+* **right** ([point](#point-definition)): right direction of text. It is the same as one point in line definition.
+* **down** ([point](#point-definition)): down direction of text. It is the same as one point in line definition.
 
 ## Polygon
 
 Draws a polygon. Accepts 3 or 4 points only. Properties:
 
 * **texture** (string): if present, it will draw selected texture on created polygon.
-* **points** (array) one or more groups of 3 to 4 [points](#Point_Definition) for drawing.
+* **points** (array) one or more groups of 3 to 4 [points](#point-definition) for drawing.
 
 ⚠
 
@@ -280,7 +278,7 @@ class PolygonTest
 
 Draws the MFD definition of a pylon , defined in that pylon's contents' mfdElements definition. Properties:
 
-* **pos** (array): position of pylon icon. It is the same as one point in line definition. For more details, see [here](#Point_Definition).
+* **pos** (array): position of pylon icon. It is the same as one point in line definition. For more details, see [here](#point-definition).
 * **pylon** (float): index of pylon (start from 1)
 * **name**  (string): class name in cfgMagazines/mfdElements
 
@@ -474,9 +472,9 @@ Draws a horizontal or vertical bar indicator. A scale HUD-Element can't use bone
 
 Draws geometry around entities. Properties:
 
-* **pos0** ([x, y]): scene to HUD plane transformation. For more details, see [here](#Scene_To_HUD_Transformation).
-* **pos10** ([x, y]): scene to HUD plane transformation. For more details, see [here](#Scene_To_HUD_Transformation).
-* **points** (array): defines graphics which will be rendered around each entity. For more details, see [here](#Point_definition).
+* **pos0** ([x, y]): scene to HUD plane transformation. For more details, see [here](#scene-to-hud-transformation).
+* **pos10** ([x, y]): scene to HUD plane transformation. For more details, see [here](#scene-to-hud-transformation).
+* **points** (array): defines graphics which will be rendered around each entity. For more details, see [here](#point-definition).
 
 ## RadarToView
 
@@ -530,7 +528,7 @@ Allows for the creation of a HUD-Elements hierarchy. It can change attributes fo
   + **weaponX**: returns true if X entry from vehicle weapons[] array is selected
   + **pilotcameralock**: returns targeting pod lock mode - 0 disabled, 1 locked to terrain, 2 locked to objects
   + **autohover**: returns 1 when auto hover in helicopter is engaged
-  + **user0** : (up to user50): custom condition which can be changed by scripting command [setUserMFDValue](setUserMFDValue "setUserMFDValue") ([![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
+  + **user0** : (up to user50): custom condition which can be changed by scripting command [setUserMFDValue](setUserMFDValue "setUserMFDValue") ([![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
   + **pylonSelected**: returns 1 if pylon is selected. add number at the end when using outside of magazine mfd (i.e. pylonSelected1)
   + **pylonEmpty**: returns 1 if there is nothing mounted on designated pylon
   + **pylonMagazineEmpty:**: returns 1 if magazine is empty on designated pylon
@@ -539,13 +537,13 @@ Allows for the creation of a HUD-Elements hierarchy. It can change attributes fo
 
 # Sources
 
-A source represents a value which can modify position of some types of bones (e.g.: angle of analog speedometer pointer) or value of some HUD elements (e.g.: altitude as text, heading bar direction, etc.). Currently there are 3 types of sources: [**Float**](#Float), [**3D Vector**](#3D_Vector) and [**String**](#String).
+A source represents a value which can modify position of some types of bones (e.g.: angle of analog speedometer pointer) or value of some HUD elements (e.g.: altitude as text, heading bar direction, etc.). Currently there are 3 types of sources: [**Float**](#float), [**3D Vector**](#3d-vector) and [**String**](#string).
 
 Source types are defined by the **source** property in a bone or HUD Element class (e.g.: `source = speed;`) and some may take in additional parameters as other attributes.
 
 ## Float
 
-Float sources represent a numeric value. They are is used by [**Linear**](#Linear) and [**Rotational**](#Rotational) bones and [**Scale**](#Scale) HUD-Elements.
+Float sources represent a numeric value. They are is used by [**Linear**](#linear) and [**Rotational**](#rotational) bones and [**Scale**](#scale) HUD-Elements.
 
 Available values:
 
@@ -592,16 +590,16 @@ Available values:
 * **weaponHeading**: heading of turret in degrees (goes from 0 to 360)
 * **laserDist**: distance to target read from laser range finder
 * **turretworld**: direction of turret in [x,y] format - x is equal to body parameter in turret config while y is equivalent of gun property. Example usage: source = "[y]turretworld";
-* **user**: custom value which can be changed by scripting command [setUserMFDValue](setUserMFDValue "setUserMFDValue"). Index is set using sourceIndex, and can be any index from 0 to 49. ([![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
-* **engineTemp**: Temperature state of the vehicle engine [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14")
-* **wheelsTemp**: Temperature state of the vehicle wheels [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14")
-* **turretGunTemp** : Temperature state of the vehicle turret [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14")
-* **ClockSecondSmooth**: Like ClockSecond, but not rounded to full seconds [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20")
-* **SidePanelRadarRange**: [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") Radar range in meters, of the left/right HUD panel display in sensor mode. The greater of the two ranges. sourceIndex can be set to select which radar. sourceIndex==-1 (max of both), sourceIndex==0 (only left panel), sourceIndex==1 (only right panel)
+* **user**: custom value which can be changed by scripting command [setUserMFDValue](setUserMFDValue "setUserMFDValue"). Index is set using sourceIndex, and can be any index from 0 to 49. ([![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
+* **engineTemp**: Temperature state of the vehicle engine [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14")
+* **wheelsTemp**: Temperature state of the vehicle wheels [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14")
+* **turretGunTemp** : Temperature state of the vehicle turret [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14") [2.14](Category_Introduced_with_Arma_3_version_2.14 "Category:Introduced with Arma 3 version 2.14")
+* **ClockSecondSmooth**: Like ClockSecond, but not rounded to full seconds [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20")
+* **SidePanelRadarRange**: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") Radar range in meters, of the left/right HUD panel display in sensor mode. The greater of the two ranges. sourceIndex can be set to select which radar. sourceIndex==-1 (max of both), sourceIndex==0 (only left panel), sourceIndex==1 (only right panel)
 
 ## 3D Vector
 
-These sources represent a 3D vector value. It is used by [**Vector**](#Vector) bone only.
+These sources represent a 3D vector value. It is used by [**Vector**](#vector) bone only.
 
 * **velocity**: velocity of airplane
 * **velocityToView**: velocity of airplane transformed to current view (for HMD) - don't combine with forward transformation!
@@ -628,7 +626,7 @@ These sources represent a 3D vector value. It is used by [**Vector**](#Vector) b
 
 ## String
 
-These sources represent numeric values (extended float values) that are converted into a string. It is used by [**Text**](#Text) HUD Element only.
+These sources represent numeric values (extended float values) that are converted into a string. It is used by [**Text**](#text) HUD Element only.
 
 * **altitudeAGL**: altitude above ground level (m)
 * **altitudeASL**: Altitude above sea level (m)
@@ -658,7 +656,7 @@ These sources represent numeric values (extended float values) that are converte
 * **visionMode**: current optics vision mode
 * **flirMode**: current optics FLIR mode
 * **ammoFormat**: reading ammo from displayNameMFDFormat cfgMagazines property "displayNameMFDFormat"
-* **userText**: custom text which can be changed by scripting command [SetUserMFDText](index "SetUserMFDText (page does not exist)"). Available indexes from 0 to 49, use sourceIndex to pick correct value. Example : source = "userText";sourceIndex = 1; ([![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
+* **userText**: custom text which can be changed by scripting command [SetUserMFDText](index "SetUserMFDText (page does not exist)"). Available indexes from 0 to 49, use sourceIndex to pick correct value. Example : source = "userText";sourceIndex = 1; ([![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") [2.20](Category_Introduced_with_Arma_3_version_2.20 "Category:Introduced with Arma 3 version 2.20") vehicles can be configured to support more than 50 user sources with "mfdMaxUserValues = 50;" entry in CfgVehicles config class. As of 2.20 the limit is 256. It is recommended to configure this also for vehicles that use fewer MFD sources, it improves performance to only set as many as are being used.)
 
 # Scene To HUD Transformation
 
@@ -668,7 +666,7 @@ Transformation of 3D vector from scene to 2D vector on HUD plane is implemented 
 * **pos10**: 2D position on HUD plane of ray, which have angle to previous ray 10 degrees in axes X and Y
 * **pos3**: the same as pos10, but angle is 3 degrees only. It is used in ILS.
 
-[![MFD pos0 pos10.jpeg](/wikidata/images/thumb/4/4c/MFD_pos0_pos10.jpeg/400px-MFD_pos0_pos10.jpeg)](File_MFD_pos0_pos10.jpeg)
+[![MFD pos0 pos10.jpeg](_wikidata_images_thumb_4_4c_MFD_pos0_pos10.jpeg_400px-MFD_pos0_pos10.jpeg)](File_MFD_pos0_pos10.jpeg)
 
 Example:
 

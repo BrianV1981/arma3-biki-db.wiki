@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - AI - Get-set entity](index "Ylands Tile - AI - Get-set entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

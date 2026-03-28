@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Any](index "Any"))  
 
 Category: [Magic Types](offline_stub "Category:Magic Types")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array to string](index "Ylands Tile - Array to string"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

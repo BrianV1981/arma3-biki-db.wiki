@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Daithi](offline_stub "User:Daithi")(Redirected from [Daithi's Sandbox](index "Daithi's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

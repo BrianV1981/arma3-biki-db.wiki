@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Light](index "Ylands Game logic - Light"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.5](offline_stub "Category:Ylands 1.5")
@@ -24,7 +22,7 @@ Enables or disables the game logic.
 
 Illuminates given space in a radius, defined by the **Radius** slider (values 0-30).
 
-* [![Point Light](/wikidata/images/thumb/3/31/Ylands-Editor-GL-Light-pointlight.png/120px-Ylands-Editor-GL-Light-pointlight.png)](offline_stub "Point Light")
+* [![Point Light](_wikidata_images_thumb_3_31_Ylands-Editor-GL-Light-pointlight.png_120px-Ylands-Editor-GL-Light-pointlight.png)](offline_stub "Point Light")
 
   Point Light
 
@@ -32,7 +30,7 @@ Illuminates given space in a radius, defined by the **Radius** slider (values 0-
 
 Illuminates space in a set **range** (values 0-100) and **angle** (values 0-179).
 
-* [![Spot Light](/wikidata/images/thumb/0/0d/Ylands-Editor-GL-Light-spotlight.png/120px-Ylands-Editor-GL-Light-spotlight.png)](offline_stub "Spot Light")
+* [![Spot Light](_wikidata_images_thumb_0_0d_Ylands-Editor-GL-Light-spotlight.png_120px-Ylands-Editor-GL-Light-spotlight.png)](offline_stub "Spot Light")
 
   Spot Light
 

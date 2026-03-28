@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Public Data](index "Public Data"))
 
 [![Public data soldiers.png](/wikidata/images/thumb/0/05/Public_data_soldiers.png/500px-Public_data_soldiers.png)](offline_stub)

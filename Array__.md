@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 Categories: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[Introduced with Arma 3 version 0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")[Introduced with Arma 3 version 1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") same-file support  
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") full support
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") same-file support  
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") full support
 
 The `array[] += {}` syntax allows to add items to an existing array inherited from the direct parent.
 
 ⚠
 
-* This syntax has limitations in inheritance - see [Limitations](#Limitations).
+* This syntax has limitations in inheritance - see [Limitations](#limitations).
 * This syntax should **not** be used in [Description.ext](Description.ext "Description.ext") - only in modded [config.cpp](Config.cpp_bin_File_Format "Config.cpp/bin File Format").
 
 ## Usage

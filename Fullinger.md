@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
 | Fullinger  [Fullinger.gif](offline_stub) |
@@ -11,7 +9,7 @@ Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:Arm
 | Website |
 | <http://www.fullinger.net> |
 
-[![Fullinger.png](/wikidata/images/a/a8/Fullinger.png)](offline_stub)
+[![Fullinger.png](_wikidata_images_a_a8_Fullinger.png)](offline_stub)
 
 **Fullinger**
 is a crew which consists of two freaky OFP fans which already were there since the old OFP days under the name of *Nuova Famiglia* (in short NF). Fun is our middle of the BI univers!

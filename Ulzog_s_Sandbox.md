@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Ulzog](offline_stub "User:Ulzog")(Redirected from [Ulzog's Sandbox](index "Ulzog's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

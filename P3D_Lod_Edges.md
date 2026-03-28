@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -45,7 +43,7 @@ Note that compression has not been seen in arma. (not large enough)
 
 Related:
 
-[Model File Formats](BIS_File_Formats#3D_Model_File_Formats "BIS File Formats")
+[Model File Formats](BIS_File_Formats#3d-model-file-formats-bis-file-formats)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=P3D_Lod_Edges&oldid=373414>"
 

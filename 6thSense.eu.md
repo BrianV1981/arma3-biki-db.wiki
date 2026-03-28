@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addon Groups](Category_ArmA__Armed_Assault__Addon_Groups "Category:ArmA: Armed Assault: Addon Groups")
 
-[![6thSense.eu logo.png](/wikidata/images/c/c3/6thSense.eu_logo.png)](File_6thSense.eu_logo.png)
+[![6thSense.eu logo.png](_wikidata_images_c_c3_6thSense.eu_logo.png)](File_6thSense.eu_logo.png)
 
 ## Info
 

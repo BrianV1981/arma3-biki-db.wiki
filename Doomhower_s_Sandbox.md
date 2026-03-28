@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Doomhower](offline_stub "User:Doomhower")(Redirected from [Doomhower's Sandbox](index "Doomhower's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

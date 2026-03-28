@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: Event Handlers: Eden Editor](index "Arma 3: Event Handlers: Eden Editor"))  
 
 Categories: [To-do](offline_stub "Category:To-do")[Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")[Event Handlers](offline_stub "Category:Event Handlers")
@@ -16,7 +14,7 @@ Launching a preview will keep the event handlers, but closing the editor will er
 
 ### Event Scripts
 
-* See [init3DEN.sqf](Event_Scripts#init3DEN.sqf "Event Scripts")
+* See [init3DEN.sqf](Event_Scripts#init3densqf-event-scripts)
 
 ### Config
 
@@ -43,8 +41,8 @@ class Cfg3DEN
 The following [Magic Variables](Magic_Variables "Magic Variables") are available inside the event's code:
 
 * Event Handler parameters are accessible via [_this](Magic_Variables#this) (only if event has parameters)
-* The Event Handler type is available as [_thisEvent](Magic_Variables#thisEvent)
-* The Event Handler index is available as [_thisEventHandler](Magic_Variables#thisEventHandler)
+* The Event Handler type is available as [_thisEvent](Magic_Variables#thisevent)
+* The Event Handler index is available as [_thisEventHandler](Magic_Variables#thiseventhandler)
 
 ⓘ
 
@@ -61,7 +59,7 @@ init = " params ['_display3DEN']; systemChat 'First Eden launch this session'; "
 
 * display3DEN: [Display](Display "Display")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnBeforeMissionPreview
 
@@ -97,7 +95,7 @@ When [Connecting](Eden_Editor__Connecting "Eden Editor: Connecting") operation i
 #### OnCopy
 
 Fires when entities are copied.  
-Also fires when entities are cut, but unlike [OnCut](#OnCut), [OnCopy](#OnCopy) fires before the entities are deleted, meaning the entities are still accessible with [get3DENSelected](get3DENSelected "get3DENSelected").
+Also fires when entities are cut, but unlike [OnCut](#oncut), [OnCopy](#oncopy) fires before the entities are deleted, meaning the entities are still accessible with [get3DENSelected](get3DENSelected "get3DENSelected").
 
 <add3DENEventHandler> ["OnCopy", {
 // no arguments
@@ -119,7 +117,7 @@ When entities are deleted.
 // no arguments
 }];
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnEditableEntityAdded
 
@@ -131,7 +129,7 @@ When an entity gets added to the scenario. When compositions are added, the even
 
 entity - [Eden Entity](Eden_Entity "Eden Entity")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnEditableEntityRemoved
 
@@ -143,7 +141,7 @@ When an entity gets removed from the scenario.
 
 entity - [Eden Entity](Eden_Entity "Eden Entity")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnEntityAttributeChanged
 
@@ -156,7 +154,7 @@ When an entity's attribute got changed. Fires for each changed attribute separat
 * entity: [Eden Entity](Eden_Entity "Eden Entity")
 * property: [String](String "String") - property name of the attribute that was changed
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnEntityDragged
 
@@ -184,7 +182,7 @@ When [Entity Context Menu](Eden_Editor__Entity_Context_Menu "Eden Editor: Entity
 * listPath: [Array](Array "Array") - UI tree path when clicked on entity in the entity list.
   + Nil when clicked in the scene (we cannot use empty array, because that's a path to root item)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnEntityParentChanged
 
@@ -259,7 +257,7 @@ Message IDs:
 
 * messageID: [Number](Number "Number")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 #### OnMissionAttributeChanged
 
@@ -269,8 +267,8 @@ When a mission attribute or the preferences are changed.
 <params> ["_section", "_property"];
 }];
 
-* section - [String](String "String") - section name, see [sections](Eden_Editor__Setting_Attributes#Sections_.26_Properties "Eden Editor: Setting Attributes")
-* property - [String](String "String") - property name of the attribute, see [properties](Eden_Editor__Setting_Attributes#Sections_.26_Properties "Eden Editor: Setting Attributes")
+* section - [String](String "String") - section name, see [sections](Eden_Editor__Setting_Attributes#sections-26-properties-eden-editor-setting-attributes)
+* property - [String](String "String") - property name of the attribute, see [properties](Eden_Editor__Setting_Attributes#sections-26-properties-eden-editor-setting-attributes)
 
 #### OnMissionAutosave
 

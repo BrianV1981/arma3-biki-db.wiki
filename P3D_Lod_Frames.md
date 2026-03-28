@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
 [![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
@@ -13,10 +11,10 @@ Bohemia Interactive is not willing to tolerate use of such tools if it contraven
 
 Frames are Animation times. They are similar in nature to [RTM files](Rtm__Animation__File_Format "Rtm (Animation) File Format").
 
-Only specific models have them, and, they are found only in certain [Lod Types](P3D_Model_Info#LodTypes "P3D Model Info") of that P3D.
+Only specific models have them, and, they are found only in certain [Lod Types](P3D_Model_Info#lodtypes-p3d-model-info) of that P3D.
 
-* In MLOD the structure is contained in the  [#Animation# TaggSet](P3D_File_Format_-_MLOD#Animation "P3D File Format - MLOD") of the lod
-* In ODOL the structure is contained in the [Lod](P3D_File_Format_-_ODOLV7#LodStruct "P3D File Format - ODOLV7") itself.
+* In MLOD the structure is contained in the  [#Animation# TaggSet](P3D_File_Format_-_MLOD#animation-p3d-file-format---mlod) of the lod
+* In ODOL the structure is contained in the [Lod](P3D_File_Format_-_ODOLV7#lodstruct-p3d-file-format---odolv7) itself.
 
 **Animated Frames are NOT to be confused with ODOLV4x (ARMA) Animation structures. Animation structures are used with skeletons.**
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set melee attack effect](index "Ylands Tile - Get-set melee attack effect"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

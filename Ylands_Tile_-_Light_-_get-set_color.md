@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Light - get-set color](index "Ylands Tile - Light - get-set color"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Color
 
-[![YlandsTile-933-get.png](/wikidata/images/1/16/YlandsTile-933-get.png)](offline_stub)
+[![YlandsTile-933-get.png](_wikidata_images_1_16_YlandsTile-933-get.png)](offline_stub)
 
-[![YlandsTile-933-set.png](/wikidata/images/9/9a/YlandsTile-933-set.png)](offline_stub)
+[![YlandsTile-933-set.png](_wikidata_images_9_9a_YlandsTile-933-set.png)](offline_stub)
 
 ```
 get color(): YColor;

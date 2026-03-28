@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 (Redirected from [getplayeruidold](index "getplayeruidold"))
 
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")
 
 Hover & click on the images for description
 
@@ -16,7 +14,7 @@ Description:
     While for [Arma 2](offline_stub "Category:Arma 2") or [Arma 2: Operation Arrowhead](Arma_2__Operation_Arrowhead "Arma 2: Operation Arrowhead") until version 1.60 the result always contains a number, it should be always handled as an opaque string. Converting it to a [Number](Number "Number") can cause precision problems, as it cannot accurately represent integers above 16777216 (2^24).  
     Moreover, game versions since [Arma 2: Operation Arrowhead](Arma_2__Operation_Arrowhead "Arma 2: Operation Arrowhead") 1.61 provide a non-numeric value as a result.
 
-    [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
     Not present in Arma 3.
 

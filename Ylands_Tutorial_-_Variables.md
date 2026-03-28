@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Variables](index "Ylands Tutorial - Variables"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

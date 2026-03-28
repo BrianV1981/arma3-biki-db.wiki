@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [MassRefuge](offline_stub "User:MassRefuge")(Redirected from [MassRefuge's Sandbox](index "MassRefuge's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

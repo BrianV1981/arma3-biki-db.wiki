@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Stop movement](index "Ylands Tile - Stop movement"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Stop Movement(Object)
 
-[![YlandsTile-603.png](/wikidata/images/d/df/YlandsTile-603.png)](offline_stub)
+[![YlandsTile-603.png](_wikidata_images_d_df_YlandsTile-603.png)](offline_stub)
 
 ```
 static stopMovement(obj: YEntity | YLogic | YGroup): void;

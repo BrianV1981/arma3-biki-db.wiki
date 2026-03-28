@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Wildgoose](offline_stub "User:Wildgoose")(Redirected from [Wildgoose's Sandbox](index "Wildgoose's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

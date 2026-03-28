@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Artak](offline_stub "User:Artak")(Redirected from [Artak's Sandbox](index "Artak's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

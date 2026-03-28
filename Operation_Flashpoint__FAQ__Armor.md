@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoint: FAQ")
 
 ## What are HEAT and SABOT rounds that are available in OFP tank models?
@@ -63,7 +61,7 @@ A minimal burst of fire from the Vulcan shoots off 5 rounds of ammunition. The V
 
 ## Why isn't my armored vehicle's weapons and/or armor status HUD showing up?
 
-So far, players reporting this problem are those that have installed either [Editor Update](Operation_Flashpoint__FAQ__Mission_Editing#What_is_an_Editor_Update_and_should_I_install_one.3F "Operation Flashpoint: FAQ: Mission Editing") or [Kegetys' Object Files addon](Operation_Flashpoint__FAQ__Mission_Editing#What_is_Kegetys.27_Object_Files_addon_and_should_I_install_it.3F "Operation Flashpoint: FAQ: Mission Editing").
+So far, players reporting this problem are those that have installed either [Editor Update](Operation_Flashpoint__FAQ__Mission_Editing#what-is-an-editor-update-and-should-i-install-one3f-operation-flashpoint-faq-mission-editing) or [Kegetys' Object Files addon](Operation_Flashpoint__FAQ__Mission_Editing#what-is-kegetys27-object-files-addon-and-should-i-install-it3f-operation-flashpoint-faq-mission-editing).
 
 Recently, OFP player SelectThis has come out with his own [beta patch](http://kronzky.info/theofpfaq/downloads/OFP_Addon_GSEU12_HUD_Patch.ZIP) to resolve the HUD problems caused specifically by Gunslinger's Editor Update.
 

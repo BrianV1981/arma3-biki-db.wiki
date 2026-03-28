@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity recipe literal](index "Ylands Tile - Entity recipe literal"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.12](offline_stub "Category:Ylands 0.12")
 
-[![Entity recipe literal.png](/wikidata/images/2/24/Entity_recipe_literal.png)](offline_stub)
+[![Entity recipe literal.png](_wikidata_images_2_24_Entity_recipe_literal.png)](offline_stub)
 
 * Same literal as [**entity type literal**](Ylands_Tile_-_Entity_prototype_literal "Ylands:Tile - Entity prototype literal") but filtered, so it uses only **craftable entities**.
 

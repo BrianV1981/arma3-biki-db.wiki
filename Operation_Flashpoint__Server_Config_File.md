@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")
 
 This article deals with the **server.cfg**, a configuration file which you can use to configure various game server settings such as password, how many votes are needed, welcome messages, etc.

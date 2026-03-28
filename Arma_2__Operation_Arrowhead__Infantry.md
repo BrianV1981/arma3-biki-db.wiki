@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Operation Arrowhead: Reference Lists](offline_stub "Category:Arma 2: Operation Arrowhead: Reference Lists")
 
 This list contains also units of the BAF & PMC DLC content. This content is also included in Patch 1.54 - 1.56 as Lite Version

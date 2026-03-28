@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String change case](index "Ylands Tile - String change case"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## To Upper Case(Source)
 
-[![YlandsTile-945.png](/wikidata/images/d/d6/YlandsTile-945.png)](offline_stub)
+[![YlandsTile-945.png](_wikidata_images_d_d6_YlandsTile-945.png)](offline_stub)
 
 ```
 toUpperCase(): string;

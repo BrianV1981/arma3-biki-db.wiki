@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -22,7 +20,7 @@ Parameters:
 :   targetIgnore: [Object](Object "Object") - target object to exclude from results. [objNull](objNull "objNull") - return every target
 :   targetSide: [Side](Side "Side") - desired side of the target. [sideUnknown](sideUnknown "sideUnknown") - any side
 :   targetType: [String](String "String") - desired target [typeOf](typeOf "typeOf"). "" - any type
-:   targetPosition: [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position") - desired target position (only [x,y] is considered). Position tolerance is 200m from the actual position of the target. [] - any position
+:   targetPosition: [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position) - desired target position (only [x,y] is considered). Position tolerance is 200m from the actual position of the target. [] - any position
 :   targetMaxAge: [Number](Number "Number") - desired max age of the target. This will limit returned results to the targets younger than specified age. 0 - any age
 
 Return Value:

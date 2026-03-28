@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Charpanel](index "Ylands Codex Charpanel"))
 
 Character panel shows your character and state, Inventory, Crafting, Blueprints, Costumes and Pets tabs.

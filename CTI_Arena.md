@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Tournaments](offline_stub "Category:Operation Flashpoint: Tournaments")
 
 **CTI Arena** is a [CTI](Capture_The_Island "Capture The Island") tournament crew who have so far arranged one tournament.

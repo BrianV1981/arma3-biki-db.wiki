@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Tag info definition literal](index "Ylands Tile - Tag info definition literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

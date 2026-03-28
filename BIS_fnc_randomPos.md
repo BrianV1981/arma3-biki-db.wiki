@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -33,7 +31,7 @@ Parameters:
     * [String](String "String") - marker name or special tags names: "water" - exclude water, "ground" - exclude land
     * [Array](Array "Array") - in format [center, radius] or [center, [a, b, angle, rect]]
     * [Location](Location "Location") - location
-:   code: [Code](Code "Code") - (Optional, default { <true> }) custom condition which should return true for current position candidate passed in [_this](Magic_Variables#this "Magic Variables") variable to be accepted. If not specified all candidates are accepted
+:   code: [Code](Code "Code") - (Optional, default { <true> }) custom condition which should return true for current position candidate passed in [_this](Magic_Variables#this-magic-variables) variable to be accepted. If not specified all candidates are accepted
 
 Return Value:
 :   [Array](Array "Array") - position candidate in format [x,y,z] or [0,0] if position cannot be found
@@ -69,7 +67,7 @@ See also:
 [Tankbuster](offline_stub "User:Tankbuster") - [c](offline_stub "Special:Contributions/Tankbuster")
 :   Posted on Mar 30, 2020 - 21:33 (UTC)
 :   The code parameter here can be quite powerful.
-    If using [Example 5](#Example_5) above, adding code as below will make the returned positions always be on a road.
+    If using [Example 5](#example-5) above, adding code as below will make the returned positions always be on a road.
 
     <private> _randomRoadPosAroundPlayer [=](a___b) [[[<position> <player>, 50]], [], { <isOnRoad> [_this](Magic_Variables#this) }] <call> BIS_fnc_randomPos;
 

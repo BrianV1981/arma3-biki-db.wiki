@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Workstations](index "Ylands Codex Workstations"))
 
 Workstations are used to crafting specific items, materials, some of them are good for cooking.

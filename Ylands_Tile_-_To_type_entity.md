@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - To type entity](index "Ylands Tile - To type entity"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Instructions](offline_stub "Category:Instructions")[Ylands 1.1](offline_stub "Category:Ylands 1.1")

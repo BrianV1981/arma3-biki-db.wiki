@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [action/Arma Actions list](index "action/Arma Actions list"))  
 
 Category: [Actions](offline_stub "Category:Actions")
 
-Actions are events that are usually executed in-game by the player by using the action menu, or by using the action sub-menu of the command menu when executing them upon AI in the the player's group. Actions can also be performed by and upon arbitrary units using the [action](action "action") script command. Executing an action in this way will generally create only the basic effect of that seen when starting actions using the action menu, so it may be necessary to script additional effects to achieve the same effect as the game's default action menu, and to maintain immersion. For example, scripted use of the ["deactivate"](#DEACTIVATE) action will not check the distance between the satchel and the collecting unit, allowing it to be used to pick up a satchel that is many kilometers away. Many actions can be executed by a different unit than the target unit, although in most cases it makes more sense to use the same unit. The unit executing the action will generally bend down as if to pick something up (the action animation), with the action effects taking place when the animation completes. It is possible to use a [game logic](Game_Logic "Game Logic") unit to execute actions without any animation or delay.
+Actions are events that are usually executed in-game by the player by using the action menu, or by using the action sub-menu of the command menu when executing them upon AI in the the player's group. Actions can also be performed by and upon arbitrary units using the [action](action "action") script command. Executing an action in this way will generally create only the basic effect of that seen when starting actions using the action menu, so it may be necessary to script additional effects to achieve the same effect as the game's default action menu, and to maintain immersion. For example, scripted use of the ["deactivate"](#deactivate) action will not check the distance between the satchel and the collecting unit, allowing it to be used to pick up a satchel that is many kilometers away. Many actions can be executed by a different unit than the target unit, although in most cases it makes more sense to use the same unit. The unit executing the action will generally bend down as if to pick something up (the action animation), with the action effects taking place when the animation completes. It is possible to use a [game logic](Game_Logic "Game Logic") unit to execute actions without any animation or delay.
 
 # General Syntax
 
@@ -12,7 +10,7 @@ Actions are events that are usually executed in-game by the player by using the 
 
 :   |  |  |
     | --- | --- |
-    | *unit*: | [Object](Object#Unit "Object"). Can be any occupied [vehicle](Object#Vehicle "Object") or [person](Object#Person "Object") that is not in a vehicle. |
+    | *unit*: | [Object](Object#unit-object). Can be any occupied [vehicle](Object#vehicle-object) or [person](Object#person-object) that is not in a vehicle. |
     | *"actionType"*: | [String](String "String"). Not case sensitive. |
     | *parameter(s)*: | Various [data types](Data_Types "Data Types"), dependant on the action used. The number of required parameters depends on the action type. |
 
@@ -204,7 +202,7 @@ SoldierOne <action> ["GEAR", SoldierTwo]
 
 :   |  |  |
     | --- | --- |
-    | **Description**: | Instantly moves a person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the primary gunner. If the gunner position is already occupied by another living person or it does not exist, the boarding will fail. Also see [getInTurret](#GetInTurret). |
+    | **Description**: | Instantly moves a person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the primary gunner. If the gunner position is already occupied by another living person or it does not exist, the boarding will fail. Also see [getInTurret](#getinturret). |
     | **Syntax**: | *unit* action ["getInGunner", *targetVehicle*] |
     |  | Where *unit* is the person to board, and *targetVehicle* is the vehicle to be boarded. |
     | **Example**: | soldierOne <action> ["getInGunner", mySpotlight] |
@@ -213,7 +211,7 @@ SoldierOne <action> ["GEAR", SoldierTwo]
 
 :   |  |  |
     | --- | --- |
-    | **Description**: | This action is identical to [getInDriver](#GetInDriver). It instantly moves an person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the driver/pilot. The boarding will fail if the position is already occupied or does not exist. |
+    | **Description**: | This action is identical to [getInDriver](#getindriver). It instantly moves an person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the driver/pilot. The boarding will fail if the position is already occupied or does not exist. |
     | **Syntax**: | *unit* action ["getInPilot", *targetVehicle*] |
     |  | Where *unit* is the person to board, and *targetVehicle* is the vehicle to be boarded. |
     | **Example**: | pilotOne <action> ["getInPilot", chopperOne] |
@@ -222,7 +220,7 @@ SoldierOne <action> ["GEAR", SoldierTwo]
 
 :   |  |  |
     | --- | --- |
-    | **Description**: | Instantly moves a person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the specified turret user. If the turret position is already occupied by another living person the boarding will fail. If the turret position does not exist, ArmA may crash (no longer true for Arma 2 / OA). See also [getInGunner](#GetInGunner). |
+    | **Description**: | Instantly moves a person (who is not already in a vehicle) to the appropriate boarding position of a vehicle, then they attempt to board the vehicle as the specified turret user. If the turret position is already occupied by another living person the boarding will fail. If the turret position does not exist, ArmA may crash (no longer true for Arma 2 / OA). See also [getInGunner](#getingunner). |
     | **Syntax**: | *unit* action ["getInTurret", *targetVehicle*, *turretArray*] |
     |  | Where *unit* is the person to board, and *targetVehicle* is the vehicle to be boarded, and *turretArray* is an array defining the turret. For example, *[1]* would be a vehicle's second turret, and *[0, 2, 1]* is the second turret of the third turret of the first turret. A vehicle's turret order is defined in it is class CfgVehicles of the Config. |
     | **Examples**: | gunnerTwo <action> ["getInTurret", myUH60MG, [1]] tankCommanderOne <action> ["getInTurret", myT72, [0,1]] |
@@ -231,7 +229,7 @@ SoldierOne <action> ["GEAR", SoldierTwo]
 
 :   |  |  |
     | --- | --- |
-    | **Description**: | Causes a person to disembark from a vehicle, without a parachute in the case of aircraft. See also [eject](#Eject). |
+    | **Description**: | Causes a person to disembark from a vehicle, without a parachute in the case of aircraft. See also [eject](#eject). |
     | **Syntax**: | *unit* action ["getOut", *targetVehicle*] |
     |  | Where *unit* is the person to disembark, and *targetVehicle* is the vehicle to disembark from. |
     | **Example**: | soldierOne <action> ["getOut", carOne] |
@@ -285,7 +283,7 @@ SoldierOne <action> ["GEAR", SoldierTwo]
 
 :   |  |  |
     | --- | --- |
-    | **Description**: | Causes a person to play an animation as if mounting the top of a ladder, then instantly teleport onto the specified ladder in the specified position. If the person is controlled by AI, they will automatically climb up or down the ladder. If the 2 parameter syntax is used, the person will become stuck in the ladder mounting animation state until the [ladderOff](#ladderOff) action is executed upon them. It may also crash ArmA (pre 1.09). |
+    | **Description**: | Causes a person to play an animation as if mounting the top of a ladder, then instantly teleport onto the specified ladder in the specified position. If the person is controlled by AI, they will automatically climb up or down the ladder. If the 2 parameter syntax is used, the person will become stuck in the ladder mounting animation state until the [ladderOff](#ladderoff) action is executed upon them. It may also crash ArmA (pre 1.09). |
     | **Syntax**: | *unit* action ["ladderDown", *targetObject*] |
     |  | *unit* action ["ladderDown", *targetObject*, *ladderNumber*, *positionNumber*] |
     |  | Where *unit* is any person unit, *targetObject* is an object with a ladder, *ladderNumber* is a number defining the desired ladder, and *positionNumber* is a number defining the desired position. |
@@ -295,7 +293,7 @@ SoldierOne <action> ["GEAR", SoldierTwo]
 
 :   |  |  |
     | --- | --- |
-    | **Description**: | Causes a person to play an animation as if mounting the bottom of a ladder, then instantly teleport onto the specified ladder in the specified position. If the person is controlled by AI, they will automatically climb up or down the ladder. If the 2 parameter syntax is used, the person will become stuck in the ladder mounting animation state until the [ladderOff](#ladderOff) action is executed upon them. It may also crash ArmA (pre 1.09). |
+    | **Description**: | Causes a person to play an animation as if mounting the bottom of a ladder, then instantly teleport onto the specified ladder in the specified position. If the person is controlled by AI, they will automatically climb up or down the ladder. If the 2 parameter syntax is used, the person will become stuck in the ladder mounting animation state until the [ladderOff](#ladderoff) action is executed upon them. It may also crash ArmA (pre 1.09). |
     | **Syntax**: | *unit* action ["ladderUp", *targetObject*] |
     |  | *unit* action ["ladderUp", *targetObject*, *ladderNumber*, *positionNumber*] |
     |  | Where *unit* is any person unit, *targetObject* is an object with a ladder, *ladderNumber* is a number defining the desired ladder, and *positionNumber* is a number defining the desired position. |
@@ -315,13 +313,13 @@ SoldierOne <action> ["GEAR", SoldierTwo]
 
 :   |  |
     | --- |
-    | **Description**: This action appears to be identical to [LadderDown](#LadderDown). |
+    | **Description**: This action appears to be identical to [LadderDown](#ladderdown). |
 
 ## LadderOnUp
 
 :   |  |
     | --- |
-    | **Description**: This action appears to be identical to [LadderUp](#LadderUp). |
+    | **Description**: This action appears to be identical to [LadderUp](#ladderup). |
 
 ## Land
 
@@ -363,7 +361,7 @@ SoldierOne <action> ["GEAR", SoldierTwo]
 
 :   |  |  |
     | --- | --- |
-    | **Description**: | Turns on the headlights of an empty vehicle. If vehicle is AI-controlled, see notes under the [LightOff](ArmA__Actions#LightOff "ArmA: Actions") action. |
+    | **Description**: | Turns on the headlights of an empty vehicle. If vehicle is AI-controlled, see notes under the [LightOff](ArmA__Actions#lightoff-arma-actions) action. |
     | **Syntax**: | *unit* action ["lightOn", *targetVehicle*] |
     |  | Where *unit* is any unit (no action animation is performed) and *targetVehicle* is a vehicle with lights. |
     | **Example**: | <player> <action> ["lightOn", spotLight] |
@@ -441,7 +439,7 @@ SoldierOne <action> ["GEAR", SoldierTwo]
 
 :   |  |  |
     | --- | --- |
-    | **Description**: | Move a unit to the primary gunner's position within a vehicle. If another unit is already in that position, the units will swap positions. See also [moveToTurret](#MoveToTurret). |
+    | **Description**: | Move a unit to the primary gunner's position within a vehicle. If another unit is already in that position, the units will swap positions. See also [moveToTurret](#movetoturret). |
     | **Syntax**: | *unit* action ["moveToGunner", *targetVehicle*] |
     |  | Where *unit* is a unit within *targetVehicle*. |
     | **Example**: | <player> <action> ["moveToGunner", <vehicle> <player>] |
@@ -450,7 +448,7 @@ SoldierOne <action> ["GEAR", SoldierTwo]
 
 :   |  |
     | --- |
-    | **Description**: Identical to [moveToDriver](#MoveToDriver). |
+    | **Description**: Identical to [moveToDriver](#movetodriver). |
 
 ## MoveToTurret
 

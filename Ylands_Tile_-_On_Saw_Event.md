@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Saw Event](index "Ylands Tile - On Saw Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Saw
 
-[![YlandsTile-393.png](/wikidata/images/f/f1/YlandsTile-393.png)](offline_stub)
+[![YlandsTile-393.png](_wikidata_images_f_f1_YlandsTile-393.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when a **tree** is being sawed down.
 
 ## On Saw
 
-[![YlandsTile-394.png](/wikidata/images/4/45/YlandsTile-394.png)](offline_stub)
+[![YlandsTile-394.png](_wikidata_images_4_45_YlandsTile-394.png)](offline_stub)
 
 ### Availability
 

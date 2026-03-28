@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 [Spearhead 1944](Spearhead_1944 "Spearhead 1944") introduces a scripted nametag system. While it was designed for the campaign to aid new players it can also be enabled in other scenarios.
@@ -14,7 +12,7 @@ The nametags show the [role](Spearhead_1944_CfgRoles "Spearhead 1944 CfgRoles"),
 
 ## Setup
 
-Put the following code into the [initPlayerLocal.sqf](Event_Scripts#initPlayerLocal.sqf "Event Scripts").
+Put the following code into the [initPlayerLocal.sqf](Event_Scripts#initplayerlocalsqf-event-scripts).
 
 [] <call> SPE_MISSIONUTILITYFUNCTIONS_fnc_NameTags;
 

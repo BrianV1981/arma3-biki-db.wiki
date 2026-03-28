@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.99") [1.99](offline_stub "Category:Introduced with Operation Flashpoint version 1.99")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.06") [1.06](offline_stub "Category:Introduced with Armed Assault version 1.06")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Returns [true](true "true") if the machine executing the command is the server in a multiplayer game or is running single player. It will return [true](true "true") for both dedicated and player-hosted server. See also [Multiplayer Scripting/machines](Multiplayer_Scripting#Different_machines_and_how_to_target_them "Multiplayer Scripting").
+:   Returns [true](true "true") if the machine executing the command is the server in a multiplayer game or is running single player. It will return [true](true "true") for both dedicated and player-hosted server. See also [Multiplayer Scripting/machines](Multiplayer_Scripting#different-machines-and-how-to-target-them-multiplayer-scripting).
 
 Groups:
 :   [Multiplayer](offline_stub "Category:Command Group: Multiplayer")
@@ -41,7 +39,7 @@ See also:
 [Igneous01](offline_stub "User:Igneous01")
 :   **Before Arma 3 and server-only triggers:** You can use isServer inside the condition of a trigger to have the trigger activate only for the server. All other conditions for the trigger will be checked across all machines, but it will only activate the trigger created on the server. For example:
 
-    [this](Magic_Variables#this_2) [&&](a____b) isServer
+    [this](Magic_Variables#this-2) [&&](a____b) isServer
 :   Posted on 2014-12-21 - 14:51 (UTC)
 
 [Killzone_Kid](offline_stub "User:Killzone Kid")

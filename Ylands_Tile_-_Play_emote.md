@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Play emote](index "Ylands Tile - Play emote"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Play Emote(Actor, Emote)
 
-[![YlandsTile-157.png](/wikidata/images/5/5b/YlandsTile-157.png)](offline_stub)
+[![YlandsTile-157.png](_wikidata_images_5_5b_YlandsTile-157.png)](offline_stub)
 
 ```
 static playEmote(entity: YEntity, emote: YEmote): void;

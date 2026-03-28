@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Repeat](index "Ylands Tile - Repeat"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Loop Repeat N Times
 
-[![YlandsTile-200.png](/wikidata/images/d/de/YlandsTile-200.png)](offline_stub)
+[![YlandsTile-200.png](_wikidata_images_d_de_YlandsTile-200.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On airtank refill-deplete](index "Ylands Tile - On airtank refill-deplete"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

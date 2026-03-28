@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")[Arma 2](offline_stub "Category:Arma 2")
 
 | GermA Modification | |
@@ -16,7 +14,7 @@ The GermA Mod (German Addons Mod) was formed in February 2010 by [Marseille77](o
 
 ### Objects Pack
 
-[![Miscpack15.jpg](/wikidata/images/thumb/6/66/Miscpack15.jpg/150px-Miscpack15.jpg)](offline_stub)
+[![Miscpack15.jpg](_wikidata_images_thumb_6_66_Miscpack15.jpg_150px-Miscpack15.jpg)](offline_stub)
 
 * *Download* (dead link)
 
@@ -40,7 +38,7 @@ This pack contains objects that exist on german streets between 1932 till today.
 
 ### Sign Pack
 
-[![Signs.jpg](/wikidata/images/thumb/0/0f/Signs.jpg/150px-Signs.jpg)](offline_stub)
+[![Signs.jpg](_wikidata_images_thumb_0_0f_Signs.jpg_150px-Signs.jpg)](offline_stub)
 
 * [Download](http://www.armedassault.info/download.php?cat=addons&id=1350)
 
@@ -54,7 +52,7 @@ This pack contains different german traffic signs from 1938 till today. The sign
 
 ### Civil Pack
 
-[![Kpfs civ.jpg](/wikidata/images/thumb/2/22/Kpfs_civ.jpg/150px-Kpfs_civ.jpg)](offline_stub)
+[![Kpfs civ.jpg](_wikidata_images_thumb_2_22_Kpfs_civ.jpg_150px-Kpfs_civ.jpg)](offline_stub)
 
 * *Download* (dead link)
 
@@ -66,22 +64,22 @@ The Civil Pack include civilians from East and West Germany and they favored car
 
 This packs contains police units (east & west) from 1976 - 2012 with old and new uniforms. There also trainpolice and custom officers of this timeframe included. They are featured with guns like Makarov, SIG Sauer or HK.
 
-* [![West German Police (til 2005)](/wikidata/images/thumb/f/fd/Polizei.jpg/120px-Polizei.jpg)](offline_stub "West German Police (til 2005)")
+* [![West German Police (til 2005)](_wikidata_images_thumb_f_fd_Polizei.jpg_120px-Polizei.jpg)](offline_stub "West German Police (til 2005)")
 
   West German Police (til 2005)
-* [![East German Police (til 1990)](/wikidata/images/thumb/e/ef/Kpfs_east_pol.jpg/120px-Kpfs_east_pol.jpg)](offline_stub "East German Police (til 1990)")
+* [![East German Police (til 1990)](_wikidata_images_thumb_e_ef_Kpfs_east_pol.jpg_120px-Kpfs_east_pol.jpg)](offline_stub "East German Police (til 1990)")
 
   East German Police (til 1990)
-* [![German Police Pilot (1998)](/wikidata/images/thumb/1/19/Plz_w3_ge_pilot.jpg/120px-Plz_w3_ge_pilot.jpg)](offline_stub "German Police Pilot (1998)")
+* [![German Police Pilot (1998)](_wikidata_images_thumb_1_19_Plz_w3_ge_pilot.jpg_120px-Plz_w3_ge_pilot.jpg)](offline_stub "German Police Pilot (1998)")
 
   German Police Pilot (1998)
-* [![German Police Officer (2005)](/wikidata/images/thumb/6/67/Policeman_blue_nrw.jpg/120px-Policeman_blue_nrw.jpg)](offline_stub "German Police Officer (2005)")
+* [![German Police Officer (2005)](_wikidata_images_thumb_6_67_Policeman_blue_nrw.jpg_120px-Policeman_blue_nrw.jpg)](offline_stub "German Police Officer (2005)")
 
   German Police Officer (2005)
-* [![GSG9 Operator (2005)](/wikidata/images/thumb/2/27/Gsg9_2005.jpg/120px-Gsg9_2005.jpg)](offline_stub "GSG9 Operator (2005)")
+* [![GSG9 Operator (2005)](_wikidata_images_thumb_2_27_Gsg9_2005.jpg_120px-Gsg9_2005.jpg)](offline_stub "GSG9 Operator (2005)")
 
   GSG9 Operator (2005)
-* [![German Customs Officers (2012)](/wikidata/images/thumb/f/fe/Ge_customs_2012.jpg/120px-Ge_customs_2012.jpg)](offline_stub "German Customs Officers (2012)")
+* [![German Customs Officers (2012)](_wikidata_images_thumb_f_fe_Ge_customs_2012.jpg_120px-Ge_customs_2012.jpg)](offline_stub "German Customs Officers (2012)")
 
   German Customs Officers (2012)
 
@@ -91,16 +89,16 @@ This packs contains police units (east & west) from 1976 - 2012 with old and new
 
 This pack deals about the German Special Police units (GSG9/ZUZ). They featured with guns of their era. It includes also a helicopter and a landrover reskin.
 
-* [![BGS](/wikidata/images/thumb/2/20/BGS1.jpg/120px-BGS1.jpg)](offline_stub "BGS")
+* [![BGS](_wikidata_images_thumb_2_20_BGS1.jpg_120px-BGS1.jpg)](offline_stub "BGS")
 
   BGS
-* [![GSG9 (old)](/wikidata/images/thumb/a/ab/GSG9a.jpg/120px-GSG9a.jpg)](offline_stub "GSG9 (old)")
+* [![GSG9 (old)](_wikidata_images_thumb_a_ab_GSG9a.jpg_120px-GSG9a.jpg)](offline_stub "GSG9 (old)")
 
   GSG9 (old)
-* [![UH-1 with Pilot](/wikidata/images/thumb/6/69/Bgs_pilot.jpg/120px-Bgs_pilot.jpg)](offline_stub "UH-1 with Pilot")
+* [![UH-1 with Pilot](_wikidata_images_thumb_6_69_Bgs_pilot.jpg_120px-Bgs_pilot.jpg)](offline_stub "UH-1 with Pilot")
 
   UH-1 with Pilot
-* [![ZUZ](/wikidata/images/thumb/0/08/Kpfs_zuz.jpg/120px-Kpfs_zuz.jpg)](offline_stub "ZUZ")
+* [![ZUZ](_wikidata_images_thumb_0_08_Kpfs_zuz.jpg_120px-Kpfs_zuz.jpg)](offline_stub "ZUZ")
 
   ZUZ
 
@@ -118,10 +116,10 @@ A pack who contains objects and buildings for the Berlin Wall who existed from 1
 
 This pack features weapons of Germany between 1945 til now and is needed for Police or BGS addon e.g.
 
-* [![West German Weapons](/wikidata/images/thumb/e/e8/Weapons_frg.jpg/120px-Weapons_frg.jpg)](offline_stub "West German Weapons")
+* [![West German Weapons](_wikidata_images_thumb_e_e8_Weapons_frg.jpg_120px-Weapons_frg.jpg)](offline_stub "West German Weapons")
 
   West German Weapons
-* [![East German Weapons](/wikidata/images/thumb/d/dd/Weapons_gdr.jpg/120px-Weapons_gdr.jpg)](offline_stub "East German Weapons")
+* [![East German Weapons](_wikidata_images_thumb_d_dd_Weapons_gdr.jpg_120px-Weapons_gdr.jpg)](offline_stub "East German Weapons")
 
   East German Weapons
 
@@ -139,47 +137,47 @@ This pack features weapons of Germany between 1945 til now and is needed for Pol
 
 ## Gallery
 
-* [![Officials (BW Pack)](/wikidata/images/thumb/5/51/KPFS_bwpack.jpg/120px-KPFS_bwpack.jpg)](offline_stub "Officials (BW Pack)")
+* [![Officials (BW Pack)](_wikidata_images_thumb_5_51_KPFS_bwpack.jpg_120px-KPFS_bwpack.jpg)](offline_stub "Officials (BW Pack)")
 
   Officials  
   (BW Pack)
-* [![MARS (BW Pack)](/wikidata/images/thumb/4/4e/kpfs_mars.jpg/120px-kpfs_mars.jpg)](offline_stub "MARS (BW Pack)")
+* [![MARS (BW Pack)](_wikidata_images_thumb_4_4e_kpfs_mars.jpg_120px-kpfs_mars.jpg)](offline_stub "MARS (BW Pack)")
 
   MARS  
   (BW Pack)
-* [![Officer (NVA Pack)](/wikidata/images/thumb/4/4b/Kpfs_off_nva.jpg/120px-Kpfs_off_nva.jpg)](offline_stub "Officer (NVA Pack)")
+* [![Officer (NVA Pack)](_wikidata_images_thumb_4_4b_Kpfs_off_nva.jpg_120px-Kpfs_off_nva.jpg)](offline_stub "Officer (NVA Pack)")
 
   Officer  
   (NVA Pack)
-* [![Vehicles (NVA Pack)](/wikidata/images/thumb/1/1b/Kpfs_nva.jpg/120px-Kpfs_nva.jpg)](offline_stub "Vehicles (NVA Pack)")
+* [![Vehicles (NVA Pack)](_wikidata_images_thumb_1_1b_Kpfs_nva.jpg_120px-Kpfs_nva.jpg)](offline_stub "Vehicles (NVA Pack)")
 
   Vehicles  
   (NVA Pack)
-* [![LAK II (Objects)](/wikidata/images/thumb/f/fc/Kpfs_obj_nva.jpg/120px-Kpfs_obj_nva.jpg)](offline_stub "LAK II (Objects)")
+* [![LAK II (Objects)](_wikidata_images_thumb_f_fc_Kpfs_obj_nva.jpg_120px-Kpfs_obj_nva.jpg)](offline_stub "LAK II (Objects)")
 
   LAK II  
   (Objects)
-* [![Flecktarn Troops (German Camo Pack)](/wikidata/images/thumb/8/86/germa_camo_soldiers.jpg/120px-germa_camo_soldiers.jpg)](offline_stub "Flecktarn Troops (German Camo Pack)")
+* [![Flecktarn Troops (German Camo Pack)](_wikidata_images_thumb_8_86_germa_camo_soldiers.jpg_120px-germa_camo_soldiers.jpg)](offline_stub "Flecktarn Troops (German Camo Pack)")
 
   Flecktarn Troops  
   (German Camo Pack)
-* [![ISAF Troops (German Camo Pack)](/wikidata/images/thumb/2/23/germa_isaf.jpg/120px-germa_isaf.jpg)](offline_stub "ISAF Troops (German Camo Pack)")
+* [![ISAF Troops (German Camo Pack)](_wikidata_images_thumb_2_23_germa_isaf.jpg_120px-germa_isaf.jpg)](offline_stub "ISAF Troops (German Camo Pack)")
 
   ISAF Troops  
   (German Camo Pack)
-* [![German UNOSOM Pack (Vehicles from GAF)](/wikidata/images/thumb/e/eb/unosom.jpg/120px-unosom.jpg)](offline_stub "German UNOSOM Pack (Vehicles from GAF)")
+* [![German UNOSOM Pack (Vehicles from GAF)](_wikidata_images_thumb_e_eb_unosom.jpg_120px-unosom.jpg)](offline_stub "German UNOSOM Pack (Vehicles from GAF)")
 
   German UNOSOM Pack  
   (Vehicles from [GAF](German_Armed_Forces "German Armed Forces"))
-* [![German MP (Military Police Pack)](/wikidata/images/thumb/6/60/GermA_MP_GER90.jpg/120px-GermA_MP_GER90.jpg)](offline_stub "German MP (Military Police Pack)")
+* [![German MP (Military Police Pack)](_wikidata_images_thumb_6_60_GermA_MP_GER90.jpg_120px-GermA_MP_GER90.jpg)](offline_stub "German MP (Military Police Pack)")
 
   German MP  
   (Military Police Pack)
-* [![Borgward B2000 (German Retro Pack)](/wikidata/images/thumb/f/f2/germa_borgward_early.jpg/120px-germa_borgward_early.jpg)](offline_stub "Borgward B2000 (German Retro Pack)")
+* [![Borgward B2000 (German Retro Pack)](_wikidata_images_thumb_f_f2_germa_borgward_early.jpg_120px-germa_borgward_early.jpg)](offline_stub "Borgward B2000 (German Retro Pack)")
 
   Borgward B2000  
   (German Retro Pack)
-* [![Munga Jeep (German Retro Pack)](/wikidata/images/thumb/7/73/GermA_Retro_BW_Munga.jpg/120px-GermA_Retro_BW_Munga.jpg)](offline_stub "Munga Jeep (German Retro Pack)")
+* [![Munga Jeep (German Retro Pack)](_wikidata_images_thumb_7_73_GermA_Retro_BW_Munga.jpg_120px-GermA_Retro_BW_Munga.jpg)](offline_stub "Munga Jeep (German Retro Pack)")
 
   Munga Jeep  
   (German Retro Pack)

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Timmey](offline_stub "User:Timmey")(Redirected from [Timmey's Sandbox](index "Timmey's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

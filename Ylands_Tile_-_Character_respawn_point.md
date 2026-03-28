@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character respawn point](index "Ylands Tile - Character respawn point"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Respawn Point
 
-[![YlandsTile-260-get.png](/wikidata/images/6/69/YlandsTile-260-get.png)](offline_stub)
+[![YlandsTile-260-get.png](_wikidata_images_6_69_YlandsTile-260-get.png)](offline_stub)
 
-[![YlandsTile-260-set.png](/wikidata/images/d/dc/YlandsTile-260-set.png)](offline_stub)
+[![YlandsTile-260-set.png](_wikidata_images_d_dc_YlandsTile-260-set.png)](offline_stub)
 
 ```
 get respawnPoint(): YLogic;

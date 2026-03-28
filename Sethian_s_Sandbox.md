@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Sethian](offline_stub "User:Sethian")(Redirected from [Sethian's Sandbox](index "Sethian's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

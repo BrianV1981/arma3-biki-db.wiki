@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -15,18 +13,18 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 ## Introduction
 
-A more customizable and modern version of [CT_BUTTON](CT_BUTTON "CT BUTTON") that also supports [Structured Text](Structured_Text "Structured Text") and an image with text at the same time (see [below](#Other_examples)).
+A more customizable and modern version of [CT_BUTTON](CT_BUTTON "CT BUTTON") that also supports [Structured Text](Structured_Text "Structured Text") and an image with text at the same time (see [below](#other-examples)).
 
-* [![The escape menu with shortcutbuttons in the bottom left.](/wikidata/images/thumb/8/86/A3_console_mission.jpg/240px-A3_console_mission.jpg)](offline_stub "The escape menu with shortcutbuttons in the bottom left.")
+* [![The escape menu with shortcutbuttons in the bottom left.](_wikidata_images_thumb_8_86_A3_console_mission.jpg_240px-A3_console_mission.jpg)](offline_stub "The escape menu with shortcutbuttons in the bottom left.")
 
   The escape menu with shortcutbuttons in the bottom left.
-* [![ShortcutButton with the steam logo (texture) and text.](/wikidata/images/thumb/c/c8/CT_SHORTCUTBUTTON_steam.png/240px-CT_SHORTCUTBUTTON_steam.png)](offline_stub "ShortcutButton with the steam logo (texture) and text.")
+* [![ShortcutButton with the steam logo (texture) and text.](_wikidata_images_thumb_c_c8_CT_SHORTCUTBUTTON_steam.png_240px-CT_SHORTCUTBUTTON_steam.png)](offline_stub "ShortcutButton with the steam logo (texture) and text.")
 
   ShortcutButton with the steam logo (texture) and text.
-* [![ShortcutButton with secondary text.](/wikidata/images/thumb/a/a8/CT_SHORTCUTBUTTON_secondaryText.jpg/240px-CT_SHORTCUTBUTTON_secondaryText.jpg)](offline_stub "ShortcutButton with secondary text.")
+* [![ShortcutButton with secondary text.](_wikidata_images_thumb_a_a8_CT_SHORTCUTBUTTON_secondaryText.jpg_240px-CT_SHORTCUTBUTTON_secondaryText.jpg)](offline_stub "ShortcutButton with secondary text.")
 
   ShortcutButton with secondary text.
-* [![Image and text on the same button.](/wikidata/images/thumb/0/01/CT_SHORTCUT_BUTTON-Steam.png/240px-CT_SHORTCUT_BUTTON-Steam.png)](offline_stub "Image and text on the same button.")
+* [![Image and text on the same button.](_wikidata_images_thumb_0_01_CT_SHORTCUT_BUTTON-Steam.png_240px-CT_SHORTCUT_BUTTON-Steam.png)](offline_stub "Image and text on the same button.")
 
   Image and text on the same button.
 
@@ -37,14 +35,14 @@ A more customizable and modern version of [CT_BUTTON](CT_BUTTON "CT BUTTON") tha
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [Events: Button](User_Interface_Event_Handlers#Button_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [Events: Button](User_Interface_Event_Handlers#button-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -146,7 +144,7 @@ Type
 :   [Class](TokenNameValueTypes "TokenNameValueTypes")
 
 Description
-:   Attributes of the text (Only 'font' has effect). See [Structured Text control text attributes](CT_STRUCTURED_TEXT#Attributes "CT STRUCTURED TEXT").
+:   Attributes of the text (Only 'font' has effect). See [Structured Text control text attributes](CT_STRUCTURED_TEXT#attributes-ct-structured-text).
 
 ```
 class Attributes
@@ -181,7 +179,7 @@ Type
 :   [Boolean](TokenNameValueTypes "TokenNameValueTypes")
 
 Description
-:   Introduced with [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10"). Default: [false](false "false"). When this attribute set to [true](true "true") the texture will be rendered in the following way:
+:   Introduced with [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10"). Default: [false](false "false"). When this attribute set to [true](true "true") the texture will be rendered in the following way:
 
 * If the original texture aspect ratio is 2:1 or more (w >= 2 * h) and the button aspect ration is 2:1 or more (w >= 2 * h), the corners of the texture are preserved (rounded corners would scale but not stretch).
 * In all other cases the texture is stretched to cover the button.
@@ -531,7 +529,7 @@ Type
 :   [Class](TokenNameValueTypes "TokenNameValueTypes")
 
 Description
-:   Position of the text. Useful for aligning with  [ShortcutPos](#ShortcutPos).
+:   Position of the text. Useful for aligning with  [ShortcutPos](#shortcutpos).
 
 ```
 class TextPos
@@ -584,7 +582,7 @@ url = "https://steamcommunity.com/workshop/browse?appid=107410";
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

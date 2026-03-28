@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
-[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -20,12 +18,12 @@ Syntax:
 :   getUserInfo playerID
 
 Parameters:
-:   playerID: [String](String "String") - user DirectPlay ID (see [getPlayerID](getPlayerID "getPlayerID"), [PlayerConnected](Arma_3__Mission_Event_Handlers#PlayerConnected "Arma 3: Mission Event Handlers"))
+:   playerID: [String](String "String") - user DirectPlay ID (see [getPlayerID](getPlayerID "getPlayerID"), [PlayerConnected](Arma_3__Mission_Event_Handlers#playerconnected-arma-3-mission-event-handlers))
 
 Return Value:
 :   [Array](Array "Array") with [playerID, owner, playerUID, soldierName, displayName, steamProfileName, clientStateNumber, isHeadless, adminState, networkInfo, playerObject]
 
-    * 0 - playerID: [String](String "String") - user DirectPlay ID (see [getPlayerID](getPlayerID "getPlayerID"), [PlayerConnected](Arma_3__Mission_Event_Handlers#PlayerConnected "Arma 3: Mission Event Handlers"))
+    * 0 - playerID: [String](String "String") - user DirectPlay ID (see [getPlayerID](getPlayerID "getPlayerID"), [PlayerConnected](Arma_3__Mission_Event_Handlers#playerconnected-arma-3-mission-event-handlers))
     * 1 - owner: [Number](Number "Number") - user owner (see [owner](owner "owner"))
     * 2 - playerUID: [String](String "String") - player UID (see [getPlayerUID](getPlayerUID "getPlayerUID"))
     * 3 - soldierName: [String](String "String") - player name (see [profileName](profileName "profileName"))
@@ -49,7 +47,7 @@ Syntax:
 :   playerID getUserInfo infoIndex
 
 Parameters:
-:   playerID: [String](String "String") - user DirectPlay ID (see [getPlayerID](getPlayerID "getPlayerID"), [PlayerConnected](Arma_3__Mission_Event_Handlers#PlayerConnected "Arma 3: Mission Event Handlers"))
+:   playerID: [String](String "String") - user DirectPlay ID (see [getPlayerID](getPlayerID "getPlayerID"), [PlayerConnected](Arma_3__Mission_Event_Handlers#playerconnected-arma-3-mission-event-handlers))
 :   infoIndex: [Number](Number "Number") - the index of the data in the return array (see main syntax)
 
 Return Value:

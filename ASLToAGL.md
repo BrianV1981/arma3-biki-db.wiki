@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_1.50 "Category:Introduced with Arma 3 version 1.50") [1.50](Category_Introduced_with_Arma_3_version_1.50 "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](Category_Introduced_with_Arma_3_version_1.50 "Category:Introduced with Arma 3 version 1.50") [1.50](Category_Introduced_with_Arma_3_version_1.50 "Category:Introduced with Arma 3 version 1.50")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Converts position from [PositionASL](Position#PositionASL "Position") to [PositionAGL](Position#PositionAGL "Position")
+:   Converts position from [PositionASL](Position#positionasl-position) to [PositionAGL](Position#positionagl-position)
 
 Groups:
 :   [Positions](Category_Command_Group__Positions "Category:Command Group: Positions")
@@ -18,10 +16,10 @@ Syntax:
 :   ASLToAGL posASL
 
 Parameters:
-:   posASL: [PositionASL](Position#PositionASL "Position") - position to convert
+:   posASL: [PositionASL](Position#positionasl-position) - position to convert
 
 Return Value:
-:   [PositionAGL](Position#PositionAGL "Position")
+:   [PositionAGL](Position#positionagl-position)
 
 ### Examples
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character immunity](index "Ylands Tile - Character immunity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

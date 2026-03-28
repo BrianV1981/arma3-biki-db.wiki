@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoint: FAQ")
 
 ## What is the OFP Game Of The Year edition?
 
-On November 15, 2002, Codemasters announced the international release of the OFP Game Of The Year (GOTY) edition (for North America, read [here](#I_can't_find_the_GOTY_edition_anywhere!)). GOTY combines OFP's original Cold War Crisis version, Codemasters' Red Hammer campaign and OFP: Resistance into a single package and install process, at a substantially reduced price over purchasing all of these separately.
+On November 15, 2002, Codemasters announced the international release of the OFP Game Of The Year (GOTY) edition (for North America, read [here](#i-cant-find-the-goty-edition-anywhere)). GOTY combines OFP's original Cold War Crisis version, Codemasters' Red Hammer campaign and OFP: Resistance into a single package and install process, at a substantially reduced price over purchasing all of these separately.
 
 The GOTY edition's CD will install OFP version 1.85.
 
@@ -24,7 +22,7 @@ The GOTY edition includes the Red Hammer campaign, while OFP: Resistance doesn't
 
 The GOTY edition installs OFP version 1.85, while OFP: Resistance installs OFP version 1.75. Of course, you can upgrade either of them to the most recent OFP version with the latest upgrade patch released by BIS.
 
-The third CD of the GOTY edition contains 18 audio tracks of music from OFP, playable with WinAmp, Windows Media Player or a similar CD audio player. However, you can obtain these tracks and more by extracting the audio files yourself from your existing OFP CDs. Details can be found in [this FAQ item](Operation_Flashpoint__FAQ__Miscellaneous#Who_composed_OFP's_music_and_from_where_can_I_download_the_music_files? "Operation Flashpoint: FAQ: Miscellaneous").
+The third CD of the GOTY edition contains 18 audio tracks of music from OFP, playable with WinAmp, Windows Media Player or a similar CD audio player. However, you can obtain these tracks and more by extracting the audio files yourself from your existing OFP CDs. Details can be found in [this FAQ item](Operation_Flashpoint__FAQ__Miscellaneous#who-composed-ofps-music-and-from-where-can-i-download-the-music-files-operation-flashpoint-faq-miscellaneous).
 
 Other than the above, however, it is the same game with the same features.
 

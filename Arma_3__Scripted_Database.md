@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 
 🕖
@@ -33,7 +31,7 @@ There are theoretically three options:
 
 ### Empty Array Declaration
 
-The most straightforward option. Simply add TAG_database [=](a___b) []; to any script where you want to declare the database, eg [initServer.sqf](Event_Scripts#initServer.sqf "Event Scripts").
+The most straightforward option. Simply add TAG_database [=](a___b) []; to any script where you want to declare the database, eg [initServer.sqf](Event_Scripts#initserversqf-event-scripts).
 
 ### XML Import
 

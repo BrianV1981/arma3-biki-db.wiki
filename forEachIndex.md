@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [forEachIndex](index "forEachIndex"))  
 
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
@@ -45,7 +43,7 @@ Within a [Function](offline_stub "Category:Functions"), the TAG_fnc_functionName
 
 Not engine-maintained, but added by functions_f/initFunctions.sqf – see [scriptName](scriptName "scriptName").
 
-Within a [Function](offline_stub "Category:Functions"), the name of the function that called the current function (same as [_fnc_scriptName](#fnc_scriptName) if the function was not called by another function).
+Within a [Function](offline_stub "Category:Functions"), the name of the function that called the current function (same as [_fnc_scriptName](#fnc-scriptname) if the function was not called by another function).
 
 [![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55") [1.55](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.55")
 

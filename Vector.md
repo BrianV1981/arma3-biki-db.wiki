@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Vector](index "Vector"))  
 
 Category: [Arrays](offline_stub "Category:Arrays")

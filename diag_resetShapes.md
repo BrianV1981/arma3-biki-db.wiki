@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Only available in [Diagnostic](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe"
 Description:
 :   Reload models on-the-fly without the need of restarting the game.
     Changes applied by **diag_resetShapes** are applied to all new entities so restart of mission is not necessarily required - spawning vehicle again or changing back forth weapon should usually do the trick.
-    It works only with [-filePatching](Arma_3__Startup_Parameters#Developer_Options "Arma 3: Startup Parameters") in combination with local data. Command will reload **only** models present in local data.
+    It works only with [-filePatching](Arma_3__Startup_Parameters#developer-options-arma-3-startup-parameters) in combination with local data. Command will reload **only** models present in local data.
 
     ⓘ
 

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -14,10 +12,10 @@ Description:
     ⚠
 
     * this command does not disable collision between PhysX objects
-    * this command has to be executed where objects are [local](Multiplayer_Scripting#Locality "Multiplayer Scripting"), and as long as they do not change locality, the effect of this command will be global:
+    * this command has to be executed where objects are [local](Multiplayer_Scripting#locality-multiplayer-scripting), and as long as they do not change locality, the effect of this command will be global:
       + if the two objects are not local to the same computer, then it has to be executed on both computers to achieve the desired effect
       + if one or both objects change locality, the command needs to be executed again on the new [owner](owner "owner")'s machine(s) to maintain the effect
-    * the feature works by having an object registering a reference to the other object; this command stores such reference on both objects - see [Example 3](#Example_3)
+    * the feature works by having an object registering a reference to the other object; this command stores such reference on both objects - see [Example 3](#example-3)
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")

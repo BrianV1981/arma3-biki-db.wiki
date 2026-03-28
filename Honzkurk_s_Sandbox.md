@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Honzkurk](offline_stub "User:Honzkurk")(Redirected from [Honzkurk's Sandbox](index "Honzkurk's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

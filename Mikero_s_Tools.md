@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Mikero's Tools](index "Mikero's Tools"))  
 
 Category: [Mikero Tools](offline_stub "Category:Mikero Tools")

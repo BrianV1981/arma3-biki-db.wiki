@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [CSLA: Iron Curtain](offline_stub "Category:CSLA: Iron Curtain")
 
 # Indian Summer Campaing
@@ -57,7 +55,7 @@ Help them fight for their cause.
 
 The campaign can be downloaded from steam workshop. Click the picture below to get to appropriate store page.
 
-[![](/wikidata/images/thumb/3/34/csla_is_campaign.jpg/150px-csla_is_campaign.jpg)](https://steamcommunity.com/sharedfiles/filedetails/?id=2534376765)
+[![](_wikidata_images_thumb_3_34_csla_is_campaign.jpg_150px-csla_is_campaign.jpg)](https://steamcommunity.com/sharedfiles/filedetails/?id=2534376765)
 
 Indian Summer Campaign download page
 

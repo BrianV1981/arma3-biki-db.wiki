@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Snypir](offline_stub "User:Snypir")(Redirected from [Snypir's Sandbox](index "Snypir's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

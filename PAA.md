@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [PAA](index "PAA"))  
 
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")

@@ -1,10 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Iron Front: Liberation 1944](index "Iron Front: Liberation 1944"))
 
-[![if box cover.jpg](/wikidata/images/thumb/5/5f/if_box_cover.jpg/250px-if_box_cover.jpg)](offline_stub)
+[![if box cover.jpg](_wikidata_images_thumb_5_5f_if_box_cover.jpg_250px-if_box_cover.jpg)](offline_stub)
 
 ### Introduction
 
@@ -35,10 +33,10 @@ Online is where the battle really heats up in "Iron Front – Liberation 1944": 
 
 ### Gallery
 
-* [![if 1.jpg](/wikidata/images/thumb/7/7b/if_1.jpg/150px-if_1.jpg)](offline_stub)
-* [![if 2.jpg](/wikidata/images/thumb/f/fb/if_2.jpg/150px-if_2.jpg)](offline_stub)
-* [![if 3.jpg](/wikidata/images/thumb/3/36/if_3.jpg/214px-if_3.jpg)](offline_stub)
-* [![if 4.jpg](/wikidata/images/thumb/1/1a/if_4.jpg/214px-if_4.jpg)](offline_stub)
+* [![if 1.jpg](_wikidata_images_thumb_7_7b_if_1.jpg_150px-if_1.jpg)](offline_stub)
+* [![if 2.jpg](_wikidata_images_thumb_f_fb_if_2.jpg_150px-if_2.jpg)](offline_stub)
+* [![if 3.jpg](_wikidata_images_thumb_3_36_if_3.jpg_214px-if_3.jpg)](offline_stub)
+* [![if 4.jpg](_wikidata_images_thumb_1_1a_if_4.jpg_214px-if_4.jpg)](offline_stub)
 
 ### Getting Started
 

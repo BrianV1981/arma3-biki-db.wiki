@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [TheVoodoo](offline_stub "User:TheVoodoo")(Redirected from [TheVoodoo's Sandbox](index "TheVoodoo's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Show Codex Page](index "Ylands Tile - Show Codex Page"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Show Codex Page(Player, Page)
 
-[![YlandsTile-1020.png](/wikidata/images/e/e9/YlandsTile-1020.png)](offline_stub)
+[![YlandsTile-1020.png](_wikidata_images_e_e9_YlandsTile-1020.png)](offline_stub)
 
 ```
 static open(player: YCharacter, page: YCodexPage): void;

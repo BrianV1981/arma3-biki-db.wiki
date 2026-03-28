@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
-[![Taskforce logo 128.png](/wikidata/images/3/32/Taskforce_logo_128.png)](offline_stub)
+[![Taskforce logo 128.png](_wikidata_images_3_32_Taskforce_logo_128.png)](offline_stub)
 
 ## General
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 First Aid is set of 3 modules:
@@ -30,7 +28,7 @@ First Aid is set of 3 modules:
 * place the modules (F7 in editor), each group should have their own set
 * synchronize (F5 in editor) to each player or playable unit (to avoid cases where the system is not started at all, because it was synched to one unit only, and that unit was not selected by anyone in MP role selection)
 
-[![firstaidsync.png](/wikidata/images/6/68/firstaidsync.png)](offline_stub)
+[![firstaidsync.png](_wikidata_images_6_68_firstaidsync.png)](offline_stub)
 
 Modules can also be used with AI units. With them, syncing to just group leader alone is enough.
 

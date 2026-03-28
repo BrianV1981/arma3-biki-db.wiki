@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3](offline_stub "Category:Arma 3")
 
 Format is PBO file name (for [server config](Arma_3__Server_Config_File "Arma 3: Server Config File") mission whitelisting) followed by the in-game name.

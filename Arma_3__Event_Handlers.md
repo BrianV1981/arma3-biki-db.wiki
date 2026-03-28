@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Event Handlers](offline_stub "Category:Event Handlers")
 
 An Event Handler (abbreviated to EH) allows you to automatically monitor and then execute custom code upon particular events being triggered.  
@@ -7,21 +5,21 @@ See also [Event Scripts](Event_Scripts "Event Scripts") for special event trigge
 
 **Main Categories**
 
-1. [Basic Event Handlers](#Basic_Event_Handlers)
-2. [Multiplayer Event Handlers](#Multiplayer_Event_Handlers)
-3. [Mission Event Handlers](#Mission_Event_Handlers)
-4. [Curator Event Handlers](#Curator_Event_Handlers)
-5. [UserAction Event Handlers](#UserAction_Event_Handlers)
-6. [Projectile Event Handlers](#Projectile_Event_Handlers)
-7. [Group Event Handlers](#Group_Event_Handlers)
-8. [Game UI Event Handlers](#Game_UI_Event_Handlers)
-9. [Control/Display UI Event Handlers](#Control/Display_UI_Event_Handlers)
-10. [Music Event Handlers](#Music_Event_Handlers)
-11. [Eden Editor](#Eden_Editor)
-12. [Public Variable Broadcast Event](#Public_Variable_Broadcast_Event)
-13. [Weapon Muzzle Config Events](#Weapon_Muzzle_Config_Events)
-14. [Ammo Config Events](#Ammo_Config_Events)
-15. [BI Scripted Events](#BI_Scripted_Events)
+1. [Basic Event Handlers](#basic-event-handlers)
+2. [Multiplayer Event Handlers](#multiplayer-event-handlers)
+3. [Mission Event Handlers](#mission-event-handlers)
+4. [Curator Event Handlers](#curator-event-handlers)
+5. [UserAction Event Handlers](#useraction-event-handlers)
+6. [Projectile Event Handlers](#projectile-event-handlers)
+7. [Group Event Handlers](#group-event-handlers)
+8. [Game UI Event Handlers](#game-ui-event-handlers)
+9. [Control/Display UI Event Handlers](#controldisplay-ui-event-handlers)
+10. [Music Event Handlers](#music-event-handlers)
+11. [Eden Editor](#eden-editor)
+12. [Public Variable Broadcast Event](#public-variable-broadcast-event)
+13. [Weapon Muzzle Config Events](#weapon-muzzle-config-events)
+14. [Ammo Config Events](#ammo-config-events)
+15. [BI Scripted Events](#bi-scripted-events)
 
 ## Basic Event Handlers
 
@@ -35,10 +33,10 @@ Commands:
 
 ### AnimChanged
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered every time a new animation is started. This EH is only triggered for the 1st animation state in a sequence.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["AnimChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["AnimChanged", {
 <params> ["_unit", "_anim"];
 }];
 
@@ -47,10 +45,10 @@ Triggered every time a new animation is started. This EH is only triggered for t
 
 ### AnimDone
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered every time an animation is finished. Triggered for all animation states in a sequence.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["AnimDone", {
+[this](Magic_Variables#this-2) <addEventHandler> ["AnimDone", {
 <params> ["_unit", "_anim"];
 }];
 
@@ -59,24 +57,24 @@ Triggered every time an animation is finished. Triggered for all animation state
 
 ### AnimStateChanged
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered every time an animation state changes. Triggered for all animation states in a sequence.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["AnimStateChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["AnimStateChanged", {
 <params> ["_unit", "_anim"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * anim: [String](String "String") - name of the anim that has been started
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### Assembled
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when weapon that is moved out of the world is assembled again. EH should be attached to the entity.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Assembled", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Assembled", {
 <params> ["_entity", "_unit", "_primaryBag", "_secondaryBag"];
 }];
 
@@ -85,13 +83,13 @@ Triggers when weapon that is moved out of the world is assembled again. EH shoul
 * primaryBag: [Object](Object "Object") - first backpack object which was entity disassembled into (just before it is deleted)
 * secondaryBag: [Object](Object "Object") - second backpack object which was entity disassembled into (just before it is deleted)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### Attached
 
 Triggered after an object has been attached to another object (see [attachTo](attachTo "attachTo")).
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Attached", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Attached", {
 <params> ["_attachedObj", "_parentObj", "_isReattach", "_offset", "_memoryPointIndex", "_followBoneRotation"];
 }];
 
@@ -102,77 +100,77 @@ Triggered after an object has been attached to another object (see [attachTo](at
 * memoryPointIndex: [Number](Number "Number")
 * followBoneRotation: [Boolean](Boolean "Boolean")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### CargoLoaded
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a vehicle is loaded into another vehicle ([ViV](setVehicleCargo "setVehicleCargo")).  
 It can be added to either the transport vehicle, or the cargo vehicle, and will fire for both cases.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CargoLoaded", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CargoLoaded", {
 <params> ["_parentVehicle", "_cargoVehicle"];
 }];
 
 * parentVehicle: [Object](Object "Object") - the transport (parent) vehicle
 * cargoVehicle: [Object](Object "Object") - the cargo (child) vehicle
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### CargoUnloaded
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a vehicle is unloaded from another vehicle ([ViV](setVehicleCargo "setVehicleCargo")).  
 It can be added to either the transport vehicle, or the cargo vehicle, and will fire for both cases.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CargoUnloaded", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CargoUnloaded", {
 <params> ["_parentVehicle", "_cargoVehicle"];
 }];
 
 * parentVehicle: [Object](Object "Object") - the transport (parent) vehicle
 * cargoVehicle: [Object](Object "Object") - the cargo (child) vehicle
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 ### ContainerClosed
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when player finished accessing cargo container.
-This event handler is similar to [InventoryClosed](#InventoryClosed) EH, but needs to be assigned to the container rather than the player.  
+This event handler is similar to [InventoryClosed](#inventoryclosed) EH, but needs to be assigned to the container rather than the player.  
 **Note:** will trigger only for the unit opening container.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["ContainerClosed", {
+[this](Magic_Variables#this-2) <addEventHandler> ["ContainerClosed", {
 <params> ["_container", "_unit"];
 }];
 
 * container: [Object](Object "Object") - cargo container.
 * unit: [Object](Object "Object") - unit who accessed the container
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 ### ContainerOpened
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when cargo container is accessed by player.
-This event handler is similar to [InventoryOpened](#InventoryOpened) EH, but needs to be assigned to the container rather than the player and cannot be overridden.  
+This event handler is similar to [InventoryOpened](#inventoryopened) EH, but needs to be assigned to the container rather than the player and cannot be overridden.  
 **Note:** will trigger only for the unit opening container.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["ContainerOpened", {
+[this](Magic_Variables#this-2) <addEventHandler> ["ContainerOpened", {
 <params> ["_container", "_unit"];
 }];
 
 * container: [Object](Object "Object") - cargo container
 * unit: [Object](Object "Object") - unit who accessed the container
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ### ControlsShifted
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
-Triggers when control of a vehicle is shifted (pilot->co-pilot, co-pilot->pilot), usually when user performs an [action](action "action") such as  [TakeVehicleControl](action_Arma_3_Actions_List#TakeVehicleControl "action/Arma 3 Actions List"),  [SuspendVehicleControl](action_Arma_3_Actions_List#SuspendVehicleControl "action/Arma 3 Actions List"),  [UnlockVehicleControl](action_Arma_3_Actions_List#UnlockVehicleControl "action/Arma 3 Actions List"),  [LockVehicleControl](action_Arma_3_Actions_List#LockVehicleControl "action/Arma 3 Actions List"), or when [enableCopilot](enableCopilot "enableCopilot") command is used. This event handler will always fire on the PC where [action](action "action") is triggered as well as where the vehicle is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") at the time. When control of the vehicle is shifted, the locality of the vehicle changes to the locality of the new controller. For example, if helicopter is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") to the server and co-pilot takes controls, the helicopter changes locality to co-pilot PC.
-This means that if "ControlsShifted" EH was added on both server and client, "Take Controls" action will trigger EH on both, client and server PC, but subsequent co-pilot "Release Controls" action will trigger only on co-pilot's PC, because vehicle will be local to co-pilot at this point. There is also a slightly better mission version of  [ControlsShifted](Arma_3__Mission_Event_Handlers#ControlsShifted "Arma 3: Mission Event Handlers") event handler.
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
+Triggers when control of a vehicle is shifted (pilot->co-pilot, co-pilot->pilot), usually when user performs an [action](action "action") such as  [TakeVehicleControl](action_Arma_3_Actions_List#takevehiclecontrol-actionarma-3-actions-list),  [SuspendVehicleControl](action_Arma_3_Actions_List#suspendvehiclecontrol-actionarma-3-actions-list),  [UnlockVehicleControl](action_Arma_3_Actions_List#unlockvehiclecontrol-actionarma-3-actions-list),  [LockVehicleControl](action_Arma_3_Actions_List#lockvehiclecontrol-actionarma-3-actions-list), or when [enableCopilot](enableCopilot "enableCopilot") command is used. This event handler will always fire on the PC where [action](action "action") is triggered as well as where the vehicle is [local](Multiplayer_Scripting#locality-multiplayer-scripting) at the time. When control of the vehicle is shifted, the locality of the vehicle changes to the locality of the new controller. For example, if helicopter is [local](Multiplayer_Scripting#locality-multiplayer-scripting) to the server and co-pilot takes controls, the helicopter changes locality to co-pilot PC.
+This means that if "ControlsShifted" EH was added on both server and client, "Take Controls" action will trigger EH on both, client and server PC, but subsequent co-pilot "Release Controls" action will trigger only on co-pilot's PC, because vehicle will be local to co-pilot at this point. There is also a slightly better mission version of  [ControlsShifted](Arma_3__Mission_Event_Handlers#controlsshifted-arma-3-mission-event-handlers) event handler.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["ControlsShifted", {
+[this](Magic_Variables#this-2) <addEventHandler> ["ControlsShifted", {
 <params> ["_vehicle", "_activeCoPilot", "_oldController"];
 }];
 
@@ -182,7 +180,7 @@ This means that if "ControlsShifted" EH was added on both server and client, "Ta
 
 ### Dammaged
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the unit is damaged. In ArmA works with all vehicles not only men like in OFP.
 
 **Notes:**
@@ -191,63 +189,63 @@ Triggered when the unit is damaged. In ArmA works with all vehicles not only men
 * If simultaneous damage occured (e.g. via grenade) EH might be triggered several times.
 * The Dammaged EH will not necessarily fire if only minor damage occurred (e.g. firing a bullet at a tank), even though the damage increased.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Dammaged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Dammaged", {
 <params> ["_unit", "_hitSelection", "_damage", "_hitPartIndex", "_hitPoint", "_shooter", "_projectile"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * hitSelection: [String](String "String") - name of the selection where the unit was damaged
 * damage: [Number](Number "Number") - resulting level of damage
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPartIndex: [Number](Number "Number") - hit index of the hit selection
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPoint: [String](String "String") - hit point Cfg name
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70") shooter: [Object](Object "Object") - shooter reference (to get instigator use [getShotParents](getShotParents "getShotParents") on projectile)
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70") projectile: [Object](Object "Object") - the projectile that caused damage
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPartIndex: [Number](Number "Number") - hit index of the hit selection
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPoint: [String](String "String") - hit point Cfg name
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70") shooter: [Object](Object "Object") - shooter reference (to get instigator use [getShotParents](getShotParents "getShotParents") on projectile)
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70") projectile: [Object](Object "Object") - the projectile that caused damage
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68")
 
 ### Deleted (Entity)
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered just before the assigned entity is deleted.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Deleted", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Deleted", {
 <params> ["_entity"];
 }];
 
 * entity: [Object](Object "Object") - object the event handler is assigned to
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### Detached
 
 Triggered after an object has been detached from its parent object (see [detach](detach "detach")). Does not fire if the parent object was deleted.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Detached", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Detached", {
 <params> ["_attachedObj", "_parentObj"];
 }];
 
 * attachedObj: [Object](Object "Object")
 * parentObj: [Object](Object "Object")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 ### Disassembled
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when entity such as weapon/backpack gets disassembled. EH should be attached to the entity.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Disassembled", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Disassembled", {
 <params> ["_entity", "_primaryBag", "_secondaryBag", "_unit"];
 }];
 
 * entity: [Object](Object "Object") - weapon this event is assigned to (just before is is moved out of the world)
 * primaryBag: [Object](Object "Object") - first backpack object which was entity disassembled into
 * secondaryBag: [Object](Object "Object") - second backpack object which was entity disassembled into
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") unit: [Object](Object "Object") - person who disassembled the weapon
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") unit: [Object](Object "Object") - person who disassembled the weapon
 
 ### Engine
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the engine of the unit is turned on/off.
 
 ⓘ
@@ -255,21 +253,21 @@ Triggered when the engine of the unit is turned on/off.
 Although the event is global, on clients (non-server) and applied to remote vehicles, it will fire only if the vehicle is closer than about 6 km from the camera.
 Should the vehicle be far away, it will fire as soon as the camera and vehicle are close enough together, alongside the [isEngineOn](isEngineOn "isEngineOn") flag change.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Engine", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Engine", {
 <params> ["_vehicle", "_engineState"];
 }];
 
 * vehicle: [Object](Object "Object") - vehicle the event handler is assigned to
 * engineState: [Boolean](Boolean "Boolean") - true when the engine is turned on, false when turned off
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ### EpeContact
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when object collision (PhysX) is in progress.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["EpeContact", {
+[this](Magic_Variables#this-2) <addEventHandler> ["EpeContact", {
 <params> ["_object1", "_object2", "_selection1", "_selection2", "_force", "_reactVect", "_worldPos"];
 }];
 
@@ -278,17 +276,17 @@ Triggered when object collision (PhysX) is in progress.
 * selection1: [String](String "String") - selection of object1 which is colliding - not in use at this moment, empty string is always returned
 * selection2: [String](String "String") - selection of object2 which is colliding - not in use at this moment, empty string is always returned
 * force: [Number](Number "Number") - force of collision
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") reactVect: [Array](Array "Array") - impact reaction force vector
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") worldPos: [PositionWorld](PositionWorld "PositionWorld") - point of impact in world coordinates
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") reactVect: [Array](Array "Array") - impact reaction force vector
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") worldPos: [PositionWorld](PositionWorld "PositionWorld") - point of impact in world coordinates
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ### EpeContactEnd
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when object collision (PhysX) ends.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["EpeContactEnd", {
+[this](Magic_Variables#this-2) <addEventHandler> ["EpeContactEnd", {
 <params> ["_object1", "_object2", "_selection1", "_selection2", "_force"];
 }];
 
@@ -298,14 +296,14 @@ Triggered when object collision (PhysX) ends.
 * selection2: [String](String "String") - selection of object2 which is colliding - not in use at this moment, empty string is always returned
 * force: [Number](Number "Number") - force of collision
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 ### EpeContactStart
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when object collision (PhysX) starts.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["EpeContactStart", {
+[this](Magic_Variables#this-2) <addEventHandler> ["EpeContactStart", {
 <params> ["_object1", "_object2", "_selection1", "_selection2", "_force", "_reactForce", "_worldPos"];
 }];
 
@@ -314,36 +312,36 @@ Triggered when object collision (PhysX) starts.
 * select1: [String](String "String") - selection of object1 which is colliding - not in use at this moment, empty string is always returned
 * select2: [String](String "String") - selection of object2 which is colliding - not in use at this moment, empty string is always returned
 * force: [Number](Number "Number") - force of collision
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") reactForce: [Array](Array "Array") - impact reaction force vector
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") worldPos: [PositionWorld](PositionWorld "PositionWorld") - point of impact in world coordinates
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") reactForce: [Array](Array "Array") - impact reaction force vector
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") worldPos: [PositionWorld](PositionWorld "PositionWorld") - point of impact in world coordinates
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76")
 
 ### Explosion
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a vehicle or unit is damaged by a nearby explosion.
 It can be assigned to a remote unit or vehicle but will only fire on the PC where EH is added and explosion is local, i.e. it really needs to be added on every PC and JIP and will fire only where the explosion is originated.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Explosion", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Explosion", {
 <params> ["_vehicle", "_damage", "_explosionSource"];
 }];
 
 * vehicle: [Object](Object "Object") - object the event handler is assigned to
 * damage: [Number](Number "Number") - damage inflicted to the object
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") explosionSource: [Object](Object "Object") - the exploding object (NOT the shooter) - may be [objNull](objNull "objNull") in some cases
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") explosionSource: [Object](Object "Object") - the exploding object (NOT the shooter) - may be [objNull](objNull "objNull") in some cases
 
 ⓘ
 
-This event will fire even for tiniest of explosion damage (which appears as 0 damage argument), while [HitPart (Entity)](#HitPart_(Entity)) could ignore such damage and not fire.
+This event will fire even for tiniest of explosion damage (which appears as 0 damage argument), while [HitPart (Entity)](#hitpart-entity)) could ignore such damage and not fire.
 
-Example of such event would be a tank firing AP round and hitting ground a meter away from the vehicle, it does not produce an explosion yet its [indirectHit](CfgAmmo_Config_Reference#indirectHit "CfgAmmo Config Reference") could still cause tiny amount of damage to weak hit points (car wheels, headlights, etc.).
+Example of such event would be a tank firing AP round and hitting ground a meter away from the vehicle, it does not produce an explosion yet its [indirectHit](CfgAmmo_Config_Reference#indirecthit-cfgammo-config-reference) could still cause tiny amount of damage to weak hit points (car wheels, headlights, etc.).
 
-In such case you might not get any [HitPart (Entity)](#HitPart_(Entity)) event fires, get some [HandleDamage](#HandleDamage) events if target is local, and get this Explosion event.
+In such case you might not get any [HitPart (Entity)](#hitpart-entity)) event fires, get some [HandleDamage](#handledamage) events if target is local, and get this Explosion event.
 
 ### Fired
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the unit fires a weapon.  
 This EH will not trigger if a unit fires out of a vehicle. For those cases an EH has to be attached to that particular vehicle.
 When "Manual Fire" is used, the *gunner* is [objNull](objNull "objNull") if gunner is not present or the *gunner* is not the one who fires.
@@ -357,7 +355,7 @@ That range is determined by the fired ammo's highest visibleFire and audibleFire
 
 In case of units, muzzle attachment coefficients are applied too.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Fired", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Fired", {
 <params> ["_unit", "_weapon", "_muzzle", "_mode", "_ammo", "_magazine", "_projectile", "_gunner"];
 }];
 
@@ -368,13 +366,13 @@ In case of units, muzzle attachment coefficients are applied too.
 * ammo: [String](String "String") - ammo used
 * magazine: [String](String "String") - magazine name which was used
 * projectile: [Object](Object "Object") - object of the projectile that was shot out
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") gunner: [Object](Object "Object") - gunner whose weapons are firing.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") gunner: [Object](Object "Object") - gunner whose weapons are firing.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 
 ### FiredMan
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the unit fires a weapon. This EH must be attached to a soldier and unlike with "Fired" EH, it will fire regardless of whether the soldier is on foot or firing vehicle weapon.
 For [remoteControled](remoteControl "remoteControl") unit use "Fired" EH instead.
 
@@ -386,7 +384,7 @@ That range is determined by the fired ammo's highest visibleFire and audibleFire
 
 In case of units, muzzle attachment coefficients are applied too.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["FiredMan", {
+[this](Magic_Variables#this-2) <addEventHandler> ["FiredMan", {
 <params> ["_unit", "_weapon", "_muzzle", "_mode", "_ammo", "_magazine", "_projectile", "_vehicle"];
 }];
 
@@ -401,13 +399,13 @@ In case of units, muzzle attachment coefficients are applied too.
 
 ### FiredNear
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a weapon is fired somewhere *near* the unit or vehicle. It is also triggered if the unit itself is firing.  
 When "Manual Fire" is used, the *gunner* is [objNull](objNull "objNull") if gunner is not present or the *gunner* is not the one who fires.
 To check if "Manual Fire" is on, use [isManualFire](isManualFire "isManualFire"). The actual shot instigator can be retrieved with [getShotParents](getShotParents "getShotParents") command.  
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.30") [1.30](offline_stub "Category:Introduced with Arma 3 version 1.30 (page does not exist)") Works with thrown weapons (using the "Throw" weapon) like grenades.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.30") [1.30](offline_stub "Category:Introduced with Arma 3 version 1.30 (page does not exist)") Works with thrown weapons (using the "Throw" weapon) like grenades.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["FiredNear", {
+[this](Magic_Variables#this-2) <addEventHandler> ["FiredNear", {
 <params> ["_unit", "_firer", "_distance", "_weapon", "_muzzle", "_mode", "_ammo", "_gunner"];
 }];
 
@@ -418,14 +416,14 @@ To check if "Manual Fire" is on, use [isManualFire](isManualFire "isManualFire")
 * muzzle: [String](String "String") - muzzle that was used
 * mode: [String](String "String") - current mode of the fired weapon
 * ammo: [String](String "String") - ammo used
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") gunner: [Object](Object "Object") - gunner, whose weapons are fired
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") gunner: [Object](Object "Object") - gunner, whose weapons are fired
 
 ### Fuel
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the vehicle's fuel status changes between non-empty and empty or between empty and non-empty.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Fuel", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Fuel", {
 <params> ["_vehicle", "_hasFuel"];
 }];
 
@@ -434,43 +432,43 @@ Triggered when the vehicle's fuel status changes between non-empty and empty or 
 
 ### Gear
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the unit lowers/retracts the landing gear, whether it is a helicopter or a plane.
 Also triggered for helicopters in landing mode, regardless if they have retractable gear or not.
 
 ⓘ
 
-Not to be confused with *[InventoryOpened](Arma_3__Event_Handlers#InventoryOpened "Arma 3: Event Handlers")* and *[InventoryClosed](Arma_3__Event_Handlers#InventoryClosed "Arma 3: Event Handlers")* events, *Gear* fires when the landing gear state on an aircraft has changed.
+Not to be confused with *[InventoryOpened](Arma_3__Event_Handlers#inventoryopened-arma-3-event-handlers)* and *[InventoryClosed](Arma_3__Event_Handlers#inventoryclosed-arma-3-event-handlers)* events, *Gear* fires when the landing gear state on an aircraft has changed.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Gear", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Gear", {
 <params> ["_vehicle", "_gearState"];
 }];
 
 * vehicle: [Object](Object "Object") - vehicle the event handler is assigned to
 * gearState: [Boolean](Boolean "Boolean") - true when the gear is lowered, false when retracted
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### GestureChanged
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered every time a new gesture is played.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["GestureChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["GestureChanged", {
 <params> ["_unit", "_gesture"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * gesture: [String](String "String") - name of the gesture that has started playing
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### GestureDone
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered every time a gesture is finished.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["GestureDone", {
+[this](Magic_Variables#this-2) <addEventHandler> ["GestureDone", {
 <params> ["_unit", "_gesture"];
 }];
 
@@ -479,29 +477,29 @@ Triggered every time a gesture is finished.
 
 ### GetIn
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a unit enters the vehicle to which this EH has been added. This EH is triggered by moveInXXXX commands and "GetInXXXX" [actions](action "action"), but not upon a seat change within the same vehicle.
 
 In vehicles with multi-turret setup, entering any turret will show "gunner" for position.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["GetIn", {
+[this](Magic_Variables#this-2) <addEventHandler> ["GetIn", {
 <params> ["_vehicle", "_role", "_unit", "_turret"];
 }];
 
 * vehicle: [Object](Object "Object") - vehicle the event handler is assigned to
 * role: [String](String "String") - can be either "driver", "gunner", "commander" or "cargo"
 * unit: [Object](Object "Object") - unit that entered the vehicle
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") turret: [Array](Array "Array") - turret path
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") turret: [Array](Array "Array") - turret path
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 ### GetInMan
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a unit enters a vehicle. Similar to "GetIn" but must be assigned to a unit and not vehicle.
-Persistent on respawn if assigned where unit was [local](Multiplayer_Scripting#Locality "Multiplayer Scripting"). This EH is triggered by moveInXXXX commands and "GetInXXXX" [actions](action "action").
+Persistent on respawn if assigned where unit was [local](Multiplayer_Scripting#locality-multiplayer-scripting). This EH is triggered by moveInXXXX commands and "GetInXXXX" [actions](action "action").
 
-[this](Magic_Variables#this_2) <addEventHandler> ["GetInMan", {
+[this](Magic_Variables#this-2) <addEventHandler> ["GetInMan", {
 <params> ["_unit", "_role", "_vehicle", "_turret"];
 }];
 
@@ -512,29 +510,29 @@ Persistent on respawn if assigned where unit was [local](Multiplayer_Scripting#L
 
 ### GetOut
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a unit gets out from the vehicle to which this EH has been added.
 This EH is triggered by [moveOut](moveOut "moveOut"), "GetOut" & "Eject" [actions](action "action"), if an [alive](alive "alive") [crew](crew "crew") member disconnects or is deleted, but not upon a seat change within the same vehicle.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["GetOut", {
+[this](Magic_Variables#this-2) <addEventHandler> ["GetOut", {
 <params> ["_vehicle", "_role", "_unit", "_turret", "_isEject"];
 }];
 
 * vehicle: [Object](Object "Object") - vehicle the event handler is assigned to
 * role: [String](String "String") - can be either "driver", "gunner", "commander" or "cargo"
 * unit: [Object](Object "Object") - unit that left the vehicle
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") turret: [Array](Array "Array") - turret path
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") isEject: [Boolean](Boolean "Boolean") - [true](true "true") if unit used 'Eject' action
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") turret: [Array](Array "Array") - turret path
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") isEject: [Boolean](Boolean "Boolean") - [true](true "true") if unit used 'Eject' action
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 ### GetOutMan
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a unit exits a vehicle. Similar to "GetOut" but must be assigned to a unit and not vehicle.
-Persistent on respawn if assigned where unit was [local](Multiplayer_Scripting#Locality "Multiplayer Scripting"). This EH is triggered by [moveOut](moveOut "moveOut") and "GetOut" & "Eject" [actions](action "action").
+Persistent on respawn if assigned where unit was [local](Multiplayer_Scripting#locality-multiplayer-scripting). This EH is triggered by [moveOut](moveOut "moveOut") and "GetOut" & "Eject" [actions](action "action").
 
-[this](Magic_Variables#this_2) <addEventHandler> ["GetOutMan", {
+[this](Magic_Variables#this-2) <addEventHandler> ["GetOutMan", {
 <params> ["_unit", "_role", "_vehicle", "_turret", "_isEject"];
 }];
 
@@ -542,16 +540,16 @@ Persistent on respawn if assigned where unit was [local](Multiplayer_Scripting#L
 * role: [String](String "String") - can be either "driver", "gunner", "commander" or "cargo"
 * vehicle: [Object](Object "Object") - vehicle that the unit left
 * turret: [Array](Array "Array") - turret path
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") isEject: [Boolean](Boolean "Boolean") - [true](true "true") if unit used 'Eject' action
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") isEject: [Boolean](Boolean "Boolean") - [true](true "true") if unit used 'Eject' action
 
 ### HandleDamage
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when the unit is damaged and fires for each damaged selection separately
 Works with all vehicles.
-This EH can accept a remote unit as argument however it will only fire when the unit is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") to the PC this event handler was added on.
+This EH can accept a remote unit as argument however it will only fire when the unit is [local](Multiplayer_Scripting#locality-multiplayer-scripting) to the PC this event handler was added on.
 For example, you can add this event handler to one particular vehicle on every PC.
-When this vehicle gets hit, only EH on PC where the vehicle is currently [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") will fire.
+When this vehicle gets hit, only EH on PC where the vehicle is currently [local](Multiplayer_Scripting#locality-multiplayer-scripting) will fire.
 
 If the provided code returns a numeric value, this value will overwrite the default damage of given selection after processing.
 If no value is returned, the default damage processing will be done - this allows for safe stacking of this event handler.
@@ -576,7 +574,7 @@ EHs that do not return value can be safely added after EHs that do return value.
 
 Additional [Celery's explanation (Updated by ShadowRanger for Arma 3)](https://forums.bistudio.com/forums/topic/205515-handledamage-event-handler-explained/).
 
-[this](Magic_Variables#this_2) <addEventHandler> ["HandleDamage", {
+[this](Magic_Variables#this-2) <addEventHandler> ["HandleDamage", {
 <params> ["_unit", "_selection", "_damage", "_source", "_projectile", "_hitPartIndex", "_instigator", "_hitPoint", "_directHit", "_context"];
 }];
 
@@ -587,11 +585,11 @@ Additional [Celery's explanation (Updated by ShadowRanger for Arma 3)](https://f
 * damage: [Number](Number "Number") - resulting level of damage for the selection
 * source: [Object](Object "Object") - the source unit that caused the damage
 * projectile: [String](String "String") - classname of the projectile that caused inflicted the damage. ("" for unknown, such as fall damage)
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") hitPartIndex: [Number](Number "Number") - hit part index of the hit point, -1 otherwise
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPoint: [String](String "String") - hit point Cfg name
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") directHit: [Boolean](Boolean "Boolean") - [true](true "true") for direct projectile damage, [false](false "false") for explosion splash damage and all other kinds of damage like fall damage, fire damage, collision damage, etc.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") context: [Number](Number "Number") - some additional context for the event:
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50") hitPartIndex: [Number](Number "Number") - hit part index of the hit point, -1 otherwise
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") hitPoint: [String](String "String") - hit point Cfg name
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") directHit: [Boolean](Boolean "Boolean") - [true](true "true") for direct projectile damage, [false](false "false") for explosion splash damage and all other kinds of damage like fall damage, fire damage, collision damage, etc.
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16") context: [Number](Number "Number") - some additional context for the event:
 
 0 : TotalDamage - total damage adjusted before iteration through hitpoints
   
@@ -609,9 +607,9 @@ Between an unknown version (confirmed in Arma 3 v1.70) until v1.78 HandleDamage 
 
 ### HandleHeal
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when unit starts healing process (player using heal action on self or other unit, scripted [action](action "action") or AI heals after being ordered or on its own).
-This event handler must be added to the 'injured' (could be added to Init field in editor) and in multiplayer will trigger only on PC where 'healer' is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting"). If code returns anything but [true](true "true"), engine side healing follows, otherwise healing is aborted.
+This event handler must be added to the 'injured' (could be added to Init field in editor) and in multiplayer will trigger only on PC where 'healer' is [local](Multiplayer_Scripting#locality-multiplayer-scripting). If code returns anything but [true](true "true"), engine side healing follows, otherwise healing is aborted.
 
 ⚠
 
@@ -619,7 +617,7 @@ When AI unit is ordered (or acts at own accord) to heal at a medical vehicle and
 
 **NOTE**: This Event Handler was broken before Arma 3 v2.18.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["HandleHeal", {
+[this](Magic_Variables#this-2) <addEventHandler> ["HandleHeal", {
 [_this](Magic_Variables#this) <spawn> {
 <params> ["_injured", "_healer", "_isMedic", "_atVehicle", "_action"];
 <private> _damage [=](a___b) <damage> _injured;
@@ -634,20 +632,20 @@ _injured <setDamage> 0;
 };
 }];
 
-[this](Magic_Variables#this_2) <addEventHandler> ["HandleHeal", {
+[this](Magic_Variables#this-2) <addEventHandler> ["HandleHeal", {
 <params> ["_injured", "_healer", "_isMedic", "_atVehicle", "_action"];
 }];
 
 * injured: [Object](Object "Object") - unit EH is attached to
 * healer: [Object](Object "Object") - unit that does the healing (could be the same unit as 'injured')
 * isMedic: [Boolean](Boolean "Boolean") - true when healer is 'Medic'
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") atVehicle: [Object](Object "Object") - when healing at medical vehicle, this is the vehicle
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") action: [String](String "String") - the action that triggered the event handler, for example "SoldierHealSelf"
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") atVehicle: [Object](Object "Object") - when healing at medical vehicle, this is the vehicle
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") action: [String](String "String") - the action that triggered the event handler, for example "SoldierHealSelf"
 
 ### HandleIdentity
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
-Triggered whenever an entity is created. Can be used in scripts if EH is added immediately after unit is created in [unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler").
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
+Triggered whenever an entity is created. Can be used in scripts if EH is added immediately after unit is created in [unscheduled environment](Scheduler#unscheduled-environment-scheduler).
 Doesn't trigger for editor placed units. Does not work in Multiplayer. If EH scope returns [true](true "true"), the default engine identity application is overridden.
 
 bob [=](a___b) <group> <player> <createUnit> [<typeOf> <player>, <position> <player>, [], 0, "NONE"];
@@ -658,32 +656,32 @@ bob <addEventHandler> ["HandleIdentity", {
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 ### HandleRating
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when engine adds rating to overall rating of the unit, usually after a kill or a friendly kill.
 If EH code returns [Number](Number "Number"), this will override default engine behaviour and the resulting value added will be the one returned by EH code.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["HandleRating", {
+[this](Magic_Variables#this-2) <addEventHandler> ["HandleRating", {
 <params> ["_unit", "_rating"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * rating: [Number](Number "Number") - rating to be added
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 ### HandleScore
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[SEServer](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when engine adds score to overall score of the unit, usually after a kill.
 If the EH code returns [Nothing](Nothing "Nothing") or [true](true "true"), the default engine scoreboard update (score, vehicle kills, infantry kills, etc) is applied, if it returns [false](false "false"), the engine update is cancelled. To add or modify score, use [addScore](addScore "addScore") and [addScoreSide](addScoreSide "addScoreSide") commands.
 For remote units like players, the event does not persist after respawn, and must be re-added to the new unit.  
 **Note:** MP only.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["HandleScore", {
+[this](Magic_Variables#this-2) <addEventHandler> ["HandleScore", {
 <params> ["_unit", "_object", "_score"];
 }];
 
@@ -693,26 +691,26 @@ For remote units like players, the event does not persist after respawn, and mus
 
 ### Hit
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the unit is hit/damaged.
 
 Is *not* always triggered when unit is killed by a hit.  
-Most of the time only the [killed](#Killed) event handler is triggered when a unit dies from a hit.  
+Most of the time only the [killed](#killed) event handler is triggered when a unit dies from a hit.  
 The hit EH will not necessarily fire if only minor damage occurred (e.g. firing a bullet at a tank), even though the damage increased.  
 Does not fire when a unit is set to allowDamage false.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Hit", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Hit", {
 <params> ["_unit", "_source", "_damage", "_instigator"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * source: [Object](Object "Object") - object that caused the damage – contains *unit* in case of collisions
 * damage: [Number](Number "Number") - level of damage caused by the hit
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
 
 ### HitPart (Entity)
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the object it was added to gets damaged.
 It returns the position and component that was hit on the object within a nested array, this is because the model may have more than one selection name for the hit component (i.e. a single piece of geometry can be simultaneously part of multiple, overlapping named selections).
 
@@ -723,7 +721,7 @@ Because of this, this event handler is most suitable for when the shooter needs 
 
 This EH returns an array of arrays. Each sub-array contains data for the part that was hit as usually multiple parts are hit at the same time (see [HitPart Sample](HitPart_Sample "HitPart Sample")). The structure of the sub-arrays is listed below.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["HitPart", {
+[this](Magic_Variables#this-2) <addEventHandler> ["HitPart", {
 {
 [_x](Magic_Variables#x) <params> [
 "_target", "_shooter", "_projectile", "_position", "_velocity",
@@ -736,7 +734,7 @@ This EH returns an array of arrays. Each sub-array contains data for the part th
 * target: [Object](Object "Object") - object that was damaged
 * shooter: [Object](Object "Object") - Unit or vehicle that inflicted the damage. If injured by a vehicle collision, the target itself is returned, or [objNull](objNull "objNull") in case of explosions. In case of explosives that were planted by someone (e.g. satchel charges), that unit is returned.
 * projectile: [Object](Object "Object") - object that was fired
-* position: [Array](Array "Array") format [PositionASL](Position#PositionASL "Position") - position the bullet impacted
+* position: [Array](Array "Array") format [PositionASL](Position#positionasl-position) - position the bullet impacted
 * velocity: [Vector3D](Vector3D "Vector3D") - 3D speed at which the bullet impacted
 * selection: [Array](Array "Array") - array of [Strings](String "String") with named selection of the object that were hit, in the FireGeometry LOD
 * ammo:
@@ -746,39 +744,39 @@ This EH returns an array of arrays. Each sub-array contains data for the part th
 * radius: [Number](Number "Number") - radius (size) of component hit
 * surfaceType: [String](String "String") - surface type struck
 * isDirect: [Boolean](Boolean "Boolean") - [true](true "true") if object was directly hit, [false](false "false") if it was hit by indirect / splash damage
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
 
 ⓘ
 
-See [HitPart (Projectile)](#HitPart_(Projectile)) for a similar event handler that is attached to the projectile instead of the entity.
+See [HitPart (Projectile)](#hitpart-projectile)) for a similar event handler that is attached to the projectile instead of the entity.
 
 ⓘ
 
-This event does not fire when miniscule explosive damage is dealt to the target entity, but the [Explosion](#Explosion) event will still fire.
+This event does not fire when miniscule explosive damage is dealt to the target entity, but the [Explosion](#explosion) event will still fire.
 
 ### IncomingMissile
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a unit fires a missile or rocket at the target. For projectiles fired by players this EH only triggers for guided missiles that have locked onto the target.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["IncomingMissile", {
+[this](Magic_Variables#this-2) <addEventHandler> ["IncomingMissile", {
 <params> ["_target", "_ammo", "_vehicle", "_instigator", "_missile"];
 }];
 
 * target: [Object](Object "Object") - object the event handler is assigned to
 * ammo: [String](String "String") - ammo type that was fired on the target
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42") vehicle: [Object](Object "Object") - vehicle that fired the weapon. In case of soldier, unit is returned
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") missile: [Object](Object "Object") - the incoming missile
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42") vehicle: [Object](Object "Object") - vehicle that fired the weapon. In case of soldier, unit is returned
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") missile: [Object](Object "Object") - the incoming missile
 
 ### Init (Entity)
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered whenever an entity is created. Cannot be used in scripts, only inside class Eventhandlers in config.
 
 ⚠
 
-It is recommended to use the [PostInit](#PostInit) event handler instead of this one when setting entity textures ([setObjectTexture](setObjectTexture "setObjectTexture"), [BIS_fnc_initVehicle](BIS_fnc_initVehicle "BIS fnc initVehicle") etc) to avoid networking issues.
+It is recommended to use the [PostInit](#postinit) event handler instead of this one when setting entity textures ([setObjectTexture](setObjectTexture "setObjectTexture"), [BIS_fnc_initVehicle](BIS_fnc_initVehicle "BIS fnc initVehicle") etc) to avoid networking issues.
 
 e.g:
 
@@ -790,14 +788,14 @@ init = "params ['_entity'];";
 
 * entity: [Object](Object "Object") - object the event handler is assigned to
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
 
 ### InventoryClosed
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the unit closes inventory. Said unit can be non-local when adding the EH, but **must** be local for the EH to trigger.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["InventoryClosed", {
+[this](Magic_Variables#this-2) <addEventHandler> ["InventoryClosed", {
 <params> ["_unit", "_container"];
 }];
 
@@ -813,11 +811,11 @@ Triggered when the unit closes inventory. Said unit can be non-local when adding
 };
 }];
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.22") [1.22](offline_stub "Category:Introduced with Arma 3 version 1.22")
 
 ### InventoryOpened
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when unit opens inventory. Said unit can be non-local when adding the EH, but **must** be local for the EH to trigger. End EH main scope with [true](true "true") to override the opening of the inventory in case you wish to handle it yourself:
 
 // Create and open an ammo box when "Inventory" button is pressed
@@ -831,62 +829,62 @@ _box <setPosASL> (<player> <modelToWorldVisualWorld> [0,1.5,0.5]);
 
 To return all nearby containers use [nearSupplies](nearSupplies "nearSupplies") command.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["InventoryOpened", {
+[this](Magic_Variables#this-2) <addEventHandler> ["InventoryOpened", {
 <params> ["_unit", "_primaryContainer", "_secondaryContainer"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * primaryContainer: [Object](Object "Object") - connected container or weaponholder
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") secondaryContainer: [Object](Object "Object") - second connected container or weaponholder or [objNull](objNull "objNull")
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") secondaryContainer: [Object](Object "Object") - second connected container or weaponholder or [objNull](objNull "objNull")
 
 ### Killed
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the unit is killed.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Killed", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Killed", {
 <params> ["_unit", "_killer", "_instigator", "_useEffects"];
 }];
 
 * unit: [Object](Object "Object") - the object the event handler is assigned to
 * killer: [Object](Object "Object") - the object that killed the unit. Contains the unit itself in case of collisions.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - the person who pulled the trigger
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") useEffects: [Boolean](Boolean "Boolean") - same as *useEffects* in [setDamage](setDamage "setDamage") alt syntax
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - the person who pulled the trigger
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") useEffects: [Boolean](Boolean "Boolean") - same as *useEffects* in [setDamage](setDamage "setDamage") alt syntax
 
 ### LandedStopped
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when an AI pilot would get out usually. Not executed for player.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["LandedStopped", {
+[this](Magic_Variables#this-2) <addEventHandler> ["LandedStopped", {
 <params> ["_plane", "_airportID", "_airportObject"];
 }];
 
 * plane: [Object](Object "Object") - object the event handler is assigned to
 * airportID: [Number](Number "Number") - ID of the airport (-1 for anything else)
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") airportObject: [Object](Object "Object") - airport object in the event of a [Dynamic Airport](Arma_3__Dynamic_Airport_Configuration "Arma 3: Dynamic Airport Configuration"), otherwise [objNull](objNull "objNull")
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") airportObject: [Object](Object "Object") - airport object in the event of a [Dynamic Airport](Arma_3__Dynamic_Airport_Configuration "Arma 3: Dynamic Airport Configuration"), otherwise [objNull](objNull "objNull")
 
 ### LandedTouchDown
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a plane (AI or player) touches the ground.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["LandedTouchDown", {
+[this](Magic_Variables#this-2) <addEventHandler> ["LandedTouchDown", {
 <params> ["_plane", "_airportID", "_airportObject"];
 }];
 
 * plane: [Object](Object "Object") - object the event handler is assigned to
 * airportID: [Number](Number "Number") - ID of the airport (-1 for anything else)
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") airportObject: [Object](Object "Object") - airport object in the event of a [Dynamic Airport](Arma_3__Dynamic_Airport_Configuration "Arma 3: Dynamic Airport Configuration"), otherwise [objNull](objNull "objNull")
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") airportObject: [Object](Object "Object") - airport object in the event of a [Dynamic Airport](Arma_3__Dynamic_Airport_Configuration "Arma 3: Dynamic Airport Configuration"), otherwise [objNull](objNull "objNull")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 ### Landing
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when an AI pilot (or auto-pilot) is preparing for landing. The exact moment of triggering coincides with lowering of the gear ("Gear" EH)
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Landing", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Landing", {
 <params> ["_plane", "_airportID", "_isCarrier"];
 }];
 
@@ -894,16 +892,16 @@ Triggered when an AI pilot (or auto-pilot) is preparing for landing. The exact m
 * airportID: [Number](Number "Number") or [Object](Object "Object") - ID of the airport or aircraft carrier object
 * isCarrier: [Boolean](Boolean "Boolean") - true if landing on aircraft carrier
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
 ### LandingCanceled
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when AI pilot landing is cancelled (for example new order received to land elsewhere).
 The exact moment of triggering coincides with retracting of the gear ("Gear" EH).  
 **Note**: Does not trigger if player switches off auto-pilot. Canceled is spelled with one L
 
-[this](Magic_Variables#this_2) <addEventHandler> ["LandingCanceled", {
+[this](Magic_Variables#this-2) <addEventHandler> ["LandingCanceled", {
 <params> ["_plane", "_airportID", "_isCarrier"];
 }];
 
@@ -911,14 +909,14 @@ The exact moment of triggering coincides with retracting of the gear ("Gear" EH)
 * airportID: [Number](Number "Number") or [Object](Object "Object") - ID of the airport or aircraft carrier object (-1 no airport)
 * isCarrier: [Boolean](Boolean "Boolean") - [true](true "true") if landing on aircraft carrier
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### LeaningChanged
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a soldier leaning factor is changed between -1 (extreme left), 0 (not leaning) and 1 (extreme right)
 
-[this](Magic_Variables#this_2) <addEventHandler> ["LeaningChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["LeaningChanged", {
 <params> ["_unit", "_newLeaning", "_oldLeaning"];
 }];
 
@@ -928,26 +926,26 @@ Triggered when a soldier leaning factor is changed between -1 (extreme left), 0 
 
 ### Local (Entity)
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when locality of object in MP is changed. The event handler only triggers on the computers that are directly involved in change of locality.
-So if EH is added to every computer on network, it will only trigger on 2 computers, on the computer that receives ownership of the object (new owner), in which case [_this](Magic_Variables#this "Magic Variables") [select](select "select") 1 will be [true](true "true"),
-and on the computer from which ownership is transferred (old owner), in which case [_this](Magic_Variables#this "Magic Variables") [select](select "select") 1 will be [false](false "false").
+So if EH is added to every computer on network, it will only trigger on 2 computers, on the computer that receives ownership of the object (new owner), in which case [_this](Magic_Variables#this-magic-variables) [select](select "select") 1 will be [true](true "true"),
+and on the computer from which ownership is transferred (old owner), in which case [_this](Magic_Variables#this-magic-variables) [select](select "select") 1 will be [false](false "false").
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Local", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Local", {
 <params> ["_entity", "_isLocal"];
 }];
 
 * entity: [Object](Object "Object") - the object that changed locality
 * isLocal: [Boolean](Boolean "Boolean") - if the object is local on given computer
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### MagazineReloading
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
-Triggers when a magazine is removed from a weapon manually or via script. Does NOT trigger on [Reloaded](#Reloaded) event.
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
+Triggers when a magazine is removed from a weapon manually or via script. Does NOT trigger on [Reloaded](#reloaded) event.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["MagazineReloading", {
+[this](Magic_Variables#this-2) <addEventHandler> ["MagazineReloading", {
 <params> ["_unit", "_weapon", "_muzzle", "_magazine", "_magazineClass", "_ammoCount", "_magazineID", "_magazineCreator"];
 }];
 
@@ -960,14 +958,14 @@ Triggers when a magazine is removed from a weapon manually or via script. Does N
   + magazineID: [Number](Number "Number") - global magazine id
   + magazineCreator: [Number](Number "Number") - owner of the magazine creator
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### MagazineUnloaded
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
-Triggers when a magazine is removed from a weapon manually or via script. Does NOT trigger on [Reloaded](#Reloaded) event.
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
+Triggers when a magazine is removed from a weapon manually or via script. Does NOT trigger on [Reloaded](#reloaded) event.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["MagazineUnloaded", {
+[this](Magic_Variables#this-2) <addEventHandler> ["MagazineUnloaded", {
 <params> ["_unit", "_weapon", "_muzzle", "_magazine", "_magazineClass", "_ammoCount", "_magazineID", "_magazineCreator"];
 }];
 
@@ -980,14 +978,14 @@ Triggers when a magazine is removed from a weapon manually or via script. Does N
   + magazineID: [Number](Number "Number") - global magazine id
   + magazineCreator: [Number](Number "Number") - owner of the magazine creator
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ### OpticsModeChanged
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
-Triggers everytime a local unit changes optic mode. This could be either through the [setOpticsMode](setOpticsMode "setOpticsMode") command or by the player switching to the next optic mode using e.g `NUM /` or `Ctrl` + ![Right Mouse Button](/wikidata/images/thumb/8/84/mouse-button-right.png/32px-mouse-button-right.png "Right Mouse Button").
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
+Triggers everytime a local unit changes optic mode. This could be either through the [setOpticsMode](setOpticsMode "setOpticsMode") command or by the player switching to the next optic mode using e.g `NUM /` or `Ctrl` + ![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button").
 
-[this](Magic_Variables#this_2) <addEventHandler> ["OpticsModeChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["OpticsModeChanged", {
 <params> ["_unit", "_opticsClass", "_newMode", "_oldMode", "_isADS"];
 }];
 
@@ -997,45 +995,45 @@ Triggers everytime a local unit changes optic mode. This could be either through
 * oldMode: [String](String "String")
 * isADS: [Boolean](Boolean "Boolean") - if the new view is GUNNER
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ### OpticsSwitch
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers at the start of the camera transition from GUNNER to INTERNAL/EXTERNAL and vice-versa.
 So anytime the right mouse button is pressed and there is a GUNNER view available or are currently in it, this triggers.
 Works in vehicles and FFV as well. See also [cameraView](cameraView "cameraView").
 
-[this](Magic_Variables#this_2) <addEventHandler> ["OpticsSwitch", {
+[this](Magic_Variables#this-2) <addEventHandler> ["OpticsSwitch", {
 <params> ["_unit", "_isADS"];
 }];
 
 * unit: [Object](Object "Object") - the unit
 * isADS: [Boolean](Boolean "Boolean") - if the new view is GUNNER
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
 ### PathCalculated
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a path has been calculated for the unit. Works for both agents and normal AI units.   
 Note that paths to far destinations are typically calculated in segments.
 When the unit completes a segment, a new path is calculated and this is continued until the unit reaches its destination.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["PathCalculated", {
+[this](Magic_Variables#this-2) <addEventHandler> ["PathCalculated", {
 <params> ["_unit", "_path"];
 }];
 
 * unit: [Object](Object "Object") - the unit/agent for which the path was calculated
 * path: [Array](Array "Array") - the array of positions representing the path (PositionASL)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 ### PeriscopeElevationChanged
 
 Fires every frame during periscope elevation animation.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["PeriscopeElevationChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["PeriscopeElevationChanged", {
 <params> ["_vehicle", "_turret", "_elevation", "_direction", "_userIsBlocked"];
 }];
 
@@ -1045,16 +1043,16 @@ Fires every frame during periscope elevation animation.
 * direction: [Number](Number "Number") - 1: moves up, 0: stopped, -1: moves down; when direction returns 0, this also means the event handler fired for the last time for this elevation.
 * userIsBlocked: [Boolean](Boolean "Boolean") - whether or not the user ability to override is blocked. See also [periscopeElevation](periscopeElevation "periscopeElevation"), [elevatePeriscope](elevatePeriscope "elevatePeriscope")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ### PostInit
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered whenever an entity is created and initialized. Cannot be used in scripts, only inside class Eventhandlers in config.
 
 ⚠
 
-It is recommended to use this event handler instead of the [Init](#Init) one when setting entity textures ([setObjectTexture](setObjectTexture "setObjectTexture"), [BIS_fnc_initVehicle](BIS_fnc_initVehicle "BIS fnc initVehicle") etc) to avoid networking issues.
+It is recommended to use this event handler instead of the [Init](#init) one when setting entity textures ([setObjectTexture](setObjectTexture "setObjectTexture"), [BIS_fnc_initVehicle](BIS_fnc_initVehicle "BIS fnc initVehicle") etc) to avoid networking issues.
 
 e.g:
 
@@ -1074,16 +1072,16 @@ postinit = "params ['_entity']; if (local _entity) then { [_entity, '', [], fals
 
 **Obsolete** - triggers after PP effects have been reset by the engine.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
 
 ### Put
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a unit puts an item in a container.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") This event handler can be added to a container.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") This event handler can be added to a container.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Put", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Put", {
 <params> ["_unit", "_container", "_item"];
 }];
 
@@ -1095,11 +1093,11 @@ Triggers when a unit puts an item in a container.
 
 This EH could also trigger when unit replaces magazine in weapon with another magazine from unit containers (uniform, vest, backpack) during reload.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 
 ### PylonChanged
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when an aircraft's pylon changes magazine type:
 
 <vehicle> <player> <addEventHandler> ["PylonChanged", {
@@ -1118,14 +1116,14 @@ This event generally triggers **twice** for a swap, first unload then load, e.g:
 // [myVehicle, 1, "oldMagClass", ""]
 // [myVehicle, 1, "", "newMagClass"]
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 ### Reloaded
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a weapon is reloaded with a new magazine. For more information see: [Reloaded](Arma_3__Event_Handlers_Reloaded "Arma 3: Event Handlers/Reloaded")
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Reloaded", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Reloaded", {
 <params> ["_unit", "_weapon", "_muzzle", "_newMagazine", "_oldMagazine"];
 }];
 
@@ -1137,24 +1135,24 @@ Triggers when a weapon is reloaded with a new magazine. For more information see
 
 ### Respawn
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a unit respawns.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Respawn", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Respawn", {
 <params> ["_unit", "_corpse"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * corpse: [Object](Object "Object") - object the event handler was assigned to, aka the corpse/unit player was previously controlling
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 ### RopeAttach
 
 Triggered when a rope is attached to an object.  
 In the case of sling loading, this event handler must be assigned to the helicopter and will trigger for each attached rope.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["RopeAttach", {
+[this](Magic_Variables#this-2) <addEventHandler> ["RopeAttach", {
 <params> ["_object1", "_rope", "_object2"];
 }];
 
@@ -1162,14 +1160,14 @@ In the case of sling loading, this event handler must be assigned to the helicop
 * rope: [Object](Object "Object") - the rope being attached between object 1 and object 2.
 * object2: [Object](Object "Object") - the object that is being attached to object 1 via rope.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 ### RopeBreak
 
 Triggered when a rope is detached from an object.  
 In the case of sling loading, this event handler must be assigned to the helicopter and will trigger for each detached rope.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["RopeBreak", {
+[this](Magic_Variables#this-2) <addEventHandler> ["RopeBreak", {
 <params> ["_object1", "_rope", "_object2"];
 }];
 
@@ -1177,17 +1175,17 @@ In the case of sling loading, this event handler must be assigned to the helicop
 * rope: [Object](Object "Object") - the rope that connected object 1 and object 2.
 * object2: [Object](Object "Object") - the object that was connected to object 1 with a rope.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 ### SeatSwitched
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when unit changes seat within vehicle. EH returns both units switching seats.
 If switching seats with an empty seat, one of the returned units will be [objNull](objNull "objNull").
 The new position can be obtained with [assignedVehicleRole](assignedVehicleRole "assignedVehicleRole").
 This EH must be assigned to a vehicle.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["SeatSwitched", {
+[this](Magic_Variables#this-2) <addEventHandler> ["SeatSwitched", {
 <params> ["_vehicle", "_unit1", "_unit2"];
 }];
 
@@ -1195,17 +1193,17 @@ This EH must be assigned to a vehicle.
 * unit1: [Object](Object "Object") - unit switching seat.
 * unit2: [Object](Object "Object") - unit switching seat.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 ### SeatSwitchedMan
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when unit changes seat within vehicle. EH returns both units switching seats.
 If switching seats with an empty seat, one of the returned units will be [objNull](objNull "objNull").
 The new position can be obtained with [assignedVehicleRole](assignedVehicleRole "assignedVehicleRole") <unit>. This EH must be assigned to a unit and not a vehicle.
 This EH is persistent and will be transferred to the new unit after respawn, but only if it was assigned where unit was local.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["SeatSwitchedMan", {
+[this](Magic_Variables#this-2) <addEventHandler> ["SeatSwitchedMan", {
 <params> ["_unit1", "_unit2", "_vehicle"];
 }];
 
@@ -1217,7 +1215,7 @@ This EH is persistent and will be transferred to the new unit after respawn, but
 
 RTM helicopter user action event
 
-[this](Magic_Variables#this_2) <addEventHandler> ["SelectedActionChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["SelectedActionChanged", {
 <params> ["_caller", "_target", "_enumNumber", "_actionId"];
 }];
 
@@ -1229,7 +1227,7 @@ Limited or non-existent functionality.
 
 RTM helicopter user action event
 
-[this](Magic_Variables#this_2) <addEventHandler> ["SelectedActionPerformed", {
+[this](Magic_Variables#this-2) <addEventHandler> ["SelectedActionPerformed", {
 <params> ["_caller", "_target", "_enumNumber", "_actionId"];
 }];
 
@@ -1241,7 +1239,7 @@ Limited or non-existent functionality.
 
 RTM helicopter user action event
 
-[this](Magic_Variables#this_2) <addEventHandler> ["SelectedRotorLibActionChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["SelectedRotorLibActionChanged", {
 <params> ["_caller", "_target", "_enumNumber", "_actionId"];
 }];
 
@@ -1253,7 +1251,7 @@ Limited or non-existent functionality.
 
 RTM helicopter user action event
 
-[this](Magic_Variables#this_2) <addEventHandler> ["SelectedRotorLibActionPerformed", {
+[this](Magic_Variables#this-2) <addEventHandler> ["SelectedRotorLibActionPerformed", {
 <params> ["_caller", "_target", "_enumNumber", "_actionId"];
 }];
 
@@ -1270,14 +1268,14 @@ It fires with or without Advanced Flight Model enabled. The enum number returned
 * 4: WheelsBrakeOn
 * 5: WheelsBrakeOff
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### SlotItemChanged
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when any of the following slots get assigned or unassigned: *Items* - Map, GPS, Radio, Watch, Compass, Helmet, Goggles, NVG; *Weapon* - Binoculars; *Containers* - Uniform, Vest, Backpack.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["SlotItemChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["SlotItemChanged", {
 <params> ["_unit", "_name", "_slot", "_assigned", "_weapon"];
 }];
 
@@ -1285,13 +1283,13 @@ Triggered when any of the following slots get assigned or unassigned: *Items* - 
 * name: [String](String "String") - name of the item/weapon/container (see [getSlotItemName](getSlotItemName "getSlotItemName")).
 * slot: [Number](Number "Number") - slot id (see [getSlotItemName](getSlotItemName "getSlotItemName")).
 * assigned: [Boolean](Boolean "Boolean") - [true](true "true") assign action, [false](false "false") unassign action.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") weapon: [String](String "String") - name of weapon in event that slot changed is a weapon attachment slot
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") weapon: [String](String "String") - name of weapon in event that slot changed is a weapon attachment slot
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
 
 ### SoundPlayed
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when player is making noises when injured or fatigued for example. The number param passed to the EH code points to the sound origin:
 
 1. Breath
@@ -1310,7 +1308,7 @@ Triggered when player is making noises when injured or fatigued for example. The
 14. Recovered
 15. Breath Held
 
-[this](Magic_Variables#this_2) <addEventHandler> ["SoundPlayed", {
+[this](Magic_Variables#this-2) <addEventHandler> ["SoundPlayed", {
 <params> ["_unit", "_soundID"];
 }];
 
@@ -1319,17 +1317,17 @@ Triggered when player is making noises when injured or fatigued for example. The
 
 ⓘ
 
-Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") returning a [Number](Number "Number") from last added EH in range from 0 to 5 will alter the volume of played sound from mute to max volume.
+Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") returning a [Number](Number "Number") from last added EH in range from 0 to 5 will alter the volume of played sound from mute to max volume.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 ### Suppressed
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when enemy projectile is passing by closer than defined suppression radius ammo value in config.
 Can be made to trigger for the same side if the side is set as enemy to itself (with [setFriend](setFriend "setFriend")). For more information see [Arma 3: Suppression](Arma_3__Suppression "Arma 3: Suppression").
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Suppressed", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Suppressed", {
 <params> ["_unit", "_distance", "_shooter", "_instigator", "_ammoObject", "_ammoClassName", "_ammoConfig"];
 }];
 
@@ -1341,16 +1339,16 @@ Can be made to trigger for the same side if the side is set as enemy to itself (
 * ammoClassName: [String](String "String") - the ammunition's classname
 * ammoConfig: [Config](Config "Config") - the ammunition's [CfgAmmo](CfgAmmo_Config_Reference "CfgAmmo Config Reference") config path
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
 
 ### Take
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a unit takes an item from a container.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") This event handler can be added to a container.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") This event handler can be added to a container.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["Take", {
+[this](Magic_Variables#this-2) <addEventHandler> ["Take", {
 <params> ["_unit", "_container", "_item"];
 }];
 
@@ -1362,26 +1360,26 @@ Triggers when a unit takes an item from a container.
 
 This EH could also trigger when unit replaces magazine in weapon with another magazine from unit containers (uniform, vest, backpack) during reload.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 ### TaskSetAsCurrent
 
 Triggers when player's current task changes
 
-[this](Magic_Variables#this_2) <addEventHandler> ["TaskSetAsCurrent", {
+[this](Magic_Variables#this-2) <addEventHandler> ["TaskSetAsCurrent", {
 <params> ["_unit", "_task"];
 }];
 
 * unit: [Object](Object "Object") - the player to whom the event handler is assigned
 * task: [Task](Task "Task") - the new current task
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 
 ### TurnIn
 
 Triggers when member of crew in a vehicle uses Turn In [action](action "action")
 
-[this](Magic_Variables#this_2) <addEventHandler> ["TurnIn", {
+[this](Magic_Variables#this-2) <addEventHandler> ["TurnIn", {
 <params> ["_vehicle", "_unit", "_turret"];
 }];
 
@@ -1389,13 +1387,13 @@ Triggers when member of crew in a vehicle uses Turn In [action](action "action")
 * unit: [Object](Object "Object") - the unit performing the Turn In action
 * turret: [Array](Array "Array") - turret path
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 
 ### TurnOut
 
 Triggers when member of crew in a vehicle uses Turn Out [action](action "action")
 
-[this](Magic_Variables#this_2) <addEventHandler> ["TurnOut", {
+[this](Magic_Variables#this-2) <addEventHandler> ["TurnOut", {
 <params> ["_vehicle", "_unit", "_turret"];
 }];
 
@@ -1403,7 +1401,7 @@ Triggers when member of crew in a vehicle uses Turn Out [action](action "action"
 * unit: [Object](Object "Object") - the unit performing the Turn Out action
 * turret: [Array](Array "Array") - turret path
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
 
 ### VisionModeChanged
 
@@ -1423,27 +1421,27 @@ Triggers when the assigned vehicle/unit's vision mode has changed.
 
 ### WeaponAssembled
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a weapon gets assembled. EH must be attached to the unit and not the weapon.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["WeaponAssembled", {
+[this](Magic_Variables#this-2) <addEventHandler> ["WeaponAssembled", {
 <params> ["_unit", "_weapon", "_primaryBag", "_secondaryBag"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * weapon: [Object](Object "Object") - object of the assembled weapon
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") primaryBag: [Object](Object "Object") - primary bag (just before it is deleted)
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") secondaryBag: [Object](Object "Object") - secondary bag (just before it is deleted)
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") primaryBag: [Object](Object "Object") - primary bag (just before it is deleted)
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") secondaryBag: [Object](Object "Object") - secondary bag (just before it is deleted)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### WeaponChanged
 
 Fires on weapon switch and firemode switch. Does not fire for player units inside vehicles (but does fire for vehicles with players in them).  
 The locality is unknown, but it is known that this EH behaves like [currentWeapon](currentWeapon "currentWeapon"), [currentWeaponMode](currentWeaponMode "currentWeaponMode") and [currentMuzzle](currentMuzzle "currentMuzzle") in terms of locality.  
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Fires for "Throw" muzzle changes too.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22") Fires for "Throw" muzzle changes too.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["WeaponChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["WeaponChanged", {
 <params> ["_object", "_oldWeapon", "_newWeapon", "_oldMode", "_newMode", "_oldMuzzle", "_newMuzzle", "_turretIndex"];
 }];
 
@@ -1456,15 +1454,15 @@ The locality is unknown, but it is known that this EH behaves like [currentWeapo
 * newMuzzle: [String](String "String") - the new weapon muzzle (same as [currentMuzzle](currentMuzzle "currentMuzzle"))
 * turretIndex: [Array](Array "Array") format [Turret Path](Turret_Path "Turret Path") - the turret path, or empty array if object is not a transport vehicle
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
 
 ### WeaponDeployed
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when the deployed state of a weapon or bipod changes.  
 **Note:** A weapon cannot be rested and deployed at the same time.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["WeaponDeployed", {
+[this](Magic_Variables#this-2) <addEventHandler> ["WeaponDeployed", {
 <params> ["_unit", "_isDeployed"];
 }];
 
@@ -1473,28 +1471,28 @@ Triggers when the deployed state of a weapon or bipod changes.
 
 ### WeaponDisassembled
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when a weapon gets disassembled. EH must be attached to the unit and not the weapon.  
 **Note:** As of Arma 3 v1.32, this event does not fire if the weapon is not local.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["WeaponDisassembled", {
+[this](Magic_Variables#this-2) <addEventHandler> ["WeaponDisassembled", {
 <params> ["_unit", "_primaryBag", "_secondaryBag", "_weapon"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * primaryBag: [Object](Object "Object") - first backpack object which was weapon disassembled into
 * secondaryBag: [Object](Object "Object") - second backpack object which was weapon disassembled into
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") weapon: [Object](Object "Object") - disassembled weapon (just before it is moved out of the world)
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") weapon: [Object](Object "Object") - disassembled weapon (just before it is moved out of the world)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.44") [1.44](offline_stub "Category:Introduced with Arma 3 version 1.44")
 
 ### WeaponRested
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggers when weapon rested state changes (weapon near a surface that can provide weapon support).  
 **Note:** A weapon cannot be rested and deployed at the same time.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["WeaponRested", {
+[this](Magic_Variables#this-2) <addEventHandler> ["WeaponRested", {
 <params> ["_unit", "_isRested"];
 }];
 
@@ -1517,12 +1515,12 @@ A Multiplayer Event Handler is **not** saved in a save file and therefore will n
 
 ### MPHit
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the unit is hit/damaged. EH can be added on any machine and EH code will trigger globally on every connected client and server.
 This EH is clever enough to be triggered globally only once even if added on all clients or a single client that is then disconnected, EH will still trigger globally only once.
 
 Is *not* always triggered when unit is killed by a hit.
-Most of the time only the [killed](#Killed) event handler is triggered when a unit dies from a hit.
+Most of the time only the [killed](#killed) event handler is triggered when a unit dies from a hit.
 The hit EH will not necessarily fire if only minor damage occurred (e.g. firing a bullet at a tank), even though the damage increased.
 Can also trigger several times for an explosion (direct and indirect damage). Does not fire when a unit is set to [allowDamage](allowDamage "allowDamage") [false](false "false").
 However it will fire with "HandleDamage" EH added alongside stopping unit from taking damage (unit <addEventHandler> ["HandleDamage", { 0 }];.
@@ -1531,41 +1529,41 @@ Will not trigger once the unit is dead.
 **Note:** call a function from the MPHit EH code space rather than defining the full code in there directly.
 The reason is the code space will be transferred over network on each event activation - so keep the data as small as possible!
 
-[this](Magic_Variables#this_2) <addMPEventHandler> ["MPHit", {
+[this](Magic_Variables#this-2) <addMPEventHandler> ["MPHit", {
 <params> ["_unit", "_causedBy", "_damage", "_instigator"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * causedBy: [Object](Object "Object") - object that caused the damage. Contains the unit itself in case of collisions.
 * damage: [Number](Number "Number") - level of damage caused by the hit
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
 
 ### MPKilled
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when the unit is killed. EH can be added on any machine and EH code will trigger globally **on every connected client and server**.
 This EH has a safeguard measure so that even if it's added on all clients or a single client that is then disconnected, EH will still trigger globally only once per client.
 
-[this](Magic_Variables#this_2) <addMPEventHandler> ["MPKilled", {
+[this](Magic_Variables#this-2) <addMPEventHandler> ["MPKilled", {
 <params> ["_unit", "_killer", "_instigator", "_useEffects"];
 }];
 
 * unit: [Object](Object "Object") - object the event handler is assigned to
 * killer: [Object](Object "Object") - object that killed the unit. Contains the unit itself in case of collisions
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") useEffects: [Boolean](Boolean "Boolean") - same as *useEffects* in [setDamage](setDamage "setDamage") alt syntax
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66") instigator: [Object](Object "Object") - person who pulled the trigger
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") useEffects: [Boolean](Boolean "Boolean") - same as *useEffects* in [setDamage](setDamage "setDamage") alt syntax
 
 ### MPRespawn
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a unit, it is assigned to, respawns. This EH does not work as one would expect MP EH should work like.
-It is only triggered on one machine where the unit it was assigned to is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting").
+It is only triggered on one machine where the unit it was assigned to is [local](Multiplayer_Scripting#locality-multiplayer-scripting).
 The only difference between **Respawn** and **MPRespawn** is that **MPRespawn** can be assigned from anywhere while **Respawn** requires the unit to be local.  
   
 MPRespawn EH expects the EH code to return an array in [Position](Position "Position") format which will be used to place the respawned unit at the desired coordinates.  
 For example: <player> <addMPEventHandler> ["MPRespawn", { [1234, 1234, 0] }]; will place player at [1234,1234,0] immediately on respawn.
 
-[this](Magic_Variables#this_2) <addMPEventHandler> ["MPRespawn", {
+[this](Magic_Variables#this-2) <addMPEventHandler> ["MPRespawn", {
 <params> ["_unit", "_corpse"];
 }];
 
@@ -1585,11 +1583,11 @@ Commands:
 
 See [Arma 3: Mission Event Handlers](Arma_3__Mission_Event_Handlers "Arma 3: Mission Event Handlers").
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
 
 ## Curator Event Handlers
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 [Arma 3: Curator](Arma_3__Curator "Arma 3: Curator") Event Handlers are also added with the [addEventHandler](addEventHandler "addEventHandler") command. They are executed only where the curator is local - on the machine that is in control of it.
 
 ⚠
@@ -1604,7 +1602,7 @@ Commands:
 
 ### CuratorFeedbackMessage
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when curator attempts invalid action in curator interface.
 
 Each error has its own unique ID, recognized values are:
@@ -1635,7 +1633,7 @@ show errors list
 * 506 - trying to destroy an object when no object is selected
 * 507 - trying to destroy a player (players cannot be manipulated with)
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorFeedbackMessage", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorFeedbackMessage", {
 <params> ["_curator", "_errorID"];
 }];
 
@@ -1644,10 +1642,10 @@ show errors list
 
 ### CuratorGroupDoubleClicked
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a group is double-clicked on in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorGroupDoubleClicked", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorGroupDoubleClicked", {
 <params> ["_curator", "_group"];
 }];
 
@@ -1656,10 +1654,10 @@ Triggered when a group is double-clicked on in curator interface.
 
 ### CuratorGroupPlaced
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when new group is placed in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorGroupPlaced", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorGroupPlaced", {
 <params> ["_curator", "_group"];
 }];
 
@@ -1668,10 +1666,10 @@ Triggered when new group is placed in curator interface.
 
 ### CuratorGroupSelectionChanged
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a group is selected in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorGroupSelectionChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorGroupSelectionChanged", {
 <params> ["_curator", "_group"];
 }];
 
@@ -1680,10 +1678,10 @@ Triggered when a group is selected in curator interface.
 
 ### CuratorMarkerDeleted
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a marker is deleted in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorMarkerDeleted", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorMarkerDeleted", {
 <params> ["_curator", "_marker"];
 }];
 
@@ -1692,10 +1690,10 @@ Triggered when a marker is deleted in curator interface.
 
 ### CuratorMarkerDoubleClicked
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a marker is double-clicked on in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorMarkerDoubleClicked", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorMarkerDoubleClicked", {
 <params> ["_curator", "_marker"];
 }];
 
@@ -1704,10 +1702,10 @@ Triggered when a marker is double-clicked on in curator interface.
 
 ### CuratorMarkerEdited
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a marker is moved in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorMarkerEdited", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorMarkerEdited", {
 <params> ["_curator", "_marker"];
 }];
 
@@ -1716,10 +1714,10 @@ Triggered when a marker is moved in curator interface.
 
 ### CuratorMarkerPlaced
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when new marker is placed in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorMarkerPlaced", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorMarkerPlaced", {
 <params> ["_curator", "_marker"];
 }];
 
@@ -1728,10 +1726,10 @@ Triggered when new marker is placed in curator interface.
 
 ### CuratorMarkerSelectionChanged
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a marker is selected in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorMarkerSelectionChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorMarkerSelectionChanged", {
 <params> ["_curator", "_marker"];
 }];
 
@@ -1740,10 +1738,10 @@ Triggered when a marker is selected in curator interface.
 
 ### CuratorObjectDeleted
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when an object is deleted in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorObjectDeleted", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorObjectDeleted", {
 <params> ["_curator", "_entity"];
 }];
 
@@ -1752,10 +1750,10 @@ Triggered when an object is deleted in curator interface.
 
 ### CuratorObjectDoubleClicked
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when an object is double-clicked on in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorObjectDoubleClicked", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorObjectDoubleClicked", {
 <params> ["_curator", "_entity"];
 }];
 
@@ -1764,10 +1762,10 @@ Triggered when an object is double-clicked on in curator interface.
 
 ### CuratorObjectEdited
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when an object is moved or rotated in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorObjectEdited", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorObjectEdited", {
 <params> ["_curator", "_entity"];
 }];
 
@@ -1776,11 +1774,11 @@ Triggered when an object is moved or rotated in curator interface.
 
 ### CuratorObjectPlaced
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when new object is placed in curator interface.
 This event handler will trigger individually for each unit in a placed group - excluding the crew in vehicles.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorObjectPlaced", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorObjectPlaced", {
 <params> ["_curator", "_entity"];
 }];
 
@@ -1789,15 +1787,15 @@ This event handler will trigger individually for each unit in a placed group - e
 
 ### CuratorObjectRegistered
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when player enters curator interface. Assign curator cost to every object in the game.
 This is the primary method that a mission designer can use to limit the objects a curator can place.
 
 ⓘ
 
-See [Curator - Manual Assigning](Curator#Manual_Assigning "Curator").
+See [Curator - Manual Assigning](Curator#manual-assigning-curator).
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorObjectRegistered", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorObjectRegistered", {
 <params> ["_curator", "_input"];
 }];
 
@@ -1806,10 +1804,10 @@ See [Curator - Manual Assigning](Curator#Manual_Assigning "Curator").
 
 ### CuratorObjectSelectionChanged
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when an object is selected in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorObjectSelectionChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorObjectSelectionChanged", {
 <params> ["_curator", "_entity"];
 }];
 
@@ -1818,38 +1816,38 @@ Triggered when an object is selected in curator interface.
 
 ### CuratorPinged
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a player pings his curator(s) by pressing the *Zeus* key.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorPinged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorPinged", {
 <params> ["_curator", "_player"];
 }];
 
 * curator: [Object](Object "Object")
 * player: [Object](Object "Object")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### CuratorSelectionPresetLoaded
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a selection preset is loaded using the respective number key or through script.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorSelectionPresetLoaded", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorSelectionPresetLoaded", {
 <params> ["_curator", "_numkey"];
 }];
 
 * curator: [Object](Object "Object")
 * numkey: [Number](Number "Number")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### CuratorSelectionPresetSaved
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a selection preset is saved using the respective CTRL + number key or set through script.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorSelectionPresetSaved", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorSelectionPresetSaved", {
 <params> ["_curator", "_numkey"];
 }];
 
@@ -1858,10 +1856,10 @@ Triggered when a selection preset is saved using the respective CTRL + number ke
 
 ### CuratorWaypointDeleted
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a waypoint is deleted in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorWaypointDeleted", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorWaypointDeleted", {
 <params> ["_curator", "_waypoint"];
 }];
 
@@ -1870,10 +1868,10 @@ Triggered when a waypoint is deleted in curator interface.
 
 ### CuratorWaypointDoubleClicked
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a waypoint is double-clicked on in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorWaypointDoubleClicked", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorWaypointDoubleClicked", {
 <params> ["_curator", "_waypoint"];
 }];
 
@@ -1882,10 +1880,10 @@ Triggered when a waypoint is double-clicked on in curator interface.
 
 ### CuratorWaypointEdited
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a waypoint is moved in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorWaypointEdited", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorWaypointEdited", {
 <params> ["_curator", "_waypoint"];
 }];
 
@@ -1894,10 +1892,10 @@ Triggered when a waypoint is moved in curator interface.
 
 ### CuratorWaypointPlaced
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when new waypoint is placed in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorWaypointPlaced", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorWaypointPlaced", {
 <params> ["_curator", "_group", "_waypointID"];
 }];
 
@@ -1907,17 +1905,17 @@ Triggered when new waypoint is placed in curator interface.
 
 ### CuratorWaypointSelectionChanged
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a waypoint is selected in curator interface.
 
-[this](Magic_Variables#this_2) <addEventHandler> ["CuratorWaypointSelectionChanged", {
+[this](Magic_Variables#this-2) <addEventHandler> ["CuratorWaypointSelectionChanged", {
 <params> ["_curator", "_waypoint"];
 }];
 
 * curator: [Object](Object "Object")
 * waypoint: [Array](Array "Array")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 ## UserAction Event Handlers
 
@@ -1956,7 +1954,7 @@ See [Arma 3: Modded Keybinding](Arma_3__Modded_Keybinding "Arma 3: Modded Keybin
 
 * value: [Number](Number "Number") - input device's analog value
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ## Projectile Event Handlers
 
@@ -1981,20 +1979,20 @@ _projectile <addEventHandler> ["Deflected", {
 }];
 
 * projectile: [Object](Object "Object")
-* position: [Array](Array "Array") format [PositionASL](Position#PositionASL "Position")
+* position: [Array](Array "Array") format [PositionASL](Position#positionasl-position)
 * velocity: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D")
 * hitObject: [Object](Object "Object") - the object that deflected the projectile
 
 ### Explode
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 _projectile <addEventHandler> ["Explode", {
 <params> ["_projectile", "_position", "_velocity"];
 }];
 
 * projectile: [Object](Object "Object")
-* position: [Array](Array "Array") format [PositionASL](Position#PositionASL "Position")
+* position: [Array](Array "Array") format [PositionASL](Position#positionasl-position)
 * velocity: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D")
 
 ### HitExplosion
@@ -2006,13 +2004,13 @@ _projectile <addEventHandler> ["HitExplosion", {
 * projectile: [Object](Object "Object")
 * hitEntity: [Object](Object "Object")
 * projectileOwner: [Object](Object "Object")
-* hitSelections: [Array](Array "Array") of [Arrays](Array "Array") - same list of FireGeometry components that [HitPart (Entity)](#HitPart_(Entity)) gets but only contains:
-  + position: [Array](Array "Array") format [PositionASL](Position#PositionASL "Position") - position of impact
+* hitSelections: [Array](Array "Array") of [Arrays](Array "Array") - same list of FireGeometry components that [HitPart (Entity)](#hitpart-entity)) gets but only contains:
+  + position: [Array](Array "Array") format [PositionASL](Position#positionasl-position) - position of impact
   + vector: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D") - vector that is orthogonal (perpendicular) to the surface struck. For example, if a wall was hit, vector would be pointing out of the wall at a 90 degree angle
   + selection: [String](String "String") - named selection of the object that was hit, in the FireGeometry LOD.
   + radius: [Number](Number "Number") - radius (size) of component hit
   + surface: [String](String "String") - surface type struck
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
 
 ### HitPart (Projectile)
 
@@ -2025,17 +2023,17 @@ _projectile <addEventHandler> ["HitPart", {
 * projectile: [Object](Object "Object")
 * hitEntity: [Object](Object "Object")
 * projectileOwner: [Object](Object "Object")
-* pos: [Array](Array "Array") format [PositionASL](Position#PositionASL "Position")
+* pos: [Array](Array "Array") format [PositionASL](Position#positionasl-position)
 * velocity: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D")
 * normal: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D")
 * components: [Array](Array "Array") of [Strings](String "String") - the selections that were hit, in the FireGeometry LOD.
 * radius: [Number](Number "Number") - radius (size) of the hitPoint
 * surfaceType: [String](String "String")
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") instigator: [Object](Object "Object") - shot instigator
 
 ⚠
 
-This event handler only triggers for direct hits and not splash damage, unlike [HitPart (Entity)](#HitPart_(Entity)). For splash damage, use [HitExplosion](#HitExplosion).
+This event handler only triggers for direct hits and not splash damage, unlike [HitPart (Entity)](#hitpart-entity)). For splash damage, use [HitExplosion](#hitexplosion).
 
 ### Init (Projectile)
 
@@ -2049,12 +2047,12 @@ init = "params ['_projectile'];";
 
 * projectile: [Object](Object "Object") - object the event handler is assigned to
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### MineActivated
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 _projectile <addEventHandler> ["MineActivated", {
 <params> ["_projectile", "_isActive"];
@@ -2074,8 +2072,8 @@ _projectile <addEventHandler> ["Penetrated", {
 * projectile: [Object](Object "Object")
 * hitObject: [Object](Object "Object")
 * surfaceType: [String](String "String") - see [surfaceType](surfaceType "surfaceType")
-* entryPoint: [Array](Array "Array") format [PositionASL](Position#PositionASL "Position") - the projectile's entry point
-* exitPoint: [Array](Array "Array") format [PositionASL](Position#PositionASL "Position") - the projectile's exit point
+* entryPoint: [Array](Array "Array") format [PositionASL](Position#positionasl-position) - the projectile's entry point
+* exitPoint: [Array](Array "Array") format [PositionASL](Position#positionasl-position) - the projectile's exit point
 * exitVector: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D") - speed/angle exit vector (see [vectorMagnitude](vectorMagnitude "vectorMagnitude") to obtain the speed, in metre per second)
 
 ### SubmunitionCreated
@@ -2088,10 +2086,10 @@ _projectile <addEventHandler> ["SubmunitionCreated", {
 
 * projectile: [Object](Object "Object")
 * subMunitionProjectile: [Object](Object "Object")
-* position: [Array](Array "Array") format [PositionASL](Position#PositionASL "Position")
+* position: [Array](Array "Array") format [PositionASL](Position#positionasl-position)
 * velocity: [Array](Array "Array") format [Vector3D](Vector3D "Vector3D")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ## Group Event Handlers
 
@@ -2286,11 +2284,11 @@ _group <addEventHandler> ["UnitJoined", {
 * group: [Group](Group "Group")
 * newUnit: [Object](Object "Object")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
 ### UnitKilled
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")  
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)  
 Triggered when a unit in the group is killed.
 
 _group <addEventHandler> ["UnitKilled", {
@@ -2344,9 +2342,9 @@ _group <addEventHandler> ["WaypointComplete", {
 In Game UI Event Handlers trigger when user scrolls or activates in game action menu.  
 The following mission EHs are available in Arma 3:
 
-* [PrevAction](Arma_3__Event_Handlers_inGameUISetEventHandler#PrevAction "Arma 3: Event Handlers/inGameUISetEventHandler") - action menu scroll up event
-* [Action](Arma_3__Event_Handlers_inGameUISetEventHandler#Action "Arma 3: Event Handlers/inGameUISetEventHandler") - action menu action event
-* [NextAction](Arma_3__Event_Handlers_inGameUISetEventHandler#NextAction "Arma 3: Event Handlers/inGameUISetEventHandler") - action menu scroll down event
+* [PrevAction](Arma_3__Event_Handlers_inGameUISetEventHandler#prevaction-arma-3-event-handlersingameuiseteventhandler) - action menu scroll up event
+* [Action](Arma_3__Event_Handlers_inGameUISetEventHandler#action-arma-3-event-handlersingameuiseteventhandler) - action menu action event
+* [NextAction](Arma_3__Event_Handlers_inGameUISetEventHandler#nextaction-arma-3-event-handlersingameuiseteventhandler) - action menu scroll down event
 
 ⚠
 
@@ -2390,36 +2388,36 @@ Commands:
 * [removeMusicEventHandler](removeMusicEventHandler "removeMusicEventHandler")
 * [removeAllMusicEventHandlers](removeAllMusicEventHandlers "removeAllMusicEventHandlers")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 ### MusicStart
 
-Triggers when [CfgMusic](Description.ext#cfgMusic "Description.ext") sound starts playing, after being executed with [playMusic](playMusic "playMusic") command.
+Triggers when [CfgMusic](Description.ext#cfgmusic-descriptionext) sound starts playing, after being executed with [playMusic](playMusic "playMusic") command.
 
 <addMusicEventHandler> ["MusicStart", {
 <params> ["_musicClassname", "_eventHandlerID", "_currentPosition", "_totalLength"];
 }];
 
-* musicClassName: [String](String "String") - [CfgMusic](Description.ext#Music "Description.ext") class name of the music that started
+* musicClassName: [String](String "String") - [CfgMusic](Description.ext#music-descriptionext) class name of the music that started
 * eventHandlerID: [Number](Number "Number") - EH id returned by [addMusicEventHandler](addMusicEventHandler "addMusicEventHandler")
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0...1 range (see also: [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0...1 range (see also: [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 ### MusicStop
 
-Triggers when [CfgMusic](Description.ext#cfgMusic "Description.ext") sound finished playing, after being executed with [playMusic](playMusic "playMusic") command.  
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") <playMusic> "" triggers this event if a music is currently playing.
+Triggers when [CfgMusic](Description.ext#cfgmusic-descriptionext) sound finished playing, after being executed with [playMusic](playMusic "playMusic") command.  
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") <playMusic> "" triggers this event if a music is currently playing.
 
 <addMusicEventHandler> ["MusicStop", {
 <params> ["_musicClassname", "_eventHandlerID", "_currentPosition", "_totalLength"];
 }];
 
-* musicClassName: [String](String "String") - [CfgMusic](Description.ext#Music "Description.ext") class name of the music that stopped
+* musicClassName: [String](String "String") - [CfgMusic](Description.ext#music-descriptionext) class name of the music that stopped
 * eventHandlerID: [Number](Number "Number") - EH id returned by [addMusicEventHandler](addMusicEventHandler "addMusicEventHandler")
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0...1 range (see also: [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0...1 range (see also: [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
 
 ## Eden Editor
 
@@ -2434,7 +2432,7 @@ Commands:
 See also:
 
 * [Arma 3: Event Handlers: Eden Editor](Arma_3__Event_Handlers__Eden_Editor "Arma 3: Event Handlers: Eden Editor")
-* its sub-category [Object Event Handlers](Arma_3__Event_Handlers__Eden_Editor#Object_Event_Handlers "Arma 3: Event Handlers: Eden Editor")
+* its sub-category [Object Event Handlers](Arma_3__Event_Handlers__Eden_Editor#object-event-handlers-arma-3-event-handlers-eden-editor)
 * [Eden Editor](offline_stub "Category:Eden Editor")
 
 ## Public Variable Broadcast Event

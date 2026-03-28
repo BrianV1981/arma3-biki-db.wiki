@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")
 
 Hover & click on the images for description
 
@@ -10,7 +8,7 @@ Description:
 :   Get the unique ID of an object or a group.
 
 Multiplayer:
-:   * In singleplayer: [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") returns a net ID (different from [BIS_fnc_netId](BIS_fnc_netId "BIS fnc netId")'s output), before that it returned an empty string in single player (see [BIS_fnc_netId](BIS_fnc_netId "BIS fnc netId") and [BIS_fnc_objectVar](BIS_fnc_objectVar "BIS fnc objectVar"))
+:   * In singleplayer: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") returns a net ID (different from [BIS_fnc_netId](BIS_fnc_netId "BIS fnc netId")'s output), before that it returned an empty string in single player (see [BIS_fnc_netId](BIS_fnc_netId "BIS fnc netId") and [BIS_fnc_objectVar](BIS_fnc_objectVar "BIS fnc objectVar"))
     * In multiplayer: works as described
 
 Groups:

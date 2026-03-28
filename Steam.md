@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")[ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")[Arma 2](offline_stub "Category:Arma 2")[Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")[Arma 3](offline_stub "Category:Arma 3")[Arma Reforger](offline_stub "Category:Arma Reforger")[Arma 4](offline_stub "Category:Arma 4")[DayZ](offline_stub "Category:DayZ")[Carrier Command: Gaea Mission](offline_stub "Category:Carrier Command: Gaea Mission")[Take On Helicopters](offline_stub "Category:Take On Helicopters")[Take On Mars](offline_stub "Category:Take On Mars")[Vigor](offline_stub "Category:Vigor")[Silica](offline_stub "Category:Silica")
 
 [Steam](https://store.steampowered.com/) is a video game distribution platform that hosts, sometimes exclusively, [Bohemia Interactive](offline_stub "Category:Bohemia Interactive") games such as Arma 3, Take On Helicopters and Arma Reforger.

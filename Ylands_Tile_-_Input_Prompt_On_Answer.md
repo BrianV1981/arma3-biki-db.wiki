@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Input Prompt On Answer](index "Ylands Tile - Input Prompt On Answer"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Ask Player Answered
 
-[![YlandsTile-909.png](/wikidata/images/0/0f/YlandsTile-909.png)](offline_stub)
+[![YlandsTile-909.png](_wikidata_images_0_0f_YlandsTile-909.png)](offline_stub)
 
 ### Availability
 

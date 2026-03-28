@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Sample Models](index "ArmA: Sample Models"))  
 
 Category: [Public Data](offline_stub "Category:Public Data")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")
 
 When you get a message that the game cannot launch because it is missing IFC22.DLL, make sure you are running the game correctly. The beta exe needs to be launched by using the Launch Arma Beta Patch, not using the beta exe.
@@ -8,7 +6,7 @@ For runtime errors such as "Unable to Locate IFC22.DLL" it may be better to thin
 
 Here is an example of a shortcut that incorporates a beta-patch addon, along with common oversights that create errors:
 
-[![betashortcutexample.gif](/wikidata/images/2/2d/betashortcutexample.gif)](offline_stub)
+[![betashortcutexample.gif](_wikidata_images_2_2d_betashortcutexample.gif)](offline_stub)
 
 **1.** Ensure that the actual executable being used is in the \beta subfolder.
 

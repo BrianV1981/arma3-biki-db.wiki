@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Carrier Command: Gaea Mission: Walkthrough](offline_stub "Category:Carrier Command: Gaea Mission: Walkthrough")
 
 This is a FPS mission that gives Myrick a chance to infiltrate the enemy facilities on Fulcrum and against all odds manage to disable the shield protecting the Command center.
@@ -16,7 +14,7 @@ FIXME: these waypoints are not in order because I last played the mission a long
 
    ⓘ
 
-   Some players reported difficulty with this in the way that this waypoint was not displayed properly and they instead saw a "Leave the Bunker" waypoint. [[1]](#cite_note-1) In any case, at this point find a cabinet placed next to a wall. It is actionable from the side. Pressing use on it leads to Myrick pushing the cabinet away and revealing an lift shaft behind.
+   Some players reported difficulty with this in the way that this waypoint was not displayed properly and they instead saw a "Leave the Bunker" waypoint. [[1]](#cite-note-1) In any case, at this point find a cabinet placed next to a wall. It is actionable from the side. Pressing use on it leads to Myrick pushing the cabinet away and revealing an lift shaft behind.
 5. Climb down the Elevator Shaft
 6. Leave the Bunker
 7. Cross the bridge
@@ -59,7 +57,7 @@ FIXME: these waypoints are not in order because I last played the mission a long
 
 Finishing this mission also means completing one of the Chapter II objectives the as Fulcrum is the enemy stockpile island we are to capture.
 
-1. [↑](#cite_ref-1) <http://forums.bistudio.com/showthread.php?141194-Deactivate-tthe-shield-mission-Lift-Shaft-help>
+1. [↑](#cite-ref-1) <http://forums.bistudio.com/showthread.php?141194-Deactivate-tthe-shield-mission-Lift-Shaft-help>
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Carrier_Command:_Gaea_Mission:_Walkthrough/Fulcrum&oldid=341585>"
 

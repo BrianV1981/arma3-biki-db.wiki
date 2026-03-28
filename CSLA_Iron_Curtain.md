@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [CSLA: Iron Curtain](offline_stub "Category:CSLA: Iron Curtain")[Arma 3: CDLCs](offline_stub "Category:Arma 3: CDLCs")
 
 | [Arma 3 Creator DLCs](offline_stub "Category:Arma 3: CDLCs") | | | | | | |
@@ -193,7 +191,7 @@ Be sure to check them all in the Virtual Arsenal or in the editor.
 
 People who do not own the CSLA Iron Curtain DLC are able to download and install the DLC's optional data via the Arma 3 Steam Workshop:
 
-[![](/wikidata/images/thumb/e/e1/csla_compat_data.jpg/150px-csla_compat_data.jpg)](https://steamcommunity.com/sharedfiles/filedetails/?id=2503886780)
+[![](_wikidata_images_thumb_e_e1_csla_compat_data.jpg_150px-csla_compat_data.jpg)](https://steamcommunity.com/sharedfiles/filedetails/?id=2503886780)
 
 CSLA Iron Curtain compatibility data
 
@@ -206,7 +204,7 @@ It also enables non-owners to join multiplayer servers that make use of CSLA con
 
 A campaign which revolves around FIA rebels fighting Czechoslovak Comunist Party has been relased by ČSLA Studio. For more information see [here](CSLA_Iron_Curtain_Campaign "CSLA Iron Curtain Campaign").
 
-[![](/wikidata/images/thumb/3/34/csla_is_campaign.jpg/150px-csla_is_campaign.jpg)](https://steamcommunity.com/sharedfiles/filedetails/2534376765)
+[![](_wikidata_images_thumb_3_34_csla_is_campaign.jpg_150px-csla_is_campaign.jpg)](https://steamcommunity.com/sharedfiles/filedetails/2534376765)
 
 Indian Summer Campaign download page
 
@@ -214,7 +212,7 @@ Indian Summer Campaign download page
 
 An expansion pack not depending on official Bohemia CDLC Update release pipeline. Currently, it contains a number of single and multi player missions and a map named Polanek created by ČSLA Studio post-release of the CDLC.
 
-[![](/wikidata/images/thumb/a/a4/csla_ops_pack.jpg/150px-csla_ops_pack.jpg)](https://steamcommunity.com/sharedfiles/filedetails/2719101174)
+[![](_wikidata_images_thumb_a_a4_csla_ops_pack.jpg_150px-csla_ops_pack.jpg)](https://steamcommunity.com/sharedfiles/filedetails/2719101174)
 
 CSLA Iron Curtain - Operations
 

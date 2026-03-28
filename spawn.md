@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -10,13 +8,13 @@ Description:
 :   Adds given set of compiled instructions to the [scheduler](Scheduler "Scheduler").
     Exactly when the code will be executed is unknown, it depends on how busy is the engine and how filled up is the [scheduler](Scheduler "Scheduler").
     Therefore spawn does not wait for the supplied code to finish, instead, spawn returns a [Script](Script_Handle "Script Handle") handle to the [scheduler](Scheduler "Scheduler") task.
-    [scriptDone](scriptDone "scriptDone") command can be used to check the code completion. Additional arguments are passed to the code in local variable [_this](Magic_Variables#this "Magic Variables").
-    Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56") the script handle also exists inside the code in _thisScript variable.
+    [scriptDone](scriptDone "scriptDone") command can be used to check the code completion. Additional arguments are passed to the code in local variable [_this](Magic_Variables#this-magic-variables).
+    Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56") the script handle also exists inside the code in _thisScript variable.
     To see what spawned scripts are currently in the scheduler, use [diag_activeSQFScripts](diag_activeSQFScripts "diag activeSQFScripts") command.
 
     ⚠
 
-    When multiple [Code](Code "Code") is spawned in an order, there is no guarantee that the spawned [Code](Code "Code") will execute in the same order (see [Example 2](#Example_2)). If the order is important, use [BIS_fnc_spawnOrdered](BIS_fnc_spawnOrdered "BIS fnc spawnOrdered").
+    When multiple [Code](Code "Code") is spawned in an order, there is no guarantee that the spawned [Code](Code "Code") will execute in the same order (see [Example 2](#example-2)). If the order is important, use [BIS_fnc_spawnOrdered](BIS_fnc_spawnOrdered "BIS fnc spawnOrdered").
 
 Groups:
 :   [Program Flow](offline_stub "Category:Command Group: Program Flow")
@@ -33,7 +31,7 @@ Parameters:
 Return Value:
 :   [Script Handle](Script_Handle "Script Handle") - can be used to determine (via [scriptDone](scriptDone "scriptDone") (also via [isNull](isNull "isNull") in Arma 3)) when the spawned script has finished. In Arma 3, the handle is also available inside the spawned script in _thisScript variable
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ### Syntax 2
 
@@ -46,7 +44,7 @@ Parameters:
 Return Value:
 :   [Script Handle](Script_Handle "Script Handle")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ### Syntax 3
 
@@ -57,7 +55,7 @@ Parameters:
 :   name: [String](String "String") - The name of a "Empty Handle". Behaves like [scriptName](scriptName "scriptName") inside a function.
 
 Return Value:
-:   [Script Handle](Script_Handle "Script Handle") - A "Empty Handle" to be used as a [Promise](Script_Handle#Promise_Handles "Script Handle")
+:   [Script Handle](Script_Handle "Script Handle") - A "Empty Handle" to be used as a [Promise](Script_Handle#promise-handles-script-handle)
 
 ### Examples
 
@@ -120,12 +118,12 @@ See also:
 
 [DreadedEntity](offline_stub "User:DreadedEntity") - [c](offline_stub "Special:Contributions/DreadedEntity")
 :   Posted on Oct 21, 2014 - 23:33 (UTC)
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") spawn requires a script handle when used in the [2D-Editor](Editor "Editor").  
-    [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") In [Eden Editor](offline_stub "Category:Eden Editor") this is no longer necessary.  
+:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") spawn requires a script handle when used in the [2D-Editor](Editor "Editor").  
+    [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") In [Eden Editor](offline_stub "Category:Eden Editor") this is no longer necessary.  
       
     In scripts and in the  [debug console](Arma_3__Debug_Console "Arma 3: Debug Console"), it is not required, but very useful for keeping track of running scripts. Having a script handle also makes it easy to [terminate](terminate "terminate") scripts at any time.  
       
-    Since spawn creates a new [scheduled environment](Scheduler#Scheduled_Environment "Scheduler"), having an excess of open [threads](Scheduler#Threads "Scheduler") can make the [scheduler](Scheduler#Scheduler "Scheduler") queue extremely long, significantly increasing the execution time of each [thread](Scheduler#Threads "Scheduler"). (it takes an extremely large amount of [threads](Scheduler#Threads "Scheduler"), though)
+    Since spawn creates a new [scheduled environment](Scheduler#scheduled-environment-scheduler), having an excess of open [threads](Scheduler#threads-scheduler) can make the [scheduler](Scheduler#scheduler-scheduler) queue extremely long, significantly increasing the execution time of each [thread](Scheduler#threads-scheduler). (it takes an extremely large amount of [threads](Scheduler#threads-scheduler), though)
 
 [Nelis75733126](offline_stub "User:Nelis75733126") - [c](offline_stub "Special:Contributions/Nelis75733126")
 :   Posted on Aug 25, 2015 - 13:39 (UTC)

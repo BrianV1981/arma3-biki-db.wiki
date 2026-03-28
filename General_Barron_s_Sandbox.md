@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [General Barron](offline_stub "User:General Barron")(Redirected from [General Barron's Sandbox](index "General Barron's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

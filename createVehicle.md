@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.34") [1.34](offline_stub "Category:Introduced with Operation Flashpoint version 1.34")[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.34") [1.34](offline_stub "Category:Introduced with Operation Flashpoint version 1.34")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -17,12 +15,12 @@ Description:
     * To create objects of type "Logic", use [createUnit](createUnit "createUnit").
     * To create an editable  [Eden Editor](offline_stub "Category:Eden Editor") entity, see [create3DENEntity](create3DENEntity "create3DENEntity").
 
-    [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
     To avoid vehicle randomisation in Arma 3, set the BIS_enableRandomization variable immediately after creating the vehicle:
 
     <private> "_vehicle";
-    <isNil> { // run [unscheduled](Scheduler#Unscheduled_Environment "Scheduler")
+    <isNil> { // run [unscheduled](Scheduler#unscheduled-environment-scheduler)
     _vehicle [=](a___b) "C_Offroad_01_F" createVehicle <getPosATL> <player>;
     _vehicle <setVariable> ["BIS_enableRandomization", <false>];
     };
@@ -52,7 +50,7 @@ Syntax:
 
 Parameters:
 :   type: [String](String "String") - vehicle/object className
-:   position: [Object](Object "Object"), [Position2D](Position#Introduction "Position"), [PositionATL](PositionATL "PositionATL") or [PositionAGL](PositionAGL "PositionAGL") - desired placement position, ([PositionAGL](PositionAGL "PositionAGL") if watercraft or amphibious)
+:   position: [Object](Object "Object"), [Position2D](Position#introduction-position), [PositionATL](PositionATL "PositionATL") or [PositionAGL](PositionAGL "PositionAGL") - desired placement position, ([PositionAGL](PositionAGL "PositionAGL") if watercraft or amphibious)
 :   markers: [Array](Array "Array") of [Strings](String "String") - (Optional, default []) if the markers array contains any markers, the position is randomly picked from array of given markers plus desired placement position.
     If any of the markers were given z coordinate with [setMarkerPos](setMarkerPos "setMarkerPos"), the vehicle will also be created at given z coordinate.
 :   placement: [Number](Number "Number") - (Optional, default 0) the vehicle is placed inside a circle with given position as center and placement as its radius.
@@ -167,13 +165,13 @@ See also:
 
 [AgentRev](offline_stub "User:AgentRev") - [c](offline_stub "Special:Contributions/AgentRev")
 :   Posted on May 16, 2017 - 09:05 (UTC)
-:   For the alternative syntax, if the vehicle has `canFloat = 1;` in its config class (e.g. boats and wheeled APCs) the command expects [PositionAGL](Position#PositionAGL "Position"),
-    otherwise always [PositionATL](Position#PositionATL "Position").
+:   For the alternative syntax, if the vehicle has `canFloat = 1;` in its config class (e.g. boats and wheeled APCs) the command expects [PositionAGL](Position#positionagl-position),
+    otherwise always [PositionATL](Position#positionatl-position).
 
 [demellion](offline_stub "User:Demellion") - [c](offline_stub "Special:Contributions/demellion")
 :   Posted on Nov 02, 2018 - 12:16 (UTC)
-:   **WARNING:** Do not instigate createVehicle or [createVehicleLocal](createVehicleLocal "createVehicleLocal") within a server function executed with [preInit](Arma_3__Functions_Library#Pre_and_Post_Init "Arma 3: Functions Library") flag.  
-    This will cause *"You cannot play/edit this mission"* for a vehicles compiled from a [-mod](Arma_3__Startup_Parameters#Modifications "Arma 3: Startup Parameters") and make server skip/loop that mission init.
+:   **WARNING:** Do not instigate createVehicle or [createVehicleLocal](createVehicleLocal "createVehicleLocal") within a server function executed with [preInit](Arma_3__Functions_Library#pre-and-post-init-arma-3-functions-library) flag.  
+    This will cause *"You cannot play/edit this mission"* for a vehicles compiled from a [-mod](Arma_3__Startup_Parameters#modifications-arma-3-startup-parameters) and make server skip/loop that mission init.
 
 [R3vo](offline_stub "User:R3vo") - [c](offline_stub "Special:Contributions/R3vo")
 :   Posted on Aug 10, 2019 - 09:10 (UTC)

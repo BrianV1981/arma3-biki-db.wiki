@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Energy required](index "Ylands Tile - Energy required"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Terrain Editing](offline_stub "Category:Operation Flashpoint: Terrain Editing")
 
 ### Basic information
@@ -41,7 +39,7 @@ Licensing:
 :   [Bohemia Interactive End User License Agreement](End_User_License_Agreement_for_BI_s_Tools "End User License Agreement for BI's Tools")
 
 See also:
-:   [Island File Formats](BIS_File_Formats#Island_File_Formats "BIS File Formats")
+:   [Island File Formats](BIS_File_Formats#island-file-formats-bis-file-formats)
     *Visitor2 Tutorial* (dead link)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Visitor_2&oldid=339639>"

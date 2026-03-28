@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Entity storage](index "Ylands Game logic - Entity storage"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
@@ -25,13 +23,13 @@ Special game logic to store data specific to one entity (e.g player). When assig
 * When such composition is placed in other scenario, it will make new independent copy of included storage under new name (e.g Entity storage (2))
 * In case of multiple instances of same composition, references in all compositions will be set to one storage
 
-* [![Assign storage](/wikidata/images/thumb/4/43/Ylands-Editor-Entity-Storage-example1a.png/120px-Ylands-Editor-Entity-Storage-example1a.png)](offline_stub "Assign storage")
+* [![Assign storage](_wikidata_images_thumb_4_43_Ylands-Editor-Entity-Storage-example1a.png_120px-Ylands-Editor-Entity-Storage-example1a.png)](offline_stub "Assign storage")
 
   Assign storage
-* [![Entity storage](/wikidata/images/thumb/4/4d/Ylands-Editor-Entity-Storage-example1b.png/120px-Ylands-Editor-Entity-Storage-example1b.png)](offline_stub "Entity storage")
+* [![Entity storage](_wikidata_images_thumb_4_4d_Ylands-Editor-Entity-Storage-example1b.png_120px-Ylands-Editor-Entity-Storage-example1b.png)](offline_stub "Entity storage")
 
   Entity storage
-* [![Instruction call](/wikidata/images/thumb/e/e2/Ylands-Editor-Entity-Storage-example1c.png/120px-Ylands-Editor-Entity-Storage-example1c.png)](offline_stub "Instruction call")
+* [![Instruction call](_wikidata_images_thumb_e_e2_Ylands-Editor-Entity-Storage-example1c.png_120px-Ylands-Editor-Entity-Storage-example1c.png)](offline_stub "Instruction call")
 
   Instruction call
 

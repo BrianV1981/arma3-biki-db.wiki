@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 Hover & click on the images for description
@@ -9,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Returns the phase of the in-game Moon on the given date.
     According to this command, the fullest Moon in Arma 3 at midnight is on <setDate> [4804, 7, 13, 0, 0];.
-    Use the [Moon Phase Utility](Arma_3__Utilities#Moon_Phases "Arma 3: Utilities") to find out a scenario date with desired moon.
+    Use the [Moon Phase Utility](Arma_3__Utilities#moon-phases-arma-3-utilities) to find out a scenario date with desired moon.
 
 Groups:
 :   [Environment](offline_stub "Category:Command Group: Environment")

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.78") [1.78](offline_stub "Category:Introduced with Operation Flashpoint version 1.78")
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.78") [1.78](offline_stub "Category:Introduced with Operation Flashpoint version 1.78")
 
 Hover & click on the images for description
 
@@ -27,7 +25,7 @@ Return Value:
 ### Examples
 
 Example 1:
-:   [?](SQS_Syntax#Conditional)_side [==](a____b) friendly [:](SQS_Syntax#Conditional) <hint> "Hey buddy!"
+:   [?](SQS_Syntax#conditional)_side [==](a____b) friendly [:](SQS_Syntax#conditional) <hint> "Hey buddy!"
 
 ### Additional Information
 

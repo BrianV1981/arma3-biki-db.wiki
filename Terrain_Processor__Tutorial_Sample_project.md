@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Terrain Processor Manual](offline_stub "Category:Terrain Processor Manual")
 
 Summary of the content of the sample data pack for the Terrain Processor demo map project for Arma 3. Use with the [Terrain Processor Tutorial](Terrain_Processor__Tutorial "Terrain Processor: Tutorial").

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Reset movement keys](index "Ylands Tile - Reset movement keys"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Reset Movement Keys(Player)
 
-[![YlandsTile-244.png](/wikidata/images/7/7b/YlandsTile-244.png)](offline_stub)
+[![YlandsTile-244.png](_wikidata_images_7_7b_YlandsTile-244.png)](offline_stub)
 
 ```
 static resetMovementKeys(player: YCharacter): void;

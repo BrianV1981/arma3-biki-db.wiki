@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Weather](index "Ylands Tile - Weather"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Weather At(Position)
 
-[![YlandsTile-548.png](/wikidata/images/f/fa/YlandsTile-548.png)](offline_stub)
+[![YlandsTile-548.png](_wikidata_images_f_fa_YlandsTile-548.png)](offline_stub)
 
 ```
 static getWeatherAt(position: YVector3): YWeather;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 Every world is allowed to have one heliport. All settings are placed in CfgBase under classname matching those of CfgWorlds class (and returned value [worldName](worldName "worldName")).
@@ -163,7 +161,7 @@ class HeliLight
 ```
 
 Component tags are unique, only on of the can be enabled at the same time. That means that if two component has for example tag "camera", enabling one of them will disable the other one.
-Only tags defined in *class [Tags](#Tags)* are displayed in requirements, which mean you can use virtual tags to handle correct technical exclusion.
+Only tags defined in *class [Tags](#tags)* are displayed in requirements, which mean you can use virtual tags to handle correct technical exclusion.
 
 **Example:**
 

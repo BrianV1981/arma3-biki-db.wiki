@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 ⓘ
@@ -10,13 +8,13 @@ This technology allows show environmental reflections on materials.Environment i
 
 Environmental map may looks like this:
 
-[![EnvironmentalMap.jpg](/wikidata/images/e/e3/EnvironmentalMap.jpg)](offline_stub)
+[![EnvironmentalMap.jpg](_wikidata_images_e_e3_EnvironmentalMap.jpg)](offline_stub)
 
 For use gradually ensue set of shaders which will use environmental map.
 
 #### New shader for glass
 
-[![Sklo](/wikidata/images/e/e2/Glass.jpg)](offline_stub "Sklo")
+[![Sklo](_wikidata_images_e_e2_Glass.jpg)](offline_stub "Sklo")
 
 New shader was made which can work with environmental map.It's used for glass sheets.On input it has besides environmental map also lookup texture for fresnel equations.Is it possible to generate fresnel texture inside TexView2 with use of code. Yet it is easier to use procedural texture.
 

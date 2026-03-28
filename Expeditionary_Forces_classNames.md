@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Pages with broken file links](offline_stub "Category:Pages with broken file links")
 
 List of classNames for [Expeditionary Forces](Expeditionary_Forces "Expeditionary Forces") CDLC.

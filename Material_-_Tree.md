@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 Shader for trees in Arma 2 which instead of diffused and ambient attenuation uses lightmap from alpha-channel of MC map.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 distance](index "Ylands Tile - Vector3 distance"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

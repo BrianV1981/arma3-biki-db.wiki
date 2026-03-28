@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.76") [1.76](offline_stub "Category:Introduced with Arma 3 version 1.76")
 
 Hover & click on the images for description
@@ -26,7 +24,7 @@ Syntax:
 
 Parameters:
 :   map: [Control](Control "Control") - map control
-:   vertices: [Array](Array "Array") of [Positions](Position "Position") - triangle(s) vertices in multiple of 3, see [Example 1](#Example_1) - if [Position3D](Position#Introduction "Position") is provided for a vertex, its z value is ignored
+:   vertices: [Array](Array "Array") of [Positions](Position "Position") - triangle(s) vertices in multiple of 3, see [Example 1](#example-1) - if [Position3D](Position#introduction-position) is provided for a vertex, its z value is ignored
 :   color: [Color (RGBA)](Color "Color")
 :   fill: [String](String "String") - (Optional, default "") fill texture file or [Procedural Textures](Procedural_Textures "Procedural Textures"). See note in description for more info.
 

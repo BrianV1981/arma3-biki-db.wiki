@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Equip character item](index "Ylands Tile - Equip character item"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Equip(Character, Item)
 
-[![YlandsTile-250.png](/wikidata/images/d/de/YlandsTile-250.png)](offline_stub)
+[![YlandsTile-250.png](_wikidata_images_d_de_YlandsTile-250.png)](offline_stub)
 
 ```
 equip(item: YEntity): void;

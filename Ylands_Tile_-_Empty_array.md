@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Empty array](index "Ylands Tile - Empty array"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Empty Array
 
-[![YlandsTile-766.png](/wikidata/images/7/79/YlandsTile-766.png)](offline_stub)
+[![YlandsTile-766.png](_wikidata_images_7_79_YlandsTile-766.png)](offline_stub)
 
 ### Availability
 

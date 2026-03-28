@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [To-do](offline_stub "Category:To-do")[Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 # Field Repair
@@ -15,7 +13,7 @@ The action is not available by default and has to be implemented by the scenario
 ### Scripted
 
 The action is added to the vehicle by executing _vehicle <call> SPE_missionUtilityFunctions_fnc_addRepairAction.
-The action has local effect which means it needs to be executed locally for every client that should have access to the action. Ideally, this is done by executing aboves code via [initPlayerLocal.sqf](Event_Scripts#initPlayerLocal.sqf "Event Scripts").
+The action has local effect which means it needs to be executed locally for every client that should have access to the action. Ideally, this is done by executing aboves code via [initPlayerLocal.sqf](Event_Scripts#initplayerlocalsqf-event-scripts).
 
 Example:
 

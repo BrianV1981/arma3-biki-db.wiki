@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Rudedog](offline_stub "User:Rudedog")(Redirected from [Rudedog's Sandbox](index "Rudedog's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

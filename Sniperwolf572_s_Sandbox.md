@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Sniperwolf572](offline_stub "User:Sniperwolf572")(Redirected from [Sniperwolf572's Sandbox](index "Sniperwolf572's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

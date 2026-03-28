@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # Wargames 5.0 Package
 
 Currently you can download the latest beta of the Wargames mod here:

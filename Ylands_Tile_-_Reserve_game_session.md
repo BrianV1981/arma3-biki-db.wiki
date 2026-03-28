@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Reserve game session](index "Ylands Tile - Reserve game session"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Reserve Session(Guid, Players, On session reserved, On reservation failed)
 
-[![YlandsTile-740.png](/wikidata/images/d/dd/YlandsTile-740.png)](offline_stub)
+[![YlandsTile-740.png](_wikidata_images_d_dd_YlandsTile-740.png)](offline_stub)
 
 ```
 static reserveSession(guid: string, players: YCharacter[], onReserved: (sessionObject: YSessionObject) => void, onReservationFailed: (failReason: YReservationError) => void): void;

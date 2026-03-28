@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
 This lists all the p3d filenames and their associated classnames under mainly *class Man* in cfgVehicles that are configured in the game config files.
@@ -18,7 +16,7 @@ Files from *Res\Addons\O.pbo*, *Res\Addons\O_WP.pbo*, the *Addons* folder, *Dta\
 
 | P3d Filename | Class Name |
 | --- | --- |
-| empty  also used in [class NonStrategic](Models___Classnames__CfgVehicles_-_NonStrategic#class_NonStrategic_:_Building "Models & Classnames: CfgVehicles - NonStrategic")   and in cfgNonAIVehicles - [class EmptyDetector](Models___Classnames__CfgNonAIVehicles#class_EmptyDetector "Models & Classnames: CfgNonAIVehicles") | "Logic" |
+| empty  also used in [class NonStrategic](Models___Classnames__CfgVehicles_-_NonStrategic#class-nonstrategic--building-models--classnames-cfgvehicles---nonstrategic)   and in cfgNonAIVehicles - [class EmptyDetector](Models___Classnames__CfgNonAIVehicles#class-emptydetector-models--classnames-cfgnonaivehicles) | "Logic" |
 
 #### class LaserTarget: All
 

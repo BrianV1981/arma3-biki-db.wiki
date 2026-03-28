@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Delayed function](index "Ylands Tile - Delayed function"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

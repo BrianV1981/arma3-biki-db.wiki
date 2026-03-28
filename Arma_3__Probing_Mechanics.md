@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
 Spoiler Warning
@@ -7,11 +5,11 @@ Spoiler Warning
 **The following text contains game spoilers such as story details or mission walkthroughs. Read at your own risk!**  
 The potential spoilers concern the following topic: [Arma 3 Contact](Arma_3_Contact "Arma 3 Contact")'s "First Contact" campaign.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
 ## ED-1E Mini UGV
 
-[![miniugv tracklock.jpg](/wikidata/images/thumb/9/92/miniugv_tracklock.jpg/200px-miniugv_tracklock.jpg)](offline_stub)
+[![miniugv tracklock.jpg](_wikidata_images_thumb_9_92_miniugv_tracklock.jpg_200px-miniugv_tracklock.jpg)](offline_stub)
 
 ### Track Lock Indicator
 
@@ -20,7 +18,7 @@ This concerns the UI indicator only, actual track locking is done by attaching t
 
 nameOfVehicle <setVariable> ["BIN_ugv_trackLock", <true>];
 
-[![miniugv mfds.gif](/wikidata/images/thumb/0/09/miniugv_mfds.gif/600px-miniugv_mfds.gif)](offline_stub)
+[![miniugv mfds.gif](_wikidata_images_thumb_0_09_miniugv_mfds.gif_600px-miniugv_mfds.gif)](offline_stub)
 
 ### Mini UGV MFD Animations
 

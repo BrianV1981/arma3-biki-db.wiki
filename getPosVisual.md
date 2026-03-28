@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns an object's [AGLS position](Position#PositionAGLS "Position") in render time scope. Alias of [visiblePosition](visiblePosition "visiblePosition").
+:   Returns an object's [AGLS position](Position#positionagls-position) in render time scope. Alias of [visiblePosition](visiblePosition "visiblePosition").
 
     ⚠
 
@@ -27,7 +25,7 @@ Parameters:
 :   object: [Object](Object "Object") - name of the object
 
 Return Value:
-:   [PositionAGLS](Position#PositionAGLS "Position")
+:   [PositionAGLS](Position#positionagls-position)
 
 ### Examples
 

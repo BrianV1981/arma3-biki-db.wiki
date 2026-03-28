@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Umbrella Studios](index "Umbrella Studios"))
 
 ## Umbrella Studios

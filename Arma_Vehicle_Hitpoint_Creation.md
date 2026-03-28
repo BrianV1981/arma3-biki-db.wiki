@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma Vehicle Hitpoint Creation](index "Arma Vehicle Hitpoint Creation"))  
 
 Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")

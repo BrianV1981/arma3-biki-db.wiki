@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")[Arma 2: DLC](offline_stub "Category:Arma 2: DLC")[Armaverse](offline_stub "Category:Armaverse")
 
 | [Logo ION.png](offline_stub) | |
@@ -23,7 +21,7 @@ ION Services, Incorporated has operated in numerous areas of operations, includi
 
 ION Services, Incorporated was founded in South Carolina in September 1998, as an aviation security corporation, then-named, Black Element.
 In 2002, ION Services, Incorporated expanded its contractors for work in other fields. The company flourished for years, becoming the largest private military company based in the United States of America.
-However, in 2009, ION Services, Incorporated was struck by a series of controversies, including the death of several Chernarussian civilians in [Elektrozavodsk](Chernarus#Elektrozavodsk "Chernarus"), as well as being accused to attempting a coup d'état against Queen Isabella Ximénez of [Sahrani](Sahrani "Sahrani") in 2007.
+However, in 2009, ION Services, Incorporated was struck by a series of controversies, including the death of several Chernarussian civilians in [Elektrozavodsk](Chernarus#elektrozavodsk-chernarus), as well as being accused to attempting a coup d'état against Queen Isabella Ximénez of [Sahrani](Sahrani "Sahrani") in 2007.
 Due to these controversial accusations, then-Black Element "re-branded" its corporate image on October 1, 2010, primarily by changing its name to its current form of, ION Services, Incorporated.
 
 ## Weaponry and equipment
@@ -51,19 +49,19 @@ Due to these controversial accusations, then-Black Element "re-branded" its corp
 
 ## Main characters
 
-* [![Brian Frost](/wikidata/images/thumb/3/37/Arma2_pmc_frost.jpg/120px-Arma2_pmc_frost.jpg)](offline_stub "Brian Frost")
+* [![Brian Frost](_wikidata_images_thumb_3_37_Arma2_pmc_frost.jpg_120px-Arma2_pmc_frost.jpg)](offline_stub "Brian Frost")
 
   Brian Frost
-* [![Henry Asano](/wikidata/images/thumb/3/32/Arma2_pmc_asano.jpg/120px-Arma2_pmc_asano.jpg)](offline_stub "Henry Asano")
+* [![Henry Asano](_wikidata_images_thumb_3_32_Arma2_pmc_asano.jpg_120px-Arma2_pmc_asano.jpg)](offline_stub "Henry Asano")
 
   Henry Asano
-* [![Mark Reynolds](/wikidata/images/thumb/d/d4/Arma2_pmc_reynolds.jpg/120px-Arma2_pmc_reynolds.jpg)](offline_stub "Mark Reynolds")
+* [![Mark Reynolds](_wikidata_images_thumb_d_d4_Arma2_pmc_reynolds.jpg_120px-Arma2_pmc_reynolds.jpg)](offline_stub "Mark Reynolds")
 
   [Mark Reynolds](http://ion-inc.com/profile/stranger)
-* [![Patrick Dixon](/wikidata/images/thumb/c/ce/Arma2_pmc_dixon.jpg/120px-Arma2_pmc_dixon.jpg)](offline_stub "Patrick Dixon")
+* [![Patrick Dixon](_wikidata_images_thumb_c_ce_Arma2_pmc_dixon.jpg_120px-Arma2_pmc_dixon.jpg)](offline_stub "Patrick Dixon")
 
   Patrick Dixon
-* [!['Tanny' Radcliffe](/wikidata/images/thumb/f/fd/Arma2_pmc_tanny.jpg/120px-Arma2_pmc_tanny.jpg)](offline_stub "'Tanny' Radcliffe")
+* [!['Tanny' Radcliffe](_wikidata_images_thumb_f_fd_Arma2_pmc_tanny.jpg_120px-Arma2_pmc_tanny.jpg)](offline_stub "'Tanny' Radcliffe")
 
   'Tanny' Radcliffe
 

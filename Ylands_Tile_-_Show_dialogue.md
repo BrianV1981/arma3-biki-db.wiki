@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Show dialogue](index "Ylands Tile - Show dialogue"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

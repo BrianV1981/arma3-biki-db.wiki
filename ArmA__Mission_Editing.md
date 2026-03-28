@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Mission Editing](index "ArmA: Mission Editing"))  
 
 Category: [ArmA: Armed Assault: Mission Editing](offline_stub "Category:ArmA: Armed Assault: Mission Editing")
 
 # Introduction to mission editing
 
-The mission (PBO) files are found [in specific folders](Missions#Locations_of_Mission_Files "Missions"). You will need know the location of the mission to add additional files such as the briefings and/or scripts. There are both official and 3rd party tools that can assist you with your mission editing. (See [Official Scripting Tools](offline_stub "Category:Tools") or [3rd Party Scripting Tools](ArmA__Community_Tools#Script_Editing "ArmA: Community Tools"))
+The mission (PBO) files are found [in specific folders](Missions#locations-of-mission-files-missions). You will need know the location of the mission to add additional files such as the briefings and/or scripts. There are both official and 3rd party tools that can assist you with your mission editing. (See [Official Scripting Tools](offline_stub "Category:Tools") or [3rd Party Scripting Tools](ArmA__Community_Tools#script-editing-arma-community-tools))
 
 Available scripting commands can be found on these pages:
 

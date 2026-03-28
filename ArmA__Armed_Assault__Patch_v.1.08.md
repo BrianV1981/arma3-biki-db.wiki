@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 
 **Patch for the international versions of ArmA. This patch (564 MB) needs to be installed on top of ArmA Patch 1.05 or ArmA: Combat Operations. A smaller patch (329 MB) for US version - ArmA: Combat Operations - is available as well.**

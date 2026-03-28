@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Batdoguk](offline_stub "User:Batdoguk")(Redirected from [Batdoguk's Sandbox](index "Batdoguk's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

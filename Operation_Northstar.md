@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
 [![Operation Northstar](/wikidata/images/f/fd/onslogo.png)](offline_stub "Operation Northstar")

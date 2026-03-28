@@ -1,25 +1,23 @@
-From Bohemia Interactive Community
-
 Categories: [Introduced with Arma 3 version 1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")[Arma 3: Official Tools Manual](offline_stub "Category:Arma 3: Official Tools Manual")
 
-[![Arma3LauncherIcon.png](/wikidata/images/thumb/6/6c/Arma3LauncherIcon.png/128px-Arma3LauncherIcon.png)](offline_stub)
+[![Arma3LauncherIcon.png](_wikidata_images_thumb_6_6c_Arma3LauncherIcon.png_128px-Arma3LauncherIcon.png)](offline_stub)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
-The main purpose of the official **Arma 3 Launcher** is to enable easy management of local and [Steam Workshop](Addons#Steam_Workshop "Addons") mods including their load order and custom presets, setting up game parameters and display Arma 3 developer news.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
+The main purpose of the official **Arma 3 Launcher** is to enable easy management of local and [Steam Workshop](Addons#steam-workshop-addons) mods including their load order and custom presets, setting up game parameters and display Arma 3 developer news.
 
 The official Arma 3 Launcher was launched July 14, 2014 with the Bootcamp update 1.24 (<http://arma3.com/news/bohemia-interactive-deploys-arma-3-bootcamp-update>).
 
 ## User interface
 
-[![Launcher MainUI.png](/wikidata/images/thumb/0/08/Launcher_MainUI.png/800px-Launcher_MainUI.png)](offline_stub)
+[![Launcher MainUI.png](_wikidata_images_thumb_0_08_Launcher_MainUI.png_800px-Launcher_MainUI.png)](offline_stub)
 
 ### Common elements
 
-[![Launcher CommonUI.png](/wikidata/images/thumb/1/14/Launcher_CommonUI.png/800px-Launcher_CommonUI.png)](offline_stub)
+[![Launcher CommonUI.png](_wikidata_images_thumb_1_14_Launcher_CommonUI.png_800px-Launcher_CommonUI.png)](offline_stub)
 
 **Play** button
 
-[![Launcher QuickPresetSelector.png](/wikidata/images/thumb/f/fd/Launcher_QuickPresetSelector.png/160px-Launcher_QuickPresetSelector.png)](offline_stub)
+[![Launcher QuickPresetSelector.png](_wikidata_images_thumb_f_fd_Launcher_QuickPresetSelector.png_160px-Launcher_QuickPresetSelector.png)](offline_stub)
 
 * Starts the game with a current Launcher setup of mods and parameters. Mods tab will get locked when the game is running.
 * Expanded Play button supports quick selection of mod presets including unmodded game.
@@ -27,12 +25,12 @@ The official Arma 3 Launcher was launched July 14, 2014 with the Bootcamp update
 **Status bar**
 
 * Displays the workshop mod download progress and notifies the user when the steam is offline (making the workshop unreachable).
-* Displays the state of BattlEye anti-cheat service initialization when launching the game. Use of BattlEye anti-cheat has to be enabled on [BattlEye](#BattlEye) page.
+* Displays the state of BattlEye anti-cheat service initialization when launching the game. Use of BattlEye anti-cheat has to be enabled on [BattlEye](#battleye) page.
 * Displays notification when the mod updates handled by Steam Client are waiting for user to quit applications.
 * When the service is initialized, the status is switched automatically back to the Mods downloads.
   + *Use arrows to switch between Mod downloads and Service progress.*
 
-**Options** menu gives you an access to [Launcher options](#Options), and also contains various links and additional info about the game. Logs and the game troubleshooter helper can be also accessed from this menu.
+**Options** menu gives you an access to [Launcher options](#options), and also contains various links and additional info about the game. Logs and the game troubleshooter helper can be also accessed from this menu.
 
 **Colored ribbon** in the top-left corner identifies the currently used Steam branch (default main branch - no ribbon).
 
@@ -58,7 +56,7 @@ Allows setting up the [startup parameters](Arma_3_Startup_Parameters "Arma 3 Sta
 
 **Basic** tab
 
-[![Launcher ParametersBasic.png](/wikidata/images/thumb/e/ed/Launcher_ParametersBasic.png/250px-Launcher_ParametersBasic.png)](offline_stub)
+[![Launcher ParametersBasic.png](_wikidata_images_thumb_e_ed_Launcher_ParametersBasic.png_250px-Launcher_ParametersBasic.png)](offline_stub)
 
 * *Mods* - Loads the specified sub-folders for different mods. Separated by semicolons.
 * *No Splash* - Bypass the splash screens on startup of Arma 3.
@@ -86,7 +84,7 @@ When downloading updates for multiple-files mods, Steam Client will download con
 
 Please, exit all the applications to allow updates to be pushed from the temporary download folder to a proper folder.
 
-[![Launcher Mods.png](/wikidata/images/thumb/1/14/Launcher_Mods.png/250px-Launcher_Mods.png)](offline_stub)
+[![Launcher Mods.png](_wikidata_images_thumb_1_14_Launcher_Mods.png_250px-Launcher_Mods.png)](offline_stub)
 
 * All subscribed Steam Workshop mods are visible here.
 * Loaded mods (1) are mods marked for launch when you start the game.
@@ -95,9 +93,9 @@ Please, exit all the applications to allow updates to be pushed from the tempora
 
 **Toolbar commands** (3)
 
-* [![Add Steam Workshop Mod](/wikidata/images/b/b7/Launcher_Button_AddWorkshopMod.png)](offline_stub "Add Steam Workshop Mod") - opens Steam Workshop home page with *mod* tag pre-selected to allow easier mod subscribing.
-* [![Add Steam Workshop Mod](/wikidata/images/1/1c/Launcher_Button_AddLocalMod.png)](offline_stub "Add Steam Workshop Mod") - opens browse folder dialog. User is able to include his local (non-Workshop) mods into Launcher to manage them from one place, mods can be also drag'n'dropped into the Launcher window.
-* [![More toolbar button](/wikidata/images/1/10/Launcher_Button_MoreModOptions.png)](offline_stub "More toolbar button") - opens a menu with more options:
+* [![Add Steam Workshop Mod](_wikidata_images_b_b7_Launcher_Button_AddWorkshopMod.png)](offline_stub "Add Steam Workshop Mod") - opens Steam Workshop home page with *mod* tag pre-selected to allow easier mod subscribing.
+* [![Add Steam Workshop Mod](_wikidata_images_1_1c_Launcher_Button_AddLocalMod.png)](offline_stub "Add Steam Workshop Mod") - opens browse folder dialog. User is able to include his local (non-Workshop) mods into Launcher to manage them from one place, mods can be also drag'n'dropped into the Launcher window.
+* [![More toolbar button](_wikidata_images_1_10_Launcher_Button_MoreModOptions.png)](offline_stub "More toolbar button") - opens a menu with more options:
   + Unsubscribe all Steam Workshop mods - Automatically unsubscribes all mods currently subscribed on Steam Workshop.
   + Add watched folder - Allows you to add watched folder where Launcher detects local mods.
 * *Mod search box* - allows search in the mods in the lists below; can be also activated with a keyboard shortcut `Ctrl` + `F`.
@@ -105,12 +103,12 @@ Please, exit all the applications to allow updates to be pushed from the tempora
 **Icons**
 
 * *Steam icon* - indicates that the mods comes from Steam Workshop.
-* *Status icon* - signifies the status of the mod, for detailed info visit [Arma 3 Launcher - Mod Handling](Arma_3__Launcher_-_Mod_Handling#Mod_States "Arma 3: Launcher - Mod Handling").
+* *Status icon* - signifies the status of the mod, for detailed info visit [Arma 3 Launcher - Mod Handling](Arma_3__Launcher_-_Mod_Handling#mod-states-arma-3-launcher---mod-handling).
 * *Certificate icon* - mods with multiplayer signatures are marked by a green certificate icon (it means that all PBOs has at least one BISIGN file).
 
 **Presets**
 
-[![Launcher QuickPresetSelector.png](/wikidata/images/thumb/f/fd/Launcher_QuickPresetSelector.png/200px-Launcher_QuickPresetSelector.png)](offline_stub)
+[![Launcher QuickPresetSelector.png](_wikidata_images_thumb_f_fd_Launcher_QuickPresetSelector.png_200px-Launcher_QuickPresetSelector.png)](offline_stub)
 
 Mod presets are named sets of mods. You can display and manage presets by clicking on the name of current preset in the top right corner of the page (4).
 Here you can save, load and name various presets of mods. This makes switching mod sets much faster. The current unsaved preset is preserved when the launcher quits.
@@ -141,12 +139,12 @@ Servers page contains an integrated server browser. It contains five tabs which 
 * **Internet** - all the reachable internet servers.
 * **Units** - the servers related to Arma 3 Units that you are member of.
 
-[![Laiuncher ServerBrowser.png](/wikidata/images/thumb/2/2f/Laiuncher_ServerBrowser.png/600px-Laiuncher_ServerBrowser.png)](offline_stub)
+[![Laiuncher ServerBrowser.png](_wikidata_images_thumb_2_2f_Laiuncher_ServerBrowser.png_600px-Laiuncher_ServerBrowser.png)](offline_stub)
 
 On each tab you can find the filter bar on the top, where you can enter a search phrase or filters or use the "Filters" button to display a dialog where you can edit your filters.
 If the filter is active, its icon and the frame will in gold. The server counter next to the filter bar shows number of displayed servers and total number of servers; when the filter is active, these numbers may be different.
 
-[![Launcher ServerFilterBasic.png](/wikidata/images/thumb/e/e0/Launcher_ServerFilterBasic.png/400px-Launcher_ServerFilterBasic.png)](offline_stub)
+[![Launcher ServerFilterBasic.png](_wikidata_images_thumb_e_e0_Launcher_ServerFilterBasic.png_400px-Launcher_ServerFilterBasic.png)](offline_stub)
 
 Each game server is represented by a row in the list. You can join the server by clicking on "JOIN" button that will appear when you move your mouse to that row.
 
@@ -156,7 +154,7 @@ If the server cannot be joined because it is locked, the lock symbol will appear
 
 Clicking anywhere else on the row will expand it and display more information about the server (e.g. server version, server address, required DLCs).
 
-[![Launcher ServerRow.png](/wikidata/images/thumb/a/a8/Launcher_ServerRow.png/800px-Launcher_ServerRow.png)](offline_stub)
+[![Launcher ServerRow.png](_wikidata_images_thumb_a_a8_Launcher_ServerRow.png_800px-Launcher_ServerRow.png)](offline_stub)
 
 When you click on the JOIN button a dialog with required mods is displayed to you. On the top it displays the basic information about the server (you can click on it to display more (1)).
 The middle part of the dialog displays required and optional mods (and also the mods you have currently selected, but that cannot be used on the server).
@@ -169,7 +167,7 @@ Some servers might be missing a Steam Workshop identifiers for the mods, so Laun
 You can change what happens when you click the button by changing the action for each of the mods in the list of mods above it.
 (4) **KEEP CURRENT SELECTION AND JOIN** button (3) will connect you to the server without any changes to mods you have enabled on the MODS page.
 
-[![Launcher JoinDialog.png](/wikidata/images/thumb/b/b9/Launcher_JoinDialog.png/800px-Launcher_JoinDialog.png)](offline_stub)
+[![Launcher JoinDialog.png](_wikidata_images_thumb_b_b9_Launcher_JoinDialog.png_800px-Launcher_JoinDialog.png)](offline_stub)
 
 The commands displayed at the bottom:
 
@@ -178,7 +176,7 @@ The commands displayed at the bottom:
 
 ### Options
 
-[![Launcher Options.png](/wikidata/images/thumb/f/fc/Launcher_Options.png/250px-Launcher_Options.png)](offline_stub)
+[![Launcher Options.png](_wikidata_images_thumb_f_fc_Launcher_Options.png_250px-Launcher_Options.png)](offline_stub)
 
 * *Launcher Options* tab
   + *Language* - Switch Launcher to a Language of your choice. Available: English, Czech, German, Spanish, French, Italian, Portuguese, Polish and Russian (depending on a region, Japanese and Korean language pack might be also available).
@@ -190,7 +188,7 @@ The commands displayed at the bottom:
   + *Disable Launcher's UI hardware acceleration* - Checkbox disables hardware acceleration for WPF rendering for Launcher. This option is Launcher only, does not affect the game itself.
   + *Use an old system dialog for the folder selection* - This item can be helpful when folder selections in Mod options tab doesn't work on your computer.
 
-[![Launcher Options ModOptions.png](/wikidata/images/thumb/3/30/Launcher_Options_ModOptions.png/250px-Launcher_Options_ModOptions.png)](offline_stub)
+[![Launcher Options ModOptions.png](_wikidata_images_thumb_3_30_Launcher_Options_ModOptions.png_250px-Launcher_Options_ModOptions.png)](offline_stub)
 
 * *Mod Options* tab
   + *Mods storage* - Select where legacy Steam mods downloaded from Steam Workshop are stored.
@@ -210,8 +208,8 @@ Launcher recognizes the following parameters (parameters are not case sensitive)
 * **-noHwa** - The Launcher will start with graphic hardware acceleration disabled (only the Launcher, this switch has no meaning for the game itself).
 * **-noLauncher** - Skips the Launcher and starts Arma 3 directly. Unless no other options is specified it starts 64-bit version of the game on 64-bit OS, 32-bit when you have 32-bit OS.
 * **-useBE** - Used together with *-noLauncher* it also starts the BattlEye Anti-cheat Software before starting the game.
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") **-win32** - Starts 32-bit version of the game. (To be used together with -noLauncher)
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") **-win64** - Starts 64-bit version of the game. (To be used together with -noLauncher)
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") **-win32** - Starts 32-bit version of the game. (To be used together with -noLauncher)
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.68") [1.68](offline_stub "Category:Introduced with Arma 3 version 1.68") **-win64** - Starts 64-bit version of the game. (To be used together with -noLauncher)
 * *Any other parameters are considered to be Arma 3 parameters and are passed to the game as they are.*
 
 ## Troubleshooting
@@ -235,7 +233,7 @@ See Also: [Arma 3: Startup Parameters](Arma_3__Startup_Parameters "Arma 3: Start
 
 Launcher logs are stored in *Users\yourUserName\AppData\Local\Arma 3 Launcher\Logs*.  
 *When something goes wrong (in several attempts, because Steam can have a bad moment sometimes :^), please, create an issue on the [Feedback Tracker](http://feedback.arma3.com) (category Launcher) and include these logs.*  
-You can also move the launcher logs packed into a zip file to the desktop, see [Creating a Troubleshooting Report](#Creating_a_Troubleshooting_Report) above.
+You can also move the launcher logs packed into a zip file to the desktop, see [Creating a Troubleshooting Report](#creating-a-troubleshooting-report) above.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Launcher&oldid=364306>"
 

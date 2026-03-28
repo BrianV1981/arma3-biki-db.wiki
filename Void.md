@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Magic Types](offline_stub "Category:Magic Types")
 
 A [variable](Variables "Variables") of type **Void** is an **undefined variable**.
@@ -15,7 +13,7 @@ myVar [=](a___b) <nil>;
 
 ## String Representation
 
-The [String](String "String") representation of an undefined variable depends on its [inferred type](#Type_Inference):
+The [String](String "String") representation of an undefined variable depends on its [inferred type](#type-inference):
 
 | [Data Type](Data_Types "Data Types") | [String](String "String") |
 | --- | --- |
@@ -46,27 +44,27 @@ HelloThere [=](a___b) 42;
 HelloThere [=](a___b) <nil>;
 <isNil> "HelloThere"; // true
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
 ### isNil Workaround 1
 
 [SQS Syntax](SQS_Syntax "SQS Syntax"):
 
 _nil [=](a___b) <format> ["%1", _undefinedVariable]
-[?](SQS_Syntax#Conditional) (<format> ["%1", variableToTest] [==](a____b) _nil) [:](SQS_Syntax#Conditional) <hint> "variableToTest is nil"
+[?](SQS_Syntax#conditional) (<format> ["%1", variableToTest] [==](a____b) _nil) [:](SQS_Syntax#conditional) <hint> "variableToTest is nil"
 
 [SQF Syntax](SQF_Syntax "SQF Syntax"):
 
 _nil [=](a___b) <format> ["%1", _undefinedVariable];
 <if> (<format> ["%1", variableToTest] [==](a____b) _nil) <then> { <hint> "variableToTest is nil" };
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")
 
 ### isNil Workaround 2
 
 🕖
 
-This information is **obsolete** as of Armed Assault. Reason: Armed Assault introduced [isNil](isNil "isNil"), and Arma 2 forbade undefined variables usage in script - see [ArmA: Editing - Forward Compatibility](ArmA__Editing#Forward_Compatibility "ArmA: Editing").
+This information is **obsolete** as of Armed Assault. Reason: Armed Assault introduced [isNil](isNil "isNil"), and Arma 2 forbade undefined variables usage in script - see [ArmA: Editing - Forward Compatibility](ArmA__Editing#forward-compatibility-arma-editing).
 
 The alternative way to check if a variable is undefined before [isNil](isNil "isNil") existence is that it silently fails any expression evaluations on it:
 

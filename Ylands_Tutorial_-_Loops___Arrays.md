@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Loops & Arrays](index "Ylands Tutorial - Loops & Arrays"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

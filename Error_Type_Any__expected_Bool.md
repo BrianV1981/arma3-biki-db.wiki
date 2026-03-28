@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ⓘ
 
 Creating Error Type Any, expected Bool

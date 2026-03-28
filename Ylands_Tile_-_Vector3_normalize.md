@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 normalize](index "Ylands Tile - Vector3 normalize"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

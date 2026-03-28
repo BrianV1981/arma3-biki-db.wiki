@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [WGL.Q](offline_stub "User:WGL.Q")(Redirected from [WGL.Q's Sandbox](index "WGL.Q's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

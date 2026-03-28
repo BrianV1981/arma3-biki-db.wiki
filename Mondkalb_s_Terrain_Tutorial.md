@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Terrain Editing](offline_stub "Category:ArmA: Armed Assault: Terrain Editing")[ArmA: Armed Assault: Texturing](offline_stub "Category:ArmA: Armed Assault: Texturing")[Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")
 
 This guide will not explain every single mouseclick that you need to do, it will however guide you completely through the entire process of making a terrain by providing instruction on each step, with a dedicated segment on correctly exporting .emf files and creating satellite imagery used in a terrain.
@@ -28,7 +26,7 @@ This is a manageable size. Forget about 10km x 10km, 20km x 20km or 100km x 100k
 When the BI-Tools have finished installing, you should find yourself with a new drive P:\ on your computer. This is a fake partition that is needed for the BI tools to work fine. No worries, nothing is being destroyed or deleted by this. But also you don't have magically gained new HDD space. It is just a folder that pretends to be a partition.
 
 Go to P:\ and create a new folder. Name this folder TUT_IslandName.
-TUT being your addon maker's nametag [Nametag, what is this?](Mondkalb_s_Addon_Tutorial#Step_Two:_Work_basis "Mondkalb's Addon Tutorial")
+TUT being your addon maker's nametag [Nametag, what is this?](Mondkalb_s_Addon_Tutorial#step-two-work-basis-mondkalbs-addon-tutorial)
 IslandName being obviously your island's name. So, if your addontag would be ABC, and you decided to name your terrain "Roundland", this folder you're about to create should be namend "ABC_Roundland".
 
 Then read through Bushlurker's [Micro Terrain Tutorial](http://forums.bistudio.com/showthread.php?t=124623) to correctly fill up P:\ with all needed CA content.

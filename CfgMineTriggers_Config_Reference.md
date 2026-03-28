@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [CfgMineTriggers Config Reference](index "CfgMineTriggers Config Reference"))  
 
 Categories: [To-do](offline_stub "Category:To-do")[Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
@@ -15,7 +13,7 @@ Categories: [To-do](offline_stub "Category:To-do")[Arma 3: Reference Lists](offl
 #### mineDelay
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Delay between activation and explosion. (*Needs to be confirmed*)
@@ -23,7 +21,7 @@ Description
 #### mineMagnetic
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Whether or not the mine is magnetic and triggers for vehicles. (*Needs to be confirmed*)
@@ -31,7 +29,7 @@ Description
 #### mineTriggerActivationRange
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Radius around the mine which triggers the activation. (*Needs to be confirmed*)
@@ -39,17 +37,17 @@ Description
 #### mineTriggerMass
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 #### mineTriggerRange
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 #### mineTriggerType
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Possible values are "radius", "wire", "remote", "timer"
@@ -57,12 +55,12 @@ Description
 #### mineUnderwaterOnly
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 #### mineWireStart
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Defines the position where the wire starts if *mineTriggerType* is set to "wire". (*Needs to be confirmed*)
@@ -70,7 +68,7 @@ Description
 #### mineWireEnd
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Defines the position where the wire ends if *mineTriggerType* is set to "wire". (*Needs to be confirmed*)
@@ -80,26 +78,26 @@ Description
 #### restrictZoneCenter
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 #### restrictZoneRadius
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ### S
 
 #### scope
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ### T
 
 #### timerStep
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Defines the step size in seconds in which the player can set the timer via user action. (*Needs to be confirmed*)

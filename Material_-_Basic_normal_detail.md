@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ### Material with Normal map detail texture, speculars only per vertex
 
 Combines possibilities of NormalMap and DetailTexture. Yet per pixel specularity isn't possible.

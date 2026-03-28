@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Terrain volume - get-set shape](index "Ylands Tile - Terrain volume - get-set shape"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Shape
 
-[![YlandsTile-977-get.png](/wikidata/images/8/87/YlandsTile-977-get.png)](offline_stub)
+[![YlandsTile-977-get.png](_wikidata_images_8_87_YlandsTile-977-get.png)](offline_stub)
 
-[![YlandsTile-977-set.png](/wikidata/images/d/d0/YlandsTile-977-set.png)](offline_stub)
+[![YlandsTile-977-set.png](_wikidata_images_d_d0_YlandsTile-977-set.png)](offline_stub)
 
 ```
 get shape(): YTerrainStampShape;

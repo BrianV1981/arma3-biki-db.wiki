@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - AI Behavior](index "Ylands Game logic - AI Behavior"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.15](offline_stub "Category:Ylands 0.15")
@@ -10,7 +8,7 @@ Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.15](offlin
 
 # Properties
 
-[![Ylands AIBehaviour.png](/wikidata/images/thumb/a/af/Ylands_AIBehaviour.png/400px-Ylands_AIBehaviour.png)](offline_stub)
+[![Ylands AIBehaviour.png](_wikidata_images_thumb_a_af_Ylands_AIBehaviour.png_400px-Ylands_AIBehaviour.png)](offline_stub)
 
 ### Behaviour type
 

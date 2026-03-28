@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Red Army](index "Red Army"))  
 
 Categories: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")[Armaverse](offline_stub "Category:Armaverse")
@@ -79,10 +77,10 @@ The soldiers are dressed with the KLMK camo suit who was introduced in 1969.
 
 * [![General Guba](/wikidata/images/thumb/8/84/Ofp_guba.jpg/120px-Ofp_guba.jpg)](offline_stub "General Guba")
 
-  [General Guba](Operation_Flashpoint__Main_Characters#General_Guba "Operation Flashpoint: Main Characters")
+  [General Guba](Operation_Flashpoint__Main_Characters#general-guba-operation-flashpoint-main-characters)
 * [![Angelina](/wikidata/images/thumb/9/9d/Ofp_angelina.jpg/120px-Ofp_angelina.jpg)](offline_stub "Angelina")
 
-  [Angelina](Operation_Flashpoint__Main_Characters#Angelina "Operation Flashpoint: Main Characters")
+  [Angelina](Operation_Flashpoint__Main_Characters#angelina-operation-flashpoint-main-characters)
 * [![Col. Eusev](/wikidata/images/thumb/c/c5/Ofp_eusev.jpg/120px-Ofp_eusev.jpg)](offline_stub "Col. Eusev")
 
   Col. Eusev
@@ -93,7 +91,7 @@ General Guba is also seen in the Resistance Campaign as Colonel Guba the command
 
 * [![Dimitri Lukin](/wikidata/images/thumb/b/b7/Ofp_lukin.jpg/120px-Ofp_lukin.jpg)](offline_stub "Dimitri Lukin")
 
-  [Dimitri Lukin](Operation_Flashpoint__Main_Characters#Dimitri_Lukin "Operation Flashpoint: Main Characters")
+  [Dimitri Lukin](Operation_Flashpoint__Main_Characters#dimitri-lukin-operation-flashpoint-main-characters)
 * [![Bad Drill Sergant](/wikidata/images/thumb/6/61/Ofp_badofficer.jpg/120px-Ofp_badofficer.jpg)](offline_stub "Bad Drill Sergant")
 
   Bad Drill Sergant
@@ -106,9 +104,9 @@ General Guba is also seen in the Resistance Campaign as Colonel Guba the command
 | Sides | [USA](Operation_Flashpoint__USA "Operation Flashpoint: USA") | Red Army |  [FIA](Operation_Flashpoint__FIA "Operation Flashpoint: FIA") | *Civilians* |
 | Men | [Soldier](Soldier "Soldier") | [Grenadier](Grenadier "Grenadier") | *Medic* | *Machinegunner* | *LAW Soldier* | *AT Soldier |* Sniper *|* Saboteur *|* Officer *| [Crew](Crew "Crew") |* Special |
 | Car | [Jeep](Jeep "Jeep") | [5ton Truck](5t_truck "5t truck") | [UAZ](UAZ "UAZ") | [Ural](Ural "Ural") | *Skoda* | *PV3S* | *Tractor* | *Mini* | *Trabant* | *SCUD* | *Bus* | [HMMWV](HMMWV "HMMWV") |
-| Armored | [M113](M113 "M113") | [M1A1](M1A1 "M1A1") | [M60](M60__Tank_ "M60 (Tank)") | [M2A2](M2A2 "M2A2") | [BMP](Russian_BMP_series#BMP-1 "Russian BMP series") | [BRDM](BRDM "BRDM") | [T72](Russian_T-Tank_series#T-72 "Russian T-Tank series") | [T80](Russian_T-Tank_series#T-80 "Russian T-Tank series") | [T55](Russian_T-Tank_series#T-55 "Russian T-Tank series") | [Shilka](Shilka "Shilka")| *Boats* | *Static Weapons* |
+| Armored | [M113](M113 "M113") | [M1A1](M1A1 "M1A1") | [M60](M60__Tank_ "M60 (Tank)") | [M2A2](M2A2 "M2A2") | [BMP](Russian_BMP_series#bmp-1-russian-bmp-series) | [BRDM](BRDM "BRDM") | [T72](Russian_T-Tank_series#t-72-russian-t-tank-series) | [T80](Russian_T-Tank_series#t-80-russian-t-tank-series) | [T55](Russian_T-Tank_series#t-55-russian-t-tank-series) | [Shilka](Shilka "Shilka")| *Boats* | *Static Weapons* |
 | Air | [AH1](AH1 "AH1") | [AH64](AH64 "AH64") | [A10](A10 "A10") | [UH60](UH60 "UH60") | [OH58](OH58 "OH58") | [CH47D](CH47D "CH47D") | [Su25](Su25 "Su25") | [Mi24](Mi24 "Mi24") | [Mi17](Mi17 "Mi17") | [Ka50](Ka50 "Ka50") | [Cessna](Cessna "Cessna") | [Camel](Camel "Camel") |
-| Support | [5ton Truck](5ton_Truck "5ton Truck") | [Ural](Ural "Ural") | *PV3S* | [M113 Ambulance](M113 "M113") | [BMP ambulance](Russian_BMP_series#BMP-1 "Russian BMP series") | [UAZ](UAZ "UAZ") |
+| Support | [5ton Truck](5ton_Truck "5ton Truck") | [Ural](Ural "Ural") | *PV3S* | [M113 Ambulance](M113 "M113") | [BMP ambulance](Russian_BMP_series#bmp-1-russian-bmp-series) | [UAZ](UAZ "UAZ") |
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Operation_Flashpoint:_Red_Army&oldid=349791>"
 

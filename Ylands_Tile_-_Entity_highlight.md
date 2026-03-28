@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity highlight](index "Ylands Tile - Entity highlight"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
 
-[![Ylands Tile - Entity highlight.png](/wikidata/images/8/86/Ylands_Tile_-_Entity_highlight.png)](offline_stub)
+[![Ylands Tile - Entity highlight.png](_wikidata_images_8_86_Ylands_Tile_-_Entity_highlight.png)](offline_stub)
 
 * Allows to **get** / **set** highlight effect on selected entity.
 

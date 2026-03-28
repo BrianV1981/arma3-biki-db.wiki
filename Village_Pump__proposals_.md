@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 *Discuss new proposals regarding the Wiki that are not policy related.*
 
 |  |  |  |  |  |  |  |

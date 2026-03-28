@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [CWR2](offline_stub "Category:CWR2")[ArmA: Armed Assault: Extensions](offline_stub "Category:ArmA: Armed Assault: Extensions")
 
 | CWR2 - Royal Danish Army | |
@@ -80,16 +78,16 @@ Cold War Rearmed²is required for this Expansion, this is not a standalone addon
 
 ## Gallery
 
-* [![Danish Leopard](/wikidata/images/thumb/a/aa/cwr2_dk_leopard.jpg/120px-cwr2_dk_leopard.jpg)](offline_stub "Danish Leopard")
+* [![Danish Leopard](_wikidata_images_thumb_a_aa_cwr2_dk_leopard.jpg_120px-cwr2_dk_leopard.jpg)](offline_stub "Danish Leopard")
 
   Danish Leopard
-* [![M/92](/wikidata/images/thumb/e/eb/cwr2_dk_m92.jpg/120px-cwr2_dk_m92.jpg)](offline_stub "M/92")
+* [![M/92](_wikidata_images_thumb_e_eb_cwr2_dk_m92.jpg_120px-cwr2_dk_m92.jpg)](offline_stub "M/92")
 
   M/92
-* [![Unimog 416 medic](/wikidata/images/thumb/3/39/cwr2_dk_medic.jpg/120px-cwr2_dk_medic.jpg)](offline_stub "Unimog 416 medic")
+* [![Unimog 416 medic](_wikidata_images_thumb_3_39_cwr2_dk_medic.jpg_120px-cwr2_dk_medic.jpg)](offline_stub "Unimog 416 medic")
 
   Unimog 416 medic
-* [![Danish Lynx Mk.80](/wikidata/images/thumb/2/2f/cwr2_dk_lynx.jpg/120px-cwr2_dk_lynx.jpg)](offline_stub "Danish Lynx Mk.80")
+* [![Danish Lynx Mk.80](_wikidata_images_thumb_2_2f_cwr2_dk_lynx.jpg_120px-cwr2_dk_lynx.jpg)](offline_stub "Danish Lynx Mk.80")
 
   Danish Lynx Mk.80
 

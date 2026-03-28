@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array reverse](index "Ylands Tile - Array reverse"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Reverse(Array)
 
-[![YlandsTile-521.png](/wikidata/images/1/19/YlandsTile-521.png)](offline_stub)
+[![YlandsTile-521.png](_wikidata_images_1_19_YlandsTile-521.png)](offline_stub)
 
 ```
 reverse(): T[];

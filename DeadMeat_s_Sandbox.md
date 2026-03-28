@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [DeadMeat](offline_stub "User:DeadMeat")(Redirected from [DeadMeat's Sandbox](index "DeadMeat's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

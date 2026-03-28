@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Attack Ranged Event](index "Ylands Tile - On Attack Ranged Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

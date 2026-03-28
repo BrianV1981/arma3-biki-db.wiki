@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
-A well made model includes several [Resolution LODs](LOD#.3Cresolution.3E "LOD") that the game engine will switch in between.
+A well made model includes several [Resolution LODs](LOD#3cresolution3e-lod) that the game engine will switch in between.
 
 How the engine determines *which* of the available LODs to use is a complex issue that involves several factors:
 
@@ -18,7 +16,7 @@ Disclaimer: Keep in mind that the numbers listed are *only* useful to demonstrat
 They are *not* to be taken as absolutes, since they will vary from situation to situation (i.e. if you reproduce this test on your system you will most likely receive different absolute numbers, since your hardware/software configuration will be different from the test setup).  
 The results should give you *some* clues as to what kind of LODs make sense, and how they are chosen, but don't interpret them as *hard numbers*.
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 * Resolution LOD numbers do not have any impact on range, they only determine the order.
 * Proxies within models change their resolution LOD independent of the main object. If you have a MG as a proxy in a tank model, the MG might switch down resolution while the tank is still in first resolution. (It has not been tested if this is the case for previous games).

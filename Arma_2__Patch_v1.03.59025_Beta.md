@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Patches & Updates](offline_stub "Category:Arma 2: Patches & Updates")
 
 ## Download Mirrors
 
 Filesize: 39.4MB
 
-[BIStudio.com](ftp://downloads.bistudio.com/arma2.com/update/beta/ARMA2_Build_59025.zip)
+[BIStudio.com](ftp___downloads.bistudio.com_arma2.com_update_beta_ARMA2_Build_59025.zip)
   
  [The Patches Scrolls](http://www.patches-scrolls.de/armed_assault_2.php#103beta79)
 

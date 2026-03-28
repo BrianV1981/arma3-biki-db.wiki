@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [POLPOX](offline_stub "User:POLPOX")‎ | [Sandbox](offline_stub "User:POLPOX/Sandbox")(Redirected from [POLPOX/Sandbox/A3Credits](index "POLPOX/Sandbox/A3Credits"))
 
 | Project Leads | | |
@@ -145,7 +143,7 @@ From Bohemia Interactive Community
 ] ;
 <forceUnicode> 1 ;
 {
-<if> ([_forEachIndex](Magic_Variables#forEachIndex) [!=](a____b) 0) <then> {
+<if> ([_forEachIndex](Magic_Variables#foreachindex) [!=](a____b) 0) <then> {
 _return <pushBack> "|-" ;
 } ;
 <private> _ary [=](a___b) <getArray> [_x](Magic_Variables#x) ;

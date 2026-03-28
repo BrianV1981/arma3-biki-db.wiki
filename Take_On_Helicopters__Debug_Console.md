@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [2D Editor](offline_stub "Category:2D Editor")
 
-[![](/wikidata/images/thumb/b/b8/tkoh_editor_debug.jpg/300px-tkoh_editor_debug.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_b8_tkoh_editor_debug.jpg_300px-tkoh_editor_debug.jpg)](offline_stub)
 
 Debug Console
 
@@ -47,11 +45,11 @@ Executes [Camera.sqs](Camera.sqs "Camera.sqs")
 
 ### Config
 
-Launch [Config Viewer](Mission_Editor#Config_Viewer "Mission Editor")
+Launch [Config Viewer](Mission_Editor#config-viewer-mission-editor)
 
 ### Functions
 
-Launch [Functions Viewer](Mission_Editor#Functions "Mission Editor")
+Launch [Functions Viewer](Mission_Editor#functions-mission-editor)
 
 ### Effects
 

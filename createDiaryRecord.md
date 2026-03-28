@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -14,7 +12,7 @@ Description:
     | Tag | Options | Example |
     | --- | --- | --- |
     | img | * *image*: [String](String "String") - path to image. When present, any element with it will be displayed as image. * *width*: [Number](Number "Number") - image width in pixels. * *height*: [Number](Number "Number") - image height in pixels. * [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") *title*: [String](String "String") - tooltip to show on mouse over image * [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") *src*: [String](String "String") - alternative to 'image'   [Arma 3](offline_stub "Arma 3")  Maximum width supported seems to be **370** pixels as a wider image will be cut off. Height should be calculated with the aspect ratio of the image. height = 370; ratio = 16/9; height = width / ratio; | ``` <img image="picture.paa" width="128" height="64" /> ```  Since Arma 3 v2.10:  ``` <img src="picture.paa" width="128" height="64" title="this is an image" /> ``` |
-    | font | * *color*: [String](String "String") - [HTML color](https://en.wikipedia.org/wiki/HTML_color) in format #aarrggbb or #rrggbb * *size*: [Number](Number "Number") - font height in pixels (default: 14) * *face*: [String](String "String") - font type (see [Fonts](FXY_File_Format#Available_Fonts "FXY File Format")) | ``` <font color="#FF00FF" size="16" face="LucidaConsoleB">Hello there</font> ``` |
+    | font | * *color*: [String](String "String") - [HTML color](https://en.wikipedia.org/wiki/HTML_color) in format #aarrggbb or #rrggbb * *size*: [Number](Number "Number") - font height in pixels (default: 14) * *face*: [String](String "String") - font type (see [Fonts](FXY_File_Format#available-fonts-fxy-file-format)) | ``` <font color="#FF00FF" size="16" face="LucidaConsoleB">Hello there</font> ``` |
     | br | N/A | ``` Line 1<br />Line 2 ``` |
     | marker | * *name*: [String](String "String") - marker name | ``` <marker name="respawn_west">Respawn point</marker> ``` |
     | execute | * *expression*: [String](String "String") - executed code | ``` <execute expression="player setDamage 1">Die!</execute> ``` |
@@ -59,7 +57,7 @@ Parameters:
     * [Array](Array "Array") of [Strings](String "String") - format [title, text, icon]:
       + title: [String](String "String")
       + text: [String](String "String")
-      + [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") icon: [String](String "String") - (Optional) icon to show next to the title
+      + [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") icon: [String](String "String") - (Optional) icon to show next to the title
 :   task: [Task](Task "Task") - (Optional, default [taskNull](taskNull "taskNull"))
 :   taskState: [String](String "String") - (Optional, default "NONE") changes the state of the given task. Can be one of:
 
@@ -70,7 +68,7 @@ Parameters:
     * "FAILED"
     * "CANCELED"
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.96") [1.96](offline_stub "Category:Introduced with Arma 3 version 1.96")
 :   showTitle: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) whether or not to show title in the description section as well
 
 Return Value:

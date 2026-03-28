@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Interface](offline_stub "Category:Eden Editor: Interface")
 
 The **Status Bar** provides real-time information about the view and the current game session.

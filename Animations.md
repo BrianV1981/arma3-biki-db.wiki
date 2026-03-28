@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Operation Flashpoint: Elite: Modelling](offline_stub "Category:Operation Flashpoint: Elite: Modelling")[ArmA: Armed Assault: Addon Editing](offline_stub "Category:ArmA: Armed Assault: Addon Editing")
 
-[![](/wikidata/images/thumb/4/44/AnimatedDoors.jpg/200px-AnimatedDoors.jpg)](offline_stub)
+[![](_wikidata_images_thumb_4_44_AnimatedDoors.jpg_200px-AnimatedDoors.jpg)](offline_stub)
 
 Car with animated doors & trunk
 
@@ -12,10 +10,10 @@ Complex animations for soldier's movements for example are a  [different issue](
 
 To create a model animations, these are the requirements:
 
-Create the movable object in the  [ResolutionLOD](LOD#.3CResolution.3E "LOD") and give it a name.  
-If the animation would affect the ( [Fire](LOD#Fire_Geometry "LOD")) [GeometryLOD](LOD#Geometry "LOD"), copy the selection into those LODs as well.  
-In the  [MemoryLOD](LOD#Memory "LOD") define the rotational axis via two vertexes. Select both of those points and give them a name.  
-Still in the  [MemoryLOD](LOD#Memory "LOD") create a single vertex (this will be the 'action point') and give it a name.
+Create the movable object in the  [ResolutionLOD](LOD#3cresolution3e-lod) and give it a name.  
+If the animation would affect the ( [Fire](LOD#fire-geometry-lod)) [GeometryLOD](LOD#geometry-lod), copy the selection into those LODs as well.  
+In the  [MemoryLOD](LOD#memory-lod) define the rotational axis via two vertexes. Select both of those points and give them a name.  
+Still in the  [MemoryLOD](LOD#memory-lod) create a single vertex (this will be the 'action point') and give it a name.
 
 In the [Config.cpp](Config.cpp "Config.cpp") for your model you need to define two classes: Animations & UserActions.  
 The Animations class defines *how* the object moves, and the UserActions class defines *when* it moves.

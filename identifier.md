@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [identifier](index "identifier"))  
 
 Category: [Syntax](offline_stub "Category:Syntax")

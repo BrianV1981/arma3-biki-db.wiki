@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [P3D](index "P3D"))  
 Redirect page
 

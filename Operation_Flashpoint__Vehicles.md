@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
 
 ## Air
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | A10 | A10 | [Ofp a10.jpg](offline_stub) | 50 | 1 | 0 | 1 |
 | Cobra | AH1 | [Ofp ah1.jpg](offline_stub) | 50 | 2 | 0 | 1 |
 | UH60 | UH60 | [Ofp uh60.jpg](offline_stub) | 60 | 13 | 12 | 1 |
@@ -27,7 +25,7 @@ Category: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operati
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** | **Commander** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** | **Commander** |
 | M1Abrams | M1A1 | [Ofp m1a1.jpg](offline_stub) | 900 | 3 | 0 | 1 | Y |
 | M60 | M60 | [Ofp m60 tank.jpg](offline_stub) | 300 | 3 | 0 | 1 | Y |
 | M113 | M113 | [Ofp m113.jpg](offline_stub) | 150 | 10 | 8 | 1 | N |
@@ -53,7 +51,7 @@ Category: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operati
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | Jeep | [Jeep](Jeep "Jeep") | [Ofp jeep.jpg](offline_stub) | 20 | 4 | 3 | 0 |
 | Truck5t | Truck 5t | [Ofp 5t truck.jpg](offline_stub) | 20 | 15 | 14 | 0 |
 | Truck5tRich | Truck 5t | [Ofp 5t truck.jpg](offline_stub) | 20 | 3 | 2 | 0 |
@@ -86,7 +84,7 @@ Category: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operati
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference")** | **Max. Seats** | **Cargo Seats** | **Gunners** |
+| **Classname** | **Full Name** | **Image** | **[Armor](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference)** | **Max. Seats** | **Cargo Seats** | **Gunners** |
 | SGUAZG | UAZ (Resistance) | [Ofp uazg.jpg](offline_stub) | 20 | 4 | 3 | 0 |
 | TruckV3SGReammo | PV3S Reammo | [Ofp pv3s.jpg](offline_stub) | 20 | 3 | 2 | 0 |
 | TruckV3SGRefuel | PV3S Refuel | [Ofp pv3s refuel.jpg](offline_stub) | 20 | 3 | 2 | 0 |

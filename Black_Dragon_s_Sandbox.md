@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Black Dragon](offline_stub "User:Black Dragon")(Redirected from [Black Dragon's Sandbox](index "Black Dragon's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

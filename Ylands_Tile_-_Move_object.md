@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Move object](index "Ylands Tile - Move object"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Move To(Object, Position, Time, Smoothing)
 
-[![YlandsTile-598.png](/wikidata/images/b/b0/YlandsTile-598.png)](offline_stub)
+[![YlandsTile-598.png](_wikidata_images_b_b0_YlandsTile-598.png)](offline_stub)
 
 ```
 static moveToTime(obj: YEntity | YLogic | YGroup, targetPosition: YVector3, time: number, smoothing: number): void;
@@ -44,7 +42,7 @@ Moves the animated **object** to the target **position** in specified **time**.
 
 ## Move To(Object, Position, Speed, Smoothing)
 
-[![YlandsTile-599.png](/wikidata/images/a/a4/YlandsTile-599.png)](offline_stub)
+[![YlandsTile-599.png](_wikidata_images_a_a4_YlandsTile-599.png)](offline_stub)
 
 ```
 static moveToSpeed(obj: YEntity | YLogic | YGroup, targetPosition: YVector3, speed: number, smoothing: number): void;

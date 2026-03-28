@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller - get-set velocity](index "Ylands Tile - Controller - get-set velocity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

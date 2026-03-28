@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Global storage](index "Ylands Tutorial - Global storage"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

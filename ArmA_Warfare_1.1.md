@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA Warfare/1.1](index "ArmA Warfare/1.1"))
 
 <<[ArmA Warfare](offline_stub "ArmA Warfare (page does not exist)")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA2: Error compiling pixel shader](index "ArmA2: Error compiling pixel shader"))  
 
 Category: [ArmA 2: Troubleshooting](offline_stub "Category:ArmA 2: Troubleshooting")

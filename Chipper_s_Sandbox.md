@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Chipper](offline_stub "User:Chipper")(Redirected from [Chipper's Sandbox](index "Chipper's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

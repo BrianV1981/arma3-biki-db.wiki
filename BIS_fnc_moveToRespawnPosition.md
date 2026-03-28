@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Move given unit to given respawn position. Units moved to height >= 30m will start on parachute. Position [0,0,0] is blacklisted. This function must be executed where unit to be moved is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting").
+:   Move given unit to given respawn position. Units moved to height >= 30m will start on parachute. Position [0,0,0] is blacklisted. This function must be executed where unit to be moved is [local](Multiplayer_Scripting#locality-multiplayer-scripting).
 
 Execution:
 :   [call](call "call")
@@ -28,7 +26,7 @@ Parameters:
 
     * [Object](Object "Object") or [Group](Group "Group") - Object or Group to move unit to. Move to the object position or inside an object if the object is a vehicle, or if group or unit is in vehicle and there is an empty seat
     * [String](String "String") - Marker to move unit to. Marker size will be used for random placement area and marker direction for unit direction
-    * [Array](Array "Array") - Precise [PositionAGL](Position#PositionAGL "Position") to move unit to. [x,y] array will be converted to [x,y,0]
+    * [Array](Array "Array") - Precise [PositionAGL](Position#positionagl-position) to move unit to. [x,y] array will be converted to [x,y,0]
 :   canBeDead: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) whether or not dead are allowed:
 
     * [true](true "true") - moved unit and/or object to which unit is moved can be dead

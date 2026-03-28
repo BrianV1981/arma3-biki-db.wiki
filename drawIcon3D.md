@@ -1,22 +1,20 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Draws an icon at the given position in the game world. This command has to be executed every frame. Use the [Draw3D](Arma_3__Mission_Event_Handlers#Draw3D "Arma 3: Mission Event Handlers") Mission Event Handler (which is executed every frame if the user can see the icon).  
+:   Draws an icon at the given position in the game world. This command has to be executed every frame. Use the [Draw3D](Arma_3__Mission_Event_Handlers#draw3d-arma-3-mission-event-handlers) Mission Event Handler (which is executed every frame if the user can see the icon).  
     In order for the results of this command to be visible through a [custom camera](camCreate "camCreate"), enable HUD with [cameraEffectEnableHUD](cameraEffectEnableHUD "cameraEffectEnableHUD").  
     <showHUD> <false> will hide the icon drawn by this command.  
     In order for arrows to appear, the icon texture should exist. The arrow size is proportionate to the icon size.
 
     ⓘ
 
-    * To avoid flickering and ensure visual fidelity, always use the [visual](Position#Formats "Position") (render time scope) variant of position commands, such as [getPosASLVisual](getPosASLVisual "getPosASLVisual").
+    * To avoid flickering and ensure visual fidelity, always use the [visual](Position#formats-position) (render time scope) variant of position commands, such as [getPosASLVisual](getPosASLVisual "getPosASLVisual").
     * The *width* and *height* parameters are multipliers for activeWidth and activeHeight set in config. So for example, if one needs to create an icon half the screen wide (<safeZoneW> [/](a___b) 2) and half the screen tall (<safeZoneH> [/](a___b) 2), divide these by the according config values:
 
       <private> _iconWidth [=](a___b) (<safeZoneW> [/](a___b) 2) [/](a___b) <getNumber> (<configFile> [>>](config_greater_greater_name) "CfgInGameUI" [>>](config_greater_greater_name) "Cursor" [>>](config_greater_greater_name) "activeWidth");
@@ -35,8 +33,8 @@ Parameters:
 :   color:
 
     * [Color (RGBA)](Color "Color") - icon color
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") [Array](Array "Array") of two [Arrays](Array "Array") format [Color (RGBA)](Color "Color") - Icon and text color
-:   position: [PositionAGL](Position#PositionAGL "Position") - icon position
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") [Array](Array "Array") of two [Arrays](Array "Array") format [Color (RGBA)](Color "Color") - Icon and text color
+:   position: [PositionAGL](Position#positionagl-position) - icon position
 :   width: [Number](Number "Number") - icon width
 :   height: [Number](Number "Number") - icon height
 :   angle: [Number](Number "Number") - icon rotation angle
@@ -51,7 +49,7 @@ Parameters:
       + [true](true "true") - outline
       + [false](false "false") - no shadow
 :   textSize: [Number](Number "Number") - (Optional, default size of system) text size
-:   font: [String](String "String") - (Optional, default "RobotoCondensedBold") font class name from CfgFontFamilies (see [FXY File Format - Available Fonts](FXY_File_Format#Available_Fonts "FXY File Format"))
+:   font: [String](String "String") - (Optional, default "RobotoCondensedBold") font class name from CfgFontFamilies (see [FXY File Format - Available Fonts](FXY_File_Format#available-fonts-fxy-file-format))
 :   textAlign: [String](String "String") - (Optional, default "center") text alignment, can be one of:
 
     * "left" - aligns the end of text line with the given position (text appears to the left of the position)
@@ -59,16 +57,16 @@ Parameters:
     * "center" - aligns the middle of text line with the given position (text appears central to the position)
 :   drawSideArrows: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to draw arrows and the text label at edge of screen when the icon moves off the screen
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 :   offsetX: [Number](Number "Number") - (Optional, default 0) X offset for the icon text
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 :   offsetY: [Number](Number "Number") - (Optional, default 0) Y offset for the icon text
 
 Return Value:
 :   [Nothing](Nothing "Nothing")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
 ### Alternative Syntax
 
@@ -79,7 +77,7 @@ Parameters:
 :   icon: [HashMap](HashMap "HashMap") - hashmap structure in the following **case-sensitive**, @-prefixed format:
 
     * @position: [Array](Array "Array") - the only mandatory parameter, can be one of the following formats:
-      + [x, y, (z:0)] - [Position2D](Position#Position2D "Position") or [PositionAGL](Position#PositionAGL "Position")
+      + [x, y, (z:0)] - [Position2D](Position#position2d-position) or [PositionAGL](Position#positionagl-position)
       + [object, offsetZ]
         - object: [Object](Object "Object")
         - offsetZ: [Number](Number "Number") vertical offset
@@ -167,7 +165,7 @@ Example 3:
     }];
 
 Example 4:
-:   Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
+:   Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
     pos [=](a___b) <player> <getPos> [10, 0] <vectorAdd> [0,0,2];
     <addMissionEventHandler> ["draw3D",
@@ -193,7 +191,7 @@ Example 4:
     }];
 
 Example 5:
-:   Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
+:   Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
     <removeAllMissionEventHandlers> "Draw3D";
     <deleteVehicle> flagA;
@@ -227,7 +225,7 @@ See also:
 
 [Killzone_Kid](offline_stub "User:Killzone Kid") - [c](offline_stub "Special:Contributions/Killzone Kid")
 :   Posted on Aug 31, 2013 - 09:51 (UTC)
-:   As command syntax indicates, this command expects icon position in format [PositionAGL](Position#PositionAGL "Position") meaning that over the land it expects [PositionATL](Position#PositionATL "Position") and over the sea [PositionASLW](Position#PositionASLW "Position").  
+:   As command syntax indicates, this command expects icon position in format [PositionAGL](Position#positionagl-position) meaning that over the land it expects [PositionATL](Position#positionatl-position) and over the sea [PositionASLW](Position#positionaslw-position).  
     This command works well with addon textures, however getting it to display mission textures is a bit tricky. Follow [this guide](http://killzonekid.com/arma-scripting-tutorials-mission-root/).
 
 [AgentRev](offline_stub "User:AgentRev") - [c](offline_stub "Special:Contributions/AgentRev")

@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [NORMOD](index "NORMOD"))  
 
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
-[![Norfor l.jpg](/wikidata/images/0/01/Norfor_l.jpg)](offline_stub)
+[![Norfor l.jpg](_wikidata_images_0_01_Norfor_l.jpg)](offline_stub)
 
 ## Information
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[Moves](offline_stub "Category:Moves")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
 
 ## Introduction
@@ -55,10 +53,10 @@ Example: **A**mov**P**pne**M**stp**S**non**W**non**D**non means: *Movement - Pro
 #### access
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
-:   See  *[access (CfgVehicles)](CfgVehicles_Config_Reference#access "CfgVehicles Config Reference")*.
+:   See  *[access (CfgVehicles)](CfgVehicles_Config_Reference#access-cfgvehicles-config-reference)*.
 
 ```
 access = 3;
@@ -67,7 +65,7 @@ access = 3;
 #### actions
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Sets the action class/group to which this state belongs to.
@@ -82,12 +80,12 @@ actions = "SitActions";
 #### aiming
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   This property references **BlendAnims** class entries to use when aiming up/down. These are sets of *named selections*, with weights associated to them, defining how much should the bodyparts move while aiming.
 
-Notice how for instance  *[aimingDefault[]](#aimingDefault.5B.5D)*  sets up increasing weights for bones: Spine (0.3), Spine1 (0.4), Spine2 (0.5), Spine3/Head/Neck (0.6), shoulders and upper arms (0.8) and finally forearms, hands and weapons (1). This makes for a smooth arching of the body while aiming.
+Notice how for instance  *[aimingDefault[]](#aimingdefault5b5d)*  sets up increasing weights for bones: Spine (0.3), Spine1 (0.4), Spine2 (0.5), Spine3/Head/Neck (0.6), shoulders and upper arms (0.8) and finally forearms, hands and weapons (1). This makes for a smooth arching of the body while aiming.
 
 ```
 aiming = "empty";
@@ -102,7 +100,7 @@ aiming = "aimingLauncher";
 #### aimingDefault[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   *BlendAnims* array, see  *[aiming](#aiming)* above.
@@ -122,7 +120,7 @@ aimingDefault[] = {};
 #### aimingNo[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   *BlendAnims* array, see  *[aiming](#aiming)* above.
@@ -134,7 +132,7 @@ aimingNo[] = {};
 #### aimPrecision
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Probably goes into accuracy calculations when firing a weapon; the higher the value, the less accurate aiming becomes.
@@ -155,7 +153,7 @@ aimPrecision = 0.15;	// Walking slowly while looking down the sights
 #### binocOff
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions* together with *binocOn*. They define which state is used for bringing up and putting away binoculars.
@@ -171,7 +169,7 @@ binocOff = "AmovPpneMstpSrasWrflDnon";
 #### binocOn
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 binocOn = "";	// No binocs while lying on the ground injured
@@ -202,7 +200,7 @@ boundingSphere = 35;
 #### CanNotMove
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*.
@@ -214,7 +212,7 @@ CanNotMove = "AmovPpneMstpSrasWrflDnon";
 #### canPullTrigger
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Self explanatory. While in that animation, the player can fire it is weapon, but his trigger finger will remain extended. The little "finger squeezing the trigger" animation won't play.
@@ -226,7 +224,7 @@ canPullTrigger = 1;
 #### Civil
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, defines what happens to a soldier if he were to lose his weapons and become unarmed.
@@ -239,7 +237,7 @@ Civil = "AmovPercMstpSnonWnonDnon_gear";
 #### CivilLying
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*.
@@ -251,7 +249,7 @@ CivilLying = "AmovPpneMstpSnonWnonDnon";
 #### collisionGeomCompPattern[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 collisionGeomCompPattern[] = {1,3,6};
@@ -260,7 +258,7 @@ collisionGeomCompPattern[] = {1,3,6};
 #### collisionShape
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*. Path to the collision model to be used during the animation, a special *P3D* file with only a *Geometry LOD* in it. Having "axis" selection point in ``Memory LOD`` of this shape will make unit rotate around this point instead of their entity center.
@@ -273,7 +271,7 @@ collisionShape = "ca\Anims\Characters\data\Geom\Sdr\geom_Adth.p3d";
 #### collisionShapeSafe
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ```
 collisionShapeSafe = "ca\Anims\Characters\data\Geom\Sdr\sbeh45l_safe_geom.p3d";
@@ -282,7 +280,7 @@ collisionShapeSafe = "ca\Anims\Characters\data\Geom\Sdr\sbeh45l_safe_geom.p3d";
 #### collisionVertexPattern[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Possibly some internal requirement of the collision detection algorithm. The strings represent individual vertices (named selections in the *P3D*).
@@ -297,7 +295,7 @@ collisionVertexPattern[] = {"1a", "2a", "3a", "4a", "5a", "6a", "7a", "8a", "9a"
 #### Combat
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*.
@@ -309,7 +307,7 @@ Combat = "AmovPknlMstpSrasWrflDnon";
 #### connectAs
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*; Not used in Arma 2:OA anymore.
@@ -321,7 +319,7 @@ connectAs = "";
 #### connectFrom[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in *States*; Not used in Arma 2:OA anymore.
@@ -334,7 +332,7 @@ connectFrom[] = {"TestSurrender", 0.9, "AdthPercMstpSlowWrflDnon_1", 0.9};
 #### connectTo[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in *States*. Defines edges in the animation graph, i.e. which animations can follow this one, once it finishes. The first pose of all animations from *connectTo* should be identical to the last pose of the current animation, otherwise see *interpolateTo*. The numeric value specifies the cost of the transition.
@@ -356,7 +354,7 @@ connectTo[] = {"TestSurrender", 0.9, "AdthPercMstpSlowWrflDnon_1", 0.9};
 #### Crouch
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, defines what happens when the *AI* crouch. There's also *PlayerCrouch*, which makes different crouching animations possible for players as opposed to *AI*.
@@ -370,7 +368,7 @@ Crouch = "AmovPknlMstpSnonWnonDnon";
 #### default
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, defines the default state for an action.
@@ -382,7 +380,7 @@ default = "LadderRifleStatic";
 #### die
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, defines what animation/state is called when the character dies.
@@ -395,7 +393,7 @@ die = "DeadState";
 #### disableWeapons
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, and unlike *canPullTrigger*, it can prohibit the character from firing his weapon.
@@ -407,7 +405,7 @@ disableWeapons = 1;
 #### disableWeaponsLong
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, and apparently the only time *disableWeaponsLong* differs from *disableWeapons* is when the weapon is lowered (Ctrl doubletap).
@@ -423,7 +421,7 @@ disableWeaponsLong = 1;
 #### down
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, tells what animation to play when hitting the "*Go prone*" key.
@@ -441,7 +439,7 @@ down = "LadderRifleDownLoop";
 #### duty
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Duty used to mean some mandatory states/actions the character had to reach, before being able to perform a certain animation. Not sure about what this does in ArmA anymore, if anything.
@@ -473,7 +471,7 @@ duty = 2;
 #### enableAutoActions
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*. In Arma 2 there's a single occurrence of it being *true*: class TestDance.
@@ -485,7 +483,7 @@ enableAutoActions = 1;
 #### enableBinocular
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, defines whether the character can use binoculars or not.
@@ -501,7 +499,7 @@ enableBinocular = true;		// class AwopPknlMstpSoptWbinDnon_rfl
 #### enableMissile
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, similar to *disableWeapons*. It enables/disables the firing of shoulder launched rockets (*RPGs, MANPADS*).
@@ -515,7 +513,7 @@ enableMissile = 1;
 #### enableOptics
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, enables/disables looking down the weapon sights.
@@ -527,7 +525,7 @@ enableOptics = 1;
 #### equivalentTo
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, not sure what it does. The animation class is mostly *equivalentTo* another one, and oddly, sometimes to itself. Popular with healing, death, idle and cutscene animations.
@@ -548,7 +546,7 @@ equivalentTo = "AmovPsitMstpSlowWrflDnon";
 #### EvasiveBack
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, along with *EvasiveForward*, -Left and -Right. They point to the possible evasive animations that can be triggered.
@@ -560,10 +558,10 @@ EvasiveBack = "AmovPercMrunSlowWrflDf_AmovPercMevaSrasWrflDb";
 #### EvasiveForward
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[EvasiveBack](#EvasiveBack)*.
+:   See  *[EvasiveBack](#evasiveback)*.
 
 ```
 EvasiveForward = "AmovPercMevaSlowWlnrDf";
@@ -572,10 +570,10 @@ EvasiveForward = "AmovPercMevaSlowWlnrDf";
 #### EvasiveLeft
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[EvasiveBack](#EvasiveBack)*.
+:   See  *[EvasiveBack](#evasiveback)*.
 
 ```
 EvasiveLeft = "AmovPercMrunSlowWrflDf_AmovPercMevaSrasWrflDl";
@@ -584,10 +582,10 @@ EvasiveLeft = "AmovPercMrunSlowWrflDf_AmovPercMevaSrasWrflDl";
 #### EvasiveRight
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[EvasiveBack](#EvasiveBack)*.
+:   See  *[EvasiveBack](#evasiveback)*.
 
 ```
 EvasiveRight = "AmovPpneMstpSrasWrflDnon_AmovPpneMevaSlowWrflDr";
@@ -598,10 +596,10 @@ EvasiveRight = "AmovPpneMstpSrasWrflDnon_AmovPpneMevaSlowWrflDr";
 #### fast..
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   Found in *Actions*,  *[walk..](#walk..)* defines the walking animations,  *[slow..](#slow..)* defines the running/jogging and  *[fast..](#fast..)* the sprinting animations.
+:   Found in *Actions*,  *[walk..](#walk)* defines the walking animations,  *[slow..](#slow)* defines the running/jogging and  *[fast..](#fast)* the sprinting animations.
 
 The suffixes mean the following: **B** (backward), **F** (forward), **L** (left strafe), **R** (right strafe) and a combination of these: **RF** (45 deg. strafe), **RB** (135 deg. strafe), **LB** (225 deg. strafe) and **LF** (315 deg. strafe).
 
@@ -620,7 +618,7 @@ fastRF = "AswmPercMsprSnonWnonDf";
 #### file
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, points to the *[RTM](RTM "RTM")* animation file.
@@ -632,7 +630,7 @@ file = "\ca\Anims\Characters\data\Anim\Wmn\cts\erc\stp\non\non\ActsPercMstpSnonW
 #### FireNotPossible
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*.
@@ -646,12 +644,12 @@ FireNotPossible = "AmovPpneMstpSrasWrflDnon";
 #### getInCar
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   *getInCar* and *getOutCar* are found in *Actions*; they define what animations to call when getting into/out of a car. Similar to *getInTank*/*getOutTank*.
 
-None of these are really used in the Arma 2 config anymore (one exception: class *LauncherKneelActions*). Instead, *getInHigh, -Medium* and *-Low* are used with their respective *getOuts*. Assigning the different *getIn* actions for each vehicle is done in  *[CfgVehicles](CfgVehicles_Config_Reference#...Action "CfgVehicles Config Reference")*.
+None of these are really used in the Arma 2 config anymore (one exception: class *LauncherKneelActions*). Instead, *getInHigh, -Medium* and *-Low* are used with their respective *getOuts*. Assigning the different *getIn* actions for each vehicle is done in  *[CfgVehicles](CfgVehicles_Config_Reference#action-cfgvehicles-config-reference)*.
 
 ```
 getInAction = "GetInCar"; //CfgVehicles
@@ -662,10 +660,10 @@ getInCar = "AmovPknlMstpSrasWrflDnon";
 #### GetInHigh
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[getInCar](#getInCar)*.
+:   See  *[getInCar](#getincar)*.
 
 ```
 GetInHigh = "AmovPercMstpSnonWnonDnon_AcrgPknlMstpSnonWnonDnon_getInHigh";
@@ -674,10 +672,10 @@ GetInHigh = "AmovPercMstpSnonWnonDnon_AcrgPknlMstpSnonWnonDnon_getInHigh";
 #### GetInLow
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[getInCar](#getInCar)*.
+:   See  *[getInCar](#getincar)*.
 
 ```
 GetInLow = "AmovPercMstpSnonWnonDnon_AcrgPknlMstpSnonWnonDnon_getInLow";
@@ -686,10 +684,10 @@ GetInLow = "AmovPercMstpSnonWnonDnon_AcrgPknlMstpSnonWnonDnon_getInLow";
 #### GetInMedium
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[getInCar](#getInCar)*.
+:   See  *[getInCar](#getincar)*.
 
 ```
 GetInMedium = "AmovPercMstpSnonWnonDnon_AcrgPknlMstpSnonWnonDnon_getInMedium";
@@ -698,10 +696,10 @@ GetInMedium = "AmovPercMstpSnonWnonDnon_AcrgPknlMstpSnonWnonDnon_getInMedium";
 #### getInTank
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[getInCar](#getInCar)*.
+:   See  *[getInCar](#getincar)*.
 
 ```
 getInTank = "AmovPknlMstpSrasWrflDnon";
@@ -710,10 +708,10 @@ getInTank = "AmovPknlMstpSrasWrflDnon";
 #### getOutCar
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[getInCar](#getInCar)*.
+:   See  *[getInCar](#getincar)*.
 
 ```
 getOutCar = "AmovPknlMstpSrasWrflDnon";
@@ -722,10 +720,10 @@ getOutCar = "AmovPknlMstpSrasWrflDnon";
 #### GetOutHigh
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[getInCar](#getInCar)*.
+:   See  *[getInCar](#getincar)*.
 
 ```
 GetOutHigh = "AcrgPknlMstpSnonWnonDnon_AmovPercMstpSrasWrflDnon_getOutHigh";
@@ -734,10 +732,10 @@ GetOutHigh = "AcrgPknlMstpSnonWnonDnon_AmovPercMstpSrasWrflDnon_getOutHigh";
 #### GetOutLow
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[getInCar](#getInCar)*.
+:   See  *[getInCar](#getincar)*.
 
 ```
 GetOutLow = "AcrgPknlMstpSnonWnonDnon_AmovPercMstpSrasWrflDnon_getOutLow";
@@ -746,10 +744,10 @@ GetOutLow = "AcrgPknlMstpSnonWnonDnon_AmovPercMstpSrasWrflDnon_getOutLow";
 #### GetOutMedium
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[getInCar](#getInCar)*.
+:   See  *[getInCar](#getincar)*.
 
 ```
 GetOutMedium = "AcrgPknlMstpSnonWnonDnon_AmovPercMstpSrasWrflDnon_getOutMedium";
@@ -758,10 +756,10 @@ GetOutMedium = "AcrgPknlMstpSnonWnonDnon_AmovPercMstpSrasWrflDnon_getOutMedium";
 #### getOutTank
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[getInCar](#getInCar)*.
+:   See  *[getInCar](#getincar)*.
 
 ```
 getOutTank = "AmovPknlMstpSrasWrflDnon";
@@ -772,7 +770,7 @@ getOutTank = "AmovPknlMstpSrasWrflDnon";
 #### handGunOn
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, points to the animation to transition to, when the character draws it is pistol. It is not the transition animation itself, where the character brings up the pistol (and puts away his rifle/launcher if he had any), but the end result of that: character standing, aiming with the pistol.
@@ -786,7 +784,7 @@ handGunOn = "AmovPpneMstpSrasWrflDnon";
 #### hasCollShapeSafe
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 hasCollShapeSafe = 0;
@@ -795,7 +793,7 @@ hasCollShapeSafe = 0;
 #### head
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, references *BlendAnims* class entries. Permits/forbids the character to rotate his head freely. Similar in functionality to  *[aiming](#aiming)*.
@@ -809,7 +807,7 @@ head = "empty";			// class HaloFreeFall_non
 #### headDefault[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in class *BlendAnims*, defines a set of bones, with weights associated to each of them.
@@ -823,7 +821,7 @@ headDefault[] = {};
 #### headNo[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in class *BlendAnims*, always an empty array. Serves for disabling free head movement (independent of the *[RTM](RTM "RTM")* animation).
@@ -859,7 +857,7 @@ headBobMode = 5; // Cutscene
 #### interpolateFrom[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in *States*, used together with *interpolateTo* for setting up two-way interpolation rules. *interpolateFrom[]* however, seems to have fallen in disuse.
@@ -871,7 +869,7 @@ interpolateFrom[] = {"TestSurrender", 0.9, "AdthPercMstpSlowWrflDnon_1", 0.9};
 #### interpolateTo[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in *States*; defines edges in the animation graph which should be interpolated immediately instead of connected at the end of this animation. As with connectTo, the numeric value specifies the cost of the transition.
@@ -897,7 +895,7 @@ interpolateTo[] = {
 #### interpolateWith[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in *States*, disused.
@@ -909,7 +907,7 @@ interpolateWith[] = {"BasicDriver", 0.02};
 #### interpolationRestart
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, true mostly for transition animations.
@@ -923,7 +921,7 @@ interpolationRestart = 2;
 #### interpolationSpeed
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *States*.
@@ -941,7 +939,7 @@ interpolationSpeed = 0.1;	// AinjPfalMstpSnonWrflDnon_carried_Up
 #### JumpOff
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, disused.
@@ -955,7 +953,7 @@ JumpOff = "";
 #### ladderOff
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, defines what animation to switch to when letting go of the ladder.
@@ -967,7 +965,7 @@ ladderOff = "AmovPercMstpSnonWnonDnon";
 #### ladderOffBottom
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, defines what animation to switch to when letting go of the ladder, having reached the bottom of it.
@@ -979,7 +977,7 @@ ladderOffBottom = "LadderRifleDownOff";
 #### ladderOffTop
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, defines what animation to switch to when letting go of the ladder, having reached the top of it.
@@ -991,7 +989,7 @@ ladderOffTop = "LadderRifleTopOff";
 #### ladderOnDown
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, defines what animation to switch to when getting onto the bottom of the ladder.
@@ -1003,7 +1001,7 @@ ladderOnDown = "LadderRifleOn";
 #### ladderOnUp
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, defines what animation to switch to when getting onto the top of the ladder.
@@ -1015,7 +1013,7 @@ ladderOnUp = "LadderRifleOn";
 #### leaning
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in both *Actions* and *States*, references *BlendAnims* class entries. Defines how much each bone/bodypart should be influenced when leaning.
@@ -1031,7 +1029,7 @@ leaning = "empty";				// class AmovPpneMrunSlowWrflDf - disables leaning while p
 #### leaningCorrectionAngleBeg
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Not used in Arma 2, appearing only once in ArmA config, where both *leaningCorrectionAngleBeg* and *leaningCorrectionAngleEnd* are zero.
@@ -1044,7 +1042,7 @@ leaningCorrectionAngleEnd = 0;
 #### leaningFactorBeg
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *States*, *leaningFactorBeg* sets how much influence leaning has at the start of an animation, while *leaningFactorEnd* takes care of the end. If the two values differ, leaning is blended in or out during the animation.
@@ -1072,7 +1070,7 @@ leaningFactorEnd = 0;		// -transition betwen a state with full leaning to one wh
 #### leaningFactorEnd
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   See above.
@@ -1084,7 +1082,7 @@ leaningFactorEnd = 0.75;
 #### leaningFactorZeroPoint
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Appears only once in both ArmA & Arma 2, no variation across *States* or *Actions*.
@@ -1096,7 +1094,7 @@ leaningFactorZeroPoint = -1;
 #### leanLRot
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, sets the amount of lean possible and the angle of leaning.
@@ -1112,7 +1110,7 @@ leanLRot = 0.57;	// CivilStandActions
 #### leanLShift
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*. In addition to tilting the upper body during leaning, it is also possible to move it into the lean.
@@ -1128,10 +1126,10 @@ leanLShift = 0.07;	// class CivilStandActions
 #### leanRRot
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
-:   See  [leanLRot](#leanLRot).
+:   See  [leanLRot](#leanlrot).
 
 ```
 leanRRot = 0.57;
@@ -1140,10 +1138,10 @@ leanRRot = 0.57;
 #### leanRShift
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
-:   See  [leanLShift](#leanLShift).
+:   See  [leanLShift](#leanlshift).
 
 ```
 leanRShift = 0.01;
@@ -1152,7 +1150,7 @@ leanRShift = 0.01;
 #### leftHandIKBeg
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, appeared in ArmA, complemented/superseded in Arma 2 by *leftHandIKCurve[]*.
@@ -1184,7 +1182,7 @@ leftHandIKEnd = true;
 #### leftHandIKEnd
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   See above.
@@ -1196,7 +1194,7 @@ leftHandIKEnd = 0;
 #### leftHandIKCurve
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   As the name suggests, this array describes the curve controlling [FK](https://en.wikipedia.org/wiki/Forward_kinematics)/[IK](https://en.wikipedia.org/wiki/Inverse_kinematics) blending on the left arm.
@@ -1219,7 +1217,7 @@ leftHandIKCurve[] = {0, 1, 0.05, 0, 0.95, 0, 1, 1};		// IK ON at start, but soon
 #### legs
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, references *BlendAnims* class entries. Used for deforming the character on sloping surfaces (hillside, stairs, etc..).
@@ -1239,7 +1237,7 @@ legs = "empty";				// HaloFreeFall_non
 #### legsDefault[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   *BlendAnims* class entry. See above.
@@ -1252,7 +1250,7 @@ legsDefault[] = {"LeftUpLeg", 0.9, "LeftUpLegRoll", 0.9, "LeftLeg", 0.95, "LeftL
 #### legsNo[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Always empty *BlendAnims* class entry, see  *[legs](#legs)* above. Disables all deformations on contact with land. Death animations are a typical case.
@@ -1264,10 +1262,10 @@ legsNo[] = {};
 #### limitFast
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
-:   Found in *Actions*, used for limiting the  *[slow..](#slow..)* movements, although the names suggests a limiting of  *[fast..](#fast..)*.
+:   Found in *Actions*, used for limiting the  *[slow..](#slow)* movements, although the names suggests a limiting of  *[fast..](#fast)*.
 
 ```
 limitFast = 0.5;	// RifleProneActions_injured
@@ -1280,7 +1278,7 @@ limitFast = 5.5;	// RifleBaseLowStandActions
 #### limitGunMovement
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*.
@@ -1297,7 +1295,7 @@ limitGunMovement = true;	// Default
 #### looped
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, sets whether the current animation should start over once it is finished. Loop, that is.
@@ -1309,10 +1307,10 @@ looped = 1;
 #### Lying
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   Found in *Actions*, points to the animation to play for the "*Prone with weapon*" situation.  *[CivilLying](#CivilLying)* is the unarmed equivalent.
+:   Found in *Actions*, points to the animation to play for the "*Prone with weapon*" situation.  *[CivilLying](#civillying)* is the unarmed equivalent.
 
 ```
 Lying = "AmovPpneMstpSnonWnonDnon";
@@ -1323,7 +1321,7 @@ Lying = "AmovPpneMstpSnonWnonDnon";
 #### medic
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, points to the animation to be used by a medic when triggering the "*Heal..*" action.
@@ -1337,7 +1335,7 @@ medic = "AinvPknlMstpSlayWrflDnon_medic";
 #### onLadder
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, flags the animation as ladder related.
@@ -1349,7 +1347,7 @@ onLadder = 1;
 #### onLandBeg
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*. If at the start of the animation the character is lying on the ground (prone), *onLandBeg* equals *true*. If at the end of the animation the character is lying on the ground (prone), *onLandEnd* equals *true*. Otherwise false. Not sure what these flags are used for.
@@ -1379,7 +1377,7 @@ onLandBeg = false;
 #### onLandEnd
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   See above.
@@ -1393,10 +1391,10 @@ onLandEnd = 1;
 #### PlayerCrouch
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   Found in *Actions*. Similar to  *[Crouch](#Crouch)*, except it applies only to player characters and not *AI*.
+:   Found in *Actions*. Similar to  *[Crouch](#crouch)*, except it applies only to player characters and not *AI*.
 
 ```
 PlayerCrouch = "AmovPknlMstpSrasWlnrDnon";
@@ -1405,10 +1403,10 @@ PlayerCrouch = "AmovPknlMstpSrasWlnrDnon";
 #### PlayerProne
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   Found in *Actions*. Similar to  *[Lying](#Lying)*, except it applies only to player characters and not *AI*.
+:   Found in *Actions*. Similar to  *[Lying](#lying)*, except it applies only to player characters and not *AI*.
 
 Sets the animation to be used when going prone.
 
@@ -1419,10 +1417,10 @@ PlayerProne = "AmovPpneMstpSnonWnonDnon";
 #### PlayerStand
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   Found in *Actions*. Similar to  *[Stand](#Stand)*, except it applies only to player characters and not *AI*.
+:   Found in *Actions*. Similar to  *[Stand](#stand)*, except it applies only to player characters and not *AI*.
 
 Sets the animation to be used when standing upright.
 
@@ -1433,7 +1431,7 @@ PlayerStand = "AwopPercMstpSoptWbinDnon_rfl";
 #### predictSpeedCoef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Disused in Arma 2, appears once in ArmA.
@@ -1445,7 +1443,7 @@ predictSpeedCoef = 1;
 #### preload
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, sets whether to load the animation file (*[RTM](RTM "RTM")*) into memory at game start, or just read it from disc when there's a demand for it.
@@ -1459,7 +1457,7 @@ preload = 1;
 #### primaryActionMaps[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Outlines the main action groups.
@@ -1474,7 +1472,7 @@ primaryActionMaps[] = {"DeadActions", "LauncherKneelActions", "BinocProneRflActi
 #### putDown
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*. Sets the animation to be used when the character puts something on the ground (e.g. dropping some equipment).
@@ -1486,7 +1484,7 @@ putDown = "AmovPpneMstpSrasWrflDnon";
 #### PutDownEnd
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Not used in the ArmA series.
@@ -1500,7 +1498,7 @@ PutDownEnd = "";
 #### reload...
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*. Default actions for reloading are *reloadMagazine*, *reloadAT*, *reloadMGun* and *reloadMortar*, but addon makers can add their own if they wish.
@@ -1523,7 +1521,7 @@ reloadAction = "ManActReloadM1Garand";
 #### relSpeedMax
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *States*.
@@ -1535,7 +1533,7 @@ relSpeedMax = 0.6;
 #### relSpeedMin
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *States*.
@@ -1547,10 +1545,10 @@ relSpeedMin = 0.5;
 #### rightHandIKBeg
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
-:   See  *[leftHandIKBeg](#leftHandIKBeg)*.
+:   See  *[leftHandIKBeg](#lefthandikbeg)*.
 
 ```
 rightHandIKBeg = 1;
@@ -1559,10 +1557,10 @@ rightHandIKBeg = 1;
 #### rightHandIKEnd
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
-:   See  *[leftHandIKBeg](#leftHandIKBeg)*.
+:   See  *[leftHandIKBeg](#lefthandikbeg)*.
 
 ```
 rightHandIKEnd = 1;
@@ -1571,10 +1569,10 @@ rightHandIKEnd = 1;
 #### rightHandIKCurve
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
-:   See  *[leftHandIKCurve](#leftHandIKCurve)*.
+:   See  *[leftHandIKCurve](#lefthandikcurve)*.
 
 ```
 rightHandIKCurve[] = {};								// IK OFF.
@@ -1588,7 +1586,7 @@ rightHandIKCurve[] = {0, 1, 0.05, 0, 0.95, 0, 1, 1};	// IK ON at start, but soon
 #### salute..
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, *salute* points to the animation the character will transition to when saluting, while *saluteOff* points to the animation the character should return to when done saluting.
@@ -1603,7 +1601,7 @@ saluteOff = "AmovPercMstpSlowWrflDnon";
 #### showHandGun
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, sets pistol visibility on/off.
@@ -1615,7 +1613,7 @@ showHandGun = 1;
 #### showItemInHand
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, sets item (*binoculars*, specifically) visibility on/off.
@@ -1627,7 +1625,7 @@ showItemInHand = 1;
 #### showItemInRightHand
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, sets item (*binoculars*, specifically) visibility on/off in the right hand. Looks it is not working on Arma 3.
@@ -1639,7 +1637,7 @@ showItemInRightHand = 0;
 #### showWeaponAim
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, sets whether *crosshairs* are displayed or not for given animation.
@@ -1651,7 +1649,7 @@ showWeaponAim = 1;
 #### sitDown
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, points to the animation to transition to when the sitting action is triggered. Not the *to* and *from* transition animations, but the sitting idle.
@@ -1664,7 +1662,7 @@ sitDown = "AmovPsitMstpSlowWrflDnon";
 #### skeletonName
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Sets the skeleton to be used.
@@ -1677,10 +1675,10 @@ skeletonName = "WomanSkeleton";
 #### slow..
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[fast..](#fast..)*.
+:   See  *[fast..](#fast)*.
 
 ```
 slowB = "AmovPercMrunSlowWlnrDb";
@@ -1696,7 +1694,7 @@ slowRF = "AswmPercMrunSnonWnonDf";
 #### soundEdge..
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in *States*. Deprecated forms *soundEdge1*, *soundEdge2* (used very little in ArmA, not at all in Arma 2).
@@ -1716,7 +1714,7 @@ soundEdge2 = 1;
 #### soundEnabled
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, enables/disables sounds being played with the animation.
@@ -1728,7 +1726,7 @@ soundEnabled = 1;
 #### soundOverride
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, points to the actual sound to play with the animation.
@@ -1740,7 +1738,7 @@ soundOverride = "bodyfall";
 #### speed
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *States*, sets the animation playback speed.
@@ -1756,10 +1754,10 @@ speed = 0.00833333;
 #### stand
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   Found in *Actions*, see  *[playerStand](#playerStand)*.
+:   Found in *Actions*, see  *[playerStand](#playerstand)*.
 
 ```
 Stand = "AmovPknlMstpSrasWrflDnon";
@@ -1768,7 +1766,7 @@ Stand = "AmovPknlMstpSrasWrflDnon";
 #### startSwim
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, points to the animation to be used when starting to swim.
@@ -1780,7 +1778,7 @@ startSwim = "AswmPercMrunSnonWnonDf";
 #### stop
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, points to the animation to be used when stopping.
@@ -1792,7 +1790,7 @@ stop = "AinvPknlMstpSlayWrflDnon";
 #### stopRelaxed
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, points to the animation to be used when stopping with weapon lowered ("*SAFE*" behaviour).
@@ -1804,7 +1802,7 @@ StopRelaxed = "AidlPercMstpSlowWrflDnon01";
 #### stopSwim
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, points to the animation to be used when ending swimming.
@@ -1816,7 +1814,7 @@ stopSwim = "AmovPercMstpSnonWnonDnon";
 #### strokeFist
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, not really used. Has been around since OFP if I remember correctly, probably an attempt to introduce fist fighting, but then abandoned.
@@ -1828,7 +1826,7 @@ StrokeFist = "";
 #### strokeGun
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Similar to *strokeFist* above, attempt at melee fighting but not used.
@@ -1842,7 +1840,7 @@ strokeGun = "AmovPercMstpSnonWnonDnon";
 #### takeFlag
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, points to the animation to be used when taking the flag during a *CTF* match.
@@ -1854,7 +1852,7 @@ takeFlag = "AinvPknlMstpSlayWrflDnon";
 #### terminal
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *States*, flags the animation as being "*terminal*". *True* for death animations, *false* for everything else.
@@ -1866,7 +1864,7 @@ terminal = 1;
 #### testDriver
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, along with *testDriverOut* and *TestGunner*. "*Test*" suggests it might have been just that, an experiment during development.
@@ -1881,7 +1879,7 @@ TestGunner = "BasicSittingGunner";
 #### testDriverOut
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   See above.
@@ -1893,10 +1891,10 @@ TestDriverOut = "BasicDriverOut";
 #### testGunner
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[testDriver](#testDriver)*.
+:   See  *[testDriver](#testdriver)*.
 
 ```
 TestGunner = "BasicSittingGunner";
@@ -1905,7 +1903,7 @@ TestGunner = "BasicSittingGunner";
 #### throwGrenade
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, points to the animation to be used when throwing a grenade.
@@ -1917,7 +1915,7 @@ throwGrenade = "AmovPercMrunSlowWpstDf_AmovPercMstpSrasWpstDnon_gthThrow";
 #### transitionsDisabled[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Empty array in both ArmA & Arma 2. No apparent use for it.
@@ -1929,7 +1927,7 @@ transitionsDisabled[] = {};
 #### transitionsInterpolated[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Empty array in both ArmA & Arma 2. No apparent use for it.
@@ -1941,7 +1939,7 @@ transitionsInterpolated[] = {};
 #### transitionsSimple[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Empty array in both ArmA & Arma 2. No apparent use for it.
@@ -1953,7 +1951,7 @@ transitionsSimple[] = {};
 #### treated
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, points to the animation to be used when being healed by a medic. Medic will be using animation defined in  *[medic](#medic)*.
@@ -1965,7 +1963,7 @@ treated = "AinvPknlMstpSlayWrflDnon_healed";
 #### turn...
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, *turnL* and *turnR* define the turning animations, while *turnLRelaxed* and *turnRRelaxed* do the same thing for the "*relaxed*" (weapon lowered, behaviour "*SAFE*") modes.
@@ -1980,7 +1978,7 @@ turnRRelaxed = "AmovPpneMstpSrasWrflDnon_turnR";
 #### turnSpeed
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, sets turning speed.
@@ -1994,7 +1992,7 @@ turnSpeed = 0.1;
 #### untiltWeapon
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Not found in Arma 2, and not really used in ArmA either.
@@ -2006,7 +2004,7 @@ untiltWeapon = "untiltWeaponDefault";
 #### untiltWeaponDefault[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Same as above.
@@ -2018,7 +2016,7 @@ untiltWeaponDefault[] = {};
 #### up
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*. Together with  *[down](#down)* sets up what looks like a standing/kneeling/prone toggle. Which I don't think is used in the game's current control scheme.
@@ -2033,7 +2031,7 @@ up = "AmovPercMstpSrasWrflDnon";	// RifleKneelActions
 #### upDegree
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*, seems to define the "*upright*" stance for each action group.
@@ -2101,7 +2099,7 @@ enum {
 #### useFastMove
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Description
 :   Found in *Actions*. *True* for action sets containing "*Evasive*" in the classname, so an obscure flag of some sorts in ArmA. Not used in any significant way in Arma 2.
@@ -2115,7 +2113,7 @@ useFastMove = 1;
 #### variantAfter[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in *States* when there are several variations on the same animation (usually idles) that can be played randomly.
@@ -2132,7 +2130,7 @@ variantAfter[] = {0, 0, 0};		// AidlPercMstpSrasWrflDnon_aiming0S
 #### variantsAI[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Found in *States* when there are several variations on the same animation (usually idles) that can be played randomly.
@@ -2167,7 +2165,7 @@ variantsAI[] = {"aidlpercmstpsraswlnrdnon_1", 0.333, "aidlpercmstpsraswlnrdnon_2
 #### variantsPlayer[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Same as **variantsAI[]** above, except for player characters.
@@ -2179,7 +2177,7 @@ variantsPlayer[] = {"AdthPercMrunSlowWlnrDf_1", 0.5, "AdthPercMrunSlowWlnrDf_2",
 #### visibleSize
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Description
 :   Found in *States*, probably used for calculating how visible a character is for the *AI*, based on his stance/animation.
@@ -2196,10 +2194,10 @@ visibleSize = 0.100123;		// AmovPpneMstpSrasWrflDnon		..when prone.
 #### walk..
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
-:   See  *[fast..](#fast..)*.
+:   See  *[fast..](#fast)*.
 
 ```
 walkB = "AmovPercMwlkSlowWrflDb";
@@ -2216,7 +2214,7 @@ walkRF = "AmovPercMwlkSlowWrflDfr";
 #### weaponOff
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   The opposite of *weaponOn* below.
@@ -2228,7 +2226,7 @@ weaponOff = "AmovPercMstpSrasWrflDnon";
 #### weaponOn
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Found in *States*, and references the animation that needs to be reached when switching to *RPGs/MANPADS*.

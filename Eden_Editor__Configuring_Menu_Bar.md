@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
 [Menu Bar](Eden_Editor__Menu_Bar "Eden Editor: Menu Bar") is the central control element of the [Eden Editor](offline_stub "Category:Eden Editor"), where all available options and tools are available.
@@ -16,7 +14,7 @@ When adding a tool which has its own isolated functionality, **Tools** section i
 
 ### Single
 
-[![3den menuBar tool.jpg](/wikidata/images/thumb/8/80/3den_menuBar_tool.jpg/468px-3den_menuBar_tool.jpg)](offline_stub)
+[![3den menuBar tool.jpg](_wikidata_images_thumb_8_80_3den_menuBar_tool.jpg_468px-3den_menuBar_tool.jpg)](offline_stub)
 
 ```
 class ctrlMenuStrip;
@@ -50,7 +48,7 @@ class display3DEN
 
 If your feature is more complex and one menu item would not be enough to control it, you can instead add a folder with all required options inside.
 
-[![3den menuBar toolFolder.jpg](/wikidata/images/thumb/2/2a/3den_menuBar_toolFolder.jpg/468px-3den_menuBar_toolFolder.jpg)](offline_stub)
+[![3den menuBar toolFolder.jpg](_wikidata_images_thumb_2_2a_3den_menuBar_toolFolder.jpg_468px-3den_menuBar_toolFolder.jpg)](offline_stub)
 
 ```
 class ctrlMenuStrip;
@@ -130,10 +128,10 @@ class display3DEN
 
 ## Scenario Attributes
 
-When you add a new window with scenario attributes (see [Attributes Modding](Eden_Editor__Configuring_Attributes#Scenario "Eden Editor: Configuring Attributes") to learn how it can be achieved), the user will still need a way how to access it.
+When you add a new window with scenario attributes (see [Attributes Modding](Eden_Editor__Configuring_Attributes#scenario-eden-editor-configuring-attributes) to learn how it can be achieved), the user will still need a way how to access it.
 The best way is to add a link to the window at the end of **Attributes** option.
 
-[![3den menuBar attributes.jpg](/wikidata/images/thumb/5/5d/3den_menuBar_attributes.jpg/468px-3den_menuBar_attributes.jpg)](offline_stub)
+[![3den menuBar attributes.jpg](_wikidata_images_thumb_5_5d_3den_menuBar_attributes.jpg_468px-3den_menuBar_attributes.jpg)](offline_stub)
 
 ```
 class ctrlMenuStrip;

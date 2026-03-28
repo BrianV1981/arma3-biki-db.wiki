@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math round](index "Ylands Tile - Math round"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Round(Number)
 
-[![YlandsTile-112.png](/wikidata/images/e/eb/YlandsTile-112.png)](offline_stub)
+[![YlandsTile-112.png](_wikidata_images_e_eb_YlandsTile-112.png)](offline_stub)
 
 ```
 static round(number: number): number;

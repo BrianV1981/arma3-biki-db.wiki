@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Description:
     ⓘ
 
     * a user can immediately override any elevation in progress by using assigned keyboard keys. To block user input see the *blockUserInput* parameter.
-    * a [PeriscopeElevationChanged](Arma_3__Event_Handlers#PeriscopeElevationChanged "Arma 3: Event Handlers") entity event handler is also provided.
+    * a [PeriscopeElevationChanged](Arma_3__Event_Handlers#periscopeelevationchanged-arma-3-event-handlers) entity event handler is also provided.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")[Animations](offline_stub "Category:Command Group: Animations")
@@ -41,7 +39,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [periscopeElevation](periscopeElevation "periscopeElevation") [animate](animate "animate") [PeriscopeElevationChanged Event Handler](Arma_3__Event_Handlers#PeriscopeElevationChanged "Arma 3: Event Handlers")
+:   [periscopeElevation](periscopeElevation "periscopeElevation") [animate](animate "animate") [PeriscopeElevationChanged Event Handler](Arma_3__Event_Handlers#periscopeelevationchanged-arma-3-event-handlers)
 
 ### Notes
 

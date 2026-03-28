@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 Secondary Operations (SecOps) may be likened to side quests in RPG games. They are simple missions that can take place anywhere in the gameworld. The [Secondary Operations Manager](Secondary_Operations_Manager "Secondary Operations Manager") (**SOM**) handles the starting of random SecOps and also manages Support Requests such as artillery.
@@ -68,13 +66,13 @@ SecOp does [getVariable](getVariable "getVariable") "settings" when it initializ
 
 #### Example
 
-[this](Magic_Variables#this_2) <setVariable> ["settings", [[], <true>, ["Razor", ["Razor"], "H.Q.", ["H.Q."]], 120, <false>]];
+[this](Magic_Variables#this-2) <setVariable> ["settings", [[], <true>, ["Razor", ["Razor"], "H.Q.", ["H.Q."]], 120, <false>]];
 
 *Taken from the War Welcome Mission*
 
 For "leader speech", you can use multiple keywords to make a unique callsign, e.g
 
-[this](Magic_Variables#this_2) <setVariable> ["settings", [
+[this](Magic_Variables#this-2) <setVariable> ["settings", [
 [],
 <true>,
 [
@@ -93,7 +91,7 @@ For "leader speech", you can use multiple keywords to make a unique callsign, e.
 
 ### Using ARTY with the Secop Manager
 
-[![Artillery with SOM](/wikidata/images/4/46/Arty_somlink.png)](offline_stub "Artillery with SOM")
+[![Artillery with SOM](_wikidata_images_4_46_Arty_somlink.png)](offline_stub "Artillery with SOM")
 
 The Secop manager is currently the simplest way to take advantage of the artillery system. To use this, you must have a Secop Manager gamelogic synced to the player. If you want to use SOM with a real artillery battery, you must have constructed a battery using either real or virtual artillery.
 
@@ -124,7 +122,7 @@ The SOM will handle all communications between the player and the HQ entity. Rem
 Here is a step by step to add your artillery using SOM:
 
 1. Place a **SOM** module on the map
-2. in its init field copy this: [this](Magic_Variables#this_2) <setVariable> ["settings", [[], <true>, <nil>, <nil>, <false>]]; to stop custom missions
+2. in its init field copy this: [this](Magic_Variables#this-2) <setVariable> ["settings", [[], <true>, <nil>, <nil>, <false>]]; to stop custom missions
 3. link it to your soldier (using **F5**)
 4. create a trigger and in it copy this:
 

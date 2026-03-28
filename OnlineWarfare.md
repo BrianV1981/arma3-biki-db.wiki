@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Tournaments](offline_stub "Category:ArmA: Armed Assault: Tournaments")
 
-[![onlinewarfare header1.jpg](/wikidata/images/6/61/onlinewarfare_header1.jpg)](offline_stub)
+[![onlinewarfare header1.jpg](_wikidata_images_6_61_onlinewarfare_header1.jpg)](offline_stub)
 
 ## Description
 
@@ -10,7 +8,7 @@ Category: [ArmA: Armed Assault: Tournaments](offline_stub "Category:ArmA: Armed 
 
 ## Tournaments
 
-[![](/wikidata/images/5/5e/DesertCombat2Trophy.jpg)](offline_stub)
+[![](_wikidata_images_5_5e_DesertCombat2Trophy.jpg)](offline_stub)
 
 This is what the winners get. SOBR HA won the second Desert Combat event in 2006.
 
@@ -30,7 +28,7 @@ OnlineWarfare frequently has competitions to help with the site design or promot
 
 ## Movies
 
-[![](/wikidata/images/thumb/a/a3/DesertCombat.jpg/450px-DesertCombat.jpg)](offline_stub)
+[![](_wikidata_images_thumb_a_a3_DesertCombat.jpg_450px-DesertCombat.jpg)](offline_stub)
 
 OnlineWarfare is home to many top quality movies made from actual multiplayer footage.
 

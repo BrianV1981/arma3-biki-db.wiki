@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [J W's Sandbox](index "J W's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

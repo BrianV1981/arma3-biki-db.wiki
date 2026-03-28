@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")
 
-[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -17,7 +15,7 @@ Description:
 
 Multiplayer:
 :   The statement will be sent to clients connecting after the command has been executed.  
-    Note that the statement will be executed automatically by [JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") clients before [init.sqs](Event_Scripts#init.sqs "Event Scripts")/[init.sqf](Event_Scripts#init.sqf "Event Scripts") have been executed - see [Initialisation Order](Initialisation_Order "Initialisation Order").
+    Note that the statement will be executed automatically by [JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) clients before [init.sqs](Event_Scripts#initsqs-event-scripts)/[init.sqf](Event_Scripts#initsqf-event-scripts) have been executed - see [Initialisation Order](Initialisation_Order "Initialisation Order").
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")

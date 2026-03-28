@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Music preset](index "Ylands Game logic - Music preset"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.6](offline_stub "Category:Ylands 1.6")

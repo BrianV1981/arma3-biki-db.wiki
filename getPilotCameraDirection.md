@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns model space vector of the object airplane or helicopter [pilotCamera](A3_Targeting_config_reference#class_pilotCamera "A3 Targeting config reference") .
+:   Returns model space vector of the object airplane or helicopter [pilotCamera](A3_Targeting_config_reference#class-pilotcamera-a3-targeting-config-reference) .
 
 Groups:
 :   [Pilot Camera](offline_stub "Category:Command Group: Pilot Camera")
@@ -23,7 +21,7 @@ Parameters:
 :   object: [Object](Object "Object")
 
 Return Value:
-:   [Vector3D](Vector3D "Vector3D") - relative to the model centre (In a similar fashion to [PositionRelative](Position#PositionRelative "Position")). Returns [0,0,0] if object has no [pilotCamera](A3_Targeting_config_reference#class_pilotCamera "A3 Targeting config reference").
+:   [Vector3D](Vector3D "Vector3D") - relative to the model centre (In a similar fashion to [PositionRelative](Position#positionrelative-position)). Returns [0,0,0] if object has no [pilotCamera](A3_Targeting_config_reference#class-pilotcamera-a3-targeting-config-reference).
 
 ### Examples
 

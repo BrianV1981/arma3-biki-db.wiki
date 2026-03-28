@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String concatenate](index "Ylands Tile - String concatenate"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Concatenate(Text)
 
-[![YlandsTile-80.png](/wikidata/images/6/60/YlandsTile-80.png)](offline_stub)
+[![YlandsTile-80.png](_wikidata_images_6_60_YlandsTile-80.png)](offline_stub)
 
 ```
 concat(): string;

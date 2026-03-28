@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -12,8 +10,8 @@ Description:
     ⓘ
 
     Regarding locality: if a hitpoint is defined,  
-    [LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting") [setHitPointDamage](setHitPointDamage "setHitPointDamage") is used. Else,  
-    [GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting") [setDamage](setDamage "setDamage") is used.
+    [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting) [setHitPointDamage](setHitPointDamage "setHitPointDamage") is used. Else,  
+    [GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting) [setDamage](setDamage "setDamage") is used.
 
 Execution:
 :   [call](call "call")

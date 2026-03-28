@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arrays](offline_stub "Category:Arrays")
 
 Color is [a format](offline_stub "Category:Arrays") of an [Array](Array "Array"),

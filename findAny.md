@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 Hover & click on the images for description
 
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Returns the zero-based index of the first element in array A that also exists in array B. If no common elements exist it returns -1.  
-    Similar in functionality as [find's first syntax](find#Syntax_1 "find"), but the second parameter is an array of elements to find.
+    Similar in functionality as [find's first syntax](find#syntax-1-find), but the second parameter is an array of elements to find.
 
 Groups:
 :   [Arrays](offline_stub "Category:Command Group: Arrays")

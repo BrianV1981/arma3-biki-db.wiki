@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Sensors config reference](index "Arma 3 Sensors config reference"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
@@ -43,14 +41,14 @@ class SensorTemplateDataLink;
 Mandatory property that defines the type/spectrum and hardcoded behavior of the sensor.
 Can be one of the following:
 
-* **IRSensorComponent** - detects [irTargets](A3_Targeting_config_reference#irTarget "A3 Targeting config reference") according to their [irTargetSize](A3_Targeting_config_reference#irTargetSize "A3 Targeting config reference") and their actual heat signature. Sources of heat are engine, tires or the muzzle. To become a detectable target in IR the engine has to be running at least 6 seconds. To become undetectable the vehicle may need to cool down even as long as 1 hour.
-* **NVSensorComponent** - detects [nvTargets](A3_Targeting_config_reference#nvTarget "A3 Targeting config reference").
-* **LaserSensorComponent** - detects [laserTargets](A3_Targeting_config_reference#laserTarget "A3 Targeting config reference").
-* **ActiveRadarSensorComponent** - detects [radarTargets](A3_Targeting_config_reference#radarTarget "A3 Targeting config reference") according to their [radarTargetSize](A3_Targeting_config_reference#radarTargetSize "A3 Targeting config reference"). Radar needs to be switched ON via an action (Default Arma 3 and Arma 3 Apex keybind is `Ctrl` + `R`). Switching the radar on also makes the owner a detectable target for vehicles or ammo with passive radar component (see below). It's also the only sensor that can provide additional information about the target - its distance, speed and altitude.
+* **IRSensorComponent** - detects [irTargets](A3_Targeting_config_reference#irtarget-a3-targeting-config-reference) according to their [irTargetSize](A3_Targeting_config_reference#irtargetsize-a3-targeting-config-reference) and their actual heat signature. Sources of heat are engine, tires or the muzzle. To become a detectable target in IR the engine has to be running at least 6 seconds. To become undetectable the vehicle may need to cool down even as long as 1 hour.
+* **NVSensorComponent** - detects [nvTargets](A3_Targeting_config_reference#nvtarget-a3-targeting-config-reference).
+* **LaserSensorComponent** - detects [laserTargets](A3_Targeting_config_reference#lasertarget-a3-targeting-config-reference).
+* **ActiveRadarSensorComponent** - detects [radarTargets](A3_Targeting_config_reference#radartarget-a3-targeting-config-reference) according to their [radarTargetSize](A3_Targeting_config_reference#radartargetsize-a3-targeting-config-reference). Radar needs to be switched ON via an action (Default Arma 3 and Arma 3 Apex keybind is `Ctrl` + `R`). Switching the radar on also makes the owner a detectable target for vehicles or ammo with passive radar component (see below). It's also the only sensor that can provide additional information about the target - its distance, speed and altitude.
 * **PassiveRadarSensorComponent** - detects vehicles with active radar switched on at twice their active radar's range.
-* **VisualSensorComponent** - detects [visualTargets](A3_Targeting_config_reference#visualTarget "A3 Targeting config reference") according to their [visualTargetSize](A3_Targeting_config_reference#visualTargetSize "A3 Targeting config reference").
+* **VisualSensorComponent** - detects [visualTargets](A3_Targeting_config_reference#visualtarget-a3-targeting-config-reference) according to their [visualTargetSize](A3_Targeting_config_reference#visualtargetsize-a3-targeting-config-reference).
 * **ManSensorComponent** - detects targets that inherit from Man class.
-* **DataLinkSensorComponent** - in combination with [receiveRemoteTargets](A3_Targeting_config_reference#reportRemoteTargets "A3 Targeting config reference") this allows the vehicle to actively target and track targets from the [side](side "side")'s Data Link
+* **DataLinkSensorComponent** - in combination with [receiveRemoteTargets](A3_Targeting_config_reference#reportremotetargets-a3-targeting-config-reference) this allows the vehicle to actively target and track targets from the [side](side "side")'s Data Link
 
 ```
 componentType = "ActiveRadarSensorComponent";
@@ -80,7 +78,7 @@ class AirTarget	// ranges for targets with sky background
 
 ### class GroundTarget
 
-Defines the sensor detection range in look-down conditions, when the target is positioned against ground clutter. Properties are the same as in [airTarget](#class_airTarget).
+Defines the sensor detection range in look-down conditions, when the target is positioned against ground clutter. Properties are the same as in [airTarget](#class-airtarget).
 
 ```
 class GroundTarget			// ranges for targets with ground background
@@ -141,7 +139,7 @@ maxFogSeeThrough= -1;	// disable
 
 ### groundNoiseDistanceCoef
 
-Portion of sensor->target->ground distance. Below this number the targets become invisible to the sensor even if they are still within the [GroundTarget](#GroundTarget) range.
+Portion of sensor->target->ground distance. Below this number the targets become invisible to the sensor even if they are still within the [GroundTarget](#groundtarget) range.
 
 ```
 groundNoiseDistanceCoef = 0.1;	// if distance between vehicle and ground in the direction of the target is 1km then the target won't be detected as long as it stays less than 100m close to the ground background
@@ -150,7 +148,7 @@ groundNoiseDistanceCoef = -1;	// if undef
 
 ### maxGroundNoiseDistance
 
-Distance from the ground background in meters, hard cap, above which the target will be visible even if still below [groundNoiseDistanceCoef](#groundNoiseDistanceCoef).
+Distance from the ground background in meters, hard cap, above which the target will be visible even if still below [groundNoiseDistanceCoef](#groundnoisedistancecoef).
 
 ```
 maxGroundNoiseDistance = 50; // in the situation from prev. example the target now becomes detectable whenever it is more than 50m from the ground background and still within the sensor GroundTarget range.
@@ -159,7 +157,7 @@ maxGroundNoiseDistance = -1; // if undef
 
 ### minSpeedThreshold
 
-Target speed in m/s above which the target will start to become visible even if below [groundNoiseDistanceCoef](#groundNoiseDistanceCoef).
+Target speed in m/s above which the target will start to become visible even if below [groundNoiseDistanceCoef](#groundnoisedistancecoef).
 
 ```
 minSpeedThreshold = 27.7; // following the prev. example if target is 20m from the ground background but it is moving more than 100km/h (27.7m/s) it may still be detected by the sensor.
@@ -168,7 +166,7 @@ minSpeedThreshold = 0; // if undef
 
 ### maxSpeedThreshold
 
-target speed above which the target becomes visible even if below [groundNoiseDistanceCoef](#groundNoiseDistanceCoef), linearly decreases to [minSpeedThreshold](#minSpeedThreshold).
+target speed above which the target becomes visible even if below [groundNoiseDistanceCoef](#groundnoisedistancecoef), linearly decreases to [minSpeedThreshold](#minspeedthreshold).
 
 ```
 maxSpeedThreshold = 100; // following the prev. example if target is 20m from the ground background but it is moving more than 360km/h it will be detected by the sensor.
@@ -222,7 +220,7 @@ animDirection = "";				// if undef; sensor will be aligned with vehicle body
 
 ### aimDown
 
-Elevation offset in degrees of the sensor from the [animDirection](#animDirection).
+Elevation offset in degrees of the sensor from the [animDirection](#animdirection).
 
 ```
 aimDown = 35; // sensor will be looking 35° downwards from its original direction given by the animDirection

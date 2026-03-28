@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Bulldozer](index "Bulldozer"))  
 
 Category: [Official Tools](offline_stub "Category:Official Tools")

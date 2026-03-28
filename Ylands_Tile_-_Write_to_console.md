@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Write to console](index "Ylands Tile - Write to console"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Write To Local Console(Text)
 
-[![YlandsTile-958.png](/wikidata/images/0/0f/YlandsTile-958.png)](offline_stub)
+[![YlandsTile-958.png](_wikidata_images_0_0f_YlandsTile-958.png)](offline_stub)
 
 ```
 static localConsole(text: any): void;

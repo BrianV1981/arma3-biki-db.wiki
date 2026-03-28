@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - New vector](index "Ylands Tile - New vector"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

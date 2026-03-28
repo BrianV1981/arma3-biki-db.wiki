@@ -1,19 +1,17 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Checks if a turret is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting").
+:   Checks if a turret is [local](Multiplayer_Scripting#locality-multiplayer-scripting).
 
 Multiplayer:
 :   A vehicle turret will change locality when player gunner gets in it, just like vehicle changes locality when player driver gets in it.
-    Many commands for turrets work only where turret is [local](Multiplayer_Scripting#Locality "Multiplayer Scripting").
+    Many commands for turrets work only where turret is [local](Multiplayer_Scripting#locality-multiplayer-scripting).
     When gunner leaves turret it is supposed to change locality to the locality of the vehicle.
 
 Groups:

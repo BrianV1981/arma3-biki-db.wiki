@@ -1,19 +1,17 @@
-From Bohemia Interactive Community
-
 [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Check if given unit is local on the computer in multiplayer games - see [Multiplayer Scripting - Locality](Multiplayer_Scripting#Locality "Multiplayer Scripting").  
+:   Check if given unit is local on the computer in multiplayer games - see [Multiplayer Scripting - Locality](Multiplayer_Scripting#locality-multiplayer-scripting).  
     This can be used to determine on which computer some code must be run. In single player all objects are local.
 
 Multiplayer:
-:   A few things to note [amongst others](Multiplayer_Scripting#General_information_about_locality "Multiplayer Scripting"):
+:   A few things to note [amongst others](Multiplayer_Scripting#general-information-about-locality-multiplayer-scripting):
 
     * A game logic / module is always local to the server
     * Terrain objects are local to every machine
@@ -54,7 +52,7 @@ Example 2:
 :   _isLocalGroup [=](a___b) local <group> _unit;
 
 Example 3:
-:   Sets variable's [scope](Variables#Scopes "Variables"):
+:   Sets variable's [scope](Variables#scopes-variables):
 
     // from Arma 2 v1.00 until Arma 3v1.54
     local _myVariable [=](a___b) 42;
@@ -64,7 +62,7 @@ Example 3:
 ### Additional Information
 
 See also:
-:   ["Local" Event Handler](Arma_3__Event_Handlers#Local "Arma 3: Event Handlers") [owner](owner "owner") [setOwner](setOwner "setOwner")
+:   ["Local" Event Handler](Arma_3__Event_Handlers#local-arma-3-event-handlers) [owner](owner "owner") [setOwner](setOwner "setOwner")
 
 ### Notes
 

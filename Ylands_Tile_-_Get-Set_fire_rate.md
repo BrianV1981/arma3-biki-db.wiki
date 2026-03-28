@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set fire rate](index "Ylands Tile - Get-Set fire rate"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Instructions](offline_stub "Category:Instructions")[Ylands 1.3](offline_stub "Category:Ylands 1.3")

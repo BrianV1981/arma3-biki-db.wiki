@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math exp](index "Ylands Tile - Math exp"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Exp(Number)
 
-[![YlandsTile-123.png](/wikidata/images/6/65/YlandsTile-123.png)](offline_stub)
+[![YlandsTile-123.png](_wikidata_images_6_65_YlandsTile-123.png)](offline_stub)
 
 ```
 static exp(number: number): number;

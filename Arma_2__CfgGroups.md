@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [CfgGroups](offline_stub "Category:CfgGroups")
 
 ## BLUFOR
@@ -94,7 +92,7 @@ config: CIV
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#CfgGroups "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#cfggroups-biki-export-scripts) page.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_2:_CfgGroups&oldid=293073>"
 

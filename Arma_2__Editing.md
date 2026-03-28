@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Arma 2: Editing](index "Arma 2: Editing"))
 
 Editing category for **Arma 2** and its expansion **Arma 2: Operation Arrowhead**.

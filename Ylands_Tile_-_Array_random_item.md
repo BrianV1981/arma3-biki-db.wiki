@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array random item](index "Ylands Tile - Array random item"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Random Array Item(Array)
 
-[![YlandsTile-214.png](/wikidata/images/c/ce/YlandsTile-214.png)](offline_stub)
+[![YlandsTile-214.png](_wikidata_images_c_ce_YlandsTile-214.png)](offline_stub)
 
 ```
 static randomArrayItem(array: any[]): any;

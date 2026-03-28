@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Start-Stop Control Entity Event](index "Ylands Tile - On Start-Stop Control Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Control Stop
 
-[![YlandsTile-423.png](/wikidata/images/5/53/YlandsTile-423.png)](offline_stub)
+[![YlandsTile-423.png](_wikidata_images_5_53_YlandsTile-423.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when **player** stops controlling an **entity**.
 
 ## On Control Stop
 
-[![YlandsTile-424.png](/wikidata/images/e/eb/YlandsTile-424.png)](offline_stub)
+[![YlandsTile-424.png](_wikidata_images_e_eb_YlandsTile-424.png)](offline_stub)
 
 ### Availability
 

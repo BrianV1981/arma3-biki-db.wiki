@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Transaction](index "Ylands Game logic - Transaction"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.14](offline_stub "Category:Ylands 0.14")
@@ -9,7 +7,7 @@ Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.14](offlin
 * This game logic is used for transaction process. Creators can this way ask players for coyns in exchange for specific items, services or features.
 * The creator sets up the Game logic - specifies what will players get, for how much money and then, based on the events triggered (On Transaction Accepted / On Transaction Declined) provide the player with an item, open a door or perform any other action.
 
-[![Ylands Transaction.jpg](/wikidata/images/thumb/e/ea/Ylands_Transaction.jpg/400px-Ylands_Transaction.jpg)](offline_stub)
+[![Ylands Transaction.jpg](_wikidata_images_thumb_e_ea_Ylands_Transaction.jpg_400px-Ylands_Transaction.jpg)](offline_stub)
 
 # Title
 

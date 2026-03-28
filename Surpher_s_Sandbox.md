@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Surpher](offline_stub "User:Surpher")(Redirected from [Surpher's Sandbox](index "Surpher's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

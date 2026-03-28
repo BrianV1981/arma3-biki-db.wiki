@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Chat Mobile](index "Ylands Codex Chat Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

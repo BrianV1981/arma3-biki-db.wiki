@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [MyArmy](offline_stub "User:MyArmy")(Redirected from [MyArmy's Sandbox](index "MyArmy's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

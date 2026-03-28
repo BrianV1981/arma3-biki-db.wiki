@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -15,26 +13,26 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 ## Introduction
 
-Similar to [CT_LISTBOX](CT_LISTBOX "CT LISTBOX"). Additionally this control supports multiple columns which all have their own text, data and value. Another feature is the ability to define [idcLeft](#idcLeft) and [idcRight](#idcRight) to add buttons to the currently selected row.
+Similar to [CT_LISTBOX](CT_LISTBOX "CT LISTBOX"). Additionally this control supports multiple columns which all have their own text, data and value. Another feature is the ability to define [idcLeft](#idcleft) and [idcRight](#idcright) to add buttons to the currently selected row.
 
 ⚠
 
 CT_LISTNBOX controls frequently cause unexpected issues with other controls if idcLeft and idcRight are set to -1. Use other values for idcLeft and idcRight to avoid these issues.
 
-* [![The Arsenal uses CT_LISTNBOX for example.](/wikidata/images/thumb/e/e2/a3_arsenal_loadout_save.png/240px-a3_arsenal_loadout_save.png)](offline_stub "The Arsenal uses CT_LISTNBOX for example.")
+* [![The Arsenal uses CT_LISTNBOX for example.](_wikidata_images_thumb_e_e2_a3_arsenal_loadout_save.png_240px-a3_arsenal_loadout_save.png)](offline_stub "The Arsenal uses CT_LISTNBOX for example.")
 
   The Arsenal uses CT_LISTNBOX for example.
-* [![This Arsenal control utilizes the abbility of CT_LISTNBOX to add buttons to rows.](/wikidata/images/thumb/e/e9/CT_LISTNBOX_buttons.jpg/149px-CT_LISTNBOX_buttons.jpg)](offline_stub "This Arsenal control utilizes the abbility of CT_LISTNBOX to add buttons to rows.")
+* [![This Arsenal control utilizes the abbility of CT_LISTNBOX to add buttons to rows.](_wikidata_images_thumb_e_e9_CT_LISTNBOX_buttons.jpg_149px-CT_LISTNBOX_buttons.jpg)](offline_stub "This Arsenal control utilizes the abbility of CT_LISTNBOX to add buttons to rows.")
 
   This Arsenal control utilizes the abbility of CT_LISTNBOX to add buttons to rows.
-* [![Example for a CT_LISTNBOX with an image as the first column.](/wikidata/images/thumb/c/cc/WuChaoRen_000.png/240px-WuChaoRen_000.png)](offline_stub "Example for a CT_LISTNBOX with an image as the first column.")
+* [![Example for a CT_LISTNBOX with an image as the first column.](_wikidata_images_thumb_c_cc_WuChaoRen_000.png_240px-WuChaoRen_000.png)](offline_stub "Example for a CT_LISTNBOX with an image as the first column.")
 
   Example for a CT_LISTNBOX with an image as the first column.
-* [![WuChaoRen 001.png](/wikidata/images/thumb/d/d5/WuChaoRen_001.png/240px-WuChaoRen_001.png)](offline_stub)
-* [![CT_LISTNBOX with a column that is moved to the middle of the control.](/wikidata/images/thumb/e/e9/WuChaoRen_002.png/240px-WuChaoRen_002.png)](offline_stub "CT_LISTNBOX with a column that is moved to the middle of the control.")
+* [![WuChaoRen 001.png](_wikidata_images_thumb_d_d5_WuChaoRen_001.png_240px-WuChaoRen_001.png)](offline_stub)
+* [![CT_LISTNBOX with a column that is moved to the middle of the control.](_wikidata_images_thumb_e_e9_WuChaoRen_002.png_240px-WuChaoRen_002.png)](offline_stub "CT_LISTNBOX with a column that is moved to the middle of the control.")
 
   CT_LISTNBOX with a column that is moved to the middle of the control.
-* [![WuChaoRen 003.png](/wikidata/images/thumb/d/db/WuChaoRen_003.png/240px-WuChaoRen_003.png)](offline_stub)
+* [![WuChaoRen 003.png](_wikidata_images_thumb_d_db_WuChaoRen_003.png_240px-WuChaoRen_003.png)](offline_stub)
 
 ### Related commands & functions
 
@@ -46,14 +44,14 @@ CT_LISTNBOX controls frequently cause unexpected issues with other controls if i
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [Events: Listbox](User_Interface_Event_Handlers#Listbox_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [Events: Listbox](User_Interface_Event_Handlers#listbox-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -331,7 +329,7 @@ Description
 
 ⚠
 
-drawSideArrows attribute is irrelevant and does not control the appearance of the left and right arrows/buttons despite the intention, and it could be ignored all together. Instead, [idcLeft](#idcLeft) and [idcRight](#idcRight) attributes control these arrows/buttons.
+drawSideArrows attribute is irrelevant and does not control the appearance of the left and right arrows/buttons despite the intention, and it could be ignored all together. Instead, [idcLeft](#idcleft) and [idcRight](#idcright) attributes control these arrows/buttons.
 
 ```
 drawSideArrows = 1;
@@ -393,7 +391,7 @@ Type
 :   [Class](TokenNameValueTypes "TokenNameValueTypes")
 
 Description
-:   List of default items. See [CT_COMBO#Items](CT_COMBO#Items "CT COMBO") for more details.
+:   List of default items. See [CT_COMBO#Items](CT_COMBO#items-ct-combo) for more details.
 
 ```
 class Items
@@ -582,7 +580,7 @@ Type
 Description
 :   Enable row selection with the right mouse button.
 
-    [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
     Since Arma 3 v2.00.
 
@@ -672,7 +670,7 @@ Type
 Description
 :   If set to [true](true "true"), each cell can have a different tooltip. (Optional - default: [false](false "false"))
 
-    [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
     Since Arma 3 v2.01.147037.
 
@@ -682,7 +680,7 @@ tooltipPerColumn = true;
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 
@@ -820,7 +818,7 @@ For a direct visible control over CT_LISTNBOX:
 
 [BIS_fnc_initListNBoxSorting](BIS_fnc_initListNBoxSorting "BIS fnc initListNBoxSorting") can be used to create a sortable CT_LISTNBOX. To that end, two separate CT_LISTNBOX controls are required: One filter control and one content control. The filter control becomes the header of the sortable CT_LISTNBOX.
 
-[![](/wikidata/images/thumb/9/9d/A3_BIS_fnc_initListNBoxSorting_example.jpg/300px-A3_BIS_fnc_initListNBoxSorting_example.jpg)](offline_stub)
+[![](_wikidata_images_thumb_9_9d_A3_BIS_fnc_initListNBoxSorting_example.jpg_300px-A3_BIS_fnc_initListNBoxSorting_example.jpg)](offline_stub)
 
 A GUI using [BIS_fnc_initListNBoxSorting](BIS_fnc_initListNBoxSorting "BIS fnc initListNBoxSorting")
 
@@ -862,7 +860,7 @@ class ExampleDialog {
 };
 ```
 
-The TAG_fnc_initListNBoxCtrls function (called from the [onLoad](User_Interface_Event_Handlers#onLoad "User Interface Event Handlers") UI Event Handler):
+The TAG_fnc_initListNBoxCtrls function (called from the [onLoad](User_Interface_Event_Handlers#onload-user-interface-event-handlers) UI Event Handler):
 
 <disableSerialization>;
 <params> ["_parentDisplay"];

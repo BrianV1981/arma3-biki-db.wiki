@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")
 
 ## Caveat

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 Take On Helicopters offers unbinarized user interface macros and parent classes for anybody who wants to include them in their [Config.cpp](Config.cpp "Config.cpp") or [Description.ext](Description.ext "Description.ext").
@@ -26,7 +24,7 @@ shortcuts[] = {INPUT_CTRL_OFFSET + DIK_P}; //--- Button is activated when Ctrl+S
 #include "\hsim\UI_H\hpp\defineResincl.inc"
 ```
 
-Latest defined [constants](Arma__GUI_Configuration#Constants "Arma: GUI Configuration") for use in [Display](Display "Display") and [Control](Control "Control") classes. Amongst others contains control types, colors, grids
+Latest defined [constants](Arma__GUI_Configuration#constants-arma-gui-configuration) for use in [Display](Display "Display") and [Control](Control "Control") classes. Amongst others contains control types, colors, grids
 
 ### Sample code
 
@@ -62,7 +60,7 @@ h = 1 * GUI_GRID_H;
 #include "\hsim\UI_H\hpp\rscCommon.inc"
 ```
 
-Basic [parent classes](Arma__GUI_Configuration#Controls "Arma: GUI Configuration").
+Basic [parent classes](Arma__GUI_Configuration#controls-arma-gui-configuration).
 
 ### Sample code
 

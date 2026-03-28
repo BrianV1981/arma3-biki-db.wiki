@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Change Spotlight Color Event](index "Ylands Tile - On Change Spotlight Color Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Change Spotlight Color
 
-[![YlandsTile-350.png](/wikidata/images/0/04/YlandsTile-350.png)](offline_stub)
+[![YlandsTile-350.png](_wikidata_images_0_04_YlandsTile-350.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when color of **entity** (spotlight) **is changed** by a player.
 
 ## On Change Spotlight Color
 
-[![YlandsTile-351.png](/wikidata/images/3/3f/YlandsTile-351.png)](offline_stub)
+[![YlandsTile-351.png](_wikidata_images_3_3f_YlandsTile-351.png)](offline_stub)
 
 ### Availability
 

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Heavy Attack Charge](index "Ylands Tile - On Heavy Attack Charge"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Heavy Attack Charge Start
 
-[![YlandsTile-814.png](/wikidata/images/4/42/YlandsTile-814.png)](offline_stub)
+[![YlandsTile-814.png](_wikidata_images_4_42_YlandsTile-814.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when a **player** starts **charging** a melee weapons for a **heavy attac
 
 ## On Heavy Attack Charge Start
 
-[![YlandsTile-815.png](/wikidata/images/3/3e/YlandsTile-815.png)](offline_stub)
+[![YlandsTile-815.png](_wikidata_images_3_3e_YlandsTile-815.png)](offline_stub)
 
 ### Availability
 

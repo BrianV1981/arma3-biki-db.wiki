@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [OPRW](index "OPRW"))  
 Redirect page
 

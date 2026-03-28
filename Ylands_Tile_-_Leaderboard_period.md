@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Leaderboard period](index "Ylands Tile - Leaderboard period"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Leaderboard Period
 
-[![YlandsTile-1014.png](/wikidata/images/d/d2/YlandsTile-1014.png)](offline_stub)
+[![YlandsTile-1014.png](_wikidata_images_d_d2_YlandsTile-1014.png)](offline_stub)
 
 ### Availability
 

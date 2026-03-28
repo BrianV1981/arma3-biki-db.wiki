@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
-
-[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Add a respawn inventory for [respawn menu](Arma_3__Respawn#MenuInventory "Arma 3: Respawn").  
-    Available loadouts are defined in [CfgRespawnInventory](Description.ext#CfgRespawnInventory "Description.ext"). Or you may use an existing CfgVehicles soldier class as reference.
+:   Add a respawn inventory for [respawn menu](Arma_3__Respawn#menuinventory-arma-3-respawn).  
+    Available loadouts are defined in [CfgRespawnInventory](Description.ext#cfgrespawninventory-descriptionext). Or you may use an existing CfgVehicles soldier class as reference.
 
 Execution:
 :   [call](call "call")
@@ -32,9 +30,9 @@ Parameters:
     * [Object](Object "Object")
 :   inventoryParams: [Array](Array "Array") or [String](String "String")
 
-    * [String](String "String") - [CfgRespawnInventory](Description.ext#CfgRespawnInventory "Description.ext") class or [CfgVehicles](CfgVehicles "CfgVehicles") soldier class
+    * [String](String "String") - [CfgRespawnInventory](Description.ext#cfgrespawninventory-descriptionext) class or [CfgVehicles](CfgVehicles "CfgVehicles") soldier class
     * [Array](Array "Array") - format [class, number, limit]
-      + class: [String](String "String") - [CfgRespawnInventory](Description.ext#CfgRespawnInventory "Description.ext") class or [CfgVehicles](CfgVehicles "CfgVehicles") soldier class
+      + class: [String](String "String") - [CfgRespawnInventory](Description.ext#cfgrespawninventory-descriptionext) class or [CfgVehicles](CfgVehicles "CfgVehicles") soldier class
       + number: [Number](Number "Number") - Number of players who can use this inventory (-1 = no limit, default)
       + limit: [Number](Number "Number") - Limit for role assigned to given loadout (-1 = no limit, default)
         - Only role or only loadout can be limited at one moment, if there is limit for both, then only role uses limit.

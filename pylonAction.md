@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ⚠
 
-Only available in [Development](Arma_3__Steam_Branches#Arma_3 "Arma 3: Steam Branches") branch(es) until its release with Arma 3 patch **v2.22**.
+Only available in [Development](Arma_3__Steam_Branches#arma-3-arma-3-steam-branches) branch(es) until its release with Arma 3 patch **v2.22**.
 
 ### Description
 
@@ -41,7 +39,7 @@ Syntax:
 
 Parameters:
 :   vehicle: [Object](Object "Object") - The object carrying the pylon
-:   pylon: [Number](Number "Number") or [String](String "String") - pylon index (index starts from 1) or pylon name (see [Example 1](#Example_1)). Or -1 to access the TransportPylonsComponent of the vehicle
+:   pylon: [Number](Number "Number") or [String](String "String") - pylon index (index starts from 1) or pylon name (see [Example 1](#example-1)). Or -1 to access the TransportPylonsComponent of the vehicle
 :   actionPath: [String](String "String") - The path to reach the specific component to send the action to.  
     actionPath is a "." delimited address of the component and action (like animation sources). Or (without a "." a command to the pylon directly)  
     arguments and return type depends on the final action  

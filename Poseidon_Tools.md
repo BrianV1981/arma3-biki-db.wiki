@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Community Tools](offline_stub "Category:Community Tools")
 
 ### Basic information
@@ -16,7 +14,7 @@ Download:
 ### Description
 
 Description:
-:   [![](/wikidata/images/thumb/f/f6/Poseidon_Tools_1.jpg/300px-Poseidon_Tools_1.jpg)](offline_stub)
+:   [![](_wikidata_images_thumb_f_f6_Poseidon_Tools_1.jpg_300px-Poseidon_Tools_1.jpg)](offline_stub)
 
     Full workspace
 

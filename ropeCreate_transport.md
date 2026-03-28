@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # Vehicles considered as **Transport** for the purposes of [rope creation](ropeCreate "ropeCreate")
 
 * PaperCar

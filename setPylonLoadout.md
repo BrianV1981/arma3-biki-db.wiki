@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.70") [1.70](offline_stub "Category:Introduced with Arma 3 version 1.70")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -19,7 +17,7 @@ Multiplayer:
 :   ⚠
 
     This command should run locally to the vehicle itself or it will cause desync issue! (especially upon the locality change, e.g getting in the vehicle).
-    See [Example 4](#Example_4) for an MP-compatible usage.
+    See [Example 4](#example-4) for an MP-compatible usage.
 
 Groups:
 :   [Vehicle Loadouts](offline_stub "Category:Command Group: Vehicle Loadouts")
@@ -31,7 +29,7 @@ Syntax:
 
 Parameters:
 :   vehicle: [Object](Object "Object")
-:   pylon: [Number](Number "Number") or [String](String "String") - pylon index (index starts from 1) or pylon name (see [Example 1](#Example_1))
+:   pylon: [Number](Number "Number") or [String](String "String") - pylon index (index starts from 1) or pylon name (see [Example 1](#example-1))
 :   magazine: [String](String "String") - magazine name
 :   forced: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to force an incompatible magazine
 :   turret: [Array](Array "Array") - (Optional, default []) turret path
@@ -88,7 +86,7 @@ See also:
 
 [POLPOX](offline_stub "User:POLPOX") - [c](offline_stub "Special:Contributions/POLPOX")
 :   Posted on Apr 30, 2020 - 13:01 (UTC)
-:   **Before [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02"):** *turret* must be [] if you wanted to equip the magazine to the pilot. [-1] returns false and fails unlike other turret-related commands.
+:   **Before [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02"):** *turret* must be [] if you wanted to equip the magazine to the pilot. [-1] returns false and fails unlike other turret-related commands.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=setPylonLoadout&oldid=378136>"
 

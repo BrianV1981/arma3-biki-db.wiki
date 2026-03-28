@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Time trigger total elapsed time](index "Ylands Tile - Time trigger total elapsed time"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

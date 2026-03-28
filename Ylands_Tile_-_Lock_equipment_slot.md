@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Lock equipment slot](index "Ylands Tile - Lock equipment slot"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

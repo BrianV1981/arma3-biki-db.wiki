@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Is entity class](index "Ylands Tile - Is entity class"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Is(Entity, Class)
 
-[![YlandsTile-204.png](/wikidata/images/4/4e/YlandsTile-204.png)](offline_stub)
+[![YlandsTile-204.png](_wikidata_images_4_4e_YlandsTile-204.png)](offline_stub)
 
 ```
 is(klass: YTag): boolean;
@@ -32,7 +30,7 @@ Returns whether the selected **entity is** of certain **class**, e.g workstation
 
 ## Is(Entity, Type)
 
-[![YlandsTile-633.png](/wikidata/images/b/ba/YlandsTile-633.png)](offline_stub)
+[![YlandsTile-633.png](_wikidata_images_b_ba_YlandsTile-633.png)](offline_stub)
 
 ```
 isType(type: YEntityType): boolean;

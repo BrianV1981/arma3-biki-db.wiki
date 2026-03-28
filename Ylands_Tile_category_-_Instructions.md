@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Instructions](index "Ylands Tile category - Instructions"))
 
 # Instructions

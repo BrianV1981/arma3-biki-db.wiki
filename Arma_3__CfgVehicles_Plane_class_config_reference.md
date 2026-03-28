@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
 All config values related to Plane class configuration can be found here.
@@ -12,7 +10,7 @@ All config values related to Plane class configuration can be found here.
 
 Graph array, defines the influence of the ailerons control surface depending on the current speed. Each position in the array is a percentage of maxSpeed. First value is 0% of maxSpeed, last value is 150% of maxSpeed.
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") - Graph array of float values, related to maxSpeed
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes) - Graph array of float values, related to maxSpeed
 
 ```
 aileronCoef[] = { 0, 0.5, 1, 1.2, 1.4, 1.5, 1.6 };		// V-44 Blackfish
@@ -38,7 +36,7 @@ aileronCoef[] = {
 
 Sensitivity of the player roll (aileron) input - how fast the control surface reaches it is max. extent. (does not affect AI).
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 aileronControlsSensitivityCoef = 1;		// V-44 Blackfish
@@ -50,7 +48,7 @@ aileronControlsSensitivityCoef = 3;		// A-164 Wipeout
 
 Aileron authority. Lower values make the airplane bank slower, allowing to simulate heavier aircraft.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 aileronSensitivity = 0;			// No bank
@@ -64,7 +62,7 @@ aileronSensitivity = 1;			// Fast bank
 
 Defines if the aircraft has airbrakes. Also linked to "SpeedBrake" animation source.
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 airBrake = 0;	// No airbrakes
@@ -75,7 +73,7 @@ airBrake = 1;	// Most aircrafts
 
 Defines the "braking power" / friction of airbrakes.
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 airBrakeFrictionCoef = 2.4;
@@ -84,7 +82,7 @@ airBrakeFrictionCoef = 2.4;
 #### airFrictionCoefs
 
 Air friction depending on velocity 2, 1 and 0 powers in {X, Y, Z} axes in the model space.
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 airFrictionCoefs2[] = { 0.00100, 0.00050, 0.00006 };
@@ -124,7 +122,7 @@ angleOfIndicence[sic](offline_stub "Template:sic")
 
 Relates to envelope, affects lift properties and ev. view from the cabin.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 angleOfIndicence = -2 * 3.1415 / 180; // Buzzard
@@ -136,7 +134,7 @@ angleOfIndicence = -2 * 3.1415 / 180; // Buzzard
 
 Once the engine shut down, opens the cabin using "cabin" animation source.
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 cabinOpening = 1;	// Caesar BTT or A-164 Wipeout
@@ -148,7 +146,7 @@ cabinOpening = 0;	// V-44 Blackfish
 Allows the cargo passengers to jump out even if the aircraft is moving.
 Not a plane-specific value, but it is important to allow parachute jumps.
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 cargoCanEject = 1;	// Cargo can eject
@@ -161,7 +159,7 @@ cargoCanEject = 0;	// Cargo cannot eject
 
 Force that affects the horizontal (X in model space) component of its velocity vector. Low values together with strong rudder authority will lead to skidding.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 draconicForceXCoef = 7.4;	// A-164 Wipeout
@@ -173,7 +171,7 @@ draconicForceXCoef = 15;	// V-44 Blackfish
 
 Force that affects the vertical (Y in model space) component of its velocity vector. Bigger values allow for faster and sharper elevator turns.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 draconicForceYCoef = 3;		// A-164 Wipeout
@@ -184,7 +182,7 @@ draconicForceYCoef = 0.5;	// V-44 Blackfish
 #### draconicForceZCoef
 
 Force that affects the forward (Z in model space) component of its velocity vector.
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 draconicForceZCoef = 0.1;	// A-164 Wipeout
@@ -199,7 +197,7 @@ Bigger values also need to be balanced by a stronger rudder authority and dracon
 
 Can be also defined as an array.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 draconicTorqueXCoef = 1.2;	// A-164 Wipeout
@@ -227,7 +225,7 @@ Bigger values also need to be balanced by a stronger elevator authority and drac
 
 Can be also defined as an array.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 draconicTorqueYCoef = 3;	// A-164 Wipeout
@@ -251,7 +249,7 @@ draconicTorqueYCoef[] =		// Caesar BTT
 
 Defines the geometry LOD shapes on which the vehicle can roll without damage. (obsolete, from 1.68 use PhysX wheels and suspension)
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") - Strings linked to the geometry LOD shapes
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes) - Strings linked to the geometry LOD shapes
 
 ```
 driveOnComponent[] = { "Gear_1_damper", "Gear_2_damper", "Gear_3_damper" };			// A-164 Wipeout
@@ -269,7 +267,7 @@ driveOnComponent[] = {																// V-44 Blackfish
 
 Defines the ejection speed and vector for all seats (driver, gunners and cargo).
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") - Values of velocity in m/s, [x, y, z]
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes) - Values of velocity in m/s, [x, y, z]
 
 ```
 ejectSpeed[] = { 0, 60, 0 };	// A-164 Wipeout, pilot is ejected upwards
@@ -281,7 +279,7 @@ ejectSpeed[] = { 0, -2, 0 };	// V-44 Blackfish, passengers are ejected downwards
 
 Coefficient of the elevator authority according to a given speed.
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") - Graph array of values, see aileronCoef
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes) - Graph array of values, see aileronCoef
 
 ```
 elevatorCoef[] = { 0.6, 0.9, 0.5, 0.4, 0.35, 0.3, 0.3 };	// A-164 Wipeout
@@ -292,7 +290,7 @@ elevatorCoef[] = { 0, 1, 1.2, 1.4, 1.5, 1.6, 1.6 };			// V-44 Blackfish
 
 Sensitivity of the player pitch (elevator) input - how fast the control surface reaches it is max. extent. (does not affect AI).
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 elevatorControlsSensitivityCoef = 4;	// A-164 Wipeout
@@ -304,7 +302,7 @@ elevatorControlsSensitivityCoef = 3;	// V-44 Blackfish
 
 Elevator authority. Lower values make the airplane pitch slower.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 elevatorSensitivity = 1.9;	// A-164 Wipeout
@@ -318,7 +316,7 @@ The lift properties (G) of the wing dependent of the actual speed of the aircraf
 speed expressed as a proportion of the 125% of maxSpeed of the vehicle.
 Relates directly to angleOfIndicence and airplane's mass and can be used to simulate various wing sizes and camber.
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") - Graph array of values, see aileronCoef
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes) - Graph array of values, see aileronCoef
 
 ```
 envelope[] = { 0.1, 0.1, 0.9, 2.8, 3.5, 3.7, 3.8, 3.8, 3.6, 3.3, 2.7 };				// A-164 Wipeout
@@ -332,7 +330,7 @@ envelope[] = { 0, 0.01, 0.5, 1.5, 3.5, 4.4, 4.6, 4.8, 5, 5.1, 5.2, 5.3, 5.3, 1 }
 
 Defines if the aircraft has flaps. Uses "flap" animation source.
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 flaps = 1;	// Flaps
@@ -343,7 +341,7 @@ flaps = 0;	// No flaps
 
 Friction coefficient of flaps. Increases drag and lift. Relates to envelope.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 flapsFrictionCoef = 0.5;	// A-164 Wipeout
@@ -355,7 +353,7 @@ flapsFrictionCoef = 0.2;	// V-44 Blackfish
 
 Only if gearRetracting = 1;, defines the time in seconds it takes to extract the gear.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 gearDownTime = 2;	// Most aircrafts
@@ -365,7 +363,7 @@ gearDownTime = 2;	// Most aircrafts
 
 Defines if the aircraft has retracting landing gear. Uses "gear" animation source.
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 gearRetracting = 1;	// A-164 Wipeout, retractable landing gear
@@ -375,7 +373,7 @@ gearRetracting = 0;	// Caesar BTT, fixed landing gear
 #### gearUpTime
 
 Only if gearRetracting = 1;, defines the time in seconds it takes to retract the gear.
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 gearUpTime = 3.33;	// Most aircrafts
@@ -384,7 +382,7 @@ gearUpTime = 3.33;	// Most aircrafts
 #### gearsUpFrictionCoef
 
 Defines the additional friction when the landing gear is open.
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 gearsUpFrictionCoef = 0.5;
@@ -396,7 +394,7 @@ gearsUpFrictionCoef = 0.5;
 
 Advised landing angle of attack for AI and autopilot. (Make sure to check functionality in game. The angles of glideslopes of airports and airstrips in Arma vary from 3-5°, finding a good AoA is often a compromise.)
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 landingAoa = 0.174533;			// A-164 Wipeout
@@ -408,7 +406,7 @@ landingAoa = "1*3.1415/180";	// V-44 Blackfish
 
 Advised landing speed for AI and autopilot.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 landingSpeed = 195;	// A-164 Wipeout
@@ -420,7 +418,7 @@ landingSpeed = 230;	// V-44 Blackfish
 
 Defines if the lights are on the landing gear, thus only shining when the gear is down.
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 lightOnGear = 1;	// A-164 Wipeout
@@ -431,7 +429,7 @@ lightOnGear = 0;	// Caesar BTT
 
 Maximum speed. Doesn't limit the speed the aircraft is able to reach. Value is used mainly for the AI and thrust, envelope and control surfaces coefficients.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 maxSpeed = 706;	// A-164 Wipeout
@@ -445,7 +443,7 @@ maxSpeed = 550;	// V-44 Blackfish
 
 Defines the authority of the rudder in a given speed.
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") - Graph array of floats, see aileronsCoef
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes) - Graph array of floats, see aileronsCoef
 
 ```
 rudderCoef[] = { 0.6, 1, 1, 0.9, 0.8, 0.7, 0.6 };								// A-164 Wipeout
@@ -456,7 +454,7 @@ rudderCoef[] = { 0, 0.4, 1, 1.4, 1.8, 2, 2.2, 2.3, 2.4, 2.5, 2.5, 2.5, 2.6 };	//
 
 Sensitivity of the player yaw (rudder) input - how fast the control surface reaches it is max. extent. (does not affect AI).
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 rudderControlsSensitivityCoef = 4;		// A-164 Wipeout
@@ -468,7 +466,7 @@ rudderControlsSensitivityCoef = 1.5;	// V-44 Blackfish
 
 Cos of the angle in which rudder can turn the aircraft. Lower values mean less yaw extent and authority. Relates to rudderCoef, draconicTorqueXCoef and draconicForceXCoef.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 rudderInfluence = 0.01;		// A-164 Wipeout
@@ -480,7 +478,7 @@ rudderInfluence = 0.9396;	// V-44 Blackfish
 
 #### simulation
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes") - Must be "airplaneX" for a plane
+[String](TokenNameValueTypes#strings-tokennamevaluetypes) - Must be "airplaneX" for a plane
 
 ```
 simulation = "airplanex";
@@ -488,9 +486,9 @@ simulation = "airplanex";
 
 #### stallSpeed
 
-Advised stall speed. Used for AI, [stallWarningTreshold](#stallWarningTreshold) in instruments and animation sources.
+Advised stall speed. Used for AI, [stallWarningTreshold](#stallwarningtreshold) in instruments and animation sources.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 stallSpeed = 180;	// V-44 Blackfish
@@ -502,7 +500,7 @@ stallWarningTreshold[sic](offline_stub "Template:sic")
 
 Threshold of the stall warning - relates to display sources (i.e. airspeed indicated in red color).
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 stallWarningTreshold = 0.2;	// A-164 Wipeout
@@ -516,7 +514,7 @@ stallWarningTreshold = 0.5;	// V-44 Blackfish
 
 Used to define available thrust vs. airspeed.
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") - Graph array of floats, see aileronsCoef
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes) - Graph array of floats, see aileronsCoef
 
 ```
 thrustCoef[] = { 0.9, 0.8, 0.9, 1.3, 1.2, 1.2, 1.1, 1, 0.9, 0.2, 0.1, 0, 0 };					// A-164 Wipeout
@@ -566,7 +564,7 @@ limited 0.7 minimum vectoring (nozzles/nacelles medium @ ~60°) below 5 meters a
 4 - VTOL, opposite of 1  
 default 1.0 vectoring (nozzles/nacelles vertical @ 90°)
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 vtol = 0;	// A-164 Wipeout, not a VTOL aircraft
@@ -580,7 +578,7 @@ vtol = 4;	// Y-32 Xi'an, Vertical Take Off and Landing, Start vertical (nozzles/
 
 Once in hover flight, defines influence of pitch input.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 VTOLPitchInfluence = 3.0;	// V-44 Blackfish
@@ -590,7 +588,7 @@ VTOLPitchInfluence = 3.0;	// V-44 Blackfish
 
 Once in hover flight, defines influence of roll input.
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 VTOLRollInfluence = 10.0;	// V-44 Blackfish
@@ -599,7 +597,7 @@ VTOLRollInfluence = 10.0;	// V-44 Blackfish
 #### VTOLYawInfluence
 
 Once in hover flight, defines influence of yaw input.
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 VTOLYawInfluence = 6.0;	// V-44 Blackfish
@@ -611,7 +609,7 @@ VTOLYawInfluence = 6.0;	// V-44 Blackfish
 
 Once landed, defines the radius of steering with nose/tail wheel (same action as rudder).
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 wheelSteeringSensitivity = 1;	// A-164 Wipeout

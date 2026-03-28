@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
 |  |
@@ -22,7 +20,7 @@ After creating French troops in Armed Assault game, team are now retired.
 
 # OFP Releases
 
-All the OFrP Addons made for OFP require [Operation Flashpoint](Operation_Flashpoint__Cold_War_Crisis "Operation Flashpoint: Cold War Crisis") with the [Resistance addon](Operation_Flashpoint__Resistance "Operation Flashpoint: Resistance") and [v1.96 Patch](Operation_Flashpoint__Resistance_Version_History#Patch_v1.96 "Operation Flashpoint: Resistance Version History").
+All the OFrP Addons made for OFP require [Operation Flashpoint](Operation_Flashpoint__Cold_War_Crisis "Operation Flashpoint: Cold War Crisis") with the [Resistance addon](Operation_Flashpoint__Resistance "Operation Flashpoint: Resistance") and [v1.96 Patch](Operation_Flashpoint__Resistance_Version_History#patch-v196-operation-flashpoint-resistance-version-history).
 There will not be any updates for Operation Flashpoint anymore.
 
 [Pack Overview](http://www.ofrp.net/doc/fichiers/Presentation/index.htm)
@@ -215,7 +213,7 @@ This Pack contains several weapons including (Screens [1](http://screensofrp.fre
 
 [OFrP Forums](http://www.arma-fr.net/forum/index.php?showforum=23)
 
-[Contact OFrP](mailto:ofrp@ofrp.net)
+[Contact OFrP](mailto_ofrp_ofrp.net)
 
 |  |
 | --- |

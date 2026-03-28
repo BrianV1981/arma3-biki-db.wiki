@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 lerp rotation](index "Ylands Tile - Vector3 lerp rotation"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Slerp Rotation(A, B, T)
 
-[![YlandsTile-1001.png](/wikidata/images/c/c5/YlandsTile-1001.png)](offline_stub)
+[![YlandsTile-1001.png](_wikidata_images_c_c5_YlandsTile-1001.png)](offline_stub)
 
 ```
 static slerpRotation(rotationA: YVector3, rotationB: YVector3, t: number): YVector3;

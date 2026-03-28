@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [DialogControls-EditBox](index "DialogControls-EditBox"))  
 
 Category: [Control Types](offline_stub "Category:Control Types")
@@ -19,10 +17,10 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 An **edit**able text **box**, which allows the user to either enter text himself or to select and copy its content.
 
-* [![Two edit boxes with text. The upper one has some text selected.](/wikidata/images/thumb/f/fb/CT_EDIT.jpg/240px-CT_EDIT.jpg)](offline_stub "Two edit boxes with text. The upper one has some text selected.")
+* [![Two edit boxes with text. The upper one has some text selected.](_wikidata_images_thumb_f_fb_CT_EDIT.jpg_240px-CT_EDIT.jpg)](offline_stub "Two edit boxes with text. The upper one has some text selected.")
 
   Two edit boxes with text. The upper one has some text selected.
-* [![CT_EDIT with the autocomplete option.](/wikidata/images/thumb/8/8e/CT_EDIT_code.png/240px-CT_EDIT_code.png)](offline_stub "CT_EDIT with the autocomplete option.")
+* [![CT_EDIT with the autocomplete option.](_wikidata_images_thumb_8_8e_CT_EDIT_code.png_240px-CT_EDIT_code.png)](offline_stub "CT_EDIT with the autocomplete option.")
 
   CT_EDIT with the [autocomplete](#autocomplete) option.
 
@@ -34,13 +32,13 @@ An **edit**able text **box**, which allows the user to either enter text himself
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -158,7 +156,7 @@ maxChars = 3;
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

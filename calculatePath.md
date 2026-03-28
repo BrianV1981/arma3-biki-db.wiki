@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.94") [1.94](offline_stub "Category:Introduced with Arma 3 version 1.94")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Spawns an agent that will execute an AI path calculation and fire the "PathCalculated"  [event handler](Arma_3__Event_Handlers#PathCalculated "Arma 3: Event Handlers").
+:   Spawns an agent that will execute an AI path calculation and fire the "PathCalculated"  [event handler](Arma_3__Event_Handlers#pathcalculated-arma-3-event-handlers).
     The vehicle type to simulate could be one of the following presets:
 
     * "man": C_man_1
@@ -22,18 +20,18 @@ Description:
 
     ⚠
 
-    In order to guarantee that the event handler is added to the result of this command before the path is calculated, use [isNil](isNil "isNil") to run the code in an [Unscheduled Environment](Scheduler#Unscheduled_Environment "Scheduler"):
+    In order to guarantee that the event handler is added to the result of this command before the path is calculated, use [isNil](isNil "isNil") to run the code in an [Unscheduled Environment](Scheduler#unscheduled-environment-scheduler):
 
     <isNil> { calculatePath ["man", "safe", _startPos, _endPos] <addEventHandler> ["PathCalculated", { <hint> <str> [_this](Magic_Variables#this) }] };
 
     ⓘ
 
-    If an exact path is desired, it is recommended to avoid this command and simply use the [PathCalculated](Arma_3__Event_Handlers#PathCalculated "Arma 3: Event Handlers") event handler.
+    If an exact path is desired, it is recommended to avoid this command and simply use the [PathCalculated](Arma_3__Event_Handlers#pathcalculated-arma-3-event-handlers) event handler.
     Paths to long distances are typically calculated in segments. This command only gives the first calculated segment.
 
 Problems:
 :   For some unknown reason, the "PathCalculated" Event Handler is fired twice, first with the calculated path and second with an array consisting of 2 elements, which are identical and are equal to the end point.
-    See **[Example 3 & 4](#Examples)** for a workaround.
+    See **[Example 3 & 4](#examples)** for a workaround.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")
@@ -50,7 +48,7 @@ Parameters:
 :   to: [Array](Array "Array") - end position in format [x,y,z]
 
 Return Value:
-:   [Object](Object "Object") - the agent to [add](addEventHandler "addEventHandler") the ["PathCalculated" Event Handler](Arma_3__Event_Handlers#PathCalculated "Arma 3: Event Handlers") to.
+:   [Object](Object "Object") - the agent to [add](addEventHandler "addEventHandler") the ["PathCalculated" Event Handler](Arma_3__Event_Handlers#pathcalculated-arma-3-event-handlers) to.
 
 ### Examples
 
@@ -62,9 +60,9 @@ Example 2:
 
     (calculatePath ["man", "safe", [2832.9,5927.79,0], [3107.46,6036.61,0]]) <addEventHandler> ["PathCalculated", {
     {
-    <private> _marker [=](a___b) <createMarker> ["marker" [+](_) <str> [_forEachIndex](Magic_Variables#forEachIndex), [_x](Magic_Variables#x)];
+    <private> _marker [=](a___b) <createMarker> ["marker" [+](_) <str> [_forEachIndex](Magic_Variables#foreachindex), [_x](Magic_Variables#x)];
     _marker <setMarkerType> "mil_dot";
-    _marker <setMarkerText> <str> [_forEachIndex](Magic_Variables#forEachIndex);
+    _marker <setMarkerText> <str> [_forEachIndex](Magic_Variables#foreachindex);
     } <forEach> ([_this](Magic_Variables#this) <select> 1);
     }];
 
@@ -75,9 +73,9 @@ Example 3:
     _agent <addEventHandler> ["PathCalculated",
     {
     {
-    <private> _marker [=](a___b) <createMarker> ["marker" [+](_) <str> [_forEachIndex](Magic_Variables#forEachIndex), [_x](Magic_Variables#x)];
+    <private> _marker [=](a___b) <createMarker> ["marker" [+](_) <str> [_forEachIndex](Magic_Variables#foreachindex), [_x](Magic_Variables#x)];
     _marker <setMarkerType> "mil_dot";
-    _marker <setMarkerText> <str> [_forEachIndex](Magic_Variables#forEachIndex);
+    _marker <setMarkerText> <str> [_forEachIndex](Magic_Variables#foreachindex);
     }
     <forEach> ([_this](Magic_Variables#this) <select> 1);
     }];
@@ -92,9 +90,9 @@ Example 4:
     _agent <addEventHandler> ["PathCalculated",
     {
     {
-    <private> _marker [=](a___b) <createMarker> ["marker" [+](_) <str> [_forEachIndex](Magic_Variables#forEachIndex), [_x](Magic_Variables#x)];
+    <private> _marker [=](a___b) <createMarker> ["marker" [+](_) <str> [_forEachIndex](Magic_Variables#foreachindex), [_x](Magic_Variables#x)];
     _marker <setMarkerType> "mil_dot";
-    _marker <setMarkerText> <str> [_forEachIndex](Magic_Variables#forEachIndex);
+    _marker <setMarkerText> <str> [_forEachIndex](Magic_Variables#foreachindex);
     }
     <forEach> ([_this](Magic_Variables#this) <select> 1);
     }];

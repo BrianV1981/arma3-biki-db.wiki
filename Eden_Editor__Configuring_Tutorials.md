@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
 Eden Editor offers in-game tutorial system. By default, it contains tutorials for controlling various editor features.
 
 Modders can add new tutorials and categories to describe their custom features. Whenever new tutorial is added, icon in top right will show red notification for player.
 
-[![3den tutorial.gif](/wikidata/images/b/b3/3den_tutorial.gif)](offline_stub)
+[![3den tutorial.gif](_wikidata_images_b_b3_3den_tutorial.gif)](offline_stub)
 
 ## Config
 

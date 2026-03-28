@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ambient Civilian Vehicles](index "Ambient Civilian Vehicles"))  
 
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
@@ -33,7 +31,7 @@ Set variables to BIS_silvie_mainScope with desired values:
 
 * **townlist = <array>;** - list of places where vehicles will be spawned. Can be location logic (created by [BIS_fnc_locations](BIS_fnc_locations "BIS fnc locations")), array in format [center,distance] or trigger.
 
-:   :   Example: [this](Magic_Variables#this_2) <setVariable> ["townlist", [bis_loc_acityc_mogilevka, [<position> [this](Magic_Variables#this_2), 3000], trigger1]];
+:   :   Example: [this](Magic_Variables#this-2) <setVariable> ["townlist", [bis_loc_acityc_mogilevka, [<position> [this](Magic_Variables#this-2), 3000], trigger1]];
     :   Default value: Whole island.
 
 * **blackList = <array>;** - object classes which will be excluded from list of building around which cars are generated.

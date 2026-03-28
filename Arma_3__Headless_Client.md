@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
 * Headless Client is used to offload AI calculations from the server instance
@@ -29,8 +27,8 @@ Headless Clients are rather similar to players:
 * The [Array](Array "Array") returned by the [allPlayers](allPlayers "allPlayers") command also contains Headless Clients.
 * The [player](player "player") command returns the Headless Client Entity on the Headless Client's machine.
 * Using [isPlayer](isPlayer "isPlayer") with a Headless Client Entity returns [true](true "true") if a Headless Client is connected to the corresponding slot.
-* Headless Clients execute [init.sqf](Event_Scripts#init.sqf "Event Scripts") and [initPlayerLocal.sqf](Event_Scripts#initPlayerLocal.sqf "Event Scripts").
-* Headless Clients trigger [initPlayerServer.sqf](Event_Scripts#initPlayerServer.sqf "Event Scripts").
+* Headless Clients execute [init.sqf](Event_Scripts#initsqf-event-scripts) and [initPlayerLocal.sqf](Event_Scripts#initplayerlocalsqf-event-scripts).
+* Headless Clients trigger [initPlayerServer.sqf](Event_Scripts#initplayerserversqf-event-scripts).
 
 ## Spawning the AI
 
@@ -44,7 +42,7 @@ Headless Clients are rather similar to players:
    Execute the script at mission start
 
    * This method will make your mission spawn the AI **only if** a Headless Client is present. However it is the most simple to set up.
-   1. Add the following to the beginning of [init.sqf](Event_Scripts#init.sqf "Event Scripts"):
+   1. Add the following to the beginning of [init.sqf](Event_Scripts#initsqf-event-scripts):
 
       <if> ([!](__a)<hasInterface> [&&](a____b) [!](__a)<isServer>) <then>
       {

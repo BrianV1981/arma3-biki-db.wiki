@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Key Frame Animation](index "Arma 3 Key Frame Animation"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
 
-[![A3 KeyFrameAnimation Overview.gif](/wikidata/images/5/5b/A3_KeyFrameAnimation_Overview.gif)](offline_stub)
+[![A3 KeyFrameAnimation Overview.gif](_wikidata_images_5_5b_A3_KeyFrameAnimation_Overview.gif)](offline_stub)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
 
 **Key Frame Animation** is an animation system introduced in Arma 3 v1.78 with real time preview with **3DEN** integration.
 A **Key Frame** is a location on a timeline which marks the beginning or end of a transition.
@@ -72,7 +70,7 @@ For the 3DEN Keyframe Animation tutorial we will animate a UAV on a spline.
 * On the asset list, select Modules (F5) and select category Modules
 * Search for **Keyframe Animation** category, where all the related modules used to make up animations in 3DEN can be found
 
-[![A3 KeyFrameAnimation tutorial3den setupObjects.jpg](/wikidata/images/thumb/a/ae/A3_KeyFrameAnimation_tutorial3den_setupObjects.jpg/240px-A3_KeyFrameAnimation_tutorial3den_setupObjects.jpg)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den setupObjects.jpg](_wikidata_images_thumb_a_ae_A3_KeyFrameAnimation_tutorial3den_setupObjects.jpg_240px-A3_KeyFrameAnimation_tutorial3den_setupObjects.jpg)](offline_stub)
 
 ### Placing the Timeline
 
@@ -84,7 +82,7 @@ For the 3DEN Keyframe Animation tutorial we will animate a UAV on a spline.
 
   <hint> "Timeline finished and is now looping";
 
-[![A3 KeyFrameAnimation tutorial3den timeline1.jpg](/wikidata/images/thumb/d/d3/A3_KeyFrameAnimation_tutorial3den_timeline1.jpg/240px-A3_KeyFrameAnimation_tutorial3den_timeline1.jpg)](offline_stub)[![A3 KeyFrameAnimation tutorial3den timeline2.jpg](/wikidata/images/thumb/8/88/A3_KeyFrameAnimation_tutorial3den_timeline2.jpg/240px-A3_KeyFrameAnimation_tutorial3den_timeline2.jpg)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den timeline1.jpg](_wikidata_images_thumb_d_d3_A3_KeyFrameAnimation_tutorial3den_timeline1.jpg_240px-A3_KeyFrameAnimation_tutorial3den_timeline1.jpg)](offline_stub)[![A3 KeyFrameAnimation tutorial3den timeline2.jpg](_wikidata_images_thumb_8_88_A3_KeyFrameAnimation_tutorial3den_timeline2.jpg_240px-A3_KeyFrameAnimation_tutorial3den_timeline2.jpg)](offline_stub)
 
 ### Placing the Curve
 
@@ -92,28 +90,28 @@ For the 3DEN Keyframe Animation tutorial we will animate a UAV on a spline.
 * Right click on the newly created **Rich Curve** and synchronize it with the **Timeline**
 * Set the **Orientation Mode** to Animation - This will make the orientation of the animated objects orientation follow the animation
 
-[![A3 KeyFrameAnimation tutorial3den curveSync.jpg](/wikidata/images/thumb/3/35/A3_KeyFrameAnimation_tutorial3den_curveSync.jpg/240px-A3_KeyFrameAnimation_tutorial3den_curveSync.jpg)](offline_stub)[![A3 KeyFrameAnimation tutorial3den curve1.jpg](/wikidata/images/thumb/1/12/A3_KeyFrameAnimation_tutorial3den_curve1.jpg/240px-A3_KeyFrameAnimation_tutorial3den_curve1.jpg)](offline_stub)[![A3 KeyFrameAnimation tutorial3den curve2.jpg](/wikidata/images/thumb/a/ad/A3_KeyFrameAnimation_tutorial3den_curve2.jpg/240px-A3_KeyFrameAnimation_tutorial3den_curve2.jpg)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den curveSync.jpg](_wikidata_images_thumb_3_35_A3_KeyFrameAnimation_tutorial3den_curveSync.jpg_240px-A3_KeyFrameAnimation_tutorial3den_curveSync.jpg)](offline_stub)[![A3 KeyFrameAnimation tutorial3den curve1.jpg](_wikidata_images_thumb_1_12_A3_KeyFrameAnimation_tutorial3den_curve1.jpg_240px-A3_KeyFrameAnimation_tutorial3den_curve1.jpg)](offline_stub)[![A3 KeyFrameAnimation tutorial3den curve2.jpg](_wikidata_images_thumb_a_ad_A3_KeyFrameAnimation_tutorial3den_curve2.jpg_240px-A3_KeyFrameAnimation_tutorial3den_curve2.jpg)](offline_stub)
 
 ### Placing the start and end keys
 
 * Place two **Rich Curve Key**s
 * Select and then right click on the newly created **Rich Curve Key**s and synchronize them with the **Rich Curve**
 
-[![A3 KeyFrameAnimation tutorial3den KeysSync.jpg](/wikidata/images/thumb/3/31/A3_KeyFrameAnimation_tutorial3den_KeysSync.jpg/240px-A3_KeyFrameAnimation_tutorial3den_KeysSync.jpg)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den KeysSync.jpg](_wikidata_images_thumb_3_31_A3_KeyFrameAnimation_tutorial3den_KeysSync.jpg_240px-A3_KeyFrameAnimation_tutorial3den_KeysSync.jpg)](offline_stub)
 
 ### First Key Setup
 
 * Open the attributes of one of the placed keys, we will consider this one the first and so it is the start of our animation
 * All the settings' default values can be left for now
 
-[![A3 KeyFrameAnimation tutorial3den FirstKey.jpg](/wikidata/images/thumb/7/74/A3_KeyFrameAnimation_tutorial3den_FirstKey.jpg/240px-A3_KeyFrameAnimation_tutorial3den_FirstKey.jpg)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den FirstKey.jpg](_wikidata_images_thumb_7_74_A3_KeyFrameAnimation_tutorial3den_FirstKey.jpg_240px-A3_KeyFrameAnimation_tutorial3den_FirstKey.jpg)](offline_stub)
 
 ### Last Key Setup
 
 * Open the attributes of the other key, this will be the final point in our animation
 * Set the **Time** property to **10**, this means our animation will be in total 10 seconds long, since our first key starts at 0 and our last key is at 10
 
-[![A3 KeyFrameAnimation tutorial3den LastKey.jpg](/wikidata/images/thumb/8/86/A3_KeyFrameAnimation_tutorial3den_LastKey.jpg/240px-A3_KeyFrameAnimation_tutorial3den_LastKey.jpg)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den LastKey.jpg](_wikidata_images_thumb_8_86_A3_KeyFrameAnimation_tutorial3den_LastKey.jpg_240px-A3_KeyFrameAnimation_tutorial3den_LastKey.jpg)](offline_stub)
 
 ### First Animation
 
@@ -126,7 +124,7 @@ For the 3DEN Keyframe Animation tutorial we will animate a UAV on a spline.
 
 In order for things to be drawn, at least one object part of the animation needs to be selected in 3DEN.
 
-[![A3 KeyFrameAnimation tutorial3den anim1.gif](/wikidata/images/a/a9/A3_KeyFrameAnimation_tutorial3den_anim1.gif)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den anim1.gif](_wikidata_images_a_a9_A3_KeyFrameAnimation_tutorial3den_anim1.gif)](offline_stub)
 
 ### Adding an Animated Object
 
@@ -136,7 +134,7 @@ In order for things to be drawn, at least one object part of the animation needs
 * If an object that is part of the animation is selected, the UAV should start being animated along the first animation
 * Feel free to move the keys around and get a sense of the real-time editing features
 
-[![A3 KeyFrameAnimation tutorial3den anim2.gif](/wikidata/images/b/bc/A3_KeyFrameAnimation_tutorial3den_anim2.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim3.gif](/wikidata/images/d/d7/A3_KeyFrameAnimation_tutorial3den_anim3.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim4.gif](/wikidata/images/0/0a/A3_KeyFrameAnimation_tutorial3den_anim4.gif)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den anim2.gif](_wikidata_images_b_bc_A3_KeyFrameAnimation_tutorial3den_anim2.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim3.gif](_wikidata_images_d_d7_A3_KeyFrameAnimation_tutorial3den_anim3.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim4.gif](_wikidata_images_0_0a_A3_KeyFrameAnimation_tutorial3den_anim4.gif)](offline_stub)
 
 ### Turning the animation into a spline (Bezier Cubic)
 
@@ -144,7 +142,7 @@ In order for things to be drawn, at least one object part of the animation needs
 * Set the **Interpolation Mode** to *Cubic*
 * Now the animation will have non linear (Bezier Cubic in this case) interpolation and control points can be added to control the Bezier Cubic tangents
 
-[![A3 KeyFrameAnimation tutorial3den anim5.gif](/wikidata/images/0/0f/A3_KeyFrameAnimation_tutorial3den_anim5.gif)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den anim5.gif](_wikidata_images_0_0f_A3_KeyFrameAnimation_tutorial3den_anim5.gif)](offline_stub)
 
 ### Adding Control Points to manipulate Tangents
 
@@ -154,7 +152,7 @@ In order for things to be drawn, at least one object part of the animation needs
 * The other **Control Point** should be synchronised with the second **Key**, open its **Attributes** and set the **Tangent Type** to **Arrive** (which should be set by default)
 * At this point, it is noticeable that the spline tangents being affected, try to move the control points around and modify the spline
 
-[![A3 KeyFrameAnimation tutorial3den anim6.gif](/wikidata/images/6/6f/A3_KeyFrameAnimation_tutorial3den_anim6.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim7.gif](/wikidata/images/4/4a/A3_KeyFrameAnimation_tutorial3den_anim7.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim8.gif](/wikidata/images/5/5e/A3_KeyFrameAnimation_tutorial3den_anim8.gif)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den anim6.gif](_wikidata_images_6_6f_A3_KeyFrameAnimation_tutorial3den_anim6.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim7.gif](_wikidata_images_4_4a_A3_KeyFrameAnimation_tutorial3den_anim7.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim8.gif](_wikidata_images_5_5e_A3_KeyFrameAnimation_tutorial3den_anim8.gif)](offline_stub)
 
 ### Understanding 3DEN controls
 
@@ -168,7 +166,7 @@ When working on an Animation in 3DEN there are a few specific controls:
 
 For Keyframe Animation controls to work, one or more animation must be highlighted in 3DEN; selecting an object that is part of the animation (Timeline, Curve, Key or Control Point) does that.
 
-[![A3 KeyFrameAnimation tutorial3den anim9.gif](/wikidata/images/9/95/A3_KeyFrameAnimation_tutorial3den_anim9.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim10.gif](/wikidata/images/5/54/A3_KeyFrameAnimation_tutorial3den_anim10.gif)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den anim9.gif](_wikidata_images_9_95_A3_KeyFrameAnimation_tutorial3den_anim9.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim10.gif](_wikidata_images_5_54_A3_KeyFrameAnimation_tutorial3den_anim10.gif)](offline_stub)
 
 ### Adding a Key onto the Animation
 
@@ -183,7 +181,7 @@ The created **Keys** using this method are set to **Cubic** and **Control Points
 
 For Keyframe Animation controls to work, one or more animation must be highlighted in 3DEN; selecting an object that is part of the animation (Timeline, Curve, Key or Control Point) does that.
 
-[![A3 KeyFrameAnimation tutorial3den anim11.gif](/wikidata/images/8/8c/A3_KeyFrameAnimation_tutorial3den_anim11.gif)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den anim11.gif](_wikidata_images_8_8c_A3_KeyFrameAnimation_tutorial3den_anim11.gif)](offline_stub)
 
 ### Lockable Control Points (Bezier Cubic)
 
@@ -191,7 +189,7 @@ When control points are locked it is possible to have mathematically accurate an
 
 * To set the **Control Points Lock State** just open the **Key** attributes (to which control points are synchronized) and toggle the option **Lock Control Points**
 
-[![A3 KeyFrameAnimation tutorial3den anim12.gif](/wikidata/images/c/c4/A3_KeyFrameAnimation_tutorial3den_anim12.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim13.gif](/wikidata/images/1/1e/A3_KeyFrameAnimation_tutorial3den_anim13.gif)](offline_stub)
+[![A3 KeyFrameAnimation tutorial3den anim12.gif](_wikidata_images_c_c4_A3_KeyFrameAnimation_tutorial3den_anim12.gif)](offline_stub)[![A3 KeyFrameAnimation tutorial3den anim13.gif](_wikidata_images_1_1e_A3_KeyFrameAnimation_tutorial3den_anim13.gif)](offline_stub)
 
 ⓘ
 

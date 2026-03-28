@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # Step-By-Step Instructions
 
 1. Make sure to have downloaded the latest Wargames MOD version by checking the link in the [Download](Wargames_Help_Site_Download "Wargames:Help Site:Download") section.

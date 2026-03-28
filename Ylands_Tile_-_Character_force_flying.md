@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character force flying](index "Ylands Tile - Character force flying"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Force Flying(Character, Flying)
 
-[![YlandsTile-315.png](/wikidata/images/1/11/YlandsTile-315.png)](offline_stub)
+[![YlandsTile-315.png](_wikidata_images_1_11_YlandsTile-315.png)](offline_stub)
 
 ```
 forceFlying(flying: boolean): void;

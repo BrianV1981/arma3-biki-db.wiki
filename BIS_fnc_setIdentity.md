@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,8 +11,8 @@ Description:
 
     ⓘ
 
-    * When executed on server, the identity will be [JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") compatible.
-    * Before [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92"), this function was [SEServer](Multiplayer_Scripting#Locality "Multiplayer Scripting").
+    * When executed on server, the identity will be [JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) compatible.
+    * Before [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92"), this function was [SEServer](Multiplayer_Scripting#locality-multiplayer-scripting).
 
 Execution:
 :   [call](call "call")
@@ -29,15 +27,15 @@ Syntax:
 
 Parameters:
 :   object: [Object](Object "Object")
-:   face: [String](String "String") - (Optional, default "") face from [CfgFaces](Arma_3__CfgIdentities#Faces "Arma 3: CfgIdentities")
-:   speaker: [String](String "String") - (Optional, default "") speaker from [CfgVoice](Arma_3__CfgIdentities#Speakers "Arma 3: CfgIdentities")
+:   face: [String](String "String") - (Optional, default "") face from [CfgFaces](Arma_3__CfgIdentities#faces-arma-3-cfgidentities)
+:   speaker: [String](String "String") - (Optional, default "") speaker from [CfgVoice](Arma_3__CfgIdentities#speakers-arma-3-cfgidentities)
 :   pitch: [String](String "String") - (Optional, default -1) speaker pitch (1 is normal pitch, 2 = chipmunk, 0.5 = Darth Vader, etc)
 :   callsign: [String](String "String") - (Optional, default "") callsign
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
 :   name: [String](String "String") - (Optional, default "") unit name
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
 :   glasses: [String](String "String") - (Optional, default [nil](nil "nil")) glasses from [CfgGlasses](Arma_3__CfgGlasses "Arma 3: CfgGlasses") - use "" to remove glasses
 
 Return Value:

@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Sets material of object selection. The selection number is defined through the [hiddenselection](CfgVehicles_Config_Reference#hiddenSelections "CfgVehicles Config Reference")[] = {} array in the vehicle's config (starting with 0).
+:   Sets material of object selection. The selection number is defined through the [hiddenselection](CfgVehicles_Config_Reference#hiddenselections-cfgvehicles-config-reference)[] = {} array in the vehicle's config (starting with 0).
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")

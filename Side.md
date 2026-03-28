@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Data Types](offline_stub "Category:Data Types")
 
 | [Id](BIS_fnc_sideID "BIS fnc sideID") | Side | Description | Commands | Can [createCenter](createCenter "createCenter") | [String](str "str") version | Present in | | | | | | |

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -42,7 +40,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   [Arma 3: Diagnostics Exe](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe") [Performance Profiling](Performance_Profiling "Performance Profiling") [Arma 3: Cheats](Arma_3__Cheats "Arma 3: Cheats") [Admin chat commands](Multiplayer_Server_Commands#Performance_Profiling "Multiplayer Server Commands") [diag_captureFrameToFile](diag_captureFrameToFile "diag captureFrameToFile") [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") [diag_logSlowFrame](diag_logSlowFrame "diag logSlowFrame") [logEntities](logEntities "logEntities") [exportJIPMessages](exportJIPMessages "exportJIPMessages")
+:   [Arma 3: Diagnostics Exe](Arma_3__Diagnostics_Exe "Arma 3: Diagnostics Exe") [Performance Profiling](Performance_Profiling "Performance Profiling") [Arma 3: Cheats](Arma_3__Cheats "Arma 3: Cheats") [Admin chat commands](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands) [diag_captureFrameToFile](diag_captureFrameToFile "diag captureFrameToFile") [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") [diag_logSlowFrame](diag_logSlowFrame "diag logSlowFrame") [logEntities](logEntities "logEntities") [exportJIPMessages](exportJIPMessages "exportJIPMessages")
 
 ### Notes
 

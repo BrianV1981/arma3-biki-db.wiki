@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Community Websites](offline_stub "Category:ArmA: Armed Assault: Community Websites")
 
 ## Staff & Contact

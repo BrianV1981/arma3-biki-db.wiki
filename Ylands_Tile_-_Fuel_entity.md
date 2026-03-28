@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Fuel entity](index "Ylands Tile - Fuel entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

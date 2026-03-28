@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ### Basic information
 
 Author:
@@ -25,6 +23,6 @@ Licensing:
 
 See also:
 :   [Oxygen Keyboard Shortcuts](Oxygen_Keyboard_Shortcuts "Oxygen Keyboard Shortcuts")
-    [Model File Formats](BIS_File_Formats#3D_Model_File_Formats "BIS File Formats")
+    [Model File Formats](BIS_File_Formats#3d-model-file-formats-bis-file-formats)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Oxygen_Light&oldid=201500>"

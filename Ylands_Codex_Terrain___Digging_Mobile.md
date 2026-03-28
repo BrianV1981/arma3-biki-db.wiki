@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Terrain & Digging Mobile](index "Ylands Codex Terrain & Digging Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

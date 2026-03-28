@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Eat Event](index "Ylands Tile - On Eat Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Eat
 
-[![YlandsTile-398.png](/wikidata/images/4/46/YlandsTile-398.png)](offline_stub)
+[![YlandsTile-398.png](_wikidata_images_4_46_YlandsTile-398.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when a **player** eats.
 
 ## On Eat
 
-[![YlandsTile-399.png](/wikidata/images/1/1a/YlandsTile-399.png)](offline_stub)
+[![YlandsTile-399.png](_wikidata_images_1_1a_YlandsTile-399.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")
 
 ## Common
@@ -10,9 +8,9 @@ Categories: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehic
 
 Defines simulation type of the vehicle. PhysX simulation ends with letter "x". Can be:
 
-* **carx**   for [PhysX cars](#CarX_specifics)
-* **tankx** for [PhysX tanks](#TankX_specifics)
-* **shipx** for [PhysX boats](#ShipX_specifics)
+* **carx**   for [PhysX cars](#carx-specifics)
+* **tankx** for [PhysX tanks](#tankx-specifics)
+* **shipx** for [PhysX boats](#shipx-specifics)
 
 #### thrustDelay
 
@@ -29,7 +27,7 @@ thrustDelay = 0.5;
 
 #### accelAidForceCoef
 
-**accelAidForceCoef** is an artificial aid force applied to a vehicle when accelerating. Goes from x1 when standing still to x0 at a speed defined in [accelAidForceSpd](#accelAidForceSpd). Ideally a vehicle should be configured with this property set to zero and it should only be used for final fine-tuning.
+**accelAidForceCoef** is an artificial aid force applied to a vehicle when accelerating. Goes from x1 when standing still to x0 at a speed defined in [accelAidForceSpd](#accelaidforcespd). Ideally a vehicle should be configured with this property set to zero and it should only be used for final fine-tuning.
 
 * *<Type>: float*
 * *<Range>: >= 0*
@@ -41,7 +39,7 @@ accelAidForceCoef = 3.0;
 
 #### accelAidForceSpd
 
-This is a minimum speed in **m/s** when [accelAidForceCoef](#accelAidForceCoef) becomes zero and is no longer applied.
+This is a minimum speed in **m/s** when [accelAidForceCoef](#accelaidforcecoef) becomes zero and is no longer applied.
 
 * *<Type>: float*
 * *<Range>: >= 0*
@@ -53,7 +51,7 @@ accelAidForceSpd = 5.0;
 
 #### accelAidForceYOffset
 
-This is a vertical offset from the vehicle's center of mass where the [accelAidForceCoef](#accelAidForceCoef) will be applied. Used to accent the vehicle's weight shifting during an acceleration.
+This is a vertical offset from the vehicle's center of mass where the [accelAidForceCoef](#accelaidforcecoef) will be applied. Used to accent the vehicle's weight shifting during an acceleration.
 
 * *<Type>: float*
 * *<Range>: >= 0*
@@ -78,7 +76,7 @@ maxSpeed = 100;
 
 #### normalSpeedForwardCoef
 
-Coefficients of [maxSpeed](#maxSpeed) that are used to limit the actual maximum speed depending on which - "Car Forward", "Car Slow Forward" or "Car Fast Forward" - action is used. "Car Fast Forward" uses directly the maxSpeed value.
+Coefficients of [maxSpeed](#maxspeed) that are used to limit the actual maximum speed depending on which - "Car Forward", "Car Slow Forward" or "Car Fast Forward" - action is used. "Car Fast Forward" uses directly the maxSpeed value.
 
 * **slowSpeedForwardCoef** is set to 0.3 by default
 * **normalSpeedForwardCoef** is set to 0.85 by default
@@ -250,7 +248,7 @@ clutchStrength = 10.0;
 #### latency
 
 This is the minimum time (in **seconds**) that must pass between each gear change that is initiated by the autobox.
-This should be set to value higher than [switchTime](#switchTime).
+This should be set to value higher than [switchTime](#switchtime).
 Setting this time too low makes some issues with changing gears - the car then slows down a lot.
 
 * *<Type>: float*
@@ -279,7 +277,7 @@ switchTime = 0.5;
 
 #### changeGearType
 
-Defines which changeGear condition type is used for the automatic gearbox. If set to "rpmratio" the gears will be switched based on RPM ratio max/min pairs defined in [changeGearOmegaRatios](#changeGearOmegaRatios). If set to "effective" the gears will be switched based on engine torque ratios defined in [changeGearMinEffectivity](#changeGearMinEffectivity).
+Defines which changeGear condition type is used for the automatic gearbox. If set to "rpmratio" the gears will be switched based on RPM ratio max/min pairs defined in [changeGearOmegaRatios](#changegearomegaratios). If set to "effective" the gears will be switched based on engine torque ratios defined in [changeGearMinEffectivity](#changegearmineffectivity).
 
 * *<Type>: string*
 * *<Range>: ["rpmatio","effective"]*
@@ -291,7 +289,7 @@ changeGearType = "rpmratio";
 
 #### changeGearMinEffectivity
 
-Value of minimal gear effectivity to hold current gear. If there is better gear and effectivity is below this value then change gear. Used when [changeGearType](#changeGearMinEffectivity) is set to "effective".
+Value of minimal gear effectivity to hold current gear. If there is better gear and effectivity is below this value then change gear. Used when [changeGearType](#changegearmineffectivity) is set to "effective".
 
 * *<Type>: Array[i] where i = number of gears*
 * *<Range>: 0..1*
@@ -303,7 +301,7 @@ changeGearMinEffectivity[] = { 0.95, 0.15, 0.95, 0.95, 0.95, 0.95, 0.95 };
 
 #### changeGearOmegaRatios
 
-Pairs of maximum and minimum engine RPM to hold the current gear. Used when [changeGearType](#changeGearMinEffectivity) is set to "rpmratio".
+Pairs of maximum and minimum engine RPM to hold the current gear. Used when [changeGearType](#changegearmineffectivity) is set to "rpmratio".
 
 * *<Type>: Array[i] where i = number of gears * 2*
 * *<Range>: 0..1*
@@ -570,7 +568,7 @@ dampingRateDestroyed = 1000.0;
 
 This is the value of the torque applied to the wheel when the brakes are maximally applied.
 Higher torques will lock the wheel quicker when braking, while lower torques will take longer to lock the wheel.
-This value is strongly related to the wheel [MOI](#MOI) because the MOI determines how quickly the wheel will react to applied torques.
+This value is strongly related to the wheel [MOI](#moi) because the MOI determines how quickly the wheel will react to applied torques.
 
 A value of around 1500 is a good starting point for a vanilla wheel but a google search will reveal typical braking torques.
 One difficulty is that these are often expressed by manufacturers as braking horsepower or in "pounds inches".
@@ -600,7 +598,7 @@ maxHandBrakeTorque = 0;
 
 #### tireForceAppPointOffset
 
-This is almost the same as the [suspension force app point](#suspForceAppPointOffset) except for the lateral and longitudinal forces that develop on the tire.
+This is almost the same as the [suspension force app point](#suspforceapppointoffset) except for the lateral and longitudinal forces that develop on the tire.
 
 A good starting point is to duplicate the suspension force application point.
 Only for really detailed editing is it advised to start tweaking the tire force app offset independently of the suspension force app offset.
@@ -707,7 +705,7 @@ This ratio is simply the spring period divided by the timestep:
 alpha = sqrt(sprungMass / springStrength) / timestep
 ```
 
-where sqrt([sprungMass](#sprungMass) / **springStrength**) is the period of the spring.
+where sqrt([sprungMass](#sprungmass) / **springStrength**) is the period of the spring.
 An alpha value of 1.0 means that the chosen timestep and spring properties only allow a single sample of the spring during each oscillation.
 As described above, this is almost guaranteed to produce unstable behavior.
 In fact, the argument presented so far suggests **a value of alpha significantly greater than 1.0 is essential to produce a smooth simulation**.
@@ -767,7 +765,7 @@ It is difficult to put an exact figure on this but somewhere between 0.8 and 1.2
 
 * *<Type>: float*
 * *<Range>: >= 0*
-* *<Default>: 0.4 * 2 * sqrt([springStrength](#springStrength) * [sprungMass](#sprungMass))*
+* *<Default>: 0.4 * 2 * sqrt([springStrength](#springstrength) * [sprungMass](#sprungmass))*
 
 ```
 springDamperRate = 8264;
@@ -959,12 +957,12 @@ We may want to roll the car at certain situations (full van taking a sharp handb
 #### antiRollbarSpeedMax
 
 **antiRollbarSpeedMin** and **antiRollbarSpeedMax** are limits of applied force coefficient.
-Coefficient is 0 at speeds lower than **antiRollbarSpeedMin**, interpolates to [antiRollbarForceCoef](#antiRollbarForceCoef) at [antiRollbarSpeedMax](#antiRollbarSpeedMax) and is set to [antiRollbarForceCoef](#antiRollbarForceCoef) for any higher speeds.
+Coefficient is 0 at speeds lower than **antiRollbarSpeedMin**, interpolates to [antiRollbarForceCoef](#antirollbarforcecoef) at [antiRollbarSpeedMax](#antirollbarspeedmax) and is set to [antiRollbarForceCoef](#antirollbarforcecoef) for any higher speeds.
 This allows cars to drive on steep slopes using their radial speed, falling off the hill once they stop and rolling over at too high speeds (where coefficient doesn't grow and force is limited by the limit).
 
 #### terrainCoef
 
-Sets the importance of [surfaceFriction](CfgSurfaces_Config_Reference#surfaceFriction "CfgSurfaces Config Reference") on limiting the vehicle maximum speed on various surfaces. The bigger the value to slower the vehicle will be able to go over rough surfaces.
+Sets the importance of [surfaceFriction](CfgSurfaces_Config_Reference#surfacefriction-cfgsurfaces-config-reference) on limiting the vehicle maximum speed on various surfaces. The bigger the value to slower the vehicle will be able to go over rough surfaces.
 
 * *<Type>: float*
 * *<Range>: >= 0*
@@ -988,14 +986,14 @@ turnCoef = 3.0;
 
 ## TankX specifics
 
-Main differences from [CarX](#CarX_specifics):
+Main differences from [CarX](#carx-specifics):
 
 * More wheels to be set up
 * Few additional params used
 * Less complicated Center of Mass tweaking
-* Vehicle config parameter: **[tankTurnForce](#tankTurnForce)**
-* Importance of wheel config parameters: **[MOI](#MOI)**, **[dampingRate](#dampingRate)**, **[dampingRateInAir](#dampingRateInAir)**
-* **[boneName](#boneName)** = "<string>" in Wheel classes needs to be the damper bone in model.cfg (instead of the visual wheel bone for CarX)
+* Vehicle config parameter: **[tankTurnForce](#tankturnforce)**
+* Importance of wheel config parameters: **[MOI](#moi)**, **[dampingRate](#dampingrate)**, **[dampingRateInAir](#dampingrateinair)**
+* **[boneName](#bonename)** = "<string>" in Wheel classes needs to be the damper bone in model.cfg (instead of the visual wheel bone for CarX)
 
 #### tankTurnForce
 
@@ -1010,7 +1008,7 @@ tankTurnForce = 0.66e6; // start from 11x vehicle mass in kg and tweak until fin
 
 #### tankTurnForceAngMinSpd
 
-Angular speed (in **rad/s**) where [tankTurnForce](#tankTurnForce) starts fading to 0 @ [tankTurnForceAngSpd](#tankTurnForceAngSpd)
+Angular speed (in **rad/s**) where [tankTurnForce](#tankturnforce) starts fading to 0 @ [tankTurnForceAngSpd](#tankturnforceangspd)
 
 * *<Type>: float*
 * *<Range>: >= 0*
@@ -1022,7 +1020,7 @@ tankTurnForceAngMinSpd = 3.0;
 
 #### tankTurnForceAngSpd
 
-An angular speed (in **rad/s**) where [tankTurnForce](#tankTurnForce) becomes 0
+An angular speed (in **rad/s**) where [tankTurnForce](#tankturnforce) becomes 0
 
 * *<Type>: float*
 * *<Range>: >= 0*

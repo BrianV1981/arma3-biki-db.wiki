@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Item Added-Removed To Inventory](index "Ylands Tile - On Item Added-Removed To Inventory"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

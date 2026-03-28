@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Dragonian](offline_stub "User:Dragonian")(Redirected from [Dragonian's Sandbox](index "Dragonian's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

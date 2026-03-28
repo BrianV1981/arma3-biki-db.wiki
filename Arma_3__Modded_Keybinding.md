@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 As of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06"), mods are able to define keys that can be bound by the user in the keybindings.
@@ -148,7 +146,7 @@ class CfgDefaultKeysPresets
 
 ⚠
 
-If the key code is large enough, for example 0x1D130023 (`Ctrl` + `H`), then adding values may lead to a wrong result due to rounding errors (see [Number - Floating-point Precision](Number#Floating-point_Precision "Number")).
+If the key code is large enough, for example 0x1D130023 (`Ctrl` + `H`), then adding values may lead to a wrong result due to rounding errors (see [Number - Floating-point Precision](Number#floating-point-precision-number)).
 As such, it is recommended to do the calculation manually and use that value instead.
 
 ### Adding a keybind to the keybind options dialog
@@ -192,7 +190,7 @@ class UserActionsConflictGroups
 
 <addUserActionEventHandler> ["ReloadMagazine", "Activate", {
 <systemChat> "Reloading!";
-<removeUserActionEventHandler> ["ReloadMagazine", "Activate", [_thisEventHandler](Magic_Variables#thisEventHandler)];
+<removeUserActionEventHandler> ["ReloadMagazine", "Activate", [_thisEventHandler](Magic_Variables#thiseventhandler)];
 }];
 
 The persistence of these EHs is the same as that of [Mission Event Handlers](Arma_3__Mission_Event_Handlers "Arma 3: Mission Event Handlers") - they are scoped per mission and get removed when the mission ends.

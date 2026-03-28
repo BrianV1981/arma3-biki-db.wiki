@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Is mobile game server](index "Ylands Tile - Is mobile game server"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

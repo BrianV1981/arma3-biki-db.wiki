@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array last index of](index "Ylands Tile - Array last index of"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Last Index Of(Array, Object)
 
-[![YlandsTile-520.png](/wikidata/images/1/19/YlandsTile-520.png)](offline_stub)
+[![YlandsTile-520.png](_wikidata_images_1_19_YlandsTile-520.png)](offline_stub)
 
 ```
 lastIndexOf(object: T): number;

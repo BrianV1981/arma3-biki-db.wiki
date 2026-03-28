@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
 
 Arma 3 has a fully working implementation of [named pipe](https://en.wikipedia.org/wiki/Named_pipe) which allows developers to pass several predefined commands to Arma process. The pipe is created only if the command line contains **-command=** param which defines the name for the pipe. Works for client and hosting client.

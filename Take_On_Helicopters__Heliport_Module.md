@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters: Editor Modules](offline_stub "Category:Take On Helicopters: Editor Modules")
 
 Heliport Module creates heliport composition as seen in [Take On Helicopters](Take_On_Helicopters "Take On Helicopters") campaign, including helicopters player purchased and all their components and damage status.

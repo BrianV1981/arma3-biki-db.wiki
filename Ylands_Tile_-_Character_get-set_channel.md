@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character get-set channel](index "Ylands Tile - Character get-set channel"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Active Voice Chat Channel(Player, Value)
 
-[![YlandsTile-1100.png](/wikidata/images/8/87/YlandsTile-1100.png)](offline_stub)
+[![YlandsTile-1100.png](_wikidata_images_8_87_YlandsTile-1100.png)](offline_stub)
 
 ```
 static enable(player: YCharacter, value: YLogic): void;

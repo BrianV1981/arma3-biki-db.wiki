@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Functions Library (Take On Helicopters)](index "Functions Library (Take On Helicopters)"))  
 
 Categories: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")[Functions Library](offline_stub "Category:Functions Library")
@@ -45,13 +43,13 @@ _fnc [=](a___b) [<params>] <spawn> (<uiNamespace> <getVariable> "functionName");
 
 ## In-Game Functions Viewer
 
-[![Take On Helicopters Functions Viewer.jpg](/wikidata/images/thumb/3/3c/Take_On_Helicopters_Functions_Viewer.jpg/300px-Take_On_Helicopters_Functions_Viewer.jpg)](offline_stub)
+[![Take On Helicopters Functions Viewer.jpg](_wikidata_images_thumb_3_3c_Take_On_Helicopters_Functions_Viewer.jpg_300px-Take_On_Helicopters_Functions_Viewer.jpg)](offline_stub)
 
 Use the following code to display function library anywhere in game:
 
 [] <call> <BIS_fnc_help>;
 
-In the 3D Editor, you can find the Function Viewer in the Tools category of the menustrip [![icon editor functions.png](/wikidata/images/thumb/d/d0/icon_editor_functions.png/20px-icon_editor_functions.png)](offline_stub)
+In the 3D Editor, you can find the Function Viewer in the Tools category of the menustrip [![icon editor functions.png](_wikidata_images_thumb_d_d0_icon_editor_functions.png_20px-icon_editor_functions.png)](offline_stub)
 
 Features:
 
@@ -157,7 +155,7 @@ System is adding header with basic meta data to all functions. Following local v
 
 * **_fnc_scriptName**: STRING - Function name (<tag>_fnc_<name>)
 * **_fnc_scriptNameParent**: STRING - Name of function from which current one was called (_fnc_scriptName used when not defined)
-* **_fnc_scriptMap**: ARRAY - List of all parent scripts (available only in debug mode 1 and higher, see [above](#Debug_Mode)).
+* **_fnc_scriptMap**: ARRAY - List of all parent scripts (available only in debug mode 1 and higher, see [above](#debug-mode)).
 
 ⚠
 

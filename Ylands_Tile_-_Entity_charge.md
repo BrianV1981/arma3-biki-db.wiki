@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity charge](index "Ylands Tile - Entity charge"))
 
-[![Ylands Tile - Entity charge.png](/wikidata/images/8/85/Ylands_Tile_-_Entity_charge.png)](offline_stub)
+[![Ylands Tile - Entity charge.png](_wikidata_images_8_85_Ylands_Tile_-_Entity_charge.png)](offline_stub)
 
 * Allows to get/set **current** total amount of charge of an entity
 
-[![Ylands Tile - Entity charge add.png](/wikidata/images/4/49/Ylands_Tile_-_Entity_charge_add.png)](offline_stub)
+[![Ylands Tile - Entity charge add.png](_wikidata_images_4_49_Ylands_Tile_-_Entity_charge_add.png)](offline_stub)
 
 * Allows to **increase** charge of target entity
 
-[![Ylands Tile - Entity charge remove.png](/wikidata/images/f/f4/Ylands_Tile_-_Entity_charge_remove.png)](offline_stub)
+[![Ylands Tile - Entity charge remove.png](_wikidata_images_f_f4_Ylands_Tile_-_Entity_charge_remove.png)](offline_stub)
 
 * Allows to **decrease** charge from target entity
 

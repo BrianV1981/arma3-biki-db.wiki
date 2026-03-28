@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Trigger zone](index "Ylands Tutorial - Trigger zone"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Hints & Tips](offline_stub "Category:Hints & Tips")
 
 [Dslyecxi](offline_stub "User:Dslyecxi") / [Shack Tactical](Shack_Tactical "Shack Tactical")

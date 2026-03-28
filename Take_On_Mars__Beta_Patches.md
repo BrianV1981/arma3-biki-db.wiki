@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Mars](offline_stub "Category:Take On Mars")
 
 | Changelog color key |

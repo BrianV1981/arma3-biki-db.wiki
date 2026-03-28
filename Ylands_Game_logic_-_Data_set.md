@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Data set](index "Ylands Game logic - Data set"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.4](offline_stub "Category:Ylands 1.4")
@@ -10,7 +8,7 @@ Data set allows to store spreadsheet data in a form of a game logic. Data can be
 
 # Properties
 
-[![](/wikidata/images/thumb/b/b6/Ylands-Editor-GL-Dataset-Properties.png/250px-Ylands-Editor-GL-Dataset-Properties.png)](offline_stub)
+[![](_wikidata_images_thumb_b_b6_Ylands-Editor-GL-Dataset-Properties.png_250px-Ylands-Editor-GL-Dataset-Properties.png)](offline_stub)
 
 Dataset properties after file import
 
@@ -38,11 +36,11 @@ You can choose from comma, semicolon or space, but make sure the data format ref
 
 Regardless of the intended use of the data, some rules apply in creating the .csv file. First row of the table is reserved for the column names and the first column of the table for the row names.
 
-[![Ylands-Editor-GL-DataSet-example.png](/wikidata/images/8/85/Ylands-Editor-GL-DataSet-example.png)](offline_stub)
+[![Ylands-Editor-GL-DataSet-example.png](_wikidata_images_8_85_Ylands-Editor-GL-DataSet-example.png)](offline_stub)
 
 To visualize the effect on the imported data, we can use the example DATA_SET.csv created by the star icon in the properties and compare it to how it is structured in a text editor or spreadsheet application. Note that related instructions now list these names in their Row and Column drop-down menus.
 
-[![Ylands-Editor-GL-DataSet-1strowcol.png](/wikidata/images/0/0c/Ylands-Editor-GL-DataSet-1strowcol.png)](offline_stub)
+[![Ylands-Editor-GL-DataSet-1strowcol.png](_wikidata_images_0_0c_Ylands-Editor-GL-DataSet-1strowcol.png)](offline_stub)
 
 # Related instructions
 

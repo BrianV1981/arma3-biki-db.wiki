@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 CfgIdentities](index "Arma 3 CfgIdentities"))  
 
 Category: [CfgIdentities](offline_stub "Category:CfgIdentities")
@@ -24,26 +22,26 @@ class CfgIdentities
 ```
 
 * **face**: [String](String "String") - defines the unit's face.
-  + This must be a value defined in [the Faces list](#Faces)
+  + This must be a value defined in [the Faces list](#faces)
   + See commands [face](face "face"), [setFace](setFace "setFace")
 * **glasses**: [String](String "String") - defines the unit's glasses/goggles.
-  + This must be a value defined in [the Glasses list](#Glasses)
+  + This must be a value defined in [the Glasses list](#glasses)
   + See commands [goggles](goggles "goggles"), [addGoggles](addGoggles "addGoggles"), [removeGoggles](removeGoggles "removeGoggles")
 * **name**: [String](String "String") - the unit's name.
   + Can be anything
 * **nameSound**: [String](String "String") - defines how the unit is called (instead of "**2**, take cover" it will be for example "**Adams**, take cover").
-  + This must be a value defined in [the NameSounds list](#NameSounds) ***or*** any valid word found in <configFile> [>>](config_greater_greater_name) "RadioProtocolENG" [>>](config_greater_greater_name) "Words"
+  + This must be a value defined in [the NameSounds list](#namesounds) ***or*** any valid word found in <configFile> [>>](config_greater_greater_name) "RadioProtocolENG" [>>](config_greater_greater_name) "Words"
   + See commands [nameSound](nameSound "nameSound"), [setNameSound](setNameSound "setNameSound")
 * **pitch**: [Number](Number "Number") - defines unit's voice pitch.
   + Must be a positive number, but can be anything over zero
   + See commands [pitch](pitch "pitch"), [setPitch](setPitch "setPitch")
 * **speaker**: [String](String "String") defines unit's voice actor.
-  + This must be a value defined in [the Speakers list](#Speakers)
+  + This must be a value defined in [the Speakers list](#speakers)
   + See commands [speaker](speaker "speaker"), [setSpeaker](setSpeaker "setSpeaker")
 
 ⓘ
 
-See also the [Description.ext - CfgIdentities](Description.ext#CfgIdentities "Description.ext") chapter.
+See also the [Description.ext - CfgIdentities](Description.ext#cfgidentities-descriptionext) chapter.
 
 ## Faces
 
@@ -242,7 +240,7 @@ An incorrect face name will revert man's face to Default.
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_CfgIdentities "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-cfgidentities-biki-export-scripts) page.
 
 ## Glasses
 

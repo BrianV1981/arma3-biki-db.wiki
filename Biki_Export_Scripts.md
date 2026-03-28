@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Maintenance](offline_stub "Category:Maintenance")
 
 This page contains all export scripts used to generate data on various pages on this wiki.
@@ -72,7 +70,7 @@ Show text
 ! Category
 ! Functions";
 { // Config
-<private> _indexConfig [=](a___b) [_forEachIndex](Magic_Variables#forEachIndex);
+<private> _indexConfig [=](a___b) [_forEachIndex](Magic_Variables#foreachindex);
 <private> _nameConfig [=](a___b) [_x](Magic_Variables#x) [#](a_hash_b) 0;
 { // Tags
 <private> _nameTAG [=](a___b) <configName> [_x](Magic_Variables#x);
@@ -125,7 +123,7 @@ _export [=](a___b) "{| class=""wikitable - sortable""
 _addon [=](a___b) [_x](Magic_Variables#x) <call> ENH_fnc_getConfigSourceAddon <params> [["_addonClass", ""]];
 <if> (_addonClass <isNotEqualTo> "") <then> { _addonClass [=](a___b) <format> ["{{Icon|%1|24}}", _addonClass] };
 _shadow [=](a___b) ["{{Icon|checked}}", "{{Icon|unchecked}}"] <select> (<getNumber> ([_x](Magic_Variables#x) [>>](config_greater_greater_name) "shadow"));
-_export [=](a___b) _export [+](_) <endl> [+](_) "| " [+](_) <str> ([_forEachIndex](Magic_Variables#forEachIndex) [+](_) 1) [+](_) "." [+](_) " || " [+](_) "{{hl|" [+](_) <configName> [_x](Magic_Variables#x) [+](_) "}}" [+](_) " || " [+](_) <getText> ([_x](Magic_Variables#x) [>>](config_greater_greater_name) "name") [+](_) " || " [+](_) "{{hl|" [+](_) <getText> ([_x](Magic_Variables#x) [>>](config_greater_greater_name) "icon") [+](_) "}}" [+](_) " || " [+](_) _shadow [+](_) " || " [+](_) <str> <getNumber> ([_x](Magic_Variables#x) [>>](config_greater_greater_name) "scope") [+](_) " || " [+](_) _addonClass [+](_) <endl> [+](_) "|-"
+_export [=](a___b) _export [+](_) <endl> [+](_) "| " [+](_) <str> ([_forEachIndex](Magic_Variables#foreachindex) [+](_) 1) [+](_) "." [+](_) " || " [+](_) "{{hl|" [+](_) <configName> [_x](Magic_Variables#x) [+](_) "}}" [+](_) " || " [+](_) <getText> ([_x](Magic_Variables#x) [>>](config_greater_greater_name) "name") [+](_) " || " [+](_) "{{hl|" [+](_) <getText> ([_x](Magic_Variables#x) [>>](config_greater_greater_name) "icon") [+](_) "}}" [+](_) " || " [+](_) _shadow [+](_) " || " [+](_) <str> <getNumber> ([_x](Magic_Variables#x) [>>](config_greater_greater_name) "scope") [+](_) " || " [+](_) _addonClass [+](_) <endl> [+](_) "|-"
 } <forEach> _classes;
 <copyToClipboard> ((_export <trim> ["|-", 2]) [+](_) "|}");
 
@@ -144,7 +142,7 @@ _startPos [=](a___b) _startPos <vectorAdd> [0, -1600, 0];
 };
 _marker [=](a___b) <createMarker> [<configName> [_x](Magic_Variables#x) , _startPos];
 _marker <setMarkerType> <configName> [_x](Magic_Variables#x);
-_marker <setMarkerText> <format> [" %1.", [_forEachIndex](Magic_Variables#forEachIndex) [+](_) 1];
+_marker <setMarkerText> <format> [" %1.", [_forEachIndex](Magic_Variables#foreachindex) [+](_) 1];
 _startPos [=](a___b) _startPos <vectorAdd> [3500, 0, 0];
 } <forEach> _classes;
 
@@ -230,7 +228,7 @@ _dlc [=](a___b) "Arma 3 Contact";
 _dlc [=](a___b) "[[Arma 3 Tac-Ops Mission Pack]]";
 };
 _cfgMusic <pushBack> "|-";
-_cfgMusic <pushBack> <format> ["| %1", [_forEachIndex](Magic_Variables#forEachIndex) [+](_) 1];
+_cfgMusic <pushBack> <format> ["| %1", [_forEachIndex](Magic_Variables#foreachindex) [+](_) 1];
 _cfgMusic <pushBack> <format> ["| %1", <if> (_name [==](a____b) "") <then> { "N/A" } <else> { _name }];
 _cfgMusic <pushBack> <format> ["| %1", <configName> [_x](Magic_Variables#x)];
 _cfgMusic <pushBack> <format> ["| %1", <if> (_duration [==](a____b) "00:00") <then> { "N/A" } <else> { _duration }];
@@ -954,7 +952,7 @@ _hitpoints <pushBackUnique> [_x](Magic_Variables#x);
 _hitpoints <sort> <true>;
 <private> _text [=](a___b) "{| class=""wikitable sortable""" [+](_) <endl> [+](_)"|-" [+](_) <endl> [+](_) "! No. !! Hit Point !! Name";
 {
-_text [=](a___b) _text [+](_) <endl> [+](_) "|-" [+](_) <endl> [+](_) "| " [+](_) <str> ([_forEachIndex](Magic_Variables#forEachIndex) [+](_) 1) [+](_) " || " [+](_) [_x](Magic_Variables#x) [+](_) " || " [+](_) <localize> ("STR_ENH_DAMAGE_" [+](_) [_x](Magic_Variables#x));
+_text [=](a___b) _text [+](_) <endl> [+](_) "|-" [+](_) <endl> [+](_) "| " [+](_) <str> ([_forEachIndex](Magic_Variables#foreachindex) [+](_) 1) [+](_) " || " [+](_) [_x](Magic_Variables#x) [+](_) " || " [+](_) <localize> ("STR_ENH_DAMAGE_" [+](_) [_x](Magic_Variables#x));
 } <forEach> _hitpoints;
 <copyToClipboard> (_text [+](_) <endl> [+](_) "|}");
 <systemChat> "Data copied!";
@@ -1590,10 +1588,10 @@ _result <append> _foundPaas;
   <private> _lines [=](a___b) [];
   <private> _maxGroupWidth [=](a___b) 5;
   <private> _groupSides [=](a___b) "true" <configClasses> (<configFile> [>>](config_greater_greater_name) "CfgGroups");
-  // _lines pushBack "" + (_groupSides apply { format ["[%1](#%1)", getText (_x >> "name")] } joinString "") + "";
+  // _lines pushBack "" + (_groupSides apply { format ["[%1](#1)", getText (_x >> "name")] } joinString "") + "";
   _lines <pushBack> "{{TOC|horizontal|||y}}";
   { // side level
-  <if> ([_forEachIndex](Magic_Variables#forEachIndex) [>](a_greater_b) 0) <then>
+  <if> ([_forEachIndex](Magic_Variables#foreachindex) [>](a_greater_b) 0) <then>
   {
   _lines <pushBack> "";
   };
@@ -1668,7 +1666,7 @@ Show text
 _r [=](a___b) [];
 {
 _r <pushBack> [<getText> ([_x](Magic_Variables#x) [>>](config_greater_greater_name) "name"), []];
-_index [=](a___b) [_forEachIndex](Magic_Variables#forEachIndex);
+_index [=](a___b) [_forEachIndex](Magic_Variables#foreachindex);
 {
 <private> _actionName [=](a___b) <actionName> [_x](Magic_Variables#x);
 (_r [#](a_hash_b) _index [#](a_hash_b) 1) <pushBack> [[_x](Magic_Variables#x), _actionName];
@@ -1840,7 +1838,7 @@ _types <sort> <true>;
 {
 _counts <pushBack> [[_x](Magic_Variables#x), <count> _terrainObjects <toFixed> 0];
 };
-(([_forEachIndex](Magic_Variables#forEachIndex) [+](_) 1) [/](a___b) _countTypes) <call> <BIS_fnc_progressLoadingScreen>;
+(([_forEachIndex](Magic_Variables#foreachindex) [+](_) 1) [/](a___b) _countTypes) <call> <BIS_fnc_progressLoadingScreen>;
 } <forEach> _types;
 "R3vo_GetNearestTerrainObjects" <call> <BIS_fnc_endLoadingScreen>;
 <private> _export [=](a___b) "<big>[[" [+](_) <getText> (<configFile> [>>](config_greater_greater_name) "CfgWorlds" [>>](config_greater_greater_name) <worldName> [>>](config_greater_greater_name) "description") [+](_) "]]</big>" [+](_) <endl> [+](_) "{{Columns|5|";

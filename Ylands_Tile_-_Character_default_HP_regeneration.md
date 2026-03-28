@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character default HP regeneration](index "Ylands Tile - Character default HP regeneration"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

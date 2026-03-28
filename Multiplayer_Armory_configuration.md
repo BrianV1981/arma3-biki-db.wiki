@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Multiplayer Armory configuration](index "Multiplayer Armory configuration"))  
 
 Category: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")

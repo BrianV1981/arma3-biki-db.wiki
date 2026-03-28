@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.50") [1.50](offline_stub "Category:Introduced with Arma 3 version 1.50")
 
 Hover & click on the images for description
@@ -7,11 +5,11 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   [Unscheduled](Scheduler "Scheduler") version of [remoteExec](remoteExec "remoteExec"). The only difference between [remoteExec](remoteExec "remoteExec") and remoteExecCall is that remoteExecCall will run **functions** in [unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler").
+:   [Unscheduled](Scheduler "Scheduler") version of [remoteExec](remoteExec "remoteExec"). The only difference between [remoteExec](remoteExec "remoteExec") and remoteExecCall is that remoteExecCall will run **functions** in [unscheduled environment](Scheduler#unscheduled-environment-scheduler).
 
     ⚠
 
-    The "Call" in remoteExecCall only means that the remote execution will take place in [unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler") and does **not** mean it will happen right away (see [Example 3](#Example_3)).
+    The "Call" in remoteExecCall only means that the remote execution will take place in [unscheduled environment](Scheduler#unscheduled-environment-scheduler) and does **not** mean it will happen right away (see [Example 3](#example-3)).
 
 Groups:
 :   [Multiplayer](offline_stub "Category:Command Group: Multiplayer")

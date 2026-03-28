@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")
 
 ### Basic information
@@ -17,7 +15,7 @@ Download:
 
 Description:
 :   This tool provides an easy-to-use visual interface to all addon signature tools.  
-    [![arma3tools dslutils.jpg](/wikidata/images/thumb/7/7b/arma3tools_dslutils.jpg/350px-arma3tools_dslutils.jpg)](offline_stub)
+    [![arma3tools dslutils.jpg](_wikidata_images_thumb_7_7b_arma3tools_dslutils.jpg_350px-arma3tools_dslutils.jpg)](offline_stub)
 
     ⚠
 

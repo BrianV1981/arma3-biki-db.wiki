@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Eden Editor](offline_stub "Category:Eden Editor")[Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 
 ## Versions with performance profiling
@@ -95,9 +93,9 @@ Example:
 | --- | --- |
 | <diag_captureSlowFrame> ["total", "50fps"]; <diag_captureSlowFrame> ["total", "0.02s"]; <diag_captureSlowFrame> ["total", "20ms"]; | <diag_captureSlowFrame> ["total", "30fps"]; <diag_captureSlowFrame> ["total", "0.033s"]; <diag_captureSlowFrame> ["total", "33ms"]; |
 
-* [![Performance Profiling 01.png](/wikidata/images/thumb/f/fc/Performance_Profiling_01.png/120px-Performance_Profiling_01.png)](offline_stub)
-* [![Performance Profiling 02.png](/wikidata/images/thumb/7/79/Performance_Profiling_02.png/120px-Performance_Profiling_02.png)](offline_stub)
-* [![Performance Profiling 03.png](/wikidata/images/thumb/8/89/Performance_Profiling_03.png/120px-Performance_Profiling_03.png)](offline_stub)
+* [![Performance Profiling 01.png](_wikidata_images_thumb_f_fc_Performance_Profiling_01.png_120px-Performance_Profiling_01.png)](offline_stub)
+* [![Performance Profiling 02.png](_wikidata_images_thumb_7_79_Performance_Profiling_02.png_120px-Performance_Profiling_02.png)](offline_stub)
+* [![Performance Profiling 03.png](_wikidata_images_thumb_8_89_Performance_Profiling_03.png_120px-Performance_Profiling_03.png)](offline_stub)
 
 ## Duration Parameter
 
@@ -154,7 +152,7 @@ If you want to capture a snapshot of a current moment, there are a few options:
 * This is a very rough way to capture the game is running while you are typing.
 * Outside multiplier, if you open the pause menu, the simulation for the mission is halted. So when you do a capture in that menu, you only get a capture for the menu simulation.
 * To avoid that, you need to delay the execution until the pause menu is closed again. For example by: (<findDisplay> 49) <closeDisplay> 0; <diag_captureFrame> 3;
-* To have the console available in a mission (outside the), you need to enable it via the [Description.ext - enableDebugConsole](Description.ext#enableDebugConsole "Description.ext") parameter.
+* To have the console available in a mission (outside the), you need to enable it via the [Description.ext - enableDebugConsole](Description.ext#enabledebugconsole-descriptionext) parameter.
 * Alternatively you can enable the console in any missions via mods (see below).
 
 Mods to enable console in any mission:
@@ -192,8 +190,8 @@ temp_diag_captureFrame_action [=](a___b) <nil>;
 4. Via mission specific code
 
 1. [Functions](Function "Function")
-2. [On Activation](Eden_Editor__Trigger#On_Activation "Eden Editor: Trigger") by [Triggers](Eden_Editor__Trigger "Eden Editor: Trigger")
-3. [Object init field](Eden_Editor__Object#Attributes "Eden Editor: Object")
+2. [On Activation](Eden_Editor__Trigger#on-activation-eden-editor-trigger) by [Triggers](Eden_Editor__Trigger "Eden Editor: Trigger")
+3. [Object init field](Eden_Editor__Object#attributes-eden-editor-object)
 
 #### Slow Frame
 
@@ -226,7 +224,7 @@ If you want to capture a snapshot of a slow frame, there are a few options:
 * There can be only captureSlowFrame active at the same time. If another is set by the different means, the old one becomes inactive.
 * Outside multiplier, if you open the pause menu, the simulation for the mission is halted. So when capture triggers while you are still in that menu, you only get a capture for the menu simulation.
 * To avoid that, you need to delay the execution until the pause menu is closed again. For example by: (<findDisplay> 49) <closeDisplay> 0; <diag_captureSlowFrame> ["total", 0.03, 3];
-* To have the console available in a mission (outside the), you need to enable it via the [description.ext enableDebugConsole parameter](Description.ext#enableDebugConsole "Description.ext").
+* To have the console available in a mission (outside the), you need to enable it via the [description.ext enableDebugConsole parameter](Description.ext#enabledebugconsole-descriptionext).
 * Alternatively you can enable the console in any missions via mods (see above).
 
 3. Via custom action
@@ -253,8 +251,8 @@ temp_diag_captureSlowFrame_action [=](a___b) <nil>;
 4. Via mission specific code
 
 1. [Functions](Function "Function")
-2. [On Activation](Eden_Editor__Trigger#On_Activation "Eden Editor: Trigger") by [Triggers](Eden_Editor__Trigger "Eden Editor: Trigger")
-3. [Object init field](Eden_Editor__Object#Attributes "Eden Editor: Object")
+2. [On Activation](Eden_Editor__Trigger#on-activation-eden-editor-trigger) by [Triggers](Eden_Editor__Trigger "Eden Editor: Trigger")
+3. [Object init field](Eden_Editor__Object#attributes-eden-editor-object)
 
 ### Server
 
@@ -262,7 +260,7 @@ temp_diag_captureSlowFrame_action [=](a___b) <nil>;
 
 If you want to capture a snapshot of a current moment on the server, there are a few options:
 
-1. Via [Admin chat commands](Multiplayer_Server_Commands#Performance_Profiling "Multiplayer Server Commands")
+1. Via [Admin chat commands](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands)
 
 1. Open the chat window **by pressing the chat key** (default `/`).
 2. Type #captureFrame
@@ -270,7 +268,7 @@ If you want to capture a snapshot of a current moment on the server, there are a
 
 ⚠
 
-* You must be [logged in as admin](Arma_3__Server_Config_File#Logged_In_Admin "Arma 3: Server Config File")!
+* You must be [logged in as admin](Arma_3__Server_Config_File#logged-in-admin-arma-3-server-config-file)!
 * This is a very rough way to capture the current frame on the server.
 * See [diag_captureFrameToFile](diag_captureFrameToFile "diag captureFrameToFile") for more info.
 
@@ -283,7 +281,7 @@ If you want to capture a snapshot of a current moment on the server, there are a
 ⚠
 
 * This is a very rough way to capture the current frame on the server.
-* To have the console available in a mission, you need to enable it via the [description.ext enableDebugConsole parameter](Description.ext#enableDebugConsole "Description.ext").
+* To have the console available in a mission, you need to enable it via the [description.ext enableDebugConsole parameter](Description.ext#enabledebugconsole-descriptionext).
 * Alternatively you can enable the console in any missions via mods (see below).
 
 Mods to enable console in any mission:
@@ -321,8 +319,8 @@ temp_diag_captureFrame_server_action [=](a___b) <nil>;
 4. Via mission specific code
 
 1. [Functions](Function "Function")
-2. [On Activation](Eden_Editor__Trigger#On_Activation "Eden Editor: Trigger") by [Triggers](Eden_Editor__Trigger "Eden Editor: Trigger")
-3. [Object init field](Eden_Editor__Object#Attributes "Eden Editor: Object")
+2. [On Activation](Eden_Editor__Trigger#on-activation-eden-editor-trigger) by [Triggers](Eden_Editor__Trigger "Eden Editor: Trigger")
+3. [Object init field](Eden_Editor__Object#attributes-eden-editor-object)
 
 #### Slow Server Frame
 
@@ -332,7 +330,7 @@ The **scope** parameter is [case sensitive](https://en.wikipedia.org/wiki/Case_s
 
 If you want to capture a snapshot of a slow frame on the server, there are a few options:
 
-1. Via [Admin chat commands](Multiplayer_Server_Commands#Performance_Profiling "Multiplayer Server Commands")
+1. Via [Admin chat commands](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands)
 
 1. Open the chat window **by pressing the chat key** (default `/`).
 2. Type #captureSlowFrame sLoop 0.03 0 1 - parameters *scope, threshold, frameOffset, numberOfSlowFrames to capture*
@@ -341,7 +339,7 @@ If you want to capture a snapshot of a slow frame on the server, there are a few
 
 ⚠
 
-* You must be [logged in as admin](Arma_3__Server_Config_File#Logged_In_Admin "Arma 3: Server Config File")!
+* You must be [logged in as admin](Arma_3__Server_Config_File#logged-in-admin-arma-3-server-config-file)!
 * Customize the numberOfSlowFrames as you see fit.
 * There can be only captureSlowFrame active at the same time. If another is set by the different means, the old one becomes inactive.
 * See [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") for more info.
@@ -354,7 +352,7 @@ If you want to capture a snapshot of a slow frame on the server, there are a few
 
 ⚠
 
-* To have the console available in a mission, you need to enable it via the [description.ext enableDebugConsole parameter](Description.ext#enableDebugConsole "Description.ext").
+* To have the console available in a mission, you need to enable it via the [description.ext enableDebugConsole parameter](Description.ext#enabledebugconsole-descriptionext).
 * Alternatively you can enable the console in any missions via mods (see above).
 
 3. Via custom action
@@ -381,8 +379,8 @@ temp_diag_captureSlowFrame_server_action [=](a___b) <nil>;
 4. Via mission specific code
 
 1. [Functions](Function "Function")
-2. [On Activation](Eden_Editor__Trigger#On_Activation "Eden Editor: Trigger") by [Triggers](Eden_Editor__Trigger "Eden Editor: Trigger")
-3. [Object init field](Eden_Editor__Object#Attributes "Eden Editor: Object")
+2. [On Activation](Eden_Editor__Trigger#on-activation-eden-editor-trigger) by [Triggers](Eden_Editor__Trigger "Eden Editor: Trigger")
+3. [Object init field](Eden_Editor__Object#attributes-eden-editor-object)
 
 ## Storing a capture to file
 
@@ -416,7 +414,7 @@ The sqf command <diag_captureSlowFrame> has the [boolean](boolean "boolean") **t
 
 ### Dedicated server
 
-The [Admin chat commands](Multiplayer_Server_Commands#Performance_Profiling "Multiplayer Server Commands") #captureFrame / #captureSlowFrame sLoop 0 will automatically create both **.log** and **.trace** format files on the server in the [rpt log](arma.RPT "arma.RPT") folder. See above server section for more information.
+The [Admin chat commands](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands) #captureFrame / #captureSlowFrame sLoop 0 will automatically create both **.log** and **.trace** format files on the server in the [rpt log](arma.RPT "arma.RPT") folder. See above server section for more information.
 
 For customized server side logging use the **remoteExec approach** or **console with remote/target execution**.
 
@@ -497,10 +495,10 @@ Advanced info:
 
 * [diag_captureFrame](diag_captureFrame "diag captureFrame")
 * [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame")
-* [diag_logSlowFrame](diag_logSlowFrame "diag logSlowFrame") - not available in Arma 3. Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") with **toFile** parameter can log to file as alternative.
+* [diag_logSlowFrame](diag_logSlowFrame "diag logSlowFrame") - not available in Arma 3. Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") with **toFile** parameter can log to file as alternative.
 * [diag_captureFrameToFile](diag_captureFrameToFile "diag captureFrameToFile")
 
-[![](/wikidata/images/thumb/7/70/Performance_Profiling_04.png/300px-Performance_Profiling_04.png)](offline_stub)
+[![](_wikidata_images_thumb_7_70_Performance_Profiling_04.png_300px-Performance_Profiling_04.png)](offline_stub)
 
 diag_captureFrame sample output with custom subtree
 
@@ -522,7 +520,7 @@ Into something like this:
 
 Now when you run [diag_captureFrame](diag_captureFrame "diag captureFrame") inside of siPFH you will have a subtree called gsEva and behind that you can see the first line of code inside the isNil statement.  
 It will only show a part of the first line of that code so you should put something descriptive into the [isNil](isNil "isNil") statement.  
-You can use the same to create a subtree for any function you like. This will also work inside [Scheduled](Scheduler#Scheduled_Environment "Scheduler") ([spawned](spawn "spawn")) scripts.   
+You can use the same to create a subtree for any function you like. This will also work inside [Scheduled](Scheduler#scheduled-environment-scheduler) ([spawned](spawn "spawn")) scripts.   
 But using this method to "subtree" a function with return values requires a little bit of trickery to get the return value out.
 
 ## See Also

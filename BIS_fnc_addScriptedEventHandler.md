@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -23,7 +21,7 @@ Syntax:
 Parameters:
 :   namespace: [Namespace](Namespace "Namespace"), [Object](Object "Object"), [Group](Group "Group"), [Location](Location "Location"), [Boolean](Boolean "Boolean"), [Control](Control "Control") or [Display](Display "Display") - namespace in which the EH is stored
 :   name: [String](String "String") - event name
-:   code: [Code](Code "Code") or [String](String "String") - the code that is executed when the EH fires. The magic variable [_thisScriptedEventHandler](Magic_Variables#thisScriptedEventHandler "Magic Variables") can be used to access the event handler ID within the code.
+:   code: [Code](Code "Code") or [String](String "String") - the code that is executed when the EH fires. The magic variable [_thisScriptedEventHandler](Magic_Variables#thisscriptedeventhandler-magic-variables) can be used to access the event handler ID within the code.
 
 Return Value:
 :   [Number](Number "Number") - the ID of the new Event Handler

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # Description
 
 **Instructor** begun working on **Kodiak** in the first week after the release of WRP Tool. It should take him until the 17th of July 2002 to the release of the island.

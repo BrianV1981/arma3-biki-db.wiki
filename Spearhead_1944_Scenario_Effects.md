@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 The effect objects added by [Spearhead 1944](Spearhead_1944 "Spearhead 1944") allow scenario creators to add special effects, such as fire, sounds, smoke and light effects, to there scenarios without the need of scripting.
@@ -10,25 +8,25 @@ The effect objects added by [Spearhead 1944](Spearhead_1944 "Spearhead 1944") al
 
 Creates a light source with a slightly concentrated light source.
 
-[![land spe fx light 100.png](/wikidata/images/thumb/9/9d/land_spe_fx_light_100.png/500px-land_spe_fx_light_100.png)](offline_stub)
+[![land spe fx light 100.png](_wikidata_images_thumb_9_9d_land_spe_fx_light_100.png_500px-land_spe_fx_light_100.png)](offline_stub)
 
 ## Light 300 m Illumination
 
 Creates a light source, illumination is uniform within 300 m, useful when you want to have visibility during night time.
 
-[![land spe fx light 300.png](/wikidata/images/thumb/f/fe/land_spe_fx_light_300.png/500px-land_spe_fx_light_300.png)](offline_stub)
+[![land spe fx light 300.png](_wikidata_images_thumb_f_fe_land_spe_fx_light_300.png_500px-land_spe_fx_light_300.png)](offline_stub)
 
 ## Artillery Ground Lights
 
 Simulates light casted by distant explosions. Can be used either to create the atmosphere of a battle or as a way to illuminate the area around the player from time to time.
 
-[![land spe fx artillery ground lights.png](/wikidata/images/thumb/4/40/land_spe_fx_artillery_ground_lights.png/500px-land_spe_fx_artillery_ground_lights.png)](offline_stub)
+[![land spe fx artillery ground lights.png](_wikidata_images_thumb_4_40_land_spe_fx_artillery_ground_lights.png_500px-land_spe_fx_artillery_ground_lights.png)](offline_stub)
 
 ## Artillery Sky Lights
 
 Simulates the light of explosions reflected by clouds or particles in the air.
 
-[![land spe fx artillery sky lights.png](/wikidata/images/thumb/0/01/land_spe_fx_artillery_sky_lights.png/500px-land_spe_fx_artillery_sky_lights.png)](offline_stub)
+[![land spe fx artillery sky lights.png](_wikidata_images_thumb_0_01_land_spe_fx_artillery_sky_lights.png_500px-land_spe_fx_artillery_sky_lights.png)](offline_stub)
 
 # Ambient Misc Effects
 
@@ -36,19 +34,19 @@ Simulates the light of explosions reflected by clouds or particles in the air.
 
 Creates fog out of particles around the player, in principle to be used in conjunction with vanilla fog for a more dramatic effect.
 
-[![land spe fx player fog.png](/wikidata/images/thumb/e/e9/land_spe_fx_player_fog.png/500px-land_spe_fx_player_fog.png)](offline_stub)
+[![land spe fx player fog.png](_wikidata_images_thumb_e_e9_land_spe_fx_player_fog.png_500px-land_spe_fx_player_fog.png)](offline_stub)
 
 ## Low Fog
 
 Creates rectangular patches of fog, to be placed over puddles, lakes, river beds etc. It can be rotated to fit the area better.
 
-[![land spe fx low fog.png](/wikidata/images/thumb/c/c1/land_spe_fx_low_fog.png/500px-land_spe_fx_low_fog.png)](offline_stub)
+[![land spe fx low fog.png](_wikidata_images_thumb_c_c1_land_spe_fx_low_fog.png_500px-land_spe_fx_low_fog.png)](offline_stub)
 
 ## Night Clouds linked to Player
 
 Simulates night clouds during night time made out of particles. Useful when you want to benefit from the lighting of a full moon without using vanilla overcast and still have clouds.
 
-[![land spe fx night clouds.png](/wikidata/images/7/78/land_spe_fx_night_clouds.png)](offline_stub)
+[![land spe fx night clouds.png](_wikidata_images_7_78_land_spe_fx_night_clouds.png)](offline_stub)
 
 # Ambient Sound Effects
 
@@ -66,43 +64,43 @@ Plays sounds of distant explosions and shots straight into the headset using bin
 
 Creates a relatively big fire, with its own light source and sound. Does damage to players and AI.
 
-[![land spe fx big fire.png](/wikidata/images/f/fb/land_spe_fx_big_fire.png)](offline_stub)
+[![land spe fx big fire.png](_wikidata_images_f_fb_land_spe_fx_big_fire.png)](offline_stub)
 
 ## Fire Burst
 
 Creates a fire, with its own light source and sound. Does not do damage and its direction can be tweaked by rotating the object.
 
-[![land spe fx fire burst.png](/wikidata/images/thumb/8/82/land_spe_fx_fire_burst.png/500px-land_spe_fx_fire_burst.png)](offline_stub)
+[![land spe fx fire burst.png](_wikidata_images_thumb_8_82_land_spe_fx_fire_burst.png_500px-land_spe_fx_fire_burst.png)](offline_stub)
 
 ## Line of Fire
 
 Generates a 1 meter line of fire effect. Does not have its own light or sound source, does not do damage. Its direction can be tweaked by rotating the object.
 
-[![land spe fx line of fire.png](/wikidata/images/thumb/3/34/land_spe_fx_line_of_fire.png/500px-land_spe_fx_line_of_fire.png)](offline_stub)
+[![land spe fx line of fire.png](_wikidata_images_thumb_3_34_land_spe_fx_line_of_fire.png_500px-land_spe_fx_line_of_fire.png)](offline_stub)
 
 ## Roof Fire
 
 Creates fire effect which sticks to the highest point in the vicinity either is a roof or floor. Does not have its own light source, though it has a sound and it does not do damage.
 
-[![land spe fx roof fire.png](/wikidata/images/thumb/b/be/land_spe_fx_roof_fire.png/500px-land_spe_fx_roof_fire.png)](offline_stub)
+[![land spe fx roof fire.png](_wikidata_images_thumb_b_be_land_spe_fx_roof_fire.png_500px-land_spe_fx_roof_fire.png)](offline_stub)
 
 ## Small Area Fire
 
 Creates a fire effect covering a small area on ground, it has no light source of its own and does not do damage.
 
-[![land spe fx area fire.png](/wikidata/images/thumb/d/dd/land_spe_fx_area_fire.png/500px-land_spe_fx_area_fire.png)](offline_stub)
+[![land spe fx area fire.png](_wikidata_images_thumb_d_dd_land_spe_fx_area_fire.png_500px-land_spe_fx_area_fire.png)](offline_stub)
 
 ## Small Flame
 
 Creates a fire effect in a column. Does not have its own light source, it has a burning sound and does not do damage.
 
-[![land spe fx small flame 01.png](/wikidata/images/thumb/0/01/land_spe_fx_small_flame_01.png/500px-land_spe_fx_small_flame_01.png)](offline_stub)
+[![land spe fx small flame 01.png](_wikidata_images_thumb_0_01_land_spe_fx_small_flame_01.png_500px-land_spe_fx_small_flame_01.png)](offline_stub)
 
 ## Small East-West Flame
 
 Creates a 1 meter line of fire on the east-west axis, it has a sound, the orientation of the effect/object is not tweakable as for the line of fire effect from above.
 
-[![land spe fx east west flames.png](/wikidata/images/thumb/f/f7/land_spe_fx_east_west_flames.png/500px-land_spe_fx_east_west_flames.png)](offline_stub)
+[![land spe fx east west flames.png](_wikidata_images_thumb_f_f7_land_spe_fx_east_west_flames.png_500px-land_spe_fx_east_west_flames.png)](offline_stub)
 
 ## Small North-South Flame
 
@@ -112,25 +110,25 @@ Same effect as above only that is generated on north-south axis.
 
 Creates a plume of smoke above an area.
 
-[![land spe fx smog big.png](/wikidata/images/thumb/3/30/land_spe_fx_smog_big.png/500px-land_spe_fx_smog_big.png)](offline_stub)
+[![land spe fx smog big.png](_wikidata_images_thumb_3_30_land_spe_fx_smog_big.png_500px-land_spe_fx_smog_big.png)](offline_stub)
 
 ## Smog Night
 
 Creates a smoke effect which is visible during night time and simulates distant fires or smoking area. Does not have a light or sound source.
 
-[![land spe fx smog night.png](/wikidata/images/thumb/b/b0/land_spe_fx_smog_night.png/500px-land_spe_fx_smog_night.png)](offline_stub)
+[![land spe fx smog night.png](_wikidata_images_thumb_b_b0_land_spe_fx_smog_night.png_500px-land_spe_fx_smog_night.png)](offline_stub)
 
 ## Smoke Medium
 
 Creates a smoke effect, when you want to make a fire more “smoky”, it has no sound or a light source of its own.
 
-[![land spe fx smoke medium.png](/wikidata/images/thumb/8/8d/land_spe_fx_smoke_medium.png/500px-land_spe_fx_smoke_medium.png)](offline_stub)
+[![land spe fx smoke medium.png](_wikidata_images_thumb_8_8d_land_spe_fx_smoke_medium.png_500px-land_spe_fx_smoke_medium.png)](offline_stub)
 
 ## Wreck Fire
 
 Creates the wreck on fire effect, uses less particles than vanilla one, it has some randomization built in so the same effect may differ in appearance when used more times. It does damage to units and it has a light and sound source.
 
-[![land spe fx wreck fire.png](/wikidata/images/thumb/1/11/land_spe_fx_wreck_fire.png/500px-land_spe_fx_wreck_fire.png)](offline_stub)
+[![land spe fx wreck fire.png](_wikidata_images_thumb_1_11_land_spe_fx_wreck_fire.png_500px-land_spe_fx_wreck_fire.png)](offline_stub)
 
 # Technical Description
 

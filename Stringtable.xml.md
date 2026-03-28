@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 ⓘ
@@ -74,7 +72,7 @@ Stringtable.xml must be saved with **UTF-8 Encoding** for international characte
 
 ### CfgLanguages
 
-Languages defined in **CfgLanguages** will show up in the languages combo box in the game options menu. However, only languages that are supported by the engine, see [Supported Languages](#Supported_Languages) can be added. By default, vanilla Arma 3 has only added the languages that are actually used by the base game.
+Languages defined in **CfgLanguages** will show up in the languages combo box in the game options menu. However, only languages that are supported by the engine, see [Supported Languages](#supported-languages) can be added. By default, vanilla Arma 3 has only added the languages that are actually used by the base game.
 
 ```
 // Languages defined in Arma 3 2.20
@@ -126,11 +124,11 @@ Be aware that this will break other mods if these actually implemented the langu
 
 ### Unsupported language English in stringtable
 
-See [Common Errors and Warnings](Crash_Files#Common_Errors_and_Warnings "Crash Files").
+See [Common Errors and Warnings](Crash_Files#common-errors-and-warnings-crash-files).
 
 ## Key Naming Convention
 
-Same as [global variables](Identifier#Recommendations "Identifier"), it is recommended to use a **TAG** to prevent translation collision between mods (e.g STR_TAG_helloThere).
+Same as [global variables](Identifier#recommendations-identifier), it is recommended to use a **TAG** to prevent translation collision between mods (e.g STR_TAG_helloThere).
 
 ## String Formats
 
@@ -211,7 +209,7 @@ In markers and other [Eden Editor](offline_stub "Category:Eden Editor") fields (
 
 ## Multiplayer
 
-[Multiplayer Scripting](Multiplayer_Scripting "Multiplayer Scripting") should consider that the translation implementation *should* ideally happen client-side; clients and server are likely to be configured in a different language, as a server-side call to [global effect](Multiplayer_Scripting#Locality "Multiplayer Scripting") text commands (such as [setMarkerText](setMarkerText "setMarkerText")) would set the text in the server's language to everyone.
+[Multiplayer Scripting](Multiplayer_Scripting "Multiplayer Scripting") should consider that the translation implementation *should* ideally happen client-side; clients and server are likely to be configured in a different language, as a server-side call to [global effect](Multiplayer_Scripting#locality-multiplayer-scripting) text commands (such as [setMarkerText](setMarkerText "setMarkerText")) would set the text in the server's language to everyone.
 
 Example of client-side translation of a server message:
 
@@ -235,11 +233,11 @@ TAG_fnc_localHint [=](a___b) {
 
 See also [Command Group: Localization](offline_stub "Category:Command Group: Localization"):
 
-* [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/22px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [localize](localize "localize")
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") [isLocalized](isLocalized "isLocalized")
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") [BIS_fnc_localize](BIS_fnc_localize "BIS fnc localize")
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") [getTextRaw](getTextRaw "getTextRaw")
-* [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") [diag_localized](diag_localized "diag localized")
+* [![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_22px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint version 1.00") [localize](localize "localize")
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50") [isLocalized](isLocalized "isLocalized")
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") [BIS_fnc_localize](BIS_fnc_localize "BIS fnc localize")
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02") [getTextRaw](getTextRaw "getTextRaw")
+* [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") [diag_localized](diag_localized "diag localized")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Stringtable.xml&oldid=376850>"
 

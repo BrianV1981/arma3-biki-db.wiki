@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Light - set-set intensity](index "Ylands Tile - Light - set-set intensity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Intensity
 
-[![YlandsTile-934-get.png](/wikidata/images/9/9a/YlandsTile-934-get.png)](offline_stub)
+[![YlandsTile-934-get.png](_wikidata_images_9_9a_YlandsTile-934-get.png)](offline_stub)
 
-[![YlandsTile-934-set.png](/wikidata/images/8/8e/YlandsTile-934-set.png)](offline_stub)
+[![YlandsTile-934-set.png](_wikidata_images_8_8e_YlandsTile-934-set.png)](offline_stub)
 
 ```
 get intensity(): number;

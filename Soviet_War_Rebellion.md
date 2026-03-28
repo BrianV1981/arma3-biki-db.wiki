@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
 | Soviet War Rebellion | |
@@ -17,7 +15,7 @@ Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:O
 
 ## SwR
 
-[![swrban.jpg](/wikidata/images/d/d5/swrban.jpg)](offline_stub)
+[![swrban.jpg](_wikidata_images_d_d5_swrban.jpg)](offline_stub)
 
 **...mod currently paused...**
 

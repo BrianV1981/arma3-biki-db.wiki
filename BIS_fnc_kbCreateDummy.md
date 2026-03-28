@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -21,7 +19,7 @@ Syntax:
 :   dummyVarName call BIS_fnc_kbCreateDummy
 
 Parameters:
-:   dummyVarName: [String](String "String") - can be anything, but if an identity from [CfgIdentities](Description.ext#CfgIdentities "Description.ext") the dummy will take this identity.
+:   dummyVarName: [String](String "String") - can be anything, but if an identity from [CfgIdentities](Description.ext#cfgidentities-descriptionext) the dummy will take this identity.
 
 Return Value:
 :   [Object](Object "Object") - dummy speaker game logic

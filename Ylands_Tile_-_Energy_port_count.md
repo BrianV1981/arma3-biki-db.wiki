@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Energy port count](index "Ylands Tile - Energy port count"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Port Count(Entity)
 
-[![YlandsTile-1056.png](/wikidata/images/8/87/YlandsTile-1056.png)](offline_stub)
+[![YlandsTile-1056.png](_wikidata_images_8_87_YlandsTile-1056.png)](offline_stub)
 
 ```
 static getPortCount(target: YEntity): number;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -16,14 +14,14 @@ Category: [Control Types](offline_stub "Category:Control Types")
 ## Introduction
 
 * *Sliders* and *Scrollbars* are synonymous.
-* While there are horizontal and vertical versions of [CT_SLIDER](CT_SLIDER "CT SLIDER") (see [Arma: GUI Configuration - CT_SLIDER Specific Styles](Arma__GUI_Configuration#CT_SLIDER_Specific_Styles "Arma: GUI Configuration")), CT_XSLIDER can only be horizontal.
+* While there are horizontal and vertical versions of [CT_SLIDER](CT_SLIDER "CT SLIDER") (see [Arma: GUI Configuration - CT_SLIDER Specific Styles](Arma__GUI_Configuration#ct-slider-specific-styles-arma-gui-configuration)), CT_XSLIDER can only be horizontal.
 * Embedded child scrollbars are created by the engine as and when required for various control types (e.g. [CT_CONTROLS_GROUP](CT_CONTROLS_GROUP "CT CONTROLS GROUP") or [CT_LISTBOX](CT_LISTBOX "CT LISTBOX")). The engine generates its own IDC for them. In most cases it is possible to configure (auto-generated) scrollbars via Scrollbar classes.
 
 ⚠
 
 It makes no sense to create an independent scrollbar without an IDC.
 
-* [![Left: CT_Slider Right: CT_XSLIDER](/wikidata/images/thumb/8/84/A3_Sliders.jpg/240px-A3_Sliders.jpg)](offline_stub "Left: CT_Slider Right: CT_XSLIDER")
+* [![Left: CT_Slider Right: CT_XSLIDER](_wikidata_images_thumb_8_84_A3_Sliders.jpg_240px-A3_Sliders.jpg)](offline_stub "Left: CT_Slider Right: CT_XSLIDER")
 
   Left: CT_Slider Right: CT_XSLIDER
 
@@ -40,14 +38,14 @@ It makes no sense to create an independent scrollbar without an IDC.
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [onSliderPosChanged](User_Interface_Event_Handlers#onSliderPosChanged "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [onSliderPosChanged](User_Interface_Event_Handlers#onsliderposchanged-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -203,7 +201,7 @@ thumb = "\a3\3DEN\Data\Controls\CtrlXSlider\thumb_ca.paa";
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

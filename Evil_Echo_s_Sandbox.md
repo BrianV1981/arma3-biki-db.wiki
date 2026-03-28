@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Evil Echo](offline_stub "User:Evil Echo")(Redirected from [Evil Echo's Sandbox](index "Evil Echo's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

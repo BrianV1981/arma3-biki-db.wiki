@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2: Beta Builds](index "ArmA 2: Beta Builds"))  
 
 Categories: [Arma 2: Patches & Updates](offline_stub "Category:Arma 2: Patches & Updates")[Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")

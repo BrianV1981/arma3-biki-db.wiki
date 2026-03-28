@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [SWAF](index "SWAF"))  
 
 Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
@@ -17,7 +15,7 @@ Categories: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:Arm
 | Website |
 | <http://swaf.eu> |
 
-[![SabreWolvesArmedForcesBanner.jpg](/wikidata/images/4/49/SabreWolvesArmedForcesBanner.jpg)](offline_stub)
+[![SabreWolvesArmedForcesBanner.jpg](_wikidata_images_4_49_SabreWolvesArmedForcesBanner.jpg)](offline_stub)
 
 ## History
 
@@ -61,7 +59,7 @@ There is no current requirements as long as you can speak English [good or bad] 
 
 ## Trophy
 
-[![](/wikidata/images/thumb/b/bd/Wg_trophy_summer_2003.jpg/200px-Wg_trophy_summer_2003.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_bd_Wg_trophy_summer_2003.jpg_200px-Wg_trophy_summer_2003.jpg)](offline_stub)
 
 Wargames Summer 2003 Trophy
 

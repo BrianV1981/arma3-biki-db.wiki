@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Show warning](index "Ylands Tile - Show warning"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [WindMan](offline_stub "User:WindMan")(Redirected from [WindMan's Sandbox](index "WindMan's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

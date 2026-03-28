@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Reference Lists](offline_stub "Category:Reference Lists")
 
 A Title Effect Type is a [String](String "String") parameter that is required by a few scripting commands.

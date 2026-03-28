@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -14,7 +12,7 @@ Description:
     | 0 | Normal | [0] |
     | 1 | Night Vision | [1] |
     | 2 | Thermal Imaging | [2] |
-    | 3 | [Color Correction](Post_Process_Effects#ColorCorrections "Post Process Effects") | [3, enabled, brightness, contrast, offset, blend [r,g,b,a], lerp [r,g,b,a], rgb [r,g,b,a]] |
+    | 3 | [Color Correction](Post_Process_Effects#colorcorrections-post-process-effects) | [3, enabled, brightness, contrast, offset, blend [r,g,b,a], lerp [r,g,b,a], rgb [r,g,b,a]] |
     | 7 | Alt. Thermal Imaging 1 (Inverted) | [7] |
     | 8 | Alt. Thermal Imaging 2 (Green) | [8] |
     | 9..70 | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10") Alt. Thermal Imaging 3..64 | *[n]* |
@@ -28,7 +26,7 @@ Syntax:
 :   name setPiPEffect [effect, optionalParam1, optionalParam2, ...]
 
 Parameters:
-:   name : [String](String "String") - render surface reference from [Render To Texture](Procedural_Textures#Render_To_Texture "Procedural Textures")
+:   name : [String](String "String") - render surface reference from [Render To Texture](Procedural_Textures#render-to-texture-procedural-textures)
 :   effect : [Number](Number "Number") - effect type
 :   optionalParamN: [Number](Number "Number") - (Optional) parameters based on selected effect
 

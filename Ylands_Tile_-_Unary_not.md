@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Unary not](index "Ylands Tile - Unary not"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Unary Not
 
-[![YlandsTile-19.png](/wikidata/images/8/86/YlandsTile-19.png)](offline_stub)
+[![YlandsTile-19.png](_wikidata_images_8_86_YlandsTile-19.png)](offline_stub)
 
 ### Availability
 

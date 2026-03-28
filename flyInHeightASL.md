@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Sets the minimal [ASL](Position#PositionASL "Position") height. Final height is *flyInHeight* [max](max "max") *flyInHeightASL* - the higher altitude has priority.
+:   Sets the minimal [ASL](Position#positionasl-position) height. Final height is *flyInHeight* [max](max "max") *flyInHeightASL* - the higher altitude has priority.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")

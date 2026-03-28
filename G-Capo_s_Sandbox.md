@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [G-Capo](offline_stub "User:G-Capo")(Redirected from [G-Capo's Sandbox](index "G-Capo's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

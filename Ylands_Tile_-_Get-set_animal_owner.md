@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set animal owner](index "Ylands Tile - Get-set animal owner"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.12](offline_stub "Category:Ylands 0.12")

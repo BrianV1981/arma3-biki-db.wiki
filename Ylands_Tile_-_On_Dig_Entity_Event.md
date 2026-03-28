@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Dig Entity Event](index "Ylands Tile - On Dig Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Dig
 
-[![YlandsTile-542.png](/wikidata/images/0/0e/YlandsTile-542.png)](offline_stub)
+[![YlandsTile-542.png](_wikidata_images_0_0e_YlandsTile-542.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called when the entity is **destroyed**.
 
 ## On Dig
 
-[![YlandsTile-543.png](/wikidata/images/c/cc/YlandsTile-543.png)](offline_stub)
+[![YlandsTile-543.png](_wikidata_images_c_cc_YlandsTile-543.png)](offline_stub)
 
 ### Availability
 

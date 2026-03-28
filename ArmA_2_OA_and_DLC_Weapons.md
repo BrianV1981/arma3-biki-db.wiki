@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2:OA and DLC Weapons](index "ArmA 2:OA and DLC Weapons"))  
 
 Category: [CfgWeapons](offline_stub "Category:CfgWeapons")

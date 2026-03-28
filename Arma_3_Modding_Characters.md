@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Modding Characters](index "Arma 3 Modding Characters"))  
 
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[ArmA: Armed Assault: Modelling](offline_stub "Category:ArmA: Armed Assault: Modelling")[Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
@@ -60,7 +58,7 @@ Please be aware of the [Arma 3: Modding License](Arma_3__Modding_License "Arma 3
 * Run O2, File - Import - Universal Bistudio TXT, pick your file
 * optional - try applying an RTM on the model, to check if it imported correctly (right click Animations window - From matrices all LODs - pick RTM, then scroll through frames) Make sure to discard this and reimport the model again to get rid of the animation after)
 * check mesh for errors (Faces - Degenerated Faces - Check, let them get marked, then go to Points - Merge near - OK) (Points - Select Isolated - press Delete)
-* link textures and materials - drag LMB to select mesh, press "E" and input texture links (a3\characters_f\something\data\something_co.tga, a3\characters_f\something\data\something.rvmat - depends on your addon structure) For texturing and materials info look [here](Mondkalb_s_Addon_Tutorial#Step_Five:_Creating_the_texture "Mondkalb's Addon Tutorial")
+* link textures and materials - drag LMB to select mesh, press "E" and input texture links (a3\characters_f\something\data\something_co.tga, a3\characters_f\something\data\something.rvmat - depends on your addon structure) For texturing and materials info look [here](Mondkalb_s_Addon_Tutorial#step-five-creating-the-texture-mondkalbs-addon-tutorial)
 
 #### Part 4: Finalizing in O2
 
@@ -108,7 +106,7 @@ the procedure is the same as for actual characters, except these accessories are
 
 * meanwhile check [Mondkalb's example character addon structure and configs](http://www.armaholic.net/chili/addons/units/mbg_old_usarmy_mlod.7z), and try to mimic its structure. (or overwrite his models if you are afraid of touching config files)
 * some knowledge can be found here (most still applies in A3)*Configuration of Arma1 soldier* (dead link)
-* pack the addon using [this info](Mondkalb_s_Addon_Tutorial#Step_Nine:_Getting_the_addon_into_Arma_2 "Mondkalb's Addon Tutorial")
+* pack the addon using [this info](Mondkalb_s_Addon_Tutorial#step-nine-getting-the-addon-into-arma-2-mondkalbs-addon-tutorial)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Modding_Characters&oldid=373634>"
 

@@ -1,10 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Take On Mars](index "Take On Mars"))
 
-[![tkom logo.png](/wikidata/images/thumb/7/72/tkom_logo.png/250px-tkom_logo.png)](offline_stub)
+[![tkom logo.png](_wikidata_images_thumb_7_72_tkom_logo.png_250px-tkom_logo.png)](offline_stub)
 
 Released: Feb 09, 2017
 
@@ -26,10 +24,10 @@ Each location is 4 by 4 km having an area of 16 km2 (*9.94 mi2*) to be explor
 
 ### Gallery
 
-* [![tkom screenshot 1.jpg](/wikidata/images/thumb/b/be/tkom_screenshot_1.jpg/192px-tkom_screenshot_1.jpg)](offline_stub)
-* [![tkom screenshot 8.jpg](/wikidata/images/thumb/2/23/tkom_screenshot_8.jpg/192px-tkom_screenshot_8.jpg)](offline_stub)
-* [![tkom screenshot 6.jpg](/wikidata/images/thumb/0/0f/tkom_screenshot_6.jpg/192px-tkom_screenshot_6.jpg)](offline_stub)
-* [![tkom screenshot 4.jpg](/wikidata/images/thumb/d/d2/tkom_screenshot_4.jpg/192px-tkom_screenshot_4.jpg)](offline_stub)
+* [![tkom screenshot 1.jpg](_wikidata_images_thumb_b_be_tkom_screenshot_1.jpg_192px-tkom_screenshot_1.jpg)](offline_stub)
+* [![tkom screenshot 8.jpg](_wikidata_images_thumb_2_23_tkom_screenshot_8.jpg_192px-tkom_screenshot_8.jpg)](offline_stub)
+* [![tkom screenshot 6.jpg](_wikidata_images_thumb_0_0f_tkom_screenshot_6.jpg_192px-tkom_screenshot_6.jpg)](offline_stub)
+* [![tkom screenshot 4.jpg](_wikidata_images_thumb_d_d2_tkom_screenshot_4.jpg_192px-tkom_screenshot_4.jpg)](offline_stub)
 
 ### Getting Started
 

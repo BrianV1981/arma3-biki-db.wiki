@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [SPEX - Spearhead Extended](offline_stub "Category:SPEX - Spearhead Extended")
 
-[![](/wikidata/images/thumb/e/e6/spex_carentan_picturemap_ca.jpg/400px-spex_carentan_picturemap_ca.jpg)](offline_stub)
+[![](_wikidata_images_thumb_e_e6_spex_carentan_picturemap_ca.jpg_400px-spex_carentan_picturemap_ca.jpg)](offline_stub)
 
 Satellite Image
 

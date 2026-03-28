@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## Shack Tactical's ArmA Tactics, Techniques, and Procedures Guide
 
 Released on April 27th, 2007, the [Shack Tactical ArmA TTP](http://www.dslyecxi.com/armattp) was created to provide "a comprehensive tactical virtual warfighting guide that would both serve as doctrine for the [Shack Tactical](Shack_Tactical "Shack Tactical") community as well as act as a general tactical resource for other groups to learn from and adapt as they see fit". It was used to great success in the [Shack Tactical](Shack_Tactical "Shack Tactical") community throughout 2007 and has continued to provide a strong foundation to the community's tactical cohesion in 2008.

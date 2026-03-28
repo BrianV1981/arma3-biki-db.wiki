@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Categories: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")[GUI Topics](offline_stub "Category:GUI Topics")
 
 [Take On Helicopters](Take_On_Helicopters "Take On Helicopters") introduced ability to recolor menu and HUD colors. Community creators can define new presets or use user's colors using following configs and functions.
 
 ## Presets
 
-[![](/wikidata/images/thumb/b/bd/UI_InterfaceColors.jpg/200px-UI_InterfaceColors.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_bd_UI_InterfaceColors.jpg_200px-UI_InterfaceColors.jpg)](offline_stub)
 
 Interface Colors menu
 

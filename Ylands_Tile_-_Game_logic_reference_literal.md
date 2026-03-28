@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Game logic reference literal](index "Ylands Tile - Game logic reference literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

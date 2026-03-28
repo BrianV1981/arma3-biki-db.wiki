@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 This page deals with all **Arma 3** sides, which has more than previous games. See the [Side](Side "Side") page to see previous titles' available sides.
 
@@ -16,7 +14,7 @@ Also:
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Side_Relations "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#side-relations-biki-export-scripts) page.
 
 ### Sides Friendship
 
@@ -93,8 +91,8 @@ The [renegade](sideEnemy "sideEnemy") rating threshold is *below* -2000 (e.g -20
 
 1. Group your civilians with an [east](east "east") leader
 2. Delete the [east](east "east") leader on mission load:
-   * Put <deleteVehicle> [this](Magic_Variables#this_2) in the officer's initialisation field.
-   * Alternatively, set the **[probability of presence](Eden_Editor__System#Attributes "Eden Editor: System")** slider of the officer to **zero**.
+   * Put <deleteVehicle> [this](Magic_Variables#this-2) in the officer's initialisation field.
+   * Alternatively, set the **[probability of presence](Eden_Editor__System#attributes-eden-editor-system)** slider of the officer to **zero**.
 3. On mission start, the [east](east "east") leader will not be here but the [civilians](civilian "civilian") will be on the [east](east "east") side.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Side_Relations&oldid=341425>"

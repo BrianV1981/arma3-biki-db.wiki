@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
@@ -33,7 +31,7 @@ Description:
     * There is also a [scripted eventhandler](BIS_fnc_addScriptedEventHandler "BIS fnc addScriptedEventHandler") called *"IntelObjectFound"* that can be registered on the intel object. The event provides the parameters [object, caller] where *object* is the intel object and *caller* the person who picked it up.
     * A Zeus who has the intel object registered as a curator editable object can also receive feedback that the intel has been picked up if the [scripted eventhandler](BIS_fnc_addScriptedEventHandler "BIS fnc addScriptedEventHandler") called *"intelObjectFound"* was registered on the curator module. The event provides the parameters [zeus, caller, object] where *zeus* is the curator module, *caller* the person who picked it up and *object* is the intel object.
 
-    The usage of these scripted event handlers is shown in [Example 3](#Example_3).
+    The usage of these scripted event handlers is shown in [Example 3](#example-3).
 
 Execution:
 :   [call](call "call")
@@ -58,33 +56,33 @@ Example 1:
 :   Setup an object as intel from its init attribute in the editor.  
     Basic version including *picture*, *title*, *description*, *recipients* and *sides that can interact with it*:
 
-    [[this](Magic_Variables#this_2)] <call> BIS_fnc_initIntelObject;
+    [[this](Magic_Variables#this-2)] <call> BIS_fnc_initIntelObject;
     <if> (<isServer>) <then>
     {
     // Diary picture:
-    [this](Magic_Variables#this_2) <setVariable> [
+    [this](Magic_Variables#this-2) <setVariable> [
     "RscAttributeDiaryRecord_texture",
     "a3\structures_f_epc\Items\Documents\Data\document_secret_01_co.paa", // Path to picture
     <true>
     ];
     // Diary Title and Description:
     [
-    [this](Magic_Variables#this_2),
+    [this](Magic_Variables#this-2),
     "RscAttributeDiaryRecord",
     ["New Intel", "The enemies have a cave troll!"] // Array in format [Title, Description]
     ] <call> <BIS_fnc_setServerVariable>;
     // Diary entry shared with (follows BIS_fnc_MP target rules):
-    [this](Magic_Variables#this_2) <setVariable> ["recipients", <west>, <true>];
+    [this](Magic_Variables#this-2) <setVariable> ["recipients", <west>, <true>];
     // Sides that can interact with the intel object:
-    [this](Magic_Variables#this_2) <setVariable> ["RscAttributeOwners", [<west>], <true>];
+    [this](Magic_Variables#this-2) <setVariable> ["RscAttributeOwners", [<west>], <true>];
     };
 
 Example 2:
-:   To set up an object as intel from its init attribute in the editor with a custom [addAction](addAction "addAction") title, replace the first line of [Example 1](#Example_1) with the following:
+:   To set up an object as intel from its init attribute in the editor with a custom [addAction](addAction "addAction") title, replace the first line of [Example 1](#example-1) with the following:
 
     <if> (<hasInterface>) <then>
     {
-    [this](Magic_Variables#this_2) <addAction> [
+    [this](Magic_Variables#this-2) <addAction> [
     "Pick up laptop", // custom addAction title
     { [[_this](Magic_Variables#this), "action"] <spawn> BIS_fnc_initIntelObject },
     [],
@@ -101,32 +99,32 @@ Example 3:
 :   Set up an object as intel from its init attribute in the editor.  
     Basic version plus curator and scripted event handlers:
 
-    [[this](Magic_Variables#this_2)] <call> BIS_fnc_initIntelObject;
+    [[this](Magic_Variables#this-2)] <call> BIS_fnc_initIntelObject;
     <if> (<isServer>) <then>
     {
     // Diary picture:
-    [this](Magic_Variables#this_2) <setVariable> [
+    [this](Magic_Variables#this-2) <setVariable> [
     "RscAttributeDiaryRecord_texture",
     "a3\structures_f_epc\Items\Documents\Data\document_secret_01_co.paa", // Path to picture
     <true>
     ];
     // Diary Title and Description:
     [
-    [this](Magic_Variables#this_2),
+    [this](Magic_Variables#this-2),
     "RscAttributeDiaryRecord",
     ["New Intel", "The enemies have a cave troll!"] // Array in format [Title, Description]
     ] <call> <BIS_fnc_setServerVariable>;
     // Diary entry shared with (follows BIS_fnc_MP target rules):
-    [this](Magic_Variables#this_2) <setVariable> ["recipients", <west>, <true>];
+    [this](Magic_Variables#this-2) <setVariable> ["recipients", <west>, <true>];
     // Sides that can interact with the intel object:
-    [this](Magic_Variables#this_2) <setVariable> ["RscAttributeOwners", [<west>], <true>];
+    [this](Magic_Variables#this-2) <setVariable> ["RscAttributeOwners", [<west>], <true>];
     // Register intel object with Zeus as curator editable (_zeus is the curator module):
-    _zeus <addCuratorEditableObjects> [[[this](Magic_Variables#this_2)], <false>];
+    _zeus <addCuratorEditableObjects> [[[this](Magic_Variables#this-2)], <false>];
     // Add Zeus scripted event:
     [_zeus, "IntelObjectFound", {<hint> "Intel found"}] <call> <BIS_fnc_addScriptedEventHandler>;
     // Add a scripted event that notifies all clients via systemChat when the intel is found:
     [
-    [this](Magic_Variables#this_2),
+    [this](Magic_Variables#this-2),
     "IntelObjectFound",
     {
     <params> ["", "_foundBy"];

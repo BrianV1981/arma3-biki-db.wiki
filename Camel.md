@@ -1,11 +1,9 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Vehicles](offline_stub "Category:Operation Flashpoint: Vehicles")[ArmA: Armed Assault: Vehicles](offline_stub "Category:ArmA: Armed Assault: Vehicles")
 
 | **Camel** | |
 | --- | --- |
 | [Ofp camel.jpg](offline_stub) | |
-| Crew | 1 [Pilot](Crew#Camel_Pilot "Crew") |
+| Crew | 1 [Pilot](Crew#camel-pilot-crew) |
 | Armor | 15 |
 | Speed | 188 |
 | Weapons | vickers |
@@ -26,13 +24,13 @@ The famous (or infamous) Sopwith Camel was a British fighter aircraft during the
 
 ## Gallery
 
-* [![Camel v1 (OFP)](/wikidata/images/thumb/6/6b/Ofp_camel2.jpg/120px-Ofp_camel2.jpg)](offline_stub "Camel v1 (OFP)")
+* [![Camel v1 (OFP)](_wikidata_images_thumb_6_6b_Ofp_camel2.jpg_120px-Ofp_camel2.jpg)](offline_stub "Camel v1 (OFP)")
 
   Camel v1 (OFP)
-* [![Camel v1 (Armed Assault)](/wikidata/images/thumb/1/13/CamelE_sla_01.jpg/120px-CamelE_sla_01.jpg)](offline_stub "Camel v1 (Armed Assault)")
+* [![Camel v1 (Armed Assault)](_wikidata_images_thumb_1_13_CamelE_sla_01.jpg_120px-CamelE_sla_01.jpg)](offline_stub "Camel v1 (Armed Assault)")
 
   Camel v1 (Armed Assault)
-* [![Camel (Armed Assault)](/wikidata/images/thumb/9/9d/Camel.jpg/120px-Camel.jpg)](offline_stub "Camel (Armed Assault)")
+* [![Camel (Armed Assault)](_wikidata_images_thumb_9_9d_Camel.jpg_120px-Camel.jpg)](offline_stub "Camel (Armed Assault)")
 
   Camel (Armed Assault)
 
@@ -41,9 +39,9 @@ The famous (or infamous) Sopwith Camel was a British fighter aircraft during the
 | Sides | [USA](Operation_Flashpoint__USA "Operation Flashpoint: USA") |  [Red Army](Operation_Flashpoint__Red_Army "Operation Flashpoint: Red Army") |  [FIA](Operation_Flashpoint__FIA "Operation Flashpoint: FIA") | *Civilians* |
 | Men | [Soldier](Soldier "Soldier") | [Grenadier](Grenadier "Grenadier") | *Medic* | *Machinegunner* | *LAW Soldier* | *AT Soldier |* Sniper *|* Saboteur *|* Officer *| [Crew](Crew "Crew") |* Special |
 | Car | [Jeep](Jeep "Jeep") | [5ton Truck](5t_truck "5t truck") | [UAZ](UAZ "UAZ") | [Ural](Ural "Ural") | *Skoda* | *PV3S* | *Tractor* | *Mini* | *Trabant* | *SCUD* | *Bus* | [HMMWV](HMMWV "HMMWV") |
-| Armored | [M113](M113 "M113") | [M1A1](M1A1 "M1A1") | [M60](M60__Tank_ "M60 (Tank)") | [M2A2](M2A2 "M2A2") | [BMP](Russian_BMP_series#BMP-1 "Russian BMP series") | [BRDM](BRDM "BRDM") | [T72](Russian_T-Tank_series#T-72 "Russian T-Tank series") | [T80](Russian_T-Tank_series#T-80 "Russian T-Tank series") | [T55](Russian_T-Tank_series#T-55 "Russian T-Tank series") | [Shilka](Shilka "Shilka")| *Boats* | *Static Weapons* |
+| Armored | [M113](M113 "M113") | [M1A1](M1A1 "M1A1") | [M60](M60__Tank_ "M60 (Tank)") | [M2A2](M2A2 "M2A2") | [BMP](Russian_BMP_series#bmp-1-russian-bmp-series) | [BRDM](BRDM "BRDM") | [T72](Russian_T-Tank_series#t-72-russian-t-tank-series) | [T80](Russian_T-Tank_series#t-80-russian-t-tank-series) | [T55](Russian_T-Tank_series#t-55-russian-t-tank-series) | [Shilka](Shilka "Shilka")| *Boats* | *Static Weapons* |
 | Air | [AH1](AH1 "AH1") | [AH64](AH64 "AH64") | [A10](A10 "A10") | [UH60](UH60 "UH60") | [OH58](OH58 "OH58") | [CH47D](CH47D "CH47D") | [Su25](Su25 "Su25") | [Mi24](Mi24 "Mi24") | [Mi17](Mi17 "Mi17") | [Ka50](Ka50 "Ka50") | [Cessna](Cessna "Cessna") | Camel |
-| Support | [5ton Truck](5ton_Truck "5ton Truck") | [Ural](Ural "Ural") | *PV3S* | [M113 Ambulance](M113 "M113") | [BMP ambulance](Russian_BMP_series#BMP-1 "Russian BMP series") | [UAZ](UAZ "UAZ") |
+| Support | [5ton Truck](5ton_Truck "5ton Truck") | [Ural](Ural "Ural") | *PV3S* | [M113 Ambulance](M113 "M113") | [BMP ambulance](Russian_BMP_series#bmp-1-russian-bmp-series) | [UAZ](UAZ "UAZ") |
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Camel&oldid=290424>"
 

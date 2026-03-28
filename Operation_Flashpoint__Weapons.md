@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")[CfgWeapons](offline_stub "Category:CfgWeapons")
 
 This is a list of Weapon Classnames and their associated Ammo and/or Magazine Classnames available in Operation Flashpoint, Operation Flashpoint: Resistance and Operation Flashpoint: Elite.

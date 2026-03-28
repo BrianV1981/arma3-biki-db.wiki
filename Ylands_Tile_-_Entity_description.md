@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity description](index "Ylands Tile - Entity description"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Description
 
-[![YlandsTile-503-get.png](/wikidata/images/1/1f/YlandsTile-503-get.png)](offline_stub)
+[![YlandsTile-503-get.png](_wikidata_images_1_1f_YlandsTile-503-get.png)](offline_stub)
 
-[![YlandsTile-503-set.png](/wikidata/images/a/af/YlandsTile-503-set.png)](offline_stub)
+[![YlandsTile-503-set.png](_wikidata_images_a_af_YlandsTile-503-set.png)](offline_stub)
 
 ```
 get description(): string;

@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Mission Editor User Interface (OFP)](index "Mission Editor User Interface (OFP)"))  
 
 Category: [Disambiguation Pages](offline_stub "Category:Disambiguation Pages")
 
-![Disambiguation](/wikidata/images/6/69/Disambig.png "Disambiguation")
+![Disambiguation](_wikidata_images_6_69_Disambig.png "Disambiguation")
 
 This [disambiguation page](offline_stub "Category:Disambiguation Pages") lists articles associated with the same title.
 

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Build Campfire Fire Event](index "Ylands Tile - On Build Campfire Fire Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Create Campfire
 
-[![YlandsTile-470.png](/wikidata/images/3/3d/YlandsTile-470.png)](offline_stub)
+[![YlandsTile-470.png](_wikidata_images_3_3d_YlandsTile-470.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when **entity** (e. g. stick) is **lit** and becomes a campfire.
 
 ## On Create Campfire
 
-[![YlandsTile-471.png](/wikidata/images/2/26/YlandsTile-471.png)](offline_stub)
+[![YlandsTile-471.png](_wikidata_images_2_26_YlandsTile-471.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 🕖
 
 This information is **obsolete**. Reason: This tool has been replaced by [Work Drive](Work_Drive "Work Drive") and is now deprecated.

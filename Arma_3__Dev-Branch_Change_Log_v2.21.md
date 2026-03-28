@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Dev-Branch Change Logs](offline_stub "Category:Arma 3: Dev-Branch Change Logs")
 
 # 04-03-2026
@@ -210,7 +208,7 @@ Missed in prior logs:
 * Added: *-noWindowBorder* command line parameter to start game in borderless window
 * Changed: The "Copy Version" hotkey now also works in camera sequences and multiplayer
 * Fixed: [selectLeader](selectLeader "selectLeader") could select a leader who is in a different group - this could lead to game crash, now the command does an implicit 'join' into the group
-* Fixed: Some [Group Event Handlers](Arma_3__Event_Handlers#Group_Event_Handlers "Arma 3: Event Handlers") could cause game crash if the Event Handler code would re-trigger the event
+* Fixed: Some [Group Event Handlers](Arma_3__Event_Handlers#group-event-handlers-arma-3-event-handlers) could cause game crash if the Event Handler code would re-trigger the event
 * Added: [disableAI](disableAI "disableAI") command to block all AI leader commanding
 * Fixed: [lockCameraTo](lockCameraTo "lockCameraTo") with temporary flag could get stuck if the target is beyond turret limits
 * Added: Option for soft-set of turret limits to the [setTurretLimits](setTurretLimits "setTurretLimits") script command - [FT-T170696](https://feedback.bistudio.com/T170696)
@@ -276,7 +274,7 @@ Missed in prior logs:
 * Fixed: Spectrum Device scripts could switch the camera back to the player when using ADS and switching to it on a remote-controlled character (thanks *Rook*)
 * Fixed: It was possible to get stuck in Showcase Laws of War's "Non-Combatants" simulation when respawning after clearing a room
 * Tweaked: Restored some darkness to Showcase Zeus as intended by its creator
-* Added: Syntax highlight template for the Notepad++ export to [script command utility](Arma_3__Utilities#Script_Commands "Arma 3: Utilities")
+* Added: Syntax highlight template for the Notepad++ export to [script command utility](Arma_3__Utilities#script-commands-arma-3-utilities)
 
 **ENGINE**
 
@@ -288,7 +286,7 @@ Missed in prior logs:
 * Added: [removeWeaponItem](removeWeaponItem "removeWeaponItem") script command
 * Fixed: Mismatch of shot dispersion in multiplayer - <https://feedback.bistudio.com/T194410>
 * Tweaked: Amphibious tank steering in water - <https://feedback.bistudio.com/T170421>
-* Fixed: ["Take"](Arma_3__Event_Handlers#Take "Arma 3: Event Handlers") Entity Event Handler did not fire when using the "Rearm" action - <https://feedback.bistudio.com/T194245>
+* Fixed: ["Take"](Arma_3__Event_Handlers#take-arma-3-event-handlers) Entity Event Handler did not fire when using the "Rearm" action - <https://feedback.bistudio.com/T194245>
 * Fixed: Creating a [CYCLE waypoint](Waypoints "Waypoints") sometimes crashed the game
 * Fixed: [nearSupplies](nearSupplies "nearSupplies") alternate syntax did not work - <https://feedback.bistudio.com/T194780>
 * Fixed: [calculatePath](calculatePath "calculatePath") did not work when the starting position was too far out of terrain bounds - <https://feedback.bistudio.com/T193491>
@@ -364,9 +362,9 @@ Missed in prior logs:
 
 **ENGINE**
 
-* Fixed: [Mission Event Handler](Arma_3__Event_Handlers#Mission_Event_Handlers "Arma 3: Event Handlers") arguments of type Object/Group/Script would become null after loading a savegame
+* Fixed: [Mission Event Handler](Arma_3__Event_Handlers#mission-event-handlers-arma-3-event-handlers) arguments of type Object/Group/Script would become null after loading a savegame
 * Added: Alternate syntax for [spawn](spawn "spawn") without arguments
-* Added: [Script handle promises](Script_Handle#Promise_Handles "Script Handle")
+* Added: [Script handle promises](Script_Handle#promise-handles-script-handle)
 * Fixed: Depth of Field post-processing effect could not be applied multiple times - [FT-T163827](https://feedback.bistudio.com/T163827)
 * Fixed: Executing [allDiaryRecords](allDiaryRecords "allDiaryRecords")/[allDiarySubjects](allDiarySubjects "allDiarySubjects") after a diary change would block the visual update
 * Fixed: Game freeze when holding down the PrintScreen key
@@ -437,9 +435,9 @@ Missed in prior logs:
 * Added: *-cpuMainThreadAffinity* command line parameter
 * Added: [getServerInfo](getServerInfo "getServerInfo") command now forwards the "PublicSettings" class from [server.cfg](Arma_3__Server_Config_File "Arma 3: Server Config File")
 * Added: *OnMissionInit*/*OnMarkerCreated*/*OnHandleChatMessage* server-side events
-* Added: [spawn](spawn "spawn") [server-side script](Arma_3__Server_Side_Scripting#Shared_Commands "Arma 3: Server Side Scripting") command
+* Added: [spawn](spawn "spawn") [server-side script](Arma_3__Server_Side_Scripting#shared-commands-arma-3-server-side-scripting) command
 * Fixed: *mfdMaxUserValues* config entry was loaded too late (after MFDs were already initialized with a maximum of 50)
-* Added: Option to *disableChannels* [Mission](Mission_Parameters "Mission Parameters") and [Server](Arma_3__Server_Config_File#Server_Options "Arma 3: Server Config File") parameter to disable map drawing and map marker placement from UI per chat channel
+* Added: Option to *disableChannels* [Mission](Mission_Parameters "Mission Parameters") and [Server](Arma_3__Server_Config_File#server-options-arma-3-server-config-file) parameter to disable map drawing and map marker placement from UI per chat channel
 * Fixed: [fullCrew](fullCrew "fullCrew") was returning empty driver position for the static weapon
 * Fixed: Difficulty option checkboxes were not saving correctly - [FT-T192324](https://feedback.bistudio.com/T192324)
 * Fixed: [remoteExec](remoteExec "remoteExec") failing when used with #mission restart command - [FT-T190364](https://feedback.bistudio.com/T190364)

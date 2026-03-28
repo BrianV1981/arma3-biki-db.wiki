@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set is active Custom Post Process](index "Ylands Tile - Get-set is active Custom Post Process"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 1.1](offline_stub "Category:Ylands 1.1")
 
-[![Get-set active custom post process.png](/wikidata/images/d/dd/Get-set_active_custom_post_process.png)](offline_stub)
+[![Get-set active custom post process.png](_wikidata_images_d_dd_Get-set_active_custom_post_process.png)](offline_stub)
 
 * Allows to **get** / **set** if target [custom post process](Ylands_Game_logic_-_Custom_Post_Process "Ylands:Game logic - Custom Post Process") of target player is active.
 * When setting the **smoothing**, it determines the fade-in of the newly activated effect.

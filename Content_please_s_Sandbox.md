@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Content please's Sandbox](index "Content please's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

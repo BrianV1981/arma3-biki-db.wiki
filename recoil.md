@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [recoil](index "recoil"))  
 
 Category: [Arma 3: Weapon & Magazine Configuration](offline_stub "Category:Arma 3: Weapon & Magazine Configuration")

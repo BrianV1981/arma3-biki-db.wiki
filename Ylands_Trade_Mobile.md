@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Trade Mobile](index "Ylands Trade Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

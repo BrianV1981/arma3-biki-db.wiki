@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Switch On-Off Entity Event](index "Ylands Tile - On Switch On-Off Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Switch Off
 
-[![YlandsTile-58.png](/wikidata/images/5/5b/YlandsTile-58.png)](offline_stub)
+[![YlandsTile-58.png](_wikidata_images_5_5b_YlandsTile-58.png)](offline_stub)
 
 ### Availability
 
@@ -18,7 +16,7 @@ Called whenever a switch is turned off,
 
 ## On Switch Off
 
-[![YlandsTile-396.png](/wikidata/images/8/8a/YlandsTile-396.png)](offline_stub)
+[![YlandsTile-396.png](_wikidata_images_8_8a_YlandsTile-396.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")[Reference Lists](offline_stub "Category:Reference Lists")
 
 Arma 3 documentation is scattered to the 4 winds, and this applies to config file properties as much as anything.
@@ -125,7 +123,7 @@ A "monetary" value for each weapon.
 
 This helps AI units decide on whether a weapon is worth using. Presumably AI does not waste high-cost weapons on low-threat or otherwise inappropriate targets. Seems to be vaguely calibrated in units of 1/3-1/4 $USD.
 
-[A](CfgAmmo_Config_Reference#cost "CfgAmmo Config Reference"), [B](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_cost.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CcfgAmmo%7C_____12) (contradictory)
+[A](CfgAmmo_Config_Reference#cost-cfgammo-config-reference), [B](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_cost.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CcfgAmmo%7C_____12) (contradictory)
 
 ### deflecting
 
@@ -209,7 +207,7 @@ A type of missile guidance.
 
 True means the missile has SACLOS guidance (i.e. it continuously adjusts to fly toward wherever the player's crosshairs point).
 
-[A](CfgAmmo_Config_Reference#manualControl "CfgAmmo Config Reference"), [B](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_manualControl.htm?Highlight=manualcontrol)
+[A](CfgAmmo_Config_Reference#manualcontrol-cfgammo-config-reference), [B](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_manualControl.htm?Highlight=manualcontrol)
 
 ### maneuvrability
 
@@ -219,7 +217,7 @@ Affects missile turning ability.
 
 Higher is more maneuverable. It's claimed very high values (>30) may cause missiles to over-maneuver and spin out of control.
 
-[A](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_maneuvrability.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CcfgAmmo%7C_____45), [B](CfgAmmo_Config_Reference#maneuvrability "CfgAmmo Config Reference")
+[A](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_maneuvrability.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CcfgAmmo%7C_____45), [B](CfgAmmo_Config_Reference#maneuvrability-cfgammo-config-reference)
 
 ### maxControlRange
 
@@ -227,7 +225,7 @@ Higher is more maneuverable. It's claimed very high values (>30) may cause missi
 
 Maximum range for guided missile flight--whatever the guidance type--after which the missile spins out of control. (See "timeToLive").
 
-[A](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_maxControlRange.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CcfgAmmo%7C_____47), [B](CfgAmmo_Config_Reference#maxControlRange "CfgAmmo Config Reference")
+[A](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_maxControlRange.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CcfgAmmo%7C_____47), [B](CfgAmmo_Config_Reference#maxcontrolrange-cfgammo-config-reference)
 
 ### maxSpeed
 
@@ -269,7 +267,7 @@ Note: advanced modders should be aware that low simulationStep values appear to 
 
 Engine power of missiles and rockets. (See "thrustTime").
 
-[A](Weapons_settings "Weapons settings"), [B](CfgAmmo_Config_Reference#thrustTime "CfgAmmo Config Reference")
+[A](Weapons_settings "Weapons settings"), [B](CfgAmmo_Config_Reference#thrusttime-cfgammo-config-reference)
 
 ### thrustTime
 
@@ -279,7 +277,7 @@ How many seconds the rocket motor will produces thrust before dying out.
 
 (Keep in mind that regardless of these thrust properties, "maxSpeed" puts a ceiling on missile speed).
 
-[A](Weapons_settings "Weapons settings"), [B](CfgAmmo_Config_Reference#thrustTime "CfgAmmo Config Reference"), [C](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_thrustTime.htm?Highlight=thrusttime)
+[A](Weapons_settings "Weapons settings"), [B](CfgAmmo_Config_Reference#thrusttime-cfgammo-config-reference), [C](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_thrustTime.htm?Highlight=thrusttime)
 
 ### timeToLive
 
@@ -317,7 +315,7 @@ How long AI units will notice the projectile. (See "visibleFireTime").
 
 Values less than 5 supposedly cause problems because there can be 5 seconds between AI attention tests.
 
-[A](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_visibleFireTime.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CcfgAmmo%7C_____86), [B](CfgAmmo_Config_Reference#visibleFireTime "CfgAmmo Config Reference")
+[A](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgAmmo/amm_visibleFireTime.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CcfgAmmo%7C_____86), [B](CfgAmmo_Config_Reference#visiblefiretime-cfgammo-config-reference)
 
 ## CfgMagazines
 
@@ -345,7 +343,7 @@ AI unit inaccuracy using this weapon (in X/Y).
 
 These two properties are *coefficients* multiplied by the inherent weapon "dispersion" value. These are maximum values for inexperienced AI; as AI experience goes up, these values are shifted toward 1.0 (no extra dispersion). Supposedly there are other factors that influence AI inaccuracy besides these dispersion properties. (See "dispersion").
 
-[A](Weapons_settings#AI "Weapons settings")
+[A](Weapons_settings#ai-weapons-settings)
 
 ### autoFire
 
@@ -448,7 +446,7 @@ class YourModel : InheritedFromSomeWhere
 
 The typical uses are as follows. _Body controls the basic slewing/left-right motion of the turret. _Gun controls weapon elevation/up-down movement. _Hatch controls hatch movement (if any) for a crewmember turning in/out. _Roll presumably controls tilting motion of the turret (if any).
 
-[A](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgVehicles/A_cpp/cpp_animSourceBody.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CCfgVehicles%7C_____31), [B](Turret_Config_Reference#A "Turret Config Reference")
+[A](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgVehicles/A_cpp/cpp_animSourceBody.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CCfgVehicles%7C_____31), [B](Turret_Config_Reference#a-turret-config-reference)
 
 ### armor (global)
 
@@ -458,7 +456,7 @@ Overall hit points/'health' for the vehicle. Once fully depleted by damage, the 
 
 You will often see this property referred to as "armor (int)". Supposedly object radius somehow modifies this value, although the formulas offered by BI don't make much sense. Note that locational hit-points are derived from this value--determined by each HitPoint class's own "armor" (float) value. So the lower this value, the weaker all the vehicle's corresponding location HitPoints will also be (i.e. the more damage a location takes with each hit).
 
-[A](https://resources.bisimulations.com/w/index.php?title=Damage_Modeling:_Objects#armor), [B](CfgVehicles_Config_Reference#armor_.28integer.29 "CfgVehicles Config Reference"), [C](Damage "Damage").
+[A](https://resources.bisimulations.com/w/index.php?title=Damage_Modeling:_Objects#armor), [B](CfgVehicles_Config_Reference#armor-28integer29-cfgvehicles-config-reference), [C](Damage "Damage").
 
 ### armorStructural
 
@@ -478,7 +476,7 @@ Speed below which brakes are automatically applied to slow the vehicle to a stop
 
 If the value is too low, it will make the vehicle very difficult to bring to a complete stop. If it is too high, the vehicle will brake while you are trying to drive slowly.
 
-[A](Arma_3_Cars_Config_Guidelines#PhysX_3_integration "Arma 3 Cars Config Guidelines"), [B](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgVehicles/B_cpp/cpp_brakeIdleSpeed.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CCfgVehicles%7C_____53)
+[A](Arma_3_Cars_Config_Guidelines#physx-3-integration-arma-3-cars-config-guidelines), [B](https://manuals.bisimulations.com/vbs3/3-0/devref/#Config_Manual/CfgVehicles/B_cpp/cpp_brakeIdleSpeed.htm%3FTocPath%3D4%2520Configuration%2520Manual%7CCfgVehicles%7C_____53)
 
 ### cost
 
@@ -503,7 +501,7 @@ In BI configs, this array never seems to vary much from the default: 0.95 for ev
 BI says "if there is [a] better gear and effectivity is below this value then [the game] change[s] gear"--not very clear what this means.
 However, reading NVIDIA documentation suggests the array values may simply represent the proportion of max engine RPM rather than some abstract "effectivity" value; in that case once the engine revs above(below) the RPM value, the game will shift one gear up(down).
 
-[A](Arma_3_Cars_Config_Guidelines#Differential_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicleautoboxdata)
+[A](Arma_3_Cars_Config_Guidelines#differential-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicleautoboxdata)
 
 ### clutchStrength
 
@@ -513,7 +511,7 @@ How 'tight' the clutch is--how quickly gear changes affect vehicle speed.
 
 Low values will mean more 'slippage' and slower acceleration after gear changes, higher values mean less slippage and quicker delivery of power to the wheels after a gear shift. BI recommends starting with a value of 10 (for CarX anyway, TankX config values are typically closer to 100). (See "thrustDelay").
 
-[A](Arma_3_Cars_Config_Guidelines#Differential_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicleclutchdata)
+[A](Arma_3_Cars_Config_Guidelines#differential-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicleclutchdata)
 
 ### crewExplosionProtection
 
@@ -599,7 +597,7 @@ engineLosses bleed energy from the vehicle due to inefficiencies in the engine. 
 
 Engine power in kW. (hp * 0.745699872 = kW).
 
-[A](Arma_3_Cars_Config_Guidelines#Engine_parameters "Arma 3 Cars Config Guidelines")
+[A](Arma_3_Cars_Config_Guidelines#engine-parameters-arma-3-cars-config-guidelines)
 
 ### explosionShielding (global)
 
@@ -711,7 +709,7 @@ Note: hiddenSelections are *not* intended for hiding or texture-swapping *damage
 
 See also: <#hiddenSelectionsTextures[]>
 
-[ [A](https://manuals.bisimulations.com/vbs3/3-0/devref/Content/Config_Manual/CfgVehicles/H_cpp/cpp_hiddenSelections.htm), [B](http://forums.bistudio.com/showthread.php?93033-Hidden-Selections), [C](http://fab.ofp.free.fr/Tutorials/Hidden_Selections.htm), [D](http://tactical.nekromantix.com/wiki/doku.php?id=arma2:texturing:hiddenselectionstextures) [E](ArmA__Howto_Model_Config#sectionsInherit_.3D_.22.22.3B "ArmA: Howto Model Config")]
+[ [A](https://manuals.bisimulations.com/vbs3/3-0/devref/Content/Config_Manual/CfgVehicles/H_cpp/cpp_hiddenSelections.htm), [B](http://forums.bistudio.com/showthread.php?93033-Hidden-Selections), [C](http://fab.ofp.free.fr/Tutorials/Hidden_Selections.htm), [D](http://tactical.nekromantix.com/wiki/doku.php?id=arma2:texturing:hiddenselectionstextures) [E](ArmA__Howto_Model_Config#sectionsinherit-3d-22223b-arma-howto-model-config)]
 
 ### hiddenSelectionsTextures[]
 
@@ -762,7 +760,7 @@ If true, the game hides any weapons being carried by the crewmember/passenger wh
 
 RPM level when engine is idling--this affects the engine sound. (See "redRpm").
 
-[A](Arma_3_Tanks_Config_Guidelines#Engine_parameters "Arma 3 Tanks Config Guidelines")
+[A](Arma_3_Tanks_Config_Guidelines#engine-parameters-arma-3-tanks-config-guidelines)
 
 ### inGunnerMayFire
 
@@ -792,7 +790,7 @@ List of magazines available to the weapons at this turret. (Magazine names come 
 
 Maximum rotational speed of engine. (revolutions-per-minute * 0.104719755 = radians-per-second).
 
-[A](Arma_3_Cars_Config_Guidelines#Engine_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicleenginedata)
+[A](Arma_3_Cars_Config_Guidelines#engine-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicleenginedata)
 
 ### minTotalDamageTreshold
 
@@ -810,7 +808,7 @@ This works the same way as minimalHit does for HitPoint locations: damage receiv
 
 <?> Proportion of top speed that is considered "normal speed" (as opposed to "fast speed" or "slow speed"). Not at all sure what this does in the game, read the cryptic description in the link and see what you can decipher from it...
 
-[A](Arma_3_Cars_Config_Guidelines#Different_amount_of_torque "Arma 3 Cars Config Guidelines")
+[A](Arma_3_Cars_Config_Guidelines#different-amount-of-torque-arma-3-cars-config-guidelines)
 
 ### outGunnerMayFire
 
@@ -828,7 +826,7 @@ If true, the crewmember at this turret can move the view and fire any attached w
 
 Maximum engine torque. (=enginePower*1000/maxOmega).
 
-[A](Arma_3_Cars_Config_Guidelines#Engine_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicleenginedata)
+[A](Arma_3_Cars_Config_Guidelines#engine-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicleenginedata)
 
 ### radarType
 
@@ -838,7 +836,7 @@ Maximum engine torque. (=enginePower*1000/maxOmega).
 
 Maximum engine RPM--this affects the engine sound; just use "maxOmega" translated into RPM (multiply by ~9.5493). (See "idleRpm").
 
-[A](Arma_3_Tanks_Config_Guidelines#Engine_parameters "Arma 3 Tanks Config Guidelines")
+[A](Arma_3_Tanks_Config_Guidelines#engine-parameters-arma-3-tanks-config-guidelines)
 
 ### secondaryExplosion
 
@@ -904,7 +902,7 @@ How well a tank can turn, higher = better turning ability.
 
 This is possibly some kind of coefficient that generates turning power for a TankX vehicle. The value apparently needs to be very high, on the order of 20-30 * vehicle weight (in kg) or more<?>.
 
-[(comment in "Samples_F\Test_Tank_01\CfgVehicles.hpp"), [A](Arma_3_Tanks_Config_Guidelines#Engine_parameters "Arma 3 Tanks Config Guidelines")]
+[(comment in "Samples_F\Test_Tank_01\CfgVehicles.hpp"), [A](Arma_3_Tanks_Config_Guidelines#engine-parameters-arma-3-tanks-config-guidelines)]
 
 ### thermalMode[]
 
@@ -918,7 +916,7 @@ If a Turret has "TI" in its visionMode[], it can list one or more thermalMode[]'
 
 **float array**
 
-See [FilmGrain](Post_Process_Effects#FilmGrain "Post Process Effects") Post Processing effect.
+See [FilmGrain](Post_Process_Effects#filmgrain-post-process-effects) Post Processing effect.
 This defines thermal noise effect.
 A 8 element array (Two more arguments than filmgrain)
 intensity, sharpness, grainSize, intensityX0, intensityX1, monochromatic, static, blurCoef
@@ -927,7 +925,7 @@ the blurCoef (default 0.5) specifies how blurry the result image is.
 
 If you leave this array empty or undefined, engine will use default values.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ### thermalResolution[]
 
@@ -982,7 +980,7 @@ Time it takes for engine to send power to the wheels from a stop.
 
 This property does not affect already moving vehicles (see "clutchStrength" for something along those lines). Values >0 are suggested to reduce the chance that the vehicle's wheels slip every time it starts from a stop.
 
-[A](Arma_3_Cars_Config_Guidelines#PhysX_3_integration "Arma 3 Cars Config Guidelines")
+[A](Arma_3_Cars_Config_Guidelines#physx-3-integration-arma-3-cars-config-guidelines)
 
 ### torqueCurve[]
 
@@ -992,7 +990,7 @@ An array describing how much torque the engine generates at various rotational s
 
 The values are normalized (0-1) so any units can be used to derive these values. The array consists of pairs of values in the form { {rotation1,torque1},{rotation2, torque2}, ...}. The first value in each pair tells the game how far along the RPM curve we are, the second value tells it how much to scale the peakTorque output. These are used to create a virtual graph which the game uses to determine engine power at various rotational speeds.
 
-[A](Arma_3_Cars_Config_Guidelines#Engine_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicleenginedata)
+[A](Arma_3_Cars_Config_Guidelines#engine-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicleenginedata)
 
 ### transmissionLosses
 
@@ -1231,9 +1229,9 @@ Modifies how global vehicle health is affected by 'splash' damage (indirectHit).
 
 A factor applied to indirectHit damage. Values < 1 make a location resistant to indirectHit damage. Values > 1 make the location more sensitive.
 
-See also: [#explosionShielding (global)](#explosionShielding_(global)).
+See also: [#explosionShielding (global)](#explosionshielding-global)).
 
-[ [A](Arma_3_Weapon_Config_Guidelines#Explosion_shielding "Arma 3 Weapon Config Guidelines"), [B](Arma_3_Tanks_Config_Guidelines#New_attributes "Arma 3 Tanks Config Guidelines") ].
+[ [A](Arma_3_Weapon_Config_Guidelines#explosion-shielding-arma-3-weapon-config-guidelines), [B](Arma_3_Tanks_Config_Guidelines#new-attributes-arma-3-tanks-config-guidelines) ].
 
 #### material
 
@@ -1265,7 +1263,7 @@ The value is a named selection containing vertices in the P3D's HitPoints LOD. T
 
 **1≥float≥0**
 
-Proportion of damage to this location that is passed on to damage global vehicle hit points. 0 = the location can be destroyed without affecting overall vehicle health (unless it is a [special hit location with hardcoded properties](#class_HitPoints_names)) . This *cannot* be used to make a location cause extra global damage (since values over 1 are treated as = 1). (For that feature, see <#depends>).
+Proportion of damage to this location that is passed on to damage global vehicle hit points. 0 = the location can be destroyed without affecting overall vehicle health (unless it is a [special hit location with hardcoded properties](#class-hitpoints-names)) . This *cannot* be used to make a location cause extra global damage (since values over 1 are treated as = 1). (For that feature, see <#depends>).
 
 #### radius
 
@@ -1273,7 +1271,7 @@ Proportion of damage to this location that is passed on to damage global vehicle
 
 Defines the size of the HitPoint vertices in this location of the vehicle's P3D model. The radius creates a "sphere" of effect around each vertex. When fire geometry within this sphere is hit, the location takes damage^.
 
-[A](Arma_3_Tanks_Config_Guidelines#New_attributes "Arma 3 Tanks Config Guidelines").
+[A](Arma_3_Tanks_Config_Guidelines#new-attributes-arma-3-tanks-config-guidelines).
 
 ^It's actually a bit more complex than this. It appears that the game applies some damage to *all* locations based on their distance from the hit, with the nearest location taking the most damage of course.
 
@@ -1281,7 +1279,7 @@ Defines the size of the HitPoint vertices in this location of the vehicle's P3D 
 
 **string**
 
-The name should match a "section" (from CfgModels). If the hit location is not associated with any section, it should be empty (*visual = "";*). Assigning a section to a hit location is optional. It is used by game to swap textures based on damage state (via the [Damage class](#class_Damage)). (See also: <#name>, [#class Damage](#class_Damage)).
+The name should match a "section" (from CfgModels). If the hit location is not associated with any section, it should be empty (*visual = "";*). Assigning a section to a hit location is optional. It is used by game to swap textures based on damage state (via the [Damage class](#class-damage)). (See also: <#name>, [#class Damage](#class-damage)).
 
 [Samples_F\Test_Tank_01\CfgVehicles.hpp].
 
@@ -1345,7 +1343,7 @@ A series of PhysX properties grouped under the "Wheels" class.
 
 The name of the bone used for wheel & suspension animations in the model's P3D/model.cfg file.
 
-[A](Arma_3_Cars_Config_Guidelines#General_parameters "Arma 3 Cars Config Guidelines")
+[A](Arma_3_Cars_Config_Guidelines#general-parameters-arma-3-cars-config-guidelines)
 
 #### boundary
 
@@ -1353,7 +1351,7 @@ The name of the bone used for wheel & suspension animations in the model's P3D/m
 
 Refers to a vertex in the model's P3D file used to determine wheel radius. The vertex is usually place on the ground plane in the P3D file.
 
-[A](Arma_3_Cars_Config_Guidelines#Model_requirements_.7Bp3d.7D "Arma 3 Cars Config Guidelines")
+[A](Arma_3_Cars_Config_Guidelines#model-requirements-7bp3d7d-arma-3-cars-config-guidelines)
 
 #### center
 
@@ -1363,7 +1361,7 @@ The axis of wheel's rotation in the model's P3D/model.cfg file.
 
 In the P3D file, 2 vertices are combined in a named selection set and are used to define the axis of the wheel's rotation.
 
-[A](Arma_3_Cars_Config_Guidelines#Model_requirements_.7Bp3d.7D "Arma 3 Cars Config Guidelines")
+[A](Arma_3_Cars_Config_Guidelines#model-requirements-7bp3d7d-arma-3-cars-config-guidelines)
 
 #### damping
 
@@ -1383,7 +1381,7 @@ Spinning friction of the Wheel (the rate at which it slows down).
 
 Higher equals more friction/harder to move. All the damping__ properties appear to be coefficients affecting the friction of the Wheel against the ground. (Presumably different ground materials influence final friction). BI recommends values between 0.25-2 (for CarX anyway)
 
-[A](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclewheeldata), [B](Arma_3_Cars_Config_Guidelines#Wheel_PX_parameters "Arma 3 Cars Config Guidelines")
+[A](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclewheeldata), [B](Arma_3_Cars_Config_Guidelines#wheel-px-parameters-arma-3-cars-config-guidelines)
 
 #### dampingRateDamaged
 
@@ -1393,7 +1391,7 @@ Spinning friction of the Wheel (the rate at which it slows down) when it is dama
 
 Higher equals more friction/harder to move; this value should be higher than dampingRate but less than dampingRateDestroyed. All the damping__ properties appear to be coefficients affecting the friction of the Wheel against the ground. (Presumably different ground materials influence final friction). (see "dampingRate", "dampingRateDestroyed").
 
-[A](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclewheeldata), [B](Arma_3_Cars_Config_Guidelines#Wheel_PX_parameters "Arma 3 Cars Config Guidelines")
+[A](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclewheeldata), [B](Arma_3_Cars_Config_Guidelines#wheel-px-parameters-arma-3-cars-config-guidelines)
 
 #### dampingRateDestroyed
 
@@ -1403,7 +1401,7 @@ Spinning friction of the Wheel (the rate at which it slows down) when it has bee
 
 Higher equals more friction/harder to move; this value should be higher than dampingRateDamaged. All the damping__ properties appear to be coefficients affecting the friction of the Wheel against the ground. (Presumably different ground materials influence final friction). (see "dampingRate", "dampingRateDamaged").
 
-[A](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclewheeldata), [B](Arma_3_Cars_Config_Guidelines#Wheel_PX_parameters "Arma 3 Cars Config Guidelines")
+[A](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclewheeldata), [B](Arma_3_Cars_Config_Guidelines#wheel-px-parameters-arma-3-cars-config-guidelines)
 
 #### dampingRateInAir
 
@@ -1413,7 +1411,7 @@ Related to the mass of the Wheel, this property influences spin-slippage and acc
 
 This property is used (somehow<?>) with MOI to determine maximum speed for tanks. (See "MOI"). Theoretically, this is the rate at which the wheel slows down when spinning freely with the vehicle suspended in the air. As you increase MOI to prevent initial-wheel-spinning, you may need to counteract the speed boost(?) this creates by increasing dampingRateInAir. BI says only "tweak [dampingRateInAir] together with MOI to adjust maximum speed".
 
-[A](Arma_3_Tanks_Config_Guidelines#Wheel_PX_parameters "Arma 3 Tanks Config Guidelines")
+[A](Arma_3_Tanks_Config_Guidelines#wheel-px-parameters-arma-3-tanks-config-guidelines)
 
 #### frictionVsSlipGraph[]
 
@@ -1423,9 +1421,9 @@ This array helps define Wheel (tire) traction when turning.
 
 This array creates a simple 3-point virtual graph of friction (2nd ) at different levels of longitudinal slip (1st ). The friction values are applied as a coefficient on ground friction values--values below 1 make the vehicle more slippery, while values over 1 give it extra traction. Typically a tire would have a friction peak somewhere in the middle of the slip axis with lower values on either side. (You will often find this not to be the case in BI configs, however, where they tend to set friction quite high at all slip levels--at least with tracked vehicles).
 
-[![PhysX-slip-graph.JPG](/wikidata/images/thumb/f/fb/PhysX-slip-graph.JPG/300px-PhysX-slip-graph.JPG)](offline_stub)
+[![PhysX-slip-graph.JPG](_wikidata_images_thumb_f_fb_PhysX-slip-graph.JPG_300px-PhysX-slip-graph.JPG)](offline_stub)
 
-[A](Arma_3_Cars_Config_Guidelines#Tire_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicletiredata)
+[A](Arma_3_Cars_Config_Guidelines#tire-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicletiredata)
 
 #### latStiffX/Y
 
@@ -1435,9 +1433,9 @@ These two properties help define Wheel traction when turning.
 
 "latStiffX" & "latStiffY" describe "tire lateral stiffness". They create a simple virtual graph describing the tire's lateral (side-to-side) stiffness. Roughly speaking, higher values are supposed to create better turning ability.
 
-[![PhysX-stiffness-graph.JPG](/wikidata/images/thumb/8/87/PhysX-stiffness-graph.JPG/300px-PhysX-stiffness-graph.JPG)](offline_stub)
+[![PhysX-stiffness-graph.JPG](_wikidata_images_thumb_8_87_PhysX-stiffness-graph.JPG_300px-PhysX-stiffness-graph.JPG)](offline_stub)
 
-[A](Arma_3__Cars_Config_Guidelines#Tire_parameters "Arma 3: Cars Config Guidelines"), [B](http://forums.bistudio.com/showthread.php?149027-Primer-for-new-vehicle-simulation&p=2493741&viewfull=1#post2493741), [C](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicletiredata)
+[A](Arma_3__Cars_Config_Guidelines#tire-parameters-arma-3-cars-config-guidelines), [B](http://forums.bistudio.com/showthread.php?149027-Primer-for-new-vehicle-simulation&p=2493741&viewfull=1#post2493741), [C](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicletiredata)
 
 #### longitudinalStiffnessPerUnitGravity
 
@@ -1447,7 +1445,7 @@ Influences braking & acceleration performance.
 
 Tire longitudinal (front-back) stiffness. Higher roughly = more responsive braking & acceleration.
 
-[A](Arma_3_Cars_Config_Guidelines#Tire_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicletiredata)
+[A](Arma_3_Cars_Config_Guidelines#tire-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehicletiredata)
 
 #### mass
 
@@ -1459,7 +1457,7 @@ Appears to be redundant with "weight" property. Used somehow in the PhysX simula
 
 See also: <#weight>
 
-[A](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclewheeldata), [B](Arma_3_Cars_Config_Guidelines#Wheel_PX_parameters "Arma 3 Cars Config Guidelines")
+[A](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclewheeldata), [B](Arma_3_Cars_Config_Guidelines#wheel-px-parameters-arma-3-cars-config-guidelines)
 
 #### maxBrakeTorque
 
@@ -1469,7 +1467,7 @@ Wheel braking power.
 
 This is the maximum braking power. Appears to be roughly equal to peakTorque * 2 in some BI configs.
 
-[A](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclewheeldata), [B](Arma_3_Cars_Config_Guidelines#Wheel_PX_parameters "Arma 3 Cars Config Guidelines")
+[A](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclewheeldata), [B](Arma_3_Cars_Config_Guidelines#wheel-px-parameters-arma-3-cars-config-guidelines)
 
 #### maxDroop
 
@@ -1481,7 +1479,7 @@ The maximum distance the wheel will hang (by its suspension) down from the body 
 
 See also: <#maxCompression>.
 
-[A](Arma_3_Cars_Config_Guidelines#Suspension_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclesuspensiondata)
+[A](Arma_3_Cars_Config_Guidelines#suspension-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclesuspensiondata)
 
 #### maxCompression
 
@@ -1491,7 +1489,7 @@ The maximum distance the wheel can get pushed up into the body of the vehicle wh
 
 See also: <#maxDroop>.
 
-[A](Arma_3_Cars_Config_Guidelines#Suspension_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclesuspensiondata)
+[A](Arma_3_Cars_Config_Guidelines#suspension-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclesuspensiondata)
 
 #### MOI
 
@@ -1501,7 +1499,7 @@ Related to the mass of the Wheel, this property influences spin-slippage and acc
 
 "Moment of Inertia". Low = wheels spin & slip easily, high = wheels spin more slowly and slow acceleration. This property is used (somehow<?>) with dampingRateInAir to determine maximum speed for tanks. Technically you can derive MOI = Mass * (radius in meters)^2, but BI recommends you use this only as a starting point. (See "dampingRateInAir").
 
-[A](Arma_3_Tanks_Config_Guidelines#Wheel_PX_parameters "Arma 3 Tanks Config Guidelines")
+[A](Arma_3_Tanks_Config_Guidelines#wheel-px-parameters-arma-3-tanks-config-guidelines)
 
 #### side
 
@@ -1509,7 +1507,7 @@ Related to the mass of the Wheel, this property influences spin-slippage and acc
 
 Which side of the vehicle the wheel is on. ("left" = port side?)<?>
 
-[A](Arma_3_Cars_Config_Guidelines#General_parameters "Arma 3 Cars Config Guidelines")
+[A](Arma_3_Cars_Config_Guidelines#general-parameters-arma-3-cars-config-guidelines)
 
 #### springDamperRate
 
@@ -1525,7 +1523,7 @@ Use it to determine whether a spring is over-damped (>1), just-damped (1), or un
 
 See also: <#springStrength>, <#sprungMass>.
 
-[A](Arma_3_Cars_Config_Guidelines#Suspension_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclesuspensiondata)
+[A](Arma_3_Cars_Config_Guidelines#suspension-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclesuspensiondata)
 
 #### springStrength
 
@@ -1539,7 +1537,7 @@ natural frequency = SQRT(springStrength / sprungMass)
 
 BI says a typical family car has a natural frequency of 5-10.
 
-[A](Arma_3_Cars_Config_Guidelines#Suspension_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclesuspensiondata)
+[A](Arma_3_Cars_Config_Guidelines#suspension-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclesuspensiondata)
 
 #### sprungMass
 
@@ -1549,7 +1547,7 @@ Mass supported by the suspension spring.
 
 Total vehicle mass is distributed across all the wheels/springs. Note that if the vehicle's center of mass is not at its midpoint, some springs should carry more mass than others.
 
-[A](Arma_3_Cars_Config_Guidelines#Suspension_parameters "Arma 3 Cars Config Guidelines"), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclesuspensiondata)
+[A](Arma_3_Cars_Config_Guidelines#suspension-parameters-arma-3-cars-config-guidelines), [B](https://developer.nvidia.com/sites/default/files/akamai/physx/Docs/Vehicles#pxvehiclesuspensiondata)
 
 #### steering
 
@@ -1625,7 +1623,7 @@ Remember, Arma's modeler (aka Oxygen) is not as advanced as standard 3D modeling
 
 ##### unHideValue
 
-[A](Arma_3_Weapon_Config_Guidelines#Model_config_changes_.7Bmodel.cfg.7D "Arma 3 Weapon Config Guidelines")
+[A](Arma_3_Weapon_Config_Guidelines#model-config-changes-7bmodelcfg7d-arma-3-weapon-config-guidelines)
 
 # ARMOR/MATERIAL Configs
 

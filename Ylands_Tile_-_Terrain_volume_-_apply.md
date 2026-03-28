@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Terrain volume - apply](index "Ylands Tile - Terrain volume - apply"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

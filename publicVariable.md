@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.34") [1.34](offline_stub "Category:Introduced with Operation Flashpoint version 1.34")[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.34") [1.34](offline_stub "Category:Introduced with Operation Flashpoint version 1.34")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -10,7 +8,7 @@ Hover & click on the images for description
 
 Description:
 :   Reliably broadcasts [missionNamespace](missionNamespace "missionNamespace") variable and its **current** value to all computers (server/client).  
-    Variables broadcast with publicVariable during a mission will be available to [JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") clients with the value they held at the time.  
+    Variables broadcast with publicVariable during a mission will be available to [JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) clients with the value they held at the time.  
     Such variables are persistent and sent to the JIP client before the first batch of client-side [Event Scripts](Event_Scripts "Event Scripts") (such as [init.sqf](init.sqf "init.sqf")) is run.
 
     ⚠
@@ -38,7 +36,7 @@ Syntax:
 :   publicVariable varName
 
 Parameters:
-:   varName: [String](String "String") - the [global variable](Variables#Global_Scope "Variables")'s [Identifier](Identifier "Identifier")
+:   varName: [String](String "String") - the [global variable](Variables#global-scope-variables)'s [Identifier](Identifier "Identifier")
 
 Return Value:
 :   [Nothing](Nothing "Nothing")
@@ -68,7 +66,7 @@ Example 3:
 ### Additional Information
 
 See also:
-:   [Multiplayer Scripting](Multiplayer_Scripting "Multiplayer Scripting") [Initialisation Order](Initialisation_Order "Initialisation Order") [addPublicVariableEventHandler](addPublicVariableEventHandler "addPublicVariableEventHandler") [publicVariableClient](publicVariableClient "publicVariableClient") [publicVariableServer](publicVariableServer "publicVariableServer") [Global Variable](Variables#Global_Scope "Variables") [Event Scripts](Event_Scripts "Event Scripts") [Join In Progress](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting")
+:   [Multiplayer Scripting](Multiplayer_Scripting "Multiplayer Scripting") [Initialisation Order](Initialisation_Order "Initialisation Order") [addPublicVariableEventHandler](addPublicVariableEventHandler "addPublicVariableEventHandler") [publicVariableClient](publicVariableClient "publicVariableClient") [publicVariableServer](publicVariableServer "publicVariableServer") [Global Variable](Variables#global-scope-variables) [Event Scripts](Event_Scripts "Event Scripts") [Join In Progress](Multiplayer_Scripting#join-in-progress-multiplayer-scripting)
 
 ### Notes
 

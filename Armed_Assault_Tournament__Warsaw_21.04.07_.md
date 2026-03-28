@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Tournaments](offline_stub "Category:ArmA: Armed Assault: Tournaments")
 
-[![Armed Assault Tournament (Warsaw 21.04.07) logo](/wikidata/images/f/f4/Armed_Assault_Tournament_Warsaw_070421_logo.jpg)](offline_stub "Armed Assault Tournament (Warsaw 21.04.07) logo")
+[![Armed Assault Tournament (Warsaw 21.04.07) logo](_wikidata_images_f_f4_Armed_Assault_Tournament_Warsaw_070421_logo.jpg)](offline_stub "Armed Assault Tournament (Warsaw 21.04.07) logo")
 
 ## Basic Info
 
-[![](/wikidata/images/thumb/1/1e/Armed_Assault_Tournament_Warsaw_070421_poster.jpg/250px-Armed_Assault_Tournament_Warsaw_070421_poster.jpg)](offline_stub)
+[![](_wikidata_images_thumb_1_1e_Armed_Assault_Tournament_Warsaw_070421_poster.jpg_250px-Armed_Assault_Tournament_Warsaw_070421_poster.jpg)](offline_stub)
 
 Official poster of the Tournament
 
@@ -26,7 +24,7 @@ Official poster of the Tournament
 
 ## Main Rules
 
-[![](/wikidata/images/thumb/8/81/ArmATournament_3.jpg/150px-ArmATournament_3.jpg)](offline_stub)
+[![](_wikidata_images_thumb_8_81_ArmATournament_3.jpg_150px-ArmATournament_3.jpg)](offline_stub)
 
 Application Form
 
@@ -56,19 +54,19 @@ Best 5 players out of 8 proceeded to the final.
 
 The 10 best players from the Semifinals met together on DM Bloody Streets. They had been fighting for 20 minutes, the outcome was to be only one winner.
 
-[![Tournament Ladder](/wikidata/images/e/ed/ArmATournament_ladder.jpg)](offline_stub "Tournament Ladder")
+[![Tournament Ladder](_wikidata_images_e_ed_ArmATournament_ladder.jpg)](offline_stub "Tournament Ladder")
 
 ## Winners and Prices
 
-[![](/wikidata/images/thumb/a/ab/ArmATournament_8.jpg/270px-ArmATournament_8.jpg)](offline_stub)
+[![](_wikidata_images_thumb_a_ab_ArmATournament_8.jpg_270px-ArmATournament_8.jpg)](offline_stub)
 
 Wiewióreczka (2nd), XTR (1st), alepasztet (3rd)
 
-[![](/wikidata/images/thumb/1/16/ArmATournament_7.jpg/270px-ArmATournament_7.jpg)](offline_stub)
+[![](_wikidata_images_thumb_1_16_ArmATournament_7.jpg_270px-ArmATournament_7.jpg)](offline_stub)
 
 The Winner: [25DKP] XTR
 
-[![](/wikidata/images/thumb/a/a7/ArmATournament_9.jpg/270px-ArmATournament_9.jpg)](offline_stub)
+[![](_wikidata_images_thumb_a_a7_ArmATournament_9.jpg_270px-ArmATournament_9.jpg)](offline_stub)
 
 Participants
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Bedges](offline_stub "User:Bedges")(Redirected from [Bedges's Sandbox](index "Bedges's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

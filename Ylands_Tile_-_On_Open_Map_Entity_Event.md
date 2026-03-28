@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Open Map Entity Event](index "Ylands Tile - On Open Map Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Open Map
 
-[![YlandsTile-384.png](/wikidata/images/4/4d/YlandsTile-384.png)](offline_stub)
+[![YlandsTile-384.png](_wikidata_images_4_4d_YlandsTile-384.png)](offline_stub)
 
 ### Availability
 

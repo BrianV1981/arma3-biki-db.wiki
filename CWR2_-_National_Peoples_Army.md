@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [CWR2](offline_stub "Category:CWR2")[ArmA: Armed Assault: Extensions](offline_stub "Category:ArmA: Armed Assault: Extensions")
 
 | CWR2 - National Peoples Army | |
@@ -84,19 +82,19 @@ The National People’s Army was created on March 1 1956, six months after the f
 
 ## Gallery
 
-* [![Soldiers](/wikidata/images/thumb/e/e5/cwr2_nva_soldiers.jpg/120px-cwr2_nva_soldiers.jpg)](offline_stub "Soldiers")
+* [![Soldiers](_wikidata_images_thumb_e_e5_cwr2_nva_soldiers.jpg_120px-cwr2_nva_soldiers.jpg)](offline_stub "Soldiers")
 
   Soldiers
-* [![UAZ](/wikidata/images/thumb/6/62/cwr2_nva_uaz.jpg/120px-cwr2_nva_uaz.jpg)](offline_stub "UAZ")
+* [![UAZ](_wikidata_images_thumb_6_62_cwr2_nva_uaz.jpg_120px-cwr2_nva_uaz.jpg)](offline_stub "UAZ")
 
   UAZ
-* [![T55](/wikidata/images/thumb/5/59/cwr2_nva_t55.jpg/120px-cwr2_nva_t55.jpg)](offline_stub "T55")
+* [![T55](_wikidata_images_thumb_5_59_cwr2_nva_t55.jpg_120px-cwr2_nva_t55.jpg)](offline_stub "T55")
 
   T55
-* [![Soldiers in action](/wikidata/images/thumb/6/6f/cwr2_nva_soldier_field.jpg/120px-cwr2_nva_soldier_field.jpg)](offline_stub "Soldiers in action")
+* [![Soldiers in action](_wikidata_images_thumb_6_6f_cwr2_nva_soldier_field.jpg_120px-cwr2_nva_soldier_field.jpg)](offline_stub "Soldiers in action")
 
   Soldiers in action
-* [![T-72 attacks](/wikidata/images/thumb/0/0c/cwr2_nva_t72.jpg/120px-cwr2_nva_t72.jpg)](offline_stub "T-72 attacks")
+* [![T-72 attacks](_wikidata_images_thumb_0_0c_cwr2_nva_t72.jpg_120px-cwr2_nva_t72.jpg)](offline_stub "T-72 attacks")
 
   T-72 attacks
 

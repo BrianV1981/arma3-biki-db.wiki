@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Macguba](offline_stub "User:Macguba")(Redirected from [Macguba's Sandbox](index "Macguba's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

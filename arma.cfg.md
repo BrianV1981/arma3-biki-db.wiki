@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [arma.cfg](index "arma.cfg"))  
 
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
@@ -71,14 +69,14 @@ C:\arma2\myGameSettings.cfg
 | winDefH=900; | 3D rendered resolution height in window |
 | Windowed=0; | written by engine each exit, depend on state in last run (1=windowed or 0=fullscreen) |
 | Vsync=1; | Option to disable V-sync(Vertical synchronization, 1=enabled(default) or 0=disabled) |
-| AToC=7; | setting not available in UI, Level of Alpha To Coverage Anti-Aliasing[[1]](#cite_note-AToC-1) (7=all enabled(default) or 0=disabled (normal AA prior AToC))  ``` 0 - disabled 1 - AToC on grass 2 - AToC on new OA trees (takistan, zargabad, proving ground, shapur) 4 - AToC on old A2 trees (utes, chernarus) // combined  3 - AToC on grass & OA trees  5 - AToC on A2 trees + grass 6 - AToC on A2 + OA trees 7 - AToC enabled on grass, A2 & OA trees (default) ```   *More [detailed description](http://forums.bistudio.com/showpost.php?p=1998153&postcount=42) by a community member.*  *NOTE: **AToC is inactive if Anti-Aliasing is disabled in advanced video options!*** |
-| class sockets{ maxPacketSize = 1400; }; | setting not available in UI Changing this value changes size of packet from default 1400 bytes to value chosen.   This **can be set for both** client-to-server AND server-to-client(s) independently*!* see server([basic.cfg#Networking_Tuning_Options](basic.cfg#Networking_Tuning_Options "basic.cfg"))*.*  ⚠  Only use in the case your router or ISP enforces lower packet size and you have connectivity issues with game. |
+| AToC=7; | setting not available in UI, Level of Alpha To Coverage Anti-Aliasing[[1]](#cite-note-atoc-1) (7=all enabled(default) or 0=disabled (normal AA prior AToC))  ``` 0 - disabled 1 - AToC on grass 2 - AToC on new OA trees (takistan, zargabad, proving ground, shapur) 4 - AToC on old A2 trees (utes, chernarus) // combined  3 - AToC on grass & OA trees  5 - AToC on A2 trees + grass 6 - AToC on A2 + OA trees 7 - AToC enabled on grass, A2 & OA trees (default) ```   *More [detailed description](http://forums.bistudio.com/showpost.php?p=1998153&postcount=42) by a community member.*  *NOTE: **AToC is inactive if Anti-Aliasing is disabled in advanced video options!*** |
+| class sockets{ maxPacketSize = 1400; }; | setting not available in UI Changing this value changes size of packet from default 1400 bytes to value chosen.   This **can be set for both** client-to-server AND server-to-client(s) independently*!* see server([basic.cfg#Networking_Tuning_Options](basic.cfg#networking-tuning-options-basiccfg))*.*  ⚠  Only use in the case your router or ISP enforces lower packet size and you have connectivity issues with game. |
 
 ### Arma 2: Operation Arrowhead
 
 |  |  |
 | --- | --- |
-| PPAA=0; | setting not (yet) available in UI. Default is Disabled. Enables Anti-Aliasing technique via post processing: [[2]](#cite_note-PPAA-2)  ``` 0 - Disabled 1 - FXAA [3] 2 - FXAA + sharp filter [4] (hard-coded strength of sharpen is now 0.15) 3 - SMAA [5] ```   ⓘ  * PPAA can be enabled even if Post-Processing was disabled in advanced video options! * This setting was introduced in 1.61 beta 89223. |
+| PPAA=0; | setting not (yet) available in UI. Default is Disabled. Enables Anti-Aliasing technique via post processing: [[2]](#cite-note-ppaa-2)  ``` 0 - Disabled 1 - FXAA [3] 2 - FXAA + sharp filter [4] (hard-coded strength of sharpen is now 0.15) 3 - SMAA [5] ```   ⓘ  * PPAA can be enabled even if Post-Processing was disabled in advanced video options! * This setting was introduced in 1.61 beta 89223. |
 | PPAA_Level=0; | setting not (yet) available in UI. Default is Disabled. Values determine for each respective PPAA type used:  ``` 0 - SMAA_PRESET_LOW or FXAA_QUALITY_PRESET_12  1 - SMAA_PRESET_MEDIUM or FXAA_QUALITY_PRESET_22 2 - SMAA_PRESET_HIGH or FXAA_QUALITY_PRESET_26 3 - SMAA_PRESET_ULTRA or FXAA_QUALITY_PRESET_39 ```   ⓘ  This setting was introduced in 1.61 beta 89223 |
 | FXAA=0; | setting not (yet) available in UI. Default is Disabled. enables Anti-Aliasing technique via post processing  ``` 0 - Disabled 1 - FXAA_QUALITY_PRESET_10 2 - FXAA_QUALITY_PRESET_11 3 - FXAA_QUALITY_PRESET_12  4 - FXAA_QUALITY_PRESET_13 5 - FXAA_QUALITY_PRESET_14  6 - FXAA_QUALITY_PRESET_15 7 - FXAA_QUALITY_PRESET_20  8 - FXAA_QUALITY_PRESET_21 9 - FXAA_QUALITY_PRESET_22  10 - FXAA_QUALITY_PRESET_23 11 - FXAA_QUALITY_PRESET_24 12 - FXAA_QUALITY_PRESET_25 13 - FXAA_QUALITY_PRESET_26 14 - FXAA_QUALITY_PRESET_27 15 - FXAA_QUALITY_PRESET_28 16 - FXAA_QUALITY_PRESET_29 17 - FXAA_QUALITY_PRESET_39 ```   *Complexity of quality settings are based on default FXAA settings (revision 3.11)*  *10 to 15 - default medium dither (10=fastest, 15=highest quality)*  *20 to 29 - less dither, more expensive (20=fastest, 29=highest quality)*  *39 - no dither, very expensive*  *NOTE: **FXAA can be enabled even if Post-Processing was disabled in advanced video options!***  ⚠  This setting was **removed** in A2OA 1.61 beta as deprecated. |
 | FXAASharp=0; | Default is disabled (0), quality levels range from 1 to 6, where 6 is the sharpest filter ⓘ  FXAAsharpen is inactive while NightVision and Thermal Imaging are used.  ⚠  This setting was **removed** in A2OA 1.61 beta as deprecated. |
@@ -134,11 +132,11 @@ value = pow(raw_value, 1 / sensitivity).
 
 See [username.arma2profile](server.armaprofile "server.armaprofile") for information about personalized user settings.
 
-1. [↑](#cite_ref-AToC_1-0) Read [Wikipedia article](https://en.wikipedia.org/wiki/Alpha_to_coverage) and [GPU features list](http://aras-p.info/texts/D3D9GPUHacks#ref1) for more details
-2. [↑](#cite_ref-PPAA_2-0) Post-Process Anti-Aliasing is new method of full-screen AA pass
-3. [↑](#cite_ref-FXAA_3-0) Read [Author's blog about FXAA](http://timothylottes.blogspot.com/2011/03/nvidia-fxaa), Complexity of quality settings are based on default FXAA settings (revision 3.11)
-4. [↑](#cite_ref-FXAAsharp_4-0) Sharpen Filter for FXAA mode of PPAA was hard-coded with intensity of 0.15 when enabled
-5. [↑](#cite_ref-SMAA_5-0) Read [Author's website about SMAA](http://www.iryoku.com/smaa/), Complexity of quality settings are based on default SMAA settings (revision 2.7)
+1. [↑](#cite-ref-atoc-1-0) Read [Wikipedia article](https://en.wikipedia.org/wiki/Alpha_to_coverage) and [GPU features list](http://aras-p.info/texts/D3D9GPUHacks#ref1) for more details
+2. [↑](#cite-ref-ppaa-2-0) Post-Process Anti-Aliasing is new method of full-screen AA pass
+3. [↑](#cite-ref-fxaa-3-0) Read [Author's blog about FXAA](http://timothylottes.blogspot.com/2011/03/nvidia-fxaa), Complexity of quality settings are based on default FXAA settings (revision 3.11)
+4. [↑](#cite-ref-fxaasharp-4-0) Sharpen Filter for FXAA mode of PPAA was hard-coded with intensity of 0.15 when enabled
+5. [↑](#cite-ref-smaa-5-0) Read [Author's website about SMAA](http://www.iryoku.com/smaa/), Complexity of quality settings are based on default SMAA settings (revision 2.7)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=arma2.cfg&oldid=363609>"
 

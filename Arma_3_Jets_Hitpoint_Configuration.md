@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Jets Hitpoint Configuration](index "Arma 3 Jets Hitpoint Configuration"))  
 
 Categories: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
@@ -179,7 +177,7 @@ For the animation itself, there are several possible approaches:
 ### GEAR
 
 There have been many questions regarding this category, so hopefully this guide will clear it: **there is no "HitGear" hitpoint**.
-Gear is handled fully by the engine, based on [physX wheels](Arma_3_Cars_Config_Guidelines#Wheel_parameters "Arma 3 Cars Config Guidelines") configured on the plane.
+Gear is handled fully by the engine, based on [physX wheels](Arma_3_Cars_Config_Guidelines#wheel-parameters-arma-3-cars-config-guidelines) configured on the plane.
 If the landing is too rough, they get destroyed. However, no hitpoint configuration is needed.
 
 ## Recommendations for Hitpoints in p3d

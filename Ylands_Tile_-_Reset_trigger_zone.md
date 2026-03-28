@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Reset trigger zone](index "Ylands Tile - Reset trigger zone"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Reset(Trigger zone)
 
-[![YlandsTile-252.png](/wikidata/images/a/a3/YlandsTile-252.png)](offline_stub)
+[![YlandsTile-252.png](_wikidata_images_a_a3_YlandsTile-252.png)](offline_stub)
 
 ```
 reset(): void;

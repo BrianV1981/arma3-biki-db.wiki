@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Set Custom camera target](index "Ylands Tile - Set Custom camera target"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

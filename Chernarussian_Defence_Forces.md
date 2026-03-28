@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2](offline_stub "Category:Arma 2")[Armaverse](offline_stub "Category:Armaverse")
 
 | [arma2 cdf sign.png](offline_stub) | |
@@ -80,7 +78,7 @@ The Chernarussian government had tried to update the CDF with newer equipment se
 
 ## Main characters
 
-* [![Nikola Nikitin](/wikidata/images/thumb/1/15/Arma2_nikitin.jpg/120px-Arma2_nikitin.jpg)](offline_stub "Nikola Nikitin")
+* [![Nikola Nikitin](_wikidata_images_thumb_1_15_Arma2_nikitin.jpg_120px-Arma2_nikitin.jpg)](offline_stub "Nikola Nikitin")
 
   Nikola Nikitin
 

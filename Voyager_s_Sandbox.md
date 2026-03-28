@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Voyager](offline_stub "User:Voyager")(Redirected from [Voyager's Sandbox](index "Voyager's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

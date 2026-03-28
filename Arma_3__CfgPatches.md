@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: CfgPatches](index "Arma 3: CfgPatches"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
@@ -8,9 +6,9 @@ CfgPatches is a header class of an addon. Placed in [Config.cpp](Config.cpp "Con
 
 If the config doesn't contain CfgPatches, it is ignored when the game is loading addons on startup.
 
-[![Eden Editor](/wikidata/images/thumb/0/0a/edenEditor_logo.png/48px-edenEditor_logo.png)](offline_stub "Eden Editor")
+[![Eden Editor](_wikidata_images_thumb_0_0a_edenEditor_logo.png_48px-edenEditor_logo.png)](offline_stub "Eden Editor")
 
-For [Eden Editor](offline_stub "Category:Eden Editor") see also [Eden Editor: Modding](Eden_Editor__Modding#Addon_Configuration "Eden Editor: Modding").
+For [Eden Editor](offline_stub "Category:Eden Editor") see also [Eden Editor: Modding](Eden_Editor__Modding#addon-configuration-eden-editor-modding).
 
 ## Configuration
 
@@ -86,9 +84,9 @@ class CfgPatches
 | --- | --- |
 | [3den requiredAddons.jpg](offline_stub) | [3den requiredAddons advanced.jpg](offline_stub) |
 
-When a designer is saving a scenario, meta data of all required addons are saved to [mission.sqm](Mission_Editor__External#Mission.sqm "Mission Editor: External") as well. When someone else attempts to load the scenario without having the required addons, he will be shown a list of all addons including meta data, even though he doesn't have the addons where they're defined.
+When a designer is saving a scenario, meta data of all required addons are saved to [mission.sqm](Mission_Editor__External#missionsqm-mission-editor-external) as well. When someone else attempts to load the scenario without having the required addons, he will be shown a list of all addons including meta data, even though he doesn't have the addons where they're defined.
 
-Introduced to [Eden Editor](offline_stub "Category:Eden Editor") in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+Introduced to [Eden Editor](offline_stub "Category:Eden Editor") in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=CfgPatches&oldid=376479>"
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Terrains](offline_stub "Category:Arma 3: Terrains")
 
 [![](/wikidata/images/thumb/c/c1/B_Protagonist_VR_F.jpg/300px-B_Protagonist_VR_F.jpg)](offline_stub)

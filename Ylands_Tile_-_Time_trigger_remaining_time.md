@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Time trigger remaining time](index "Ylands Tile - Time trigger remaining time"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Remaining Time
 
-[![YlandsTile-95-get.png](/wikidata/images/1/14/YlandsTile-95-get.png)](offline_stub)
+[![YlandsTile-95-get.png](_wikidata_images_1_14_YlandsTile-95-get.png)](offline_stub)
 
-[![YlandsTile-95-set.png](/wikidata/images/0/0a/YlandsTile-95-set.png)](offline_stub)
+[![YlandsTile-95-set.png](_wikidata_images_0_0a_YlandsTile-95-set.png)](offline_stub)
 
 ```
 get remainingTime(): number;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
@@ -18,7 +16,7 @@ Syntax:
 :   move3DENCamera [position, useOffset]
 
 Parameters:
-:   position: [PositionASL](Position#PositionASL "Position") - new position
+:   position: [PositionASL](Position#positionasl-position) - new position
 :   useOffset: [Boolean](Boolean "Boolean")
 
     * if [true](true "true") the camera will move to the *position*, add the offset defined in <configFile> [>>](config_greater_greater_name) "Cfg3DEN" [>>](config_greater_greater_name) "Camera" [>>](config_greater_greater_name) "moveOffset" and look at the *position*. Default camera offset: [0, -25, 25]

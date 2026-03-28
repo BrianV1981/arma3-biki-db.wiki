@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vehicle engines](index "Ylands Tile - Vehicle engines"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Engines
 
-[![YlandsTile-258-get.png](/wikidata/images/4/44/YlandsTile-258-get.png)](offline_stub)
+[![YlandsTile-258-get.png](_wikidata_images_4_44_YlandsTile-258-get.png)](offline_stub)
 
 ```
 get engines(): YEntity[];

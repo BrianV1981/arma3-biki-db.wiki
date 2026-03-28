@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [HUD in Vehicles](index "HUD in Vehicles"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")

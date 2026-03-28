@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Picvert](offline_stub "User:Picvert")(Redirected from [Picvert's Sandbox](index "Picvert's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

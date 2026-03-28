@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
 In Arma 3, chat, radio, VON and markers all use the same channel ID system. However, channel IDs for custom channels behave a bit differently. This is explained in the table below.
@@ -24,7 +22,7 @@ In Arma 3, chat, radio, VON and markers all use the same channel ID system. Howe
 
 ## Colours
 
-[![xChat.jpg](/wikidata/images/1/13/xChat.jpg)](offline_stub)
+[![xChat.jpg](_wikidata_images_1_13_xChat.jpg)](offline_stub)
 
 <driver> <vehicle> <player> <sideChat> "sideChat";
 <driver> <vehicle> <player> <globalChat> "globalChat";

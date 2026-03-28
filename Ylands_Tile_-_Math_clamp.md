@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math clamp](index "Ylands Tile - Math clamp"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Clamp(Number, Min, Max)
 
-[![YlandsTile-213.png](/wikidata/images/b/b3/YlandsTile-213.png)](offline_stub)
+[![YlandsTile-213.png](_wikidata_images_b_b3_YlandsTile-213.png)](offline_stub)
 
 ```
 static clamp(number: number, min: number, max: number): number;

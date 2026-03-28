@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [modules](index "modules"))  
 
 Categories: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
@@ -29,7 +27,7 @@ _moduleGroup,
 
 ## Creating a Module
 
-Arma 3 introduces a module framework which aims to simplify the configuration of modules and the way their functions are executed (Globally,[JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting"))
+Arma 3 introduces a module framework which aims to simplify the configuration of modules and the way their functions are executed (Globally,[JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting))
 
 ### Create a Module Addon
 
@@ -359,7 +357,7 @@ If you use the [Eden Editor](offline_stub "Category:Eden Editor") please visit [
 | Property Name | Description |
 | --- | --- |
 | *Name* | The name of a module can be used to refer to the object in script code. Like all variable names, the name must not contain any spaces or reserved characters. You should try to make it something meaningful and avoid conflicts. Note that if a variable exists with an identical name, no warning will be given and the name will refer to the variable first, rather than the named unit. If you copy and paste a named entity, the duplicate will be automatically have an underscore and number appended to it is name to avoid conflicts. |
-| *Initialization* | Any [script](Scripting "Scripting") code placed in this box will be executed as the mission begins. Script code is extremely powerful and useful - it allows you to create many effects and change aspects of the mission that would not be possible using only the graphical interface of the mission editor. For example, to make a soldier begin the mission unarmed, add "[removeAllWeapons](removeAllWeapons "removeAllWeapons") [this](Magic_Variables#this_2 "Magic Variables")" (without the quotation marks) to it is initialization string. Any [expressions](Expression "Expression") in the initialization field must return [nothing](Nothing "Nothing"), or an error message will prevent the unit dialogue from closing. |
+| *Initialization* | Any [script](Scripting "Scripting") code placed in this box will be executed as the mission begins. Script code is extremely powerful and useful - it allows you to create many effects and change aspects of the mission that would not be possible using only the graphical interface of the mission editor. For example, to make a soldier begin the mission unarmed, add "[removeAllWeapons](removeAllWeapons "removeAllWeapons") [this](Magic_Variables#this-2-magic-variables)" (without the quotation marks) to it is initialization string. Any [expressions](Expression "Expression") in the initialization field must return [nothing](Nothing "Nothing"), or an error message will prevent the unit dialogue from closing. |
 | *Description* | The description property is not used by modules. However, it is used by some functions and it changes the tooltip in [Eden Editor](offline_stub "Category:Eden Editor") when hovering over the module icon. |
 | *Probability of Presence* | Defines how likely it is that the entity will exist each time the mission is played. This can be used to add a bit of randomness to missions. Moving the slider all the way to the right means the object will always be there, all the way to the left means the unit will never appear. Note the *Condition of Presence* must also return true if the entity is to appear in the mission. |
 | *Condition of Presence* | This is a script code condition which must return true in order for the object to appear in the mission. By default this reads "true" which means the object will appear as defined by it is *Probability of Presence*. For an example, if you wanted a unit to appear only if the mission is being played in Veteran mode, place "![cadetMode](cadetMode "cadetMode")" (without quotation marks) in it is Condition of Presence box. A unit with a Condition of Presence that returns false will not exist in the mission, irrespective of its *Probability of Presence*. |
@@ -523,7 +521,7 @@ Total number of modules: 154
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Modules "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#modules-biki-export-scripts) page.
 
 ### Take On Helicopters
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Animated objects](index "Ylands Animated objects"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")
@@ -11,10 +9,10 @@ Animated objects are objects which can be made to move using visual scripting. O
 * Objects in a group are automatically "animation enabled" if group their is, so it is not need to set it for each individual object in the group.
 * Children groups of animated group will move with a parent, so they do not need to be "animation enabled". They have to only if you want to animate them independently from their parent.
 
-* [![Animated object](/wikidata/images/thumb/e/e8/Ylands-Editor-Animator-example3.gif/120px-Ylands-Editor-Animator-example3.gif)](offline_stub "Animated object")
+* [![Animated object](_wikidata_images_thumb_e_e8_Ylands-Editor-Animator-example3.gif_120px-Ylands-Editor-Animator-example3.gif)](offline_stub "Animated object")
 
   Animated object
-* [![Animation properties](/wikidata/images/thumb/e/e2/Ylands-Editor-Animator-example1.png/120px-Ylands-Editor-Animator-example1.png)](offline_stub "Animation properties")
+* [![Animation properties](_wikidata_images_thumb_e_e2_Ylands-Editor-Animator-example1.png_120px-Ylands-Editor-Animator-example1.png)](offline_stub "Animation properties")
 
   Animation properties
 
@@ -56,7 +54,7 @@ Animators are special game logic, which define a movement (translation or rotati
 
 Objects does not have to be animated only using animators, it can be also achieved by using specific instructions found in visual scripting. When such instruction is used on animation enabled object, that object will start executing instructed movement immediately.
 
-* [![Animation instruction](/wikidata/images/thumb/0/08/Ylands-Editor-Animator-example2.png/120px-Ylands-Editor-Animator-example2.png)](offline_stub "Animation instruction")
+* [![Animation instruction](_wikidata_images_thumb_0_08_Ylands-Editor-Animator-example2.png_120px-Ylands-Editor-Animator-example2.png)](offline_stub "Animation instruction")
 
   Animation instruction
 

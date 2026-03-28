@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.92") [1.92](offline_stub "Category:Introduced with Arma 3 version 1.92")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -52,7 +50,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   [getShotParents](getShotParents "getShotParents") ["Fired" Event Handler](Arma_3__Event_Handlers#Fired "Arma 3: Event Handlers")
+:   [getShotParents](getShotParents "getShotParents") ["Fired" Event Handler](Arma_3__Event_Handlers#fired-arma-3-event-handlers)
 
 ### Notes
 

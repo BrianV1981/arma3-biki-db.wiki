@@ -1,40 +1,38 @@
-From Bohemia Interactive Community
-
 Categories: [Data Types](offline_stub "Category:Data Types")[Introduced with Armed Assault version 1.08](offline_stub "Category:Introduced with Armed Assault version 1.08")
 
 A location is an extended type of marker. For example city names displayed on the map are locations; their information can be accessed and modified with [Location commands](offline_stub "Category:Command Group: Locations").
 
-Location notion was introduced in [![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08").
+Location notion was introduced in [![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.08") [1.08](offline_stub "Category:Introduced with Armed Assault version 1.08").
 
 ## Specifics
 
 Locations:
 
 * are defined in bin\Config.bin\CfgLocationTypes / <configFile> [>>](config_greater_greater_name) "CfgLocationTypes"
-* have a name, a side, a [3D position](Position#Position3D "Position"), a 2D area, and an [orientation](direction "direction")
+* have a name, a side, a [3D position](Position#position3d-position), a 2D area, and an [orientation](direction "direction")
 * have a non-scaling map representation (icon and/or text, depending on their class)
 * can be attached to objects, with all of the location's relevant properties inherited from the object
-* are [local](Multiplayer_Scripting#Locality "Multiplayer Scripting"), their properties are not synchronised over the network
+* are [local](Multiplayer_Scripting#locality-multiplayer-scripting), their properties are not synchronised over the network
 
 Terrain built-in locations:
 
 * provide a way to find nearby high points, towns, etc.
-* are defined in an island's .pew file. When the island is exported to .wrp its .hpp file is also produced, containing the location names used in the .pew file. This .hpp file is then incorporated into the config for the island using an [#include](PreProcessor_Commands#.23include "PreProcessor Commands") statement.  
+* are defined in an island's .pew file. When the island is exported to .wrp its .hpp file is also produced, containing the location names used in the .pew file. This .hpp file is then incorporated into the config for the island using an [#include](PreProcessor_Commands#23include-preprocessor-commands) statement.  
   This section included in the island config ensures any locations set in the .pew file are included in the island during packing.
 
-| Modification | Terrain Location | Scripted Terrain Location using [createLocation - Syntax 2](createLocation#Syntax_2 "createLocation") | Scripted Location |
+| Modification | Terrain Location | Scripted Terrain Location using [createLocation - Syntax 2](createLocation#syntax-2-createlocation) | Scripted Location |
 | --- | --- | --- | --- |
 | [Side](Side "Side") | Checked | Checked | Checked |
 | [Size](setSize "setSize") | Unchecked | Checked | Checked |
 | [Direction](direction "direction") | Unchecked | Checked | Checked |
 | [setVariable](setVariable "setVariable")/[getVariable](getVariable "getVariable") | Unchecked | Checked | Checked |
-| [3D Position](Position#Position3D "Position") | Unchecked | Unchecked | Checked |
+| [3D Position](Position#position3d-position) | Unchecked | Unchecked | Checked |
 | [Attach to](attachTo "attachTo") an object | Unchecked | Unchecked | Checked |
 | [Deletion](deleteLocation "deleteLocation") | Unchecked | Unchecked | Checked |
 
 ## Location Types
 
-[![](/wikidata/images/thumb/1/1d/LocationTypes.JPG/300px-LocationTypes.JPG)](offline_stub)
+[![](_wikidata_images_thumb_1_1d_LocationTypes.JPG_300px-LocationTypes.JPG)](offline_stub)
 
 Armed Assault Location icons and fonts
 
@@ -58,7 +56,7 @@ Possible location types are:
 * VegetationPalm
 * VegetationVineyard
 
-[![](/wikidata/images/thumb/5/50/Arma2_CfgLocationTypes.jpg/300px-Arma2_CfgLocationTypes.jpg)](offline_stub)
+[![](_wikidata_images_thumb_5_50_Arma2_CfgLocationTypes.jpg_300px-Arma2_CfgLocationTypes.jpg)](offline_stub)
 
 Arma 2 Location icons and fonts
 
@@ -86,7 +84,7 @@ Arma 2 Location icons and fonts
 * VegetationPalm
 * VegetationVineyard
 
-[![](/wikidata/images/thumb/1/19/CfgLocationTypes_Arma3.png/300px-CfgLocationTypes_Arma3.png)](offline_stub)
+[![](_wikidata_images_thumb_1_19_CfgLocationTypes_Arma3.png_300px-CfgLocationTypes_Arma3.png)](offline_stub)
 
 Arma 3 Location icons and fonts
 

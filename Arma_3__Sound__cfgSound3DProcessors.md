@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
 
 In the old audio engine any stereo file that was supposed to be positional in the 3D world (gunshots for example) was downmixed to mono.
@@ -61,7 +59,7 @@ class cfgSound3DProcessors
 
 ## Implementing 3D Processors in your config
 
-In your [SoundSets](Sound#SoundSet "Sound") use the name of your 3D Processor, like this:
+In your [SoundSets](Sound#soundset-sound) use the name of your 3D Processor, like this:
 
 ```
 sound3DProcessorType = myAwesomeExtremeEmitter;

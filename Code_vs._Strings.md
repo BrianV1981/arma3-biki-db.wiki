@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Scripting Topics](offline_stub "Category:Scripting Topics")
 
 Since Armed Assault the convention to use quotation marks for [Strings](String "String") and curly braces for [Code](Code "Code") has been formalised.
@@ -8,7 +6,7 @@ When scripting, 'abc' or "abc" generally indicates a [String](String "String") d
 
 In Operation Flashpoint, many language constructs (including [forEach](forEach "forEach")) use the concept of "code strings".
 Code is passed as a string to them and they interpret it as code if they wish.  
-Since [![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint version 1.85"), [Code](Code "Code") is also accepted.
+Since [![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint version 1.85"), [Code](Code "Code") is also accepted.
 
 // Operation Flashpoint / Armed Assault only!
 "_x setDammage 1" <forEach> _units;
@@ -29,7 +27,7 @@ Earlier engines accepted code as such when it was provided as a [String](String 
 Since Armed Assault the engine **specifically** requires braces.
 Thus, because the way the engine determines whether it is dealing with code has changed, this list is presented here.
 
-Commands passed as [Code](Code "Code") data type: (as of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02"))
+Commands passed as [Code](Code "Code") data type: (as of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02"))
 
 * [&&](__ "&&")
 * [||](a_or_b "a or b")

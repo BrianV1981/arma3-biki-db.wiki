@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Lights](index "Arma 3 Lights"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
@@ -12,7 +10,7 @@ Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Editing](offline_stub
 
 ### Headlights
 
-[![](/wikidata/images/thumb/8/83/head_lights.jpg/300px-head_lights.jpg)](offline_stub)
+[![](_wikidata_images_thumb_8_83_head_lights.jpg_300px-head_lights.jpg)](offline_stub)
 
 Qilin with headlights on
 
@@ -51,7 +49,7 @@ class CfgVehicles
 
 ### Collision Lights
 
-[![](/wikidata/images/thumb/3/39/collision_lights.jpg/300px-collision_lights.jpg)](offline_stub)
+[![](_wikidata_images_thumb_3_39_collision_lights.jpg_300px-collision_lights.jpg)](offline_stub)
 
 Collision lights on the Speedboat
 
@@ -84,7 +82,7 @@ class CfgVehicles
 
 ### Search Light
 
-[![](/wikidata/images/thumb/d/d2/search_light.jpg/300px-search_light.jpg)](offline_stub)
+[![](_wikidata_images_thumb_d_d2_search_light.jpg_300px-search_light.jpg)](offline_stub)
 
 WY-55 Hellcat with the search light activated
 
@@ -112,7 +110,7 @@ Some weapons in Arma 3 allow attachments in form of flashlight or IR laser. Both
 
 ### Flashlight
 
-[![](/wikidata/images/thumb/a/a5/flash_light.jpg/300px-flash_light.jpg)](offline_stub)
+[![](_wikidata_images_thumb_a_a5_flash_light.jpg_300px-flash_light.jpg)](offline_stub)
 
 A FIA soldier with the gun flashlight
 
@@ -135,7 +133,7 @@ Enabling and disabling works only for AI units, human player can always operate 
 
 # Street Lights
 
-[![](/wikidata/images/thumb/f/fc/street_light.jpg/300px-street_light.jpg)](offline_stub)
+[![](_wikidata_images_thumb_f_fc_street_light.jpg_300px-street_light.jpg)](offline_stub)
 
 A street light on Malden
 

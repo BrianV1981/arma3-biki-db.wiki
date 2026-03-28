@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 * COMBAT SKILLS
 
 * You can hold your breath for a couple of seconds to stabilize your weapon aim in the game to aim more accurately. Slightly press the firing trigger before you fully press it to fire.

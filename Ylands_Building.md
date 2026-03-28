@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Building](index "Ylands Building"))
 
 Building is one of basic features in the game. You can build anything, using different blocks and resources.

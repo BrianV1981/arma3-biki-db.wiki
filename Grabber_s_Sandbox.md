@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Grabber](offline_stub "User:Grabber")(Redirected from [Grabber's Sandbox](index "Grabber's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

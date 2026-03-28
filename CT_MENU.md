@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -17,7 +15,7 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 [Eden Editor](offline_stub "Category:Eden Editor") context menu which is opened with right click. Same problems as [CT_CONTEXT_MENU](CT_CONTEXT_MENU "CT CONTEXT MENU"). When created as part of class controls it is visible and functional until clicked on/clicked on another part of the display and thereupon deleted. When listed as an independed class similar to controls and controlsBackground, like in 3den, it is not created at all. Also, the menu commands ([menuAdd](menuAdd "menuAdd"), [menuSize](menuSize "menuSize"), etc) don't seem to work on it.
 
-* [![Eden Editor right click menu](/wikidata/images/thumb/d/dc/a3_ct_menu.jpg/240px-a3_ct_menu.jpg)](offline_stub "Eden Editor right click menu")
+* [![Eden Editor right click menu](_wikidata_images_thumb_d_dc_a3_ct_menu.jpg_240px-a3_ct_menu.jpg)](offline_stub "Eden Editor right click menu")
 
   [Eden Editor](offline_stub "Category:Eden Editor") right click menu
 
@@ -29,13 +27,13 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -206,7 +204,7 @@ rowHeight = 0.025;
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

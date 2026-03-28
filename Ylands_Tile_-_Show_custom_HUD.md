@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Show custom HUD](index "Ylands Tile - Show custom HUD"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Show(Custom HUD, Player, Show)
 
-[![YlandsTile-676.png](/wikidata/images/5/53/YlandsTile-676.png)](offline_stub)
+[![YlandsTile-676.png](_wikidata_images_5_53_YlandsTile-676.png)](offline_stub)
 
 ```
 show(player: YCharacter, enable: boolean): void;
@@ -32,7 +30,7 @@ Allows to **show/hide** selected custom HUD to specific player.
 
 ## Show(Custom HUD, Show)
 
-[![YlandsTile-1289.png](/wikidata/images/c/c5/YlandsTile-1289.png)](offline_stub)
+[![YlandsTile-1289.png](_wikidata_images_c_c5_YlandsTile-1289.png)](offline_stub)
 
 ```
 show(enable: boolean): void;

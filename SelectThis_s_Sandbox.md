@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [SelectThis](offline_stub "User:SelectThis")(Redirected from [SelectThis's Sandbox](index "SelectThis's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

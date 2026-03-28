@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -21,7 +19,7 @@ Syntax:
 :   [position, className, count, offsetMatrix, offsetDir, dirNoise, enableSimulation] call BIS_fnc_spawnObjects
 
 Parameters:
-:   position: [Array](Array "Array") format [PositionASL](Position#PositionASL "Position"), or [Array](Array "Array") as [referenceObject, placement]
+:   position: [Array](Array "Array") format [PositionASL](Position#positionasl-position), or [Array](Array "Array") as [referenceObject, placement]
 
     * referenceObject: [Object](Object "Object")
     * placement: [String](String "String") - can be:

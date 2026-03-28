@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Killswitch](offline_stub "User:Killswitch")(Redirected from [Killswitch's Sandbox](index "Killswitch's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

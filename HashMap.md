@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Data Types](offline_stub "Category:Data Types")[Introduced with Arma 3 version 2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 A **HashMap** is a specialized data structure that contains key-value pairs.  
 HashMaps provide (near) constant-time lookup for keys, making them highly efficient at finding the value associated with a specific key - even if there is a very large amount of keys.  
@@ -40,7 +38,7 @@ But what [findIf](findIf "findIf") actually does for us is something like this:
 {
 <if> ([_x](Magic_Variables#x) [#](a_hash_b) 0 <isEqualTo> "Wanted_UID") <then>
 {
-<breakWith> [_forEachIndex](Magic_Variables#forEachIndex);
+<breakWith> [_forEachIndex](Magic_Variables#foreachindex);
 };
 } <forEach> _playerDataArray;
 
@@ -76,7 +74,7 @@ Supported types are limited to:
 
 ⚠
 
-* For some unsupported key types, such as [Objects](Object "Object"), a workaround can be used. See [Unsupported Key Types](#Unsupported_Key_Types).
+* For some unsupported key types, such as [Objects](Object "Object"), a workaround can be used. See [Unsupported Key Types](#unsupported-key-types).
 * [Array](Array "Array") keys can only contain supported types.
 * [Array](Array "Array") keys are deep-copied on insertion and cannot be modified when retrieved via [keys](keys "keys") or inside [forEach](forEach "forEach").
 * The virtual type [HashMapKey](HashMapKey "HashMapKey") is a combination of all the supported types.
@@ -181,7 +179,7 @@ In general, HashMaps have to be considered unordered. While iterating through th
 <private> _myMap [=](a___b) <createHashMapFromArray> [["a", 1], ["b", 2]];
 { <systemChat> <str> [[_x](Magic_Variables#x), [_y](Magic_Variables#y)] } <forEach> _myMap;
 
-When iterating through a HashMap with [forEach](forEach "forEach"), [_x](Magic_Variables#x "Magic Variables") contains the key of the current element and [_y](y "y") contains the corresponding value.
+When iterating through a HashMap with [forEach](forEach "forEach"), [_x](Magic_Variables#x-magic-variables) contains the key of the current element and [_y](y "y") contains the corresponding value.
 
 ### Merging two HashMaps
 

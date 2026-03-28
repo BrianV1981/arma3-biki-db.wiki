@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Multiplayer Hints and Tips](offline_stub "Category:Multiplayer Hints and Tips")
 
 These tips have been copied directly from the official BI forums.

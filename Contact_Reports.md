@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 
 This is a suggested method of reporting contacts in MP over VOIP or a coms package such as Mumble or TeamSpeak, it is not a bible.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")[Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")[Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
 [BattlEye website](http://www.battleye.com)  
@@ -106,7 +104,7 @@ First of all, set up a working *Arma 2* or *Arma 2:OA* server. When your Linux A
 
    :   :   echo "RConPassword mypassword" > ./battleye/launch/beserver.cfg
 
-   * For more details, see the section below on [RCon](#RCon).
+   * For more details, see the section below on [RCon](#rcon).
 
 ### Configuration
 
@@ -120,7 +118,7 @@ Refer to the [server config](Arma_3__Server_Config_File "Arma 3: Server Config F
 
 ⚠
 
-If you run multiple game servers on one machine, you need to specify separate BE paths for each in the [server startup parameters](Arma_2__Startup_Parameters#Server_Options "Arma 2: Startup Parameters").
+If you run multiple game servers on one machine, you need to specify separate BE paths for each in the [server startup parameters](Arma_2__Startup_Parameters#server-options-arma-2-startup-parameters).
 
 ## 64-bit support
 
@@ -152,7 +150,7 @@ The following commands are available to manage *GUID* bans:
 | removeBan *[ban #]* | Remove ban (get the ban # from the bans command). |
 | writeBans | removes expired bans from bans file |
 
-You can either enter them via BE [RCon](#RCon) or in-game using "*#beserver [command]*" (if logged in as admin). For example:
+You can either enter them via BE [RCon](#rcon) or in-game using "*#beserver [command]*" (if logged in as admin). For example:
 
 :   #beserver ban 11
 
@@ -187,7 +185,7 @@ setting it to e.g. external IP will prevent it to respond on localhost 127.0.0.1
 
 The BattlEye working directory is a folder in one of three places:
 
-1. A folder named "*BattlEye*" within the [Arma 2 application data folder](#Arma_2_application_data_folder).
+1. A folder named "*BattlEye*" within the [Arma 2 application data folder](#arma-2-application-data-folder).
 2. A folder named "*BattlEye*" in the path given by the "*-profiles*" startup parameter.
 3. In a folder given by the "*-bepath*" startup parameter.
 
@@ -291,7 +289,7 @@ Server commands are passed directly to server
 
 ⚠
 
-Look at the [GUID banning](BattlEye#GUID_banning "BattlEye") section for additional commands.
+Look at the [GUID banning](BattlEye#guid-banning-battleye) section for additional commands.
 
 ## Support
 

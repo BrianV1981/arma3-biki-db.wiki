@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [argument](index "argument"))  
 
 Category: [Syntax](offline_stub "Category:Syntax")

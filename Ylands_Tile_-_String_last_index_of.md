@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String last index of](index "Ylands Tile - String last index of"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Last Index Of(Source, Text, Start index)
 
-[![YlandsTile-85.png](/wikidata/images/8/86/YlandsTile-85.png)](offline_stub)
+[![YlandsTile-85.png](_wikidata_images_8_86_YlandsTile-85.png)](offline_stub)
 
 ```
 lastIndexOf(text: any, startIndex: number): number;
@@ -42,7 +40,7 @@ Returns **position** of the **last** occurrence of a specified **text** in selec
 
 ## Last Index Of(Source, Text)
 
-[![YlandsTile-709.png](/wikidata/images/1/17/YlandsTile-709.png)](offline_stub)
+[![YlandsTile-709.png](_wikidata_images_1_17_YlandsTile-709.png)](offline_stub)
 
 ```
 lastIndexOf(text: any): number;

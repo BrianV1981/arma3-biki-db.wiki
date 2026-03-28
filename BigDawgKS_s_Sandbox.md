@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [BigDawgKS](offline_stub "User:BigDawgKS")(Redirected from [BigDawgKS's Sandbox](index "BigDawgKS's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

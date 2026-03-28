@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -19,12 +17,12 @@ Description:
 
     | Scripted Event Handler | Mission EH Equivalent | Description |
     | --- | --- | --- |
-    | "[onEachFrame](onEachFrame "onEachFrame")" | [EachFrame](Arma_3__Mission_Event_Handlers#EachFrame "Arma 3: Mission Event Handlers") | N/A |
-    | "[onPlayerConnected](onPlayerConnected "onPlayerConnected")" | [PlayerConnected](Arma_3__Mission_Event_Handlers#PlayerConnected "Arma 3: Mission Event Handlers") | Special variables _id, _uid, _name, _jip, _owner are provided and are available in _this array as well.   <params> ["_id", "_uid", "_name", "_jip", "_owner"]; |
-    | "[onPlayerDisconnected](onPlayerDisconnected "onPlayerDisconnected")" | [PlayerDisconnected](Arma_3__Mission_Event_Handlers#PlayerDisconnected "Arma 3: Mission Event Handlers") |
-    | "[onMapSingleClick](onMapSingleClick "onMapSingleClick")" | [MapSingleClick](Arma_3__Mission_Event_Handlers#MapSingleClick "Arma 3: Mission Event Handlers") | Special variables _units, _pos, _alt, _shift are provided and are available in _this array as well.   <params> ["_units", "_pos", "_alt", "_shift"]; |
-    | "[onPreloadStarted](onPreloadStarted "onPreloadStarted")" | [PreloadStarted](Arma_3__Mission_Event_Handlers#PreloadStarted "Arma 3: Mission Event Handlers") | N/A |
-    | "[onPreloadFinished](onPreloadFinished "onPreloadFinished")" | [PreloadFinished](Arma_3__Mission_Event_Handlers#PreloadFinished "Arma 3: Mission Event Handlers") | N/A |
+    | "[onEachFrame](onEachFrame "onEachFrame")" | [EachFrame](Arma_3__Mission_Event_Handlers#eachframe-arma-3-mission-event-handlers) | N/A |
+    | "[onPlayerConnected](onPlayerConnected "onPlayerConnected")" | [PlayerConnected](Arma_3__Mission_Event_Handlers#playerconnected-arma-3-mission-event-handlers) | Special variables _id, _uid, _name, _jip, _owner are provided and are available in _this array as well.   <params> ["_id", "_uid", "_name", "_jip", "_owner"]; |
+    | "[onPlayerDisconnected](onPlayerDisconnected "onPlayerDisconnected")" | [PlayerDisconnected](Arma_3__Mission_Event_Handlers#playerdisconnected-arma-3-mission-event-handlers) |
+    | "[onMapSingleClick](onMapSingleClick "onMapSingleClick")" | [MapSingleClick](Arma_3__Mission_Event_Handlers#mapsingleclick-arma-3-mission-event-handlers) | Special variables _units, _pos, _alt, _shift are provided and are available in _this array as well.   <params> ["_units", "_pos", "_alt", "_shift"]; |
+    | "[onPreloadStarted](onPreloadStarted "onPreloadStarted")" | [PreloadStarted](Arma_3__Mission_Event_Handlers#preloadstarted-arma-3-mission-event-handlers) | N/A |
+    | "[onPreloadFinished](onPreloadFinished "onPreloadFinished")" | [PreloadFinished](Arma_3__Mission_Event_Handlers#preloadfinished-arma-3-mission-event-handlers) | N/A |
 
 Execution:
 :   [call](call "call")
@@ -77,7 +75,7 @@ See also:
 :   Stacking all the code into one PFH will be less demanding than separated calling within multiple PFH, e.g:
 
     {
-    [<format> ["%1", [_forEachIndex](Magic_Variables#forEachIndex)], "onEachFrame", _code, [[_x](Magic_Variables#x)]] <call> BIS_fnc_addStackedEventHandler;
+    [<format> ["%1", [_forEachIndex](Magic_Variables#foreachindex)], "onEachFrame", _code, [[_x](Magic_Variables#x)]] <call> BIS_fnc_addStackedEventHandler;
     } <forEach> [var0, var1, varN, var100]; // pretty demanding
 
     [_id, "onEachFrame", {

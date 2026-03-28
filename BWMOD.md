@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [BWMOD](index "BWMOD"))  
 
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")[Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")

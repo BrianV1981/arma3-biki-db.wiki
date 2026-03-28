@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Making your own game](index "Ylands Making your own game"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")

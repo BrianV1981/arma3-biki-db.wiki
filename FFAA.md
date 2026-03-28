@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Addon Groups](offline_stub "Category:Arma 2: Addon Groups")
 
-[![Site logo.JPG](/wikidata/images/b/b9/Site_logo.JPG)](offline_stub)
+[![Site logo.JPG](_wikidata_images_b_b9_Site_logo.JPG)](offline_stub)
 
 | FFAA | |
 | --- | --- |

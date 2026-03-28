@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: How to animate a model](index "ArmA: How to animate a model"))  
 
 Category: [ArmA: Armed Assault: Editing Tutorials](offline_stub "Category:ArmA: Armed Assault: Editing Tutorials")
@@ -59,7 +57,7 @@ A bone is defined by using two strings:
 
 You may define multiple bones by strining them togeter.
 
-**Attention:** Do not leave out the second string as this will lead to errors! (see [linked bones](ArmA__How_to_animate_a_model#Linked_Bones "ArmA: How to animate a model") for more information on the second string argument)
+**Attention:** Do not leave out the second string as this will lead to errors! (see [linked bones](ArmA__How_to_animate_a_model#linked-bones-arma-how-to-animate-a-model) for more information on the second string argument)
 
 ##### Example
 
@@ -179,8 +177,8 @@ Each animation is a subclass in the class animations with a userdefinable name a
 
 | Parameter | Description |
 | --- | --- |
-| **type** | the type of the animation, e.g. rotating or translation. Refer to [Model Config](Model_Config#Animation_types "Model Config") for a list of all animation types. |
-| **source** | The source used to animate the selection. Refer to [Model Config](Model_Config#Animation_sources "Model Config") for a list of all sources. |
+| **type** | the type of the animation, e.g. rotating or translation. Refer to [Model Config](Model_Config#animation-types-model-config) for a list of all animation types. |
+| **source** | The source used to animate the selection. Refer to [Model Config](Model_Config#animation-sources-model-config) for a list of all sources. |
 | **selection** | The name of the bone (= selection) you want to animate. Has to be defined in the cfgSkeletons class. |
 | **axis** | The name of the axis you want to use (only necessary for types *rotation* and *translation*). |
 | **memory** | If using an own axis (by the axis-parameter) use value 1 if axis is located in the memory lod of your model or 0 if the axis is located in the lod (or better: every lod) where your animated selection is used. |

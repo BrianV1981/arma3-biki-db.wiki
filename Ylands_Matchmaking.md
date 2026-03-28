@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Matchmaking](index "Ylands Matchmaking"))  
 
 Category: [Script: How To](offline_stub "Category:Script: How To")
@@ -15,7 +13,7 @@ Matchmaker is multiplayer feature, which allows to aggregate players from differ
 * Matchmaking is started via [**Start Matchmaking**](Ylands_Tile_-_Matchmaking "Ylands:Tile - Matchmaking") instruction.
 * Difference from [**Reserve Session**](Ylands_Tile_-_Reserve_game_session "Ylands:Tile - Reserve game session") is, that players does not have to be on same server.
 
-* [![Matchmaking](/wikidata/images/thumb/0/07/Ylands_Matchmaking-Scheme.png/120px-Ylands_Matchmaking-Scheme.png)](offline_stub "Matchmaking")
+* [![Matchmaking](_wikidata_images_thumb_0_07_Ylands_Matchmaking-Scheme.png_120px-Ylands_Matchmaking-Scheme.png)](offline_stub "Matchmaking")
 
   Matchmaking
 

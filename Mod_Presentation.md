@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Mod Presentation](index "Mod Presentation"))
 
 ⓘ

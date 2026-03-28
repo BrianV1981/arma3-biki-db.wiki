@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Returns the position on landscape ([PositionAGL](Position#PositionAGL "Position")) corresponding to the given point on screen (in UI coordinates).
+:   Returns the position on landscape ([PositionAGL](Position#positionagl-position)) corresponding to the given point on screen (in UI coordinates).
 
     ⓘ
 
@@ -33,7 +31,7 @@ Parameters:
     * y: [Number](Number "Number")
 
 Return Value:
-:   [PositionAGL](Position#PositionAGL "Position"), world position on surface [x, y, 0]
+:   [PositionAGL](Position#positionagl-position), world position on surface [x, y, 0]
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 
@@ -50,7 +48,7 @@ Parameters:
     * y: [Number](Number "Number")
 
 Return Value:
-:   [PositionAGL](Position#PositionAGL "Position"), world position on surface [x,y,0]
+:   [PositionAGL](Position#positionagl-position), world position on surface [x,y,0]
 
 ### Examples
 

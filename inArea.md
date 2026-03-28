@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 Hover & click on the images for description
 
@@ -11,7 +9,7 @@ Description:
 
     ⚠
 
-    By default all positions given as [Array](Array "Array") or as objects are treated as [PositionAGL](PositionAGL "PositionAGL"). Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") there is an option to force them to [PositionWorld](PositionWorld "PositionWorld") format.
+    By default all positions given as [Array](Array "Array") or as objects are treated as [PositionAGL](PositionAGL "PositionAGL"). Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") there is an option to force them to [PositionWorld](PositionWorld "PositionWorld") format.
 
     ⓘ
 
@@ -27,7 +25,7 @@ Syntax:
 :   position inArea area
 
 Parameters:
-:   position: [Object](Object "Object") or [Position2D](Position#Introduction "Position") or [Position3D](Position#Introduction "Position") (must be [PositionAGL](Position#PositionAGL "Position") if area is checked in 3D)
+:   position: [Object](Object "Object") or [Position2D](Position#introduction-position) or [Position3D](Position#introduction-position) (must be [PositionAGL](Position#positionagl-position) if area is checked in 3D)
 :   area: [Object](Object "Object"), [String](String "String"), [Location](Location "Location")
 
     * [Object](Object "Object") - trigger
@@ -43,17 +41,17 @@ Syntax:
 :   position inArea [center, a, b, angle, isRectangle, c, usePosWorld]
 
 Parameters:
-:   position: - [Object](Object "Object") and/or [Position](Position "Position") to check. [Position](Position "Position") must be [PositionAGL](Position#PositionAGL "Position") if area is checked in 3D (see note in description)
-:   center: [Array](Array "Array") or [Object](Object "Object") - center of the area in format [Position2D](Position#Introduction "Position"), [Position3D](Position#Introduction "Position") (must be [PositionAGL](Position#PositionAGL "Position") if area is checked in 3D), [Object](Object "Object") or [Group](Group "Group")
+:   position: - [Object](Object "Object") and/or [Position](Position "Position") to check. [Position](Position "Position") must be [PositionAGL](Position#positionagl-position) if area is checked in 3D (see note in description)
+:   center: [Array](Array "Array") or [Object](Object "Object") - center of the area in format [Position2D](Position#introduction-position), [Position3D](Position#introduction-position) (must be [PositionAGL](Position#positionagl-position) if area is checked in 3D), [Object](Object "Object") or [Group](Group "Group")
 :   a: [Number](Number "Number") - x axis (x / 2)
 :   b: [Number](Number "Number") - y axis (y / 2)
 :   angle: [Number](Number "Number") - (Optional since 2.20, Default: 0) rotation angle
 :   isRectangle: [Boolean](Boolean "Boolean") - (Optional since 2.20, Default: false) [true](true "true") if rectangle, [false](false "false") if ellipse
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 :   c: [Number](Number "Number") - (Optional, default -1 (unlimited)) z axis (z / 2)
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20")
 :   usePosWorld: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) set to [true](true "true") to treat all positions as [PositionWorld](PositionWorld "PositionWorld")
 
 Return Value:

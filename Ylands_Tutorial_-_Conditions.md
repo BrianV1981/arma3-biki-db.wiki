@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tutorial - Conditions](index "Ylands Tutorial - Conditions"))  
 
 Category: [Ylands Tutorial](offline_stub "Category:Ylands Tutorial")

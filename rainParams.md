@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns currently set  [RainParticles](Arma_3__CfgWorlds_Config_Reference#class_RainParticles "Arma 3: CfgWorlds Config Reference") params, custom or default.
+:   Returns currently set  [RainParticles](Arma_3__CfgWorlds_Config_Reference#class-rainparticles-arma-3-cfgworlds-config-reference) params, custom or default.
 
 Multiplayer:
 :   ⚠
@@ -46,7 +44,7 @@ Return Value:
 
     ⓘ
 
-    See [RainParticles](Arma_3__CfgWorlds_Config_Reference#class_RainParticles "Arma 3: CfgWorlds Config Reference") for more information.
+    See [RainParticles](Arma_3__CfgWorlds_Config_Reference#class-rainparticles-arma-3-cfgworlds-config-reference) for more information.
 
 ### Examples
 

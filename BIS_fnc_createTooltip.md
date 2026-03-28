@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
 
 Hover & click on the images for description
 
@@ -9,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Shows group tooltip. Adapted for Tac Ops DLC for use in the animated briefings.
 
-    [![a3 bis fnc createTooltip.jpg](/wikidata/images/thumb/7/7e/a3_bis_fnc_createTooltip.jpg/300px-a3_bis_fnc_createTooltip.jpg)](offline_stub)
+    [![a3 bis fnc createTooltip.jpg](_wikidata_images_thumb_7_7e_a3_bis_fnc_createTooltip.jpg_300px-a3_bis_fnc_createTooltip.jpg)](offline_stub)
 
 Execution:
 :   [call](call "call")

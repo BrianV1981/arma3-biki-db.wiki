@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity prototype literal](index "Ylands Tile - Entity prototype literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Entity Prototype Definition Literal
 
-[![YlandsTile-202.png](/wikidata/images/e/e1/YlandsTile-202.png)](offline_stub)
+[![YlandsTile-202.png](_wikidata_images_e_e1_YlandsTile-202.png)](offline_stub)
 
 ### Availability
 

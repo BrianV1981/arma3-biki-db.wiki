@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 ## What is Red Hammer?
 
 On November 29 2001, OFP Gold and the OFP Gold Upgrade went on sale. OFP Gold is OFP version 1.30, with one very important addition: "Red Hammer – The Soviet Campaign". In Red Hammer, you switch sides and play Dimitri Lukin of the Soviet Army.
 
 OFP Gold and the OFP Gold Upgrade are available world-wide both through stores and software mail order firms. Besides the Red Hammer campaign, both also include a new 64-page Operation Flashpoint Prima Strategy Guide.
 
-OFP Gold and the OFP Gold Upgrade can be purchased through links on the FAQ's [OFP purchase page](Operation_Flashpoint__FAQ__General#Where_can_I_buy_OFP.3F "Operation Flashpoint: FAQ: General").
+OFP Gold and the OFP Gold Upgrade can be purchased through links on the FAQ's [OFP purchase page](Operation_Flashpoint__FAQ__General#where-can-i-buy-ofp3f-operation-flashpoint-faq-general).
 
 ## Who produced the Red Hammer Campaign?
 
@@ -14,7 +12,7 @@ Unlike OFP's original 1985 Cold War Campaign, which was developed by Bohemia Int
 
 ## Red Hammer campaign missions crash to desktop upon completion!
 
-Several users have been reporting this problem within the first week of OFP Gold's release. See [this FAQ item](Operation_Flashpoint__FAQ__Campaigns__1985_Cold_War_Crisis#Campaign_missions_crash_to_desktop_upon_completion! "Operation Flashpoint: FAQ: Campaigns: 1985 Cold War Crisis").
+Several users have been reporting this problem within the first week of OFP Gold's release. See [this FAQ item](Operation_Flashpoint__FAQ__Campaigns__1985_Cold_War_Crisis#campaign-missions-crash-to-desktop-upon-completion-operation-flashpoint-faq-campaigns-1985-cold-war-crisis).
 
 If you are playing through the Red Hammer campaign using OFP: Resistance, you should be aware that upgrades to some A.I. routines are not compatible with the sixth Red Hammer mission, "Defend". This will cause Operation Flashpoint to crash to desktop (CTD) when starting this mission.
 
@@ -88,13 +86,13 @@ The second method is to use a cheat leaked out by Codemasters. While playing any
 
 OFP player David Phelps has kindly pointed out to me that Unsub's Red Hammer Walkthrough is still available online [here](http://www.playground.ru/cheats/650/).
 
-If you need more, I suggest that you search through the [forums](Operation_Flashpoint__FAQ__General#Are_there_any_OFP_discussion_forums.3F "Operation Flashpoint: FAQ: General").
+If you need more, I suggest that you search through the [forums](Operation_Flashpoint__FAQ__General#are-there-any-ofp-discussion-forums3f-operation-flashpoint-faq-general).
 
 ## Why is my MI-17 chopper always crashing In Red Hammer mission "Grounded"?
 
 A lot of people have reported that they cannot complete Red Hammer's "Grounded" mission since upgrading OFP past version 1.30. "Grounded" is the mission where you have to steal a fuel truck to refuel your MI-17 chopper, take off and pick up a squad and escape the island safely.
 
-If you're running OFP: Resistance version 1.85 or higher, try installing the [Red Hammer compatibility patch](#Red_Hammer_compatibility_patch) to see if that resolves the problem.
+If you're running OFP: Resistance version 1.85 or higher, try installing the [Red Hammer compatibility patch](#red-hammer-compatibility-patch) to see if that resolves the problem.
 
 OFP player Random suggests that you try controlling the chopper even when the cut-scene is playing. Press and hold your keyboard's Q key to gain altitude and pull back on the mouse or joystick to lift the nose and slow down.
 
@@ -104,9 +102,9 @@ Some people just keep replaying the mission until it continues on to the next st
 
 I personally have managed to pass the stage of the mission by slowing the chopper down to a crawl and coming in at an altitude of 150 meters or so on approach to the repair truck vicinity.
 
-If these suggestions fails to help, you may need to resort to using the [ENDMISSION cheat](#Can_I_skip_to_the_next_campaign_mission_without_completing_the_current_one?) to skip "Grounded" altogether and move on to the next mission. However, some players report that the ENDMISSION cheat causes mission failure when used at certain points in the "Grounded" mission.
+If these suggestions fails to help, you may need to resort to using the [ENDMISSION cheat](#can-i-skip-to-the-next-campaign-mission-without-completing-the-current-one) to skip "Grounded" altogether and move on to the next mission. However, some players report that the ENDMISSION cheat causes mission failure when used at certain points in the "Grounded" mission.
 
-Please remember that Red Hammer is a Codemasters product. BIS had nothing to do with Red Hammer's development. Requests for correcting this mission to function reasonably with the latest updated versions of OFP should be addressed to [Codemasters customer service](mailto:custservice@codemasters.com?subject=Red_Hammer).
+Please remember that Red Hammer is a Codemasters product. BIS had nothing to do with Red Hammer's development. Requests for correcting this mission to function reasonably with the latest updated versions of OFP should be addressed to [Codemasters customer service](mailto_custservice_codemasters.com_subject_Red_Hammer).
 
 ## I seem to be getting nowhere in Red Hammer's Babysitting mission!
 
@@ -116,11 +114,11 @@ I'll give you a hint: look in the houses at the entrance to the village where yo
 
 ## Red Hammer freezes after I complete the Under Fire mission!
 
-If you're playing Red Hammer with the Resistance edition of OFP (version 1.75), BIS' lead OFP programmer, Ondřej Španěl, confirmed that this bug is caused by OFP: Resistance's handling of Red Hammer's campaign. To resolve this problem, you should install the latest OFP: Resistance upgrade patch and then install the [Red Hammer 1.85 compatibility patch](#Red_Hammer_compatibility_patch).
+If you're playing Red Hammer with the Resistance edition of OFP (version 1.75), BIS' lead OFP programmer, Ondřej Španěl, confirmed that this bug is caused by OFP: Resistance's handling of Red Hammer's campaign. To resolve this problem, you should install the latest OFP: Resistance upgrade patch and then install the [Red Hammer 1.85 compatibility patch](#red-hammer-compatibility-patch).
 
 ## Will Codemasters ever fix the bugs in Red Hammer?
 
-They've started. CM has now made available a [Red Hammer compatibility patch](#Red_Hammer_compatibility_patch).
+They've started. CM has now made available a [Red Hammer compatibility patch](#red-hammer-compatibility-patch).
 
 ## Red Hammer compatibility patch
 
@@ -132,6 +130,6 @@ Users who installed OFP from the OFP GOTY edition CD, should *not* install any o
 
 Users who upgraded to OFP version 1.90 or 1.91 and nevertheless tried to install the newest Red Hammer compatibility patch when they had previously installed an earlier version of the patch, found that they could not install the newer Red Hammer compatibility patch. Worse, the patch's execution error resulted in the corruption of the Red Hammer's campaign's PBO file.
 
-To resolve this problem, simply restore the original copy of the REDHAMMER.PBO file you hopefully made a backup copy of. You will then be able to install the Red Hammer compatibility patch without a problem. Didn't make a backup copy of file REDHAMMER.PBO? Tsk, tsk! You better contact [Codemasters support](mailto:custservice@codemasters.com) and see what they can do about it.
+To resolve this problem, simply restore the original copy of the REDHAMMER.PBO file you hopefully made a backup copy of. You will then be able to install the Red Hammer compatibility patch without a problem. Didn't make a backup copy of file REDHAMMER.PBO? Tsk, tsk! You better contact [Codemasters support](mailto_custservice_codemasters.com) and see what they can do about it.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Operation_Flashpoint:_FAQ:_Campaigns:_Red_Hammer&oldid=339455>"

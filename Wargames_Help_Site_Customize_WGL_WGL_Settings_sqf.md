@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## Basic Overview and Idea
 
 **wgl_settings.sqf** is a user-editable preferences file. For performance reasons, especially in multiplayer conditions, some extra visual effects are disabled by default.

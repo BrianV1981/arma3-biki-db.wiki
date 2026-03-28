@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Dev-Branch Change Logs](offline_stub "Category:Arma 3: Dev-Branch Change Logs")
 
 ⓘ
@@ -42,7 +40,7 @@ Changes prior to March 2025 can be found on the [Bohemia Interactive forums](htt
 
 * Tweaked: Improved efficiency of listbox sorting - [FT-T184005](https://feedback.bistudio.com/T184005)
 * Added: Listbox sorting is now multithreaded - [FT-T184005](https://feedback.bistudio.com/T184005)
-* Added: ["PylonChanged"](Arma_3__Event_Handlers#PylonChanged "Arma 3: Event Handlers") entity Event Handler - [FT-T190875](https://feedback.bistudio.com/T190875)
+* Added: ["PylonChanged"](Arma_3__Event_Handlers#pylonchanged-arma-3-event-handlers) entity Event Handler - [FT-T190875](https://feedback.bistudio.com/T190875)
 * Added: Post-processing effects *Sharpness*, *DepthOfField*, *Fisheye* - [FT-T163827](https://feedback.bistudio.com/T163827)
 * Fixed: Flares did not apply the *Attenuation* config to their light emitter
 * Tweaked: Improved netcode performance
@@ -64,16 +62,16 @@ Changes prior to March 2025 can be found on the [Bohemia Interactive forums](htt
 **ENGINE**
 
 * Added: CfgAmmo *explodeParentWhenTriggered* to complement *deleteParentWhenTriggered* - [FT-T190390](https://feedback.bistudio.com/T190390)
-* Added: Mission ["MarkerDeleted"](Arma_3__Mission_Event_Handlers#MarkerDeleted "Arma 3: Mission Event Handlers") Event Handler now returns deleter person - [FT-T178348](https://feedback.bistudio.com/T178348)
+* Added: Mission ["MarkerDeleted"](Arma_3__Mission_Event_Handlers#markerdeleted-arma-3-mission-event-handlers) Event Handler now returns deleter person - [FT-T178348](https://feedback.bistudio.com/T178348)
 * Tweaked: Handling of Eden Editor mouse placement (objects can be now placed on top of other objects, on side of other objects and upside down) (Experimental flag removed)
 * Added: [removeAllMagazines](removeAllMagazines "removeAllMagazines") and [removeAllMagazinesTurret](removeAllMagazinesTurret "removeAllMagazinesTurret") script commands - [FT-T177284](https://feedback.bistudio.com/T177284)
-* Added: [MFD Sources](Arma_3__Multi-Function_Display__MFD__config_reference#Sources "Arma 3: Multi-Function Display (MFD) config reference") *WPDir*/*WPDirRel*
+* Added: [MFD Sources](Arma_3__Multi-Function_Display__MFD__config_reference#sources-arma-3-multi-function-display-mfd) config reference") *WPDir*/*WPDirRel*
 * Added: [addMagazinesTurret](addMagazinesTurret "addMagazinesTurret") script command - [FT-T174007](https://feedback.bistudio.com/T174007)
 * Fixed: Forced game crash when addon requires addon that was skipped due to *skipWhenMissingDependencies* - [FT-T172179](https://feedback.bistudio.com/T172179)
 * Fixed: Showcase FFV helicopter would fail to land
 * Added: Some of [basic.cfg](Arma_3__Basic_Server_Config_File "Arma 3: Basic Server Config File") network parameters can now be provided as strings
 * Changed: Networking bandwidth estimation behavior of [Min/MaxBandwidth](Arma_3__Basic_Server_Config_File "Arma 3: Basic Server Config File") (Experimental builds only)
-* Added: [MFD Source](Arma_3__Multi-Function_Display__MFD__config_reference#Sources "Arma 3: Multi-Function Display (MFD) config reference") *WPTime*
+* Added: [MFD Source](Arma_3__Multi-Function_Display__MFD__config_reference#sources-arma-3-multi-function-display-mfd) config reference") *WPTime*
 * Added: [connectToServer](connectToServer "connectToServer") command and Server Browser Direct-Connect now supports resolving SRV records - [FT-T127943](https://feedback.bistudio.com/T127943)
 * Added: Scanning for objects in trigger areas is now multithreaded (Experimental flag removed)
 * Added: Script commands [allMissionObjects](allMissionObjects "allMissionObjects"), [nearestObjects](nearestObjects "nearestObjects"), [nearObjects](nearObjects "nearObjects"), [nearSupplies](nearSupplies "nearSupplies"), [nearRoads](nearRoads "nearRoads") are now internally multithreaded (Experimental flag removed)
@@ -133,7 +131,7 @@ Changes prior to March 2025 can be found on the [Bohemia Interactive forums](htt
 * Added: Option to [removeWeapon](removeWeapon "removeWeapon")/[removeWeaponGlobal](removeWeaponGlobal "removeWeaponGlobal") to abort a new weapon autoselect after primary weapon removal
 * Added: Option to [addWeapon](addWeapon "addWeapon")/[addWeaponGlobal](addWeaponGlobal "addWeaponGlobal") to abort a new weapon autoselect if no weapon was selected
 * Fixed: Crash if OGG sound file is played more than 255 times at once
-* Fixed: ["Fired"](Arma_3__Event_Handlers#Fired "Arma 3: Event Handlers") Event Handler in multiplayer could receive wrong projectile for global projectiles - [FT-T190141](https://feedback.bistudio.com/T190141)
+* Fixed: ["Fired"](Arma_3__Event_Handlers#fired-arma-3-event-handlers) Event Handler in multiplayer could receive wrong projectile for global projectiles - [FT-T190141](https://feedback.bistudio.com/T190141)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Dev-Branch_Change_Log_v2.19&oldid=378075>"
 

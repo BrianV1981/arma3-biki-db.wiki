@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns the target of the object airplane or helicopter [pilotCamera](Arma_3__Targeting_config_reference#class_pilotCamera "Arma 3: Targeting config reference") tracking.
+:   Returns the target of the object airplane or helicopter [pilotCamera](Arma_3__Targeting_config_reference#class-pilotcamera-arma-3-targeting-config-reference) tracking.
 
 Groups:
 :   [Pilot Camera](offline_stub "Category:Command Group: Pilot Camera")
@@ -26,10 +24,10 @@ Return Value:
 :   [Array](Array "Array") with [isTracking, targetPosition, targetObject]
 
     * isTracking: [Boolean](Boolean "Boolean") - returns whether the camera is in a tracking mode
-    * targetPosition: [PositionASL](Position#PositionASL "Position") - returns the position of the tracked area or object
+    * targetPosition: [PositionASL](Position#positionasl-position) - returns the position of the tracked area or object
     * targetObject: [Object](Object "Object") - returns the tracked object, [objNull](objNull "objNull") if camera is only tracking an area
 
-    returns [<false>, [0,0,0], <objNull>] if camera is not in a tracking mode or if object has no [pilotCamera](Arma_3__Targeting_config_reference#class_pilotCamera "Arma 3: Targeting config reference").
+    returns [<false>, [0,0,0], <objNull>] if camera is not in a tracking mode or if object has no [pilotCamera](Arma_3__Targeting_config_reference#class-pilotcamera-arma-3-targeting-config-reference).
 
 ### Examples
 

@@ -1,18 +1,16 @@
-From Bohemia Interactive Community
-
 Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
 
 [Mission Editor](Mission_Editor "Mission Editor") provides majority of tools required for designing a mission, but finishing touches are usually made outside of it. Briefings, custom scripts, multiplayer settings or final packing are only handled by separate files programs.
 
 ## Mission Folder
 
-[![](/wikidata/images/thumb/2/24/editor_folder.jpg/300px-editor_folder.jpg)](File_editor_folder.jpg)
+[![](_wikidata_images_thumb_2_24_editor_folder.jpg_300px-editor_folder.jpg)](File_editor_folder.jpg)
 
 Mission folder with the most common files
 
 ### Folder Name
 
-Missions are stored as folders with name composed of mission name set in [Save window](Mission_Editor#Save "Mission Editor") and world name:
+Missions are stored as folders with name composed of mission name set in [Save window](Mission_Editor#save-mission-editor) and world name:
 
 ```
 missionName.worldName
@@ -45,7 +43,7 @@ Within the mission folder, you can create as many subfolders as desired. As path
 
 ## Files
 
-[![](/wikidata/images/thumb/0/04/editor_folder_mission.jpg/300px-editor_folder_mission.jpg)](File_editor_folder_mission.jpg)
+[![](_wikidata_images_thumb_0_04_editor_folder_mission.jpg_300px-editor_folder_mission.jpg)](File_editor_folder_mission.jpg)
 
 Example of mission.sqm
 
@@ -53,7 +51,7 @@ Example of mission.sqm
 
 *Main article: [Mission.sqm](Mission.sqm "Mission.sqm")*
 
-[![](/wikidata/images/thumb/3/3d/editor_folder_description.jpg/300px-editor_folder_description.jpg)](File_editor_folder_description.jpg)
+[![](_wikidata_images_thumb_3_3d_editor_folder_description.jpg_300px-editor_folder_description.jpg)](File_editor_folder_description.jpg)
 
 Example of Description.ext
 
@@ -61,7 +59,7 @@ Example of Description.ext
 
 *Main article: [Description.ext](Description.ext "Description.ext")*
 
-[![](/wikidata/images/thumb/a/a9/editor_folder_init.jpg/300px-editor_folder_init.jpg)](File_editor_folder_init.jpg)
+[![](_wikidata_images_thumb_a_a9_editor_folder_init.jpg_300px-editor_folder_init.jpg)](File_editor_folder_init.jpg)
 
 Example of an *.sqf file
 
@@ -71,7 +69,7 @@ Example of an *.sqf file
 
 External script files are executed by filename, so they can have any filename the author chooses. There are however several special [Event Scripts](Event_Scripts "Event Scripts") that are automatically executed by the game engine at certain times during the mission.
 
-[![](/wikidata/images/thumb/5/52/editor_folder_fsm.jpg/300px-editor_folder_fsm.jpg)](File_editor_folder_fsm.jpg)
+[![](_wikidata_images_thumb_5_52_editor_folder_fsm.jpg_300px-editor_folder_fsm.jpg)](File_editor_folder_fsm.jpg)
 
 Example of an *.fsm file
 
@@ -79,7 +77,7 @@ Example of an *.fsm file
 
 *Main article: [FSM](FSM "FSM")*
 
-[![](/wikidata/images/thumb/c/c4/editor_folder_overview.jpg/300px-editor_folder_overview.jpg)](File_editor_folder_overview.jpg)
+[![](_wikidata_images_thumb_c_c4_editor_folder_overview.jpg_300px-editor_folder_overview.jpg)](File_editor_folder_overview.jpg)
 
 Example of overview.html
 

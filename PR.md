@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 | [PR]  [-PR-.gif](offline_stub) |
 | --- |
 | Members |

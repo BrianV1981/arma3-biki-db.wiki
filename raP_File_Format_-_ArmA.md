@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")[BIS File Formats](offline_stub "Category:BIS File Formats")
 
 [![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")

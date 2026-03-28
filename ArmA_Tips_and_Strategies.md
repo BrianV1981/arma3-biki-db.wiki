@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA Tips and Strategies](index "ArmA Tips and Strategies"))  
 
 Category: [Hints & Tips](offline_stub "Category:Hints & Tips")

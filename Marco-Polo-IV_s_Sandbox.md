@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Marco-Polo-IV](offline_stub "User:Marco-Polo-IV")(Redirected from [Marco-Polo-IV's Sandbox](index "Marco-Polo-IV's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

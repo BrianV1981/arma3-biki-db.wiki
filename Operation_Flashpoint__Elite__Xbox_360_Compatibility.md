@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Elite](offline_stub "Category:Operation Flashpoint: Elite")
 
 Operation Flashpoint: Elite does not work on the Xbox 360.

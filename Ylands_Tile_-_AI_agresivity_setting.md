@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - AI agresivity setting](index "Ylands Tile - AI agresivity setting"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Aggressivity Settings Literal
 
-[![YlandsTile-737.png](/wikidata/images/0/01/YlandsTile-737.png)](offline_stub)
+[![YlandsTile-737.png](_wikidata_images_0_01_YlandsTile-737.png)](offline_stub)
 
 ### Availability
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [FuturaToP](index "FuturaToP"))  
 
 Category: [Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")

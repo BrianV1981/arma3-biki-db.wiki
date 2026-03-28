@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [JerryHopper](offline_stub "User:JerryHopper")(Redirected from [Jerryhopper's Sandbox](index "Jerryhopper's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

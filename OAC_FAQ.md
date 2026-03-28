@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Banner biki.jpg](/wikidata/images/2/25/Banner_biki.jpg)](offline_stub)
+[![Banner biki.jpg](_wikidata_images_2_25_Banner_biki.jpg)](offline_stub)
 
 # Is the OAC CWC/RES campaign conversion good for me?
 
@@ -49,7 +47,7 @@ the OAC CWC/RES campaign conversion.
 Here is a step-by-step guide.
 
 1. Goto the *.\OFP\campaigns* / *.\OFP\res\campaigns* folder.
-2. Unpack the 1985.pbo / Resistance.pbo with any of the [OFP PBO tools](OFP__Community_Tools#PBO_Editing "OFP: Community Tools") (WinPBO or Eliteness recommended).
+2. Unpack the 1985.pbo / Resistance.pbo with any of the [OFP PBO tools](OFP__Community_Tools#pbo-editing-ofp-community-tools) (WinPBO or Eliteness recommended).
 3. Open the unpacked 1985/resistance folder.
 4. Use windows search (F3 -> enter) to find all files.
 5. Sort by type and delete all files but ogg, wav and wss.
@@ -104,7 +102,7 @@ An easy approach is to define a dependency to *CA_Hotfix* instead of the
 
 # How do I update OAC?
 
-Please read [this section](OAC_DownloadAndPlay#Update_OAC "OAC:DownloadAndPlay"). If you are still stuck, head over to the *OAC forum* (dead link) and explain your problem.
+Please read [this section](OAC_DownloadAndPlay#update-oac-oacdownloadandplay). If you are still stuck, head over to the *OAC forum* (dead link) and explain your problem.
 
 # How do I update the OAC CWC/RES campaign
 
@@ -124,7 +122,7 @@ Like addons to improve the standard game by model, texture, sound replacement, A
 
 # How do I get involved?
 
-Read the [The|seven roads to OAC](OAC_Project#The_seven_roads_to_OAC "OAC:Project").
+Read the [The|seven roads to OAC](OAC_Project#the-seven-roads-to-oac-oacproject).
 
 # Will you update or support OAC?
 

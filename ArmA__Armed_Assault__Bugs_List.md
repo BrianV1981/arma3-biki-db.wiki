@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Armed Assault: Bugs List](index "ArmA: Armed Assault: Bugs List"))
 
 ⚠

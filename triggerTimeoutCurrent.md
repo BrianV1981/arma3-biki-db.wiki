@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.08") [1.08](offline_stub "Category:Introduced with Arma 3 version 1.08")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Description:
 
     ⚠
 
-    The trigger could be [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") or remote but the result returned by this command will be for the current trigger timeout local to the client that executed the command.
+    The trigger could be [local](Multiplayer_Scripting#locality-multiplayer-scripting) or remote but the result returned by this command will be for the current trigger timeout local to the client that executed the command.
     See [createTrigger](createTrigger "createTrigger") for more info.
 
 Groups:

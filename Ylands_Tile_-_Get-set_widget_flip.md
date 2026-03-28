@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set widget flip](index "Ylands Tile - Get-set widget flip"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Instructions](offline_stub "Category:Instructions")[Ylands 1.6](offline_stub "Category:Ylands 1.6")

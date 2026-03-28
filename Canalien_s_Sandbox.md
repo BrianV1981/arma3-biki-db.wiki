@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Canalien](offline_stub "User:Canalien")(Redirected from [Canalien's Sandbox](index "Canalien's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

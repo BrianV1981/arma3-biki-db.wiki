@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Add-remove particle template](index "Ylands Tile - Add-remove particle template"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Add Worn Particle(Entity, Particle template, Id, Bone, Offset, Rotation)
 
-[![YlandsTile-885.png](/wikidata/images/a/a8/YlandsTile-885.png)](offline_stub)
+[![YlandsTile-885.png](_wikidata_images_a_a8_YlandsTile-885.png)](offline_stub)
 
 ```
 static addWornAbsolutePosition(entity: YEntity, template: YParticleEffectTemplate, id: string, bone: YAnimationBone, offset: YVector3, rotation: YVector3): void;
@@ -40,7 +38,7 @@ static addWornAbsolutePosition(entity: YEntity, template: YParticleEffectTemplat
 
 ## Add Worn Particle(Entity, Particle template, Id)
 
-[![YlandsTile-887.png](/wikidata/images/2/2e/YlandsTile-887.png)](offline_stub)
+[![YlandsTile-887.png](_wikidata_images_2_2e_YlandsTile-887.png)](offline_stub)
 
 ```
 static addWornLineAutoscale(entity: YEntity, template: YParticleEffectTemplate, id: string): void;
@@ -64,7 +62,7 @@ static addWornLineAutoscale(entity: YEntity, template: YParticleEffectTemplate, 
 
 ## Add Worn Particle(Entity, Particle template, Id, Bone)
 
-[![YlandsTile-886.png](/wikidata/images/2/25/YlandsTile-886.png)](offline_stub)
+[![YlandsTile-886.png](_wikidata_images_2_25_YlandsTile-886.png)](offline_stub)
 
 ```
 static addWornVolumeAutoscale(entity: YEntity, template: YParticleEffectTemplate, id: string, bone: YAnimationBone): void;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Sen†ry ²°°³'s Sandbox](index "Sen†ry ²°°³'s Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

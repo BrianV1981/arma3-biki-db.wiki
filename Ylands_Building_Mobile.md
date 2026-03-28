@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Building Mobile](index "Ylands Building Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

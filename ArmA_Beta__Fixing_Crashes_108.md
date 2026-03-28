@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA Beta: Fixing Crashes 108](index "ArmA Beta: Fixing Crashes 108"))
 
 {{GameCategory|arma1|Windows Error Reporting]]

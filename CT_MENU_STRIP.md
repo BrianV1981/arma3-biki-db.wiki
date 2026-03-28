@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -17,7 +15,7 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 Control with expandable sublists. The top bar in 3den uses this CT.
 
-* [![CT_MENU_STRIP in Eden Editor.](/wikidata/images/thumb/0/04/a3_ct_menu_strip.jpg/240px-a3_ct_menu_strip.jpg)](offline_stub "CT_MENU_STRIP in Eden Editor.")
+* [![CT_MENU_STRIP in Eden Editor.](_wikidata_images_thumb_0_04_a3_ct_menu_strip.jpg_240px-a3_ct_menu_strip.jpg)](offline_stub "CT_MENU_STRIP in Eden Editor.")
 
   CT_MENU_STRIP in [Eden Editor](offline_stub "Category:Eden Editor").
 
@@ -29,13 +27,13 @@ Control with expandable sublists. The top bar in 3den uses this CT.
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -276,7 +274,7 @@ pictureCheckboxDisabled = "#(argb,8,8,3)color(0,0,0,0)";
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

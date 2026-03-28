@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 (Redirected from [call body](index "call body"))
 
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint version 1.85")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint version 1.85")[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -23,7 +21,7 @@ Syntax:
 Parameters:
 :   code: [Code](Code "Code") - [compiled](compile "compile") instructions
 
-    [![Operation Flashpoint](/wikidata/images/thumb/0/04/Logo_A0.png/48px-Logo_A0.png)](offline_stub "Operation Flashpoint")
+    [![Operation Flashpoint](_wikidata_images_thumb_0_04_Logo_A0.png_48px-Logo_A0.png)](offline_stub "Operation Flashpoint")
 
     Operation Flashpoint takes [String](String "String").
 
@@ -32,7 +30,7 @@ Parameters:
     This way of calling has access to its parent scope's [_this](Magic_Variables#this), as all it does is creating a scope.
 
 Return Value:
-:   [Anything](Anything "Anything") - the last value given in the function is returned - see the topic [Function](Function#Return_Values "Function") for more information
+:   [Anything](Anything "Anything") - the last value given in the function is returned - see the topic [Function](Function#return-values-function) for more information
 
 ### Syntax 2
 
@@ -43,14 +41,14 @@ Parameters:
 :   args: [Anything](Anything "Anything") - arguments that are passed to the function in the [_this](Magic_Variables#this) variable.
 :   code: [Code](Code "Code") - [compiled](compile "compile") instructions
 
-    [![Operation Flashpoint](/wikidata/images/thumb/0/04/Logo_A0.png/48px-Logo_A0.png)](offline_stub "Operation Flashpoint")
+    [![Operation Flashpoint](_wikidata_images_thumb_0_04_Logo_A0.png_48px-Logo_A0.png)](offline_stub "Operation Flashpoint")
 
     Operation Flashpoint takes [String](String "String").
 
 Return Value:
-:   [Anything](Anything "Anything") - the last value given in the function is returned. See the topic [Function](Function#Return_Values "Function") for more information.
+:   [Anything](Anything "Anything") - the last value given in the function is returned. See the topic [Function](Function#return-values-function) for more information.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### Syntax 3
 
@@ -102,7 +100,7 @@ See also:
 
 [Leopard20](offline_stub "User:Leopard20") - [c](offline_stub "Special:Contributions/Leopard20")
 :   Posted on Nov 05, 2021 - 10:52 (UTC)
-:   Contrary to a widespread misconception in the community, call doesn't necessarily execute the code in the [Unscheduled Environment](Scheduler#Unscheduled_Environment "Scheduler"). Call simply means: "execute the code here", just like how you execute a code using [then](then "then") (<if> (<true>) <then> _code) or [do](do "do"). Therefore it does not change the environment:
+:   Contrary to a widespread misconception in the community, call doesn't necessarily execute the code in the [Unscheduled Environment](Scheduler#unscheduled-environment-scheduler). Call simply means: "execute the code here", just like how you execute a code using [then](then "then") (<if> (<true>) <then> _code) or [do](do "do"). Therefore it does not change the environment:
 
     | *call* executed in environment: | Resulting environment of the code: |
     | --- | --- |
@@ -119,7 +117,7 @@ See also:
     _params call MY_fnc_Function;
 
     which does the exact same thing as the previous code, except no new *"scheduler thread"* is created and the function executes seamlessly, plus the added performance benefit as mentioned before.  
-    If it is necessary to execute a code in the [Unscheduled Environment](Scheduler#Unscheduled_Environment "Scheduler"), one can use [isNil](isNil "isNil") instead:
+    If it is necessary to execute a code in the [Unscheduled Environment](Scheduler#unscheduled-environment-scheduler), one can use [isNil](isNil "isNil") instead:
 
     <isNil> {_params call MY_fnc_Function}; // MY_fnc_Function is always executed unscheduled, regardless of the current environment
 

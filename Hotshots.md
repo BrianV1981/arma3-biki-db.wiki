@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
 [![hotshotslogo.png](/wikidata/images/8/8e/hotshotslogo.png)](offline_stub)

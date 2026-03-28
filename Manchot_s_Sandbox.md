@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Manchot](offline_stub "User:Manchot")(Redirected from [Manchot's Sandbox](index "Manchot's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

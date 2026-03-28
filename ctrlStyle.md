@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns the provided control's style. See [Arma: GUI Configuration - Control Styles](Arma__GUI_Configuration#Control_Styles "Arma: GUI Configuration").
+:   Returns the provided control's style. See [Arma: GUI Configuration - Control Styles](Arma__GUI_Configuration#control-styles-arma-gui-configuration).
 
 Groups:
 :   [GUI Control](offline_stub "Category:Command Group: GUI Control")
@@ -23,7 +21,7 @@ Parameters:
 :   control: [Control](Control "Control")
 
 Return Value:
-:   [Number](Number "Number") - see [Arma: GUI Configuration - Control Styles](Arma__GUI_Configuration#Control_Styles "Arma: GUI Configuration")
+:   [Number](Number "Number") - see [Arma: GUI Configuration - Control Styles](Arma__GUI_Configuration#control-styles-arma-gui-configuration)
 
 ### Examples
 

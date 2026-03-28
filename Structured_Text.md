@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Data Types](offline_stub "Category:Data Types")
 
-Structured Text is a [Data Type](Data_Types "Data Types") that has been introduced with Armed Assault. It is a **rich text**, which is able to include images and formatting. It can be created using XML-like syntax, as seen [below](#Markup). However, using XML-like syntax alone is not going to turn a normal string into structured text, it should be converted to TEXT first.
+Structured Text is a [Data Type](Data_Types "Data Types") that has been introduced with Armed Assault. It is a **rich text**, which is able to include images and formatting. It can be created using XML-like syntax, as seen [below](#markup). However, using XML-like syntax alone is not going to turn a normal string into structured text, it should be converted to TEXT first.
 
 ⚠
 
@@ -84,7 +82,7 @@ Images could be created with either of the following markups:
 
 Or could also be inserted via the [composeText](composeText "composeText") / [formatText](formatText "formatText") and [image](image "image") commands.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00")[?](offline_stub "Category:Introduced with Arma 3 version (page does not exist)")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00")[?](offline_stub "Category:Introduced with Arma 3 version (page does not exist)")
 
 ### Hyperlink
 
@@ -258,11 +256,11 @@ Will change the color of the text if the text is a link, otherwise the text colo
 
 ### Hyperlink Reference
 
-The href attribute is essential part of the <a> tag and should contain URL of the destination (See  [Hyperlink](#Hyperlink)).
+The href attribute is essential part of the <a> tag and should contain URL of the destination (See  [Hyperlink](#hyperlink)).
 
 ### Image Reference
 
-The image attribute is essential part of the <img> tag and should contain filepath to the image (See  [Image](Structured_Text#Image "Structured Text")).
+The image attribute is essential part of the <img> tag and should contain filepath to the image (See  [Image](Structured_Text#image-structured-text)).
 
 ## SQF Code Examples
 

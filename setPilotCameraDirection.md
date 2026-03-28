@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.64") [1.64](offline_stub "Category:Introduced with Arma 3 version 1.64")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Sets the direction of airplane's or helicopter's [pilotCamera](Arma_3__Targeting_config_reference#class_pilotCamera "Arma 3: Targeting config reference").
+:   Sets the direction of airplane's or helicopter's [pilotCamera](Arma_3__Targeting_config_reference#class-pilotcamera-arma-3-targeting-config-reference).
 
 Groups:
 :   [Pilot Camera](offline_stub "Category:Command Group: Pilot Camera")
@@ -21,7 +19,7 @@ Syntax:
 
 Parameters:
 :   object: [Object](Object "Object") - a vehicle equipped with pilot camera
-:   vector3D: [Vector3D](Vector3D "Vector3D") - in model space, relative to the model centre (In a similar fashion to [PositionRelative](Position#PositionRelative "Position"))
+:   vector3D: [Vector3D](Vector3D "Vector3D") - in model space, relative to the model centre (In a similar fashion to [PositionRelative](Position#positionrelative-position))
 
 Return Value:
 :   [Nothing](Nothing "Nothing")

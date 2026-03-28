@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [THOR](offline_stub "User:THOR")(Redirected from [THOR's Sandbox](index "THOR's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

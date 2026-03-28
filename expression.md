@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [expression](index "expression"))  
 
 Category: [Syntax](offline_stub "Category:Syntax")

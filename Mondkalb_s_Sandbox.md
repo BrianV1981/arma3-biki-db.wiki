@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Mondkalb](offline_stub "User:Mondkalb")(Redirected from [Mondkalb's Sandbox](index "Mondkalb's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set zone visible](index "Ylands Tile - Get-Set zone visible"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Visible
 
-[![YlandsTile-493-get.png](/wikidata/images/3/37/YlandsTile-493-get.png)](offline_stub)
+[![YlandsTile-493-get.png](_wikidata_images_3_37_YlandsTile-493-get.png)](offline_stub)
 
-[![YlandsTile-493-set.png](/wikidata/images/e/e3/YlandsTile-493-set.png)](offline_stub)
+[![YlandsTile-493-set.png](_wikidata_images_e_e3_YlandsTile-493-set.png)](offline_stub)
 
 ```
 get visible(): boolean;

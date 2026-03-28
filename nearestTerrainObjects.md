@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
 
 Hover & click on the images for description
 
@@ -56,13 +54,13 @@ Description:
 
     ⚠
 
-    The names are / The filter is based on the named property [map](Arma_3__Named_Properties#map "Arma 3: Named Properties") - not on the named property *class* or any config definition!
+    The names are / The filter is based on the named property [map](Arma_3__Named_Properties#map-arma-3-named-properties) - not on the named property *class* or any config definition!
 
     Terrain object counts
 
     ⓘ
 
-    Types which are missing are not present in the given world. [Virtual Reality](Virtual_Reality "Virtual Reality") has no terrain objects. Last updated [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
+    Types which are missing are not present in the given world. [Virtual Reality](Virtual_Reality "Virtual Reality") has no terrain objects. Last updated [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 
     [Stratis](Stratis "Stratis")
 
@@ -402,7 +400,7 @@ Description:
 
     ⓘ
 
-    Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#nearestTerrainObjects "Biki Export Scripts") page.
+    Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#nearestterrainobjects-biki-export-scripts) page.
 
     [↑ Back to spoiler's top](#bikisp69c283d1688e3)
 
@@ -415,14 +413,14 @@ Syntax:
 :   nearestTerrainObjects [position, types, radius, sort, 2Dmode]
 
 Parameters:
-:   position: [Object](Object "Object"), [PositionAGL](Position#PositionAGL "Position") or [Position2D](Position#Introduction "Position") - where to find objects, center position
+:   position: [Object](Object "Object"), [PositionAGL](Position#positionagl-position) or [Position2D](Position#introduction-position) - where to find objects, center position
 :   types: [Array](Array "Array") - list of case-insensitive types of the objects to search for. [] to search without filters
 :   radius: [Number](Number "Number") - range from center position to search for objects
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 :   sort: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) sort objects by distance to the center or not - setting to [false](false "false") **greatly** improves performance
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.66") [1.66](offline_stub "Category:Introduced with Arma 3 version 1.66")
 :   2Dmode: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) the object search and sorting mode: [true](true "true") - 2D, [false](false "false") - 3D
 
 Return Value:

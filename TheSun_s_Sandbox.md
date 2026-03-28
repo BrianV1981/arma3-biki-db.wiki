@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [TheSun](offline_stub "User:TheSun")(Redirected from [TheSun's Sandbox](index "TheSun's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

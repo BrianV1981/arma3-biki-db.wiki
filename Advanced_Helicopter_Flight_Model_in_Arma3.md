@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Advanced Helicopter Flight Model in Arma3](index "Advanced Helicopter Flight Model in Arma3"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")

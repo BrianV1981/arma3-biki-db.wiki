@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Attach-Remove Game logic label](index "Ylands Tile - Attach-Remove Game logic label"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Categories: [Arrays](offline_stub "Category:Arrays")[Introduced with Armed Assault version 1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 A **Turret Path** is an [Array](Array "Array") of [Numbers](Number "Number") that determines a turret seat's "path", a turret being able to have a turret that has a turret etc.
 
-Turrets' notion was introduced with [![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00").
+Turrets' notion was introduced with [![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00").
 
 |  |  |
 | --- | --- |

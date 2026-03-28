@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get entity storage](index "Ylands Tile - Get entity storage"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

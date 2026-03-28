@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")
 
 If you are creating a Biki page for your squad, consider using **[squad infobox template](offline_stub "Template:Infobox/Squad")**.

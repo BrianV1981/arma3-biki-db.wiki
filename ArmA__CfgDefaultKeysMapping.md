@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: CfgDefaultKeysMapping](index "ArmA: CfgDefaultKeysMapping"))  
 
 Categories: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")[Key Actions](offline_stub "Category:Key Actions")

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character status](index "Ylands Tile - Character status"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get State(Character, State)
 
-[![YlandsTile-575.png](/wikidata/images/4/4b/YlandsTile-575.png)](offline_stub)
+[![YlandsTile-575.png](_wikidata_images_4_4b_YlandsTile-575.png)](offline_stub)
 
 ```
 getState(state: YCharacterState): number;

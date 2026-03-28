@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 
 The **Basic Drill** is what all individual soldiers are supposed to perform if they come under "effective fire".

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Strangepete](offline_stub "User:Strangepete")(Redirected from [Strangepete's Sandbox](index "Strangepete's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

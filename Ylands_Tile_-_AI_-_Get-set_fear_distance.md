@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - AI - Get-set fear distance](index "Ylands Tile - AI - Get-set fear distance"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Fear Level Increase Factor
 
-[![YlandsTile-748-get.png](/wikidata/images/1/17/YlandsTile-748-get.png)](offline_stub)
+[![YlandsTile-748-get.png](_wikidata_images_1_17_YlandsTile-748-get.png)](offline_stub)
 
-[![YlandsTile-748-set.png](/wikidata/images/3/3c/YlandsTile-748-set.png)](offline_stub)
+[![YlandsTile-748-set.png](_wikidata_images_3_3c_YlandsTile-748-set.png)](offline_stub)
 
 ```
 get fearLevelIncreaseFactor(): number;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands WIKI FAQ](index "Ylands WIKI FAQ"))  
 
 Category: [Ylands: How To](offline_stub "Category:Ylands: How To")

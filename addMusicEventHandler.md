@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -10,7 +8,7 @@ Hover & click on the images for description
 
 Description:
 :   Adds [playMusic](playMusic "playMusic") event handler. Returns id of the handler or -1 when failed. Like [addMissionEventHandler](addMissionEventHandler "addMissionEventHandler"), the music event handler is attached to the mission.
-    See [Arma 3: Event Handlers - Music Event Handlers](Arma_3__Event_Handlers#Music_Event_Handlers "Arma 3: Event Handlers").
+    See [Arma 3: Event Handlers - Music Event Handlers](Arma_3__Event_Handlers#music-event-handlers-arma-3-event-handlers).
 
 Groups:
 :   [Event Handlers](offline_stub "Category:Command Group: Event Handlers")[Sounds](offline_stub "Category:Command Group: Sounds")
@@ -26,10 +24,10 @@ Parameters:
 
     <params> ["_musicClassname", "_eventHandlerId", "_currentPosition", "_totalLength"];
 
-    * musicClassName: [String](String "String") - [CfgMusic](Description.ext#Music "Description.ext") class name of the music that started
+    * musicClassName: [String](String "String") - [CfgMusic](Description.ext#music-descriptionext) class name of the music that started
     * eventHandlerId: [Number](Number "Number") - event handler id (same as returned by addMusicEventHandler usage)
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0..1 range (see [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") currentPosition: [Number](Number "Number") - current playback position in 0..1 range (see [getMusicPlayedTime](getMusicPlayedTime "getMusicPlayedTime"))
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") totalLength: [Number](Number "Number") - track total length in seconds
 
 Return Value:
 :   [Number](Number "Number") - event handler id
@@ -45,7 +43,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   [removeMusicEventHandler](removeMusicEventHandler "removeMusicEventHandler") [playMusic](playMusic "playMusic") [Arma 3: Event Handlers - Music Event Handlers](Arma_3__Event_Handlers#Music_Event_Handlers "Arma 3: Event Handlers") [removeAllMusicEventHandlers](removeAllMusicEventHandlers "removeAllMusicEventHandlers") [getEventHandlerInfo](getEventHandlerInfo "getEventHandlerInfo")
+:   [removeMusicEventHandler](removeMusicEventHandler "removeMusicEventHandler") [playMusic](playMusic "playMusic") [Arma 3: Event Handlers - Music Event Handlers](Arma_3__Event_Handlers#music-event-handlers-arma-3-event-handlers) [removeAllMusicEventHandlers](removeAllMusicEventHandlers "removeAllMusicEventHandlers") [getEventHandlerInfo](getEventHandlerInfo "getEventHandlerInfo")
 
 ### Notes
 
@@ -57,8 +55,8 @@ See also:
 :   Posted on Mar 04, 2013 - 13:30 (UTC)
 :   There are these two types at this time:
 
-    * **MusicStart** - It is triggered when the music is started (command [playMusic](playMusic "playMusic")). In variable _this is stored class name from [CfgMusic](Description.ext#Music "Description.ext").
-    * **MusicStop** - It is triggered when the music is ended (command [playMusic](playMusic "playMusic")). In variable _this is stored class name from [CfgMusic](Description.ext#Music "Description.ext").
+    * **MusicStart** - It is triggered when the music is started (command [playMusic](playMusic "playMusic")). In variable _this is stored class name from [CfgMusic](Description.ext#music-descriptionext).
+    * **MusicStop** - It is triggered when the music is ended (command [playMusic](playMusic "playMusic")). In variable _this is stored class name from [CfgMusic](Description.ext#music-descriptionext).
 
 Retrieved from "<https://community.bistudio.com/wiki?title=addMusicEventHandler&oldid=370195>"
 

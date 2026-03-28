@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [CBA](index "CBA"))
 
 Community Base Addons - a toolkit for add-on and module makers. See the [CBA GitHub](https://github.com/CBATeam/CBA_A3/releases) and its [wiki](https://github.com/CBATeam/CBA_A3/wiki) for further details and documentation.

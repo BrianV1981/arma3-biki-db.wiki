@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [UMPCHunter](offline_stub "User:UMPCHunter")(Redirected from [UMPCHunter's Sandbox](index "UMPCHunter's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

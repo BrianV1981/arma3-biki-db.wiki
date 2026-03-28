@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Armed Assault: Installation Problems](index "ArmA: Armed Assault: Installation Problems"))  
 
 Category: [ArmA: Armed Assault: Troubleshooting](offline_stub "Category:ArmA: Armed Assault: Troubleshooting")
@@ -59,13 +57,13 @@ Note: you may need to reinstall DirectX even if you already have 9.0c or Windows
 * Update [Creative XFi drivers](http://us.creative.com/support/downloads/)
 
 * Updated RealTec Drivers (April 08/2007)
-  + [Realtec XP](ftp://202.65.194.211/pc/audio/WDM_R164.zip)
-  + [Realtec Vista](ftp://202.65.194.211/pc/audio/VISTA_R164.zip)
+  + [Realtec XP](ftp___202.65.194.211_pc_audio_WDM_R164.zip)
+  + [Realtec Vista](ftp___202.65.194.211_pc_audio_VISTA_R164.zip)
 
 ## Video
 
 * Update [ATI drivers](http://ati.amd.com/support/driver)
-* Update [nVidia drivers](http://nvidia.com/content/drivers/drivers.asp) (Windows Vista users see [note below](ArmA__Armed_Assault__Troubleshooting#Nvidia_RC2_Drivers_on_Windows_Vista_RTM "ArmA: Armed Assault: Troubleshooting"))
+* Update [nVidia drivers](http://nvidia.com/content/drivers/drivers.asp) (Windows Vista users see [note below](ArmA__Armed_Assault__Troubleshooting#nvidia-rc2-drivers-on-windows-vista-rtm-arma-armed-assault-troubleshooting))
 
 # Patches & Updates
 
@@ -155,7 +153,7 @@ Here are some things to try that have worked for other people.
 
 ## Units or vehicles showing erratic behaviour
 
-Before troubleshooting any unexpected in-game occurrences, remove any third-party addons, and run it with only the [standard addons](ArmA__Default_Files#AddOns "ArmA: Default Files") it came with.
+Before troubleshooting any unexpected in-game occurrences, remove any third-party addons, and run it with only the [standard addons](ArmA__Default_Files#addons-arma-default-files) it came with.
 
 ## Royal Flush campaign missing from Queen's Gambit
 
@@ -298,7 +296,7 @@ The Armed Assault demo v1.03 may not run with ATI cards in Crossfire mode. If at
 
 I have a problem in game, there's a double line of shadows that follows me everywhere.
 
-[![](/wikidata/images/thumb/9/94/ArmAGraphicIssue.jpg/150px-ArmAGraphicIssue.jpg)](offline_stub)
+[![](_wikidata_images_thumb_9_94_ArmAGraphicIssue.jpg_150px-ArmAGraphicIssue.jpg)](offline_stub)
 
 Graphical Issue
 

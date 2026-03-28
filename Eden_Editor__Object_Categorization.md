@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
 
 ## Hierarchy
 
-[![3den objectCategorization.png](/wikidata/images/6/6a/3den_objectCategorization.png)](offline_stub)
+[![3den objectCategorization.png](_wikidata_images_6_6a_3den_objectCategorization.png)](offline_stub)
 
 ### Mode Sorting
 

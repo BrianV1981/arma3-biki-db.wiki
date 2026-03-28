@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set airtank air](index "Ylands Tile - Get-Set airtank air"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Remaining Air(Entity, Value)
 
-[![YlandsTile-1042.png](/wikidata/images/6/6b/YlandsTile-1042.png)](offline_stub)
+[![YlandsTile-1042.png](_wikidata_images_6_6b_YlandsTile-1042.png)](offline_stub)
 
 ```
 static setRemainingAir(target: YEntity, value: number): void;

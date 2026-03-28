@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Community Wiki](offline_stub "Category:Community Wiki")
 
 ## Add a new note

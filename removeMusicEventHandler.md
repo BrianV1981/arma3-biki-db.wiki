@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Removes specified music track event handler. See [Arma 3: Event Handlers - Music Event Handlers](Arma_3__Event_Handlers#Music_Event_Handlers "Arma 3: Event Handlers").
+:   Removes specified music track event handler. See [Arma 3: Event Handlers - Music Event Handlers](Arma_3__Event_Handlers#music-event-handlers-arma-3-event-handlers).
 
 Groups:
 :   [Event Handlers](offline_stub "Category:Command Group: Event Handlers")[Sounds](offline_stub "Category:Command Group: Sounds")
@@ -40,7 +38,7 @@ Example 3:
 ### Additional Information
 
 See also:
-:   [addMusicEventHandler](addMusicEventHandler "addMusicEventHandler") [Arma 3: Event Handlers - Music Event Handlers](Arma_3__Event_Handlers#Music_Event_Handlers "Arma 3: Event Handlers") [setMusicEventHandler](setMusicEventHandler "setMusicEventHandler") [removeAllMusicEventHandlers](removeAllMusicEventHandlers "removeAllMusicEventHandlers") [playMusic](playMusic "playMusic")
+:   [addMusicEventHandler](addMusicEventHandler "addMusicEventHandler") [Arma 3: Event Handlers - Music Event Handlers](Arma_3__Event_Handlers#music-event-handlers-arma-3-event-handlers) [setMusicEventHandler](setMusicEventHandler "setMusicEventHandler") [removeAllMusicEventHandlers](removeAllMusicEventHandlers "removeAllMusicEventHandlers") [playMusic](playMusic "playMusic")
 
 ### Notes
 

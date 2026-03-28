@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Combat Mobile](index "Ylands Combat Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

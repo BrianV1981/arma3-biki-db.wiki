@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Place Entity Event](index "Ylands Tile - On Place Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Item Placing Ended
 
-[![YlandsTile-805.png](/wikidata/images/e/ec/YlandsTile-805.png)](offline_stub)
+[![YlandsTile-805.png](_wikidata_images_e_ec_YlandsTile-805.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when an **item** is placed from the inventory.
 
 ## On Item Placing Ended
 
-[![YlandsTile-806.png](/wikidata/images/d/dc/YlandsTile-806.png)](offline_stub)
+[![YlandsTile-806.png](_wikidata_images_d_dc_YlandsTile-806.png)](offline_stub)
 
 ### Availability
 

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character active item](index "Ylands Tile - Character active item"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Active Item
 
-[![YlandsTile-269-get.png](/wikidata/images/1/13/YlandsTile-269-get.png)](offline_stub)
+[![YlandsTile-269-get.png](_wikidata_images_1_13_YlandsTile-269-get.png)](offline_stub)
 
 ```
 get activeItem(): YEntity;

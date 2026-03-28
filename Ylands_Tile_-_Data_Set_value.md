@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Data Set value](index "Ylands Tile - Data Set value"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Value(Data set, Row, Column, Value)
 
-[![YlandsTile-872.png](/wikidata/images/7/7f/YlandsTile-872.png)](offline_stub)
+[![YlandsTile-872.png](_wikidata_images_7_7f_YlandsTile-872.png)](offline_stub)
 
 ```
 setValue(row: String, column: String, value: any): void;

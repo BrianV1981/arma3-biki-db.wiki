@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Hints & Tips](offline_stub "Category:Hints & Tips")
 
 This is a guide originally published in the BIS forums in order to reduce the problems caused by its being buried and people having to use search the Author was asked if it could be transferred and adapted for use in the BIS Wiki.
@@ -12,7 +10,7 @@ Original text by rotkeps
 ## Your Squad
 
 So you have acquired a group of the blighters. What now? I would begin by accustoming yourself to one of the cleaner facets of Arma 2’s UI.
-[![Arma 2 User Interface](/wikidata/images/c/c6/Guide01x-1-.jpg)](offline_stub "Arma 2 User Interface")
+[![Arma 2 User Interface](_wikidata_images_c_c6_Guide01x-1-.jpg)](offline_stub "Arma 2 User Interface")
 
 If you have squad members, this should be in the bottom-left of your screen. Those portraits are your window to status of your bit-induced buddies. The colour as well as any icons attached represent each soldiers condition, armaments and what action they’re currently undertaking. You may also notice that each of them is handily numbered, which is used in their selection. This is a pretty straight forward process which can be performed in a number of ways.
 
@@ -85,9 +83,9 @@ You should try to think of the formation as a plug to an enemy position, picking
 
 Wedge is the default and is a very solid all round formation. It offers a good forward base of fire whilst giving adequate flank protection on either side. But applying the above rule of ‘round peg; round hole’ you can see a couple of other formations in the below examples that may better suit a combat situation over another.
 
-[![Line Formation for a frontal assault](/wikidata/images/a/a3/Guide02-1-.jpg)](offline_stub "Use Line Formation for a frontal assault")
+[![Line Formation for a frontal assault](_wikidata_images_a_a3_Guide02-1-.jpg)](offline_stub "Use Line Formation for a frontal assault")
 
-[![Echelon Right Formation for a left flank attack](/wikidata/images/2/2e/Guide03-1-.jpg)](offline_stub "Echelon Right Formation for a left flank attack")
+[![Echelon Right Formation for a left flank attack](_wikidata_images_2_2e_Guide03-1-.jpg)](offline_stub "Echelon Right Formation for a left flank attack")
 
 This one shows slightly bigger village. Here your line formation is nowhere near suitable enough to give the appropriate base of fire across the breadth of the village and will leave your flanks exposed. So opting for an echelon formation with the face towards the main body of the town will give enough a compromise between the forward base of fire and protection of the flank.
 
@@ -111,14 +109,14 @@ I now want to split them into their corresponding teams. But to do so I need to 
 
 ### Team Blue
 
-[![Select units by number using function keys](/wikidata/images/3/3c/Guide04-1-.jpg)](offline_stub "Select units by number using function keys")
+[![Select units by number using function keys](_wikidata_images_3_3c_Guide04-1-.jpg)](offline_stub "Select units by number using function keys")
 
 I select the marksman and gunner by pressing [F3] and [F4]. Now the Quick-Command menu will have popped up automatically, this has the Team menu on the list which can be scrolled to, otherwise pressing [9] will achieve the same result. Scrolling to ‘Assign Team Blue’ then clicking will finalise the deal creating the first team.
 
 ### Team Red
 
 Very much the same process as with team blue, only instead pressing [F5] and [F6]. Getting to the Team menu and choosing ‘Assign Team Red’.
-[![The number of a soldier in your squad switches to the colour of the team](/wikidata/images/9/9c/Guide05-1-.jpg)](offline_stub "The number of a soldier in your squad switches to the colour of the team")
+[![The number of a soldier in your squad switches to the colour of the team](_wikidata_images_9_9c_Guide05-1-.jpg)](offline_stub "The number of a soldier in your squad switches to the colour of the team")
 
 I am left with my medic still in the default team white with his overlord (me). My marksman and gunner in team blue. Then the SMAW and rifleman in team red.
 

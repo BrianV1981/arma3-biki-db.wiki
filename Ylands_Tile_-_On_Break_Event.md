@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Break Event](index "Ylands Tile - On Break Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

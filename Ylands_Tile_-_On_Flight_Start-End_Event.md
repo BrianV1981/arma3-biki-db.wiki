@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Flight Start-End Event](index "Ylands Tile - On Flight Start-End Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Flight End
 
-[![YlandsTile-419.png](/wikidata/images/d/d4/YlandsTile-419.png)](offline_stub)
+[![YlandsTile-419.png](_wikidata_images_d_d4_YlandsTile-419.png)](offline_stub)
 
 ### Availability
 

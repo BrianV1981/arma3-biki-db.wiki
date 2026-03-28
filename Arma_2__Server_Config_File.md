@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")[ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")[Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 This page is for games **before** Arma 3. For a dedicated Arma 3 page, see [Arma 3: Server Config File](Arma_3__Server_Config_File "Arma 3: Server Config File").
 
@@ -20,8 +18,8 @@ The name *server.cfg* is only a standard as the file can be called anything. The
 | `hostname = "My Server";` | Servername visible in the game browser. |
 | `maxPlayers = 10;` | The maximum number of players that can connect to server. The final number will be lesser between number given here and number of mission slots (default value is 64 for dedicated server). |
 | `motd[] = { "Welcome to my server.", "Hosted in the net." };` | Two lines welcome message. Comma is the 'new line' separator. |
-| `admins[] = { "<UID>" };` | e.g. `admins[] = { "1234", "5678" };` whitelisted client can use #login w/o password (since Arma 2:OA). See [Logged In Admin](#Logged_In_Admin) |
-| `headlessClients[] = { "<IP>" };` | see [Headless Client Settings](Arma_2__Server_Config_File#Dedicated_client_in_Headless_Client_mode "Arma 2: Server Config File") | |
+| `admins[] = { "<UID>" };` | e.g. `admins[] = { "1234", "5678" };` whitelisted client can use #login w/o password (since Arma 2:OA). See [Logged In Admin](#logged-in-admin) |
+| `headlessClients[] = { "<IP>" };` | see [Headless Client Settings](Arma_2__Server_Config_File#dedicated-client-in-headless-client-mode-arma-2-server-config-file) | |
 | `localClient[] = { "<IP>" };` |
 
 ### Server Behaviour
@@ -45,7 +43,7 @@ The name *server.cfg* is only a standard as the file can be called anything. The
 | `missionsToShutdown = 8;` | Number of times missionEnd happens before server initiate process shutdown (has same behavior as setting named `missionsToHardRestart`) |
 | `autoSelectMission = true;` | When enabled, the server auto-starts next mission in mission cycle and waits for players in the role selection.  This allows full mission information in server browser and then results in proper filtering of the servers.  This is lesser-variant (trimmed) of server startup command-line parameter `-autoInit`  Might collide with campaign linked missions / need mission cycle etc. |
 | `randomMissionOrder = true;` | When enabled, the server random start / next selection with one of missions from mission rotation list. ( setting goes outside(before) Mission class {}; ) |
-| `disableChannels[] = { { 0, false, true } };` | `disableChannels[] = { { channelID, text, voice }, ... };`   * *ChannelID* : [Number](Number "Number") - use single digit of (0 to 6) to define channelID. Default: No restriction to any channels, with text/von chat set to false. * *text* : [Boolean](Boolean "Boolean") - use [true](true "true") to disable usage of text-chat for defined channelID. Default: **[false](false "false")** * *voice* : [Boolean](Boolean "Boolean") - use [true](true "true") to disable usage of voice-chat (VON) for defined channelID. Default: **[false](false "false")**   List of channels ID:  * 0 = Global * 1 = Side * 2 = Command * 3 = Group * 4 = Vehicle * 5 = Direct * 6 = System  ⓘ  A mission which uses [disableChannels](Description.ext#disableChannels "Description.ext") will override any setting of *disableChannels[]* in the **server.cfg**. |
+| `disableChannels[] = { { 0, false, true } };` | `disableChannels[] = { { channelID, text, voice }, ... };`   * *ChannelID* : [Number](Number "Number") - use single digit of (0 to 6) to define channelID. Default: No restriction to any channels, with text/von chat set to false. * *text* : [Boolean](Boolean "Boolean") - use [true](true "true") to disable usage of text-chat for defined channelID. Default: **[false](false "false")** * *voice* : [Boolean](Boolean "Boolean") - use [true](true "true") to disable usage of voice-chat (VON) for defined channelID. Default: **[false](false "false")**   List of channels ID:  * 0 = Global * 1 = Side * 2 = Command * 3 = Group * 4 = Vehicle * 5 = Direct * 6 = System  ⓘ  A mission which uses [disableChannels](Description.ext#disablechannels-descriptionext) will override any setting of *disableChannels[]* in the **server.cfg**. |
 
 ### Arma server only
 
@@ -59,7 +57,7 @@ the following settings do not apply to Operation Flashpoint.
 | `disableVoN = 1;` | Enables or disables the ***V**oice **o**ver **N**et*. Default = 0. |
 | `vonCodecQuality = 10;` | Defines *VoN* codec quality. Value range is from 1 to 20.  * Default = 3. * Since Arma 2:OA 1.62.95417 supports range 1-20 * Since Arma 2:OA 1.63.x will support range 1-30 * 8kHz is 0-10, 16kHz is 11-20, for 21-30 it is 32kHz for SPEEX codec and 48kHz for OPUS codec. |
 | `vonCodec = 1;` | Defines *VoN* codec type. Value range is from 0 to 1.  * Default = 0. * Value 0 uses older [SPEEX codec](https://en.wikipedia.org/wiki/Speex), while 1 switches to new IETF standard [OPUS codec](https://en.wikipedia.org/wiki/Opus_(audio_format)). |
-| `skipLobby = true;` | If true, joining player will skip role selection. This is only used if no Mission, Campaign or Config setting skipLobby is defined (See [Description.ext#skipLobby](Description.ext#skipLobby "Description.ext")). Default: false; |
+| `skipLobby = true;` | If true, joining player will skip role selection. This is only used if no Mission, Campaign or Config setting skipLobby is defined (See [Description.ext#skipLobby](Description.ext#skiplobby-descriptionext)). Default: false; |
 | `logFile = "server_console.log";` | Enables output of dedicated server console into *textfile*. Default location of log is same as *crash dumps* and other logs.  (Local settings) Note that this does not change the location of the "*net.log*" file, which you enable with the -netlog command line option. |
 | `doubleIdDetected = "command";` | see [Server Side Scripting](ArmA__Armed_Assault__Server_Side_Scripting "ArmA: Armed Assault: Server Side Scripting") | |
 | `onUserConnected = "command";` |
@@ -110,7 +108,7 @@ The logged in and voted in admins have different set of **[Multiplayer Server Co
 
 ### Server Security
 
-See [Arma 3: Server Config File - Server Security](Arma_3__Server_Config_File#Server_Security "Arma 3: Server Config File") for security settings.
+See [Arma 3: Server Config File - Server Security](Arma_3__Server_Config_File#server-security-arma-3-server-config-file) for security settings.
 
 ## Example Configuration File
 
@@ -216,7 +214,7 @@ Example:
 
 ⓘ
 
-When difficulty is set to difficulty = "Custom"; the server will look into USERNAME.ArmaXProfile file for the definition of custom difficulty, which should look like this:  [click to see example](server.armaprofile#Server_Difficulty_Example "server.armaprofile")
+When difficulty is set to difficulty = "Custom"; the server will look into USERNAME.ArmaXProfile file for the definition of custom difficulty, which should look like this:  [click to see example](server.armaprofile#server-difficulty-example-serverarmaprofile)
 
 ```
 class Missions

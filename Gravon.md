@@ -1,16 +1,14 @@
-From Bohemia Interactive Community
-
 Category: [Before Flashpoint](offline_stub "Category:Before Flashpoint")
 
-[![](/wikidata/images/6/6e/Img2x.jpg)](offline_stub)
+[![](_wikidata_images_6_6e_Img2x.jpg)](offline_stub)
 
 Screen shot of Gravon
 
-[![](/wikidata/images/thumb/0/02/Gravon02.JPG/350px-Gravon02.JPG)](offline_stub)
+[![](_wikidata_images_thumb_0_02_Gravon02.JPG_350px-Gravon02.JPG)](offline_stub)
 
 Screen shot of Gravon
 
-[![](/wikidata/images/thumb/0/03/Gravon03.jpg/350px-Gravon03.jpg)](offline_stub)
+[![](_wikidata_images_thumb_0_03_Gravon03.jpg_350px-Gravon03.jpg)](offline_stub)
 
 Screen shot of Gravon
 

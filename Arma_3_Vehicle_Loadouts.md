@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Vehicle Loadouts](index "Arma 3 Vehicle Loadouts"))  
 
 Category: [Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
@@ -336,8 +334,8 @@ Here's a demo on how to gather and store pylon loadouts in script form:
    <private> _pylons [=](a___b) /* paste your data here */;
    <private> _pylonPaths [=](a___b) (<configProperties> [<configFile> [>>](config_greater_greater_name) "CfgVehicles" [>>](config_greater_greater_name) <typeOf> _vehicle [>>](config_greater_greater_name) "Components" [>>](config_greater_greater_name) "TransportPylonsComponent" [>>](config_greater_greater_name) "Pylons", "isClass _x"]) <apply> { <getArray> ([_x](Magic_Variables#x) [>>](config_greater_greater_name) "turret") };
    { _vehicle <removeWeaponGlobal> <getText> (<configFile> [>>](config_greater_greater_name) "CfgMagazines" [>>](config_greater_greater_name) [_x](Magic_Variables#x) [>>](config_greater_greater_name) "pylonWeapon") } <forEach> <getPylonMagazines> _vehicle;
-   { _vehicle <setPylonLoadout> [[_forEachIndex](Magic_Variables#forEachIndex) [+](_) 1, [_x](Magic_Variables#x), <true>, _pylonPaths <select> [_forEachIndex](Magic_Variables#forEachIndex)] } <forEach> _pylons;
-2. Create a new scenario in the Eden editor, add your vehicle, adjust the pylon loadout, and set its "Object Init" to: <copyToClipboard> <str> <getPylonMagazines> [this](Magic_Variables#this_2)
+   { _vehicle <setPylonLoadout> [[_forEachIndex](Magic_Variables#foreachindex) [+](_) 1, [_x](Magic_Variables#x), <true>, _pylonPaths <select> [_forEachIndex](Magic_Variables#foreachindex)] } <forEach> _pylons;
+2. Create a new scenario in the Eden editor, add your vehicle, adjust the pylon loadout, and set its "Object Init" to: <copyToClipboard> <str> <getPylonMagazines> [this](Magic_Variables#this-2)
 3. Play scenario, wait until loaded, then pause the game and return to Eden.
 4. Your pylon loadout is now in the clipboard; go back to your text editor, and paste the loadout in the _pylons variable.
 5. The loadout code is ready; you must assign the target vehicle to the _vehicle variable before calling it.
@@ -474,7 +472,7 @@ The "animDirection" of the sensor, will be taken from a memory point on the pylo
 
 #### CameraComponent
 
-Adds a PilotCamera (see [pilotCamera](A3_Targeting_config_reference#class_pilotCamera "A3 Targeting config reference")).  
+Adds a PilotCamera (see [pilotCamera](A3_Targeting_config_reference#class-pilotcamera-a3-targeting-config-reference)).  
 Its "memoryPointDriverOptics" is taken from a memory point on the pylon pod.  
 Note that assigning a camera pylon to the copilot, is currently not supported.  
 The pylon will replace any existing pilotCamera already present on the vehicle.  
@@ -608,7 +606,7 @@ class Test_SmokePod : VehicleMagazine
 
 The added handler:
 
-<systemChat> <str> [[_this](Magic_Variables#this), [_thisEvent](Magic_Variables#thisEvent)];
+<systemChat> <str> [[_this](Magic_Variables#this), [_thisEvent](Magic_Variables#thisevent)];
 <if> [!](__a)(<uiNamespace> <isNil> "dedmen_fnc_added") <exitWith> {<call> (<uiNamespace> <getVariable> "dedmen_fnc_added");};
 <params> ["_vehicle", "_pylonCfg", "_pylonIndex"];
 <private> _smokePylonList [=](a___b) _vehicle <getVariable> ["SmokePylons", []];
@@ -642,7 +640,7 @@ _vehicle <setVariable> ["SmokePylonsAction", _smokeDeployAction];
 
 The removed handler:
 
-<systemChat> <str> [[_this](Magic_Variables#this), [_thisEvent](Magic_Variables#thisEvent)];
+<systemChat> <str> [[_this](Magic_Variables#this), [_thisEvent](Magic_Variables#thisevent)];
 <if> [!](__a)(<uiNamespace> <isNil> "dedmen_fnc_removed") <exitWith> {<call> (<uiNamespace> <getVariable> "dedmen_fnc_removed");};
 <params> ["_vehicle", "_pylonCfg", "_pylonIndex"];
 <private> _smokePylonList [=](a___b) _vehicle <getVariable> ["SmokePylons", []];

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Transform position-rotation](index "Ylands Tile - Transform position-rotation"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

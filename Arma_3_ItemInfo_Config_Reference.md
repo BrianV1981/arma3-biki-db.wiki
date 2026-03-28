@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 ItemInfo Config Reference](index "Arma 3 ItemInfo Config Reference"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
@@ -20,7 +18,7 @@ Used with
 :   All items other than Weapons
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {}
@@ -44,7 +42,7 @@ Used with
 :   Muzzle attachments
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Default
 :   "Zasleh2"
@@ -63,7 +61,7 @@ Description
 ##### artilleryDispersionCoef =
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1.0
@@ -74,35 +72,35 @@ Description
 ##### dispersionCoef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1.0
 
 Description
-:   Coefficient applied to [ModeClass dispersion](CfgWeapons_Config_Reference#dispersion.3D0.002 "CfgWeapons Config Reference") property
+:   Coefficient applied to [ModeClass dispersion](CfgWeapons_Config_Reference#dispersion3d0002-cfgweapons-config-reference) property
 
 ##### fireLightCoef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1.0
 
 Description
-:   Coefficient applied to [fireLightIntensity](CfgWeapons_Config_Reference#fireLightIntensity.3D0.012 "CfgWeapons Config Reference") weapon property
+:   Coefficient applied to [fireLightIntensity](CfgWeapons_Config_Reference#firelightintensity3d0012-cfgweapons-config-reference) weapon property
 
 ##### min/mid/maxRange...Coef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1.0
 
 Description
-:   Coefficients applied to [corresponding](CfgWeapons_Config_Reference#min.2Fmid.2FmaxRange... "CfgWeapons Config Reference") weapon properties
+:   Coefficients applied to [corresponding](CfgWeapons_Config_Reference#min2fmid2fmaxrange-cfgweapons-config-reference) weapon properties
 
 ```
 minRangeCoef = 1.0;
@@ -116,7 +114,7 @@ maxRangeProbabCoef = 1.0;
 ##### recoilCoef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1.0
@@ -127,7 +125,7 @@ Description
 ##### recoilProneCoef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1.0
@@ -143,7 +141,7 @@ Used with
 :   Uniforms, Vests, Backpacks
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Default
 :   "Supply0"
@@ -174,7 +172,7 @@ Used with
 :   Bipod attachments
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Default
 :   "bipod"
@@ -195,7 +193,7 @@ Description
 ##### ambient[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 ambient[] = {0.9,0.81,0.7}; // acc_flashlight
@@ -209,7 +207,7 @@ Type
 ###### start
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")[*[citation needed](offline_stub "Template:cn")*]
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)[*[citation needed](offline_stub "Template:cn")*]
 
 ```
 start = 0; // acc_flashlight
@@ -218,7 +216,7 @@ start = 0; // acc_flashlight
 ###### constant
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 constant = 0.5; // acc_flashlight
@@ -227,7 +225,7 @@ constant = 0.5; // acc_flashlight
 ###### linear
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 linear = 0.1; // acc_flashlight
@@ -236,7 +234,7 @@ linear = 0.1; // acc_flashlight
 ###### quadratic
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 quadratic = 0.2; // acc_flashlight
@@ -245,7 +243,7 @@ quadratic = 0.2; // acc_flashlight
 ###### hardLimitStart
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 hardLimitStart = 27; // acc_flashlight
@@ -254,7 +252,7 @@ hardLimitStart = 27; // acc_flashlight
 ###### hardLimitEnd
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 hardLimitEnd = 34; // acc_flashlight
@@ -263,7 +261,7 @@ hardLimitEnd = 34; // acc_flashlight
 ##### color[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 color[] = {180,160,130}; // acc_flashlight
@@ -272,7 +270,7 @@ color[] = {180,160,130}; // acc_flashlight
 ##### coneFadeCoef
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")[*[citation needed](offline_stub "Template:cn")*]
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)[*[citation needed](offline_stub "Template:cn")*]
 
 ```
 coneFadeCoef  = 8.0; // acc_flashlight
@@ -281,7 +279,7 @@ coneFadeCoef  = 8.0; // acc_flashlight
 ##### dayLight
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 dayLight = false; // acc_flashlight
@@ -290,7 +288,7 @@ dayLight = false; // acc_flashlight
 ##### direction
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Direction proxy name
@@ -302,7 +300,7 @@ direction = "flash"; // acc_flashlight
 ##### flareMaxDistance
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 flareMaxDistance = 100; // acc_flashlight
@@ -311,7 +309,7 @@ flareMaxDistance = 100; // acc_flashlight
 ##### flareSize
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 ```
 flareMaxDistance = 1.4; // acc_flashlight
@@ -320,7 +318,7 @@ flareMaxDistance = 1.4; // acc_flashlight
 ##### innerAngle
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 innerAngle = 5; // acc_flashlight
@@ -329,7 +327,7 @@ innerAngle = 5; // acc_flashlight
 ##### intensity
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 intensity = 100; // acc_flashlight
@@ -338,7 +336,7 @@ intensity = 100; // acc_flashlight
 ##### outerAngle
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ```
 outerAngle = 100; // acc_flashlight
@@ -347,7 +345,7 @@ outerAngle = 100; // acc_flashlight
 ##### position
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Source position proxy name
@@ -359,7 +357,7 @@ position = "flash dir"; // acc_flashlight
 ##### scale[]
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 ```
 scale[] = {0}; // acc_flashlight
@@ -368,7 +366,7 @@ scale[] = {0}; // acc_flashlight
 ##### size
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")[*[citation needed](offline_stub "Template:cn")*]
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)[*[citation needed](offline_stub "Template:cn")*]
 
 ```
 size = 1; // acc_flashlight
@@ -377,7 +375,7 @@ size = 1; // acc_flashlight
 ##### useFlare
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 ```
 useFlare = true; // acc_flashlight
@@ -391,7 +389,7 @@ Used with
 :   Bipod attachments
 
 Type
-:   [Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+:   [Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Default
 :   false
@@ -402,7 +400,7 @@ Used with
 :   Headgear, Vests,
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {}
@@ -434,13 +432,13 @@ Description
 ##### initSpeed
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes)
 
 Default
 :   1.0
 
 Description
-:   Coefficient applied to [CfgMagazines initSpeed](CfgMagazines_Config_Reference#initSpeed.3D900 "CfgMagazines Config Reference") when firing.
+:   Coefficient applied to [CfgMagazines initSpeed](CfgMagazines_Config_Reference#initspeed3d900-cfgmagazines-config-reference) when firing.
 
 #### mass
 
@@ -448,7 +446,7 @@ Used with
 :   All items (including Weapons)
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Default
 :   0
@@ -464,13 +462,13 @@ mass = 80; // V_PlateCarrier1_rgr
 mass = 80; // ToolKit
 ```
 
-#### [modelOptics](CfgWeapons_Config_Reference#modelOptics.3D.22.5B.p3d.5D.22 "CfgWeapons Config Reference")
+#### [modelOptics](CfgWeapons_Config_Reference#modeloptics3d225bp3d5d22-cfgweapons-config-reference)
 
 Used with
 :   Optic attachments
 
 Type
-:   [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Default
 :   {}
@@ -491,13 +489,13 @@ Used with
 :   Optics
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Default
 :   0
 
 Description
-:   Parameter which defines opticType of given optics. It is used together [requiredOpticType](CfgWeapons_Config_Reference#requiredOpticType.3D-1 "CfgWeapons Config Reference") to create additional fire modes with higher engagement ranges
+:   Parameter which defines opticType of given optics. It is used together [requiredOpticType](CfgWeapons_Config_Reference#requiredoptictype3d-1-cfgweapons-config-reference) to create additional fire modes with higher engagement ranges
 
 opticType = 1 is typically assigned for optics with magnification level between 2.5 - 5x
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Creator Cube](index "Ylands Codex Creator Cube"))
 
 The Creator Cube is the ultimate creation tool that can, through the power of Ylandium, synthesize anything that exists in the world of Ylands and make you invincible. By equipping this item you get access to the **Catalog**, where all the objects and creatures in the game are located.

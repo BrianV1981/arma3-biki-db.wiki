@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Official Tools](offline_stub "Category:Arma 2: Official Tools")
 
 ## Istalling Oxygen 2
@@ -24,7 +22,7 @@ Oxygen consists of two Programs. The first is the one you've started right now. 
 **Open up the Options menu: (File->Options)**
 
 This is, what it should look like:  
-[![Options.jpg](/wikidata/images/9/9f/Options.jpg)](offline_stub)
+[![Options.jpg](_wikidata_images_9_9f_Options.jpg)](offline_stub)
   
 **Important, some users got Problems with starting Bulldozer. I actually don't know a proper way to solve this problem, but I solved it 2 times until now. I've made some "" around the DLL path, restarted Oxygen, and then removed them. The "" mustn't be in the DLL Folder Path, otherwise you're not able to import Textures. Also this path seems to be case sensitive. So better copy the path in...**
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -19,12 +17,12 @@ Buttons are one way to add interactivity to your dialogs. If you need a button t
 
 ⓘ
 
-If you want to add an image to the button check out [CT_SHORTCUTBUTTON](CT_SHORTCUTBUTTON "CT SHORTCUTBUTTON") or [RscActivePicture](CT_ACTIVETEXT#RscActivePicture "CT ACTIVETEXT") instead.
+If you want to add an image to the button check out [CT_SHORTCUTBUTTON](CT_SHORTCUTBUTTON "CT SHORTCUTBUTTON") or [RscActivePicture](CT_ACTIVETEXT#rscactivepicture-ct-activetext) instead.
 
 ### Button States
 
 The same button four times in different states:  
-[![Dialog controls button.jpg](/wikidata/images/c/c1/Dialog_controls_button.jpg)](offline_stub)
+[![Dialog controls button.jpg](_wikidata_images_c_c1_Dialog_controls_button.jpg)](offline_stub)
 
 | State | Description |
 | --- | --- |
@@ -50,14 +48,14 @@ If you use these idc values, no action, script or event handler will operate on 
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [Events: Buttons](User_Interface_Event_Handlers#Button_Events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [Events: Buttons](User_Interface_Event_Handlers#button-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -77,12 +75,12 @@ Type
 Description
 :   Script command(s) to execute when button is pressed. Must use double quotes; single quotes or curly brackets will not work.
 
-The variable "_this" was available until [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") and contained an empty string. From [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18"), it is not available anymore.
+The variable "_this" was available until [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") and contained an empty string. From [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18"), it is not available anymore.
 
 ⚠
 
 * Unlike User Interface Event Handlers no "_this" information about the current control is passed.
-* It is recommended to use [onButtonClick](User_Interface_Event_Handlers#onButtonClick "User Interface Event Handlers") instead.
+* It is recommended to use [onButtonClick](User_Interface_Event_Handlers#onbuttonclick-user-interface-event-handlers) instead.
 
 ```
 action = "BIS_SyndikatAgent setVariable ['State', 1];";
@@ -459,7 +457,7 @@ Description
 
 ⓘ
 
-See [Description.ext - CfgCommands](Description.ext#CfgCommands "Description.ext") to allow URLs.
+See [Description.ext - CfgCommands](Description.ext#cfgcommands-descriptionext) to allow URLs.
 
 ```
 url = "";
@@ -467,7 +465,7 @@ url = "";
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

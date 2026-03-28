@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [zeus](index "zeus"))  
 
 Categories: [Introduced with Arma 3 version 1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 zeus logo.png](/wikidata/images/thumb/8/82/arma3_zeus_logo.png/250px-arma3_zeus_logo.png)](offline_stub)
+[![arma3 zeus logo.png](_wikidata_images_thumb_8_82_arma3_zeus_logo.png_250px-arma3_zeus_logo.png)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")  
+Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")  
 Released: Feb 13, 2014
 
 ### Introduction
@@ -18,10 +16,10 @@ The Zeus multiplayer concept works across all familiar multiplayer game types, s
 
 ### Gallery
 
-* [![arma3 dlc zeus screenshot 1.jpg](/wikidata/images/thumb/f/f3/arma3_dlc_zeus_screenshot_1.jpg/214px-arma3_dlc_zeus_screenshot_1.jpg)](offline_stub)
-* [![arma3 dlc zeus screenshot 2.jpg](/wikidata/images/thumb/1/1d/arma3_dlc_zeus_screenshot_2.jpg/214px-arma3_dlc_zeus_screenshot_2.jpg)](offline_stub)
-* [![arma3 dlc zeus screenshot 3.jpg](/wikidata/images/thumb/e/e6/arma3_dlc_zeus_screenshot_3.jpg/214px-arma3_dlc_zeus_screenshot_3.jpg)](offline_stub)
-* [![arma3 dlc zeus screenshot 4.jpg](/wikidata/images/thumb/c/c5/arma3_dlc_zeus_screenshot_4.jpg/214px-arma3_dlc_zeus_screenshot_4.jpg)](offline_stub)
+* [![arma3 dlc zeus screenshot 1.jpg](_wikidata_images_thumb_f_f3_arma3_dlc_zeus_screenshot_1.jpg_214px-arma3_dlc_zeus_screenshot_1.jpg)](offline_stub)
+* [![arma3 dlc zeus screenshot 2.jpg](_wikidata_images_thumb_1_1d_arma3_dlc_zeus_screenshot_2.jpg_214px-arma3_dlc_zeus_screenshot_2.jpg)](offline_stub)
+* [![arma3 dlc zeus screenshot 3.jpg](_wikidata_images_thumb_e_e6_arma3_dlc_zeus_screenshot_3.jpg_214px-arma3_dlc_zeus_screenshot_3.jpg)](offline_stub)
+* [![arma3 dlc zeus screenshot 4.jpg](_wikidata_images_thumb_c_c5_arma3_dlc_zeus_screenshot_4.jpg_214px-arma3_dlc_zeus_screenshot_4.jpg)](offline_stub)
 
 Trailer
 

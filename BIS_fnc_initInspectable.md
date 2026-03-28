@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.76") [1.76](offline_stub "Category:Introduced with Arma 3 version 1.76")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.76") [1.76](offline_stub "Category:Introduced with Arma 3 version 1.76")
 
 Hover & click on the images for description
 
@@ -31,7 +29,7 @@ Parameters:
       + aspectRatio: [Number](Number "Number") - (Optional, default -1) texture aspect ratio. 0.5 means width will be 0.5 of the height. -1 means texture default.
     * [Boolean](Boolean "Boolean") - [true](true "true") to instantly show the *inspectable* full-screen preview (**following params are then ignored**)
 :   fullScreenText: [String](String "String") - text to be shown after clicking on READ button. Ideally localized.
-:   soundName: [String](String "String") - sound played when entering full-screen preview. Sould be defined in [CfgSounds](Description.ext#CfgSounds "Description.ext").
+:   soundName: [String](String "String") - sound played when entering full-screen preview. Sould be defined in [CfgSounds](Description.ext#cfgsounds-descriptionext).
 
 Return Value:
 :   [Nothing](Nothing "Nothing")

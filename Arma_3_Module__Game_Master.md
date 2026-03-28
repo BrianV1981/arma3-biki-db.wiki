@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Module: Game Master](index "Arma 3 Module: Game Master"))  
 
 Category: [Arma 3: Editor Modules](offline_stub "Category:Arma 3: Editor Modules")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 # Overview
@@ -12,13 +10,13 @@ Nearly all of the Spearhead 1944 assets can be retextured. There are two ways to
 
 The easiest way to retexture assets is with the commands [setObjectTexture](setObjectTexture "setObjectTexture") and [setObjectTextureGlobal](setObjectTextureGlobal "setObjectTextureGlobal"). This can be done with [Procedural Textures](Procedural_Textures "Procedural Textures") or custom textures created. See [Retexturing with setObjectTexture](Retexturing_with_setObjectTexture "Retexturing with setObjectTexture") for more information.
 
-To find out which assets support retexturing see the [table](#Hidden_Selections_List) below that lists all [hidden selections](CfgVehicles_Config_Reference#hiddenSelections "CfgVehicles Config Reference").
+To find out which assets support retexturing see the [table](#hidden-selections-list) below that lists all [hidden selections](CfgVehicles_Config_Reference#hiddenselections-cfgvehicles-config-reference).
 
 | Code | Result |
 | --- | --- |
-| [this](Magic_Variables#this_2) <setObjectTexture> [0, "#(rgb,8,8,3)color(0.1,0.1,0.1,1,CO)"]; | [spe retexture example 1.jpg](offline_stub) |
-| [this](Magic_Variables#this_2) <setObjectTexture> [0, "#(rgb,8,8,3)color(0.8,0.1,0.1,1,CO)"]; | [spe retexture example 2.jpg](offline_stub) |
-| [this](Magic_Variables#this_2) <setObjectTexture> [0, "#(rgb,8,8,3)color(0.1,0.3,0.1,1,CO)"]; [this](Magic_Variables#this_2) <setObjectTexture> [1, "#(rgb,8,8,3)color(0.1,0.3,0.1,1,CO)"]; [this](Magic_Variables#this_2) <setObjectTexture> [2, "#(rgb,8,8,3)color(0.1,0.3,0.1,1,CO)"]; | [spe retexture example 3.jpg](offline_stub) |
+| [this](Magic_Variables#this-2) <setObjectTexture> [0, "#(rgb,8,8,3)color(0.1,0.1,0.1,1,CO)"]; | [spe retexture example 1.jpg](offline_stub) |
+| [this](Magic_Variables#this-2) <setObjectTexture> [0, "#(rgb,8,8,3)color(0.8,0.1,0.1,1,CO)"]; | [spe retexture example 2.jpg](offline_stub) |
+| [this](Magic_Variables#this-2) <setObjectTexture> [0, "#(rgb,8,8,3)color(0.1,0.3,0.1,1,CO)"]; [this](Magic_Variables#this-2) <setObjectTexture> [1, "#(rgb,8,8,3)color(0.1,0.3,0.1,1,CO)"]; [this](Magic_Variables#this-2) <setObjectTexture> [2, "#(rgb,8,8,3)color(0.1,0.3,0.1,1,CO)"]; | [spe retexture example 3.jpg](offline_stub) |
 
 Notice how dirt and wear textures are still visible even after changing the original texture.
 

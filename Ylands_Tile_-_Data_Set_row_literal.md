@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Data Set row literal](index "Ylands Tile - Data Set row literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Data Set Row Literal
 
-[![YlandsTile-869.png](/wikidata/images/1/13/YlandsTile-869.png)](offline_stub)
+[![YlandsTile-869.png](_wikidata_images_1_13_YlandsTile-869.png)](offline_stub)
 
 ### Availability
 

@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [8WVR File Format](index "8WVR File Format"))  
 
 Categories: [Real Virtuality File Formats](Category_Real_Virtuality_File_Formats "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](Category_ArmA__Armed_Assault__File_Formats "Category:ArmA: Armed Assault: File Formats")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 

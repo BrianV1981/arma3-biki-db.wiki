@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Write to log](index "Ylands Tile - Write to log"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Write To Log(Text)
 
-[![YlandsTile-275.png](/wikidata/images/a/a7/YlandsTile-275.png)](offline_stub)
+[![YlandsTile-275.png](_wikidata_images_a_a7_YlandsTile-275.png)](offline_stub)
 
 ```
 static log(text: any): void;

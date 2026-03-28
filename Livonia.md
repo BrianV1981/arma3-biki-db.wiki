@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Terrains](offline_stub "Category:Arma 3: Terrains")
 
-[![](/wikidata/images/thumb/b/be/arma3_flag_livonia.png/300px-arma3_flag_livonia.png)](offline_stub)
+[![](_wikidata_images_thumb_b_be_arma3_flag_livonia.png_300px-arma3_flag_livonia.png)](offline_stub)
 
 Flag of Livonia
 

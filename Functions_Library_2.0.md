@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Functions Library 2.0](index "Functions Library 2.0"))  
 
 Categories: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")[Functions Library](offline_stub "Category:Functions Library")
@@ -157,7 +155,7 @@ System is adding header with basic meta data to all functions. Following local v
 
 * **_fnc_scriptName**: STRING - Function name (<tag>_fnc_<name>)
 * **_fnc_scriptNameParent**: STRING - Name of function from which current one was called (_fnc_scriptName used when not defined)
-* **_fnc_scriptMap**: ARRAY - List of all parent scripts (available only in debug mode 1 and higher, see [above](#Debug_Mode)).
+* **_fnc_scriptMap**: ARRAY - List of all parent scripts (available only in debug mode 1 and higher, see [above](#debug-mode)).
 
 ⚠
 

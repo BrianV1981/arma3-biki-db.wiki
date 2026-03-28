@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Mutiplayer Hints and Tips](index "Mutiplayer Hints and Tips"))
 
 ## Pages in category "Multiplayer Hints and Tips"

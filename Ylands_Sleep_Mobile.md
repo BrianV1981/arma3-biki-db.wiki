@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Sleep Mobile](index "Ylands Sleep Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

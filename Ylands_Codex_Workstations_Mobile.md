@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Workstations Mobile](index "Ylands Codex Workstations Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

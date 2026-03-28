@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set item price](index "Ylands Tile - Get-Set item price"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Playground Mobile](index "Ylands Playground Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

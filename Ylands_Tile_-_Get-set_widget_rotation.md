@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set widget rotation](index "Ylands Tile - Get-set widget rotation"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Rotation
 
-[![YlandsTile-955-get.png](/wikidata/images/1/1d/YlandsTile-955-get.png)](offline_stub)
+[![YlandsTile-955-get.png](_wikidata_images_1_1d_YlandsTile-955-get.png)](offline_stub)
 
-[![YlandsTile-955-set.png](/wikidata/images/9/99/YlandsTile-955-set.png)](offline_stub)
+[![YlandsTile-955-set.png](_wikidata_images_9_99_YlandsTile-955-set.png)](offline_stub)
 
 ```
 get rotation(): number;

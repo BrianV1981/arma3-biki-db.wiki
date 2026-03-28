@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
 [![WWIIEC World War II Engineers Corp](/wikidata/images/7/78/WWIIEC_logo.jpg)](offline_stub "WWIIEC World War II Engineers Corp")

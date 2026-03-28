@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Allow-Dissallow join](index "Ylands Tile - Allow-Dissallow join"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Allow Joining Players(Allow)
 
-[![YlandsTile-240.png](/wikidata/images/3/37/YlandsTile-240.png)](offline_stub)
+[![YlandsTile-240.png](_wikidata_images_3_37_YlandsTile-240.png)](offline_stub)
 
 ```
 static enablePlayerJoin(enable: boolean): void;

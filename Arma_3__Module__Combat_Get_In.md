@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editor Modules](offline_stub "Category:Arma 3: Editor Modules")
 
 ## Introduction:

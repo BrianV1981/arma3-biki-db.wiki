@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Mission Editing](offline_stub "Category:ArmA: Armed Assault: Mission Editing")
 
 The following is a list of the official BI islands for [Armed Assault](ArmA "ArmA") and the extensions used in the folder names and [pbo](PBO_File_Format "PBO File Format") files for missions. For example, a mission set on Rahmadi that is saved with the name "MyMission" will be stored in a folder named "MyMission.Intro" and will export to a file named "MyMission.Intro.pbo".

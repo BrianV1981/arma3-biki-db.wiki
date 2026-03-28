@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Civilian Presence](index "Arma 3 Civilian Presence"))  
 
 Categories: [Arma 3: Editor Modules](offline_stub "Category:Arma 3: Editor Modules")[Introduced with Arma 3 version 1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78") Civilian Presence (CP) is a supplementary system introduced with the [Arma 3 Tac-Ops Mission Pack](Arma_3_Tac-Ops_Mission_Pack "Arma 3 Tac-Ops Mission Pack"). Its goal is it to enrich combat experience in urban areas without hindering overall game performance.
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78") Civilian Presence (CP) is a supplementary system introduced with the [Arma 3 Tac-Ops Mission Pack](Arma_3_Tac-Ops_Mission_Pack "Arma 3 Tac-Ops Mission Pack"). Its goal is it to enrich combat experience in urban areas without hindering overall game performance.
 
 It was designed and scripted with performance in mind, and because of that, the behavior of civilian units created by CP is simple:
 
@@ -14,7 +12,7 @@ It was designed and scripted with performance in mind, and because of that, the 
 
 ## General notes about CP
 
-* Works in both singleplayer [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78") and multiplayer [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82") environments.
+* Works in both singleplayer [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78") and multiplayer [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82") environments.
 * Is built on top of the (engine controlled) danger event system - has low performance profile, but AI ability to recognize imminent danger is sometimes bit delayed.
 * Is area based - there can be multiple instances of CP system running on the map.
 * Can be controlled by triggers - each instance of CP can be turned ON /OFF on demand.
@@ -27,7 +25,7 @@ The CP system consists of three types of modules, described in the following sec
 ## Civilian Presence Module
 
 This is the core module that provides global definition of system behavior in a given area.  
-[![Settings for the 'Civilian Presence' module](/wikidata/images/thumb/2/23/module.jpeg/520px-module.jpeg)](offline_stub "Settings for the 'Civilian Presence' module")
+[![Settings for the 'Civilian Presence' module](_wikidata_images_thumb_2_23_module.jpeg_520px-module.jpeg)](offline_stub "Settings for the 'Civilian Presence' module")
 
 ### Module settings
 
@@ -163,7 +161,7 @@ None.
 ## Civilian Presence Position Module
 
 Module provides a waypoint / cover point for CP units. Its settings and especially placement is crucial for CP system to achieve a good effect.  
-[![Settings for 'Civilian Presence Position' module](/wikidata/images/thumb/a/aa/Civilian_Presence_Position_module.jpeg/520px-Civilian_Presence_Position_module.jpeg)](offline_stub "Settings for 'Civilian Presence Position' module")
+[![Settings for 'Civilian Presence Position' module](_wikidata_images_thumb_a_aa_Civilian_Presence_Position_module.jpeg_520px-Civilian_Presence_Position_module.jpeg)](offline_stub "Settings for 'Civilian Presence Position' module")
 
 ### Module settings
 

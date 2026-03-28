@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntax](offline_stub "Category:Syntax")
 
 **Operators** are the base commands each programming language is built on. They provide ability to perform basic mathematical and logical operations.

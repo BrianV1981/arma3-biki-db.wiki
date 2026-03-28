@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
 Hover & click on the images for description
 
@@ -8,14 +6,14 @@ Hover & click on the images for description
 
 Description:
 :   Returns [true](true "true") if [sleep](sleep "sleep"), [uiSleep](uiSleep "uiSleep") or [waitUntil](waitUntil "waitUntil") commands can be used in the current scope.
-    Usually when suspension is not allowed but used, for example when code is executed in [unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler"), the script engine would ignore any suspension command and throw error: "Suspending not allowed in this context".
+    Usually when suspension is not allowed but used, for example when code is executed in [unscheduled environment](Scheduler#unscheduled-environment-scheduler), the script engine would ignore any suspension command and throw error: "Suspending not allowed in this context".
     Using canSuspend command allows to detect the correct environment for the code.
 
     ⓘ
 
-    The definition of [scheduled](Scheduler#Scheduled_Environment "Scheduler") and [unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler") is not the same as whether or not the script execution can or cannot be suspended.
+    The definition of [scheduled](Scheduler#scheduled-environment-scheduler) and [unscheduled environment](Scheduler#unscheduled-environment-scheduler) is not the same as whether or not the script execution can or cannot be suspended.
 
-    For example while .*sqs* and .*fsm* scripts are [scheduled](Scheduler#Scheduled_Environment "Scheduler") (i.e. added to the [scheduler](Scheduler "Scheduler"):
+    For example while .*sqs* and .*fsm* scripts are [scheduled](Scheduler#scheduled-environment-scheduler) (i.e. added to the [scheduler](Scheduler "Scheduler"):
 
     [diag_activeSQSScripts](diag_activeSQSScripts "diag activeSQSScripts"), [diag_activeMissionFSMs](diag_activeMissionFSMs "diag activeMissionFSMs")), they cannot use [sleep](sleep "sleep") or be suspended like [execVM](execVM "execVM") or [spawn](spawn "spawn") scripts can, therefore canSuspend for these types of scripts will return [false](false "false").
 

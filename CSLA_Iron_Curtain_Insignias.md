@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [CSLA: Iron Curtain](offline_stub "Category:CSLA: Iron Curtain")
 
 This page contains the list of various flags, signs and insignias used in CSLA Iron Curtain. These can placed on an asset via [setObjectTexture](setObjectTexture "setObjectTexture") command or via attribues in 3den editor.

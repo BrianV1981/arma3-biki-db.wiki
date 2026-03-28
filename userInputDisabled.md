@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60")
 
 Hover & click on the images for description
@@ -11,7 +9,7 @@ Description:
 
     ⚠
 
-    The disabled input system internally *counts* how many times <disableUserInput> <true> has been called - see [Example 2](#Example_2).
+    The disabled input system internally *counts* how many times <disableUserInput> <true> has been called - see [Example 2](#example-2).
 
 Groups:
 :   [Interaction](offline_stub "Category:Command Group: Interaction")

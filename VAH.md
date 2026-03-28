@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## **=[VAH]= Valour And Honour**
 
 An Australian clan in SWAT4™ and SWAT4™:The Stetchkov Syndicate, Battlefield 2, Armed Assault and Crysis games.

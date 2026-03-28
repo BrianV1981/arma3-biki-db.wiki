@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Editing](offline_stub "Category:Eden Editor: Editing")
 
 An entity is defined by its attributes. Each entity type has a different set of attributes. [Object](Eden_Editor__Object "Eden Editor: Object") attributes, for example, can be type, position or health, while a marker is configured by size or color values.

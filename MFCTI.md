@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")
 
 MFCTI is the first [CTI](Capture_The_Island "Capture The Island") for [Operation Flashpoint](offline_stub "Category:Operation Flashpoint"), created by [Mike Melvin](Mike_Melvin "Mike Melvin").

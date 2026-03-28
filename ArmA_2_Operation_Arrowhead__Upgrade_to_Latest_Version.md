@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2 Operation Arrowhead: Upgrade to Latest Version](index "ArmA 2 Operation Arrowhead: Upgrade to Latest Version"))  
 
 Category: [Arma 2: Windows Error Reporting](offline_stub "Category:Arma 2: Windows Error Reporting")

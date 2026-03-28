@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Recharge Everything In Range Entity Event](index "Ylands Tile - On Recharge Everything In Range Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

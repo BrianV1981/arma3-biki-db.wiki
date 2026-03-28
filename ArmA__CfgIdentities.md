@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: CfgIdentities](index "ArmA: CfgIdentities"))  
 
 Categories: [CfgIdentities](offline_stub "Category:CfgIdentities")[ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")

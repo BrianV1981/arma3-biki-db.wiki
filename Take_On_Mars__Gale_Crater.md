@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Mars Craters](offline_stub "Category:Take On Mars Craters")
 
 **Gale Crater**

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [OFP: Windows Error Reporting](offline_stub "Category:OFP: Windows Error Reporting")
 
 Please, follow [Operation Flashpoint: Troubleshooting](Operation_Flashpoint__Troubleshooting "Operation Flashpoint: Troubleshooting") for troubleshooting tips which might help you preventing this crash.

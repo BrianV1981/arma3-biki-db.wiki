@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [paramsArray](index "paramsArray"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
@@ -33,7 +31,7 @@ There are 2 types of parameters, primary and secondary. While primary parameters
 
 ### Primary Params
 
-Primary parameters were introduced with **Arma: Cold War Assault / Operation Flashpoint**. They are also known as **param1** and **param2**. They are defined in the following way in [description.ext](Description.ext#param1/param2 "Description.ext"), for example:
+Primary parameters were introduced with **Arma: Cold War Assault / Operation Flashpoint**. They are also known as **param1** and **param2**. They are defined in the following way in [description.ext](Description.ext#param1param2-descriptionext), for example:
 
 ```
 titleParam1 = "Time limit:";
@@ -73,7 +71,7 @@ As with *defValueParam* provided override values **must** match one of the *valu
 
 ⚠
 
-Try to **avoid using Primary Params** in **Arma 2 v1.03** and above and use **[Secondary Params](#Secondary_Params)** instead!
+Try to **avoid using Primary Params** in **Arma 2 v1.03** and above and use **[Secondary Params](#secondary-params)** instead!
 
 [![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.03") [1.03](offline_stub "Category:Introduced with Arma 2 version 1.03")
 
@@ -206,7 +204,7 @@ Make sure that include path to a3 mod has leading backslash (\) `#include "\a3\f
 
 ⚠
 
-Param templates **do not** work with PBO missions manually copied to MPMissions folder. Unpacked missions, Steam missions and [missions which are part of an addon](Mission_Export#Addon_Format "Mission Export") works correctly.
+Param templates **do not** work with PBO missions manually copied to MPMissions folder. Unpacked missions, Steam missions and [missions which are part of an addon](Mission_Export#addon-format-mission-export) works correctly.
 
 | File | Description | Optional variables |
 | --- | --- | --- |
@@ -271,11 +269,11 @@ The link below offers a script allowing to extract mission parameters in [Descri
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Mission_Parameters "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#mission-parameters-biki-export-scripts) page.
 
 ## See Also
 
-* [Description.ext - Mission Parameters](Description.ext#Mission_Parameters "Description.ext")
+* [Description.ext - Mission Parameters](Description.ext#mission-parameters-descriptionext)
 * [BIS_fnc_getParamValue](BIS_fnc_getParamValue "BIS fnc getParamValue")
 * [BIS_fnc_storeParamsValues](BIS_fnc_storeParamsValues "BIS fnc storeParamsValues")
 * [getMissionConfigValue](getMissionConfigValue "getMissionConfigValue")

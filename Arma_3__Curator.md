@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![arma3 curator eye.png](/wikidata/images/thumb/2/26/arma3_curator_eye.png/128px-arma3_curator_eye.png)](offline_stub)
+[![arma3 curator eye.png](_wikidata_images_thumb_2_26_arma3_curator_eye.png_128px-arma3_curator_eye.png)](offline_stub)
 
 **Curator** is a technical name for [Arma 3 Zeus](Arma_3_Zeus "Arma 3 Zeus") game master system. Every involved scripting command, event handler or class name contains the name.
 The reason for it is to have a generic name which can be passed from project to project without any associations.
 
 ## Setup
 
-[![a3 iconCurator ca.png](/wikidata/images/e/eb/a3_iconCurator_ca.png)](offline_stub)
+[![a3 iconCurator ca.png](_wikidata_images_e_eb_a3_iconCurator_ca.png)](offline_stub)
 
 The central piece of every curator is Game Master module, otherwise referred to as Curator Logic. It stores every setting, like editing areas, available objects or their costs.
 
@@ -25,7 +23,7 @@ In every examples on this page, we'll call the module *myCurator*.
 ⓘ
 
 * Detailed module descriptions are available in the game after clicking on SHOW INFO button while editing a module.
-* Function descriptions can be accessed in game using [Functions Viewer](Arma_3__Functions_Library#Finding_a_Function "Arma 3: Functions Library").
+* Function descriptions can be accessed in game using [Functions Viewer](Arma_3__Functions_Library#finding-a-function-arma-3-functions-library).
 * All curator related scripting commands can be found in the [Curator](offline_stub "Category:Command Group: Curator") command group.
 
 ## Costs
@@ -35,7 +33,7 @@ It affects curator's resources - **points** - which are in range from 0 (no poin
 The cost can be both negative and positive, so some actions can actually add points (e.g., deleting).
 Points can be adjusted by [addCuratorPoints](addCuratorPoints "addCuratorPoints") and returned using [curatorPoints](curatorPoints "curatorPoints"), or you can use *Manage Resources* module.
 
-[![](/wikidata/images/thumb/6/6b/arma3_curator_points.jpg/800px-arma3_curator_points.jpg)](offline_stub)
+[![](_wikidata_images_thumb_6_6b_arma3_curator_points.jpg_800px-arma3_curator_points.jpg)](offline_stub)
 
 Points visualized in the curator interface
 
@@ -50,9 +48,9 @@ Costs for each entity type are calculated differently:
 
 #### Manual
 
-You can assign individual cost for every object in the game using [CuratorObjectRegistered](Arma_3__Event_Handlers#CuratorObjectRegistered "Arma 3: Event Handlers") event handler.
+You can assign individual cost for every object in the game using [CuratorObjectRegistered](Arma_3__Event_Handlers#curatorobjectregistered-arma-3-event-handlers) event handler.
 It's executed when player enters curator interface, so individual values cannot be changed on the fly.
-However, you can still tweak costs using [action coefficients](#Action_Coefficients) and available objects by [unlocking addons](#Unlocking_Addons).
+However, you can still tweak costs using [action coefficients](#action-coefficients) and available objects by [unlocking addons](#unlocking-addons).
 
 myCurator <addEventHandler> ["CuratorObjectRegistered", { /* code here, see below */ }];
 
@@ -105,7 +103,7 @@ Alternatively, you can set cost of specific objects by [BIS_fnc_curatorObjectReg
 
 #### Using Cost Tables
 
-[![](/wikidata/images/thumb/3/31/arma3_curator_table.jpg/300px-arma3_curator_table.jpg)](offline_stub)
+[![](_wikidata_images_thumb_3_31_arma3_curator_table.jpg_300px-arma3_curator_table.jpg)](offline_stub)
 
 Cost table preview
 
@@ -181,7 +179,7 @@ If that's not the case, you can use [activateAddons](activateAddons "activateAdd
 Initial addons can be adjusted in *Game Master* module attributes, with available values being:
 
 * **All official addons** - default state, includes all activeted addons
-* **Addons present in the mission** - only addons of objects present in the mission upon mission start. E.g., if you inserted only BLUFOR soldiers and MRAPs in the mission, addons will be [["A3_Characters_F_BLUFOR"](Arma_3_CfgPatches_CfgVehicles#A3_Characters_F_BLUFOR "Arma 3 CfgPatches CfgVehicles"),["A3_Soft_F_MRAP_01"](Arma_3_CfgPatches_CfgVehicles#A3_Soft_F_MRAP_01 "Arma 3 CfgPatches CfgVehicles")]
+* **Addons present in the mission** - only addons of objects present in the mission upon mission start. E.g., if you inserted only BLUFOR soldiers and MRAPs in the mission, addons will be [["A3_Characters_F_BLUFOR"](Arma_3_CfgPatches_CfgVehicles#a3-characters-f-blufor-arma-3-cfgpatches-cfgvehicles),["A3_Soft_F_MRAP_01"](Arma_3_CfgPatches_CfgVehicles#a3-soft-f-mrap-01-arma-3-cfgpatches-cfgvehicles)]
 * **None** - no addons are enabled by the module, mission designer has to add them manually.
 
 During the missions, use *Manage Addons* module or scripting commands to toggle addons:
@@ -229,7 +227,7 @@ Curator can press `Space` to quickly move the camera to their location.
 
 ## Editing Areas
 
-[![](/wikidata/images/thumb/f/f3/arma3_dlc_zeus_screenshot_1.jpg/300px-arma3_dlc_zeus_screenshot_1.jpg)](offline_stub)
+[![](_wikidata_images_thumb_f_f3_arma3_dlc_zeus_screenshot_1.jpg_300px-arma3_dlc_zeus_screenshot_1.jpg)](offline_stub)
 
 Blue editing area border visible in the background
 
@@ -291,7 +289,7 @@ You can also call [BIS_fnc_setCuratorCamera](BIS_fnc_setCuratorCamera "BIS fnc s
 
 ## Attributes
 
-[![](/wikidata/images/thumb/1/1d/arma3_dlc_zeus_screenshot_2.jpg/300px-arma3_dlc_zeus_screenshot_2.jpg)](offline_stub)
+[![](_wikidata_images_thumb_1_1d_arma3_dlc_zeus_screenshot_2.jpg_300px-arma3_dlc_zeus_screenshot_2.jpg)](offline_stub)
 
 Attribute window of Custom Objective module
 
@@ -330,12 +328,12 @@ Mission designer can show an icon visible only in curator interface
 * Use *Add Icon* module or [BIS_fnc_addCuratorIcon](BIS_fnc_addCuratorIcon "BIS fnc addCuratorIcon") and [BIS_fnc_removeCuratorIcon](BIS_fnc_removeCuratorIcon "BIS fnc removeCuratorIcon") to manage custom icons. Icon definition is the same as is used by [drawIcon3D](drawIcon3D "drawIcon3D") command
 * [BIS_fnc_drawCuratorDeaths](BIS_fnc_drawCuratorDeaths "BIS fnc drawCuratorDeaths") will show a skull icon on position where given unit died (useful for tracking where players are dying in PvP matches)
 * [BIS_fnc_drawCuratorLocations](BIS_fnc_drawCuratorLocations "BIS fnc drawCuratorLocations") shows names of nearby settlements, which can help with navigation on large terrains.
-* [BIS_fnc_drawCuratorRespawnMarkers](BIS_fnc_drawCuratorRespawnMarkers "BIS fnc drawCuratorRespawnMarkers") shows an icon on [respawn markers](Arma_3_Respawn#Respawn_Types "Arma 3 Respawn")
+* [BIS_fnc_drawCuratorRespawnMarkers](BIS_fnc_drawCuratorRespawnMarkers "BIS fnc drawCuratorRespawnMarkers") shows an icon on [respawn markers](Arma_3_Respawn#respawn-types-arma-3-respawn)
 
 ## Compositions
 
 Since Arma 3 v2.06 is it possible to place custom compositions created in [Eden Editor](offline_stub "Category:Eden Editor") in [Zeus](Arma_3_Zeus "Arma 3 Zeus").
-In order to enable [Zeus](Arma_3_Zeus "Arma 3 Zeus") to spawn custom compositions *zeusCompositionScriptLevel* needs to be defined in [Description.ext - zeusCompositionScriptLevel](Description.ext#zeusCompositionScriptLevel "Description.ext") **or** [Arma 3: Server Config File](Arma_3__Server_Config_File "Arma 3: Server Config File").
+In order to enable [Zeus](Arma_3_Zeus "Arma 3 Zeus") to spawn custom compositions *zeusCompositionScriptLevel* needs to be defined in [Description.ext - zeusCompositionScriptLevel](Description.ext#zeuscompositionscriptlevel-descriptionext) **or** [Arma 3: Server Config File](Arma_3__Server_Config_File "Arma 3: Server Config File").
 
 ### Notes
 

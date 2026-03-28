@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Sound: cfgSound3DProcessors](index "Arma 3 Sound: cfgSound3DProcessors"))  
 
 Category: [Arma 3: Sound](offline_stub "Category:Arma 3: Sound")
@@ -63,7 +61,7 @@ class cfgSound3DProcessors
 
 ## Implementing 3D Processors in your config
 
-In your [SoundSets](Sound#SoundSet "Sound") use the name of your 3D Processor, like this:
+In your [SoundSets](Sound#soundset-sound) use the name of your 3D Processor, like this:
 
 ```
 sound3DProcessorType = myAwesomeExtremeEmitter;

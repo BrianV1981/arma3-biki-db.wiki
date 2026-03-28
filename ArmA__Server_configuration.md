@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Server configuration](index "ArmA: Server configuration"))  
 
 Categories: [ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")[Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")
@@ -88,7 +86,7 @@ NOTE 3: as alternative put the modline in quotes: "-mod=@mod1;@mod2;@mod3"
 * [Server Config File](Arma_3__Server_Config_File "Arma 3: Server Config File")
 * [Server Difficulty Settings File](server.armaprofile "server.armaprofile")
 * [Multiplayer Server Commands](Multiplayer_Server_Commands "Multiplayer Server Commands")
-* [ArmA Community Tools](ArmA__Community_Tools#Multi_Player "ArmA: Community Tools")
+* [ArmA Community Tools](ArmA__Community_Tools#multi-player-arma-community-tools)
 * [ArmA: Version History](ArmA__Version_History "ArmA: Version History")
 
 Retrieved from "<https://community.bistudio.com/wiki?title=ArmA:_Armed_Assault:_Server_configuration&oldid=364574>"

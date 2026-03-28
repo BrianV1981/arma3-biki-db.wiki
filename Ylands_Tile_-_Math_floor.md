@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math floor](index "Ylands Tile - Math floor"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Floor(Number)
 
-[![YlandsTile-117.png](/wikidata/images/8/8e/YlandsTile-117.png)](offline_stub)
+[![YlandsTile-117.png](_wikidata_images_8_8e_YlandsTile-117.png)](offline_stub)
 
 ```
 static floor(number: number): number;

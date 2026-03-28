@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Bloud](index "Bloud"))  
 
 Categories: [Before Flashpoint](offline_stub "Category:Before Flashpoint")[Easter Eggs](offline_stub "Category:Easter Eggs")
@@ -10,8 +8,8 @@ It was made available to play as an [Easter Egg](offline_stub "Category:Easter E
 B.L.O.U.D gameplay
 
 * Screenshots
-* [![Bloud.gif](/wikidata/images/7/71/Bloud.gif)](offline_stub)
-* [![Bloud 2.gif](/wikidata/images/6/6d/Bloud_2.gif)](offline_stub)
+* [![Bloud.gif](_wikidata_images_7_71_Bloud.gif)](offline_stub)
+* [![Bloud 2.gif](_wikidata_images_6_6d_Bloud_2.gif)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=B.L.O.U.D&oldid=293832>"
 

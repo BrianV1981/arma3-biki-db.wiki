@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Tips](offline_stub "Category:ArmA: Armed Assault: Tips")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 For the [Arma 3](offline_stub "Category:Arma 3") version, see [Arma 3: Cheats](Arma_3__Cheats "Arma 3: Cheats").
 
 All of the following cheats require you to hold `⇧ Shift` down and then press the `NUM -` key, then let go and type the appropriate cheat code (capitalization doesn't matter).
 Nothing is displayed while you are typing, however the key strokes are being recorded and a quick confirmation might shortly flash on the screen upon successful entry.
 
-[![](/wikidata/images/a/a5/getallgear.jpg)](offline_stub)
+[![](_wikidata_images_a_a5_getallgear.jpg)](offline_stub)
 
 Example procedure entering GETALLGEAR cheat
 

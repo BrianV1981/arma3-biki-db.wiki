@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [RalphWiggum](offline_stub "User:RalphWiggum")(Redirected from [RalphWiggum's Sandbox](index "RalphWiggum's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

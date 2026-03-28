@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # The WGL Goal
 
 WGL is intended to be the most comprehensive realism modification for Operation Flashpoint. WGL has been developed using extensive research on real world military. It has also had the input of real military personnel from countries including the United States, the United Kingdom, Sweden, Germany, and Finland.

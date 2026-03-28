@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Steam Branches](index "Arma 3 Steam Branches"))  
 
 Category: [Arma 3](offline_stub "Category:Arma 3")
@@ -12,7 +10,7 @@ These branches are accessible by opening the application *Properties* in Steam c
 
 After selecting a branch, Steam client will begin downloading the differences in data. It can be recommended to do a local file verification afterwards to be sure the correct update was downloaded. Note that Steam client does not allow you to maintain multiple parallel branches on your hard drive. Our [Game Updater](Game_Updater "Game Updater") tool does allow this for certain branches.
 
-[![](/wikidata/images/thumb/5/50/steam_branch_selection.png/300px-steam_branch_selection.png)](offline_stub)
+[![](_wikidata_images_thumb_5_50_steam_branch_selection.png_300px-steam_branch_selection.png)](offline_stub)
 
 Steam Branch Selection
 

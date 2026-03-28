@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Date - add time](index "Ylands Tile - Date - add time"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Add Days(UTC Date, Days)
 
-[![YlandsTile-735.png](/wikidata/images/8/81/YlandsTile-735.png)](offline_stub)
+[![YlandsTile-735.png](_wikidata_images_8_81_YlandsTile-735.png)](offline_stub)
 
 ```
 addDays(days: number): void;

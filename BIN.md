@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [BIN](index "BIN"))  
 
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -20,7 +18,7 @@ Two mutually exclusive file formats exist for **addons**:
 
 ⓘ
 
-For a CPP file syntax, see [CPP File Format - Syntax](CPP_File_Format#Syntax "CPP File Format").
+For a CPP file syntax, see [CPP File Format - Syntax](CPP_File_Format#syntax-cpp-file-format).
 
 ## Rules of Engagement
 
@@ -46,7 +44,7 @@ There is no binarised equivalent for exec/eval or include.
 
 ⓘ
 
-See [PreProcessor Commands - Config Parser](PreProcessor_Commands#Config_Parser "PreProcessor Commands").
+See [PreProcessor Commands - Config Parser](PreProcessor_Commands#config-parser-preprocessor-commands).
 
 Although unusual, __EVAL and __EXEC are the only method of compiling dynamic variables during run time.
 They are **exclusively** useful in [Description.ext](Description.ext "Description.ext") and its derivative script dialogs.

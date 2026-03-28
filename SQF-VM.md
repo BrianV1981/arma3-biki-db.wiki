@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Community Tools](offline_stub "Category:Community Tools")
 
 ### Basic information

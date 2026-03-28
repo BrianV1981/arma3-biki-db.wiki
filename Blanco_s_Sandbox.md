@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Blanco's Sandbox](index "Blanco's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

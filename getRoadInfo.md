@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.00") [2.00](offline_stub "Category:Introduced with Arma 3 version 2.00")
 
 Hover & click on the images for description
 
@@ -34,10 +32,10 @@ Return Value:
     * texture: [String](String "String") - road segment surface texture
     * textureEnd: [String](String "String") - road segment surface texture
     * material: [String](String "String") - road segment surface material
-    * begPos: [PositionASL](Position#PositionASL "Position") - start of the road segment
-    * endPos: [PositionASL](Position#PositionASL "Position") - finish of the road segment
+    * begPos: [PositionASL](Position#positionasl-position) - start of the road segment
+    * endPos: [PositionASL](Position#positionasl-position) - finish of the road segment
     * isBridge: [Boolean](Boolean "Boolean") - when [true](true "true") road segment is a bridge
-    * [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") AIpathOffset: [Number](Number "Number") - config value of `AIpathOffset`
+    * [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12") AIpathOffset: [Number](Number "Number") - config value of `AIpathOffset`
 
 ### Examples
 

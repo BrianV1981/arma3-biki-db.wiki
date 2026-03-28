@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller variable](index "Ylands Tile - Controller variable"))  
 
 Categories: [Literals](offline_stub "Category:Literals")[Ylands 1.6](offline_stub "Category:Ylands 1.6")

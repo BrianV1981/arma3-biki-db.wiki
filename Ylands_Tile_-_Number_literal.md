@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Number literal](index "Ylands Tile - Number literal"))  
 
 Categories: [Literals](offline_stub "Category:Literals")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
 
-[![Ylands Tile - Number literal.png](/wikidata/images/f/fd/Ylands_Tile_-_Number_literal.png)](offline_stub)
+[![Ylands Tile - Number literal.png](_wikidata_images_f_fd_Ylands_Tile_-_Number_literal.png)](offline_stub)
 
 * Numerical **value**, either **integer** or **float**.
 

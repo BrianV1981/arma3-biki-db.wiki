@@ -1,19 +1,17 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 ## Overview
 
 This [Take On Helicopters](Take_On_Helicopters "Take On Helicopters") samples package provides a starting point for custom content creators.
-Using the medium military helicopter as an example, it shows how the 3D model is made, how the helicopter is configured, and how new liveries can be produced. Please make sure to observe the [license](Take_On_Helicopters__Samples#License "Take On Helicopters: Samples").
+Using the medium military helicopter as an example, it shows how the 3D model is made, how the helicopter is configured, and how new liveries can be produced. Please make sure to observe the [license](Take_On_Helicopters__Samples#license-take-on-helicopters-samples).
 
-* [![Sample helicopter](/wikidata/images/thumb/d/d8/TKOH_Samples_-_Helicopter.jpg/120px-TKOH_Samples_-_Helicopter.jpg)](offline_stub "Sample helicopter")
+* [![Sample helicopter](_wikidata_images_thumb_d_d8_TKOH_Samples_-_Helicopter.jpg_120px-TKOH_Samples_-_Helicopter.jpg)](offline_stub "Sample helicopter")
 
   Sample helicopter
-* [![3D model](/wikidata/images/thumb/d/da/TKOH_Samples_-_Model.jpg/120px-TKOH_Samples_-_Model.jpg)](offline_stub "3D model")
+* [![3D model](_wikidata_images_thumb_d_da_TKOH_Samples_-_Model.jpg_120px-TKOH_Samples_-_Model.jpg)](offline_stub "3D model")
 
   3D model
-* [![Textures](/wikidata/images/thumb/4/4a/TKOH_Samples_-_Textures.jpg/120px-TKOH_Samples_-_Textures.jpg)](offline_stub "Textures")
+* [![Textures](_wikidata_images_thumb_4_4a_TKOH_Samples_-_Textures.jpg_120px-TKOH_Samples_-_Textures.jpg)](offline_stub "Textures")
 
   Textures
 

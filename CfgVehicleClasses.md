@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")
 
 **CfgVehicleClasses** is the new way of using custom vehicle classes in [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault").
@@ -163,7 +161,7 @@ Second example shows safer and easier way to describe parent class in vehicle co
 
 The end result would appear somewhat like this:
 
-[![](/wikidata/images/thumb/4/41/Cfgvehicleclasses_result.jpg/400px-Cfgvehicleclasses_result.jpg)](offline_stub)
+[![](_wikidata_images_thumb_4_41_Cfgvehicleclasses_result.jpg_400px-Cfgvehicleclasses_result.jpg)](offline_stub)
 
 CfgVehicleClasses result
 

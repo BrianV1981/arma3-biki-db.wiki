@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Terrain Editing](offline_stub "Category:ArmA: Armed Assault: Terrain Editing")
 
 Terrain surfaces for the whole world are represented by a pair of textures covering the whole world: Satellite Map and Layer Map.
@@ -26,7 +24,7 @@ Only first line of the image is read, the rest is ignored and can be used for an
 There are few limitations imposed on the legend file - main being no color can exist twice in the image.
 The sample legend was created using gradient Rainbow in Photoshop, with added gradients to black and white on the ends using gradient between two colors.
 
-[![](/wikidata/images/thumb/2/2a/SurfaceMapLegend.png/800px-SurfaceMapLegend.png)](offline_stub)
+[![](_wikidata_images_thumb_2_2a_SurfaceMapLegend.png_800px-SurfaceMapLegend.png)](offline_stub)
 
 Layer Legend
 
@@ -56,10 +54,10 @@ Layer map is edited as an RGB image. Each pixel of the map image is interpreted 
 * best matching color in the Legend is found
 * based on nearest left and right basic surface corresponding surface blend is used
 
-* [![Layer Map](/wikidata/images/thumb/7/7a/Layer-map_lco.png/300px-Layer-map_lco.png)](offline_stub "Layer Map")
+* [![Layer Map](_wikidata_images_thumb_7_7a_Layer-map_lco.png_300px-Layer-map_lco.png)](offline_stub "Layer Map")
 
   Layer Map
-* [![Satellite Map](/wikidata/images/thumb/6/63/Satellite-map_lco.png/300px-Satellite-map_lco.png)](offline_stub "Satellite Map")
+* [![Satellite Map](_wikidata_images_thumb_6_63_Satellite-map_lco.png_300px-Satellite-map_lco.png)](offline_stub "Satellite Map")
 
   Satellite Map
 

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 look at rotation](index "Ylands Tile - Vector3 look at rotation"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Look Rotation(From, To)
 
-[![YlandsTile-535.png](/wikidata/images/b/b5/YlandsTile-535.png)](offline_stub)
+[![YlandsTile-535.png](_wikidata_images_b_b5_YlandsTile-535.png)](offline_stub)
 
 ```
 static getLookRotation(from: YVector3, to: YVector3): YVector3;

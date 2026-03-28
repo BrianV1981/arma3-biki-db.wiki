@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 angle](index "Ylands Tile - Vector3 angle"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Angle(A, B)
 
-[![YlandsTile-146.png](/wikidata/images/a/a2/YlandsTile-146.png)](offline_stub)
+[![YlandsTile-146.png](_wikidata_images_a_a2_YlandsTile-146.png)](offline_stub)
 
 ```
 static angle(a: YVector3, b: YVector3): number;

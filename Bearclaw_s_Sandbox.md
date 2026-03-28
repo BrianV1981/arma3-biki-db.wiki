@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Bearclaw](offline_stub "User:Bearclaw")(Redirected from [Bearclaw's Sandbox](index "Bearclaw's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

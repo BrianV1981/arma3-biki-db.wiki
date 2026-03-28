@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Unidentified](index "Ylands Tile - Unidentified"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Undefined
 
-[![YlandsTile-950.png](/wikidata/images/1/16/YlandsTile-950.png)](offline_stub)
+[![YlandsTile-950.png](_wikidata_images_1_16_YlandsTile-950.png)](offline_stub)
 
 ### Availability
 

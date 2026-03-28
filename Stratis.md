@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Terrains](offline_stub "Category:Arma 3: Terrains")
 
 [![A3 Stratis birdView.jpg](/wikidata/images/thumb/f/f9/A3_Stratis_birdView.jpg/400px-A3_Stratis_birdView.jpg)](offline_stub)

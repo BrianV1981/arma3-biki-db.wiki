@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Red radial postprocess (hit damage, fire damage). Parameters are the same as the first four of [HandleDamage EH](Arma_3__Event_Handlers#HandleDamage "Arma 3: Event Handlers").
+:   Red radial postprocess (hit damage, fire damage). Parameters are the same as the first four of [HandleDamage EH](Arma_3__Event_Handlers#handledamage-arma-3-event-handlers).
 
 Execution:
 :   [call](call "call")
@@ -37,7 +35,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [HandleDamage EH](Arma_3__Event_Handlers#HandleDamage "Arma 3: Event Handlers") [BIS_fnc_radialRedOut](BIS_fnc_radialRedOut "BIS fnc radialRedOut")
+:   [HandleDamage EH](Arma_3__Event_Handlers#handledamage-arma-3-event-handlers) [BIS_fnc_radialRedOut](BIS_fnc_radialRedOut "BIS fnc radialRedOut")
 
 ### Notes
 

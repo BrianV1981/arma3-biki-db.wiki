@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Particle template](index "Ylands Game logic - Particle template"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.2](offline_stub "Category:Ylands 1.2")
@@ -10,7 +8,7 @@ Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 1.2](offline
 
 # Properties
 
-[![](/wikidata/images/thumb/b/b7/Ylands-Editor-GL-Particle-Template-properties.jpg/300px-Ylands-Editor-GL-Particle-Template-properties.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_b7_Ylands-Editor-GL-Particle-Template-properties.jpg_300px-Ylands-Editor-GL-Particle-Template-properties.jpg)](offline_stub)
 
 Properties
 

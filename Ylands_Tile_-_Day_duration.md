@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Day duration](index "Ylands Tile - Day duration"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Day Duration
 
-[![YlandsTile-161-get.png](/wikidata/images/e/e4/YlandsTile-161-get.png)](offline_stub)
+[![YlandsTile-161-get.png](_wikidata_images_e_e4_YlandsTile-161-get.png)](offline_stub)
 
-[![YlandsTile-161-set.png](/wikidata/images/3/3f/YlandsTile-161-set.png)](offline_stub)
+[![YlandsTile-161-set.png](_wikidata_images_3_3f_YlandsTile-161-set.png)](offline_stub)
 
 ```
 static get dayDuration(): number;

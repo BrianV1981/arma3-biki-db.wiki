@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Mount Entity Event](index "Ylands Tile - On Mount Entity Event"))
 
 -obsolete-

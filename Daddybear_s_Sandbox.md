@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Daddybear](offline_stub "User:Daddybear")(Redirected from [Daddybear's Sandbox](index "Daddybear's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

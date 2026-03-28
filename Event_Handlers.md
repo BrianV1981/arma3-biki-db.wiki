@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Event Handlers](index "Event Handlers"))
 
 Event handlers are available for various game entities such as [groups](Group "Group"), [displays](Display "Display"), [controls](Control "Control"), [objects](Object "Object") and the mission itself. See [Command Group: Event Handlers](offline_stub "Category:Command Group: Event Handlers") for all related commands.

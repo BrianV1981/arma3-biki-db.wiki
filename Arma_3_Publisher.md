@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Publisher](index "Arma 3 Publisher"))  
 
 Categories: [Arma 3: Official Tools Manual](offline_stub "Category:Arma 3: Official Tools Manual")[Introduced with Arma 3 version 1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
 
-[![Arma3PublisherIcon.png](/wikidata/images/thumb/c/c7/Arma3PublisherIcon.png/128px-Arma3PublisherIcon.png)](offline_stub)
+[![Arma3PublisherIcon.png](_wikidata_images_thumb_c_c7_Arma3PublisherIcon.png_128px-Arma3PublisherIcon.png)](offline_stub)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
 
-The purpose of this tools is to publish and manage items in the [Steam Workshop](Addons#Steam_Workshop "Addons"). It allows you to upload your mods and change the information that is displayed on their Steam Workshop page.
+The purpose of this tools is to publish and manage items in the [Steam Workshop](Addons#steam-workshop-addons). It allows you to upload your mods and change the information that is displayed on their Steam Workshop page.
 Published mods (and other items) can be then subscribed by other players and loaded to the game by [Arma 3: Launcher](Arma_3__Launcher "Arma 3: Launcher").
 
 The official Publisher was launched July 14, 2014 with the Bootcamp update 1.24. <http://arma3.com/news/bohemia-interactive-deploys-arma-3-bootcamp-update>.
@@ -35,11 +33,11 @@ Following requirements must be met in order to publish the mod:
 * addons folder has to contain the PBO files;
 * all signatures need to be in the same folder as their respective PBOs.
 
-Publishing a mod with PBO files outside of addons folder (such as an presence of Optional folder) will produce a warning, because swapping of files in mods acquired through Steam client is not recommended. [[1]](#cite_note-1)
+Publishing a mod with PBO files outside of addons folder (such as an presence of Optional folder) will produce a warning, because swapping of files in mods acquired through Steam client is not recommended. [[1]](#cite-note-1)
 
 ## User Interface
 
-[![Arma3Publisher.PNG](/wikidata/images/thumb/9/95/Arma3Publisher.PNG/500px-Arma3Publisher.PNG)](offline_stub)
+[![Arma3Publisher.PNG](_wikidata_images_thumb_9_95_Arma3Publisher.PNG_500px-Arma3Publisher.PNG)](offline_stub)
 
 ### Published items list
 
@@ -173,7 +171,7 @@ Click this button to publish or update your item with the provided files and/or 
 Publishing handles all the data to the Steam Client and displays the progress window.
 You can track the progress bar, but be aware that there are several steps like compressing and extracting that are handled by the Steam back-end and not communicated over the API - this means the publishing can take longer even on a solid connection.
 
-[![Arma3PublisherOptions.PNG](/wikidata/images/thumb/2/26/Arma3PublisherOptions.PNG/300px-Arma3PublisherOptions.PNG)](offline_stub)
+[![Arma3PublisherOptions.PNG](_wikidata_images_thumb_2_26_Arma3PublisherOptions.PNG_300px-Arma3PublisherOptions.PNG)](offline_stub)
 
 ### Options
 
@@ -218,7 +216,7 @@ You can track the progress bar, but be aware that there are several steps like c
 Publisher logs can be found in *steamapps\common\Arma 3 Tools\Logs*  
 When something goes wrong (in several attempts, because Steam can have a bad moment sometimes :) ), please, create an issue on the [feedback tracker](http://feedback.arma3.com) in *Tools* category and include these logs.
 
-1. [↑](#cite_ref-1) Steam is managing the downloaded files and keeps them synchronized with data uploaded to Workshop. If the users move the files, Steam will revert these changes with next update making the behavior of the mod unpredictable. Also historically this kind of manipulation has broken the Steam and forced re-download of the entire mod.
+1. [↑](#cite-ref-1) Steam is managing the downloaded files and keeps them synchronized with data uploaded to Workshop. If the users move the files, Steam will revert these changes with next update making the behavior of the mod unpredictable. Also historically this kind of manipulation has broken the Steam and forced re-download of the entire mod.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Publisher&oldid=363309>"
 

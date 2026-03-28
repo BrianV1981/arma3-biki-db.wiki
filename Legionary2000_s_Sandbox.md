@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Legionary2000](offline_stub "User:Legionary2000")(Redirected from [Legionary2000's Sandbox](index "Legionary2000's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

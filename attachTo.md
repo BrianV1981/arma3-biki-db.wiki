@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -33,10 +31,10 @@ Syntax:
 Parameters:
 :   object1: [Object](Object "Object") - object to attach
 :   object2: [Object](Object "Object") or [Group](Group "Group") - object to attach to; if a group is provided, its [leader](leader "leader") is used
-:   offset: [PositionRelative](Position#PositionRelative "Position") - (Optional) the position relative to *object2*'s position
+:   offset: [PositionRelative](Position#positionrelative-position) - (Optional) the position relative to *object2*'s position
 :   memPoint: [String](String "String") - (Optional) see [Selection Translations](ArmA__Armed_Assault__Selection_Translations "ArmA: Armed Assault: Selection Translations") for czech selections names
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 :   followBoneRotation: [Boolean](Boolean "Boolean") - (Optional) follows the memory point's rotation (if attached to one)
 
 Return Value:
@@ -58,7 +56,7 @@ Example 3:
 Example 4:
 :   To set orientation of attached object use [setVectorDirAndUp](setVectorDirAndUp "setVectorDirAndUp") command:  
 
-    [![Sbomber.jpg](/wikidata/images/thumb/c/c6/Sbomber.jpg/300px-Sbomber.jpg)](offline_stub)
+    [![Sbomber.jpg](_wikidata_images_thumb_c_c6_Sbomber.jpg_300px-Sbomber.jpg)](offline_stub)
 
     _expl1 [=](a___b) "DemoCharge_Remote_Ammo" <createVehicle> <position> <player>;
     _expl1 attachTo [<player>, [-0.1, 0.1, 0.15], "Pelvis"];
@@ -71,7 +69,7 @@ Example 4:
     _expl3 <setVectorDirAndUp> [[0.5, -0.5, 0], [0.5, 0.5, 0]];
 
 Example 5:
-:   [![arma3 attachTo-example-worker-drill-and-radio.png](/wikidata/images/thumb/b/b3/arma3_attachTo-example-worker-drill-and-radio.png/168px-arma3_attachTo-example-worker-drill-and-radio.png)](offline_stub)
+:   [![arma3 attachTo-example-worker-drill-and-radio.png](_wikidata_images_thumb_b_b3_arma3_attachTo-example-worker-drill-and-radio.png_168px-arma3_attachTo-example-worker-drill-and-radio.png)](offline_stub)
 
     _drill attachTo [_worker, [0.0595885,-0.00950365,-0.13495], "RightForeArmRoll", <true>];
     _drill <setVectorDirAndUp> [[0.536966,-0.00438141,-0.843605],[0.345872,0.913231,0.215406]];
@@ -114,7 +112,7 @@ See also:
 
 [ffur2007slx2_5](offline_stub "User:Ffur2007slx2 5") - [c](offline_stub "Special:Contributions/ffur2007slx2 5")
 :   Posted on Jun 01, 2014 - 23:00 (UTC)
-:   [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.20") [1.20](offline_stub "Category:Introduced with Arma 3 version 1.20")
+:   [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.20") [1.20](offline_stub "Category:Introduced with Arma 3 version 1.20")
 
     attachTo overwrites [setVectorDirAndUp](setVectorDirAndUp "setVectorDirAndUp") if attached obj was changed to attach another one.
 

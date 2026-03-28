@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 | Arma 3 Assets | |
@@ -92,7 +90,7 @@ Categories: [Arma 3: Assets](offline_stub "Category:Arma 3: Assets")[Arma 3: Edi
 | [arma3-icon h wirelessearpiece ca.png](offline_stub) | **G_WirelessEarpiece_F** | *Wireless Earpiece* | [orange icon ca.png](offline_stub) |
 | [arma3-icon g aviators ca.png](offline_stub) | **None** | *None* |  |
 
-Generated in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 14:35, 10 August 2024 (CEST)
+Generated in [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.17") [2.17](offline_stub "Category:Introduced with Arma 3 version 2.17 (page does not exist)") by [R3vo](offline_stub "User:R3vo") ([talk](User_talk_R3vo "User talk:R3vo")) 14:35, 10 August 2024 (CEST)
 
 | Arma 3 Assets | |
 | --- | --- |

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Particle System](offline_stub "Category:Particle System")
 
 The list of config parameters used for calling of particle effects. For more information, see [Arma 3: Particle Effects](Arma_3__Particle_Effects "Arma 3: Particle Effects").
@@ -8,7 +6,7 @@ The list of config parameters used for calling of particle effects. For more inf
 
 ### - (Hit)
 
-* Description: Effect for hit of specified material. Whatever name of parameter is working. Name of parametr must be used in [bisurf's](RVMAT_basics#Physical_properties "RVMAT basics") parameter *impact*.
+* Description: Effect for hit of specified material. Whatever name of parameter is working. Name of parametr must be used in [bisurf's](RVMAT_basics#physical-properties-rvmat-basics) parameter *impact*.
 * Path: configFile >> CfgAmmo >> *Ammo_class* >> HitEffects
 * Type of emitter: constant emitter
 * Variables:

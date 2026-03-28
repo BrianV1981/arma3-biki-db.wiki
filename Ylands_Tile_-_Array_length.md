@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array length](index "Ylands Tile - Array length"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

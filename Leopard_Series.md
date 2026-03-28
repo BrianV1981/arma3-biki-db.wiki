@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Addons](offline_stub "Category:Operation Flashpoint: Addons")
 
 | **Leopard Series** | |

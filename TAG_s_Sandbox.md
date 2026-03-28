@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [TAG](offline_stub "User:TAG")(Redirected from [TAG's Sandbox](index "TAG's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2OA: Patches & Updates](Category_Arma_2OA__Patches___Updates "Category:Arma 2OA: Patches & Updates")
 
 ### ARMA 2: Combined Operations / Operation Arrowhead / Reinforcements Update 1.63

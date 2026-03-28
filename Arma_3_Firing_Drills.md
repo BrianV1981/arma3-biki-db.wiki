@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Firing Drills](index "Arma 3 Firing Drills"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
@@ -44,7 +42,7 @@ See also:
 4. Insert a NPC *Range Master* character of type *B_RangeMaster_F* named BIS_rangeOfficer *(Fixed system name / place in a separate group)*
 5. Insert a *Firing Drill* module (*ModuleFiringDrill_F*).
 
-   [![](/wikidata/images/thumb/7/76/arma3_fd_cp_start.jpg/250px-arma3_fd_cp_start.jpg)](offline_stub)
+   [![](_wikidata_images_thumb_7_76_arma3_fd_cp_start.jpg_250px-arma3_fd_cp_start.jpg)](offline_stub)
 
    Start CP setup
 6. Insert an ellipse trigger with default properties named f.e. BIS_FD_COF *(Referenced later)*
@@ -52,7 +50,7 @@ See also:
 7. For each CP (including start and finish), insert a trigger with default properties named f.e. BIS_FD_CP1 *(Referenced later)*
    1. Re-size the trigger to meet your CP activation expectations.
 
-      [![](/wikidata/images/thumb/7/7b/arma3_fd_cp_finish.jpg/250px-arma3_fd_cp_finish.jpg)](offline_stub)
+      [![](_wikidata_images_thumb_7_7b_arma3_fd_cp_finish.jpg_250px-arma3_fd_cp_finish.jpg)](offline_stub)
 
       Finish CP setup
    2. For each optional shooting box within the CP, insert a trigger with default properties named f.e. BIS_FD_CP2_Box *(Referenced later)*
@@ -68,7 +66,7 @@ See also:
 9. Copy and paste the first rule target and name it BIS_FD_ruleSelector2 *(Referenced later)*
    1. Position it near the first rule target, typically right from it.
 
-      [![](/wikidata/images/thumb/9/93/arma3_fd_cp.jpg/250px-arma3_fd_cp.jpg)](offline_stub)
+      [![](_wikidata_images_thumb_9_93_arma3_fd_cp.jpg_250px-arma3_fd_cp.jpg)](offline_stub)
 
       CP setup with some targets and a shooting box
    2. In the target's *Texture #0* field, enter: A3\modules_f_beta\data\FiringDrills\competitive_red_ca *(Other colors have corresponding textures - see below)*
@@ -472,13 +470,13 @@ These are the vanilla target type profiles you can reference in your drill's *Cf
 | [arma3 fd target popup acc1.jpg](offline_stub) | **PopUp_Acc1** | The same targets, but with the accuracy zones | Simulation on / damage on / *NoPop* variant |
 | [arma3 fd target popup zom acc1.jpg](offline_stub) | **PopUp_Zom_Acc1** | Zombie-variant of the target with accuracy zones | Simulation on / damage on / *NoPop* variant |
 | [arma3 fd target popup acc2.jpg](offline_stub) | **PopUp_Acc2** | The same targets, but with the bull's eye paper | Simulation on / damage on / *NoPop* variant |
-| [arma3 fd target swivel.jpg](offline_stub) | **Swivel** | Swivel variants of the pop-up targets | * Simulation on / damage on / *NoPop* variant * Use [this](Magic_Variables#this_2) <setVariable> ["BIS_angleMin", 90]; or [this](Magic_Variables#this_2) <setVariable> ["BIS_angleMax", 120]; to change the rotation range |
+| [arma3 fd target swivel.jpg](offline_stub) | **Swivel** | Swivel variants of the pop-up targets | * Simulation on / damage on / *NoPop* variant * Use [this](Magic_Variables#this-2) <setVariable> ["BIS_angleMin", 90]; or [this](Magic_Variables#this-2) <setVariable> ["BIS_angleMax", 120]; to change the rotation range |
 | [arma3 fd target popup oval.jpg](offline_stub) | **PopUp_Oval** | Simple round metal plate pop-up targets | * Simulation on / damage on / *NoPop* variant * A3\Modules_F_Beta\data\FiringDrills\target_oval_ca as *Texture #0* to mark it as yellow target |
 | [arma3 fd target duel.jpg](offline_stub) | **Duel** | Dueling tree target (this one effectively requires setting up *hitCondition* and other event scripts to work well) | Simulation on / damage on / *NoPop* variant |
-| [arma3 fd target skeet.jpg](offline_stub) | **Skeet** | Clay skeets | Simulation off (also set [this](Magic_Variables#this_2) <setVariable> ["BIS_DynO_simulation", <false>]; for legacy reasons) / damage on / *NoPop* variant |
+| [arma3 fd target skeet.jpg](offline_stub) | **Skeet** | Clay skeets | Simulation off (also set [this](Magic_Variables#this-2) <setVariable> ["BIS_DynO_simulation", <false>]; for legacy reasons) / damage on / *NoPop* variant |
 | [arma3 fd target metal pole skeet.jpg](offline_stub) | **Metal_Pole_Skeet** | Metal poles with a clay skeet mounted to them | Simulation on / damage on / *NoPop* variant |
 | [arma3 fd target steel plate.jpg](offline_stub) | **Steel_Plate** | The simplest of standing steel plates | Simulation on / damage off |
-| [arma3 fd target balloon.jpg](offline_stub) | **Balloon** | * Simulation off (also via code above) / damage on / *NoPop* variant without *Land_* * Often used above the ground, so use [this](Magic_Variables#this_2) <setVariable> ["BIS_DynO_ASL", <true>]; to support that |
+| [arma3 fd target balloon.jpg](offline_stub) | **Balloon** | * Simulation off (also via code above) / damage on / *NoPop* variant without *Land_* * Often used above the ground, so use [this](Magic_Variables#this-2) <setVariable> ["BIS_DynO_ASL", <true>]; to support that |
 | [arma3 fd target orange.jpg](offline_stub) | **Orange** | Fruit (often used as optional bonus) | Simulation off (also via code above) / damage on / *NoPop* variant |
 | [arma3 fd target pumpkin.jpg](offline_stub) | **Pumpkin** | Fruit (often used as optional bonus) | Simulation off (also via code above) / damage on / *NoPop* variant |
 | [arma3 fd target aftershave.jpg](offline_stub) | **Aftershave** | "Arma" Eau de Combat (often used as optional bonus) | Simulation off (also via code above) / damage on / *NoPop* variant |
@@ -597,15 +595,15 @@ These colors are used for: object recoloring, HUD, frangible target hit VFX, map
   + Target (most configuration parameters are also stored as similarly named variables, f.e. *"optional"*)
     - *"state"*: 0 - spawned / 1 - will trigger / 2 - triggered / 3 - hit / 4 - missed
     - *"targets"*: array of all CP target object references
-* In order to make targets that are not positioned on the ground work well (especially after drill resets), you will need to execute on them: [this](Magic_Variables#this_2) <setVariable> ["BIS_DynO_ASL", <true>]
+* In order to make targets that are not positioned on the ground work well (especially after drill resets), you will need to execute on them: [this](Magic_Variables#this-2) <setVariable> ["BIS_DynO_ASL", <true>]
 * While designing a drill, you may wish to use function *BIS_fnc_moduleFDAutoTraining*, which let's you quickly go to a specific CP.
   + [5, <true>] <spawn> BIS_fnc_moduleFDAutoTraining *(Skip instantly to CP with index 5 (using false will teleport between CPs until reaching the specified one))*
 
-[![](/wikidata/images/thumb/5/5f/arma3_fd_target_no-shoot.jpg/150px-arma3_fd_target_no-shoot.jpg)](offline_stub)
+[![](_wikidata_images_thumb_5_5f_arma3_fd_target_no-shoot.jpg_150px-arma3_fd_target_no-shoot.jpg)](offline_stub)
 
 Typical no-shoot target
 
-* Vanilla no-shoot targets are using the *Simple Target* (*Target_F*) with init: [this](Magic_Variables#this_2) <setObjectTexture> [0, ""]; [this](Magic_Variables#this_2) <setObjectTexture> [1, "#(argb,8,8,3)color(0.4,0.0,0.5,1.0,co)"];
+* Vanilla no-shoot targets are using the *Simple Target* (*Target_F*) with init: [this](Magic_Variables#this-2) <setObjectTexture> [0, ""]; [this](Magic_Variables#this-2) <setObjectTexture> [1, "#(argb,8,8,3)color(0.4,0.0,0.5,1.0,co)"];
 * Balancing a drill can be quite hard, since there is a broad range of skills in the playerbase.
   + You should set appropriate medal times.
   + It's recommended to start harder / more difficult, rather than too easy. It's better to nerf later than to go the other way (since you cannot easily undo recorded times).

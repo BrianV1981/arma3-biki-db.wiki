@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set post process saturation](index "Ylands Tile - Get-set post process saturation"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Saturation
 
-[![YlandsTile-782-get.png](/wikidata/images/f/f6/YlandsTile-782-get.png)](offline_stub)
+[![YlandsTile-782-get.png](_wikidata_images_f_f6_YlandsTile-782-get.png)](offline_stub)
 
-[![YlandsTile-782-set.png](/wikidata/images/d/d3/YlandsTile-782-set.png)](offline_stub)
+[![YlandsTile-782-set.png](_wikidata_images_d_d3_YlandsTile-782-set.png)](offline_stub)
 
 ```
 get saturation(): number;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Mars](offline_stub "Category:Take On Mars")
 
 The TKOM editor allows you to create objects on at all locations for scenarios. It's tools are for vehicles, dynamic and static objects, triggers, science targets, and events.

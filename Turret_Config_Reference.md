@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
 Operation Flashpoint used an optional turret class for some, few, models.
@@ -112,7 +110,7 @@ So at best, they are *generally* not required to be stated, and at worst, using 
 
 #### animationSourceBody = "mainTurret"
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 **controller** source name for use with this turret's body in the cfgModels class.
 
 ```
@@ -136,66 +134,66 @@ class CfgModels
 
 #### animationSourceGun = "mainGun"
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 Creates a new animation source for use with this turret's gun in the cfgModels class.
 
 #### animationSourceHatch = "hatchGunner"
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 Creates a new animation source for use with this turret's gunner hatch in the cfgModels class.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### animationSourceElevation = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 Creates a new animation source to be used for raising/lowering the turret.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### animationSourceCamElev = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 Creates animation for camera movement which is independent from the main cannon (see artillery guns)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### animationSourceStickX = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 Creates animation transferring controller input in X axis. Useful for i.e. joystick in turrets
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### animationSourceStickY = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 Creates animation transferring controller input in Y axis. Useful for i.e. joystick in turrets
 
 ### B
 
 #### body = "mainTurret"
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 This defines the animation to be used for the horizontally moving selection of the turret and must be a model.cfg's **animation classname**.
-The name of the source for the animation is defined via [animationSourceBody](Turret_Config_Reference#animationSourceBody.3D_.22mainTurret.22 "Turret Config Reference").
+The name of the source for the animation is defined via [animationSourceBody](Turret_Config_Reference#animationsourcebody3d-22mainturret22-turret-config-reference).
 
 ### C
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### cameraDir = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 unknown. used in conjunction with artillery turrets with detached camera elevation from gun elevation
 
 #### canHideGunner = true
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 #### castGunnerShadow = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 #### class GunFire: WeaponFireGun{}
 
@@ -270,7 +268,7 @@ class ViewOptics
 
 #### commanding = 1
 
-[Integer](TokenNameValueTypes#Integer "TokenNameValueTypes")  
+[Integer](TokenNameValueTypes#integer-tokennamevaluetypes)  
 The commanding number defines who is in command of the vehicle. The turret with the highest number will be the vehicles commander.
 If he dies, the crew of the turret with the nearest smaller number will take over command, etc.
 
@@ -278,7 +276,7 @@ If he dies, the crew of the turret with the nearest smaller number will take ove
 
 #### dontCreateAI = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 Do not create AI in this turret
 
@@ -286,40 +284,40 @@ Do not create AI in this turret
 
 #### elevationMode = 3
 
-[Integer](TokenNameValueTypes#Integer "TokenNameValueTypes").
+[Integer](TokenNameValueTypes#integer-tokennamevaluetypes).
 
 0 - Default, manual elevation by mouse  
 1 - Manual elevation by elevUp/Down actions (Page Up/Page Down with default keybinds)  
 2 - Auto elevation to the aimed position  
-3 - [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") Switchable between manual elevation (1) and auto elevation (2) - with elevationMode = 3 the gun barrel is elevated via the page-up and page-down keys
+3 - [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") Switchable between manual elevation (1) and auto elevation (2) - with elevationMode = 3 the gun barrel is elevated via the page-up and page-down keys
 
 #### ejectDeadGunner = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 If true, the gunner's body will be ejected when killed.
 
 #### elevationAnimSourceSpeed = 1.0f
 
 [Float](TokenNameValueTypes "TokenNameValueTypes")  
-Speed of rising/lowering turret. See [animationSourceElevation](#animationSourceElevation_.3D_.22.22)
+Speed of rising/lowering turret. See [animationSourceElevation](#animationsourceelevation-3d-2222)
 
 ### F
 
 #### forceHideGunner = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 If true, the gunner will not be able to turn out.
 
 ### G
 
 #### gun = "mainGun"
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
-This defines the animation to be used for the verticaly moving selection of the turret and must be a model.cfg's **animation classname**. The name of the source for the animation is defined via [animationSourceGun](Turret_Config_Reference#animationSourceGun.3D_.22mainGun.22 "Turret Config Reference").
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
+This defines the animation to be used for the verticaly moving selection of the turret and must be a model.cfg's **animation classname**. The name of the source for the animation is defined via [animationSourceGun](Turret_Config_Reference#animationsourcegun3d-22maingun22-turret-config-reference).
 
 #### gunAxis = ""
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
 **Description:** Axis selectionname in MemoryLOD (for the gun axis, ie mouse up and down input).
 
 ```
@@ -328,7 +326,7 @@ gunAxis = "OsaHlavne";
 
 #### gunBeg = ""
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
 The name of the barrel's front point in the model.
 
 ```
@@ -337,7 +335,7 @@ example: gunBeg = "usti hlavne";
 
 #### gunEnd = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes") The name of the barrel's rear point in the model.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes) The name of the barrel's rear point in the model.
 
 ```
 example: gunEnd = "konec hlavne";
@@ -345,65 +343,65 @@ example: gunEnd = "konec hlavne";
 
 #### gunnerAction = ""
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes") The name of the animation the gunner is using while turned out.
+[String](TokenNameValueTypes#string-tokennamevaluetypes) The name of the animation the gunner is using while turned out.
 
 #### gunnerCompartments = "Compartment1"
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
 Only units sharing a compartment can switch seats.
 
 #### gunnerFireAlsoInInternalCamera = true
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 #### gunnerForceOptics = true
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 Forces the gunner to use optics while turned in.
 
 #### gunnerGetInAction = ""
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
 Name of animation used for Get In action
 
 #### gunnerGetOutAction = ""
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
 Name of animation used for Get Out action
 
 #### gunnerInAction = ""
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
 The name of the animation the gunner is using while turned in.
 
 #### gunnerName = "Gunner"
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
 Allows to use a custom string for the name of the turret.
 
 **example** gunnerName = "Rear Gunner";
 
 #### gunnerNotSpawned = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 Used in Arma 3 vanilla for Copilot turrets. Difference between gunnerNotSpawned and dontCreateAI is unknown.
 
 // Parameter doesn't exist in engine
 
 #### gunnerOpticsColor[] = { 0, 0, 0, 1 }
 
-[Array](TokenNameValueTypes#Array "TokenNameValueTypes")
+[Array](TokenNameValueTypes#array-tokennamevaluetypes)
 
 #### gunnerOpticsEffect[] = {}
 
-[Array](TokenNameValueTypes#Array "TokenNameValueTypes")  
+[Array](TokenNameValueTypes#array-tokennamevaluetypes)  
 Defines the Effects used for the optical view when turned in. Effects correspond to classes defined in CfgOpticsEffect.
 
 **example** gunnerOpticsEffect[] = { "TankGunnerOptics1", "OpticsCHAbera1" };
 
 #### gunnerOpticsModel = ""
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
 The optics model used when gunner is not turned out.
 
 ```
@@ -412,24 +410,24 @@ example: gunnerOpticsModel = "\ca\Tracked\optika_tank_gunner";
 
 #### gunnerOutFireAlsoInInternalCamera = true
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 #### gunnerOutForceOptics = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 Forces the gunner to use optics while turned out.
 
 #### gunnerOutOpticsColor[] = { 0, 0, 0, 1 }
 
-[Array](TokenNameValueTypes#Array "TokenNameValueTypes")
+[Array](TokenNameValueTypes#array-tokennamevaluetypes)
 
 #### gunnerOutOpticsEffect[] = {}
 
-[Array](TokenNameValueTypes#Array "TokenNameValueTypes")
+[Array](TokenNameValueTypes#array-tokennamevaluetypes)
 
 #### gunnerOutOpticsModel = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 **Description:** The optics model used when gunner is turned out.
 
 ```
@@ -438,13 +436,13 @@ gunnerOutOpticsModel = "\ca\Weapons\optika_empty";
 
 #### gunnerOutOpticsShowCursor = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 #### gunnerType = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 **Description:** The soldier class that is the default crew for this turret. Overwrites the class defined in the CfgVehicles's crew = ""; token
 
 ```
@@ -453,46 +451,46 @@ gunnerType = "O_Soldier_F";
 
 #### gunnerLeftHandAnimName = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 **Description:** Defines bone for IK animations for gunner left hand
 
 #### gunnerRightHandAnimName = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 **Description:** Defines bone for IK animations for gunner right hand
 
 #### gunnerUsesPilotView = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 The gunner will use the View LOD - Pilot if true.
 
 ### H
 
 #### hasGunner = true
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 When false, AI and players can't enter the turret from the outside. Players can switch to the turret from inside the vehicle however (if there is an enterable position with the same Compartment).
 
 #### hideWeaponsGunner = true
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 If true, the gunners weapons (his rifle) will not be displayed.
 
 ### I
 
 #### InGunnerMayFire = true
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 If true, the gunner will be able to fire the turrets weapons while inside the vehicle.
 
 #### initElev = 0
 
-[Degrees](TokenNameValueTypes#Degrees "TokenNameValueTypes")  
+[Degrees](TokenNameValueTypes#degrees-tokennamevaluetypes)  
 The initial elevation of the gun.
 
 #### initTurn = 0
 
-[Degrees](TokenNameValueTypes#Degrees "TokenNameValueTypes")  
+[Degrees](TokenNameValueTypes#degrees-tokennamevaluetypes)  
 The initial turn of the turret.
 
 #### isCopilot = 0
@@ -505,17 +503,17 @@ Value 1 gives a working turret but only accessible from the inside while 2 enabl
 
 #### lockWhenDriverOut = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 If true, the turret can not be moved while the driver is turned out.
 
 #### lockWhenVehicleSpeed = -1
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")  
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)  
 Vehicle speed (in meter per second) at which point the turret will automatically return to a neutral pose (does not match up with "initElev" or "initTurn"). Value of -1 means it will never lock.
 
 #### LODTurnedIn = -1
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")  
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)  
 Defines the LOD that is to be used when the Gunner is turned in.
 Value = -1 seems to default to the standard LOD (for Turret's that is Gunnerview).
 Note that LODTurnedIn = VIEW_GUNNER; or similar is not valid - unless you use a #define (see Arma 3 Samples to see how defines work).
@@ -526,12 +524,12 @@ The View_Commander LOD is the default for turrets that have "primaryObserver = 1
 
 #### LODTurnedOut = -1
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")  
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)  
 Defines the LOD that is to be used when the Gunner is turned out. The same rules as with LODTurnedIn apply.
 
 #### LODOpticsIn = -1
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")  
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)  
 Defines the LOD that is to be used when the Gunner is turned in and in optics mode.
 Value = -1 or 0 default to the standard LOD (for Turret's that is Gunnerview).
 Note that LODTurnedIn = VIEW_GUNNER; or similar is not valid - unless you use a #define (see Arma 3 Samples to see how defines work).
@@ -542,14 +540,14 @@ The View_Commander LOD is the default for turrets that have "primaryObserver = 1
 
 #### LODOpticsOut = -1
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")  
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)  
 Defines the LOD that is to be used when the Gunner is turned out & optics in. The same rules as with LODOpticsIn apply.
 
 ### M
 
 #### magazines[] = {}
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")  
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)  
 An array made of all magazines this turret is equipped with.
 
 ```
@@ -558,11 +556,11 @@ example magazines[] = { "BigGunMagazine", "SmallGunMagazine" };
 
 #### maxElev = 20
 
-[Degrees](TokenNameValueTypes#Degrees "TokenNameValueTypes") The maximum elevation of the gun.
+[Degrees](TokenNameValueTypes#degrees-tokennamevaluetypes) The maximum elevation of the gun.
 
 #### maxHorizontalRotSpeed = 1.2
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes")  
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes)  
 The maximum horizontal speed of the turret.
 
 maxHorizontalRotSpeed = "((360/X)/45)";
@@ -571,15 +569,15 @@ X = time in seconds to turn 360°
 
 #### maxTurn = 360
 
-[Degrees](TokenNameValueTypes#Degrees "TokenNameValueTypes") The maximum turn of the turret, unit is deegres.
+[Degrees](TokenNameValueTypes#degrees-tokennamevaluetypes) The maximum turn of the turret, unit is deegres.
 
 #### maxVerticalRotSpeed = 1.2
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes") The maximum vertical speed of the turret, unit unknown. Bigger value - bigger rotation speed
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes) The maximum vertical speed of the turret, unit unknown. Bigger value - bigger rotation speed
 
 #### memoryPointsGetInGunner = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes") The name of the get in-point selection for this turret, located in the Memory-LOD of the model.
+[String](TokenNameValueTypes#strings-tokennamevaluetypes) The name of the get in-point selection for this turret, located in the Memory-LOD of the model.
 
 ```
 example: memoryPointsGetInGunner = "pos gunner";
@@ -587,7 +585,7 @@ example: memoryPointsGetInGunner = "pos gunner";
 
 #### memoryPointsGetInGunnerDir = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 The name of the dir-point selection for this turret, located in the Memory-LOD of the model. It is used to make the gunner face a special direction while entering the vehicle.
 
 ```
@@ -596,7 +594,7 @@ memoryPointsGetInGunnerDir = "pos gunner dir";
 
 #### memoryPointGun = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 The point in the model where the MG fire of this turret will come from.
 
 ```
@@ -605,7 +603,7 @@ memoryPointGun = "machineGun";
 
 #### memoryPointGunnerOptics = ""
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
 The point in the model that defines gunner view point.
 
 ```
@@ -614,41 +612,41 @@ example: memoryPointGunnerOptics = "gunnerview";
 
 #### memoryPointGunnerOutOptics = ""
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")
+[String](TokenNameValueTypes#string-tokennamevaluetypes)
 
 #### minElev = -4
 
-[Degrees](TokenNameValueTypes#Degrees "TokenNameValueTypes")  
+[Degrees](TokenNameValueTypes#degrees-tokennamevaluetypes)  
 The minimal elevation of the gun.
 
 #### minTurn = -360
 
-[Degrees](TokenNameValueTypes#Degrees "TokenNameValueTypes")  
+[Degrees](TokenNameValueTypes#degrees-tokennamevaluetypes)  
 The minimal turn of the turret, unit is degrees.
 
 #### minCamElev = -90
 
-[Degrees](TokenNameValueTypes#Degrees "TokenNameValueTypes")  
-The minimal elevation of the camera, unit is degrees. Used together with [elevationMode](Turret_Config_Reference#elevationMode_.3D_3 "Turret Config Reference") on artillery vehicles
+[Degrees](TokenNameValueTypes#degrees-tokennamevaluetypes)  
+The minimal elevation of the camera, unit is degrees. Used together with [elevationMode](Turret_Config_Reference#elevationmode-3d-3-turret-config-reference) on artillery vehicles
 
 #### maxCamElev = 90
 
-[Degrees](TokenNameValueTypes#Degrees "TokenNameValueTypes")  
-The maximum elevation of the camera, unit is degrees. Used together with [elevationMode](Turret_Config_Reference#elevationMode_.3D_3 "Turret Config Reference") on artillery vehicles
+[Degrees](TokenNameValueTypes#degrees-tokennamevaluetypes)  
+The maximum elevation of the camera, unit is degrees. Used together with [elevationMode](Turret_Config_Reference#elevationmode-3d-3-turret-config-reference) on artillery vehicles
 
 #### missileBeg = "spice rakety"
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### missileEnd = "konec rakety"
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ### O
 
 #### outGunnerMayFire = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 If true, the gunner will be able to fire and move(!) the turret while turned out.
 
 ### P
@@ -659,7 +657,7 @@ Unknown: ??
 
 #### primaryGunner = true
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 True if this turret is used by the primary gunner, false else.
 
 ⚠
@@ -669,33 +667,33 @@ Using [addMagazine](addMagazine "addMagazine") will add to the primaryGunner wea
 
 #### primaryObserver = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 True if this turret is used by the primary observer (e.g. tank commander), false else.
 
 #### proxyType = "CPGunner"
 
-[String](TokenNameValueTypes#String "TokenNameValueTypes")  
+[String](TokenNameValueTypes#string-tokennamevaluetypes)  
 The proxy type of the turrets gunner, this may be CPGunner or CPCommander. The proxies have to be named according to this setting, so either "proxy:Gunner.XX" or "proxy:Commander.XX".
 
 #### proxyIndex = 1
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")  
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)  
 The proxy index of the turrets gunner. If your proxyType is "CPGunner" and proxyIndex = 1, the proxyname must be "proxy:Gunner.01", etc.
 
 #### playerPosition = 1
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")  
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes)  
 Player position, used for sound controller "playerPos" - see [Arma 3: Sound: SoundControllers](Arma_3__Sound__SoundControllers "Arma 3: Sound: SoundControllers")
 
 ### S
 
 #### selectionFireAnim = ""
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### showgunneroptics
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 **Description:** ???
 
 ```
@@ -706,17 +704,17 @@ showgunneroptics = true;
 
 #### showAsCargo = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 If true, turret is considered as Cargoposition
 
 #### soundServo[] = {"",0.003162,1.0}
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")  
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes)  
 Sound of the turrets servo, this is played whenever the turret is moving.
 
 #### stabilizedInAxes = 3
 
-[Integer](TokenNameValueTypes#Integer "TokenNameValueTypes")  
+[Integer](TokenNameValueTypes#integer-tokennamevaluetypes)  
 0 - No stabilisation  
 1 - Gun elevation stabilised  
 2 - Turret traverse stabilised  
@@ -735,14 +733,14 @@ Using strings (like "StabilizedInAxisX") requires #defines in config:
 
 #### startEngine = true
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 If true, moving the turret will start the vehicles engine. The engine will stop automatically once the turret stops moving.
 
 ### T
 
 #### turretAxis
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes")  
+[String](TokenNameValueTypes#strings-tokennamevaluetypes)  
 **Description:** Axis selectionname in MemoryLOD (for the turret axis, ie mouse left and right input).
 
 ```
@@ -751,14 +749,14 @@ turretAxis = "OsaVeze";
 
 #### turretFollowFreeLook = 0
 
-[Float](TokenNameValueTypes#Float "TokenNameValueTypes")  
+[Float](TokenNameValueTypes#float-tokennamevaluetypes)  
 If 1, turret is slaved to the gunners viewdirection in freelook. When values is set to 2, it is possible to control turret on weaponless turrets. Value 1 is used in Attack Helicopters for example.
 
 ### U
 
 #### usePip = 0
 
-[Float](TokenNameValueTypes#Float "TokenNameValueTypes")  
+[Float](TokenNameValueTypes#float-tokennamevaluetypes)  
 Gunner head movement will rotate the picture-in-picture (PIP) camera instead of the gunner's head within the vehicle.
 Used for example in the Blackfish gunner turrets and the Hunter RCWS versions.
 Since 1.73.141940 it is possible to use `usePiP = 2`, which is going to make gunner following main turret movement - used i.e. for mortar gunner.
@@ -767,26 +765,26 @@ Since 1.73.141940 it is possible to use `usePiP = 2`, which is going to make gun
 
 #### viewGunnerInExternal = false
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")  
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)  
 View gunner in external.
 
 #### viewGunnerShadow = true
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes")
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes)
 
 #### viewGunnerShadowDiff = 1.0
 
-[Float](TokenNameValueTypes#Float "TokenNameValueTypes")
+[Float](TokenNameValueTypes#float-tokennamevaluetypes)
 
 #### viewGunnerShadowAmb = 1.0
 
-[Float](TokenNameValueTypes#Float "TokenNameValueTypes")
+[Float](TokenNameValueTypes#float-tokennamevaluetypes)
 
 ### W
 
 #### weapons[] = {}
 
-[Array](TokenNameValueTypes#Arrays "TokenNameValueTypes") An array made of all weapons this turret is armed with.
+[Array](TokenNameValueTypes#arrays-tokennamevaluetypes) An array made of all weapons this turret is armed with.
 
 **example**: weapons[] = { "BWMod_L55", "BWMod_MG3_veh" };
 

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Reset time trigger](index "Ylands Tile - Reset time trigger"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Reset(Time trigger)
 
-[![YlandsTile-251.png](/wikidata/images/9/9e/YlandsTile-251.png)](offline_stub)
+[![YlandsTile-251.png](_wikidata_images_9_9e_YlandsTile-251.png)](offline_stub)
 
 ```
 reset(): void;

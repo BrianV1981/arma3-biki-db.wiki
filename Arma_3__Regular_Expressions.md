@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.06") [2.06](offline_stub "Category:Introduced with Arma 3 version 2.06")
 
 A **Regular Expression** (or regex/regexp) is an advanced text search format involving specific codes.
 
@@ -44,7 +42,7 @@ If there are any non-flag characters in the flags they will be ignored and consi
 ⓘ
 
 If no flags are specified, the default flags are set to g and i.
-It is valid to specify / to indicate no flags, first match only, case sensitive - see [Examples](#Examples).
+It is valid to specify / to indicate no flags, first match only, case sensitive - see [Examples](#examples).
 
 | Flag | Name | Description |
 | --- | --- | --- |

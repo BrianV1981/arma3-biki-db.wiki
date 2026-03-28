@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array unshift](index "Ylands Tile - Array unshift"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

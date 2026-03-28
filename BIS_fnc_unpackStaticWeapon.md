@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -11,7 +9,7 @@ Description:
     The weapon crew will unpack carried weapon and start watching given target position.
     Requires three personnel in the team: Team Leader, Gunner and Asst. Gunner.
     This function is MP compatible.  
-    When the weapon is unpacked, the ["StaticWeaponUnpacked"](Arma_3__Scripted_Event_Handlers#Events "Arma 3: Scripted Event Handlers") scripted EH is called.
+    When the weapon is unpacked, the ["StaticWeaponUnpacked"](Arma_3__Scripted_Event_Handlers#events-arma-3-scripted-event-handlers) scripted EH is called.
 
     ⓘ
 

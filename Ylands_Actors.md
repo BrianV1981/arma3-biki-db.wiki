@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Actors](index "Ylands Actors"))  
 
 Category: [Entity Tools](offline_stub "Category:Entity Tools")

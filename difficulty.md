@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.56") [0.56](offline_stub "Category:Introduced with Arma 3 version 0.56")
 
 Hover & click on the images for description
 
@@ -34,7 +32,7 @@ Example 1:
     };
 
 Example 2:
-:   [![](/wikidata/images/thumb/f/f0/Difficulty.jpg/400px-Difficulty.jpg)](offline_stub)
+:   [![](_wikidata_images_thumb_f_f0_Difficulty.jpg_400px-Difficulty.jpg)](offline_stub)
 
     Note: "Insane" is a modded difficulty
 

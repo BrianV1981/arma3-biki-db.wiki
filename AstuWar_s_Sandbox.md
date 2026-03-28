@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [AstuWar](offline_stub "User:AstuWar")(Redirected from [AstuWar's Sandbox](index "AstuWar's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

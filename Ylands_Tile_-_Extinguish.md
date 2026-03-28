@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Extinguish](index "Ylands Tile - Extinguish"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Extinguish(Entity)
 
-[![YlandsTile-38.png](/wikidata/images/6/6e/YlandsTile-38.png)](offline_stub)
+[![YlandsTile-38.png](_wikidata_images_6_6e_YlandsTile-38.png)](offline_stub)
 
 ```
 static extinguish(target: YEntity): void;

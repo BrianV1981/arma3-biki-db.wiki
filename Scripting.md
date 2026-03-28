@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Scripting](index "Scripting"))  
 
 Categories: [To-do](offline_stub "Category:To-do")[Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
@@ -47,7 +45,7 @@ A variable always has a [Data Type](Data_Types "Data Types"). In the example abo
 
 ### Commands and Operators
 
-Two other basic tools of scripting are commands and [Operators](Operators "Operators"). In fact, they are so basic that the examples in the [Variables](#Variables) section above already had to make use of an operator: The equals sign ([=](a___b)) serves as the assignment operator, assigning values to variables. Similarly, symbols such as [+](_), <->, [*](a___b) and [/](a___b) are also operators. Using operators is quite simple:
+Two other basic tools of scripting are commands and [Operators](Operators "Operators"). In fact, they are so basic that the examples in the [Variables](#variables) section above already had to make use of an operator: The equals sign ([=](a___b)) serves as the assignment operator, assigning values to variables. Similarly, symbols such as [+](_), <->, [*](a___b) and [/](a___b) are also operators. Using operators is quite simple:
 
 A [=](a___b) 1.5;
 B [=](a___b) -2 [*](a___b) A;
@@ -225,7 +223,7 @@ See [Community Tools - Code Edition](offline_stub "Category:Community Tools") fo
 
 The [execVM](execVM "execVM") command is used to execute script files.
 
-For instance, myFirstScript.sqf from the [File Locations](#File_Locations) example above can simply be executed like so:
+For instance, myFirstScript.sqf from the [File Locations](#file-locations) example above can simply be executed like so:
 
 <execVM> "scripts\myFirstScript.sqf";
 
@@ -238,7 +236,7 @@ This can be done anywhere: Within another script, from the [Debug Console](Arma_
 **[TODO](offline_stub "Category:To-do"):**
 
 * [Functions](offline_stub "Category:Functions")
-* [Namespaces](Namespace "Namespace"), [Scopes](Variables#Scopes "Variables")
+* [Namespaces](Namespace "Namespace"), [Scopes](Variables#scopes-variables)
 * [Event Handlers](offline_stub "Category:Event Handlers")
 * [HashMaps](HashMap "HashMap")
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Elite: Editing](offline_stub "Category:Operation Flashpoint: Elite: Editing")
 
 ## Changing Player Profile Name

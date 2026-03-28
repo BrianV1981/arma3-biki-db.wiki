@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Armed Assault: EventHandlers List](index "Armed Assault: EventHandlers List"))  
 
 Categories: [Event Handlers](offline_stub "Category:Event Handlers")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")
@@ -157,7 +155,7 @@ Global.
 Triggered when the unit is hit/damaged.
 
 Is *not* always triggered when unit is killed by a hit.  
-Most of the time only the [killed](ArmA__Event_Handlers#Killed "ArmA: Event Handlers") event handler is triggered when a unit dies from a hit.  
+Most of the time only the [killed](ArmA__Event_Handlers#killed-arma-event-handlers) event handler is triggered when a unit dies from a hit.  
 The hit EH will not necessarily fire if only minor damage occurred (e.g. firing a bullet at a tank), even though the damage increased.
 
 Local.

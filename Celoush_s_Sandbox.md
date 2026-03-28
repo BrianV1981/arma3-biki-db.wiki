@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Celoush](offline_stub "User:Celoush")(Redirected from [Celoush's Sandbox](index "Celoush's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

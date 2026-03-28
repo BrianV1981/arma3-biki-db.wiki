@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character role](index "Ylands Tile - Character role"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Players
 
-[![YlandsTile-540-get.png](/wikidata/images/c/c4/YlandsTile-540-get.png)](offline_stub)
+[![YlandsTile-540-get.png](_wikidata_images_c_c4_YlandsTile-540-get.png)](offline_stub)
 
 ```
 get players(): YCharacter[];

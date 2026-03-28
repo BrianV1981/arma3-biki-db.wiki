@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [In Game Server Commands](index "In Game Server Commands"))  
 
 Categories: [Multiplayer Hints and Tips](offline_stub "Category:Multiplayer Hints and Tips")[Operation Flashpoint: Multiplayer](offline_stub "Category:Operation Flashpoint: Multiplayer")[ArmA: Armed Assault: Multiplayer](offline_stub "Category:ArmA: Armed Assault: Multiplayer")[Arma 2: Multiplayer](offline_stub "Category:Arma 2: Multiplayer")[Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
@@ -10,7 +8,7 @@ For Arma Reforger see [Arma Reforger:Server Management](Arma_Reforger_Server_Man
 
 ⚠
 
-It is recommended to use [BattlEye's RCon](BattlEye#RCon "BattlEye") tool to administrate the server.  
+It is recommended to use [BattlEye's RCon](BattlEye#rcon-battleye) tool to administrate the server.  
 
 RCON cannot be affected by in-game script exploits.
 
@@ -45,7 +43,7 @@ The following commands are available to you once you have connected to a server:
 
 | Command | Example | Description |
 | --- | --- | --- |
-| #login   #login *password* | #login   #login adminPW | Log in as the admin. Without password only possible if you are listed as an admin[] in [Arma 3: Server Config File#Server_Options](Arma_3__Server_Config_File#Server_Options "Arma 3: Server Config File") |
+| #login   #login *password* | #login   #login adminPW | Log in as the admin. Without password only possible if you are listed as an admin[] in [Arma 3: Server Config File#Server_Options](Arma_3__Server_Config_File#server-options-arma-3-server-config-file) |
 | #logout |  | Admin log out. |
 | #mission *filename*  #mission *filename* *difficulty* | #mission myDM.intro  #mission myDM.intro Veteran | Select mission with known name and set the difficulty. Difficulty parameter is optional and if not set, current difficulty is kept. |
 | #missions |  | Allows selection of mission on shown list of available missions (all or those inside missionWhiteList[] = {}; within server.cfg).   Note: this will trigger `missionEnd` (so if server.cfg is set with e.g. MissionsToServerRestart or MissionsToShutdown threshold, the server may immediately restart/shutdown) |
@@ -105,7 +103,7 @@ Only works on **dedicated** servers.
 | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version prof") [PROF](offline_stub "Category:Introduced with Arma 3 version prof (page does not exist)") #captureframe |  | The current frame **on the server** is captured and written to a log file in the same directory as the [.rpt file](Crash_Files "Crash Files"). See [diag_captureFrameToFile](diag_captureFrameToFile "diag captureFrameToFile") for more info.   ⓘ  Until 2.20 [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version prof") [PROF](offline_stub "Category:Introduced with Arma 3 version prof (page does not exist)") on client was required to trigger #captureFrame on server. Starting with [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") they can mismatch. You can trigger #captureFrame on a [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version prof") [PROF](offline_stub "Category:Introduced with Arma 3 version prof (page does not exist)") server (always required), coming from a [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version perf") [PERF](offline_stub "Category:Introduced with Arma 3 version perf (page does not exist)") client for example. |
 | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version prof") [PROF](offline_stub "Category:Introduced with Arma 3 version prof (page does not exist)") #captureslowframe *scope, threshold, frameOffset, numberOfSlowFrames to capture* | #captureSlowFrame sLoop 0 0 0   #captureSlowFrame sLoop 0.033 0 1   #captureSlowFrame sLoop 33ms   #captureSlowFrame sLoop 30fps | Captures the current frame **on the server** if it exceeds the set threshold in seconds and get written to a log file in the same directory as the [.rpt file](Crash_Files "Crash Files").  Note: #captureSlowFrame sLoop 0.033 0 1 equals to diag_captureSlowFrame ['sLoop', 0.033]. See [diag_captureSlowFrame](diag_captureSlowFrame "diag captureSlowFrame") for more info. |
 | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version diag") [DIAG](offline_stub "Category:Introduced with Arma 3 version diag") [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version prof") [PROF](offline_stub "Category:Introduced with Arma 3 version prof (page does not exist)") #logEntities |  | Creates a log file containing the list of all game entities in scene. See [logEntities](logEntities "logEntities") for more info. |
-| [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version diag") [DIAG](offline_stub "Category:Introduced with Arma 3 version diag") [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version prof") [PROF](offline_stub "Category:Introduced with Arma 3 version prof (page does not exist)") #logremains |  | Log remains collector entities into a file in the [RPT](arma.RPT "arma.RPT") directory. See also <diag_remainsCollector> -1 and the [#logremains](Multiplayer_Server_Commands#Performance_Profiling "Multiplayer Server Commands") server command. |
+| [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version diag") [DIAG](offline_stub "Category:Introduced with Arma 3 version diag") [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version prof") [PROF](offline_stub "Category:Introduced with Arma 3 version prof (page does not exist)") #logremains |  | Log remains collector entities into a file in the [RPT](arma.RPT "arma.RPT") directory. See also <diag_remainsCollector> -1 and the [#logremains](Multiplayer_Server_Commands#performance-profiling-multiplayer-server-commands) server command. |
 | #debug jipPerf | #debug jipPerf | Dumps the JIP queue in your client's chat. It might also print to client/server RPT? (TBC). It is the top part of what [exportJIPMessages](exportJIPMessages "exportJIPMessages") does. |
 
 ### Samples

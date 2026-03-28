@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Terrain Processor Manual](offline_stub "Category:Terrain Processor Manual")
 
 ### Task details
@@ -32,7 +30,7 @@ Regular placement of multiple objects on linear shapes specified in the given sh
 * **RANDROT** - Random rotation ?
 * **ROTATION** - Rotation offset in °
 
-[![TerrainProcessor LinearRegular.png](/wikidata/images/thumb/9/9d/TerrainProcessor_LinearRegular.png/500px-TerrainProcessor_LinearRegular.png)](offline_stub)
+[![TerrainProcessor LinearRegular.png](_wikidata_images_thumb_9_9d_TerrainProcessor_LinearRegular.png_500px-TerrainProcessor_LinearRegular.png)](offline_stub)
 
 ### Usage
 

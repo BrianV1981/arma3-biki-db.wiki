@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.48") [1.48](offline_stub "Category:Introduced with Arma 3 version 1.48")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -31,12 +29,12 @@ Parameters:
 :   headgear: [Boolean](Boolean "Boolean"), [String](String "String") or [Array](Array "Array") - (Optional, default [false](false "false")) can be one of:
 
     * [Boolean](Boolean "Boolean") - if [false](false "false"), change nothing to the headgear
-    * [String](String "String") - valid Headgear class or a valid class from [Description.ext CfgUnitTemplates](Description.ext#CfgUnitTemplates "Description.ext")
+    * [String](String "String") - valid Headgear class or a valid class from [Description.ext CfgUnitTemplates](Description.ext#cfgunittemplates-descriptionext)
     * [Array](Array "Array") - headgear list with individual probability
 :   facewear: [Boolean](Boolean "Boolean"), [String](String "String") or [Array](Array "Array") - (Optional, default [false](false "false")) can be one of:
 
     * [Boolean](Boolean "Boolean") - if [false](false "false"), change nothing to the facewear
-    * [String](String "String") - valid facewear class or a valid class from [Description.ext CfgUnitTemplates](Description.ext#CfgUnitTemplates "Description.ext")
+    * [String](String "String") - valid facewear class or a valid class from [Description.ext CfgUnitTemplates](Description.ext#cfgunittemplates-descriptionext)
     * [Array](Array "Array") - facewear list with individual probability
 
 Return Value:
@@ -45,15 +43,15 @@ Return Value:
 ### Examples
 
 Example 1:
-:   [[this](Magic_Variables#this_2)] <call> BIS_fnc_unitHeadgear; // headgear and face wear, same as [this, [], []]
-    [[this](Magic_Variables#this_2), [], []] <call> BIS_fnc_unitHeadgear; // headgear only
-    [[this](Magic_Variables#this_2), <nil>, []] <call> BIS_fnc_unitHeadgear; // facewear only
-    [[this](Magic_Variables#this_2), "myTemplate"] <call> BIS_fnc_unitHeadgear; // class defined in Description.ext - CfgUnitTemplates
+:   [[this](Magic_Variables#this-2)] <call> BIS_fnc_unitHeadgear; // headgear and face wear, same as [this, [], []]
+    [[this](Magic_Variables#this-2), [], []] <call> BIS_fnc_unitHeadgear; // headgear only
+    [[this](Magic_Variables#this-2), <nil>, []] <call> BIS_fnc_unitHeadgear; // facewear only
+    [[this](Magic_Variables#this-2), "myTemplate"] <call> BIS_fnc_unitHeadgear; // class defined in Description.ext - CfgUnitTemplates
 
 ### Additional Information
 
 See also:
-:   [Description.ext - CfgUnitTemplates](Description.ext#CfgUnitTemplates "Description.ext") [addGoggles](addGoggles "addGoggles") [addHeadgear](addHeadgear "addHeadgear")
+:   [Description.ext - CfgUnitTemplates](Description.ext#cfgunittemplates-descriptionext) [addGoggles](addGoggles "addGoggles") [addHeadgear](addHeadgear "addHeadgear")
 
 ### Notes
 

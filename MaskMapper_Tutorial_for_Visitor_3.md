@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Community Tools](offline_stub "Category:Community Tools")[Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")
 
-[![Maskmapper visitor3 finish1.jpg](/wikidata/images/thumb/6/6c/Maskmapper_visitor3_finish1.jpg/400px-Maskmapper_visitor3_finish1.jpg)](offline_stub)
+[![Maskmapper visitor3 finish1.jpg](_wikidata_images_thumb_6_6c_Maskmapper_visitor3_finish1.jpg_400px-Maskmapper_visitor3_finish1.jpg)](offline_stub)
 
 This tutorial outlines how to use [MaskMapper](MaskMapper "MaskMapper") to create large quantities of objects using [Visitor 3](Visitor_3 "Visitor 3").
 
@@ -32,7 +30,7 @@ In preparing your mask, you need to pay special attention to the masks resolutio
 
 Here is my vegetation mask for Pines on my map alongside a the heightmap (provided for the sake of comparison):
 
-[![Vegetation Mask](/wikidata/images/thumb/a/aa/maskmapper_tutorial_mask.jpg/300px-maskmapper_tutorial_mask.jpg)](offline_stub "Vegetation Mask")[![Heightmap for comparison](/wikidata/images/thumb/6/6b/Maskmapper_visitor3_tutorial_falseheightmap.jpg/300px-Maskmapper_visitor3_tutorial_falseheightmap.jpg)](offline_stub "Heightmap for comparison")
+[![Vegetation Mask](_wikidata_images_thumb_a_aa_maskmapper_tutorial_mask.jpg_300px-maskmapper_tutorial_mask.jpg)](offline_stub "Vegetation Mask")[![Heightmap for comparison](_wikidata_images_thumb_6_6b_Maskmapper_visitor3_tutorial_falseheightmap.jpg_300px-Maskmapper_visitor3_tutorial_falseheightmap.jpg)](offline_stub "Heightmap for comparison")
 
 * **Dimensions of image must be square**
 * **Image must be greyscale**
@@ -41,7 +39,7 @@ Here is my vegetation mask for Pines on my map alongside a the heightmap (provid
 
 Download and install [ImageJ](http://rsb.info.nih.gov/ij/), which is able to read BMP files and export them as Ascii Text. Open your mask within this, and then select "Save As" and "Text Image" as per the image below:
 
-[![Maskmapper visitor3 imagej1.jpg](/wikidata/images/2/21/Maskmapper_visitor3_imagej1.jpg)](offline_stub)
+[![Maskmapper visitor3 imagej1.jpg](_wikidata_images_2_21_Maskmapper_visitor3_imagej1.jpg)](offline_stub)
 
 ## The Import
 
@@ -58,7 +56,7 @@ Our next step is to get MaskMapper to review your mask and prepare output for Vi
 * **Square Size**: This is the map area by each pixel. In this case, as the mask is the same as the heightmap resolution, the value is the same (10m per square).
 * **Density**: This is the amount of objects spawned *per square* when a value is 255 (maximum brightness). This is a linear scale for lower brightness, so if the pixel color is 120, the number of objects is Density x (120/255).
 
-[![Maskmapper visitor3 step1.jpg](/wikidata/images/b/b6/Maskmapper_visitor3_step1.jpg)](offline_stub)
+[![Maskmapper visitor3 step1.jpg](_wikidata_images_b_b6_Maskmapper_visitor3_step1.jpg)](offline_stub)
 
 ### Importing into Visitor 3
 
@@ -66,14 +64,14 @@ This is your checklist before importing:
 
 * Ensure you have your object named the same as you set during MaskMapper (this is **VERY IMPORTANT**!) and it is CASE SENSITIVE.
 
-  [![Maskmapper visitor3 step3.jpg](/wikidata/images/f/f8/Maskmapper_visitor3_step3.jpg)](offline_stub)
+  [![Maskmapper visitor3 step3.jpg](_wikidata_images_f_f8_Maskmapper_visitor3_step3.jpg)](offline_stub)
 
   + **Please Read:** *It is very important that the object name is EXACTLY what it says in the Objects window. I.e. if you have the **path in the name** (e.g. aoraki\misc\pine), then the object name should include the path also.*
 * Check your random orientation and size settings. These ARE used by the import script, so changing these will ensure your vegetation looks random.
 
 Open up visitor, and select the *ImportObjects* Script as shown below. Note: if you have not setup all the scripts, this menu you will be blank. You can find the ImportObjects.vis script in your Visitor 3 folder (usually c:\Program Files\Bohemia Interactive\Visitor 3\).
 
-[![Maskmapper visitor3 step2.jpg](/wikidata/images/0/0c/Maskmapper_visitor3_step2.jpg)](offline_stub)
+[![Maskmapper visitor3 step2.jpg](_wikidata_images_0_0c_Maskmapper_visitor3_step2.jpg)](offline_stub)
 
 When the script is run, select your file to import, and then let Visitor do its thing. I have imported up to 1.2 million objects with success, but on my 6GB machine over that I can out of memory. If you import in lower batches, you can import many million. It is recommended you do break your file into many files, if doing large numbers of objects.
 
@@ -81,7 +79,7 @@ When the script is run, select your file to import, and then let Visitor do its 
 
 We successfully imported all the objects, and the results are below:
 
-[![Maskmapper visitor3 finish1.jpg](/wikidata/images/thumb/6/6c/Maskmapper_visitor3_finish1.jpg/400px-Maskmapper_visitor3_finish1.jpg)](offline_stub)[![Maskmapper visitor3 finish2.jpg](/wikidata/images/thumb/8/89/Maskmapper_visitor3_finish2.jpg/400px-Maskmapper_visitor3_finish2.jpg)](offline_stub)
+[![Maskmapper visitor3 finish1.jpg](_wikidata_images_thumb_6_6c_Maskmapper_visitor3_finish1.jpg_400px-Maskmapper_visitor3_finish1.jpg)](offline_stub)[![Maskmapper visitor3 finish2.jpg](_wikidata_images_thumb_8_89_Maskmapper_visitor3_finish2.jpg_400px-Maskmapper_visitor3_finish2.jpg)](offline_stub)
 
 ### Questions?
 

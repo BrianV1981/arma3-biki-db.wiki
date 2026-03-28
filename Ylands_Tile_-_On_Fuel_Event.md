@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Fuel Event](index "Ylands Tile - On Fuel Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

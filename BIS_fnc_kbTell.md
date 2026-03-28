@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -10,7 +8,7 @@ Hover & click on the images for description
 
 Description:
 :   Play given sentence/conversation. Script terminates itself when conversation is finished.  
-    Conversation must be declared in [Description.ext/CfgSentences](Description.ext#CfgSentences "Description.ext").
+    Conversation must be declared in [Description.ext/CfgSentences](Description.ext#cfgsentences-descriptionext).
 
     ⓘ
 
@@ -29,7 +27,7 @@ Syntax:
 
 Parameters:
 :   topic: [String](String "String") - topic name
-:   container: [String](String "String") - (Optional, default [missionName](missionName "missionName")) container name ([CfgSentences](Description.ext#CfgSentences "Description.ext") sub-category)
+:   container: [String](String "String") - (Optional, default [missionName](missionName "missionName")) container name ([CfgSentences](Description.ext#cfgsentences-descriptionext) sub-category)
 :   section: [Array](Array "Array") or [String](String "String") - (Optional, default "") section to be played. Elements can be:
 
     * [String](String "String") - "variant" - play specific variant
@@ -56,7 +54,7 @@ Parameters:
 
     * [Array](Array "Array") - replacement units for those defined in .bikb file (in chronological order)
     * [Boolean](Boolean "Boolean") - when true, dummy logics will be created for all actor units which doesn't exist (default: false or value of 'BIS_fnc_kbTell_createDummy' variable)
-:   soundVolume: [Number](Number "Number") - (Optional, default [![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/22px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00") 0.2, [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") -1) music and sound volumes lowering ratio during the conversation, range 0..1 (e.g 0 = no music, 0.25 = a quarter of the current volume, 1 or out of range = no change)
+:   soundVolume: [Number](Number "Number") - (Optional, default [![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_22px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00") 0.2, [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") -1) music and sound volumes lowering ratio during the conversation, range 0..1 (e.g 0 = no music, 0.25 = a quarter of the current volume, 1 or out of range = no change)
 :   radioProtocol: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) true to disable radio protocol message while the conversation is playing
 
 Return Value:

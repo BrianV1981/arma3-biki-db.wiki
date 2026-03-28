@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![A3 ORBATViewer.jpg](/wikidata/images/thumb/5/57/A3_ORBATViewer.jpg/800px-A3_ORBATViewer.jpg)](offline_stub)
+[![A3 ORBATViewer.jpg](_wikidata_images_thumb_5_57_A3_ORBATViewer.jpg_800px-A3_ORBATViewer.jpg)](offline_stub)
 
 The ORBAT Viewer can be used to displayed the hiearchy of troops present in a scenario. Inside the ORBAT Viewer pressing `H` will toggle the visibility of the UI.
 
@@ -163,7 +161,7 @@ Size1..Size11 will not display a size-icon indicator, such as Ø.
 
 Tags are used by [BIS_fnc_ORBATOpen](BIS_fnc_ORBATOpen "BIS fnc ORBATOpen"). The function will search and classes with given tags.
 
-[![](/wikidata/images/thumb/5/52/A3_ORBATGroup_Module.jpg/400px-A3_ORBATGroup_Module.jpg)](offline_stub)
+[![](_wikidata_images_thumb_5_52_A3_ORBATGroup_Module.jpg_400px-A3_ORBATGroup_Module.jpg)](offline_stub)
 
 The ORBAT Group module
 
@@ -214,8 +212,8 @@ Defines how many tiers are are shown.
 <getPosWorld> <player>,
 <createGroup> <sideLogic>,
 <toString> {
-[this](Magic_Variables#this_2) <setVariable> ["BIS_fnc_initModules_disableAutoActivation", <false>, <true>];
-[this](Magic_Variables#this_2) <setVariable> [""Path"", ""<missionConfigFile> [>>](config_greater_greater_name) 'CfgORBAT' [>>](config_greater_greater_name) 'Support'"", <true>]; // ORBAT class that should be displayed
+[this](Magic_Variables#this-2) <setVariable> ["BIS_fnc_initModules_disableAutoActivation", <false>, <true>];
+[this](Magic_Variables#this-2) <setVariable> [""Path"", ""<missionConfigFile> [>>](config_greater_greater_name) 'CfgORBAT' [>>](config_greater_greater_name) 'Support'"", <true>]; // ORBAT class that should be displayed
 }
 ];
 };

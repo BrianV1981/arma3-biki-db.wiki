@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [action/Operation Flashpoint Actions List](index "action/Operation Flashpoint Actions List"))  
 
 Categories: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")[Actions](offline_stub "Category:Actions")

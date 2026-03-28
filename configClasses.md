@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.24") [1.24](offline_stub "Category:Introduced with Arma 3 version 1.24")
 
 Hover & click on the images for description
@@ -12,10 +10,10 @@ Description:
     ⚠
 
     * The condition code passed to configClasses should only be used for **simple filter expressions** and nothing more
-    * Do not use "[isClass](isClass "isClass") [_x](Magic_Variables#x "Magic Variables")" in the condition. The engine does this check already
+    * Do not use "[isClass](isClass "isClass") [_x](Magic_Variables#x-magic-variables)" in the condition. The engine does this check already
     * Arma 3 v2.02 brought specific engine optimisations for the following conditions:
       + "[true](true "true")"
-      + "[getNumber](getNumber "getNumber") ([_x](Magic_Variables#x "Magic Variables") >> 'scope') > 0"
+      + "[getNumber](getNumber "getNumber") ([_x](Magic_Variables#x-magic-variables) >> 'scope') > 0"
 
 Groups:
 :   [Config](offline_stub "Category:Command Group: Config")

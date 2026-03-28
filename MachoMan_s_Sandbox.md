@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [MachoMan](offline_stub "User:MachoMan")(Redirected from [MachoMan's Sandbox](index "MachoMan's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

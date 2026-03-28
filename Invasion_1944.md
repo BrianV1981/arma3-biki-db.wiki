@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")
 
 WIP
@@ -22,7 +20,7 @@ ArmA1 version
 
 ##### Download Links
 
-* [link](ftp://ftp.armedassault.info/armad/addons/Invasion1944-ArmA_Mod_v1.0setup.exe)*
+* [link](ftp___ftp.armedassault.info_armad_addons_Invasion1944-ArmA_Mod_v1.0setup.exe)*
 
 #### Release 2.0
 

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")[Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")
 
-[![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
+[![bi symbol white.png](_wikidata_images_thumb_3_3c_bi_symbol_white.png_28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
 
 **Disclaimer: This page describes internal undocumented structures of [Bohemia Interactive](Bohemia_Interactive "Bohemia Interactive") software.**  
 
@@ -19,7 +17,7 @@ These 'flags' (or attributes) are present in the following p3d's
 
 ## Point Flags
 
-[![O2L points.JPG](/wikidata/images/5/55/O2L_points.JPG)](offline_stub)
+[![O2L points.JPG](_wikidata_images_5_55_O2L_points.JPG)](offline_stub)
 These correspond to O2L 'Point Properties'
 
 ```
@@ -54,7 +52,7 @@ Normals
 
 ## Face Flags
 
-[![O2L Face.JPG](/wikidata/images/0/08/O2L_Face.JPG)](offline_stub)
+[![O2L Face.JPG](_wikidata_images_0_08_O2L_Face.JPG)](offline_stub)
 Corresponding to O2L 'face properties'.
 
 Enable shadow
@@ -95,7 +93,7 @@ User (0xfe000000 mask)
 
 # Related Page(s)
 
-[Model File Formats](BIS_File_Formats#3D_Model_File_Formats "BIS File Formats")
+[Model File Formats](BIS_File_Formats#3d-model-file-formats-bis-file-formats)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=P3D_Point_and_Face_Flags&oldid=373431>"
 

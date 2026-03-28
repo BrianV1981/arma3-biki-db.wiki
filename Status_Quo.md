@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Status Quo](index "Status Quo"))
 
 [![OFP CWC Fcover.jpg](/wikidata/images/thumb/8/8e/OFP_CWC_Fcover.jpg/250px-OFP_CWC_Fcover.jpg)](offline_stub)

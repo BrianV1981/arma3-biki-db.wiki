@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")
 
 When maneuvering to make contact with an enemy and a fighting erupts, the following drill should be executed.

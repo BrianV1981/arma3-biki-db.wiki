@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-Welcome to the **OFP Island Pack((OFPIP))** project by the [OFP Island Pack Team](#OFP_Island_Pack_Team).
+Welcome to the **OFP Island Pack((OFPIP))** project by the [OFP Island Pack Team](#ofp-island-pack-team).
 
 ## Bug reporting
 
@@ -340,13 +338,13 @@ No, it should be like this:
 .\arma2\userconfig\ofpip
 ```
 
-Please refer to [Standard setup - files overview](#Standard_setup_-_files_overview).
+Please refer to [Standard setup - files overview](#standard-setup---files-overview).
 
 #### The OFPIP updater says "File not found or site error..."
 
 Probably not available on this mirror.
 
-Run it again or use the direct download of the patch listed on the BIKI page @ [Installer](#Installer).
+Run it again or use the direct download of the patch listed on the BIKI page @ [Installer](#installer).
 
 #### How to use the SAT pack
 
@@ -358,7 +356,7 @@ and make sat-texture as default? Or how to use it together WITH Signature-checki
 ```
 
 No you have to activate them.
-Please read {{Link|#Installation 2|Big SAT package # Installation]] and [HowTo switch ground textures](#HowTo_switch_ground_textures).
+Please read {{Link|#Installation 2|Big SAT package # Installation]] and [HowTo switch ground textures](#howto-switch-ground-textures).
 
 The SAT have his own key found *here* (dead link). BIsign files are included in the download package itself.
 

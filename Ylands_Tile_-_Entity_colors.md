@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity colors](index "Ylands Tile - Entity colors"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Wash Color(Entity, Instigator, Color id, Position)
 
-[![YlandsTile-1132.png](/wikidata/images/2/2e/YlandsTile-1132.png)](offline_stub)
+[![YlandsTile-1132.png](_wikidata_images_2_2e_YlandsTile-1132.png)](offline_stub)
 
 ```
 washColor(instigator: YCharacter, colorId: number, position: YVector3): void;
@@ -36,7 +34,7 @@ Allows to revert selected color channel of target object, with paint splash effe
 
 ## Wash Color(Entity, Instigator, Position)
 
-[![YlandsTile-1133.png](/wikidata/images/e/ea/YlandsTile-1133.png)](offline_stub)
+[![YlandsTile-1133.png](_wikidata_images_e_ea_YlandsTile-1133.png)](offline_stub)
 
 ```
 washColor(instigator: YCharacter, position: YVector3): void;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Nominesine](offline_stub "User:Nominesine")(Redirected from [Nominesine's Sandbox](index "Nominesine's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

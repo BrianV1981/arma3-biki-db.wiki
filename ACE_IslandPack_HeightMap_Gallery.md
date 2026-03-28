@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## Download pictures
 
 *ACEIP_HeightMap_Gallery.7z* (dead link) (6,4 MB)

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Manual Beta Installation](index "Manual Beta Installation"))
 
 ## Note of Warning

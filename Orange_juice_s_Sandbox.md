@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Orange juice](offline_stub "User:Orange juice")(Redirected from [Orange juice's Sandbox](index "Orange juice's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 **Take On Helicopters**, as all previous Bohemia Interactive's products, strongly supports user-made content.
@@ -10,13 +8,13 @@ In order to give community creators easy way how to show authorship of their wor
 * Worlds
 * Vehicles (e.g. Helicopters, Soldiers, Objects - anything includable in category Units (F1) of 2D editor)
 
-* [![Mission](/wikidata/images/thumb/e/e5/TakeOn_gui_author_mission.jpg/480px-TakeOn_gui_author_mission.jpg)](offline_stub "Mission")
+* [![Mission](_wikidata_images_thumb_e_e5_TakeOn_gui_author_mission.jpg_480px-TakeOn_gui_author_mission.jpg)](offline_stub "Mission")
 
   Mission
-* [![World](/wikidata/images/thumb/7/77/TakeOn_gui_author_world.jpg/480px-TakeOn_gui_author_world.jpg)](offline_stub "World")
+* [![World](_wikidata_images_thumb_7_77_TakeOn_gui_author_world.jpg_480px-TakeOn_gui_author_world.jpg)](offline_stub "World")
 
   World
-* [![Vehicle](/wikidata/images/thumb/f/f6/TakeOn_gui_author_vehicle.jpg/484px-TakeOn_gui_author_vehicle.jpg)](offline_stub "Vehicle")
+* [![Vehicle](_wikidata_images_thumb_f_f6_TakeOn_gui_author_vehicle.jpg_484px-TakeOn_gui_author_vehicle.jpg)](offline_stub "Vehicle")
 
   Vehicle
 

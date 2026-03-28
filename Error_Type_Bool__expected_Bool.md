@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ⓘ
 
 Error Type Bool, expected Bool

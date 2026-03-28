@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Replacement Config Tutorial](index "Arma 3 Replacement Config Tutorial"))  
 
 Category: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")

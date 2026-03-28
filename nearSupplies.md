@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -18,7 +16,7 @@ Syntax:
 :   origin nearSupplies radius
 
 Parameters:
-:   origin: [Object](Object "Object") or [PositionAGL](Position#PositionAGL "Position") or [Position2D](Position#Introduction "Position")
+:   origin: [Object](Object "Object") or [PositionAGL](Position#positionagl-position) or [Position2D](Position#introduction-position)
 :   radius: [Number](Number "Number")
 
 Return Value:
@@ -30,7 +28,7 @@ Syntax:
 :   origin nearSupplies [typeName, radius]
 
 Parameters:
-:   origin: [Object](Object "Object") or [PositionAGL](Position#PositionAGL "Position") or [Position2D](Position#Introduction "Position")
+:   origin: [Object](Object "Object") or [PositionAGL](Position#positionagl-position) or [Position2D](Position#introduction-position)
 :   typeName: [String](String "String")
 :   radius: [Number](Number "Number")
 

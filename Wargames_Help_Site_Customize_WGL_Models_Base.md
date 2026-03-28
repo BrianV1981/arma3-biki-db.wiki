@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # Models Base
 
 ## Background Story

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Is Debug Mode](index "Ylands Tile - Is Debug Mode"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[Instructions](offline_stub "Category:Instructions")[Ylands 0.12](offline_stub "Category:Ylands 0.12")

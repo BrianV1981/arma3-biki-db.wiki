@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")[AI](offline_stub "Category:AI")
 
 ## Introduction

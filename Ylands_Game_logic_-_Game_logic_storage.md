@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Game logic storage](index "Ylands Game logic - Game logic storage"))  
 
 Categories: [Ylands 0.12](offline_stub "Category:Ylands 0.12")[Game Logic](offline_stub "Category:Game Logic")

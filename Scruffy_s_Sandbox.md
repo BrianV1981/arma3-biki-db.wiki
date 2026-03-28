@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Scruffy](offline_stub "User:Scruffy")(Redirected from [Scruffy's Sandbox](index "Scruffy's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

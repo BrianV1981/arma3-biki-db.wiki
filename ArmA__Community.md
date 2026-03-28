@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Community](index "ArmA: Community"))  
 
 Category: [ArmA: Armed Assault: Community](offline_stub "Category:ArmA: Armed Assault: Community")

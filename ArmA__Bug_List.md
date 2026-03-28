@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA: Bug List](index "ArmA: Bug List"))
 
 ⚠

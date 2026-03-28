@@ -1,18 +1,16 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Introduced with Arma 3 version 1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
-[![Dynamic Groups](/wikidata/images/thumb/a/a2/arma3_DynamicGroups.jpg/300px-arma3_DynamicGroups.jpg)](offline_stub)
+[![Dynamic Groups](_wikidata_images_thumb_a_a2_arma3_DynamicGroups.jpg_300px-arma3_DynamicGroups.jpg)](offline_stub)
 
 Dynamic Groups
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 ## Installation
 
 To add the Dynamic Groups functionality to your mission do the following steps:
 
-Create a file in the mission root directory named [initServer.sqf](Event_Scripts#initServer.sqf "Event Scripts") (if you don't have it there already).
+Create a file in the mission root directory named [initServer.sqf](Event_Scripts#initserversqf-event-scripts) (if you don't have it there already).
 This file is executed only on the server, when the mission starts.
 
 Into this file, copy & paste one of these two lines to make the server initialise the Dynamic Groups framework:
@@ -21,7 +19,7 @@ Into this file, copy & paste one of these two lines to make the server initialis
 // or
 ["Initialize", [<true>]] <call> <BIS_fnc_dynamicGroups>; // initialises the Dynamic Groups framework and groups led by a player at mission start will be registered
 
-Create another file in the mission root directory named [initPlayerLocal.sqf](Event_Scripts#initPlayerLocal.sqf "Event Scripts") (if you don't have it there already).
+Create another file in the mission root directory named [initPlayerLocal.sqf](Event_Scripts#initplayerlocalsqf-event-scripts) (if you don't have it there already).
 This file is executed only by machines which have a human player when the mission starts (every machine but a dedicated server or a [headless client](Arma_3__Headless_Client "Arma 3: Headless Client") - see [hasInterface](hasInterface "hasInterface")).
 
 Into this file, copy & paste one of these two lines to make a client/player initialise the Dynamic Groups framework:

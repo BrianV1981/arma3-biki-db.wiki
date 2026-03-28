@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 ## Overview
@@ -33,7 +31,7 @@ The *Dynamic Simulation* system settings are divided into 2 areas - global 'syst
 
 The global *Dynamic Simulation* system settings are located in *EDEN >> Attributes >> Performance >> Dynamic Simulation* section.
 
-[![A3 dynSim globalSystemSettings.jpg](/wikidata/images/thumb/b/b2/A3_dynSim_globalSystemSettings.jpg/500px-A3_dynSim_globalSystemSettings.jpg)](offline_stub)
+[![A3 dynSim globalSystemSettings.jpg](_wikidata_images_thumb_b_b2_A3_dynSim_globalSystemSettings.jpg_500px-A3_dynSim_globalSystemSettings.jpg)](offline_stub)
 
 | Settings description | |
 | --- | --- |
@@ -51,7 +49,7 @@ The global *Dynamic Simulation* system settings are located in *EDEN >> Attribut
 
 *Dynamic Simulation* system will not affect an object unless it is flagged to be dynamically simulated; see object *Attributes* menu >> *Object: Special States* section.
 
-[![A3 dynSim objectSettings.jpg](/wikidata/images/thumb/b/b4/A3_dynSim_objectSettings.jpg/500px-A3_dynSim_objectSettings.jpg)](offline_stub)
+[![A3 dynSim objectSettings.jpg](_wikidata_images_thumb_b_b4_A3_dynSim_objectSettings.jpg_500px-A3_dynSim_objectSettings.jpg)](offline_stub)
 
 | Settings description | |
 | --- | --- |
@@ -65,13 +63,13 @@ The global *Dynamic Simulation* system settings are located in *EDEN >> Attribut
 
 If dynamic simulation is enabled for the group, dynamic simulation for single entities of the group will be ignored. Group setting has higher priority!
 
-[![A3 dynSim groupSettings.jpg](/wikidata/images/thumb/3/3e/A3_dynSim_groupSettings.jpg/500px-A3_dynSim_groupSettings.jpg)](offline_stub)
+[![A3 dynSim groupSettings.jpg](_wikidata_images_thumb_3_3e_A3_dynSim_groupSettings.jpg_500px-A3_dynSim_groupSettings.jpg)](offline_stub)
 
 ### Advanced settings - wake-up ability
 
 There is also an advanced setting that controls if unit can activate (wake-up) dynamically disabled entities. The option is located in unit's *Attributes* menu >> *Object: Special States* section.
 
-[![A3 dynSim advancedSettingsWakeupAbility.jpg](/wikidata/images/thumb/8/87/A3_dynSim_advancedSettingsWakeupAbility.jpg/500px-A3_dynSim_advancedSettingsWakeupAbility.jpg)](offline_stub)
+[![A3 dynSim advancedSettingsWakeupAbility.jpg](_wikidata_images_thumb_8_87_A3_dynSim_advancedSettingsWakeupAbility.jpg_500px-A3_dynSim_advancedSettingsWakeupAbility.jpg)](offline_stub)
 
 | Settings description | |
 | --- | --- |
@@ -81,7 +79,7 @@ There is also an advanced setting that controls if unit can activate (wake-up) d
 
 To allow fast checking of the simulation states a brand new simulation underlay texture was added to every object icon. Color specify the simulation state - dynamic is blue, disabled is red. Enabled simulation is not currently visualized as it is a default state.
 
-[![A3 dynSim edenVisualization.jpg](/wikidata/images/thumb/4/4f/A3_dynSim_edenVisualization.jpg/500px-A3_dynSim_edenVisualization.jpg)](offline_stub)
+[![A3 dynSim edenVisualization.jpg](_wikidata_images_thumb_4_4f_A3_dynSim_edenVisualization.jpg_500px-A3_dynSim_edenVisualization.jpg)](offline_stub)
 
 ## Usage
 
@@ -118,7 +116,7 @@ There are multiple grid levels. First grid divides the map into 2x2 cells. Secon
 
 When simulation is started and every time activation evaluation is done for all subjects all grids are updated - information about side and player presence is recorded to each grid cell.
 
-[![A3 dynSim grid.jpg](/wikidata/images/thumb/6/66/A3_dynSim_grid.jpg/500px-A3_dynSim_grid.jpg)](offline_stub)
+[![A3 dynSim grid.jpg](_wikidata_images_thumb_6_66_A3_dynSim_grid.jpg_500px-A3_dynSim_grid.jpg)](offline_stub)
 
 ### Proximity evaluation
 
@@ -128,7 +126,7 @@ Proximity evaluation is done for each dynamically simulated group and object. If
 
 If a single unit of a group is in activation distance of a unit that can wake up dynamically simulated units its entire group gets activated. This is why sometimes far away units might be active if group members are spread far apart.
 
-[![A3 dynSim proxyEval.jpg](/wikidata/images/thumb/b/bc/A3_dynSim_proxyEval.jpg/500px-A3_dynSim_proxyEval.jpg)](offline_stub)
+[![A3 dynSim proxyEval.jpg](_wikidata_images_thumb_b_bc_A3_dynSim_proxyEval.jpg_500px-A3_dynSim_proxyEval.jpg)](offline_stub)
 
 ## Ingame diagnostics
 

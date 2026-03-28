@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
@@ -66,7 +64,7 @@ Example 1:
 ### Additional Information
 
 See also:
-:   [side](side "side") [CfgVehicles config side value](CfgVehicles_Config_Reference#side "CfgVehicles Config Reference") [BIS_fnc_exportCfgGroups](BIS_fnc_exportCfgGroups "BIS fnc exportCfgGroups") [BIS_fnc_exportCfgHints](BIS_fnc_exportCfgHints "BIS fnc exportCfgHints") [BIS_fnc_exportCfgMagazines](BIS_fnc_exportCfgMagazines "BIS fnc exportCfgMagazines") [BIS_fnc_exportCfgPatches](BIS_fnc_exportCfgPatches "BIS fnc exportCfgPatches") [BIS_fnc_exportCfgVehicles](BIS_fnc_exportCfgVehicles "BIS fnc exportCfgVehicles") [BIS_fnc_exportCfgWeapons](BIS_fnc_exportCfgWeapons "BIS fnc exportCfgWeapons")
+:   [side](side "side") [CfgVehicles config side value](CfgVehicles_Config_Reference#side-cfgvehicles-config-reference) [BIS_fnc_exportCfgGroups](BIS_fnc_exportCfgGroups "BIS fnc exportCfgGroups") [BIS_fnc_exportCfgHints](BIS_fnc_exportCfgHints "BIS fnc exportCfgHints") [BIS_fnc_exportCfgMagazines](BIS_fnc_exportCfgMagazines "BIS fnc exportCfgMagazines") [BIS_fnc_exportCfgPatches](BIS_fnc_exportCfgPatches "BIS fnc exportCfgPatches") [BIS_fnc_exportCfgVehicles](BIS_fnc_exportCfgVehicles "BIS fnc exportCfgVehicles") [BIS_fnc_exportCfgWeapons](BIS_fnc_exportCfgWeapons "BIS fnc exportCfgWeapons")
 
 ### Notes
 

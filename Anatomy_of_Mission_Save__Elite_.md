@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Anatomy of Mission Save (Elite)](index "Anatomy of Mission Save (Elite)"))  
 
 Category: [Operation Flashpoint: Elite](offline_stub "Category:Operation Flashpoint: Elite")

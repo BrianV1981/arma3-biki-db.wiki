@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Cyrus](offline_stub "User:Cyrus")(Redirected from [Cyrus's Sandbox](index "Cyrus's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

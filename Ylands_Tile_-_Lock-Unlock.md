@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Lock-Unlock](index "Ylands Tile - Lock-Unlock"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Unlock(Entity)
 
-[![YlandsTile-49.png](/wikidata/images/a/a0/YlandsTile-49.png)](offline_stub)
+[![YlandsTile-49.png](_wikidata_images_a_a0_YlandsTile-49.png)](offline_stub)
 
 ```
 static unlock(target: YEntity): void;

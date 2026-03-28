@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
 Ancillary sub-page of [createSimpleObject](createSimpleObject "createSimpleObject"), listing object models available in [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_createSimpleObject/objects "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-createsimpleobjectobjects-biki-export-scripts) page.
 
 See also: [addonFiles](addonFiles "addonFiles"), [getModelInfo](getModelInfo "getModelInfo").
 

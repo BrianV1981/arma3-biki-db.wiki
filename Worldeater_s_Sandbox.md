@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Worldeater](offline_stub "User:Worldeater")(Redirected from [Worldeater's Sandbox](index "Worldeater's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

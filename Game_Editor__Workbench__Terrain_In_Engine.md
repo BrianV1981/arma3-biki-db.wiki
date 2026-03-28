@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Categories: [Carrier Command: Gaea Mission: Official Tools](offline_stub "Category:Carrier Command: Gaea Mission: Official Tools")[Take On Mars](offline_stub "Category:Take On Mars")
 
 ## Basis of Terrain
 
-[![](/wikidata/images/6/63/TerrainBasics1.jpg)](offline_stub)
+[![](_wikidata_images_6_63_TerrainBasics1.jpg)](offline_stub)
 
 Block, Tile and Terrain.
 
@@ -32,7 +30,7 @@ The total resolution of texture in terrain is (4x4)x(2048x2048) texels, so it is
 
 There are three Global Textures
 
-[![TerrainBasics2.jpg](/wikidata/images/thumb/9/91/TerrainBasics2.jpg/256px-TerrainBasics2.jpg)](offline_stub)
+[![TerrainBasics2.jpg](_wikidata_images_thumb_9_91_TerrainBasics2.jpg_256px-TerrainBasics2.jpg)](offline_stub)
 
 ### Normal Texture
 

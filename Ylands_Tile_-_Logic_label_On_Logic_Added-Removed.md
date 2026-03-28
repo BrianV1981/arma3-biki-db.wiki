@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Logic label On Logic Added-Removed](index "Ylands Tile - Logic label On Logic Added-Removed"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Logic Removed From Label
 
-[![YlandsTile-931.png](/wikidata/images/d/d6/YlandsTile-931.png)](offline_stub)
+[![YlandsTile-931.png](_wikidata_images_d_d6_YlandsTile-931.png)](offline_stub)
 
 ### Availability
 

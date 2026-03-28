@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Script conventions](index "Ylands Script conventions"))  
 
 Category: [Script: How To](offline_stub "Category:Script: How To")

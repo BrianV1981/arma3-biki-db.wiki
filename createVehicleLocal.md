@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -23,12 +21,12 @@ Syntax:
 
 Parameters:
 :   type: [String](String "String") - vehicle/object className
-:   position: [PositionAGL](Position#PositionAGL "Position")
+:   position: [PositionAGL](Position#positionagl-position)
 
 Return Value:
 :   [Object](Object "Object")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 ### Alternative Syntax
 
@@ -37,7 +35,7 @@ Syntax:
 
 Parameters:
 :   type: [String](String "String") - vehicle/object className
-:   position: [Object](Object "Object"), [Position2D](Position#Introduction "Position") or [PositionATL](PositionATL "PositionATL") ([PositionAGL](PositionAGL "PositionAGL") if watercraft or amphibious) - desired placement position
+:   position: [Object](Object "Object"), [Position2D](Position#introduction-position) or [PositionATL](PositionATL "PositionATL") ([PositionAGL](PositionAGL "PositionAGL") if watercraft or amphibious) - desired placement position
 :   markers: [Array](Array "Array") of [Strings](String "String") - (Optional, default []) if the markers array contains any markers, the position is randomly picked from array of given markers plus desired placement position.
     If any of the markers were given z coordinate with [setMarkerPos](setMarkerPos "setMarkerPos"), the vehicle will also be created at given z coordinate.
 :   placement: [Number](Number "Number") - (Optional, default 0) the vehicle is placed inside a circle with given position as center and placement as its radius.
@@ -90,8 +88,8 @@ See also:
 
 [demellion](offline_stub "User:Demellion") - [c](offline_stub "Special:Contributions/demellion")
 :   Posted on Nov 02, 2018 - 12:16 (UTC)
-:   **WARNING:** Do not instigate [createVehicle](createVehicle "createVehicle") or createVehicleLocal within a server function executed with [preInit](Arma_3__Functions_Library#Pre_and_Post_Init "Arma 3: Functions Library") flag.  
-    This will cause *"You cannot play/edit this mission"* for a vehicles compiled from a [-mod](Arma_3__Startup_Parameters#Modifications "Arma 3: Startup Parameters") and make server skip/loop that mission init.
+:   **WARNING:** Do not instigate [createVehicle](createVehicle "createVehicle") or createVehicleLocal within a server function executed with [preInit](Arma_3__Functions_Library#pre-and-post-init-arma-3-functions-library) flag.  
+    This will cause *"You cannot play/edit this mission"* for a vehicles compiled from a [-mod](Arma_3__Startup_Parameters#modifications-arma-3-startup-parameters) and make server skip/loop that mission init.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=createVehicleLocal&oldid=377538>"
 

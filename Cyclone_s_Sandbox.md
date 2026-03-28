@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Cyclone](offline_stub "User:Cyclone")(Redirected from [Cyclone's Sandbox](index "Cyclone's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -17,10 +15,10 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 A Toolbox is a set of options, ordered by columns and rows. Only one can be active at a time and one is always selected (the first one by default). For Toolbox with multiple selections see [CT_CHECKBOXES](CT_CHECKBOXES "CT CHECKBOXES").
 
-* [![A CT_TOOLBOX control with the 5th entry selected.](/wikidata/images/thumb/7/78/CToolBox.jpg/240px-CToolBox.jpg)](offline_stub "A CT_TOOLBOX control with the 5th entry selected.")
+* [![A CT_TOOLBOX control with the 5th entry selected.](_wikidata_images_thumb_7_78_CToolBox.jpg_240px-CToolBox.jpg)](offline_stub "A CT_TOOLBOX control with the 5th entry selected.")
 
   A CT_TOOLBOX control with the 5th entry selected.
-* [![The toolbox can be set to display images instead too.](/wikidata/images/thumb/7/7b/CToolBox_picture.jpg/240px-CToolBox_picture.jpg)](offline_stub "The toolbox can be set to display images instead too.")
+* [![The toolbox can be set to display images instead too.](_wikidata_images_thumb_7_7b_CToolBox_picture.jpg_240px-CToolBox_picture.jpg)](offline_stub "The toolbox can be set to display images instead too.")
 
   The toolbox can be set to display images instead too.
 
@@ -32,14 +30,14 @@ A Toolbox is a set of options, ordered by columns and rows. Only one can be acti
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [Events: Listbox](User_Interface_Event_Handlers#Listbox_events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [Events: Listbox](User_Interface_Event_Handlers#listbox-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -239,7 +237,7 @@ values[] = {0,1,2,3,4,5,6};
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

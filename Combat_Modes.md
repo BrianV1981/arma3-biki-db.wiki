@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [AI](offline_stub "Category:AI")
 
 Combat modes reflect the group leader's ordered Rules of Engagement (ROE), and are respected by AI and visible to players. They can be modified by:

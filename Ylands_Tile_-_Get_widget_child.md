@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get widget child](index "Ylands Tile - Get widget child"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get First Child By Name(Widget, Name, Recursive)
 
-[![YlandsTile-674.png](/wikidata/images/6/64/YlandsTile-674.png)](offline_stub)
+[![YlandsTile-674.png](_wikidata_images_6_64_YlandsTile-674.png)](offline_stub)
 
 ```
 getFirstChildByName(name: string, recursive: boolean): YUiWidget;

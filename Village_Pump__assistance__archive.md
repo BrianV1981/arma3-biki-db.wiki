@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ⚠
 
 This is an archive of past discussions; do **not** edit it.

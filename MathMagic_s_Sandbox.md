@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [MathMagic](offline_stub "User:MathMagic")(Redirected from [MathMagic's Sandbox](index "MathMagic's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

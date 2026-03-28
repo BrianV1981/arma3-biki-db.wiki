@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
-[![SPE Frontline Ingame.png](/wikidata/images/thumb/7/76/SPE_Frontline_Ingame.png/500px-SPE_Frontline_Ingame.png)](offline_stub)
+[![SPE Frontline Ingame.png](_wikidata_images_thumb_7_76_SPE_Frontline_Ingame.png_500px-SPE_Frontline_Ingame.png)](offline_stub)
 
 ## Tutorial
 
@@ -22,7 +20,7 @@ Execute the following code in the [Arma 3: Debug Console](Arma_3__Debug_Console 
 
 [[], <nil>, "preview"] <call> SPE_MISSIONUTILITYFUNCTIONS_fnc_generateFrontline;
 
-[![SPE Frontline CodeExecution.png](/wikidata/images/thumb/5/53/SPE_Frontline_CodeExecution.png/400px-SPE_Frontline_CodeExecution.png)](offline_stub)
+[![SPE Frontline CodeExecution.png](_wikidata_images_thumb_5_53_SPE_Frontline_CodeExecution.png_400px-SPE_Frontline_CodeExecution.png)](offline_stub)
 
 ### 3. Create Markers
 
@@ -57,7 +55,7 @@ Data generation can take several minutes depending on your hardware. It is recom
 Once the data was generated a window will show. Copy the content of the window and paste it into a script file. Place this script file into your mission folder.
 In our case we call it *frontline_data.sqf* and place it into the root of our test scenario.
 
-[![SPE Frontline Data.png](/wikidata/images/thumb/4/4e/SPE_Frontline_Data.png/400px-SPE_Frontline_Data.png)](offline_stub)
+[![SPE Frontline Data.png](_wikidata_images_thumb_4_4e_SPE_Frontline_Data.png_400px-SPE_Frontline_Data.png)](offline_stub)
 
 ### 7. Add Code
 
@@ -124,10 +122,10 @@ As of [Spearhead 1944](Spearhead_1944 "Spearhead 1944") v1 there are some limita
 
 ## Example Frontlines
 
-* [![SPE Frontline Example 1.png](/wikidata/images/thumb/e/ea/SPE_Frontline_Example_1.png/120px-SPE_Frontline_Example_1.png)](offline_stub)
-* [![SPE Frontline Example 2.png](/wikidata/images/thumb/a/a9/SPE_Frontline_Example_2.png/120px-SPE_Frontline_Example_2.png)](offline_stub)
-* [![SPE Frontline Example 3.png](/wikidata/images/thumb/e/e8/SPE_Frontline_Example_3.png/120px-SPE_Frontline_Example_3.png)](offline_stub)
-* [![SPE Frontline Example 4.png](/wikidata/images/thumb/6/6e/SPE_Frontline_Example_4.png/120px-SPE_Frontline_Example_4.png)](offline_stub)
+* [![SPE Frontline Example 1.png](_wikidata_images_thumb_e_ea_SPE_Frontline_Example_1.png_120px-SPE_Frontline_Example_1.png)](offline_stub)
+* [![SPE Frontline Example 2.png](_wikidata_images_thumb_a_a9_SPE_Frontline_Example_2.png_120px-SPE_Frontline_Example_2.png)](offline_stub)
+* [![SPE Frontline Example 3.png](_wikidata_images_thumb_e_e8_SPE_Frontline_Example_3.png_120px-SPE_Frontline_Example_3.png)](offline_stub)
+* [![SPE Frontline Example 4.png](_wikidata_images_thumb_6_6e_SPE_Frontline_Example_4.png_120px-SPE_Frontline_Example_4.png)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Spearhead_1944_Frontline_Function&oldid=373504>"
 

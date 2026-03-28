@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Editing](offline_stub "Category:Eden Editor: Editing")
 
 Connecting can bind certain entities together and affect their functionality.
@@ -9,13 +7,13 @@ Connecting can bind certain entities together and affect their functionality.
 To connect entities together, click the **right mouse button** on an entity, expand the **Connect** folder and pick a connection type to start the connecting operation.
 Click the **left mouse button** on the desired target to connect all selected entities to the target. You can also press the **right mouse button** to cancel the operation.
 
-[![3den connectMenu.gif](/wikidata/images/8/8b/3den_connectMenu.gif)](offline_stub)
+[![3den connectMenu.gif](_wikidata_images_8_8b_3den_connectMenu.gif)](offline_stub)
 
 ## Disconnecting Entities
 
 To remove an existing connection, hover over the connection line in the scene and press `Del`. Alternatively, clicking into an empty space while connecting will remove any connection of the selected type.
 
-[![3den connectEmpty.gif](/wikidata/images/7/7e/3den_connectEmpty.gif)](offline_stub)
+[![3den connectEmpty.gif](_wikidata_images_7_7e_3den_connectEmpty.gif)](offline_stub)
 
 ## Additional Notes
 
@@ -34,7 +32,7 @@ Grouping can also be quickly accessed by **holding** `Ctrl` and dragging a line 
 
 Read more: [Eden Editor: Group](Eden_Editor__Group "Eden Editor: Group")
 
-[![3den connectGroup.gif](/wikidata/images/4/45/3den_connectGroup.gif)](offline_stub)
+[![3den connectGroup.gif](_wikidata_images_4_45_3den_connectGroup.gif)](offline_stub)
 
 ### Syncing
 
@@ -48,7 +46,7 @@ A generic connection without any inherent functionality. Often used by scripted 
 
 Trigger owner changes a trigger's activation from being side based (e.g., activated by BLUFOR) to object based (e.g., activated by the owner or its group members).
 
-Read more: [Eden Editor: Trigger](Eden_Editor__Trigger#Trigger_Owner "Eden Editor: Trigger")
+Read more: [Eden Editor: Trigger](Eden_Editor__Trigger#trigger-owner-eden-editor-trigger)
 
 ### Setting Random Start
 

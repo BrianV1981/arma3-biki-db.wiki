@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 ## MPMissions
@@ -155,7 +153,7 @@ class CfgMissions
 
 If you want your [dedicated server](Arma_3__Dedicated_Server "Arma 3: Dedicated Server") to automatically select/run missions, you need to define a *mission rotation* via `class Missions` in the [server.cfg](Arma_3__Server_Config_File "Arma 3: Server Config File"). You can also adjust the **default** [difficulty](difficulty "difficulty") or [mission parameter](Mission_Parameters "Mission Parameters") **defaults** per mission that way.
 
-See [Arma 3: Server Config File - Mission Rotation](Arma_3__Server_Config_File#Mission_Rotation "Arma 3: Server Config File") for more information.
+See [Arma 3: Server Config File - Mission Rotation](Arma_3__Server_Config_File#mission-rotation-arma-3-server-config-file) for more information.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Spearhead_1944_CfgMissions_MPMissions&oldid=368957>"
 

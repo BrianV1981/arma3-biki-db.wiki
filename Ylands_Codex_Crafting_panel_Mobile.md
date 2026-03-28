@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Crafting panel Mobile](index "Ylands Codex Crafting panel Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

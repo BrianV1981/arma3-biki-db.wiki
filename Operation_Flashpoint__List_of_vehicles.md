@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")
 
 This is a full list of the vehicles in Operation Flashpoint: Cold War Crisis, Resistance, and Elite. For the classnames of these vehicles, see [Operation Flashpoint: CfgVehicles](Operation_Flashpoint__CfgVehicles "Operation Flashpoint: CfgVehicles").
@@ -10,18 +8,18 @@ This is a full list of the vehicles in Operation Flashpoint: Cold War Crisis, Re
 * [M2A2](M2A2 "M2A2") Bradley
 * [M60](M60__Tank_ "M60 (Tank)") Patton
 * [M113](M113 "M113")
-* [M163](M113#M163 "M113") Vulcan
+* [M163](M113#m163-m113) Vulcan
 * M151 'MUTT' [Jeep](Jeep "Jeep")
 * [HMMWV](HMMWV "HMMWV")
 * M939 ['5-ton' Truck](5ton_Truck "5ton Truck")
 * [Ural](Ural "Ural")
 * [UAZ-469](UAZ "UAZ")
-* [T-55](Russian_T-Tank_series#T-55 "Russian T-Tank series")
-* [T-72](Russian_T-Tank_series#T-72 "Russian T-Tank series")
-* [T-80](Russian_T-Tank_series#T-5580 "Russian T-Tank series")
+* [T-55](Russian_T-Tank_series#t-55-russian-t-tank-series)
+* [T-72](Russian_T-Tank_series#t-72-russian-t-tank-series)
+* [T-80](Russian_T-Tank_series#t-5580-russian-t-tank-series)
 * [BRDM](BRDM "BRDM")
-* [BMP-1](Russian_BMP_series#T-55 "Russian BMP series")
-* [BMP-2](Russian_BMP_series#BMP-2 "Russian BMP series")
+* [BMP-1](Russian_BMP_series#t-55-russian-bmp-series)
+* [BMP-2](Russian_BMP_series#bmp-2-russian-bmp-series)
 * *Scud Launcher*
 * [Shilka](Shilka "Shilka")
 * *Praga V3S truck*

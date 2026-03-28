@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Interact Event](index "Ylands Tile - On Interact Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Custom Interaction
 
-[![YlandsTile-232.png](/wikidata/images/4/4b/YlandsTile-232.png)](offline_stub)
+[![YlandsTile-232.png](_wikidata_images_4_4b_YlandsTile-232.png)](offline_stub)
 
 ### Availability
 
@@ -23,7 +21,7 @@ Called when an entity activates a **Custom Interaction** of an object.
 
 ## On Custom Interaction
 
-[![YlandsTile-368.png](/wikidata/images/1/11/YlandsTile-368.png)](offline_stub)
+[![YlandsTile-368.png](_wikidata_images_1_11_YlandsTile-368.png)](offline_stub)
 
 ### Availability
 

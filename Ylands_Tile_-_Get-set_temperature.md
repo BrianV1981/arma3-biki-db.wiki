@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set temperature](index "Ylands Tile - Get-set temperature"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

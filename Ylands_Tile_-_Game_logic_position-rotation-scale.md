@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Game logic position-rotation-scale](index "Ylands Tile - Game logic position-rotation-scale"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Scale
 
-[![YlandsTile-334-get.png](/wikidata/images/0/0d/YlandsTile-334-get.png)](offline_stub)
+[![YlandsTile-334-get.png](_wikidata_images_0_0d_YlandsTile-334-get.png)](offline_stub)
 
-[![YlandsTile-334-set.png](/wikidata/images/b/b5/YlandsTile-334-set.png)](offline_stub)
+[![YlandsTile-334-set.png](_wikidata_images_b_b5_YlandsTile-334-set.png)](offline_stub)
 
 ```
 get scale(): YVector3;

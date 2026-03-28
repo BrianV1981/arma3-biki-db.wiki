@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
-[![The Unsung Vietnam War Mod](/wikidata/images/7/7e/ArmA_OFP_Unsung.JPG)](offline_stub "The Unsung Vietnam War Mod")
+[![The Unsung Vietnam War Mod](_wikidata_images_7_7e_ArmA_OFP_Unsung.JPG)](offline_stub "The Unsung Vietnam War Mod")
 
 ## **THE UNSUNG VIET NAM WAR MOD**
 
 ## Introduction
 
-[![Main unsung banner sized down.jpg](/wikidata/images/thumb/2/27/Main_unsung_banner_sized_down.jpg/500px-Main_unsung_banner_sized_down.jpg)](offline_stub)
+[![Main unsung banner sized down.jpg](_wikidata_images_thumb_2_27_Main_unsung_banner_sized_down.jpg_500px-Main_unsung_banner_sized_down.jpg)](offline_stub)
 
 [The Unsung Website](http://armanam.eu/)
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Multiplayer Hints and Tips](offline_stub "Category:Multiplayer Hints and Tips")
 
 New Arma titles always bring a lot of new player into a long established and successful community.

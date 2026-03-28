@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.04") [1.04](offline_stub "Category:Introduced with Armed Assault version 1.04")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.04") [1.04](offline_stub "Category:Introduced with Armed Assault version 1.04")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Creates a [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") marker at the given position - the marker only exists on the machine that created it. The marker name has to be unique, if a marker with the given name exists, the command will be ignored. Use [deleteMarkerLocal](deleteMarkerLocal "deleteMarkerLocal") to delete a local marker.  
+:   Creates a [local](Multiplayer_Scripting#locality-multiplayer-scripting) marker at the given position - the marker only exists on the machine that created it. The marker name has to be unique, if a marker with the given name exists, the command will be ignored. Use [deleteMarkerLocal](deleteMarkerLocal "deleteMarkerLocal") to delete a local marker.  
       
     If the position is given in 3D format, z coordinate is stored with the marker and will be used when marker is passed to commands like [createVehicle](createVehicle "createVehicle"), [createUnit](createUnit "createUnit"), [createAgent](createAgent "createAgent"), [createMine](createMine "createMine"), [setVehiclePosition](setVehiclePosition "setVehiclePosition") for example. However [getMarkerPos](getMarkerPos "getMarkerPos") and [markerPos](markerPos "markerPos") will always return 0 for z.
 
@@ -21,7 +19,7 @@ Multiplayer:
 :   createMarkerLocal is local, so it should be used along with the other local commands. For global equivalent use [createMarker](createMarker "createMarker").
 
 Problems:
-:   [setMarkerDrawPriority](setMarkerDrawPriority "setMarkerDrawPriority") sorts [allMapMarkers](allMapMarkers "allMapMarkers") from least to most priority. Before [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") [createMarker](createMarker "createMarker")/createMarkerLocal did **not** care about drawing priority and added the created marker to the end of the array, making it top priority. Running [setMarkerDrawPriority](setMarkerDrawPriority "setMarkerDrawPriority") again sorted this issue.
+:   [setMarkerDrawPriority](setMarkerDrawPriority "setMarkerDrawPriority") sorts [allMapMarkers](allMapMarkers "allMapMarkers") from least to most priority. Before [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18") [createMarker](createMarker "createMarker")/createMarkerLocal did **not** care about drawing priority and added the created marker to the end of the array, making it top priority. Running [setMarkerDrawPriority](setMarkerDrawPriority "setMarkerDrawPriority") again sorted this issue.
 
 Groups:
 :   [Markers](offline_stub "Category:Command Group: Markers")
@@ -33,12 +31,12 @@ Syntax:
 
 Parameters:
 :   name: [String](String "String")
-:   position: [Array](Array "Array") or [Object](Object "Object") - format position: [Position2D](Position#Introduction "Position"), [PositionAGL](Position#PositionAGL "Position") or [Object](Object "Object") (object's model centre is used (see [getPosWorld](getPosWorld "getPosWorld")))
+:   position: [Array](Array "Array") or [Object](Object "Object") - format position: [Position2D](Position#introduction-position), [PositionAGL](Position#positionagl-position) or [Object](Object "Object") (object's model centre is used (see [getPosWorld](getPosWorld "getPosWorld")))
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 :   channel: [Number](Number "Number") - (Optional)The marker side for multiplayer
 
-since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 :   creator: [Object](Object "Object") - (Optional) The marker creator for multiplayer
 
 Return Value:

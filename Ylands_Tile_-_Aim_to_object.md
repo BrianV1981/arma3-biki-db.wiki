@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Aim to object](index "Ylands Tile - Aim to object"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Aim To(Object, Target, Target offset, Relative offset, Max speed, Acceleration, Angle to start, Angle to end, X, Y, Z)
 
-[![YlandsTile-607.png](/wikidata/images/8/86/YlandsTile-607.png)](offline_stub)
+[![YlandsTile-607.png](_wikidata_images_8_86_YlandsTile-607.png)](offline_stub)
 
 ```
 static aimTo(obj: YEntity | YLogic | YGroup, targetObject: YEntity | YLogic | YGroup, offset: YVector3, offsetIsRelative: boolean, maxSpeed: number, acceleration: number, distanceToStartRotation: number, distanceToEndRotation: number, x: boolean, y: boolean, z: boolean): void;

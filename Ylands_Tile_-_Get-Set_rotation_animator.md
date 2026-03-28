@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set rotation animator](index "Ylands Tile - Get-Set rotation animator"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Rotation Animator(Object, Rotation animator, Time offset)
 
-[![YlandsTile-601.png](/wikidata/images/e/e2/YlandsTile-601.png)](offline_stub)
+[![YlandsTile-601.png](_wikidata_images_e_e2_YlandsTile-601.png)](offline_stub)
 
 ```
 static setRotationAnimator(obj: YEntity | YLogic | YGroup, rotationAnimator: YRotationAnimator, timeOffset: number): void;

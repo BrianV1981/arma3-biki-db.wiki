@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic - Animator rotation](index "Ylands Game logic - Animator rotation"))  
 
 Categories: [Game Logic](offline_stub "Category:Game Logic")[Ylands 0.13](offline_stub "Category:Ylands 0.13")

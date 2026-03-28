@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Buliwyf](offline_stub "User:Buliwyf")(Redirected from [Buliwyf's Sandbox](index "Buliwyf's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

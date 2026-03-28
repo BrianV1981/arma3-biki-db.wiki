@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [DayZ Contaminated Areas Configuration](index "DayZ Contaminated Areas Configuration"))  
 
 Categories: [DayZ](offline_stub "Category:DayZ")[DayZ: Editing](offline_stub "Category:DayZ: Editing")[DayZ: Central Economy](offline_stub "Category:DayZ: Central Economy")
@@ -73,7 +71,7 @@ It is not recommended to have to many emitters per zone. The more particles are 
 
 To save the guesswork while setting up the zones, this function will try to fill the area with emitters using naive implementation of Circle packing in a circle problem (with some overlap margin), using the partSize to distance the emitters from each other. To allow particles to be visualized outside the area, outwardsBleed is used to extend the perceivable area radius.
 
-[![DayZ ContaminatedArea-circlepacking.png](/wikidata/images/a/a0/DayZ_ContaminatedArea-circlepacking.png)](offline_stub)
+[![DayZ ContaminatedArea-circlepacking.png](_wikidata_images_a_a0_DayZ_ContaminatedArea-circlepacking.png)](offline_stub)
 
 * R = radius + bleed
 * Rp = particle size / 2

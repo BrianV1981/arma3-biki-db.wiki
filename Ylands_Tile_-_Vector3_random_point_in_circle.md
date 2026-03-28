@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector3 random point in circle](index "Ylands Tile - Vector3 random point in circle"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Random Point In Unit Circle()
 
-[![YlandsTile-533.png](/wikidata/images/5/5c/YlandsTile-533.png)](offline_stub)
+[![YlandsTile-533.png](_wikidata_images_5_5c_YlandsTile-533.png)](offline_stub)
 
 ```
 static randomPointInUnitCircle(): YVector3;

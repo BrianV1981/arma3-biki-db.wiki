@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [UKF JohnR](offline_stub "User:UKF JohnR")(Redirected from [UKF JohnR's Sandbox](index "UKF JohnR's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

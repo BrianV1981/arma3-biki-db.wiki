@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Sicilian](offline_stub "User:Sicilian")(Redirected from [Sicilian's Sandbox](index "Sicilian's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

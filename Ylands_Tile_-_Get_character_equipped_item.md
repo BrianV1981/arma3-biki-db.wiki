@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get character equipped item](index "Ylands Tile - Get character equipped item"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Equipped Item(Character, Slot)
 
-[![YlandsTile-331.png](/wikidata/images/8/81/YlandsTile-331.png)](offline_stub)
+[![YlandsTile-331.png](_wikidata_images_8_81_YlandsTile-331.png)](offline_stub)
 
 ```
 getEquippedItem(slot: YEquipmentSlot): YEntity;

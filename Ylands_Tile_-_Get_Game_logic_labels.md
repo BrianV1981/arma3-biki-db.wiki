@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get Game logic labels](index "Ylands Tile - Get Game logic labels"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

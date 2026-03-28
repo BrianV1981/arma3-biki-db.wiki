@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # What is WGLInitSP.sqs
 
 ## Basic Overview and Idea

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 
 | Arma 3 Server Configuration Overview | | | | |
@@ -8,13 +6,13 @@ Category: [Arma 3: Multiplayer](offline_stub "Category:Arma 3: Multiplayer")
 | Files | [Arma 3: Server Config File](Arma_3__Server_Config_File "Arma 3: Server Config File") ● Arma 3: Basic Server Config File ● [Arma 3: Server Profile](Arma_3__Server_Profile "Arma 3: Server Profile") |
 | Other | [Multiplayer Server Commands](Multiplayer_Server_Commands "Multiplayer Server Commands") ● [Arma 3: Mission voting](Arma_3__Mission_voting "Arma 3: Mission voting") ● [Arma 3: Headless Client](Arma_3__Headless_Client "Arma 3: Headless Client") ● [BattlEye](BattlEye "BattlEye") |
 
-[![Arma 2: Operation Arrowhead](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/48px-A2_OA_Logo.png)](offline_stub "Arma 2: Operation Arrowhead")
+[![Arma 2: Operation Arrowhead](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_48px-A2_OA_Logo.png)](offline_stub "Arma 2: Operation Arrowhead")
 
 This page is about **Arma 3** basic server configuration. For previous titles, see [Arma 2: Basic Server Config File](Arma_2__Basic_Server_Config_File "Arma 2: Basic Server Config File").
 
 ⓘ
 
-Some config entries or script parameters support receiving numbers as a string. These string formats are Case-Sensitive! See [String Number Formats](Number#String_Number_Formats "Number")
+Some config entries or script parameters support receiving numbers as a string. These string formats are Case-Sensitive! See [String Number Formats](Number#string-number-formats-number)
 
 This article deals with the **basic.cfg**, the name means nothing, and can be called anything. The real name is determined by the [-cfg](Arma_3__Startup_Parameters "Arma 3: Startup Parameters") command line option when launching the dedicated server or the game executable - in other words **it also works for clients**. When you do not provide a name, the default Arma3.cfg file is loaded located in the user profile folder.
 

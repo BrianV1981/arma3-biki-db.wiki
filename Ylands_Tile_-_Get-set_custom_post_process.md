@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set custom post process](index "Ylands Tile - Get-set custom post process"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Use Post Process
 
-[![YlandsTile-1151-get.png](/wikidata/images/0/08/YlandsTile-1151-get.png)](offline_stub)
+[![YlandsTile-1151-get.png](_wikidata_images_0_08_YlandsTile-1151-get.png)](offline_stub)
 
-[![YlandsTile-1151-set.png](/wikidata/images/d/d7/YlandsTile-1151-set.png)](offline_stub)
+[![YlandsTile-1151-set.png](_wikidata_images_d_d7_YlandsTile-1151-set.png)](offline_stub)
 
 ```
 get usePostProcess(): boolean;

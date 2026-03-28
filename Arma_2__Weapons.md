@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [CfgWeapons](offline_stub "Category:CfgWeapons")
 
 ### Rifle Bases

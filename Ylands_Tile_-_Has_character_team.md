@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Has character team](index "Ylands Tile - Has character team"))  
 
 Categories: [Instructions](offline_stub "Category:Instructions")[Ylands 0.10](offline_stub "Category:Ylands 0.10")
 
-[![Ylands Tile - Has character team.png](/wikidata/images/4/46/Ylands_Tile_-_Has_character_team.png)](offline_stub)
+[![Ylands Tile - Has character team.png](_wikidata_images_4_46_Ylands_Tile_-_Has_character_team.png)](offline_stub)
 
 * Returns whenever target **character** have assigned given [**Team**](Ylands_Game_logic_-_Player_team "Ylands:Game logic - Player team").
 

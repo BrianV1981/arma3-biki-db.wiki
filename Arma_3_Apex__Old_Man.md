@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3apex oldman logo.png](/wikidata/images/thumb/e/e9/arma3apex_oldman_logo.png/350px-arma3apex_oldman_logo.png)](offline_stub)
+[![arma3apex oldman logo.png](_wikidata_images_thumb_e_e9_arma3apex_oldman_logo.png_350px-arma3apex_oldman_logo.png)](offline_stub)
 
 **Arma 3 Apex: Old Man** is a free bonus scenario for [Arma 3 Apex](Arma_3_Apex "Arma 3 Apex") owners. A beta released on December 17th, 2019 as a Steam Workshop Item, and it was later published as **a part of version 1.98** on April 14th, 2020.
 
@@ -22,11 +20,11 @@ This experimental scenario is a [Bohemia Incubator](https://incubator.bohemia.ne
 * **Experimental Design** – Our goal with this scenario is to provide freedom of choice and let real world logic apply to what you can (and cannot) do. At the same time, we have added a few convenience features to keep it fun, such as the option to wait and skip time, and the ability to fast travel between known safe houses. Additionally, you can choose to purchase all equipment directly on the black market – if you have enough money, of course. Lastly, Old Man's reputation system means that your actions can influence your relationship with Syndikat, which in turn determines their support for your cause.
 * **Free Content** – This free bonus scenario for [Arma 3 Apex](Arma_3_Apex "Arma 3 Apex") offers **more than 10 hours of game time**. It also comes with **a new static M2 .50 Caliber Machine Gun**, and adds **new assets** for community content creators to use, such as a Tanoa CSAT reskin of the Zamak truck, a red beret, malaria-infected civilian characters, and various decals and inventory items. These extras are currently only available as part of this Workshop item but will be added to the Arma 3 base game for free in a future platform update.
 
-* [![arma3apex oldman beta screenshot 01.jpg](/wikidata/images/thumb/c/c3/arma3apex_oldman_beta_screenshot_01.jpg/120px-arma3apex_oldman_beta_screenshot_01.jpg)](offline_stub)
-* [![arma3apex oldman beta screenshot 02.jpg](/wikidata/images/thumb/4/46/arma3apex_oldman_beta_screenshot_02.jpg/120px-arma3apex_oldman_beta_screenshot_02.jpg)](offline_stub)
-* [![arma3apex oldman beta screenshot 03.jpg](/wikidata/images/thumb/7/77/arma3apex_oldman_beta_screenshot_03.jpg/120px-arma3apex_oldman_beta_screenshot_03.jpg)](offline_stub)
-* [![arma3apex oldman beta screenshot 04.jpg](/wikidata/images/thumb/5/5e/arma3apex_oldman_beta_screenshot_04.jpg/120px-arma3apex_oldman_beta_screenshot_04.jpg)](offline_stub)
-* [![arma3apex oldman beta screenshot 05.jpg](/wikidata/images/thumb/6/64/arma3apex_oldman_beta_screenshot_05.jpg/120px-arma3apex_oldman_beta_screenshot_05.jpg)](offline_stub)
+* [![arma3apex oldman beta screenshot 01.jpg](_wikidata_images_thumb_c_c3_arma3apex_oldman_beta_screenshot_01.jpg_120px-arma3apex_oldman_beta_screenshot_01.jpg)](offline_stub)
+* [![arma3apex oldman beta screenshot 02.jpg](_wikidata_images_thumb_4_46_arma3apex_oldman_beta_screenshot_02.jpg_120px-arma3apex_oldman_beta_screenshot_02.jpg)](offline_stub)
+* [![arma3apex oldman beta screenshot 03.jpg](_wikidata_images_thumb_7_77_arma3apex_oldman_beta_screenshot_03.jpg_120px-arma3apex_oldman_beta_screenshot_03.jpg)](offline_stub)
+* [![arma3apex oldman beta screenshot 04.jpg](_wikidata_images_thumb_5_5e_arma3apex_oldman_beta_screenshot_04.jpg_120px-arma3apex_oldman_beta_screenshot_04.jpg)](offline_stub)
+* [![arma3apex oldman beta screenshot 05.jpg](_wikidata_images_thumb_6_64_arma3apex_oldman_beta_screenshot_05.jpg_120px-arma3apex_oldman_beta_screenshot_05.jpg)](offline_stub)
 
 ### Documentation
 

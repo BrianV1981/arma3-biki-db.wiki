@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Material templates](index "Material templates"))
 
 ## Air

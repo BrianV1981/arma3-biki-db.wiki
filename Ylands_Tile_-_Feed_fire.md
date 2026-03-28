@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Feed fire](index "Ylands Tile - Feed fire"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Feed Fire(Entity)
 
-[![YlandsTile-39.png](/wikidata/images/1/1c/YlandsTile-39.png)](offline_stub)
+[![YlandsTile-39.png](_wikidata_images_1_1c_YlandsTile-39.png)](offline_stub)
 
 ```
 static feed(target: YEntity): void;

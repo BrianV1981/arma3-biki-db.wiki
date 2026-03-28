@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Texturing](offline_stub "Category:ArmA: Armed Assault: Texturing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 3: Editing](offline_stub "Category:Arma 3: Editing")[Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")
 
 ### ColorMap / diffuse
@@ -35,7 +33,7 @@ Normal mapping is a technique used to fake the lighting of surface bumps and den
 * _DT - detail texture (detail map), fading in mipmaps, average color should be 0.5
 * _CDT - colored detail texture (colored detail map), fading in mipmaps, average color should be 0.5 in all components
 * _MCO - multiply color, texture should be color neutral, same as CDT with difference of no fading in mipmaps
-* _DTSMDI - Map similar to SMDI map which preserves detail map inside R channel. [Multimaterial#5-8_DTSMDI_mapa](Multimaterial#5-8_DTSMDI_mapa "Multimaterial")
+* _DTSMDI - Map similar to SMDI map which preserves detail map inside R channel. [Multimaterial#5-8_DTSMDI_mapa](Multimaterial#5-8-dtsmdi-mapa-multimaterial)
 
 ### MacroTextures
 
@@ -44,7 +42,7 @@ Normal mapping is a technique used to fake the lighting of surface bumps and den
 Macro texture contains alternative data to basic texture.
 Representation of basic texture and macro texture for given place is selected by macrotexture alpha channel (1 means only macro texture , 0 means only basic texture). RGB is calculated as LERP with basic map. Detail map is applied on the end (last) thus overlay original and macro map.
 
-Calculation with macro map inside Multimaterial shader is different. With macromap we are trying to influence only average color in given place - overlaying of original layer will not happen.This technique is taken over from mixing with satellite mask which are conduct on terrain.. [Multimaterial#9_MC_mapa](Multimaterial#9_MC_mapa "Multimaterial")
+Calculation with macro map inside Multimaterial shader is different. With macromap we are trying to influence only average color in given place - overlaying of original layer will not happen.This technique is taken over from mixing with satellite mask which are conduct on terrain.. [Multimaterial#9_MC_mapa](Multimaterial#9-mc-mapa-multimaterial)
 
 In case of shader for trees RGB values are multiplying with basic colormap and alphachannel is used for lightmap (equivalent _AS)
 
@@ -58,8 +56,8 @@ In case of shader for trees RGB values are multiplying with basic colormap and a
 ### SpecularMaps
 
 * _SM - specular map, red channel is diffuse map, green channel is specular and blue channel is specular power multiplier (see more [HQ Normal Maps](HQ_Normal_Maps "HQ Normal Maps") )
-* _SMDI - optimized specular map onto bit depth [HQ_Normal_Maps#Optimized_specular_map_onto_bit_depth](HQ_Normal_Maps#Optimized_specular_map_onto_bit_depth "HQ Normal Maps")
-* _DTSMDI - Map similar to SMDI map which preserves detail map inside R channel. [Multimaterial#5-8_DTSMDI_mapa](Multimaterial#5-8_DTSMDI_mapa "Multimaterial")
+* _SMDI - optimized specular map onto bit depth [HQ_Normal_Maps#Optimized_specular_map_onto_bit_depth](HQ_Normal_Maps#optimized-specular-map-onto-bit-depth-hq-normal-maps)
+* _DTSMDI - Map similar to SMDI map which preserves detail map inside R channel. [Multimaterial#5-8_DTSMDI_mapa](Multimaterial#5-8-dtsmdi-mapa-multimaterial)
 
 ### mask
 

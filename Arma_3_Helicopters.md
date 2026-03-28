@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Categories: [Introduced with Arma 3 version 1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")[Arma 3: DLCs & Expansions](offline_stub "Category:Arma 3: DLCs & Expansions")
 
-[![arma3 helicopters logo.png](/wikidata/images/thumb/c/c4/arma3_helicopters_logo.png/250px-arma3_helicopters_logo.png)](offline_stub)
+[![arma3 helicopters logo.png](_wikidata_images_thumb_c_c4_arma3_helicopters_logo.png_250px-arma3_helicopters_logo.png)](offline_stub)
 
-Introduced with: [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")  
+Introduced with: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")  
 Released: Nov 04, 2026
 
 ### Introduction
@@ -21,7 +19,7 @@ Arma 3 Helicopters is a paid DLC that was first announced on May 1st, 2014. The 
 
 * VR Training for Helicopters
 * Five new time trails
-* [M-900](Arma_3_CfgVehicles_CIV#C_Heli_Light_01_civil_F "Arma 3 CfgVehicles CIV") - Civilian variant of the NATO MH-9 Hummingbird helicopter.
+* [M-900](Arma_3_CfgVehicles_CIV#c-heli-light-01-civil-f-arma-3-cfgvehicles-civ) - Civilian variant of the NATO MH-9 Hummingbird helicopter.
 * *Support* Multiplayer mode
 * Variety of Steam Achievements
 * Optional RotorLib flight model.
@@ -30,10 +28,10 @@ Arma 3 Helicopters is a paid DLC that was first announced on May 1st, 2014. The 
 
 ### Gallery
 
-* [![arma3 dlc helicopters screenshot 01.jpg](/wikidata/images/thumb/0/02/arma3_dlc_helicopters_screenshot_01.jpg/192px-arma3_dlc_helicopters_screenshot_01.jpg)](offline_stub)
-* [![arma3 dlc helicopters screenshot 02.jpg](/wikidata/images/thumb/6/6d/arma3_dlc_helicopters_screenshot_02.jpg/192px-arma3_dlc_helicopters_screenshot_02.jpg)](offline_stub)
-* [![arma3 dlc helicopters screenshot 03.jpg](/wikidata/images/thumb/8/81/arma3_dlc_helicopters_screenshot_03.jpg/192px-arma3_dlc_helicopters_screenshot_03.jpg)](offline_stub)
-* [![arma3 dlc helicopters screenshot 04.jpg](/wikidata/images/thumb/4/43/arma3_dlc_helicopters_screenshot_04.jpg/192px-arma3_dlc_helicopters_screenshot_04.jpg)](offline_stub)
+* [![arma3 dlc helicopters screenshot 01.jpg](_wikidata_images_thumb_0_02_arma3_dlc_helicopters_screenshot_01.jpg_192px-arma3_dlc_helicopters_screenshot_01.jpg)](offline_stub)
+* [![arma3 dlc helicopters screenshot 02.jpg](_wikidata_images_thumb_6_6d_arma3_dlc_helicopters_screenshot_02.jpg_192px-arma3_dlc_helicopters_screenshot_02.jpg)](offline_stub)
+* [![arma3 dlc helicopters screenshot 03.jpg](_wikidata_images_thumb_8_81_arma3_dlc_helicopters_screenshot_03.jpg_192px-arma3_dlc_helicopters_screenshot_03.jpg)](offline_stub)
+* [![arma3 dlc helicopters screenshot 04.jpg](_wikidata_images_thumb_4_43_arma3_dlc_helicopters_screenshot_04.jpg_192px-arma3_dlc_helicopters_screenshot_04.jpg)](offline_stub)
 
 Trailer
 

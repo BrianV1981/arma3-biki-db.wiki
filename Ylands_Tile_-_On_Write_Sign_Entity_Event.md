@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Write Sign Entity Event](index "Ylands Tile - On Write Sign Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -47,7 +45,7 @@ See also:
 
 [Strangepete](offline_stub "User:Strangepete")
 :   Only returns whether or not the actions are enabled and shown to the pilot and co-pilot. This will still return TRUE if the pilot uses the 'Lock Controls' action to disable co-pilot controls.  
-    You can use the [Arma 3 Event Handler - Controls Shifted](Arma_3__Event_Handlers#ControlsShifted "Arma 3: Event Handlers") to detect 'Take Controls' or 'Release Controls' actions
+    You can use the [Arma 3 Event Handler - Controls Shifted](Arma_3__Event_Handlers#controlsshifted-arma-3-event-handlers) to detect 'Take Controls' or 'Release Controls' actions
 
 Retrieved from "<https://community.bistudio.com/wiki?title=isCopilotEnabled&oldid=369152>"
 

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Description:
 
     ⓘ
 
-    This command is meant to be used on human units. If used on vehicles, this command is [LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting") [GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting").
+    This command is meant to be used on human units. If used on vehicles, this command is [LALocal](Multiplayer_Scripting#locality-multiplayer-scripting) [GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting).
 
 Groups:
 :   [Unit Inventory](offline_stub "Category:Command Group: Unit Inventory")

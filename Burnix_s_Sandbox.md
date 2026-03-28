@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Burnix](offline_stub "User:Burnix")(Redirected from [Burnix's Sandbox](index "Burnix's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

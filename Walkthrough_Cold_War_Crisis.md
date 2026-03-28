@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Walkthrough:Cold War Crisis](index "Walkthrough:Cold War Crisis"))  
 
 Category: [Operation Flashpoint: Walkthroughs](offline_stub "Category:Operation Flashpoint: Walkthroughs")

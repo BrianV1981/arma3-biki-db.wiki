@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Header 2.jpg](/wikidata/images/thumb/e/e7/Header_2.jpg/800px-Header_2.jpg)](offline_stub)
 
 ## IC:ArmA Has Become Charlie Foxtrot

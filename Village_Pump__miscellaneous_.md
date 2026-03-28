@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 *Everything else that doesn't fit into the other categories...*
 
 |  |  |  |  |  |  |  |

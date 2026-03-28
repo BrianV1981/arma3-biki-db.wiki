@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3](offline_stub "Category:Arma 3")
 
 Please visit [this **overview page**](http://dev.arma3.com/ports) to learn more about our experimental client ports to **Mac** and options for **Linux**, including the limitations and F.A.Q.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 **Unmanned Aerial Vehicle (UAV)** module manages movement and access to aerial camera of UAV.
@@ -22,7 +20,7 @@ ca\modules\uav
 
 ### Editor setup
 
-[![Uav.jpg](/wikidata/images/5/5a/Uav.jpg)](offline_stub)
+[![Uav.jpg](_wikidata_images_5_5a_Uav.jpg)](offline_stub)
 Synchronize (F5) following objects to initialize the module:
 
 1. **UAV manager** - module manager.

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Official Tools](offline_stub "Category:Official Tools")
 
 ## Editing terrain and objects in Buldozer
@@ -7,7 +5,7 @@ Category: [Official Tools](offline_stub "Category:Official Tools")
 Start Buldozer: **Project** menu > **Connect to Buldozer** command (**CTRL+F7**) or click red exclamation button in the toolbar.
 When Buldozer is started for the first time or you change any textures (regenerating satellite segments, altering objects textures), it will converting all PNGs or TGAs to PAA format, which may take a while. If application does not respond, do not try to terminate it, let it finish its job.
 
-[![](/wikidata/images/thumb/9/97/Terrain_editing.jpg/200px-Terrain_editing.jpg)](offline_stub)
+[![](_wikidata_images_thumb_9_97_Terrain_editing.jpg_200px-Terrain_editing.jpg)](offline_stub)
 
 Editing terrain in Buldozer
 

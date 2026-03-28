@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2OA: Patches & Updates](offline_stub "Category:Arma 2OA: Patches & Updates")[Arma 2: DLC](offline_stub "Category:Arma 2: DLC")
 
 This article details the version history for [Arma 2: Private Military Company](Arma_2__Private_Military_Company "Arma 2: Private Military Company")
@@ -10,7 +8,7 @@ Available as part of the [v1.60](A2OA__Patch_v1.60 "A2OA: Patch v1.60") patch fo
 
 ## Version 1.01
 
-[Details and Download](Arma_2_PMC_Patch_v1.01 "Arma 2:PMC Patch v1.01") *(Available as part of the [v1.57](A2OA__Patch_v1.57#PMC_changelog_1.00-1.01 "A2OA: Patch v1.57") patch for [Arma 2: Operation Arrowhead](Arma_2__Operation_Arrowhead "Arma 2: Operation Arrowhead"))*
+[Details and Download](Arma_2_PMC_Patch_v1.01 "Arma 2:PMC Patch v1.01") *(Available as part of the [v1.57](A2OA__Patch_v1.57#pmc-changelog-100-101-a2oa-patch-v157) patch for [Arma 2: Operation Arrowhead](Arma_2__Operation_Arrowhead "Arma 2: Operation Arrowhead"))*
 
 ### Highlights
 

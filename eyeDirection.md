@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -68,7 +66,7 @@ See also:
 [Killzone_Kid](offline_stub "User:Killzone Kid") - [c](offline_stub "Special:Contributions/Killzone Kid")
 :   Posted on May 26, 2014 - 19:10 (UTC)
 :   This command should have really been named *headDirection* instead of eyeDirection as one could mistakenly think that eyes direction of your avatar correspond to the direction of the centre of your screen.
-    Play with the script in [Example 1](#Example_1) to find out limitations. If you need centre of screen direction, use [positionCameraToWorld](positionCameraToWorld "positionCameraToWorld") instead.
+    Play with the script in [Example 1](#example-1) to find out limitations. If you need centre of screen direction, use [positionCameraToWorld](positionCameraToWorld "positionCameraToWorld") instead.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=eyeDirection&oldid=377870>"
 

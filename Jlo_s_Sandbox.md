@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Jlo](offline_stub "User:Jlo")(Redirected from [Jlo's Sandbox](index "Jlo's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

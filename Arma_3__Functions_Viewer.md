@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
 The Functions Viewer allows you to view all functions, modded or default that are defined in CfgFunctions.
 
-[![](/wikidata/images/thumb/a/ad/A3_FunctionViewer_Overview.png/300px-A3_FunctionViewer_Overview.png)](offline_stub)
+[![](_wikidata_images_thumb_a_ad_A3_FunctionViewer_Overview.png_300px-A3_FunctionViewer_Overview.png)](offline_stub)
 
 The Functions Viewer UI in Arma 3.
 
@@ -29,12 +27,12 @@ Choose which config file should be used, can be:
 ### TAG Combobox
 
 Select the TAG the function uses. The TAG usually indicates for which project, mod or addon a function was created for.
-To learn more visit [Functions Library](Arma_3__Functions_Library#Adding_a_Function "Arma 3: Functions Library").
+To learn more visit [Functions Library](Arma_3__Functions_Library#adding-a-function-arma-3-functions-library).
 
 ### Category Combobox
 
 Select the category of the function. Categories can for example be: Actions, Math or Modules.
-To learn more visit [Functions Library](Arma_3__Functions_Library#Adding_a_Function "Arma 3: Functions Library").
+To learn more visit [Functions Library](Arma_3__Functions_Library#adding-a-function-arma-3-functions-library).
 
 ### Functions List
 
@@ -55,7 +53,7 @@ Most functions have a function header at the top of the code that shows useful i
 
 ### Recompile All Button
 
-Pressing that button will recompile all functions. However, this button is only activated in Eden Editor or if function recompiling is [allowed](Description.ext#allowFunctionsRecompile "Description.ext") in [Description.ext](Description.ext "Description.ext").
+Pressing that button will recompile all functions. However, this button is only activated in Eden Editor or if function recompiling is [allowed](Description.ext#allowfunctionsrecompile-descriptionext) in [Description.ext](Description.ext "Description.ext").
 
 ### Recompile Selected Button
 

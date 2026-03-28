@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Spearhead 1944](offline_stub "Category:Spearhead 1944")
 
 Thanks to [Bohemia Interactive](https://www.bohemia.net) and [Armahosts](https://www.armahosts.com) there are plenty of official servers available for Spearhead 1944.
@@ -14,20 +12,20 @@ This page provides an overview on these - what they offer, how to find them, and
 
 Available missions are all official MP missions in the Spearhead 1944 CDLC:
 
-* 1-24 COOP Campaign - [Operation Cobra](Spearhead_1944_Scenarios#Operation_Cobra "Spearhead 1944 Scenarios")
-* 1-4 COOP mission - [Der Zahnarzt](Spearhead_1944_Scenarios#COOP_04_Der_Zahnarzt "Spearhead 1944 Scenarios")
-* 1-6 COOP mission - [Attack on Mortain](Spearhead_1944_Scenarios#COOP_06_Attack_on_Mortain "Spearhead 1944 Scenarios")
-* 1-6 COOP mission - [Panzerkampfwagen](Spearhead_1944_Scenarios#COOP_06_Panzerkampfwagen "Spearhead 1944 Scenarios")
+* 1-24 COOP Campaign - [Operation Cobra](Spearhead_1944_Scenarios#operation-cobra-spearhead-1944-scenarios)
+* 1-4 COOP mission - [Der Zahnarzt](Spearhead_1944_Scenarios#coop-04-der-zahnarzt-spearhead-1944-scenarios)
+* 1-6 COOP mission - [Attack on Mortain](Spearhead_1944_Scenarios#coop-06-attack-on-mortain-spearhead-1944-scenarios)
+* 1-6 COOP mission - [Panzerkampfwagen](Spearhead_1944_Scenarios#coop-06-panzerkampfwagen-spearhead-1944-scenarios)
 
-And all [official SPE game modes](Spearhead_1944_Scenarios#Game_Modes "Spearhead 1944 Scenarios"):
+And all [official SPE game modes](Spearhead_1944_Scenarios#game-modes-spearhead-1944-scenarios):
 
 | Player count | Game Mode name | Type | Admin | Notes |
 | --- | --- | --- | --- | --- |
-| 1-10 | [SPE Combat Patrol](Spearhead_1944_Scenarios#COOP_10_Combat_Patrol "Spearhead 1944 Scenarios") | SP/COOP | Can force location if set via mission parameter   Can select the factions to be used | Can be played alone   Can be played with AI as group leader   Only group leader has map and compass in Veteran/Hardcore |
-| 1-10 | [SPE Escape](Spearhead_1944_Scenarios#COOP_10_Escape "Spearhead 1944 Scenarios") | SP/COOP | Can select the factions to be used   Can select the unit types to be used for players | Can be played alone   Can be played with AI as group leader   Only group leader has map and compass in Veteran/Hardcore |
-| 1-16 | [SPE Warlords](Spearhead_1944_Scenarios#WL_16_Warlords "Spearhead 1944 Scenarios") | PvP with AI or SP/COOP against AI | Can select the factions to be used | Can be played alone with other slots operated by AI |
-| 1-18 | [SPE Zeus GameMaster](Spearhead_1944_Scenarios#ZGM_18_Zeus_GameMaster "Spearhead 1944 Scenarios") | SP/COOP |  | Zeus Game Master slot must be used   Can be played alone |
-| 3-50 | [SPE Zeus GameMaster](Spearhead_1944_Scenarios#ZGM_50_Zeus_GameMaster "Spearhead 1944 Scenarios") | SP/COOP |  | Zeus Game Master slot must be used   Should have at least one player |
+| 1-10 | [SPE Combat Patrol](Spearhead_1944_Scenarios#coop-10-combat-patrol-spearhead-1944-scenarios) | SP/COOP | Can force location if set via mission parameter   Can select the factions to be used | Can be played alone   Can be played with AI as group leader   Only group leader has map and compass in Veteran/Hardcore |
+| 1-10 | [SPE Escape](Spearhead_1944_Scenarios#coop-10-escape-spearhead-1944-scenarios) | SP/COOP | Can select the factions to be used   Can select the unit types to be used for players | Can be played alone   Can be played with AI as group leader   Only group leader has map and compass in Veteran/Hardcore |
+| 1-16 | [SPE Warlords](Spearhead_1944_Scenarios#wl-16-warlords-spearhead-1944-scenarios) | PvP with AI or SP/COOP against AI | Can select the factions to be used | Can be played alone with other slots operated by AI |
+| 1-18 | [SPE Zeus GameMaster](Spearhead_1944_Scenarios#zgm-18-zeus-gamemaster-spearhead-1944-scenarios) | SP/COOP |  | Zeus Game Master slot must be used   Can be played alone |
+| 3-50 | [SPE Zeus GameMaster](Spearhead_1944_Scenarios#zgm-50-zeus-gamemaster-spearhead-1944-scenarios) | SP/COOP |  | Zeus Game Master slot must be used   Should have at least one player |
 
 #### Bohemia Interactive Server Table
 
@@ -197,7 +195,7 @@ Add the IP and port found in the server tables above.
 
 To be able to change **difficulty level** or **mission**, or to customize the experience via [mission parameters](Mission_Parameters "Mission Parameters") (top right button in the mission lobby) or **custom dialogs at the mission start**, you need to become **server admin**.
 
-1. [Open the chat window](Multiplayer_Server_Commands#HowTo "Multiplayer Server Commands")
+1. [Open the chat window](Multiplayer_Server_Commands#howto-multiplayer-server-commands)
 2. Type `#login ww2admin` ([ OFFICIAL ]) / `#login admin` ([Official by Armahosts.com])
 3. Adjust the [mission parameters](Mission_Parameters "Mission Parameters") when in the mission lobby (bottom in the top right) or adjust settings/locations at mission start in custom dialogs
 

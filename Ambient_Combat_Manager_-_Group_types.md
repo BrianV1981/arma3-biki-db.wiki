@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 By default the ACM will select group types from *CfgGroups*, but you may want to use only a number of specific group types.

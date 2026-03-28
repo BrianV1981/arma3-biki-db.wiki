@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Getting Started](index "Getting Started"))  
 
 Category: [Community Wiki](offline_stub "Category:Community Wiki")
@@ -11,7 +9,7 @@ You need to ask for an account creation, Wiki account that will be linked to you
 
 ### Do you need an account?
 
-[![Ylands](/wikidata/images/thumb/f/ff/Ylands_3D_Logo.png/60px-Ylands_3D_Logo.png)](offline_stub "Ylands")
+[![Ylands](_wikidata_images_thumb_f_ff_Ylands_3D_Logo.png_60px-Ylands_3D_Logo.png)](offline_stub "Ylands")
 
 For Ylands, see the [Ylands WIKI FAQ](Ylands_WIKI_FAQ "Ylands:WIKI FAQ")!
 

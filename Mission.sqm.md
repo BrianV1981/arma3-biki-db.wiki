@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
 [![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
@@ -132,7 +130,7 @@ Flag Details
 
 #### Mods
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") Mods listed here have is3DENMod = 1; set in [CfgPatches](Eden_Editor__Modding#Addon_Configuration "Eden Editor: Modding").
+[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04") Mods listed here have is3DENMod = 1; set in [CfgPatches](Eden_Editor__Modding#addon-configuration-eden-editor-modding).
 
 #### class ItemIDProvider
 
@@ -241,8 +239,8 @@ author="Bohemia Interactive";
 
 ### class OutroLoose
 
-Constituted of two sub-entries [class Intel](#class_Intel) and [class Entities](#class_Entities),
-This structure applies to [class Intro](#class_Intro), [class OutroWin](#class_OutroWin) and [class OutroLoose](#class_OutroLoose) as well.
+Constituted of two sub-entries [class Intel](#class-intel) and [class Entities](#class-entities),
+This structure applies to [class Intro](#class-intro), [class OutroWin](#class-outrowin) and [class OutroLoose](#class-outroloose) as well.
 
 #### class Intel
 

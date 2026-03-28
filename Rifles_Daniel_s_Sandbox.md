@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Rifles Daniel](offline_stub "User:Rifles Daniel")(Redirected from [Rifles Daniel's Sandbox](index "Rifles Daniel's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

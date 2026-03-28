@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![gm module photocamera.jpg](/wikidata/images/thumb/5/5d/gm_module_photocamera.jpg/300px-gm_module_photocamera.jpg)](offline_stub)
+[![gm module photocamera.jpg](_wikidata_images_thumb_5_5d_gm_module_photocamera.jpg_300px-gm_module_photocamera.jpg)](offline_stub)
 
 ## Overview
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addons](Category_ArmA__Armed_Assault__Addons "Category:ArmA: Armed Assault: Addons")
 
 by [6thSense.eu](6thSense.eu "6thSense.eu")
@@ -8,10 +6,10 @@ by [6thSense.eu](6thSense.eu "6thSense.eu")
 
 This package contains 4 Modules by 6thSense.eu:
 
-* [6thSense.eu AIAccuracy](6thSense.eu_Pack2#AIAccuracy "6thSense.eu:Pack2") - Gives the AI better ability to spot and identify enemies. Unlike TrueRangeAI, it is a lot less aggressive
-* [6thSense.eu AIRange](6thSense.eu_Pack2#AIRange "6thSense.eu:Pack2") - Gives the AI the possibility to engage from further ranges. Basicly, they are a little better able to spot due to AIAccuracy addon. But they are able to fire back from further or engage earlier due to AIRange
-* [6thSense.eu Reloadtime](6thSense.eu_Pack2#Reloadtime "6thSense.eu:Pack2") - Updated reloadtimes of rifles with values that are closer to reallife
-* [6thSense.eu Weaponsway](6thSense.eu_Pack2#Weaponsway "6thSense.eu:Pack2") - Updated weapon sway values. Rifles move more realisticly in hand while standing, sitting, laying down etc. etc.
+* [6thSense.eu AIAccuracy](6thSense.eu_Pack2#aiaccuracy-6thsenseeupack2) - Gives the AI better ability to spot and identify enemies. Unlike TrueRangeAI, it is a lot less aggressive
+* [6thSense.eu AIRange](6thSense.eu_Pack2#airange-6thsenseeupack2) - Gives the AI the possibility to engage from further ranges. Basicly, they are a little better able to spot due to AIAccuracy addon. But they are able to fire back from further or engage earlier due to AIRange
+* [6thSense.eu Reloadtime](6thSense.eu_Pack2#reloadtime-6thsenseeupack2) - Updated reloadtimes of rifles with values that are closer to reallife
+* [6thSense.eu Weaponsway](6thSense.eu_Pack2#weaponsway-6thsenseeupack2) - Updated weapon sway values. Rifles move more realisticly in hand while standing, sitting, laying down etc. etc.
 
 You do not have to use every module.
 

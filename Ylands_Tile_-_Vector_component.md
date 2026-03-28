@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Vector component](index "Ylands Tile - Vector component"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

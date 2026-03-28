@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   [![BIS fnc typeText2.gif](/wikidata/images/thumb/e/e3/BIS_fnc_typeText2.gif/400px-BIS_fnc_typeText2.gif)](offline_stub)
+:   [![BIS fnc typeText2.gif](_wikidata_images_thumb_e_e3_BIS_fnc_typeText2.gif_400px-BIS_fnc_typeText2.gif)](offline_stub)
 
     Types a structured text on the screen, letter by letter, cursor blinking. Note that line returns are manual, unlike [BIS_fnc_typeText](BIS_fnc_typeText "BIS fnc typeText").
 

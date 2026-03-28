@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Motodachi](offline_stub "User:Motodachi")(Redirected from [Motodachi's Sandbox](index "Motodachi's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

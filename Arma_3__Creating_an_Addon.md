@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
 This page explains the steps required to create an addon ([PBO](PBO_File_Format "PBO File Format") file).
@@ -19,13 +17,13 @@ It is recommended to organize the files into subfolders to avoid clutter.
 
 In order to make this addon fully functional, at least two additional steps are required, which are explained in further detail in the subsequent sections:
 
-* A file named [config.cpp](#Config.cpp) should be created in the root of the Addon Folder for the game to be able to recognize the addon contents.
-* Paths to all files in the addon, such as script paths, model paths, etc. should be adjusted with respect to the [Addon Prefix](#Addon_Prefix).
+* A file named [config.cpp](#configcpp) should be created in the root of the Addon Folder for the game to be able to recognize the addon contents.
+* Paths to all files in the addon, such as script paths, model paths, etc. should be adjusted with respect to the [Addon Prefix](#addon-prefix).
 
 ## Addon Prefix
 
 In simple terms, Addon Prefix is a virtual (in-game) path to the root folder of an addon. The game uses the addon prefix to find the files in the addon. This virtual path should preferably be unique to prevent collision with other addon files.
-The addon prefix is added to the [PBO properties](PBO_File_Format#Arma_PBO "PBO File Format") by the packing tool.
+The addon prefix is added to the [PBO properties](PBO_File_Format#arma-pbo-pbo-file-format) by the packing tool.
 
 The addon prefix is typically a single word:
 
@@ -46,7 +44,7 @@ My_Faction_Mod\Faction_Name\Vehicles
 ```
 
 It is also possible to use the same Addon Prefix in multiple addons (for example, to split an addon into smaller ones)
-However, note that their class names in [CfgPatches](#Config.cpp) must be different.
+However, note that their class names in [CfgPatches](#configcpp) must be different.
 
 Once the addon prefix is set, the path to addon files will be as follows:
 
@@ -134,7 +132,7 @@ The above config is just an example for demonstration purposes. For more details
 Visit [this page](Class_Inheritance "Class Inheritance") to learn more about config classes.
 
 All added/modified config classes, such as [CfgVehicles](CfgVehicles "CfgVehicles") (objects, backpacks), [CfgWeapons](CfgWeapons "CfgWeapons") (weapons, weapon attachments, uniforms, vests, etc.), [CfgMagazines](offline_stub "CfgMagazines (page does not exist)") (magazines, grenades, mines, etc.), [CfgAmmo](CfgAmmo "CfgAmmo") (projectiles, submunition, etc.), [CfgFunctions](CfgFunctions "CfgFunctions") (registered scripts), [CfgCloudlets](offline_stub "CfgCloudlets (page does not exist)") (particles), [GUI elements](GUI_Tutorial "GUI Tutorial"), etc. need to be added to this file.  
-If the config.cpp file gets too big (which happens a lot with large mods), it is recommended to split it into separate files (e.g. CfgFunctions.hpp for CfgFunctions, etc.), and [#include](PreProcessor_Commands#.23include "PreProcessor Commands") them in the **config.cpp** file:
+If the config.cpp file gets too big (which happens a lot with large mods), it is recommended to split it into separate files (e.g. CfgFunctions.hpp for CfgFunctions, etc.), and [#include](PreProcessor_Commands#23include-preprocessor-commands) them in the **config.cpp** file:
 
 ```
 // All addons must have this class
@@ -186,7 +184,7 @@ The private keys, as the name suggests, should never be given to the public!
 #### Public Key
 
 A public key is a file in .bikey format. It is used by the server to check the addon signatures.   
-It is safe to give these files to the public (typically published with the mod itself; see [Mod Folder Structure](#Mod_Folder_Structure)).
+It is safe to give these files to the public (typically published with the mod itself; see [Mod Folder Structure](#mod-folder-structure)).
 
 #### Signature
 
@@ -209,11 +207,11 @@ There is no need to create a new key with every version of an addon. That would 
 
 **Main interface**
 
-[![Folder Setup in Addon Builder](/wikidata/images/thumb/4/4a/Addon_Builder_Folder_Setup.png/300px-Addon_Builder_Folder_Setup.png)](offline_stub "Folder Setup in Addon Builder")
+[![Folder Setup in Addon Builder](_wikidata_images_thumb_4_4a_Addon_Builder_Folder_Setup.png_300px-Addon_Builder_Folder_Setup.png)](offline_stub "Folder Setup in Addon Builder")
 
 * **Addon source directory:** Should be the path to the Addon folder
 * **Destination directory or filename:** The output folder which will contain the PBO file, as well as the signature (if "Sign output PBO" is checked)
-* **Sign Output PBO:** See [Signing the Addon](#Signing_the_Addon_(optional))
+* **Sign Output PBO:** See [Signing the Addon](#signing-the-addon-optional))
 * **Binarize:** Binarized configs are loaded faster by the game. They will also be checked for syntax errors during the packing process.
 
 **Options**
@@ -228,9 +226,9 @@ All files will be copied in their original folder structure with respect to the 
 
 ⓘ
 
-When the "Binarize" option is checked, all [#included](PreProcessor_Commands#.23include "PreProcessor Commands") **.hpp** files in **config.cpp** will be added to **config.bin** file. Therefore there is no need to add ***.hpp** to the list of files to add (unless they're used elsewhere in the mod, such as scripts)
+When the "Binarize" option is checked, all [#included](PreProcessor_Commands#23include-preprocessor-commands) **.hpp** files in **config.cpp** will be added to **config.bin** file. Therefore there is no need to add ***.hpp** to the list of files to add (unless they're used elsewhere in the mod, such as scripts)
 
-* **Addon Prefix:** See [Addon Prefix](#Addon_Prefix)
+* **Addon Prefix:** See [Addon Prefix](#addon-prefix)
 * **Path to private key file:** Set this path to the private key file (if "Sign output PBO" is checked)
 
 Other options can be left at their default values.
@@ -239,7 +237,7 @@ Finally, click on "Pack" to start the packing process.
 
 ### Mikero's pboProject
 
-Simply set the paths and click on Crunch. If the [Addon Prefix](#Addon_Prefix) is not defined, it will be set the same as the input folder name by default  
+Simply set the paths and click on Crunch. If the [Addon Prefix](#addon-prefix) is not defined, it will be set the same as the input folder name by default  
 Note that pboProject requires all files referenced in the config to be physically present in the P drive, even if they come from other mods. (for example, if you use a vanilla asset in your addon, such as A3\Data_F\Something.format, you must copy that file to P drive: P:\A3\Data_F\Something.format)
 
 ### HEMTT

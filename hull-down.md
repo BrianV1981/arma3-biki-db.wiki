@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [hull-down](index "hull-down"))  
 
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")

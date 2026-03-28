@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [H-'s Sandbox](index "H-'s Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

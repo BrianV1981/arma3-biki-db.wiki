@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
 ⓘ
@@ -9,7 +7,7 @@ See also:
 * [Arma 3: Functions Library](Arma_3__Functions_Library "Arma 3: Functions Library")
 * [Arma 3: Functions](offline_stub "Category:Arma 3: Functions")
 
-Last updated: [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
+Last updated: [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.10") [2.10](offline_stub "Category:Introduced with Arma 3 version 2.10")
 
 | Group | Category | Functions |
 | --- | --- | --- |
@@ -230,7 +228,7 @@ Last updated: [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_CfgFunctions "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-cfgfunctions-biki-export-scripts) page.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_CfgFunctions&oldid=330467>"
 

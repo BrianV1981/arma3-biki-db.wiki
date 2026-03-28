@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Game logic name](index "Ylands Tile - Game logic name"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Name
 
-[![YlandsTile-90-get.png](/wikidata/images/5/50/YlandsTile-90-get.png)](offline_stub)
+[![YlandsTile-90-get.png](_wikidata_images_5_50_YlandsTile-90-get.png)](offline_stub)
 
-[![YlandsTile-90-set.png](/wikidata/images/6/6e/YlandsTile-90-set.png)](offline_stub)
+[![YlandsTile-90-set.png](_wikidata_images_6_6e_YlandsTile-90-set.png)](offline_stub)
 
 ```
 get name(): string;

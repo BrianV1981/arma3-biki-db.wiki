@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.02") [1.02](offline_stub "Category:Introduced with Arma 3 version 1.02")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.02") [1.02](offline_stub "Category:Introduced with Arma 3 version 1.02")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -14,7 +12,7 @@ Description:
 
     ⓘ
 
-    See [Arma 3: CfgIdentities - NameSounds](Arma_3__CfgIdentities#NameSounds "Arma 3: CfgIdentities") for common values.  
+    See [Arma 3: CfgIdentities - NameSounds](Arma_3__CfgIdentities#namesounds-arma-3-cfgidentities) for common values.  
     Note that any word from <configFile> [>>](config_greater_greater_name) "RadioProtocolENG" [>>](config_greater_greater_name) "Words" is accepted (e.g "veh_infantry_Sniper_s").
 
 Groups:

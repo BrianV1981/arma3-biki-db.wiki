@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math abs](index "Ylands Tile - Math abs"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

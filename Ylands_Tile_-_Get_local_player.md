@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get local player](index "Ylands Tile - Get local player"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Local Player()
 
-[![YlandsTile-861.png](/wikidata/images/4/43/YlandsTile-861.png)](offline_stub)
+[![YlandsTile-861.png](_wikidata_images_4_43_YlandsTile-861.png)](offline_stub)
 
 ```
 static getPlayer(): YCharacter;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Color lerp](index "Ylands Tile - Color lerp"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

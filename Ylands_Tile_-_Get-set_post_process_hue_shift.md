@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set post process hue shift](index "Ylands Tile - Get-set post process hue shift"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Hue Shift
 
-[![YlandsTile-784-get.png](/wikidata/images/5/5f/YlandsTile-784-get.png)](offline_stub)
+[![YlandsTile-784-get.png](_wikidata_images_5_5f_YlandsTile-784-get.png)](offline_stub)
 
-[![YlandsTile-784-set.png](/wikidata/images/d/d4/YlandsTile-784-set.png)](offline_stub)
+[![YlandsTile-784-set.png](_wikidata_images_d_d4_YlandsTile-784-set.png)](offline_stub)
 
 ```
 get hueShift(): number;

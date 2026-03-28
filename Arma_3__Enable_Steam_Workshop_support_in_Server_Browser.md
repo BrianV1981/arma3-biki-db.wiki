@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
 [Arma 3: Launcher](Arma_3__Launcher "Arma 3: Launcher") Server Browser can pair server mods with Steam Workshop items, activate required mods before joining the server and/or subscribe and download missing mods. At the present moment, the mods are paired only by *Steam Workshop item identifier*. Server administrators have to set this identifier to required Workshop item, otherwise user will have activate mods manually.

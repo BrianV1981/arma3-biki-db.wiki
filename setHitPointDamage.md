@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -43,13 +41,13 @@ since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.pn
 
     * It can be used to show "killed by player" in debriefing statistics and kill messages in the chat (if death messages are enabled).
     * It will alter the killer's [rating](rating "rating") as if the killer directly killed the unit.
-    * It will be listed as _killer parameter in the [Killed](Arma_3__Event_Handlers#Killed "Arma 3: Event Handlers") event handler.
+    * It will be listed as _killer parameter in the [Killed](Arma_3__Event_Handlers#killed-arma-3-event-handlers) event handler.
 
 since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.12") [2.12](offline_stub "Category:Introduced with Arma 3 version 2.12")
 :   instigator: [Object](Object "Object") - (Optional, default [objNull](objNull "objNull")) the person that instigated the damage.
 
     * if a tank is a killer, the tank gunner that pulled the trigger is instigator
-    * it will be listed as _instigator parameter in the [Killed](Arma_3__Event_Handlers#Killed "Arma 3: Event Handlers") event handler.
+    * it will be listed as _instigator parameter in the [Killed](Arma_3__Event_Handlers#killed-arma-3-event-handlers) event handler.
 
 since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/25px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.18") [2.18](offline_stub "Category:Introduced with Arma 3 version 2.18")
 :   breakRotor: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) if the hitpoint is rotor on a helicopter, [true](true "true") will break the rotor as well as play corresponding sound if 'useEffects' is also [true](true "true").
@@ -71,7 +69,7 @@ Example 2:
 ### Additional Information
 
 See also:
-:   [getHitPointDamage](getHitPointDamage "getHitPointDamage") [getAllHitPointsDamage](getAllHitPointsDamage "getAllHitPointsDamage") [setHit](setHit "setHit") [getHit](getHit "getHit") [setDamage](setDamage "setDamage") [damage](damage "damage") [getHitIndex](getHitIndex "getHitIndex") [setHitIndex](setHitIndex "setHitIndex") [forceHitPointsDamageSync](forceHitPointsDamageSync "forceHitPointsDamageSync") [BIS_fnc_setHitPointDamage](BIS_fnc_setHitPointDamage "BIS fnc setHitPointDamage") [Common TKOH Hit Points](getHitPointDamage#Notes "getHitPointDamage")
+:   [getHitPointDamage](getHitPointDamage "getHitPointDamage") [getAllHitPointsDamage](getAllHitPointsDamage "getAllHitPointsDamage") [setHit](setHit "setHit") [getHit](getHit "getHit") [setDamage](setDamage "setDamage") [damage](damage "damage") [getHitIndex](getHitIndex "getHitIndex") [setHitIndex](setHitIndex "setHitIndex") [forceHitPointsDamageSync](forceHitPointsDamageSync "forceHitPointsDamageSync") [BIS_fnc_setHitPointDamage](BIS_fnc_setHitPointDamage "BIS fnc setHitPointDamage") [Common TKOH Hit Points](getHitPointDamage#notes-gethitpointdamage)
 
 ### Notes
 

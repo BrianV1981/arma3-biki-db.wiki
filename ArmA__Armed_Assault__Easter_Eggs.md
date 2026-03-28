@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")[Easter Eggs](offline_stub "Category:Easter Eggs")
 
 Just as in [Operation Flashpoint and Operation Flashpoint: Resistance](Operation_Flashpoint__Easter_Eggs "Operation Flashpoint: Easter Eggs"), there are quite a few Easter Eggs to be found in Armed Assault.
@@ -10,7 +8,7 @@ Other surprising and funny objects in the game, which wouldn't fully qualify as 
 
 ## Santa in the Chimney
 
-[![](/wikidata/images/thumb/e/e5/ArmA_EasterEgg3.jpg/150px-ArmA_EasterEgg3.jpg)](offline_stub)
+[![](_wikidata_images_thumb_e_e5_ArmA_EasterEgg3.jpg_150px-ArmA_EasterEgg3.jpg)](offline_stub)
 
 Santa Easter Egg  
 Credits: leedeth
@@ -19,7 +17,7 @@ As a runner up to OFP's most famous easter egg, many users reported BIS to have 
 
 ## Ghosthouse face in the wall
 
-[![](/wikidata/images/thumb/3/30/ArmA_Easter2.jpg/150px-ArmA_Easter2.jpg)](offline_stub)
+[![](_wikidata_images_thumb_3_30_ArmA_Easter2.jpg_150px-ArmA_Easter2.jpg)](offline_stub)
 
 Face in The Wall  
 Credits: [Redface](offline_stub "User:Redface")
@@ -30,7 +28,7 @@ Notice the brand of the car too.
 
 ## Beverly Hills on Sahrani
 
-[![](/wikidata/images/thumb/d/da/Arma_eegg_01.jpg/150px-Arma_eegg_01.jpg)](offline_stub)
+[![](_wikidata_images_thumb_d_da_Arma_eegg_01.jpg_150px-Arma_eegg_01.jpg)](offline_stub)
 
 90210 Postal code
 
@@ -40,7 +38,7 @@ Remember [Beverly Hills 90210](https://en.wikipedia.org/wiki/Beverly_Hills_90210
 
 ## Jara Cimrman's quote
 
-[![](/wikidata/images/thumb/4/44/Arma_eegg_02.jpg/150px-Arma_eegg_02.jpg)](offline_stub)
+[![](_wikidata_images_thumb_4_44_Arma_eegg_02.jpg_150px-Arma_eegg_02.jpg)](offline_stub)
 
 "Future is dedicated to aluminium"
 
@@ -48,7 +46,7 @@ Text on dicator's statue says "EL FUTURO PERTENECE AL ALUMINIO" ("Future belongs
 
 ## Random signs and hidden meanings
 
-[![](/wikidata/images/thumb/e/e0/ArmA_Pivo.jpg/150px-ArmA_Pivo.jpg)](offline_stub)
+[![](_wikidata_images_thumb_e_e0_ArmA_Pivo.jpg_150px-ArmA_Pivo.jpg)](offline_stub)
 
 Credits: armedassault.info
 
@@ -58,7 +56,7 @@ Both words were tagged with "el" to make them fit into the Spanish-themed enviro
 
 ## AA pod control
 
-[![](/wikidata/images/thumb/a/af/ArmA_AAtetris.jpg/150px-ArmA_AAtetris.jpg)](offline_stub)
+[![](_wikidata_images_thumb_a_af_ArmA_AAtetris.jpg_150px-ArmA_AAtetris.jpg)](offline_stub)
 
 AA pod with tetris on. Credits: rundll.exe
 
@@ -66,7 +64,7 @@ The computer on the AA pod (found in 1.14: Warfare) displays a game of tetris.
 
 ## Mission 13 Blood, Sweat and Tears
 
-[![](/wikidata/images/thumb/0/09/ArmA_BloodSweatAndTears_San.jpg/150px-ArmA_BloodSweatAndTears_San.jpg)](offline_stub)
+[![](_wikidata_images_thumb_0_09_ArmA_BloodSweatAndTears_San.jpg_150px-ArmA_BloodSweatAndTears_San.jpg)](offline_stub)
 
 "The Sandman"  
 Credits: Tyger
@@ -80,7 +78,7 @@ The screen will cutText "Hmm, I've been here before, have not I?"
 
 ## Aliens!
 
-A strange sound file, known as "nymand.ogg", containing the voices of aliens or munchkins can be found in the "Capture the Island" multiplayer mission. It can be heard by traveling to the south-west corner of the map, but there is an 80 percent chance that it will play. If the sound does not play, the mission must be restarted. One may also extract MP06ConquerTheIsland.Sara.pbo with a [PBO editing tool](ArmA__Community_Tools#PBO_Editing "ArmA: Community Tools") and navigate to the /sounds folder to play nymand.ogg with an OGG-compatible media player.
+A strange sound file, known as "nymand.ogg", containing the voices of aliens or munchkins can be found in the "Capture the Island" multiplayer mission. It can be heard by traveling to the south-west corner of the map, but there is an 80 percent chance that it will play. If the sound does not play, the mission must be restarted. One may also extract MP06ConquerTheIsland.Sara.pbo with a [PBO editing tool](ArmA__Community_Tools#pbo-editing-arma-community-tools) and navigate to the /sounds folder to play nymand.ogg with an OGG-compatible media player.
 
 In the czech language the meaning of the word "nymand" corresponds to the English word "loser", although "Niemand" means noone or nobody in Dutch and German.
 This particular ogg seems to be recreation of Czech voiceovers for frogs from "The Swamp of Despair" from the [Red Dwarf](https://en.wikipedia.org/wiki/Red_Dwarf)'s [Terrorform](https://en.wikipedia.org/wiki/Terrorform) episode, where frogs can be heard in the background saying "useless" instead of croaking.

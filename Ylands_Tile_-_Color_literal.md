@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Color literal](index "Ylands Tile - Color literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Color Magenta Literal
 
-[![YlandsTile-491.png](/wikidata/images/d/d2/YlandsTile-491.png)](offline_stub)
+[![YlandsTile-491.png](_wikidata_images_d_d2_YlandsTile-491.png)](offline_stub)
 
 ### Availability
 

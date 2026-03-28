@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Merge Requests](offline_stub "Category:Merge Requests")[ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault")
 
 ↘  

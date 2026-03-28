@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Loading Screens](index "Arma 3 Loading Screens"))  
 
 Category: [Arma 3: Editing](offline_stub "Category:Arma 3: Editing")
 
-[![Take On Helicopters](/wikidata/images/thumb/d/db/tkoh_logo_small.png/32px-tkoh_logo_small.png)](offline_stub "Take On Helicopters")
+[![Take On Helicopters](_wikidata_images_thumb_d_db_tkoh_logo_small.png_32px-tkoh_logo_small.png)](offline_stub "Take On Helicopters")
 
 This page is about Arma 3 configuration; for Take On Helicopters, see [Take On Helicopters: Loading Screens](Take_On_Helicopters__Loading_Screens "Take On Helicopters: Loading Screens").
 
@@ -13,10 +11,10 @@ This page is about Arma 3 configuration; for Take On Helicopters, see [Take On H
 * **Map** - based on currently loaded world; full screen. Configured in world config, cannot be changed in mission.
 * **Mission** - previews currently loaded mission; fixed size. Configured in mission.
 
-* [![Singleplayer mission](/wikidata/images/thumb/9/99/A3_loading_mission.jpg/800px-A3_loading_mission.jpg)](offline_stub "Singleplayer mission")
+* [![Singleplayer mission](_wikidata_images_thumb_9_99_A3_loading_mission.jpg_800px-A3_loading_mission.jpg)](offline_stub "Singleplayer mission")
 
   Singleplayer mission
-* [![Multiplayer mission with missing configuration](/wikidata/images/thumb/3/32/A3_loading_unknown.jpg/800px-A3_loading_unknown.jpg)](offline_stub "Multiplayer mission with missing configuration")
+* [![Multiplayer mission with missing configuration](_wikidata_images_thumb_3_32_A3_loading_unknown.jpg_800px-A3_loading_unknown.jpg)](offline_stub "Multiplayer mission with missing configuration")
 
   Multiplayer mission with missing configuration
 

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Community Wiki](offline_stub "Category:Community Wiki")
 
-[![bohemia interactive logo black.png](/wikidata/images/thumb/b/b9/bohemia_interactive_logo_black.png/200px-bohemia_interactive_logo_black.png)](Bohemia_Interactive_Community_About "Bohemia Interactive Community:About")
+[![bohemia interactive logo black.png](_wikidata_images_thumb_b_b9_bohemia_interactive_logo_black.png_200px-bohemia_interactive_logo_black.png)](Bohemia_Interactive_Community_About "Bohemia Interactive Community:About")
 
 **Welcome to the Bohemia Interactive Community Wiki, a.k.a BIKI.**
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -17,8 +15,8 @@ Category: [Control Types](offline_stub "Category:Control Types")
 
 The Checkboxes (also known as textual checkboxes) are a set of state change buttons, ordered by columns and rows. Unlike the Toolbox Control more than one button can become active. Maximum number of checkboxes available for a single control is 32. It is possible to create more than 32 checkboxes, however over-the-limit checkboxes will just become duplicates. CT_CHECKBOXES fully inherits from [CT_TOOLBOX](CT_TOOLBOX "CT TOOLBOX"), the difference is that with CheckBoxes one can make multiple selections or have no item selected. When CheckBoxes style is ST_PICTURE, the strings property is treated as array of textures, and checked_strings property is ignored.
 
-* [![CCheckBoxes.jpg](/wikidata/images/thumb/a/a3/CCheckBoxes.jpg/240px-CCheckBoxes.jpg)](offline_stub)
-* [![CCheckBoxes picture.jpg](/wikidata/images/thumb/c/c0/CCheckBoxes_picture.jpg/240px-CCheckBoxes_picture.jpg)](offline_stub)
+* [![CCheckBoxes.jpg](_wikidata_images_thumb_a_a3_CCheckBoxes.jpg_240px-CCheckBoxes.jpg)](offline_stub)
+* [![CCheckBoxes picture.jpg](_wikidata_images_thumb_c_c0_CCheckBoxes_picture.jpg_240px-CCheckBoxes_picture.jpg)](offline_stub)
 
 ### Related commands & functions
 
@@ -30,15 +28,15 @@ The Checkboxes (also known as textual checkboxes) are a set of state change butt
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [Events: Listbox](User_Interface_Event_Handlers#Listbox_events "User Interface Event Handlers")
-* [Events: Checkbox](User_Interface_Event_Handlers#Checkbox_events "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [Events: Listbox](User_Interface_Event_Handlers#listbox-events-user-interface-event-handlers)
+* [Events: Checkbox](User_Interface_Event_Handlers#checkbox-events-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -228,7 +226,7 @@ values[] = {1,2,3,4};
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

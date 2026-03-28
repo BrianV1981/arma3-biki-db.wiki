@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [OFP: TroubleShooting](index "OFP: TroubleShooting"))  
 
 Category: [Operation Flashpoint: Troubleshooting](offline_stub "Category:Operation Flashpoint: Troubleshooting")

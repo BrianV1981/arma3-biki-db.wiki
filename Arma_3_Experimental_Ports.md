@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Experimental Ports](index "Arma 3 Experimental Ports"))  
 
 Category: [Arma 3](offline_stub "Category:Arma 3")

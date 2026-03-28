@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
 
 [Take On Helicopters](Category_Take_On_Helicopters "Category:Take On Helicopters") presents the players with a powerful - and sometimes overwhelming - Editor.
@@ -22,7 +20,7 @@ The goal of this section is to introduce new players to the basics, and show som
 2. **Editor interface**
    * We've updated the community wiki page, which explains the basic principles, icons, etc: [Mission Editor](Mission_Editor "Mission Editor")
 
-* [![Seattle Terrain in the Editor menu](/wikidata/images/thumb/2/2c/tkoh_FIG_Started.jpg/120px-tkoh_FIG_Started.jpg)](File_tkoh_FIG_Started.jpg "Seattle Terrain in the Editor menu")
+* [![Seattle Terrain in the Editor menu](_wikidata_images_thumb_2_2c_tkoh_FIG_Started.jpg_120px-tkoh_FIG_Started.jpg)](File_tkoh_FIG_Started.jpg "Seattle Terrain in the Editor menu")
 
   Seattle Terrain in the Editor menu
 
@@ -30,7 +28,7 @@ The goal of this section is to introduce new players to the basics, and show som
 
 1. **Create a Save**
    * Select the "Save" Icon (or press Ctrl + S) to open the save dialogue
-   * Enter a save-name to store your mission as [Mission Folder](Mission_Editor__External#Mission_Folder "Mission Editor: External").
+   * Enter a save-name to store your mission as [Mission Folder](Mission_Editor__External#mission-folder-mission-editor-external).
 2. **Place the Heliport**
    * Select the "Modules" Icon (or press F7)
    * Double-click anywhere on the map, pick "Heliport", and click "OK".
@@ -62,22 +60,22 @@ The goal of this section is to introduce new players to the basics, and show som
    * You should start, at the heliport, in a heavy helicopter, and might be able to see the ship you placed.
    * If you don't, something is wrong, and you should check to see if you've made an error!
 
-* [![Modules interface with heliport selected](/wikidata/images/thumb/9/93/tkoh_FIG_Modules.jpg/120px-tkoh_FIG_Modules.jpg)](File_tkoh_FIG_Modules.jpg "Modules interface with heliport selected")
+* [![Modules interface with heliport selected](_wikidata_images_thumb_9_93_tkoh_FIG_Modules.jpg_120px-tkoh_FIG_Modules.jpg)](File_tkoh_FIG_Modules.jpg "Modules interface with heliport selected")
 
   Modules interface with heliport selected
-* [![Unit interface with Player selected](/wikidata/images/thumb/3/38/tkoh_FIG_Player.jpg/120px-tkoh_FIG_Player.jpg)](File_tkoh_FIG_Player.jpg "Unit interface with Player selected")
+* [![Unit interface with Player selected](_wikidata_images_thumb_3_38_tkoh_FIG_Player.jpg_120px-tkoh_FIG_Player.jpg)](File_tkoh_FIG_Player.jpg "Unit interface with Player selected")
 
   Unit interface with Player selected
-* [![Unit interface with heavy heli selected](/wikidata/images/thumb/2/2c/tkoh_FIG_HeavyHeli.jpg/120px-tkoh_FIG_HeavyHeli.jpg)](File_tkoh_FIG_HeavyHeli.jpg "Unit interface with heavy heli selected")
+* [![Unit interface with heavy heli selected](_wikidata_images_thumb_2_2c_tkoh_FIG_HeavyHeli.jpg_120px-tkoh_FIG_HeavyHeli.jpg)](File_tkoh_FIG_HeavyHeli.jpg "Unit interface with heavy heli selected")
 
   Unit interface with heavy heli selected
-* [![Unit interface with Player selected](/wikidata/images/thumb/b/ba/tkoh_FIG_Sync.jpg/120px-tkoh_FIG_Sync.jpg)](File_tkoh_FIG_Sync.jpg "Unit interface with Player selected")
+* [![Unit interface with Player selected](_wikidata_images_thumb_b_ba_tkoh_FIG_Sync.jpg_120px-tkoh_FIG_Sync.jpg)](File_tkoh_FIG_Sync.jpg "Unit interface with Player selected")
 
   Unit interface with Player selected
-* [![Unit interface with a ship selected](/wikidata/images/thumb/2/29/tkoh_FIG_Ship.jpg/120px-tkoh_FIG_Ship.jpg)](File_tkoh_FIG_Ship.jpg "Unit interface with a ship selected")
+* [![Unit interface with a ship selected](_wikidata_images_thumb_2_29_tkoh_FIG_Ship.jpg_120px-tkoh_FIG_Ship.jpg)](File_tkoh_FIG_Ship.jpg "Unit interface with a ship selected")
 
   Unit interface with a ship selected
-* [![A heavy helicopter facing Seattle](/wikidata/images/thumb/6/68/tkoh_FIG_Preview1.jpg/120px-tkoh_FIG_Preview1.jpg)](File_tkoh_FIG_Preview1.jpg "A heavy helicopter facing Seattle")
+* [![A heavy helicopter facing Seattle](_wikidata_images_thumb_6_68_tkoh_FIG_Preview1.jpg_120px-tkoh_FIG_Preview1.jpg)](File_tkoh_FIG_Preview1.jpg "A heavy helicopter facing Seattle")
 
   A heavy helicopter facing Seattle
 
@@ -88,7 +86,7 @@ The goal of this section is to introduce new players to the basics, and show som
    * Place a crate, by setting: Side ("Empty"), Class ("Objects (Military)"), Unit ("Container in net"), and click "OK".
    * Zoom in the view and move the object, by clicking, holding, and dragging it, so it is positioned directly above the empty ship.
    * To make it sit on the deck, we now need to raise the object by around two meters. Double click on the crate the open the "Edit Unit" Interface.
-   * In the 'initialisation' field, type [this](Magic_Variables#this_2) <setPos> [<position> [this](Magic_Variables#this_2) <select> 0, <position> [this](Magic_Variables#this_2) <select> 1, 2] and click "OK".
+   * In the 'initialisation' field, type [this](Magic_Variables#this-2) <setPos> [<position> [this](Magic_Variables#this-2) <select> 0, <position> [this](Magic_Variables#this-2) <select> 1, 2] and click "OK".
      + *note, this is an example of a scripting command, what we're doing is setting the position of the object, relative to where you place it, by adding 2 to the Z-axis of the object in 3D space*
 2. **Place a Trigger**
    * Select the "Trigger" Icon (or press F3) and double click somewhere nearby the ship and cargo.
@@ -127,22 +125,22 @@ The goal of this section is to introduce new players to the basics, and show som
    * You should then be prompted to fly back and drop off the cargo.
    * If you don't, something is wrong, and you should check to see if you've made an error!
 
-* [![Screenshot of the Edit Unit interface with a cargo and init script](/wikidata/images/thumb/5/57/tkoh_FIG_Script1.jpg/120px-tkoh_FIG_Script1.jpg)](File_tkoh_FIG_Script1.jpg "Screenshot of the Edit Unit interface with a cargo and init script")
+* [![Screenshot of the Edit Unit interface with a cargo and init script](_wikidata_images_thumb_5_57_tkoh_FIG_Script1.jpg_120px-tkoh_FIG_Script1.jpg)](File_tkoh_FIG_Script1.jpg "Screenshot of the Edit Unit interface with a cargo and init script")
 
   Screenshot of the Edit Unit interface with a cargo and init script
-* [![Insert Trigger Interface edited axis variables](/wikidata/images/thumb/7/7e/tkoh_FIG_Trigger1.jpg/120px-tkoh_FIG_Trigger1.jpg)](File_tkoh_FIG_Trigger1.jpg "Insert Trigger Interface edited axis variables")
+* [![Insert Trigger Interface edited axis variables](_wikidata_images_thumb_7_7e_tkoh_FIG_Trigger1.jpg_120px-tkoh_FIG_Trigger1.jpg)](File_tkoh_FIG_Trigger1.jpg "Insert Trigger Interface edited axis variables")
 
   Insert Trigger Interface edited axis variables
-* [![Connecting the unit to the trigger](/wikidata/images/thumb/6/6d/tkoh_FIG_Group1.jpg/120px-tkoh_FIG_Group1.jpg)](File_tkoh_FIG_Group1.jpg "Connecting the unit to the trigger")
+* [![Connecting the unit to the trigger](_wikidata_images_thumb_6_6d_tkoh_FIG_Group1.jpg_120px-tkoh_FIG_Group1.jpg)](File_tkoh_FIG_Group1.jpg "Connecting the unit to the trigger")
 
   Connecting the unit to the trigger
-* [![Insert Trigger Interface with edited On Act. variables](/wikidata/images/thumb/2/24/tkoh_FIG_Trigger2.jpg/120px-tkoh_FIG_Trigger2.jpg)](File_tkoh_FIG_Trigger2.jpg "Insert Trigger Interface with edited On Act. variables")
+* [![Insert Trigger Interface with edited On Act. variables](_wikidata_images_thumb_2_24_tkoh_FIG_Trigger2.jpg_120px-tkoh_FIG_Trigger2.jpg)](File_tkoh_FIG_Trigger2.jpg "Insert Trigger Interface with edited On Act. variables")
 
   Insert Trigger Interface with edited On Act. variables
-* [![Insert Waypoint Interface with scripted slingload attach](/wikidata/images/thumb/c/cd/tkoh_FIG_Waypoint1.jpg/120px-tkoh_FIG_Waypoint1.jpg)](File_tkoh_FIG_Waypoint1.jpg "Insert Waypoint Interface with scripted slingload attach")
+* [![Insert Waypoint Interface with scripted slingload attach](_wikidata_images_thumb_c_cd_tkoh_FIG_Waypoint1.jpg_120px-tkoh_FIG_Waypoint1.jpg)](File_tkoh_FIG_Waypoint1.jpg "Insert Waypoint Interface with scripted slingload attach")
 
   Insert Waypoint Interface with scripted slingload attach
-* [![Insert Waypoint Interface with scripted slingload detach](/wikidata/images/thumb/4/4a/tkoh_FIG_Waypoint2.jpg/120px-tkoh_FIG_Waypoint2.jpg)](File_tkoh_FIG_Waypoint2.jpg "Insert Waypoint Interface with scripted slingload detach")
+* [![Insert Waypoint Interface with scripted slingload detach](_wikidata_images_thumb_4_4a_tkoh_FIG_Waypoint2.jpg_120px-tkoh_FIG_Waypoint2.jpg)](File_tkoh_FIG_Waypoint2.jpg "Insert Waypoint Interface with scripted slingload detach")
 
   Insert Waypoint Interface with scripted slingload detach
 
@@ -166,13 +164,13 @@ The goal of this section is to introduce new players to the basics, and show som
    * Enter a Name for your mission and, if you like, a description.
      + *note, the description is only visible in Multiplayer, the single-player overview is defined elsewhere*
 
-* [![Insert Waypoint Interface with scripted land](/wikidata/images/thumb/1/11/tkoh_FIG_Waypoint3.jpg/120px-tkoh_FIG_Waypoint3.jpg)](File_tkoh_FIG_Waypoint3.jpg "Insert Waypoint Interface with scripted land")
+* [![Insert Waypoint Interface with scripted land](_wikidata_images_thumb_1_11_tkoh_FIG_Waypoint3.jpg_120px-tkoh_FIG_Waypoint3.jpg)](File_tkoh_FIG_Waypoint3.jpg "Insert Waypoint Interface with scripted land")
 
   Insert Waypoint Interface with scripted land
-* [![Insert Marker Interface](/wikidata/images/thumb/5/5b/tkoh_FIG_Markers.jpg/120px-tkoh_FIG_Markers.jpg)](File_tkoh_FIG_Markers.jpg "Insert Marker Interface")
+* [![Insert Marker Interface](_wikidata_images_thumb_5_5b_tkoh_FIG_Markers.jpg_120px-tkoh_FIG_Markers.jpg)](File_tkoh_FIG_Markers.jpg "Insert Marker Interface")
 
   Insert Marker Interface
-* [![Intel interface](/wikidata/images/thumb/1/18/tkoh_FIG_Intel.jpg/120px-tkoh_FIG_Intel.jpg)](File_tkoh_FIG_Intel.jpg "Intel interface")
+* [![Intel interface](_wikidata_images_thumb_1_18_tkoh_FIG_Intel.jpg_120px-tkoh_FIG_Intel.jpg)](File_tkoh_FIG_Intel.jpg "Intel interface")
 
   Intel interface
 

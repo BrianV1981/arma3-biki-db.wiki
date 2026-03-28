@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Off the coast of the main island of Sahrani are numerous islands and rocky outcrops, some of which are inhabited.
 
 List of Islands

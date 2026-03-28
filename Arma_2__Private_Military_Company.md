@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: DLC](offline_stub "Category:Arma 2: DLC")
 
-[![arma 2 private military company box art.jpg](/wikidata/images/thumb/4/49/arma_2_private_military_company_box_art.jpg/250px-arma_2_private_military_company_box_art.jpg)](offline_stub)
+[![arma 2 private military company box art.jpg](_wikidata_images_thumb_4_49_arma_2_private_military_company_box_art.jpg_250px-arma_2_private_military_company_box_art.jpg)](offline_stub)
 
 Released: Nov 30, 2010
 
@@ -20,10 +18,10 @@ One year after British and coalition armed forces successfully quelled the insur
 
 ### Gallery
 
-* [![arma 2 private military company ingame shot 01.jpg](/wikidata/images/thumb/5/5b/arma_2_private_military_company_ingame_shot_01.jpg/192px-arma_2_private_military_company_ingame_shot_01.jpg)](offline_stub)
-* [![arma 2 private military company ingame shot 02.jpg](/wikidata/images/thumb/1/1c/arma_2_private_military_company_ingame_shot_02.jpg/192px-arma_2_private_military_company_ingame_shot_02.jpg)](offline_stub)
-* [![arma 2 private military company ingame shot 03.jpg](/wikidata/images/thumb/0/0e/arma_2_private_military_company_ingame_shot_03.jpg/192px-arma_2_private_military_company_ingame_shot_03.jpg)](offline_stub)
-* [![arma 2 private military company ingame shot 04.jpg](/wikidata/images/thumb/d/d6/arma_2_private_military_company_ingame_shot_04.jpg/192px-arma_2_private_military_company_ingame_shot_04.jpg)](offline_stub)
+* [![arma 2 private military company ingame shot 01.jpg](_wikidata_images_thumb_5_5b_arma_2_private_military_company_ingame_shot_01.jpg_192px-arma_2_private_military_company_ingame_shot_01.jpg)](offline_stub)
+* [![arma 2 private military company ingame shot 02.jpg](_wikidata_images_thumb_1_1c_arma_2_private_military_company_ingame_shot_02.jpg_192px-arma_2_private_military_company_ingame_shot_02.jpg)](offline_stub)
+* [![arma 2 private military company ingame shot 03.jpg](_wikidata_images_thumb_0_0e_arma_2_private_military_company_ingame_shot_03.jpg_192px-arma_2_private_military_company_ingame_shot_03.jpg)](offline_stub)
+* [![arma 2 private military company ingame shot 04.jpg](_wikidata_images_thumb_d_d6_arma_2_private_military_company_ingame_shot_04.jpg_192px-arma_2_private_military_company_ingame_shot_04.jpg)](offline_stub)
 
 ### Getting Started
 

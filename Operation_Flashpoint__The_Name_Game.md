@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
 
 [Operation Flashpoint](offline_stub "Category:Operation Flashpoint") is the name of the original release of [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault").
@@ -40,11 +38,11 @@ Codemasters, wanting to use the good aura of the license, decided to create a *n
 
 ### Developers
 
-According to Eurogamer, Clive Lindop was introduced to them as a "veteran of the Operation Flashpoint team"[[1]](#cite_note-1) before being rebuked by Bohemia Interactive and corrected.[[2]](#cite_note-2)
+According to Eurogamer, Clive Lindop was introduced to them as a "veteran of the Operation Flashpoint team"[[1]](#cite-note-1) before being rebuked by Bohemia Interactive and corrected.[[2]](#cite-note-2)
 
 ### Bohemia Interactive Press Release
 
-On 2009-02-26, a press release was published[[3]](#cite_note-3) by Marek Španěl, CEO of Bohemia Interactive, to clarify the situation and put an end to Codemasters' voluntarily ambiguous statements - the praised, GOTY game is Operation Flashpoint, and Dragon Rising is -not- its sequel.
+On 2009-02-26, a press release was published[[3]](#cite-note-3) by Marek Španěl, CEO of Bohemia Interactive, to clarify the situation and put an end to Codemasters' voluntarily ambiguous statements - the praised, GOTY game is Operation Flashpoint, and Dragon Rising is -not- its sequel.
 
 See the full Press Release
 
@@ -75,7 +73,7 @@ Bohemia Interactive did not comply and released the game with this name on 2010-
 
 ### Guildford Studio Closure
 
-On 2011-09-14, Codemasters is closing the studio responsible for Dragon Rising and Red River[[4]](#cite_note-4) and announces it will be focusing on racing games from now on.
+On 2011-09-14, Codemasters is closing the studio responsible for Dragon Rising and Red River[[4]](#cite-note-4) and announces it will be focusing on racing games from now on.
 
 ## See Also
 
@@ -87,10 +85,10 @@ On 2011-09-14, Codemasters is closing the studio responsible for Dragon Rising a
 
 * [The Rise and Fall of Operation Flashpoint](https://www.youtube.com/watch?v=dz3xxUueCP8), a [GVMERS](https://www.youtube.com/channel/UCSuhUzpdXg9jme6eN6HA_IA) video explaining the situation.
 
-1. [↑](#cite_ref-1) ["Clive Lindop is (not) a veteran of the Operation Flashpoint team" 2009-02-20 Eurogamer's article](https://www.eurogamer.net/articles/operation-flashpoint-2-preview) (corrected on 2009-10-21)
-2. [↑](#cite_ref-2) ["Bohemia Interactive slams Dragon Rising marketing" 2009-03-02 Eurogamer's article](https://www.eurogamer.net/articles/bohemia-slams-opflash-2-marketing)
-3. [↑](#cite_ref-3) [Bohemia Interactive Press Release on the forums](https://forums.bohemia.net/forums/topic/70538-the-name-game-new-%C3%A2%E2%82%AC%C5%93operation-flashpoint%C3%A2%E2%82%AC%C2%9D/)
-4. [↑](#cite_ref-4) ["Codemasters to close Guildford studio" 2011-09-14 GamesIndustry.biz's article](https://www.gamesindustry.biz/articles/2011-09-14-codemasters-to-close-guildford-studio)
+1. [↑](#cite-ref-1) ["Clive Lindop is (not) a veteran of the Operation Flashpoint team" 2009-02-20 Eurogamer's article](https://www.eurogamer.net/articles/operation-flashpoint-2-preview) (corrected on 2009-10-21)
+2. [↑](#cite-ref-2) ["Bohemia Interactive slams Dragon Rising marketing" 2009-03-02 Eurogamer's article](https://www.eurogamer.net/articles/bohemia-slams-opflash-2-marketing)
+3. [↑](#cite-ref-3) [Bohemia Interactive Press Release on the forums](https://forums.bohemia.net/forums/topic/70538-the-name-game-new-%C3%A2%E2%82%AC%C5%93operation-flashpoint%C3%A2%E2%82%AC%C2%9D/)
+4. [↑](#cite-ref-4) ["Codemasters to close Guildford studio" 2011-09-14 GamesIndustry.biz's article](https://www.gamesindustry.biz/articles/2011-09-14-codemasters-to-close-guildford-studio)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Operation_Flashpoint:_The_Name_Game&oldid=364955>"
 

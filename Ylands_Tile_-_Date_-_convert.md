@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Date - convert](index "Ylands Tile - Date - convert"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Convert Ms To Utc Date(MS)
 
-[![YlandsTile-754.png](/wikidata/images/8/86/YlandsTile-754.png)](offline_stub)
+[![YlandsTile-754.png](_wikidata_images_8_86_YlandsTile-754.png)](offline_stub)
 
 ```
 static create(time: number): Date;

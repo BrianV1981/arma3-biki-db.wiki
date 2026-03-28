@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 
 This page provides some insights into what it means to try and write code in a positive way, with the least negation as possible.
@@ -12,11 +10,11 @@ Code negation is (usually) using [not](not "not") (in [SQF](SQF_Syntax "SQF Synt
 | --- | --- |
 | <if> (<not> <alive> <player>) <then> { <hint> "you are dead"; } <else> { <hint> "you are alive"; }; | if (value < minValue) { Print("Value is invalid"); } else { Print("Value is valid"); } |
 
-Research[[1]](#cite_note-1)
-has[[2]](#cite_note-2)
-shown[[3]](#cite_note-3)
+Research[[1]](#cite-note-1)
+has[[2]](#cite-note-2)
+shown[[3]](#cite-note-3)
 that **negation** in general (not just in code but also in reading, teaching etc) makes processing sentences more difficult for the human brain, making its message less impactful
-(although not in all cases[[4]](#cite_note-4)).
+(although not in all cases[[4]](#cite-note-4)).
 
 ## Examples
 
@@ -40,10 +38,10 @@ As most if not all rules of development, this rule is a rule of thumb that is **
 * [Mission Optimisation](Mission_Optimisation "Mission Optimisation")
 * [Multiplayer Scripting](Multiplayer_Scripting "Multiplayer Scripting")
 
-1. [↑](#cite_ref-1) <https://www.researchgate.net/publication/10733819_Effects_of_Negation_and_Situational_Presence_on_the_Accessibility_of_Text_Information>
-2. [↑](#cite_ref-2) <https://www.researchgate.net/publication/221438570_Some_Issues_on_Detecting_Negation_from_Text>
-3. [↑](#cite_ref-3) <https://medium.com/@Cuadraman/why-to-stop-writting-negavite-code-af5ffb17195>
-4. [↑](#cite_ref-4) <https://www.psychologicalscience.org/news/releases/true-or-false-how-our-brain-processes-negative-statements.html>
+1. [↑](#cite-ref-1) <https://www.researchgate.net/publication/10733819_Effects_of_Negation_and_Situational_Presence_on_the_Accessibility_of_Text_Information>
+2. [↑](#cite-ref-2) <https://www.researchgate.net/publication/221438570_Some_Issues_on_Detecting_Negation_from_Text>
+3. [↑](#cite-ref-3) <https://medium.com/@Cuadraman/why-to-stop-writting-negavite-code-af5ffb17195>
+4. [↑](#cite-ref-4) <https://www.psychologicalscience.org/news/releases/true-or-false-how-our-brain-processes-negative-statements.html>
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Code_Positivity&oldid=376868>"
 

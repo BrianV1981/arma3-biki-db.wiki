@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Sound effect literal](index "Ylands Tile - Sound effect literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Sound Effect Sound Literal
 
-[![YlandsTile-110.png](/wikidata/images/e/ee/YlandsTile-110.png)](offline_stub)
+[![YlandsTile-110.png](_wikidata_images_e_ee_YlandsTile-110.png)](offline_stub)
 
 ### Availability
 

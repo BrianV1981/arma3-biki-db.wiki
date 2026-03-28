@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Mount-Dismount Entity Event](index "Ylands Tile - On Mount-Dismount Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

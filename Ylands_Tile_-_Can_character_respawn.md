@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Can character respawn](index "Ylands Tile - Can character respawn"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Respawn(Player)
 
-[![YlandsTile-996.png](/wikidata/images/1/17/YlandsTile-996.png)](offline_stub)
+[![YlandsTile-996.png](_wikidata_images_1_17_YlandsTile-996.png)](offline_stub)
 
 ```
 respawn(): void;

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Respawning Mobile](index "Ylands Codex Respawning Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

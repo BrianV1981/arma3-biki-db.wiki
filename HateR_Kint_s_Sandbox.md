@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [HateR Kint](offline_stub "User:HateR Kint")(Redirected from [HateR Kint's Sandbox](index "HateR Kint's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Mr Reality](offline_stub "User:Mr Reality")(Redirected from [Mr Reality's Sandbox](index "Mr Reality's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

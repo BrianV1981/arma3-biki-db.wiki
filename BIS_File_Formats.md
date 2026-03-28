@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [BIS File Formats](index "BIS File Formats"))
 
 This category lists the different files one can encounter scripting or modding a [Real Virtuality](Real_Virtuality "Real Virtuality") game.

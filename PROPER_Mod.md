@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
-by the [PROPER Mod Team](PROPER_Mod#PROPER_Mod_Team "PROPER:Mod")
+by the [PROPER Mod Team](PROPER_Mod#proper-mod-team-propermod)
 
 ## Mod Info
 
-Welcome to the PROPER Mod by the [PROPER Mod Team](PROPER_Mod#PROPER_Mod_Team "PROPER:Mod").
+Welcome to the PROPER Mod by the [PROPER Mod Team](PROPER_Mod#proper-mod-team-propermod).
 
 ## Hosted by armaholic
 
@@ -13,11 +11,11 @@ Our earnest thanks to the ***armaholic* (dead link) team** for hosting our page 
 
 ## Projects
 
-* [PROPER UI](PROPER_Mod#PROPER_UI "PROPER:Mod")
-* [PROPER Gameplay](PROPER_Mod#PROPER_Gameplay "PROPER:Mod")
-* [PROPER Anims](PROPER_Mod#PROPER_Anims "PROPER:Mod")
-* [PROPER World](PROPER_Mod#PROPER_World "PROPER:Mod")
-* [PROPER Effects](PROPER_Mod#PROPER_Effects "PROPER:Mod")
+* [PROPER UI](PROPER_Mod#proper-ui-propermod)
+* [PROPER Gameplay](PROPER_Mod#proper-gameplay-propermod)
+* [PROPER Anims](PROPER_Mod#proper-anims-propermod)
+* [PROPER World](PROPER_Mod#proper-world-propermod)
+* [PROPER Effects](PROPER_Mod#proper-effects-propermod)
 
 ## Learn from the configs
 
@@ -43,7 +41,7 @@ Features in detail:
 * Simple, feature specific addon.   
   This means that every logical change is separated into one single pbo to make the changes very clear and easy to understand.
 * Advanced inner structure.   
-  Each addon contains a single config.cpp. This file only points to the rest of the content via [#include](PreProcessor_Commands#Preprocessor_commands "PreProcessor Commands") statements. Textures, sounds, config values are separated into various subfolders. Configs are separated into at least into cfgPatches.hpp and Core.hpp.
+  Each addon contains a single config.cpp. This file only points to the rest of the content via [#include](PreProcessor_Commands#preprocessor-commands-preprocessor-commands) statements. Textures, sounds, config values are separated into various subfolders. Configs are separated into at least into cfgPatches.hpp and Core.hpp.
 * Documentation.   
   The Core.hpp (to be found in the **\h** subfolder) contains (technical) comments at the top about the changes done by the addon. Sometimes even additional information about config values are described.
 * Study and learn.   
@@ -132,7 +130,7 @@ For busy people with limited time you can download two packages now:
 Note that a few PROPER addons are not in both packages like PVP and AI addons and certain addons which are not favored by the common user.
 Unfortunately you have to check yourself which PROPER addons are NOT in there.
 
-Don't forget about the [PROPER Effects Damage And Sea Texture Replacement Sakura Chan](PROPER_Mod#PROPER_Effects_Damage_And_Sea_Texture_Replacement_Sakura_Chan "PROPER:Mod") addon. It is a single PBO download (~30MB).
+Don't forget about the [PROPER Effects Damage And Sea Texture Replacement Sakura Chan](PROPER_Mod#proper-effects-damage-and-sea-texture-replacement-sakura-chan-propermod) addon. It is a single PBO download (~30MB).
 
 ## PROPER UI
 
@@ -227,8 +225,8 @@ Don't forget about the [PROPER Effects Damage And Sea Texture Replacement Sakura
 * *(click to download)* (dead link)
   + Design goal is the complete removal of the *console like action markers* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) and *tank marker* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub). The action menu in the lower right corner should do the trick even better.
   + In addition the *action menu priorities* (dead link) [![Image icon.png](/wikidata/images/thumb/f/f0/Image_icon.png/20px-Image_icon.png)](offline_stub) have been reworked for better playability (more useful sequence). Check the two action menu priorities tables at the very end of this page:
-    - [PROPER UI Action Menu Priority Infantry](PROPER_Mod#PROPER_UI_Action_Menu_Priority_Infantry "PROPER:Mod")
-    - [PROPER UI Action Menu Priority Vehicles](PROPER_Mod#PROPER_UI_Action_Menu_Priority_Vehicles "PROPER:Mod")
+    - [PROPER UI Action Menu Priority Infantry](PROPER_Mod#proper-ui-action-menu-priority-infantry-propermod)
+    - [PROPER UI Action Menu Priority Vehicles](PROPER_Mod#proper-ui-action-menu-priority-vehicles-propermod)
 
 ### PROPER UI No Loading Anim
 
@@ -437,7 +435,7 @@ This is a good day for you! With this addon, you shall become happy again!
 
 * *(click to download)* (dead link)
   + Reduced and unified the infantry weapon dispersion for all weapons. It is now again: *"where you aim, there you hit"* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) principle. Very satisfying comparted to the *high disperion* (dead link) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub) ArmA weapons like AK74PSO.
-  + Meant to be used in combination with [PROPER Gameplay Weapon Sway Reworked](PROPER_Mod#PROPER_Gameplay_Weapon_Sway_Reworked "PROPER:Mod").
+  + Meant to be used in combination with [PROPER Gameplay Weapon Sway Reworked](PROPER_Mod#proper-gameplay-weapon-sway-reworked-propermod).
 
 ### PROPER Gameplay Weapon Dot Crosshair hedcrusha
 
@@ -477,7 +475,7 @@ in order to get the best direct mouse control over the weapon.
 * *(click to download)* (dead link)
   + Infantry weapon sway reworked. Expanded all default ArmA values a little bit (*demo video* (dead link)) [![Video icon.png](/wikidata/images/thumb/3/33/Video_icon.png/20px-Video_icon.png)](offline_stub)
   + Values might get an expanded even more in future updates.
-  + Meant to be used in combination with [PROPER Gameplay Weapon Disperion Disabled](PROPER_Mod#PROPER_Gameplay_Weapon_Disperion_Disabled "PROPER:Mod").
+  + Meant to be used in combination with [PROPER Gameplay Weapon Disperion Disabled](PROPER_Mod#proper-gameplay-weapon-disperion-disabled-propermod).
 
 ## PROPER Anims
 
@@ -646,76 +644,76 @@ in order to get the best direct mouse control over the weapon.
   + CfgAddons added to avoid missing addon error messages upon mission load.
   + better inner structure (relative includes).
   + version.txt with date tag instead of version number in the version.sqf.
-* Added [BISign](PROPER_Mod#BISign "PROPER:Mod") files for all pbos and the [PROPER.bikey](PROPER_Mod#Server_key_file "PROPER:Mod") to support signature checking. Unfortunately to sign each individual addon with another key is quite some work. We will do so only on request.
-* Added [PROPER Gameplay No AT Use Vs Men By AI](PROPER_Mod#PROPER_Gameplay_No_AT_Use_Vs_Men_By_AI "PROPER:Mod")
-* Added [PROPER Gameplay RadioProtocol Fixed](PROPER_Mod#PROPER_Gameplay_RadioProtocol_Fixed "PROPER:Mod")
-* Added [PROPER Gameplay Vehicle Tank Armor](PROPER_Mod#PROPER_Gameplay_Vehicle_Tank_Armor "PROPER:Mod")
-* Added [PROPER Gameplay Vehicle Transport Limit Expanded](PROPER_Mod#PROPER_Gameplay_Vehicle_Transport_Limit_Expanded "PROPER:Mod")
-* Added [PROPER Gameplay Weapon AA Launcher](PROPER_Mod#PROPER_Gameplay_Weapon_AA_Launcher "PROPER:Mod")
-* Added [PROPER UI B Side Fix](PROPER_Mod#PROPER_UI_B_Side_Fix "PROPER:Mod")
-* Added [PROPER UI GPS Watch Compass Radio Model Reworked](PROPER_Mod#PROPER_UI_GPS_Watch_Compass_Radio_Model_Reworked "PROPER:Mod")
-* Added [PROPER UI GroupDir Size Reduced](PROPER_Mod#PROPER_UI_GroupDir_Size_Reduced "PROPER:Mod")
-* Updated [PROPER Effects Damage And Sea Texture Replacement Sakura Chan](PROPER_Mod#PROPER_Effects_Damage_And_Sea_Texture_Replacement_Sakura_Chan "PROPER:Mod")  
+* Added [BISign](PROPER_Mod#bisign-propermod) files for all pbos and the [PROPER.bikey](PROPER_Mod#server-key-file-propermod) to support signature checking. Unfortunately to sign each individual addon with another key is quite some work. We will do so only on request.
+* Added [PROPER Gameplay No AT Use Vs Men By AI](PROPER_Mod#proper-gameplay-no-at-use-vs-men-by-ai-propermod)
+* Added [PROPER Gameplay RadioProtocol Fixed](PROPER_Mod#proper-gameplay-radioprotocol-fixed-propermod)
+* Added [PROPER Gameplay Vehicle Tank Armor](PROPER_Mod#proper-gameplay-vehicle-tank-armor-propermod)
+* Added [PROPER Gameplay Vehicle Transport Limit Expanded](PROPER_Mod#proper-gameplay-vehicle-transport-limit-expanded-propermod)
+* Added [PROPER Gameplay Weapon AA Launcher](PROPER_Mod#proper-gameplay-weapon-aa-launcher-propermod)
+* Added [PROPER UI B Side Fix](PROPER_Mod#proper-ui-b-side-fix-propermod)
+* Added [PROPER UI GPS Watch Compass Radio Model Reworked](PROPER_Mod#proper-ui-gps-watch-compass-radio-model-reworked-propermod)
+* Added [PROPER UI GroupDir Size Reduced](PROPER_Mod#proper-ui-groupdir-size-reduced-propermod)
+* Updated [PROPER Effects Damage And Sea Texture Replacement Sakura Chan](PROPER_Mod#proper-effects-damage-and-sea-texture-replacement-sakura-chan-propermod)  
   Full PBO version now available for download.
 * Updated maybe a few others .. cannot remember..
-* Added a note about [Obsolete PROPER addons in 1.09 beta](PROPER_Mod#Obsolete_PROPER_addons_in_1.09_beta "PROPER:Mod").
+* Added a note about [Obsolete PROPER addons in 1.09 beta](PROPER_Mod#obsolete-proper-addons-in-109-beta-propermod).
 * Added package
 
 ### 2007-11-18
 
-* Added [PROPER UI Gear Dialog Redesign](PROPER_Mod#PROPER_UI_Gear_Dialog_Redesign "PROPER:Mod")
-* Added [PROPER Anims Fast Forward Transition](PROPER_Mod#PROPER_Anims_Fast_Forward_Transition "PROPER:Mod")
-* Fixed [PROPER Gameplay Vehicle InsideSoundCoef](PROPER_Mod#PROPER_Gameplay_Vehicle_InsideSoundCoef "PROPER:Mod")  
+* Added [PROPER UI Gear Dialog Redesign](PROPER_Mod#proper-ui-gear-dialog-redesign-propermod)
+* Added [PROPER Anims Fast Forward Transition](PROPER_Mod#proper-anims-fast-forward-transition-propermod)
+* Fixed [PROPER Gameplay Vehicle InsideSoundCoef](PROPER_Mod#proper-gameplay-vehicle-insidesoundcoef-propermod)  
   Sound inside armored vehicles reduced even more.
-* Fixed [PROPER Gameplay Vehicle No Alarm Sound](PROPER_Mod#PROPER_Gameplay_Vehicle_No_Alarm_Sound "PROPER:Mod")  
+* Fixed [PROPER Gameplay Vehicle No Alarm Sound](PROPER_Mod#proper-gameplay-vehicle-no-alarm-sound-propermod)  
   Removed the alarm sound for helicopters and planes as well.
-* Fixed [PROPER Gameplay Vehicle No Lock PvP](PROPER_Mod#PROPER_Gameplay_Vehicle_No_Lock_PvP "PROPER:Mod")  
+* Fixed [PROPER Gameplay Vehicle No Lock PvP](PROPER_Mod#proper-gameplay-vehicle-no-lock-pvp-propermod)  
   Su is one-seater now. The pilot can control all weapons by default and lock with the guided rockets again (fix).  
   The AH-1W pilot has now control of guided and unguided missiles and therefore can lock with guided rockets again (fix).
-* Fixed [PROPER Gameplay Weapon Disperion Disabled](PROPER_Mod#PROPER_Gameplay_Weapon_Disperion_Disabled "PROPER:Mod")  
+* Fixed [PROPER Gameplay Weapon Disperion Disabled](PROPER_Mod#proper-gameplay-weapon-disperion-disabled-propermod)  
   Vehicle recoil returned to ArmA default values.
 
 ### 2007-11-10
 
-* Added [PROPER Gameplay Sound TreeHit Added](PROPER_Mod#PROPER_Gameplay_Sound_TreeHit_Added "PROPER:Mod")
-* Added [PROPER Gameplay Vehicle No Eject Action](PROPER_Mod#PROPER_Gameplay_Vehicle_No_Eject_Action "PROPER:Mod")
-* Added [PROPER Gameplay Vehicle No Switch Seat Action](PROPER_Mod#PROPER_Gameplay_Vehicle_No_Switch_Seat_Action "PROPER:Mod")
-* Added [PROPER Gameplay Weapon Disperion Disabled](PROPER_Mod#PROPER_Gameplay_Weapon_Disperion_Disabled "PROPER:Mod")
-* Added [PROPER Gameplay Weapon Dot Crosshair hedcrusha](PROPER_Mod#PROPER_Gameplay_Weapon_Dot_Crosshair_hedcrusha "PROPER:Mod")
-* Added [PROPER Gameplay Weapon Sway Reworked](PROPER_Mod#PROPER_Gameplay_Weapon_Sway_Reworked "PROPER:Mod")
-* Added [PROPER UI Compass Size Expanded](PROPER_Mod#PROPER_UI_Compass_Size_Expanded "PROPER:Mod")
-* Added [PROPER UI InGameUI Cursor Color Changed](PROPER_Mod#PROPER_UI_InGameUI_Cursor_Color_Changed "PROPER:Mod")
-* Added [PROPER UI Instant Map Object Zoom](PROPER_Mod#PROPER_UI_Instant_Map_Object_Zoom "PROPER:Mod")
-* Added [PROPER UI Solid Black Ingame Menus Background CSL](PROPER_Mod#PROPER_UI_Solid_Black_Ingame_Menus_Background_CSL "PROPER:Mod")
-* Added [PROPER UI Speedup RscMapControl](PROPER_Mod#PROPER_UI_Speedup_RscMapControl "PROPER:Mod")
-* Fixed [PROPER Gameplay Vehicle No Lock PvP](PROPER_Mod#PROPER_Gameplay_Vehicle_No_Lock_PvP "PROPER:Mod")  
+* Added [PROPER Gameplay Sound TreeHit Added](PROPER_Mod#proper-gameplay-sound-treehit-added-propermod)
+* Added [PROPER Gameplay Vehicle No Eject Action](PROPER_Mod#proper-gameplay-vehicle-no-eject-action-propermod)
+* Added [PROPER Gameplay Vehicle No Switch Seat Action](PROPER_Mod#proper-gameplay-vehicle-no-switch-seat-action-propermod)
+* Added [PROPER Gameplay Weapon Disperion Disabled](PROPER_Mod#proper-gameplay-weapon-disperion-disabled-propermod)
+* Added [PROPER Gameplay Weapon Dot Crosshair hedcrusha](PROPER_Mod#proper-gameplay-weapon-dot-crosshair-hedcrusha-propermod)
+* Added [PROPER Gameplay Weapon Sway Reworked](PROPER_Mod#proper-gameplay-weapon-sway-reworked-propermod)
+* Added [PROPER UI Compass Size Expanded](PROPER_Mod#proper-ui-compass-size-expanded-propermod)
+* Added [PROPER UI InGameUI Cursor Color Changed](PROPER_Mod#proper-ui-ingameui-cursor-color-changed-propermod)
+* Added [PROPER UI Instant Map Object Zoom](PROPER_Mod#proper-ui-instant-map-object-zoom-propermod)
+* Added [PROPER UI Solid Black Ingame Menus Background CSL](PROPER_Mod#proper-ui-solid-black-ingame-menus-background-csl-propermod)
+* Added [PROPER UI Speedup RscMapControl](PROPER_Mod#proper-ui-speedup-rscmapcontrol-propermod)
+* Fixed [PROPER Gameplay Vehicle No Lock PvP](PROPER_Mod#proper-gameplay-vehicle-no-lock-pvp-propermod)  
   Finally all non guided weapon can no longer be locked. All guided (missiles) can.
 
 ### 2007-11-02
 
-* Added [PROPER Gameplay Object SupplyRadius Expanded](PROPER_Mod#PROPER_Gameplay_Object_SupplyRadius_Expanded "PROPER:Mod")
-* Added [PROPER Gameplay Sound Mine Explosion Sound Effect Added](PROPER_Mod#PROPER_Gameplay_Sound_Mine_Explosion_Sound_Effect_Added "PROPER:Mod")
-* Added [PROPER Gameplay Sound SoundFly Reworked](PROPER_Mod#PROPER_Gameplay_Sound_SoundFly_Reworked "PROPER:Mod")
-* Added [PROPER Gameplay Sound SupersonicCrack Effect Removed](PROPER_Mod#PROPER_Gameplay_Sound_SupersonicCrack_Effect_Removed "PROPER:Mod")
-* Added [PROPER Gameplay Vehicle GetInRadius Expanded](PROPER_Mod#PROPER_Gameplay_Vehicle_GetInRadius_Expanded "PROPER:Mod")
-* Added [PROPER Gameplay Weapon HandGrenadeTimed Explosion OnImpact](PROPER_Mod#PROPER_Gameplay_Weapon_HandGrenadeTimed_Explosion_OnImpact "PROPER:Mod")
-* Added [PROPER Gameplay Weapon No Dexterity](PROPER_Mod#PROPER_Gameplay_Weapon_No_Dexterity "PROPER:Mod")
-* Added [PROPER UI Audio Options Dialog Redesign](PROPER_Mod#PROPER_UI_Audio_Options_Dialog_Redesign "PROPER:Mod")
-* Added [PROPER UI Campaigns Dialog Redesign](PROPER_Mod#PROPER_UI_Campaigns_Dialog_Redesign "PROPER:Mod")
-* Added [PROPER UI Difficulty Options Dialog Redesign](PROPER_Mod#PROPER_UI_Difficulty_Options_Dialog_Redesign "PROPER:Mod")
-* Added [PROPER UI Gear Dialog Redesign](PROPER_Mod#PROPER_UI_Gear_Dialog_Redesign "PROPER:Mod")
-* Added [PROPER UI Key Configuration Dialog Redesign](PROPER_Mod#PROPER_UI_Key_Configuration_Dialog_Redesign "PROPER:Mod")
-* Fixed [PROPER UI Main Menu Dialog Redesign](PROPER_Mod#PROPER_UI_Main_Menu_Dialog_Redesign "PROPER:Mod")
-* Added [PROPER UI Missions Dialog Redesign](PROPER_Mod#PROPER_UI_Missions_Dialog_Redesign "PROPER:Mod")
-* Fixed [PROPER UI No PeripheralVision](PROPER_Mod#PROPER_UI_No_PeripheralVision "PROPER:Mod"): blood splash was not completely removed (small transparent black square texture was still visible).
-* Added [PROPER UI No Progress Bar](PROPER_Mod#PROPER_UI_No_Progress_Bar "PROPER:Mod")
-* Added [PROPER UI SelectIslands Dialog Redesign](PROPER_Mod#PROPER_UI_SelectIslands_Dialog_Redesign "PROPER:Mod")
-* Added [PROPER World Desert Island Instant IntroAnims](PROPER_Mod#PROPER_World_Desert_Island_Instant_IntroAnims "PROPER:Mod")
+* Added [PROPER Gameplay Object SupplyRadius Expanded](PROPER_Mod#proper-gameplay-object-supplyradius-expanded-propermod)
+* Added [PROPER Gameplay Sound Mine Explosion Sound Effect Added](PROPER_Mod#proper-gameplay-sound-mine-explosion-sound-effect-added-propermod)
+* Added [PROPER Gameplay Sound SoundFly Reworked](PROPER_Mod#proper-gameplay-sound-soundfly-reworked-propermod)
+* Added [PROPER Gameplay Sound SupersonicCrack Effect Removed](PROPER_Mod#proper-gameplay-sound-supersoniccrack-effect-removed-propermod)
+* Added [PROPER Gameplay Vehicle GetInRadius Expanded](PROPER_Mod#proper-gameplay-vehicle-getinradius-expanded-propermod)
+* Added [PROPER Gameplay Weapon HandGrenadeTimed Explosion OnImpact](PROPER_Mod#proper-gameplay-weapon-handgrenadetimed-explosion-onimpact-propermod)
+* Added [PROPER Gameplay Weapon No Dexterity](PROPER_Mod#proper-gameplay-weapon-no-dexterity-propermod)
+* Added [PROPER UI Audio Options Dialog Redesign](PROPER_Mod#proper-ui-audio-options-dialog-redesign-propermod)
+* Added [PROPER UI Campaigns Dialog Redesign](PROPER_Mod#proper-ui-campaigns-dialog-redesign-propermod)
+* Added [PROPER UI Difficulty Options Dialog Redesign](PROPER_Mod#proper-ui-difficulty-options-dialog-redesign-propermod)
+* Added [PROPER UI Gear Dialog Redesign](PROPER_Mod#proper-ui-gear-dialog-redesign-propermod)
+* Added [PROPER UI Key Configuration Dialog Redesign](PROPER_Mod#proper-ui-key-configuration-dialog-redesign-propermod)
+* Fixed [PROPER UI Main Menu Dialog Redesign](PROPER_Mod#proper-ui-main-menu-dialog-redesign-propermod)
+* Added [PROPER UI Missions Dialog Redesign](PROPER_Mod#proper-ui-missions-dialog-redesign-propermod)
+* Fixed [PROPER UI No PeripheralVision](PROPER_Mod#proper-ui-no-peripheralvision-propermod): blood splash was not completely removed (small transparent black square texture was still visible).
+* Added [PROPER UI No Progress Bar](PROPER_Mod#proper-ui-no-progress-bar-propermod)
+* Added [PROPER UI SelectIslands Dialog Redesign](PROPER_Mod#proper-ui-selectislands-dialog-redesign-propermod)
+* Added [PROPER World Desert Island Instant IntroAnims](PROPER_Mod#proper-world-desert-island-instant-introanims-propermod)
 
 ### 2007-10-30
 
-* Added [PROPER World Sahrani Rahmadi Instant IntroAnims](PROPER_Mod#PROPER_World_Sahrani_Rahmadi_Instant_IntroAnims "PROPER:Mod")
-* Fixed [PROPER Anims Working Healing Animation](PROPER_Mod#PROPER_Anims_Working_Healing_Animation "PROPER:Mod"):  
+* Added [PROPER World Sahrani Rahmadi Instant IntroAnims](PROPER_Mod#proper-world-sahrani-rahmadi-instant-introanims-propermod)
+* Fixed [PROPER Anims Working Healing Animation](PROPER_Mod#proper-anims-working-healing-animation-propermod):  
   Wrong include path made it completely non functional. Sorry about that!
 
 Retrieved from "<https://community.bistudio.com/wiki?title=PROPER:Mod&oldid=378185>"

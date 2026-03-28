@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.54") [1.54](offline_stub "Category:Introduced with Arma 3 version 1.54")
 
 Hover & click on the images for description
 
@@ -18,8 +16,8 @@ Syntax:
 :   position inPolygon polygon
 
 Parameters:
-:   position: [Position3D](Position#Introduction "Position"), [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") [Object](Object "Object") or [Group](Group "Group")
-:   polygon: [Array](Array "Array") of [Position3D](Position#Introduction "Position") - positions in format: [position1, position2...., positionN]
+:   position: [Position3D](Position#introduction-position), [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_22px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14") [Object](Object "Object") or [Group](Group "Group")
+:   polygon: [Array](Array "Array") of [Position3D](Position#introduction-position) - positions in format: [position1, position2...., positionN]
 
 Return Value:
 :   [Boolean](Boolean "Boolean")

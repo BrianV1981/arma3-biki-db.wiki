@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## **Three 6 Mafia OFP Clan**
 
 T6M was started By §èåñ Çºmb$™ (LiFeTaKeR,ToPMaN) and iLL™.

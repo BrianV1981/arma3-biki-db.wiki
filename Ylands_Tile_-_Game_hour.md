@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Game hour](index "Ylands Tile - Game hour"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Game Hour
 
-[![YlandsTile-159-get.png](/wikidata/images/9/92/YlandsTile-159-get.png)](offline_stub)
+[![YlandsTile-159-get.png](_wikidata_images_9_92_YlandsTile-159-get.png)](offline_stub)
 
-[![YlandsTile-159-set.png](/wikidata/images/b/b7/YlandsTile-159-set.png)](offline_stub)
+[![YlandsTile-159-set.png](_wikidata_images_b_b7_YlandsTile-159-set.png)](offline_stub)
 
 ```
 static get gameHour(): number;

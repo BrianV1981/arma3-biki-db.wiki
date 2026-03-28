@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Script tiles list](index "Ylands Script tiles list"))
 
 # Script tiles categories

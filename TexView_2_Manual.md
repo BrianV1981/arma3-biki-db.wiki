@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Addon Editing](offline_stub "Category:ArmA: Armed Assault: Addon Editing")[ArmA: Armed Assault: Official Tools](offline_stub "Category:ArmA: Armed Assault: Official Tools")[Arma 2: Official Tools](offline_stub "Category:Arma 2: Official Tools")[Arma 3: Official Tools](offline_stub "Category:Arma 3: Official Tools")
 
 [TexView 2](TexView_2 "TexView 2") is a texture viewer and conversion tool supporting Real Virtuality Engine's internal texture formats.
@@ -147,7 +145,7 @@ Show RGB values on a 0..1 scale (not 0..255)
 
 #### Mouse controls
 
-Hold {{![Right Mouse Button](/wikidata/images/thumb/8/84/mouse-button-right.png/32px-mouse-button-right.png "Right Mouse Button") and drag the texture by mouse if it cannot fit on screen, use mouse wheel to zoom in and out.
+Hold {{![Right Mouse Button](_wikidata_images_thumb_8_84_mouse-button-right.png_32px-mouse-button-right.png "Right Mouse Button") and drag the texture by mouse if it cannot fit on screen, use mouse wheel to zoom in and out.
 
 ### Command Line Conversion
 

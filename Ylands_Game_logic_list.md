@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game logic list](index "Ylands Game logic list"))
 
 * [AI Behavior](Ylands_Game_logic_-_AI_Behavior "Ylands:Game logic - AI Behavior")

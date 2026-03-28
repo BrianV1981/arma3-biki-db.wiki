@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Strings](index "Strings"))  
 
 Category: [Data Types](offline_stub "Category:Data Types")
@@ -30,7 +28,7 @@ The encoding should be mostly transparent. The input files can be encoded both i
 
 Strings can be written with both double quotes ("text") and single quotes ('text'). While they are identical, there are slightly differences in how they are treated:
 
-* Single quote strings are [parsed by the preprocessor](PreProcessor_Commands#Strings "PreProcessor Commands") and may cause undesired results.
+* Single quote strings are [parsed by the preprocessor](PreProcessor_Commands#strings-preprocessor-commands) and may cause undesired results.
 * Single quote strings do not seem to support tabs:
 
 _string [=](a___b) "

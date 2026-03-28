@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Terrain - apply shape](index "Ylands Tile - Terrain - apply shape"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Apply Shape(Shape, Position, Rotation, Dimensions, Material, Mode, On success, On failure)
 
-[![YlandsTile-978.png](/wikidata/images/4/4f/YlandsTile-978.png)](offline_stub)
+[![YlandsTile-978.png](_wikidata_images_4_4f_YlandsTile-978.png)](offline_stub)
 
 ```
 static applyShape(shape: YTerrainStampShape, position: YVector3, rotation: YVector3, dimensions: YVector3, material: YVoxel, applyMode: YTerrainStampingMode, onSuccess: () => void, onFailure: (failReason: YTerrainStampError) => void): void;

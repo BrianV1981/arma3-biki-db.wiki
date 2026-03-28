@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller - get possesor](index "Ylands Tile - Controller - get possesor"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Get Possessor(Object)
 
-[![YlandsTile-1023.png](/wikidata/images/0/07/YlandsTile-1023.png)](offline_stub)
+[![YlandsTile-1023.png](_wikidata_images_0_07_YlandsTile-1023.png)](offline_stub)
 
 ```
 static getPossessor(obj: YEntity | YLogic | YGroup): YCharacter;

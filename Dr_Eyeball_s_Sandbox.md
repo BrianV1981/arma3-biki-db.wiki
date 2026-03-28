@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Dr Eyeball](offline_stub "User:Dr Eyeball")(Redirected from [Dr Eyeball's Sandbox](index "Dr Eyeball's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

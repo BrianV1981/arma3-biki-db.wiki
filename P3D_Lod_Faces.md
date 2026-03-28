@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")
 
 [![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
@@ -157,7 +155,7 @@ This, is the MEMORY requirement. To calculate the offset to the sections struct
 
 The difference being between sizeof(byte) vs long and short respectively
 
-[Model File Formats](BIS_File_Formats#3D_Model_File_Formats "BIS File Formats")
+[Model File Formats](BIS_File_Formats#3d-model-file-formats-bis-file-formats)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=P3D_Lod_Faces&oldid=373409>"
 

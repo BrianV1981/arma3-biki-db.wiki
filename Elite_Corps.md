@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multiplayer Squads")[Arma 2: Multiplayer Squads](offline_stub "Category:Arma 2: Multiplayer Squads")[ArmA: Armed Assault: Multiplayer Squads](offline_stub "Category:ArmA: Armed Assault: Multiplayer Squads")[Operation Flashpoint: Multiplayer Squads](offline_stub "Category:Operation Flashpoint: Multiplayer Squads")
 
 | [EC] Elite Corps  [logoecred.png](offline_stub) |
@@ -9,21 +7,21 @@ Categories: [Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multipla
 | Former members |
 | [LINK](offline_stub "LINK (page does not exist)") |
 | Successes |
-| [LINK](#Participated_Leagues,_Tournaments_and_Campaigns) |
+| [LINK](#participated-leagues-tournaments-and-campaigns) |
 | Founded |
 | 08.11.2004 |
 | Website |
 | [elitecorps.pl](http://elitecorps.pl) |
 
-[![](/wikidata/images/4/4e/pfl.gif)](offline_stub)
+[![](_wikidata_images_4_4e_pfl.gif)](offline_stub)
 
 2nd place - PFL 2 (2004/2005)
 
-[![](/wikidata/images/3/3f/wintercup_ec.jpg)](offline_stub)
+[![](_wikidata_images_3_3f_wintercup_ec.jpg)](offline_stub)
 
 3rd place - ESL Winter Cup (2007/2008)
 
-[![](/wikidata/images/6/68/29165683.png)](offline_stub)
+[![](_wikidata_images_6_68_29165683.png)](offline_stub)
 
 2nd place - ECL Season 1 (2010/2011)
 

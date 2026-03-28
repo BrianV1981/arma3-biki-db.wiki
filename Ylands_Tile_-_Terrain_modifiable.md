@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Terrain modifiable](index "Ylands Tile - Terrain modifiable"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

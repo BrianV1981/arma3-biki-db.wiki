@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character enable-disable custom camera](index "Ylands Tile - Character enable-disable custom camera"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Disable Custom Camera(Player)
 
-[![YlandsTile-729.png](/wikidata/images/8/85/YlandsTile-729.png)](offline_stub)
+[![YlandsTile-729.png](_wikidata_images_8_85_YlandsTile-729.png)](offline_stub)
 
 ```
 static disableCustomCamera(character: YCharacter): void;

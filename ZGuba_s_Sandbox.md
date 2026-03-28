@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Zguba](offline_stub "User:Zguba")(Redirected from [ZGuba's Sandbox](index "ZGuba's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

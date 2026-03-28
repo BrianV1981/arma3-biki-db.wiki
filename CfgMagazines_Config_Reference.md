@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")
 
 ## Introduction
@@ -60,7 +58,7 @@ Warning
 #### ammo=""
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Name of the *cfgAmmo* class which this magazine holds.
@@ -87,7 +85,7 @@ class Library
 #### count=30
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   The amount of ammo this magazine holds.
@@ -97,7 +95,7 @@ Description
 #### descriptionShort=""
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   The descriptive Name of the ammunition.
@@ -110,7 +108,7 @@ descriptionShort = "Beretta Ammo";
 #### displayName=""
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   The descriptive Name of the magazine. In OFP, this was called *DisplayNameMagazine*.
@@ -118,7 +116,7 @@ Description
 #### displayNameMFDFormat=""
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Custom MFD name used by "ammoFormat" source. Example: displayNameMFDFormat = "A%1C", %1 for ammo count, %2 remaining mags count, %3 total mags count, %4 mag capacity. Example displayNameMFDFormat = "HEAT";
@@ -126,7 +124,7 @@ Description
 #### deleteIfEmpty=-1""
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Decides if magazine is automatically removed from inventory when ammo capacity is 0. 0 - never remove, 1 - always remove, -1 default behavior (auto detect, removes magazine when magazine capacity is 1 [count = 1] & magazine is empty). Default value is -1.
@@ -136,7 +134,7 @@ Description
 #### initSpeed=900
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Starting speed of missile.
@@ -146,12 +144,12 @@ Description
 #### maxLeadSpeed = 23;
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 #### model="\ca\weapons\mag_univ[.p3d]"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   The mag model. Identical to OFP.
@@ -159,12 +157,12 @@ Description
 #### modelSpecial="[.p3d]"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### modelSpecialIsProxy="1"
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Controls if modelSpecial is using magazine proxy tech.
@@ -172,7 +170,7 @@ Description
 #### muzzleImpulseFactor[]={1.0,1.0}
 
 Type
-:   [Float](TokenNameValueTypes#Floats "TokenNameValueTypes") or [Array](TokenNameValueTypes#Arrays "TokenNameValueTypes")
+:   [Float](TokenNameValueTypes#floats-tokennamevaluetypes) or [Array](TokenNameValueTypes#arrays-tokennamevaluetypes)
 
 Description
 :   Coefficient to recoil force (only on vehicles), which is calculated from ammo hit value & speed defined in magazine. Default value is 1. Can be defined as a float or an array (torque, force) [link](https://forums.bistudio.com/forums/topic/140837-development-branch-changelog/?do=findComment&comment=3241029).
@@ -184,7 +182,7 @@ muzzle Impulse applied when shooting is calculated by: *p = 0.25kg * (hit/13) * 
 #### nameSound="magazine"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Category for radio protocol. (Use Missiles, Cannon etc.)
 
@@ -193,7 +191,7 @@ Category for radio protocol. (Use Missiles, Cannon etc.)
 #### picture="[\][[.pac]"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 Description
 :   Picture shown in gear for this mag. See *cfgAmmo* for warnings about picture paths.
@@ -203,14 +201,14 @@ Description
 #### reloadAction="ManActReloadMagazine"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ### S
 
 #### scope=protected
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   OFP name was *ScopeMagazine*.
@@ -220,19 +218,19 @@ Values: private, protected, public.
 #### selectionFireAnim="zasleh"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 #### simulation="ProxyMagazines"
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ### T
 
 #### type=256
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   OFP name was *MagazineType*. See *cfgWeapons* for the CHANGES between OFP and ArmA for this value.
@@ -242,19 +240,19 @@ Description
 #### useAction=0
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 #### useActionTitle=""
 
 Type
-:   [String](TokenNameValueTypes#Strings "TokenNameValueTypes")
+:   [String](TokenNameValueTypes#strings-tokennamevaluetypes)
 
 ### V
 
 #### value=1
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Formerly known as *ValueMagazine* in OFP.
@@ -264,7 +262,7 @@ Description
 #### weight=0
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 ## Additional Values
 
@@ -277,7 +275,7 @@ Because just about anything can be added to these classes it is not overly usefu
 #### tracersEvery=4
 
 Type
-:   [Integer](TokenNameValueTypes#Integers "TokenNameValueTypes")
+:   [Integer](TokenNameValueTypes#integers-tokennamevaluetypes)
 
 Description
 :   Sets the interval between tracers.

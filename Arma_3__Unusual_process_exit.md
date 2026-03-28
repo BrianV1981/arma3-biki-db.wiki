@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3: Unusual process exit](index "Arma 3: Unusual process exit"))  
 
 Categories: [Introduced with Arma 3 version 1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")[Arma 3: Troubleshooting](offline_stub "Category:Arma 3: Troubleshooting")
 
-[![](/wikidata/images/f/f7/UnusualProcessExit.png)](offline_stub)
+[![](_wikidata_images_f_f7_UnusualProcessExit.png)](offline_stub)
 
 A screenshot of an *Unusual process exit* message
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 An *“Unusual process exit”* message is displayed by [Arma 3: Launcher](Arma_3__Launcher "Arma 3: Launcher") whenever it detects that the game was not closed correctly.
 That may mean that the Operating System (OS) was unable to start the game or that the game has crashed.
@@ -56,7 +54,7 @@ Possible solutions:
 
 * Verify the integrity of the game cache using [Steam](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB).
 * Re-install [DirectX](https://support.microsoft.com/en-us/kb/179113).
-* [Reinstall Visual C++](#Reinstall_Visual_C++).
+* [Reinstall Visual C++](#reinstall-visual-c).
 * Run the [Windows System File Check tool](https://support.microsoft.com/en-us/kb/929833) to repair corrupted system files.
 * To identify the precise DLL that is causing an issue.
   + Download a 64-bit version of the [Microsoft Dependency Walker](http://www.dependencywalker.com/) and open arma3_x64.exe with it. The libraries with a red icon are the corrupted ones.
@@ -94,7 +92,7 @@ Possible solutions:
 * Check the temperature of your GPUs and CPUs.
 * Verify the integrity of the game cache using [Steam](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB).
 * Re-install [DirectX](https://support.microsoft.com/en-us/kb/179113).
-* [Reinstall Visual C++](#Reinstall_Visual_C++).
+* [Reinstall Visual C++](#reinstall-visual-c).
 * Run a [Windows System File Check tool](https://support.microsoft.com/en-us/kb/929833) to repair corrupted system files.
 
 ### 0x00000001 – UNABLE_TO_INIT_DXGI
@@ -115,7 +113,7 @@ Possible solutions:
 
 * Verify the integrity of the game cache using [Steam](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB).
 * Re-install [DirectX](https://support.microsoft.com/en-us/kb/179113).
-* [Reinstall Visual C++](#Reinstall_Visual_C++).
+* [Reinstall Visual C++](#reinstall-visual-c).
 * Run the [Windows System File Check tool](https://support.microsoft.com/en-us/kb/929833) to repair corrupted system files.
 * If you are using post-processing tools like [Reshade](http://reshade.me/) or [SweetFX](http://reshade.me/) or utilities like [RadeonPro](http://www.radeonpro.info/) remove them.
 * Re-install the game; remove all files from the game installation folder and then verify the integrity of the game cache using Steam.
@@ -125,11 +123,11 @@ Possible solutions:
 
 ### 0xC0000139 - STATUS_ENTRYPOINT_NOT_FOUND
 
-See [0xC000007B - STATUS_INVALID_IMAGE_FORMAT](#0xC000007B_-_STATUS_INVALID_IMAGE_FORMAT)
+See [0xC000007B - STATUS_INVALID_IMAGE_FORMAT](#0xc000007b---status-invalid-image-format)
 
 ### 0xC000007A - STATUS_PROCEDURE_NOT_FOUND
 
-See [0xC000007B - STATUS_INVALID_IMAGE_FORMAT](#0xC000007B_-_STATUS_INVALID_IMAGE_FORMAT)
+See [0xC000007B - STATUS_INVALID_IMAGE_FORMAT](#0xc000007b---status-invalid-image-format)
 
 ### 0xC000012F - STATUS_INVALID_IMAGE_NOT_MZ
 
@@ -138,7 +136,7 @@ Possible solutions:
 
 * Verify the integrity of the game cache using [Steam](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB).
 * Re-install [DirectX](https://support.microsoft.com/en-us/kb/179113).
-* [Reinstall Visual C++](#Reinstall_Visual_C++).
+* [Reinstall Visual C++](#reinstall-visual-c).
 * Run the [Windows System File Check tool](https://support.microsoft.com/en-us/kb/929833) to repair corrupted system files.
 * To identify the precise DLL that is causing an issue.
   + Download a 64-bit version of the [Microsoft Dependency Walker](http://www.dependencywalker.com/) and open arma3_x64.exe with it. The libraries with a red icon are the corrupted ones.
@@ -158,7 +156,7 @@ Possible solution:
 * Update the BattlEye anti-cheat software or contact [BattlEye support](http://www.battleye.com/support/).
 * If you encountered this problem after the upgrade to Windows 10, some system or shared files might get lost in the upgrade.
   + Re-install [DirectX](https://support.microsoft.com/en-us/kb/179113).
-  + [Reinstall Visual C++](#Reinstall_Visual_C++).
+  + [Reinstall Visual C++](#reinstall-visual-c).
 
 ### 0xC06D007E - ERROR_MOD_NOT_FOUND
 
@@ -174,7 +172,7 @@ Possible solutions:
 * Upgrade your **Intel Graphics Driver**: <https://downloadcenter.intel.com/> or **NVidia Drivers** (an issue in the older versions the driver was identified as a root cause for this error in Arma 3 1.68).
 * Verify the integrity of the game cache using [Steam](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB).
 * Re-install [DirectX](https://support.microsoft.com/en-us/kb/179113).
-* [Reinstall Visual C++](#Reinstall_Visual_C++)
+* [Reinstall Visual C++](#reinstall-visual-c)
 * Run the [Windows System File Check tool](https://support.microsoft.com/en-us/kb/929833) to repair corrupted system files.
 * Dependency Walker might give an insight, but unfortunately this issue mostly happens for libraries that are loaded dynamically, so they are not visible in Dependency Walker.
 
@@ -183,7 +181,7 @@ Possible solutions:
 There are multiple reasons for this error:
 
 * 3rd party programs interfering with the game and failing, crashing the game in the process.
-* See [0xC06D007E - ERROR_MOD_NOT_FOUND](#0xC06D007E_-_ERROR_MOD_NOT_FOUND).
+* See [0xC06D007E - ERROR_MOD_NOT_FOUND](#0xc06d007e---error-mod-not-found).
 
 Possible solutions:
 

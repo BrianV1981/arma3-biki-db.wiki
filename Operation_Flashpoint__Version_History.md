@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
 
 For versions after v1.46 check [Operation Flashpoint: Resistance Version History](Operation_Flashpoint__Resistance_Version_History "Operation Flashpoint: Resistance Version History").

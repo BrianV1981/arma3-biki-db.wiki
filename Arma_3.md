@@ -1,10 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3](index "Arma 3"))
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/350px-Arma_3_logo_black.png)](offline_stub)
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_350px-Arma_3_logo_black.png)](offline_stub)
 
 Early Access: Mar 06, 2013  
 Released: Sep 12, 2013
@@ -26,35 +24,35 @@ Experience true combat gameplay in a massive military sandbox. Deploying a wide 
 
 ### Gallery
 
-* [![arma3 1 screenshot.jpg](/wikidata/images/thumb/4/4a/arma3_1_screenshot.jpg/214px-arma3_1_screenshot.jpg)](offline_stub)
-* [![arma3 2.jpg](/wikidata/images/thumb/6/6a/arma3_2.jpg/214px-arma3_2.jpg)](offline_stub)
-* [![arma3 3.jpg](/wikidata/images/thumb/1/17/arma3_3.jpg/214px-arma3_3.jpg)](offline_stub)
-* [![arma3 4.jpg](/wikidata/images/thumb/4/4f/arma3_4.jpg/214px-arma3_4.jpg)](offline_stub)
+* [![arma3 1 screenshot.jpg](_wikidata_images_thumb_4_4a_arma3_1_screenshot.jpg_214px-arma3_1_screenshot.jpg)](offline_stub)
+* [![arma3 2.jpg](_wikidata_images_thumb_6_6a_arma3_2.jpg_214px-arma3_2.jpg)](offline_stub)
+* [![arma3 3.jpg](_wikidata_images_thumb_1_17_arma3_3.jpg_214px-arma3_3.jpg)](offline_stub)
+* [![arma3 4.jpg](_wikidata_images_thumb_4_4f_arma3_4.jpg_214px-arma3_4.jpg)](offline_stub)
 
 ### DLCs
 
-[![arma3 zeus logo.png](/wikidata/images/thumb/8/82/arma3_zeus_logo.png/200px-arma3_zeus_logo.png)](Arma_3_Zeus "Arma 3 Zeus")
-[![arma3 karts logo.png](/wikidata/images/thumb/1/1a/arma3_karts_logo.png/200px-arma3_karts_logo.png)](Arma_3_Karts "Arma 3 Karts")
-[![arma3 helicopters logo.png](/wikidata/images/thumb/c/c4/arma3_helicopters_logo.png/200px-arma3_helicopters_logo.png)](Arma_3_Helicopters "Arma 3 Helicopters")
-[![arma3 marksmen logo.png](/wikidata/images/thumb/8/84/arma3_marksmen_logo.png/200px-arma3_marksmen_logo.png)](Arma_3_Marksmen "Arma 3 Marksmen")
-[![arma3 jets logo.png](/wikidata/images/thumb/4/45/arma3_jets_logo.png/200px-arma3_jets_logo.png)](Arma_3_Jets "Arma 3 Jets")
-[![arma3 lawsofwar logo.png](/wikidata/images/thumb/6/6d/arma3_lawsofwar_logo.png/200px-arma3_lawsofwar_logo.png)](Arma_3_Laws_of_War "Arma 3 Laws of War")
-[![arma3 tacops logo.png](/wikidata/images/thumb/0/0a/arma3_tacops_logo.png/200px-arma3_tacops_logo.png)](Arma_3_Tac-Ops_Mission_Pack "Arma 3 Tac-Ops Mission Pack")
-[![A3 Malden DLC.png](/wikidata/images/thumb/6/66/A3_Malden_DLC.png/200px-A3_Malden_DLC.png)](Arma_3_Malden "Arma 3 Malden")
-[![arma3 tanks logo.png](/wikidata/images/thumb/0/05/arma3_tanks_logo.png/200px-arma3_tanks_logo.png)](Arma_3_Tanks "Arma 3 Tanks")
-[![arma3 apex logo.png](/wikidata/images/thumb/e/e4/arma3_apex_logo.png/200px-arma3_apex_logo.png)](Arma_3_Apex "Arma 3 Apex")
-[![arma3 Contact logo black.png](/wikidata/images/thumb/c/ce/arma3_Contact_logo_black.png/200px-arma3_Contact_logo_black.png)](Arma_3_Contact "Arma 3 Contact")
-[![arma3 artofwar logo.png](/wikidata/images/thumb/c/c9/arma3_artofwar_logo.png/200px-arma3_artofwar_logo.png)](Arma_3_Art_of_War "Arma 3 Art of War")
+[![arma3 zeus logo.png](_wikidata_images_thumb_8_82_arma3_zeus_logo.png_200px-arma3_zeus_logo.png)](Arma_3_Zeus "Arma 3 Zeus")
+[![arma3 karts logo.png](_wikidata_images_thumb_1_1a_arma3_karts_logo.png_200px-arma3_karts_logo.png)](Arma_3_Karts "Arma 3 Karts")
+[![arma3 helicopters logo.png](_wikidata_images_thumb_c_c4_arma3_helicopters_logo.png_200px-arma3_helicopters_logo.png)](Arma_3_Helicopters "Arma 3 Helicopters")
+[![arma3 marksmen logo.png](_wikidata_images_thumb_8_84_arma3_marksmen_logo.png_200px-arma3_marksmen_logo.png)](Arma_3_Marksmen "Arma 3 Marksmen")
+[![arma3 jets logo.png](_wikidata_images_thumb_4_45_arma3_jets_logo.png_200px-arma3_jets_logo.png)](Arma_3_Jets "Arma 3 Jets")
+[![arma3 lawsofwar logo.png](_wikidata_images_thumb_6_6d_arma3_lawsofwar_logo.png_200px-arma3_lawsofwar_logo.png)](Arma_3_Laws_of_War "Arma 3 Laws of War")
+[![arma3 tacops logo.png](_wikidata_images_thumb_0_0a_arma3_tacops_logo.png_200px-arma3_tacops_logo.png)](Arma_3_Tac-Ops_Mission_Pack "Arma 3 Tac-Ops Mission Pack")
+[![A3 Malden DLC.png](_wikidata_images_thumb_6_66_A3_Malden_DLC.png_200px-A3_Malden_DLC.png)](Arma_3_Malden "Arma 3 Malden")
+[![arma3 tanks logo.png](_wikidata_images_thumb_0_05_arma3_tanks_logo.png_200px-arma3_tanks_logo.png)](Arma_3_Tanks "Arma 3 Tanks")
+[![arma3 apex logo.png](_wikidata_images_thumb_e_e4_arma3_apex_logo.png_200px-arma3_apex_logo.png)](Arma_3_Apex "Arma 3 Apex")
+[![arma3 Contact logo black.png](_wikidata_images_thumb_c_ce_arma3_Contact_logo_black.png_200px-arma3_Contact_logo_black.png)](Arma_3_Contact "Arma 3 Contact")
+[![arma3 artofwar logo.png](_wikidata_images_thumb_c_c9_arma3_artofwar_logo.png_200px-arma3_artofwar_logo.png)](Arma_3_Art_of_War "Arma 3 Art of War")
 
 ### Creator DLCs
 
-[![gm picture ca.png](/wikidata/images/thumb/6/6c/gm_picture_ca.png/175px-gm_picture_ca.png)](Global_Mobilization "Global Mobilization")
-[![arma3 cdlc sog prairiefire logo.png](/wikidata/images/a/ac/arma3_cdlc_sog_prairiefire_logo.png)](S.O.G._Prairie_Fire "S.O.G. Prairie Fire")
-[![csla dlc logotitle.jpg](/wikidata/images/thumb/1/1b/csla_dlc_logotitle.jpg/140px-csla_dlc_logotitle.jpg)](CSLA_Iron_Curtain "CSLA Iron Curtain")
-[![arma3-cdlc-western sahara black-256x256.png](/wikidata/images/thumb/5/59/arma3-cdlc-western_sahara_black-256x256.png/140px-arma3-cdlc-western_sahara_black-256x256.png)](Western_Sahara "Western Sahara")
-[![arma3 cdlc-spearhead-1944 normandy 256x256.png](/wikidata/images/thumb/c/c5/arma3_cdlc-spearhead-1944_normandy_256x256.png/140px-arma3_cdlc-spearhead-1944_normandy_256x256.png)](Spearhead_1944 "Spearhead 1944")
-[![arma3 cdlc-reaction forces 256x256.png](/wikidata/images/thumb/f/f2/arma3_cdlc-reaction_forces_256x256.png/140px-arma3_cdlc-reaction_forces_256x256.png)](Reaction_Forces "Reaction Forces")
-[![arma3 cdlc-expeditionary forces 256x256.png](/wikidata/images/thumb/1/18/arma3_cdlc-expeditionary_forces_256x256.png/140px-arma3_cdlc-expeditionary_forces_256x256.png)](Expeditionary_Forces "Expeditionary Forces")
+[![gm picture ca.png](_wikidata_images_thumb_6_6c_gm_picture_ca.png_175px-gm_picture_ca.png)](Global_Mobilization "Global Mobilization")
+[![arma3 cdlc sog prairiefire logo.png](_wikidata_images_a_ac_arma3_cdlc_sog_prairiefire_logo.png)](S.O.G._Prairie_Fire "S.O.G. Prairie Fire")
+[![csla dlc logotitle.jpg](_wikidata_images_thumb_1_1b_csla_dlc_logotitle.jpg_140px-csla_dlc_logotitle.jpg)](CSLA_Iron_Curtain "CSLA Iron Curtain")
+[![arma3-cdlc-western sahara black-256x256.png](_wikidata_images_thumb_5_59_arma3-cdlc-western_sahara_black-256x256.png_140px-arma3-cdlc-western_sahara_black-256x256.png)](Western_Sahara "Western Sahara")
+[![arma3 cdlc-spearhead-1944 normandy 256x256.png](_wikidata_images_thumb_c_c5_arma3_cdlc-spearhead-1944_normandy_256x256.png_140px-arma3_cdlc-spearhead-1944_normandy_256x256.png)](Spearhead_1944 "Spearhead 1944")
+[![arma3 cdlc-reaction forces 256x256.png](_wikidata_images_thumb_f_f2_arma3_cdlc-reaction_forces_256x256.png_140px-arma3_cdlc-reaction_forces_256x256.png)](Reaction_Forces "Reaction Forces")
+[![arma3 cdlc-expeditionary forces 256x256.png](_wikidata_images_thumb_1_18_arma3_cdlc-expeditionary_forces_256x256.png_140px-arma3_cdlc-expeditionary_forces_256x256.png)](Expeditionary_Forces "Expeditionary Forces")
 
 ### Getting Started
 

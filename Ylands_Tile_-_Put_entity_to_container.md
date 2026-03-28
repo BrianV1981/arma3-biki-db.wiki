@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Put entity to container](index "Ylands Tile - Put entity to container"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Move To Inventory(Item, Target)
 
-[![YlandsTile-78.png](/wikidata/images/d/d6/YlandsTile-78.png)](offline_stub)
+[![YlandsTile-78.png](_wikidata_images_d_d6_YlandsTile-78.png)](offline_stub)
 
 ```
 static moveToInventory(item: YEntity, target: YEntity): void;

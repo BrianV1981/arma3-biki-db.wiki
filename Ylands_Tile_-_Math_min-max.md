@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Math min-max](index "Ylands Tile - Math min-max"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Max(Number)
 
-[![YlandsTile-126.png](/wikidata/images/5/54/YlandsTile-126.png)](offline_stub)
+[![YlandsTile-126.png](_wikidata_images_5_54_YlandsTile-126.png)](offline_stub)
 
 ```
 static max(...number: number[]): any;

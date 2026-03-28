@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Particle effect color](index "Ylands Tile - Particle effect color"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

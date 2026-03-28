@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Damage entity](index "Ylands Tile - Damage entity"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

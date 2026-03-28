@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Public Data](offline_stub "Category:Public Data")
 
 This archive contains source data for the Sahrani island from [ArmA: Armed Assault](offline_stub "Category:ArmA: Armed Assault"), licensed under ARMA PUBLIC LICENSE SHARE ALIKE (APL-SA).

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2: Weapons](index "ArmA 2: Weapons"))  
 
 Category: [CfgWeapons](offline_stub "Category:CfgWeapons")

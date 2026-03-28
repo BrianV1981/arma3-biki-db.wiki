@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2](offline_stub "Category:Arma 2")[Armaverse](offline_stub "Category:Armaverse")
 
 | [Chernarus flag.jpg](offline_stub) | |

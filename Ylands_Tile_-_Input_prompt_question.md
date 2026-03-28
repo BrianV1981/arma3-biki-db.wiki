@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Input prompt question](index "Ylands Tile - Input prompt question"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Question
 
-[![YlandsTile-237-get.png](/wikidata/images/e/ea/YlandsTile-237-get.png)](offline_stub)
+[![YlandsTile-237-get.png](_wikidata_images_e_ea_YlandsTile-237-get.png)](offline_stub)
 
-[![YlandsTile-237-set.png](/wikidata/images/0/06/YlandsTile-237-set.png)](offline_stub)
+[![YlandsTile-237-set.png](_wikidata_images_0_06_YlandsTile-237-set.png)](offline_stub)
 
 ```
 get question(): string;

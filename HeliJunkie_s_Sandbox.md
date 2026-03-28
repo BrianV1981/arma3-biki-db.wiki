@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [HeliJunkie](offline_stub "User:HeliJunkie")(Redirected from [HeliJunkie's Sandbox](index "HeliJunkie's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntax](offline_stub "Category:Syntax")
 
 An **argument** is any value that *is being passed* to a [scripting command](offline_stub "Category:Scripting Commands") or an executed [script](Script_File "Script File") or [function](Function "Function"). In the script or function this value is considered a [parameter](Parameter "Parameter").

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Radial Menu Mobile](index "Ylands Radial Menu Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

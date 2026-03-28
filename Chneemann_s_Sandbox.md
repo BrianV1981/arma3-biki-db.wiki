@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Chneemann](offline_stub "User:Chneemann")(Redirected from [Chneemann's Sandbox](index "Chneemann's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

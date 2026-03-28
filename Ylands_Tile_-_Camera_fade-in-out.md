@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Camera fade-in-out](index "Ylands Tile - Camera fade-in-out"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Camera Fade Out(Player)
 
-[![YlandsTile-242.png](/wikidata/images/a/ad/YlandsTile-242.png)](offline_stub)
+[![YlandsTile-242.png](_wikidata_images_a_ad_YlandsTile-242.png)](offline_stub)
 
 ```
 static fadeOut(player: YCharacter): void;

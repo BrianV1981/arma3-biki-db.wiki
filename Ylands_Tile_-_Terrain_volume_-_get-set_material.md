@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Terrain volume - get-set material](index "Ylands Tile - Terrain volume - get-set material"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

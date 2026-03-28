@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 * Red channel of a TI texture is always 100% white, this means unaltered config values for half cooling time will be used.

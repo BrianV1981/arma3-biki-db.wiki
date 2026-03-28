@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 
 ## Getting Started
@@ -47,15 +45,15 @@ With that being said, let's go!
 
 * **DRY:** **D**on't **R**epeat **Y**ourself. If you write the same code block or the same logic many times, export this code as a function and use parameters with it.
   + If your code has too many levels, it is time to split and rethink it - maybe using [exitWith](exitWith "exitWith") (e.g <if> (a) <then> { <if> (b) <then> { <if> (c) <then> { /* etc */ }; }; };)
-  + Do NOT use [macros](PreProcessor_Commands#Macros "PreProcessor Commands") as functions - these hinder readability. Use functions instead.
+  + Do NOT use [macros](PreProcessor_Commands#macros-preprocessor-commands) as functions - these hinder readability. Use functions instead.
 * // Comments in your code must not explain *what* the code does, but *why* it is done this way (if needed). Your code organisation combined to your variable names must be enough to be read by a human.
 
 ### Code/Files Organisation
 
-* Use [CfgFunctions](Arma_3__Functions_Library#Adding_a_Function "Arma 3: Functions Library") to declare the functions that will be called frequently.
+* Use [CfgFunctions](Arma_3__Functions_Library#adding-a-function-arma-3-functions-library) to declare the functions that will be called frequently.
   + One Functions directory, with sub-directories if needed.
 * Use [Event Scripts](Event_Scripts "Event Scripts") as needed.
-* Don't put **any code** in a unit's init box *but eventually* [local](Multiplayer_Scripting#Locality "Multiplayer Scripting") commands for this specific unit - **all** unit's init boxes are run client-side on client connection.
+* Don't put **any code** in a unit's init box *but eventually* [local](Multiplayer_Scripting#locality-multiplayer-scripting) commands for this specific unit - **all** unit's init boxes are run client-side on client connection.
 
 ## Examples
 

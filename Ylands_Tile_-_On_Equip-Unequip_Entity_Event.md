@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Equip-Unequip Entity Event](index "Ylands Tile - On Equip-Unequip Entity Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Unequip
 
-[![YlandsTile-474.png](/wikidata/images/5/55/YlandsTile-474.png)](offline_stub)
+[![YlandsTile-474.png](_wikidata_images_5_55_YlandsTile-474.png)](offline_stub)
 
 ### Availability
 
@@ -22,7 +20,7 @@ Called when an **entity** is unequipped by a **player**.
 
 ## On Unequip
 
-[![YlandsTile-475.png](/wikidata/images/f/fc/YlandsTile-475.png)](offline_stub)
+[![YlandsTile-475.png](_wikidata_images_f_fc_YlandsTile-475.png)](offline_stub)
 
 ### Availability
 

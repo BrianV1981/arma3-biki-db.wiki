@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Game Start](index "Ylands Tile - On Game Start"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Game Start
 
-[![YlandsTile-3.png](/wikidata/images/5/51/YlandsTile-3.png)](offline_stub)
+[![YlandsTile-3.png](_wikidata_images_5_51_YlandsTile-3.png)](offline_stub)
 
 ### Availability
 
@@ -23,7 +21,7 @@ Called when the game **object** is **loaded** to world for **first time**.
 
 ## On Game Start
 
-[![YlandsTile-551.png](/wikidata/images/e/e3/YlandsTile-551.png)](offline_stub)
+[![YlandsTile-551.png](_wikidata_images_e_e3_YlandsTile-551.png)](offline_stub)
 
 ### Availability
 
@@ -35,7 +33,7 @@ Called when game **object** is **loaded** to world for **first time**.
 
 ## On Game Start
 
-[![YlandsTile-554.png](/wikidata/images/f/fb/YlandsTile-554.png)](offline_stub)
+[![YlandsTile-554.png](_wikidata_images_f_fb_YlandsTile-554.png)](offline_stub)
 
 ### Availability
 

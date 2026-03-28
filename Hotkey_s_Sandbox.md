@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Hotkey](offline_stub "User:Hotkey")(Redirected from [Hotkey's Sandbox](index "Hotkey's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

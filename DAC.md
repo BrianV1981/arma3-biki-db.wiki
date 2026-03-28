@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [DAC](index "DAC"))  
 
 Category: [ArmA: Armed Assault: Addons](offline_stub "Category:ArmA: Armed Assault: Addons")

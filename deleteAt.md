@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.32") [1.32](offline_stub "Category:Introduced with Arma 3 version 1.32")
 
 Hover & click on the images for description
@@ -11,7 +9,7 @@ Description:
 
     ⓘ
 
-    For the main [Array](Array "Array") variant, if the index is a negative [Number](Number "Number"), no error will appear, making it ideal for using with [find](find "find") (see [Example 2](#Example_2)) or [findIf](findIf "findIf") (see [Example 3](#Example_3)).
+    For the main [Array](Array "Array") variant, if the index is a negative [Number](Number "Number"), no error will appear, making it ideal for using with [find](find "find") (see [Example 2](#example-2)) or [findIf](findIf "findIf") (see [Example 3](#example-3)).
 
 Groups:
 :   [Arrays](offline_stub "Category:Command Group: Arrays")[HashMap](offline_stub "Category:Command Group: HashMap")
@@ -51,7 +49,7 @@ Syntax:
 
 Parameters:
 :   array: [Array](Array "Array") of [Anything](Anything "Anything")
-:   indexes: [Array](Array "Array") - multiple indexes, negative indexes are supported and would remove elements counting from the end of array (see [Example 4](#Example_4)).
+:   indexes: [Array](Array "Array") - multiple indexes, negative indexes are supported and would remove elements counting from the end of array (see [Example 4](#example-4)).
 
 Return Value:
 :   [Array](Array "Array") - deleted elements in order of user supplied indexes

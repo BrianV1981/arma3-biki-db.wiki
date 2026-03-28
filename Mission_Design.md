@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
 Mission Design is an important aspect to consider in order to keep the player(s) entertained. **Arma is a game** after all!
@@ -38,7 +36,7 @@ Another example of "balanced imbalance" would be high technology blufor forces o
 
 #### Examples
 
-| [Game Type](Multiplayer_Game_Types#Available_Types "Multiplayer Game Types") | HUD | Information |
+| [Game Type](Multiplayer_Game_Types#available-types-multiplayer-game-types) | HUD | Information |
 | --- | --- | --- |
 | DeathMatch | Top Score on the screen | N/A |
 | Team DeathMatch | [Side](Side "Side")'s Score on the screen | N/A |

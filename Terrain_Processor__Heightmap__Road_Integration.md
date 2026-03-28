@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Terrain Processor Manual](offline_stub "Category:Terrain Processor Manual")
 
 ### Task details
@@ -16,9 +14,9 @@ Category: [Terrain Processor Manual](offline_stub "Category:Terrain Processor Ma
 
 Algorithm that modifies the heightmap data under the roads. It makes smooth and flat roads.
 
-[![TerrainProcessor road1.png](/wikidata/images/thumb/3/3d/TerrainProcessor_road1.png/500px-TerrainProcessor_road1.png)](offline_stub)
+[![TerrainProcessor road1.png](_wikidata_images_thumb_3_3d_TerrainProcessor_road1.png_500px-TerrainProcessor_road1.png)](offline_stub)
 
-[![TerrainProcessor road2.png](/wikidata/images/thumb/7/75/TerrainProcessor_road2.png/500px-TerrainProcessor_road2.png)](offline_stub)
+[![TerrainProcessor road2.png](_wikidata_images_thumb_7_75_TerrainProcessor_road2.png_500px-TerrainProcessor_road2.png)](offline_stub)
 
 ### Task parameters
 

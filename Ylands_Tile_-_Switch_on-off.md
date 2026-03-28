@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Switch on-off](index "Ylands Tile - Switch on-off"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Switch On(Entity)
 
-[![YlandsTile-48.png](/wikidata/images/7/73/YlandsTile-48.png)](offline_stub)
+[![YlandsTile-48.png](_wikidata_images_7_73_YlandsTile-48.png)](offline_stub)
 
 ```
 static switchOn(target: YEntity): void;

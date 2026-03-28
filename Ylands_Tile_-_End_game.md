@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - End game](index "Ylands Tile - End game"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## End Game()
 
-[![YlandsTile-587.png](/wikidata/images/e/e0/YlandsTile-587.png)](offline_stub)
+[![YlandsTile-587.png](_wikidata_images_e_e0_YlandsTile-587.png)](offline_stub)
 
 ```
 static endGame(): void;

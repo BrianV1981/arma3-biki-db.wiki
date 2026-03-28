@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character equipment](index "Ylands Tile - Character equipment"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Equipment
 
-[![YlandsTile-173-get.png](/wikidata/images/3/34/YlandsTile-173-get.png)](offline_stub)
+[![YlandsTile-173-get.png](_wikidata_images_3_34_YlandsTile-173-get.png)](offline_stub)
 
 ```
 get equipment(): YEntity[];

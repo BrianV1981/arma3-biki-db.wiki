@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Hud UI literal](index "Ylands Tile - Hud UI literal"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

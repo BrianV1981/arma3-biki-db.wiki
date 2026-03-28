@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
 
-[![ArmA DevHeaven topbanner small.png](/wikidata/images/3/30/ArmA_DevHeaven_topbanner_small.png)](offline_stub)
+[![ArmA DevHeaven topbanner small.png](_wikidata_images_3_30_ArmA_DevHeaven_topbanner_small.png)](offline_stub)
 
 # Info
 

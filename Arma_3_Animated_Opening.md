@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 Animated Opening](index "Arma 3 Animated Opening"))  
 
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
@@ -321,7 +319,7 @@ To create an animated skybox-like background use MODE_SKYBOX_CREATE which adds a
 
 ### Synchronizing music to timeline events
 
-See the [Animated Briefing](Arma_3_Animated_Briefing#Synchronizing_a_timeline_to_dialogues "Arma 3 Animated Briefing") page for more information about the suggested workflow.
+See the [Animated Briefing](Arma_3_Animated_Briefing#synchronizing-a-timeline-to-dialogues-arma-3-animated-briefing) page for more information about the suggested workflow.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_Animated_Opening&oldid=352994>"
 

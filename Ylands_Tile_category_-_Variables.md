@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Variables](index "Ylands Tile category - Variables"))
 
 # Variables

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [ArmA 2: Vehicle Capacity](index "ArmA 2: Vehicle Capacity"))  
 
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")

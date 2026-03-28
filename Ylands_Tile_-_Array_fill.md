@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array fill](index "Ylands Tile - Array fill"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

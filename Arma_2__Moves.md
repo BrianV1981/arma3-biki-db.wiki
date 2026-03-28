@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Moves](offline_stub "Category:Moves")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 ## See Also

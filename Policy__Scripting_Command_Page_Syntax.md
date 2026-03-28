@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 This page should contain the rules about how scripting command documentation pages should be written.
 
 Currently it contains almost no rules, as none were agreed yet. Feel free to visit discussion page.

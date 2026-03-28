@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Custom Key Action](index "Ylands Tile - On Custom Key Action"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Custom Action
 
-[![YlandsTile-868.png](/wikidata/images/4/49/YlandsTile-868.png)](offline_stub)
+[![YlandsTile-868.png](_wikidata_images_4_49_YlandsTile-868.png)](offline_stub)
 
 ### Availability
 

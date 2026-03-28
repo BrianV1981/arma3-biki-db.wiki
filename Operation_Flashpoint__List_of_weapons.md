@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")[CfgWeapons](offline_stub "Category:CfgWeapons")
 
 This is a full list of the weapons, both small arms and vehicle mounted, found in Operation Flashpoint: Cold War Crisis, Resistance, and Elite. For the classnames of these weapons, see [Operation Flashpoint: Weapons](Operation_Flashpoint__Weapons "Operation Flashpoint: Weapons").

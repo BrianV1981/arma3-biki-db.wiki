@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 The following text can be freely used as a basis for creating a [readme](https://en.wikipedia.org/wiki/README) text to accompany community made [addon](Addons "Addons") distribution. Note text inside square brackets is intended as example or placeholder text and should be replaced.

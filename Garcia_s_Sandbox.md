@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Garcia](offline_stub "User:Garcia")(Redirected from [Garcia's Sandbox](index "Garcia's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

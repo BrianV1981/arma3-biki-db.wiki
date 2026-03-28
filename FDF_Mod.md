@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [FDF Mod](index "FDF Mod"))  
 
 Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")[ArmA: Armed Assault: Total Conversions](offline_stub "Category:ArmA: Armed Assault: Total Conversions")[ArmA: Armed Assault: Addon Groups](offline_stub "Category:ArmA: Armed Assault: Addon Groups")
@@ -15,7 +13,7 @@ Categories: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:O
 | Version | 1.4 |
 | Link | [Download FDFmod](http://koti.mbnet.fi/~fdfmod/downloads) |
 
-[![FDF Mod logo](/wikidata/images/thumb/c/c5/FDF_logo_big.jpg/500px-FDF_logo_big.jpg)](offline_stub "FDF Mod logo")
+[![FDF Mod logo](_wikidata_images_thumb_c_c5_FDF_logo_big.jpg_500px-FDF_logo_big.jpg)](offline_stub "FDF Mod logo")
 
 The Finnish Defence Forces (FDFmod), is a large and complex Finnish modification of  [Operation Flashpoint](offline_stub "Category:Operation Flashpoint"). It was first released on June 20th, 2003. FDFmod was the first true total conversion for the game, featuring a completely reworked main config that changed the gaming experience in many ways. The modification is very popular among OFP fans even outside of Finland.
 

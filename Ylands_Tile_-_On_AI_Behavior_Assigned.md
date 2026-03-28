@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On AI Behavior Assigned](index "Ylands Tile - On AI Behavior Assigned"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Southern](offline_stub "User:Southern")(Redirected from [Southern's Sandbox](index "Southern's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

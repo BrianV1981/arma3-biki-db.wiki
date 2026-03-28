@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character can fly](index "Ylands Tile - Character can fly"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

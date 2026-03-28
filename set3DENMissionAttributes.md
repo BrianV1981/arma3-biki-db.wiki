@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.56") [1.56](offline_stub "Category:Introduced with Arma 3 version 1.56")
 
 Hover & click on the images for description
@@ -9,7 +7,7 @@ Hover & click on the images for description
 Description:
 :   Set [scenario attributes](Eden_Editor__Scenario_Atttributes "Eden Editor: Scenario Atttributes").
     An attribute is identified by its property (data when it is an engine-driven attribute) value in config.
-    For the list of all attributes with their properties, see [Mission Attributes](Eden_Editor__Setting_Attributes#Scenario "Eden Editor: Setting Attributes").
+    For the list of all attributes with their properties, see [Mission Attributes](Eden_Editor__Setting_Attributes#scenario-eden-editor-setting-attributes).
 
     ⚠
 
@@ -24,7 +22,7 @@ Syntax:
 :   set3DENMissionAttributes [[section1, class1, value1], ...]
 
 Parameters:
-:   sectionN: [String](String "String") - attribute section. See [Sections & Properties](Eden_Editor__Setting_Attributes#Sections_.26_Properties "Eden Editor: Setting Attributes")
+:   sectionN: [String](String "String") - attribute section. See [Sections & Properties](Eden_Editor__Setting_Attributes#sections-26-properties-eden-editor-setting-attributes)
 :   classN: [String](String "String") - attribute name
 :   valueN: [Anything](Anything "Anything") - new attribute value
 

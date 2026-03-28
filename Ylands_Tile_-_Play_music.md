@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Play music](index "Ylands Tile - Play music"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Disable Music(Player)
 
-[![YlandsTile-593.png](/wikidata/images/f/f9/YlandsTile-593.png)](offline_stub)
+[![YlandsTile-593.png](_wikidata_images_f_f9_YlandsTile-593.png)](offline_stub)
 
 ```
 static disableMusic(player: YCharacter): void;

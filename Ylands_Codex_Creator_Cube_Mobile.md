@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Creator Cube Mobile](index "Ylands Codex Creator Cube Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

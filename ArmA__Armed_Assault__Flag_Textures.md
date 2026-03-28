@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Reference Lists](offline_stub "Category:ArmA: Armed Assault: Reference Lists")[Flag Textures](offline_stub "Category:Flag Textures")
 
 Textures available for use with [setFlagTexture](setFlagTexture "setFlagTexture"). See [Command Group: Flags](offline_stub "Category:Command Group: Flags") for all flag commands.

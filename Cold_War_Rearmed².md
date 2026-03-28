@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Cold War Rearmed²](index "Cold War Rearmed²"))  
 
 Category: [ArmA: Armed Assault: Extensions](offline_stub "Category:ArmA: Armed Assault: Extensions")

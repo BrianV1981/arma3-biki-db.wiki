@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Walkthrough:Red Hammer](index "Walkthrough:Red Hammer"))  
 
 Category: [Operation Flashpoint: Walkthroughs](offline_stub "Category:Operation Flashpoint: Walkthroughs")

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.26") [1.26](offline_stub "Category:Introduced with Arma 3 version 1.26")
 
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -13,7 +11,7 @@ Description:
 
     ⓘ
 
-    Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08") the command also works with non-stabilized turrets (such as main turret of a tank). See [syntax 2](#Alternative_Syntax).
+    Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.08") [2.08](offline_stub "Category:Introduced with Arma 3 version 2.08") the command also works with non-stabilized turrets (such as main turret of a tank). See [syntax 2](#alternative-syntax).
 
     ⓘ
 
@@ -29,7 +27,7 @@ Syntax:
 
 Parameters:
 :   vehicle: [Object](Object "Object") - UAV
-:   target: [Object](Object "Object") or [PositionASL](Position#PositionASL "Position") - use [objNull](objNull "objNull") to unlock
+:   target: [Object](Object "Object") or [PositionASL](Position#positionasl-position) - use [objNull](objNull "objNull") to unlock
 :   turretPath: [Turret Path](Turret_Path "Turret Path") - path to the turret with required camera
 
 Return Value:
@@ -49,7 +47,7 @@ Syntax:
 
 Parameters:
 :   vehicle: [Object](Object "Object") - UAV
-:   target: [Object](Object "Object") or [PositionASL](Position#PositionASL "Position") - use [objNull](objNull "objNull") to unlock
+:   target: [Object](Object "Object") or [PositionASL](Position#positionasl-position) - use [objNull](objNull "objNull") to unlock
 :   turretPath: [Turret Path](Turret_Path "Turret Path") - path to the turret with required camera
 :   temporary: [Boolean](Boolean "Boolean") - if set to [true](true "true"), the engine will automatically remove the lock-on once the turret reaches its target.
     If the target is out of turret's reach, once the turret reaches its  [limits](getTurretLimits "getTurretLimits") the lock-on will be released.
@@ -59,7 +57,7 @@ Return Value:
 
     ⓘ
 
-    This syntax also works with non-stabilized turrets, unlike [Syntax 1](#Syntax_1).
+    This syntax also works with non-stabilized turrets, unlike [Syntax 1](#syntax-1).
 
 ### Examples
 

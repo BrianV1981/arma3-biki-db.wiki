@@ -1,10 +1,8 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [Arma 2: Operation Arrowhead](index "Arma 2: Operation Arrowhead"))
 
-[![arma 2 operation arrowhead box art.jpg](/wikidata/images/thumb/e/e9/arma_2_operation_arrowhead_box_art.jpg/250px-arma_2_operation_arrowhead_box_art.jpg)](offline_stub)
+[![arma 2 operation arrowhead box art.jpg](_wikidata_images_thumb_e_e9_arma_2_operation_arrowhead_box_art.jpg_250px-arma_2_operation_arrowhead_box_art.jpg)](offline_stub)
 
 Released: Jun 29, 2010  
 Latest version: 1.64
@@ -28,10 +26,10 @@ Set into the new, visually attractive environment of hilly central Asia, Operati
 
 ### Gallery
 
-* [![arma 2 operation arrowhead ingame shot 01.jpg](/wikidata/images/thumb/4/4b/arma_2_operation_arrowhead_ingame_shot_01.jpg/200px-arma_2_operation_arrowhead_ingame_shot_01.jpg)](offline_stub)
-* [![arma 2 operation arrowhead ingame shot 02.jpg](/wikidata/images/thumb/a/a1/arma_2_operation_arrowhead_ingame_shot_02.jpg/200px-arma_2_operation_arrowhead_ingame_shot_02.jpg)](offline_stub)
-* [![arma 2 operation arrowhead ingame shot 03.jpg](/wikidata/images/thumb/9/9a/arma_2_operation_arrowhead_ingame_shot_03.jpg/200px-arma_2_operation_arrowhead_ingame_shot_03.jpg)](offline_stub)
-* [![arma 2 operation arrowhead ingame shot 04.jpg](/wikidata/images/thumb/7/70/arma_2_operation_arrowhead_ingame_shot_04.jpg/200px-arma_2_operation_arrowhead_ingame_shot_04.jpg)](offline_stub)
+* [![arma 2 operation arrowhead ingame shot 01.jpg](_wikidata_images_thumb_4_4b_arma_2_operation_arrowhead_ingame_shot_01.jpg_200px-arma_2_operation_arrowhead_ingame_shot_01.jpg)](offline_stub)
+* [![arma 2 operation arrowhead ingame shot 02.jpg](_wikidata_images_thumb_a_a1_arma_2_operation_arrowhead_ingame_shot_02.jpg_200px-arma_2_operation_arrowhead_ingame_shot_02.jpg)](offline_stub)
+* [![arma 2 operation arrowhead ingame shot 03.jpg](_wikidata_images_thumb_9_9a_arma_2_operation_arrowhead_ingame_shot_03.jpg_200px-arma_2_operation_arrowhead_ingame_shot_03.jpg)](offline_stub)
+* [![arma 2 operation arrowhead ingame shot 04.jpg](_wikidata_images_thumb_7_70_arma_2_operation_arrowhead_ingame_shot_04.jpg_200px-arma_2_operation_arrowhead_ingame_shot_04.jpg)](offline_stub)
 
 ### Getting Started
 

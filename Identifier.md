@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntax](offline_stub "Category:Syntax")
 
 An Identifier is the name given to a [variable](Variables "Variables") that the scripter can choose: It is the name that *identifies* the variable.

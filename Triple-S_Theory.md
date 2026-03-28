@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Triple-S Theory](index "Triple-S Theory"))  
 
 Category: [Battle Tactics](offline_stub "Category:Battle Tactics")

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Logo A0.png](/wikidata/images/thumb/0/04/Logo_A0.png/30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint version 1.85")[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![Logo A0.png](_wikidata_images_thumb_0_04_Logo_A0.png_30px-Logo_A0.png)](offline_stub "Category:Introduced with Operation Flashpoint version 1.85") [1.85](offline_stub "Category:Introduced with Operation Flashpoint version 1.85")[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -12,13 +10,13 @@ Description:
     * removed via onMapSingleClick "", or
     * replaced by onMapSingleClick "SomeOtherCommand(s)"
 
-    In Arma 3 the code should return [true](true "true") only if you wish to override default engine handling of the mouse click on map (see [Example 4](#Example_4)).  
+    In Arma 3 the code should return [true](true "true") only if you wish to override default engine handling of the mouse click on map (see [Example 4](#example-4)).  
     For older games, when click is processed, code should ultimately return [true](true "true") back to the engine. If [false](false "false") is returned, default processing by the game engine is done.
     Return value of any other type (including [Nothing](Nothing "Nothing")) is an error. In such case default processing by the game engine is done, and error message may be displayed.
 
-    [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+    [![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
-    Since [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") the stackable [MapSingleClick](Arma_3__Mission_Event_Handlers#MapSingleClick "Arma 3: Mission Event Handlers") Mission Event Handler is available and should be used instead.
+    Since [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58") the stackable [MapSingleClick](Arma_3__Mission_Event_Handlers#mapsingleclick-arma-3-mission-event-handlers) Mission Event Handler is available and should be used instead.
 
 Groups:
 :   [Map](offline_stub "Category:Command Group: Map")[Event Handlers](offline_stub "Category:Command Group: Event Handlers")
@@ -31,7 +29,7 @@ Syntax:
 Parameters:
 :   command: [String](String "String") or [Code](Code "Code") - code executed on click. The following variables are available:
 
-    * _pos: [Position2D](Position#Introduction "Position") - clicked position
+    * _pos: [Position2D](Position#introduction-position) - clicked position
     * _units: [Array](Array "Array") of [Objects](Object "Object") - units which were selected (via function keys) **before** opening the map (*may be non-functional in Arma*)
     * _shift: [Boolean](Boolean "Boolean") - Whether `⇧ Shift` was pressed when clicking on the map
     * _alt: [Boolean](Boolean "Boolean") - Whether `Alt` was pressed when clicking on the map
@@ -49,7 +47,7 @@ Parameters:
 :   command: [String](String "String") or [Code](Code "Code") - code executed on click. The following variables are available:
 
     * _this: [Anything](Anything "Anything") - Params passed to onMapSingleClick
-    * _pos: [Position2D](Position#Introduction "Position") - clicked position
+    * _pos: [Position2D](Position#introduction-position) - clicked position
     * _units: [Array](Array "Array") of [Objects](Object "Object") - units which were selected (via function keys) **before** opening the map (*may be non-functional in Arma*)
     * _shift: [Boolean](Boolean "Boolean") - Whether `⇧ Shift` was pressed when clicking on the map
     * _alt: [Boolean](Boolean "Boolean") - Whether `Alt` was pressed when clicking on the map

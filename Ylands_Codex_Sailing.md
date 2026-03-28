@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Sailing](index "Ylands Codex Sailing"))
 
 Both ships and cars will now have a special "construction" mode, which will allow them to be modified. When construction mode is engaged, its is possible to modify the ship on individual level of each building block. After construction is disengaged, all objects placed on the ship will get combined in to one.

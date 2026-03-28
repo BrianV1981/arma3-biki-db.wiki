@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.14") [2.14](offline_stub "Category:Introduced with Arma 3 version 2.14")
 
 Hover & click on the images for description
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Create a [HashMap](HashMap "HashMap") with an [Object-Oriented Programming](https://en.wikipedia.org/wiki/Object-oriented_programming) behaviour.  
-    Inside a object, Methods (if they are called correctly, either by engine or via [call - Syntax 3](call#Syntax_3 "call")) will have the objects instance inside the [_self](Magic_Variables#self) variable.  
+    Inside a object, Methods (if they are called correctly, either by engine or via [call - Syntax 3](call#syntax-3-call)) will have the objects instance inside the [_self](Magic_Variables#self) variable.  
     The Destructor ("#delete" method) will be executed when the last reference to the objects variable gets deleted. (Except when the mission is ended and all variables are deleted at once)  
       
     Inheritance: HashMap objects support a simple form of Inheritance.  
@@ -26,7 +24,7 @@ Syntax:
 
 Parameters:
 :   classDefinition: [HashMap](HashMap "HashMap") or [Array](Array "Array") of [Arrays](Array "Array"), format [name, value]:
-    *name* can be anything like any other [HashMap](HashMap "HashMap"), but it must be a [String](String "String") for it to be used like an OOP object method (see [call - Syntax 3](call#Syntax_3 "call")).  
+    *name* can be anything like any other [HashMap](HashMap "HashMap"), but it must be a [String](String "String") for it to be used like an OOP object method (see [call - Syntax 3](call#syntax-3-call)).  
     Some special values, starting with #, are reserved and expect a specific *value* type (they are all optional):
 
     * "#create": [Code](Code "Code") - this is the hashmap object's constructor
@@ -36,7 +34,7 @@ Parameters:
     * "#flags": [Array](Array "Array") of [Strings](String "String") - case-*in*sensitive flags regarding this hashmap object
       + "noCopy": forbids copying, [+](_)_hashMapObject will throw an error
       + "sealed": prevents from adding and removing any keys - key values can still be edited
-      + "unscheduled": all methods (including #clone and #create) will be executed in [unscheduled environment](Scheduler#Unscheduled_Environment "Scheduler")
+      + "unscheduled": all methods (including #clone and #create) will be executed in [unscheduled environment](Scheduler#unscheduled-environment-scheduler)
     * "#base": [Array](Array "Array") or [HashMap](HashMap "HashMap") - declaration of base class for inheritance
     * "#type": [String](String "String") - can be used to give a object a "type name", on inheritance types will be merged into an [Array](Array "Array")
 

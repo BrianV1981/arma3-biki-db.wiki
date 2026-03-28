@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # Definition
 
 A section is essentially a combination of material and texture, which contains one specific shader, with it is specific settings and maps.

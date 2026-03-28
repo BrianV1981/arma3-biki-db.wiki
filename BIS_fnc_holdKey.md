@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
 
 Hover & click on the images for description
 
@@ -25,7 +23,7 @@ Parameters:
 :   display: [Display](Display "Display") - (Optional, default <findDisplay> 12 for map display) display the event is attached to. By default it is the map display
 :   key: [Number](Number "Number") - (Optional, default 57 for `Space`) what key to press - see [DIK KeyCodes](DIK_KeyCodes "DIK KeyCodes")
 :   time: [Number](Number "Number") - (Optional, default 3) how long the key has to be held down in seconds
-:   code: [Code](Code "Code") - (Optional, default {}) [scheduled](Scheduler#Scheduled_Environment "Scheduler") code to be executed when key is held down for long enough
+:   code: [Code](Code "Code") - (Optional, default {}) [scheduled](Scheduler#scheduled-environment-scheduler) code to be executed when key is held down for long enough
 :   control: [Control](Control "Control") - (Optional, default [controlNull](controlNull "controlNull")) text control to be used in place of the default "Press X to skip" control.
 
 Return Value:

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Array slice](index "Ylands Tile - Array slice"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Slice(Array, Begin, End)
 
-[![YlandsTile-509.png](/wikidata/images/9/9a/YlandsTile-509.png)](offline_stub)
+[![YlandsTile-509.png](_wikidata_images_9_9a_YlandsTile-509.png)](offline_stub)
 
 ```
 slice(begin: number, end: number): T[];

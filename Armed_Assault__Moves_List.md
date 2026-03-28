@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Armed Assault: Moves List](index "Armed Assault: Moves List"))  
 
 Category: [Moves](offline_stub "Category:Moves")

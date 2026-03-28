@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Eden Editor: Getting Started](offline_stub "Category:Eden Editor: Getting Started")
 
 Eden Editor is scenario editor introduced in [Arma 3](offline_stub "Category:Arma 3"). It replaces previous [2D Editor](2D_Editor "2D Editor"), sharing many of its features, but also adding a wide range of new ones.
@@ -14,7 +12,7 @@ Eden Editor can be used for designing both singleplayer and multiplayer scenario
 
 ## Navigating the Scene
 
-[![3den workspace3D.jpg](/wikidata/images/thumb/5/59/3den_workspace3D.jpg/480px-3den_workspace3D.jpg)](offline_stub)
+[![3den workspace3D.jpg](_wikidata_images_thumb_5_59_3den_workspace3D.jpg_480px-3den_workspace3D.jpg)](offline_stub)
 
 When the editor is opened, you'll be first greeted by a 3D **Scene**. The camera starts at randomized position, so you may sometimes discover completely unexpected locations.
 
@@ -36,7 +34,7 @@ The camera controls are based on character or vehicle controls in the game:
 
 ## Navigating the Map
 
-[![3den workspace2D.jpg](/wikidata/images/thumb/5/54/3den_workspace2D.jpg/480px-3den_workspace2D.jpg)](offline_stub)
+[![3den workspace2D.jpg](_wikidata_images_thumb_5_54_3den_workspace2D.jpg_480px-3den_workspace2D.jpg)](offline_stub)
 
 You can also toggle a 2D topographic **Map**. Its appearance is the same as the map available when playing, including markers and entity icons.
 
@@ -56,7 +54,7 @@ The controls are shared with map controls everywhere else in the game:
 
 ## Creating a New Scenario
 
-[![3den newscenario.jpg](/wikidata/images/thumb/8/82/3den_newscenario.jpg/480px-3den_newscenario.jpg)](offline_stub)
+[![3den newscenario.jpg](_wikidata_images_thumb_8_82_3den_newscenario.jpg_480px-3den_newscenario.jpg)](offline_stub)
 
 **Scenario** is a name for the project you'll be working on. It's set on a specific terrain, contains entities you'll place, has [settings like weather or description](Eden_Editor__Scenario_Atttributes "Eden Editor: Scenario Atttributes"), and is saved to a [scenario folder](Eden_Editor__Scenario_Folder "Eden Editor: Scenario Folder") where you can add external files.
 
@@ -67,7 +65,7 @@ If you have unsaved changes in the current scenario, you will be prompted to eit
 
 ## Placing New Entities
 
-[![3den placing.jpg](/wikidata/images/thumb/a/a6/3den_placing.jpg/480px-3den_placing.jpg)](offline_stub)
+[![3den placing.jpg](_wikidata_images_thumb_a_a6_3den_placing.jpg_480px-3den_placing.jpg)](offline_stub)
 
 Scenario consists of entities - characters, vehicles, props, waypoints, markers, etc. Before an entity is placed, it is available as an asset in the **[Asset Browser](Eden_Editor__Asset_Browser "Eden Editor: Asset Browser")**.
 
@@ -95,7 +93,7 @@ Once an entity is placed, it cane bed edited using various operations
 
 ## Previewing Scenario
 
-[![3den play.jpg](/wikidata/images/thumb/d/d8/3den_play.jpg/480px-3den_play.jpg)](offline_stub)
+[![3den play.jpg](_wikidata_images_thumb_d_d8_3den_play.jpg_480px-3den_play.jpg)](offline_stub)
 
 To preview the scenario as players will experience it, press PLAY button in the bottom right corner. You will start from the beginning, taking role of the unit marked as player (red circle around its icon).
 

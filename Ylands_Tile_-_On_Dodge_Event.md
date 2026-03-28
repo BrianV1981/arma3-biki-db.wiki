@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Dodge Event](index "Ylands Tile - On Dodge Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## On Dodge
 
-[![YlandsTile-415.png](/wikidata/images/2/26/YlandsTile-415.png)](offline_stub)
+[![YlandsTile-415.png](_wikidata_images_2_26_YlandsTile-415.png)](offline_stub)
 
 ### Availability
 

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Show input prompt](index "Ylands Tile - Show input prompt"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Show(Ask player, Player, Questioner)
 
-[![YlandsTile-235.png](/wikidata/images/b/bf/YlandsTile-235.png)](offline_stub)
+[![YlandsTile-235.png](_wikidata_images_b_bf_YlandsTile-235.png)](offline_stub)
 
 ```
 open(player: YCharacter, questioner: YEntity): void;

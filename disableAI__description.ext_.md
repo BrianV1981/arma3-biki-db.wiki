@@ -1,11 +1,9 @@
-From Bohemia Interactive Community
-
 (Redirected from [disableAI (description.ext)](index "disableAI (description.ext)"))  
 
 Category: [Mission Editing](offline_stub "Category:Mission Editing")
 
 The Description.ext file is a [missionConfigFile](missionConfigFile "missionConfigFile") and is used to set the overall mission attributes or to define global properties that will be available for other scripts.
-It is placed in the [mission root folder](Mission_Editor__External#Mission_Folder "Mission Editor: External") and uses the same syntax as the config.cpp file, but supports only a limited number of config classes.
+It is placed in the [mission root folder](Mission_Editor__External#mission-folder-mission-editor-external) and uses the same syntax as the config.cpp file, but supports only a limited number of config classes.
 
 Additionally, many attributes can also be set via the [Eden Editor](offline_stub "Category:Eden Editor"), where changes are automatically refreshed upon scenario preview.
 In the [2D Editor](2D_Editor "2D Editor") the mission has to be reloaded for changes to be applied.
@@ -25,7 +23,7 @@ The keyword class for class definitions **must** be lowercase, otherwise a parsi
 ⚠
 
 Accidentally creating this file with a wrong file extension is a frequent cause of issues.
-If you are unfamiliar with script file creation, read [Introduction to Arma Scripting - File Creation](Introduction_to_Arma_Scripting#File_Creation "Introduction to Arma Scripting") for a step-by-step tutorial.
+If you are unfamiliar with script file creation, read [Introduction to Arma Scripting - File Creation](Introduction_to_Arma_Scripting#file-creation-introduction-to-arma-scripting) for a step-by-step tutorial.
 
 [![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
@@ -73,14 +71,14 @@ Header's playerCountMultipleOf entry is available in earlier titles (from Operat
 
 #### author
 
-Mission author's name. The default loading screen shows this string below the [onLoadName](#onLoadName) in a smaller font prefixed by "by ".
+Mission author's name. The default loading screen shows this string below the [onLoadName](#onloadname) in a smaller font prefixed by "by ".
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 #### onLoadName
 
 String (usually mission name) shown during [mission loading](Loading_Screens "Loading Screens"). The string is shown in a slightly larger font above the loadScreen.
-The [onLoadMission](#onLoadMission) text is placed below the load screen and the [header gameType](#header) determines the game type on top of the box.
+The [onLoadMission](#onloadmission) text is placed below the load screen and the [header gameType](#header) determines the game type on top of the box.
 
 #### onLoadMission
 
@@ -162,7 +160,7 @@ Please note that the same parameter can be defined in 3DEN in Attributes->Genera
 
 #### CfgLoadingTexts
 
-Define mission specific [loading texts](Loading_Screens#Texts "Loading Screens").
+Define mission specific [loading texts](Loading_Screens#texts-loading-screens).
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
@@ -174,7 +172,7 @@ Path to image which will be displayed when the mission is highlighted on the mis
 
 #### overviewText
 
-Text to be displayed below the [overviewPicture](#overviewPicture) on the mission selection screen when the mission is available to play.
+Text to be displayed below the [overviewPicture](#overviewpicture) on the mission selection screen when the mission is available to play.
 
 ⚠
 
@@ -201,7 +199,7 @@ class Mission
 
 #### overviewTextLocked
 
-Text to be displayed below the [overviewPicture](#overviewPicture) on the mission selection screen when the mission is locked from play.
+Text to be displayed below the [overviewPicture](#overviewpicture) on the mission selection screen when the mission is locked from play.
 
 ⚠
 
@@ -209,7 +207,7 @@ Please note that to use [localized](localize "localize") string prefix stringtab
 
 #### onBriefingGear
 
-Defines a sound (defined in [CfgSounds](#CfgSounds)) that will play when accessing the gear part of the briefing. See [Briefing.html](Briefing#Advanced_Briefings "Briefing.html").
+Defines a sound (defined in [CfgSounds](#cfgsounds)) that will play when accessing the gear part of the briefing. See [Briefing.html](Briefing#advanced-briefings-briefinghtml).
 
 ```
 onBriefingGear = "SoundName";
@@ -221,7 +219,7 @@ Has no effect in Arma 3.
 
 #### onBriefingGroup
 
-Defines a sound (defined in [CfgSounds](#CfgSounds)) that will play when accessing the group part of the briefing. See [Briefing.html](Briefing#Advanced_Briefings "Briefing.html").
+Defines a sound (defined in [CfgSounds](#cfgsounds)) that will play when accessing the group part of the briefing. See [Briefing.html](Briefing#advanced-briefings-briefinghtml).
 
 ```
 onBriefingGroup = "SoundName";
@@ -233,7 +231,7 @@ Has no effect in Arma 3.
 
 #### onBriefingPlan
 
-Defines a sound (defined in [CfgSounds](#CfgSounds)) that will play when accessing the plan part of the briefing. See [Briefing.html](Briefing#Advanced_Briefings "Briefing.html").
+Defines a sound (defined in [CfgSounds](#cfgsounds)) that will play when accessing the plan part of the briefing. See [Briefing.html](Briefing#advanced-briefings-briefinghtml).
 
 ```
 onBriefingPlan = "SoundName";
@@ -348,7 +346,7 @@ respawnOnStart = 1; // Default: 0
 
 #### respawnTemplates
 
-Respawn templates from [CfgRespawnTemplates](Arma_3__Respawn#Respawn_Templates "Arma 3: Respawn"). You can combine any number of them together.
+Respawn templates from [CfgRespawnTemplates](Arma_3__Respawn#respawn-templates-arma-3-respawn). You can combine any number of them together.
 
 ```
 respawnTemplates[] = { "Counter", "Wave" };
@@ -363,7 +361,7 @@ When such is undefined, general respawnTemplates are used instead.
 
 #### respawnWeapons
 
-Set weapons players will receive upon respawn. [respawnMagazines](#respawnMagazines) has to be defined as well.
+Set weapons players will receive upon respawn. [respawnMagazines](#respawnmagazines) has to be defined as well.
 
 ```
 respawnWeapons[] = { "arifle_Katiba_GL_F" };
@@ -378,7 +376,7 @@ Corresponding *respawnMagazines***SIDE***[]* has to be defined as well.
 
 #### respawnMagazines
 
-Set magazines players will receive upon respawn. [respawnWeapons](#respawnWeapons) has to be defined as well.
+Set magazines players will receive upon respawn. [respawnWeapons](#respawnweapons) has to be defined as well.
 
 ```
 respawnMagazines[] = { "30Rnd_65x39_caseless_green", "30Rnd_65x39_caseless_green" };
@@ -417,7 +415,7 @@ reviveUnconsciousStateMode = 0; // Default: 0
 * 1 - advanced mode
 * 2 - realistic
 
-See [damage model](Arma_3__Revive#Damage_Modeling "Arma 3: Revive") for more detailed information.
+See [damage model](Arma_3__Revive#damage-modeling-arma-3-revive) for more detailed information.
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
@@ -497,7 +495,7 @@ reviveBleedOutDelay = 300; // Default: 120
 
 #### enablePlayerAddRespawn
 
-Usage unsure, may be related to [respawn template](#respawnTemplates) **MenuPosition**.
+Usage unsure, may be related to [respawn template](#respawntemplates) **MenuPosition**.
 
 ```
 enablePlayerAddRespawn = 0; // Disable framework respawn
@@ -507,7 +505,7 @@ enablePlayerAddRespawn = 0; // Disable framework respawn
 
 #### CfgRespawnInventory
 
-This class defines a respawn inventory, used with **MenuInventory** [respawn template](#respawnTemplates).
+This class defines a respawn inventory, used with **MenuInventory** [respawn template](#respawntemplates).
 Loadouts with no assigned role are automatically assigned to the "Default" role.  
 See also [BIS_fnc_addRespawnInventory](BIS_fnc_addRespawnInventory "BIS fnc addRespawnInventory"), [BIS_fnc_removeRespawnInventory](BIS_fnc_removeRespawnInventory "BIS fnc removeRespawnInventory")
 
@@ -567,7 +565,7 @@ class CfgRespawnInventory
 
 #### CfgRespawnTemplates
 
-This class defines new respawn templates to be used with [respawn templates](#respawnTemplates).
+This class defines new respawn templates to be used with [respawn templates](#respawntemplates).
 
 ```
 class CfgRespawnTemplates
@@ -644,7 +642,7 @@ Please note that unlike other text items, [stringtable](Stringtable.xml "Stringt
 
 #### keys
 
-List of keys from which [keysLimit](#keysLimit) counts the *done* ones.
+List of keys from which [keysLimit](#keyslimit) counts the *done* ones.
 
 ```
 keys[] = { "key1", "key2", "key3" };
@@ -841,7 +839,7 @@ overrideHazeQuality = 1; // Low
 
 ## Starting Gear
 
-Starting gear points to briefing-available equipment. For respawn equipment, see [Respawn/Revive](#Respawn/Revive).  
+Starting gear points to briefing-available equipment. For respawn equipment, see [Respawn/Revive](#respawnrevive).  
 See also [Weapon Pool Commands](offline_stub "Category:Command Group: Weapon Pool") for more detailed information about weapon pool system.
 
 #### weapons
@@ -942,7 +940,7 @@ corpseManagerMode = 0; // Default: 0
 
 #### corpseLimit
 
-If the total number of monitored corpses is higher than **corpseLimit**, the corpses that have been dead for longer than [corpseRemovalMinTime](#corpseRemovalMinTime) will be considered for removal.
+If the total number of monitored corpses is higher than **corpseLimit**, the corpses that have been dead for longer than [corpseRemovalMinTime](#corpseremovalmintime) will be considered for removal.
 
 ```
 corpseLimit = 1; // Default: 15
@@ -952,7 +950,7 @@ corpseLimit = 1; // Default: 15
 
 #### corpseRemovalMinTime
 
-See [corpseLimit](#corpseLimit) above.
+See [corpseLimit](#corpselimit) above.
 
 ```
 corpseRemovalMinTime = 60; // seconds. Default: 10
@@ -962,7 +960,7 @@ corpseRemovalMinTime = 60; // seconds. Default: 10
 
 #### corpseRemovalMaxTime
 
-Monitored corpses that are dead for longer than **corpseRemovalMaxTime** will be considered for removal regardless of the [corpseLimit](#corpseLimit).
+Monitored corpses that are dead for longer than **corpseRemovalMaxTime** will be considered for removal regardless of the [corpseLimit](#corpselimit).
 
 ```
 corpseRemovalMaxTime = 1200; // seconds. Default: 3600
@@ -998,7 +996,7 @@ minPlayerDistance[] = { 50, 60, 70 }; // metres. Default: { 0, 0, 0 }
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.20") [2.20](offline_stub "Category:Introduced with Arma 3 version 2.20") The array supports override times now, format `{ corpsesMinDist, wrecksMinDist, weaponholdersMinDist, corpsesOverrideTime, wrecksOverrideTime, weaponholdersOverrideTime }`
 Override times are "force-remove after" times. For example a corpse is scheduled for deletion but cannot be deleted because a player is nearby.
 If override time is set, the corpse will be deleted regardless of player proximity.
-So if for example [removalMaxTime](#removalMaxTime) is 3600 and override time is 300, the remains will be definitely deleted within 3600 + 300 = 3900 seconds even if a player is close by.
+So if for example [removalMaxTime](#removalmaxtime) is 3600 and override time is 300, the remains will be definitely deleted within 3600 + 300 = 3900 seconds even if a player is close by.
 
 ```
 minPlayerDistance[] = { // metres. Default: { 0, 0, 0, -1, -1, -1 }
@@ -1030,7 +1028,7 @@ WeaponHolderSimulated which is created after unit is dead and contains unit's we
 
 #### weaponholderLimit
 
-If the total number of monitored weapon holders is higher than **weaponholderLimit**, the weapon holders that exist for longer than [weaponholderRemovalMinTime](#weaponholderRemovalMinTime) will be considered for removal.
+If the total number of monitored weapon holders is higher than **weaponholderLimit**, the weapon holders that exist for longer than [weaponholderRemovalMinTime](#weaponholderremovalmintime) will be considered for removal.
 
 ```
 weaponholderLimit = 1; // Default: 50
@@ -1040,7 +1038,7 @@ weaponholderLimit = 1; // Default: 50
 
 #### weaponholderRemovalMinTime
 
-See [weaponholderLimit](#weaponholderLimit) above.
+See [weaponholderLimit](#weaponholderlimit) above.
 
 ```
 weaponholderRemovalMinTime = 60; // seconds. Default: 3600
@@ -1050,7 +1048,7 @@ weaponholderRemovalMinTime = 60; // seconds. Default: 3600
 
 #### weaponholderRemovalMaxTime
 
-Monitored weapon holders that exist for longer than **weaponholderRemovalMaxTime** will be considered for removal regardless of the [weaponholderLimit](#weaponholderLimit).
+Monitored weapon holders that exist for longer than **weaponholderRemovalMaxTime** will be considered for removal regardless of the [weaponholderLimit](#weaponholderlimit).
 
 ```
 weaponholderRemovalMaxTime = 1200; // seconds. Default: 36000
@@ -1075,7 +1073,7 @@ wreckManagerMode = 0; // Default: 0
 
 #### wreckLimit
 
-If the total number of monitored wrecks is higher than **wreckLimit**, the wrecks that existed for longer than [wreckRemovalMinTime](#wreckRemovalMinTime) will be considered for removal.
+If the total number of monitored wrecks is higher than **wreckLimit**, the wrecks that existed for longer than [wreckRemovalMinTime](#wreckremovalmintime) will be considered for removal.
 
 ```
 wreckLimit = 1; // seconds. Default: 15
@@ -1085,7 +1083,7 @@ wreckLimit = 1; // seconds. Default: 15
 
 #### wreckRemovalMinTime
 
-See [wreckLimit](#wreckLimit) above.
+See [wreckLimit](#wrecklimit) above.
 
 ```
 wreckRemovalMinTime = 60; // seconds. Default: 10
@@ -1095,7 +1093,7 @@ wreckRemovalMinTime = 60; // seconds. Default: 10
 
 #### wreckRemovalMaxTime
 
-Monitored wrecks that existed for longer than **wreckRemovalMaxTime** will be considered for removal regardless of the [wreckLimit](#wreckLimit).
+Monitored wrecks that existed for longer than **wreckRemovalMaxTime** will be considered for removal regardless of the [wreckLimit](#wrecklimit).
 
 ```
 wreckRemovalMaxTime = 1800; // seconds. Default: 36000 (10 hours)
@@ -1118,7 +1116,7 @@ In the mission, variables **param1** and **param2** have the corresponding value
 
 ⚠
 
-* While **param1**/**param2** were introduced in **OFP** and can still be used in later titles, it is **highly recommended** to use config class [Params](#Params), available since Arma 2 v1.03.
+* While **param1**/**param2** were introduced in **OFP** and can still be used in later titles, it is **highly recommended** to use config class [Params](#params), available since Arma 2 v1.03.
 * **param1**/**param2** variables can be overridden during the mission as they are **not** read-only.
 
 ```
@@ -1142,7 +1140,7 @@ Example:
 #### Params
 
 These are Multiplayer parameters, available in the lobby by the server administrator.
-They are intended as a replacement for [param1/param2](#param1/param2).
+They are intended as a replacement for [param1/param2](#param1param2).
 
 ```
 class Params
@@ -1317,7 +1315,7 @@ When AI is disabled, a player logging out will **not** have AI take control of h
 
 ⚠
 
-Disabling AI units will prevent [JIP](Multiplayer_Scripting#Join_In_Progress "Multiplayer Scripting") into playable units if **respawn** is disabled.
+Disabling AI units will prevent [JIP](Multiplayer_Scripting#join-in-progress-multiplayer-scripting) into playable units if **respawn** is disabled.
 
 ```
 disabledAI = 1; // 0: AIs fill empty slots - 1: AIs are disabled, only players can spawn. Default: 0
@@ -1442,7 +1440,7 @@ missionGroup = "SomeNameDescribingCommonMissions";
 
 #### onCheat
 
-Executes custom statement when player enters the GETALLGEAR cheat (see: [GETALLGEAR](Arma_3__Cheats#GETALLGEAR "Arma 3: Cheats")).
+Executes custom statement when player enters the GETALLGEAR cheat (see: [GETALLGEAR](Arma_3__Cheats#getallgear-arma-3-cheats)).
 
 ```
 onCheat = "hint str _this";
@@ -1452,7 +1450,7 @@ onCheat = "hint str _this";
 
 #### onPauseScript
 
-Executes a custom SQF script or function in [scheduled environment](Scheduler#Scheduled_Environment "Scheduler") ([execVM](execVM "execVM")) when player brings up Game Pause screen (presses 'Esc' button).
+Executes a custom SQF script or function in [scheduled environment](Scheduler#scheduled-environment-scheduler) ([execVM](execVM "execVM")) when player brings up Game Pause screen (presses 'Esc' button).
 [Display](Display "Display") parameter of the resulting [dialog](dialog "dialog") is available via [_this](Magic_Variables#this) <select> 0 inside the script.
 
 ```
@@ -1499,7 +1497,7 @@ scriptedPlayer = 1; // 0: disabled - 1: enabled. Default: 0
 #### skipLobby
 
 When enabled, joining player will join the mission bypassing role selection screen.
-The [joinUnassigned](#joinUnassigned) param will be set to 1 automatically, so that player receives first available role from mission template. When leaving such mission, player will go straight back to server browser.
+The [joinUnassigned](#joinunassigned) param will be set to 1 automatically, so that player receives first available role from mission template. When leaving such mission, player will go straight back to server browser.
 
 ```
 skipLobby = 1; // 0: disabled - 1: enabled. Default: 0
@@ -1556,7 +1554,7 @@ Define [remoteExec](remoteExec "remoteExec") and [remoteExecCall](remoteExecCall
 ## Tasks
 
 Tasks are part of the mission. This section deals with the settings for them.  
-See also [Arma 3: Task Framework - Task Overhaul](Arma_3__Task_Framework#Task_Overhaul "Arma 3: Task Framework")
+See also [Arma 3: Task Framework - Task Overhaul](Arma_3__Task_Framework#task-overhaul-arma-3-task-framework)
 
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
@@ -1787,7 +1785,7 @@ Define functions for your mission. For a detailed explanation, see:
 
 #### CfgHints
 
-Define [Advanced Hints](Arma_3__Advanced_Hints__Field_Manual_ "Arma 3: Advanced Hints (Field Manual)") (similar to the Field Manual ones). See [Advanced Hints](Arma_3__Advanced_Hints__Field_Manual_#Config "Arma 3: Advanced Hints (Field Manual)") for more information.
+Define [Advanced Hints](Arma_3__Advanced_Hints__Field_Manual_ "Arma 3: Advanced Hints (Field Manual)") (similar to the Field Manual ones). See [Advanced Hints](Arma_3__Advanced_Hints__Field_Manual_#config-arma-3-advanced-hints-field-manual)") for more information.
 
 #### CfgIdentities
 
@@ -1917,7 +1915,7 @@ unit <sideRadio> "RadioMsg2";
 
 #### CfgSentences
 
-See [Conversations](Conversations#.bikb_BIS_fnc_kbTell_Example "Conversations") for more information.
+See [Conversations](Conversations#bikb-bis-fnc-kbtell-example-conversations) for more information.
 
 #### CfgSFX
 
@@ -2044,7 +2042,7 @@ Example:
 #### CfgVehicles
 
 This class can only be used to [create sound sources](createSoundSource "createSoundSource").  
-See also [CfgSFX](#CfgSFX) for more detailed information.
+See also [CfgSFX](#cfgsfx) for more detailed information.
 
 ```
 class CfgVehicles

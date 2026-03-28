@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Arma 3](offline_stub "Category:Arma 3")[Points of Interest](offline_stub "Category:Points of Interest")
 
 *This article is a [Stub](offline_stub "Category:Stubs"). You can help BI Community Wiki by [expanding it](https://community.bistudio.com/wiki?title=Arma_3:_Points_of_Interest&action=edit).*
@@ -49,7 +47,7 @@ The **V-22 Osprey** wreck found South of [Stratis](Stratis "Stratis") airport (c
 
 ### Stonehenge
 
-[Same as in Operation Flashpoint](Operation_Flashpoint__Easter_Eggs#Mysterious_Stonehenge "Operation Flashpoint: Easter Eggs"), [Malden 2035](Malden_2035 "Malden 2035") has its own [Stonehenge](https://en.wikipedia.org/wiki/Stonehenge), located in the North-West corner of **058101** coordinates.
+[Same as in Operation Flashpoint](Operation_Flashpoint__Easter_Eggs#mysterious-stonehenge-operation-flashpoint-easter-eggs), [Malden 2035](Malden_2035 "Malden 2035") has its own [Stonehenge](https://en.wikipedia.org/wiki/Stonehenge), located in the North-West corner of **058101** coordinates.
 
 [![](/wikidata/images/thumb/3/3b/Arma_3_Bushlurker_tribute_statue.jpg/300px-Arma_3_Bushlurker_tribute_statue.jpg)](offline_stub)
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Radial Menu](index "Ylands Radial Menu"))
 
 Radial menu is used to execute quick actions.

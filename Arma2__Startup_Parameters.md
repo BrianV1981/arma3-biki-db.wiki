@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma2: Startup Parameters](index "Arma2: Startup Parameters"))  
 
 Category: [Startup Parameters](offline_stub "Category:Startup Parameters")
@@ -40,8 +38,8 @@ Example
 | -maxVRAM=<number> | Defines Video Memory allocation limit to number (in MegaBytes). Use to resolve e.g. Windows problem: <http://support.microsoft.com/kb/2026022/en-us?p=1> 128 is hard-coded minimum (anything lower falls backs to 128). 2047 is soft-coded maximum , any value over 2GB might result into unforseen consequences! |
 | -winxp | Forces the game to use Direct3D version 9 only, not the extended Vista / Win7 Direct3D 9Ex <http://msdn.microsoft.com/en-us/library/windows/desktop/ee890072(v=vs.85).aspx>  - the most visible feature the Direct3D 9Ex version offers is a lot faster alt-tabing. May help with problems using older drivers on multi-GPU systems. |
 | -noCB | Turns off multicore use. It slows down rendering but may resolve visual glitches. |
-| -cpuCount=<number> | Change to a number less or equal than numbers of available cores. This will override auto detection (which equate to native cores). [Details below](Arma_2__Startup_Parameters#cpuCount "Arma 2: Startup Parameters"). |
-| -exThreads=<number> | Change to a number 0,1,3,5,7. This will override auto detection (which use 3 for dualcore and 7 for quadcore). [Details below](Arma_2__Startup_Parameters#exThreads "Arma 2: Startup Parameters"). |
+| -cpuCount=<number> | Change to a number less or equal than numbers of available cores. This will override auto detection (which equate to native cores). [Details below](Arma_2__Startup_Parameters#cpucount-arma-2-startup-parameters). |
+| -exThreads=<number> | Change to a number 0,1,3,5,7. This will override auto detection (which use 3 for dualcore and 7 for quadcore). [Details below](Arma_2__Startup_Parameters#exthreads-arma-2-startup-parameters). |
 | [-malloc](Arma_2__Custom_Memory_Allocator "Arma 2: Custom Memory Allocator")=<string> | [A2 OA Logo.png](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") [1.60](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.60") Set the particular allocator to be used. Significantly affects both performance and stability of the game. [More details](Arma_2__Custom_Memory_Allocator "Arma 2: Custom Memory Allocator"). !!! DOES NOT WORK ON BE SERVERS!!! |
 | -noLogs | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 0.76") [0.76](offline_stub "Category:Introduced with Arma 3 version 0.76") [A2 OA Logo.png](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") [1.63](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.63") More details [here](http://forums.bistudio.com/showthread.php?159155-quot-nologs-quot-may-improve-performance-no-stuttering-read-details). Be aware this means none errors saved to RPT file (report log). Yet in the case of a crash the fault address block info is saved. |
 

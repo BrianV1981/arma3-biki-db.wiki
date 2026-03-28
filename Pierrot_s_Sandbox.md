@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Pierrot's Sandbox](index "Pierrot's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

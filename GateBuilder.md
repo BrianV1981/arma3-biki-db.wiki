@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Community Tools](offline_stub "Category:Community Tools")
 
 ## BX GATEBuilder
@@ -35,15 +33,15 @@ This software is based on OXYGEN 2 Light (c) Bohemia Interactive Studio.
 Developed by SG MOD for Operation Flashpoint, programmed by BXBX.
 Free for nonprofit using.
 
-[![GateBuilder error msg.JPG](/wikidata/images/d/d2/GateBuilder_error_msg.JPG)](offline_stub)
+[![GateBuilder error msg.JPG](_wikidata_images_d_d2_GateBuilder_error_msg.JPG)](offline_stub)
 
 ### Some pics
 
-[![Bxgatebuilder1.jpg](/wikidata/images/2/24/Bxgatebuilder1.jpg)](offline_stub)
+[![Bxgatebuilder1.jpg](_wikidata_images_2_24_Bxgatebuilder1.jpg)](offline_stub)
 
-[![Bxgatebuilder2.jpg](/wikidata/images/1/19/Bxgatebuilder2.jpg)](offline_stub)
+[![Bxgatebuilder2.jpg](_wikidata_images_1_19_Bxgatebuilder2.jpg)](offline_stub)
 
-[![Bxgatebuilder3.jpg](/wikidata/images/d/d7/Bxgatebuilder3.jpg)](offline_stub)
+[![Bxgatebuilder3.jpg](_wikidata_images_d_d7_Bxgatebuilder3.jpg)](offline_stub)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=GateBuilder&oldid=349706>"
 

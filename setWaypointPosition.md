@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![ofpe logo.png](/wikidata/images/thumb/b/b3/ofpe_logo.png/30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](/wikidata/images/thumb/9/97/Logo_A2.png/30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](/wikidata/images/thumb/5/5b/A2_OA_Logo.png/30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](/wikidata/images/thumb/d/db/tkoh_logo_small.png/30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
+[![ofpe logo.png](_wikidata_images_thumb_b_b3_ofpe_logo.png_30px-ofpe_logo.png)](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00") [1.00](offline_stub "Category:Introduced with Operation Flashpoint: Elite version 1.00")[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")[![Logo A2.png](_wikidata_images_thumb_9_97_Logo_A2.png_30px-Logo_A2.png)](offline_stub "Category:Introduced with Arma 2 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 2 version 1.00")[![A2 OA Logo.png](_wikidata_images_thumb_5_5b_A2_OA_Logo.png_30px-A2_OA_Logo.png)](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50") [1.50](offline_stub "Category:Introduced with Arma 2: Operation Arrowhead version 1.50")[![tkoh logo small.png](_wikidata_images_thumb_d_db_tkoh_logo_small.png_30px-tkoh_logo_small.png)](offline_stub "Category:Introduced with Take On Helicopters version 1.00") [1.00](offline_stub "Category:Introduced with Take On Helicopters version 1.00")[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 0.50") [0.50](offline_stub "Category:Introduced with Arma 3 version 0.50")
 
 Hover & click on the images for description
 
@@ -8,7 +6,7 @@ Hover & click on the images for description
 
 Description:
 :   Attempts to move given waypoint to a random position inside a circle with the given center and radius.
-    The waypoint will be placed similar to "NONE" attribute in [setVehiclePosition](setVehiclePosition "setVehiclePosition"), even if the radius is 0, which means it could still be off center. In order to force waypoint to the exact position, similar to "CAN_COLLIDE" attribute, use a negative radius (see [Example 2](#Example_2)).
+    The waypoint will be placed similar to "NONE" attribute in [setVehiclePosition](setVehiclePosition "setVehiclePosition"), even if the radius is 0, which means it could still be off center. In order to force waypoint to the exact position, similar to "CAN_COLLIDE" attribute, use a negative radius (see [Example 2](#example-2)).
 
 Groups:
 :   [Waypoints](offline_stub "Category:Command Group: Waypoints")
@@ -20,8 +18,8 @@ Syntax:
 
 Parameters:
 :   waypoint: [Waypoint](Waypoint "Waypoint")
-:   center: [Object](Object "Object") or [PositionAGL](Position#PositionAGL "Position") or [PositionASL](Position#PositionASL "Position") if *radius* is negative
-:   radius: [Number](Number "Number") - random placement radius in meters. Set it to -1 and convert center to [PositionASL](Position#PositionASL "Position") for the exact center placement
+:   center: [Object](Object "Object") or [PositionAGL](Position#positionagl-position) or [PositionASL](Position#positionasl-position) if *radius* is negative
+:   radius: [Number](Number "Number") - random placement radius in meters. Set it to -1 and convert center to [PositionASL](Position#positionasl-position) for the exact center placement
 
 Return Value:
 :   [Nothing](Nothing "Nothing")
@@ -32,7 +30,7 @@ Example 1:
 :   [_grp, 2] setWaypointPosition [<position> <player>, 0];
 
 Example 2:
-:   Exact placement using a negative *radius* and [PositionASL](Position#PositionASL "Position"):
+:   Exact placement using a negative *radius* and [PositionASL](Position#positionasl-position):
 
     _wp setWaypointPosition [<getPosASL> <player>, -1];
 
@@ -49,7 +47,7 @@ See also:
 
 [Killzone_Kid](offline_stub "User:Killzone Kid") - [c](offline_stub "Special:Contributions/Killzone Kid")
 :   Posted on Nov 14, 2018 - 22:52 (UTC)
-:   If you want AI to understand height of the waypoint, for example set waypoint at the top of Military Cargo Tower, use [Example 2](#Example_2) with position in ASL format and -1 radius.
+:   If you want AI to understand height of the waypoint, for example set waypoint at the top of Military Cargo Tower, use [Example 2](#example-2) with position in ASL format and -1 radius.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=setWaypointPosition&oldid=377573>"
 

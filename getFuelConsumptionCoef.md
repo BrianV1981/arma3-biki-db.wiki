@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.16") [2.16](offline_stub "Category:Introduced with Arma 3 version 2.16")
 
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Returns the fuel consumption coefficient, which is a multiplier of the [fuel consumption rate](CfgVehicles_Config_Reference#fuelConsumptionRate "CfgVehicles Config Reference") in config.
+:   Returns the fuel consumption coefficient, which is a multiplier of the [fuel consumption rate](CfgVehicles_Config_Reference#fuelconsumptionrate-cfgvehicles-config-reference) in config.
 
 Groups:
 :   [Object Manipulation](offline_stub "Category:Command Group: Object Manipulation")

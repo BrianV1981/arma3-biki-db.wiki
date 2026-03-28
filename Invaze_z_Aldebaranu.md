@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Projects](offline_stub "Category:Projects")[Before Flashpoint](offline_stub "Category:Before Flashpoint")
 
-[![Img1x.jpg](/wikidata/images/f/fe/Img1x.jpg)](offline_stub)
+[![Img1x.jpg](_wikidata_images_f_fe_Img1x.jpg)](offline_stub)
 
 ### Introduction
 

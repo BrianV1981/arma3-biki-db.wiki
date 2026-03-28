@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Interact Entity Event](index "Ylands Tile - On Interact Entity Event"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

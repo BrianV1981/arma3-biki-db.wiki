@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Alchemy Mobile](index "Ylands Codex Alchemy Mobile"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

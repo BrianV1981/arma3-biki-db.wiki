@@ -1,22 +1,20 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Operation Flashpoint: Modelling](offline_stub "Category:Operation Flashpoint: Modelling")[Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[Operation Flashpoint: Reference Lists](offline_stub "Category:Operation Flashpoint: Reference Lists")[Arma 3: Vehicle Configuration](offline_stub "Category:Arma 3: Vehicle Configuration")
 
 *This article is a [Stub](offline_stub "Category:Stubs"). You can help BI Community Wiki by [expanding it](https://community.bistudio.com/wiki?title=CfgNonAIVehicles_Config_Reference&action=edit).*
 
 ⓘ
 
-For the basics, see also [CfgVehicles Config Reference](CfgVehicles_Config_Reference#Introduction "CfgVehicles Config Reference").
+For the basics, see also [CfgVehicles Config Reference](CfgVehicles_Config_Reference#introduction-cfgvehicles-config-reference).
 
 ## References
 
 Weapon magazines:
 
-* [Arma 3: Magazine Proxies - CfgNonAIVehicles](Arma_3__Magazine_Proxies#CfgNonAIVehicles "Arma 3: Magazine Proxies")
+* [Arma 3: Magazine Proxies - CfgNonAIVehicles](Arma_3__Magazine_Proxies#cfgnonaivehicles-arma-3-magazine-proxies)
 
 Missiles on planes:
 
-* [Arma 3: Vehicle Loadouts - CfgNonAIVehicles: simulation: pylonpod](Arma_3__Vehicle_Loadouts#CfgNonAIVehicles:_simulation:_pylonpod "Arma 3: Vehicle Loadouts")
+* [Arma 3: Vehicle Loadouts - CfgNonAIVehicles: simulation: pylonpod](Arma_3__Vehicle_Loadouts#cfgnonaivehicles-simulation-pylonpod-arma-3-vehicle-loadouts)
 * <https://forums.bohemia.net/forums/topic/208673-how-to-make-missile-proxys-disappear-when-fired-from-an-aircraft/>
 * <https://forums.bohemia.net/forums/topic/144184-proxy-problem/>
 * <https://forums.bohemia.net/forums/topic/67825-cfgnonaivehicles/>
@@ -992,9 +990,9 @@ Triggers:
 
 #### acceleration
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): in m/s^2
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): in m/s^2
 
-See also [CfgVehicles_Config_Reference#acceleration](CfgVehicles_Config_Reference#acceleration "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#acceleration](CfgVehicles_Config_Reference#acceleration-cfgvehicles-config-reference)
 
 ```
 acceleration = 5;
@@ -1004,9 +1002,9 @@ acceleration = 25;
 
 #### access
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#access](CfgVehicles_Config_Reference#access "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#access](CfgVehicles_Config_Reference#access-cfgvehicles-config-reference)
 
 ```
 access = 0;
@@ -1024,7 +1022,7 @@ aggregateReflectors[] = {{"Light_1"}};
 
 [Array](TokenNameValueTypes "TokenNameValueTypes"):
 
-See also [CfgVehicles_Config_Reference#airFriction](CfgVehicles_Config_Reference#airFriction "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#airFriction](CfgVehicles_Config_Reference#airfriction-cfgvehicles-config-reference)
 
 ```
 airFriction0[] = {200,20,60};
@@ -1039,11 +1037,11 @@ airFriction2[] = {25,12,2.5};
 
 #### animated
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"):
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes):
 
 // insects have no animation, only birds
 
-See also [CfgVehicles_Config_Reference#animated](CfgVehicles_Config_Reference#animated "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#animated](CfgVehicles_Config_Reference#animated-cfgvehicles-config-reference)
 
 ```
 animated = 0;
@@ -1052,9 +1050,9 @@ animated = 1;
 
 #### armor
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#armor (integer)](CfgVehicles_Config_Reference#armor_(integer) "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#armor (integer)](CfgVehicles_Config_Reference#armor-integer) "CfgVehicles Config Reference")
 
 ```
 armor = 50;
@@ -1063,9 +1061,9 @@ armor = 500;
 
 #### armorLights
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#armor...](CfgVehicles_Config_Reference#armor... "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#armor...](CfgVehicles_Config_Reference#armor-cfgvehicles-config-reference)
 
 ```
 armorLights = 1;
@@ -1073,9 +1071,9 @@ armorLights = 1;
 
 #### armorStructural
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#armor...](CfgVehicles_Config_Reference#armor... "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#armor...](CfgVehicles_Config_Reference#armor-cfgvehicles-config-reference)
 
 ```
 armorStructural = 1;
@@ -1083,9 +1081,9 @@ armorStructural = 1;
 
 #### autoCenter
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"):
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#autocenter](CfgVehicles_Config_Reference#autocenter "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#autocenter](CfgVehicles_Config_Reference#autocenter-cfgvehicles-config-reference)
 
 ```
 autoCenter = 0;
@@ -1093,9 +1091,9 @@ autoCenter = 0;
 
 #### avgHeight
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#...Height](CfgVehicles_Config_Reference#...Height "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#...Height](CfgVehicles_Config_Reference#height-cfgvehicles-config-reference)
 
 ```
 avgHeight = 0.2;
@@ -1109,11 +1107,11 @@ avgHeight = 70;
 
 #### brightness
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
 1 == light is full at 50 m
 
-See also [CfgVehicles_Config_Reference#brightness](CfgVehicles_Config_Reference#brightness "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#brightness](CfgVehicles_Config_Reference#brightness-cfgvehicles-config-reference)
 
 ```
 brightness = 0.2;
@@ -1123,9 +1121,9 @@ brightness = 0.2;
 
 #### canBeShot
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"):
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#canBeShot](CfgVehicles_Config_Reference#canBeShot "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#canBeShot](CfgVehicles_Config_Reference#canbeshot-cfgvehicles-config-reference)
 
 ```
 canBeShot = 0;
@@ -1134,11 +1132,11 @@ canBeShot = 1;
 
 #### classes Embedded
 
-see [#Embedded ClassNames](#Embedded_ClassNames)
+see [#Embedded ClassNames](#embedded-classnames)
 
 #### cloth
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 cloth = "Windsock";
@@ -1148,7 +1146,7 @@ cloth = "Windsock";
 
 [Array](TokenNameValueTypes "TokenNameValueTypes"):
 
-See also [CfgVehicles_Config_Reference#ambient](CfgVehicles_Config_Reference#ambient "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#ambient](CfgVehicles_Config_Reference#ambient-cfgvehicles-config-reference)
 
 ```
 colorAmbient[] = {0.1,0.1,0.1};
@@ -1164,9 +1162,9 @@ colorDiffuse[] = {0.9,0.8,0.6};
 
 #### cost
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#cost](CfgVehicles_Config_Reference#cost "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#cost](CfgVehicles_Config_Reference#cost-cfgvehicles-config-reference)
 
 ```
 cost = 30000;
@@ -1174,7 +1172,7 @@ cost = 30000;
 
 #### crewPosition
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 crewPosition = "CPCargo";
@@ -1185,7 +1183,7 @@ crewPosition = "CPGunner";
 
 #### crossHairs
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 crossHairs = "#(argb,8,8,3)color(1,1,1,1)";
@@ -1196,9 +1194,9 @@ crossHairs = "\A3\ui_f\data\igui\cfg\nonaivehicles\camera_ca.paa";
 
 #### destrType
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#destrType](CfgVehicles_Config_Reference#destrType "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#destrType](CfgVehicles_Config_Reference#destrtype-cfgvehicles-config-reference)
 
 ```
 destrType = "destructBuilding";
@@ -1208,9 +1206,9 @@ destrType = "DestructTree";
 
 #### displayName
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#displayName](CfgVehicles_Config_Reference#displayName "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#displayName](CfgVehicles_Config_Reference#displayname-cfgvehicles-config-reference)
 
 ```
 displayName = "Text";
@@ -1220,9 +1218,9 @@ displayName = "Text";
 
 #### editorSubcategory
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#editorSubcategory](CfgVehicles_Config_Reference#editorSubcategory "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#editorSubcategory](CfgVehicles_Config_Reference#editorsubcategory-cfgvehicles-config-reference)
 
 ```
 editorSubcategory = "EdSubcat_Seaports";
@@ -1252,7 +1250,7 @@ class Destruction
 
 ##### EventHandlers class
 
-See also [CfgVehicles_Config_Reference#EventHandlers... Class](CfgVehicles_Config_Reference#EventHandlers..._Class "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#EventHandlers... Class](CfgVehicles_Config_Reference#eventhandlers-class-cfgvehicles-config-reference)
 
 ```
 class EventHandlers
@@ -1279,7 +1277,7 @@ class HitPoints
 
 ##### Reflectors class
 
-See also [CfgVehicles_Config_Reference#Reflectors Class](CfgVehicles_Config_Reference#Reflectors_Class "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#Reflectors Class](CfgVehicles_Config_Reference#reflectors-class-cfgvehicles-config-reference)
 
 ```
 class Reflectors
@@ -1330,7 +1328,7 @@ class Reflectors
 
 [Array](TokenNameValueTypes "TokenNameValueTypes"):
 
-See also [CfgVehicles_Config_Reference#Sounds Various](CfgVehicles_Config_Reference#Sounds_Various "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#Sounds Various](CfgVehicles_Config_Reference#sounds-various-cfgvehicles-config-reference)
 
 ```
 flySound[] = {"\A3\sounds_f\dummysound",0.001,1,1};
@@ -1352,7 +1350,7 @@ fsm[] = {"HoneyBee"};
 
 [Array](TokenNameValueTypes "TokenNameValueTypes"):
 
-See also [CfgVehicles_Config_Reference#hiddenSelections](CfgVehicles_Config_Reference#hiddenSelections "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#hiddenSelections](CfgVehicles_Config_Reference#hiddenselections-cfgvehicles-config-reference)
 
 ```
 hiddenSelections[] = {"Camo1","Camo2","Camo3"};
@@ -1362,9 +1360,9 @@ hiddenSelections[] = {"Camo1","Camo2","Camo3"};
 
 #### icon
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#icon](CfgVehicles_Config_Reference#icon "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#icon](CfgVehicles_Config_Reference#icon-cfgvehicles-config-reference)
 
 ```
 icon = "\a3\Ui_f\data\IGUI\Cfg\IslandMap\iconSensor_ca.paa";
@@ -1373,7 +1371,7 @@ icon = "iconObject_3x1";
 
 #### inventoryType
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
 ```
 inventoryType = "Backpack";
@@ -1392,7 +1390,7 @@ inventoryType = "Vest";
 
 #### maxHAL
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): camera max. height above land
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): camera max. height above land
 
 ```
 maxHAL = 30;
@@ -1400,9 +1398,9 @@ maxHAL = 30;
 
 #### maxHeight
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#...Height](CfgVehicles_Config_Reference#...Height "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#...Height](CfgVehicles_Config_Reference#height-cfgvehicles-config-reference)
 
 ```
 maxHeight = 1.5;
@@ -1414,9 +1412,9 @@ maxHeight = 80;
 
 #### maxSpeed
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): in m/s
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): in m/s
 
-See also [CfgVehicles_Config_Reference#...Speed](CfgVehicles_Config_Reference#...Speed "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#...Speed](CfgVehicles_Config_Reference#speed-cfgvehicles-config-reference)
 
 ```
 maxSpeed = 0.2;
@@ -1427,9 +1425,9 @@ maxSpeed = 20;
 
 #### minHeight
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#...Height](CfgVehicles_Config_Reference#...Height "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#...Height](CfgVehicles_Config_Reference#height-cfgvehicles-config-reference)
 
 ```
 minHeight = -0.1;// allow landing
@@ -1439,9 +1437,9 @@ minHeight = 60;
 
 #### minSpeed
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): in m/s
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): in m/s
 
-See also [CfgVehicles_Config_Reference#...Speed](CfgVehicles_Config_Reference#...Speed "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#...Speed](CfgVehicles_Config_Reference#speed-cfgvehicles-config-reference)
 
 ```
 minSpeed = -0.1;
@@ -1450,9 +1448,9 @@ minSpeed = -0.5;
 
 #### model
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#model](CfgVehicles_Config_Reference#model "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#model](CfgVehicles_Config_Reference#model-cfgvehicles-config-reference)
 
 ```
 model = "\A3\Weapons_F\empty.p3d";
@@ -1468,9 +1466,9 @@ models[] = {};
 
 #### moves
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#moves](CfgVehicles_Config_Reference#moves "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#moves](CfgVehicles_Config_Reference#moves-cfgvehicles-config-reference)
 
 ```
 moves = "CfgMovesBird";
@@ -1481,7 +1479,7 @@ moves = "CfgMovesButterfly";
 
 #### radius
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): camera construction radius
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): camera construction radius
 
 ```
 radius = 125;
@@ -1489,9 +1487,9 @@ radius = 125;
 
 #### reversed
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"):
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#reversed](CfgVehicles_Config_Reference#reversed "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#reversed](CfgVehicles_Config_Reference#reversed-cfgvehicles-config-reference)
 
 ```
 reversed = 0;
@@ -1502,9 +1500,9 @@ reversed = 1;
 
 #### scope
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#scope](CfgVehicles_Config_Reference#scope "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#scope](CfgVehicles_Config_Reference#scope-cfgvehicles-config-reference)
 
 ```
 scope = 0;
@@ -1514,7 +1512,7 @@ scope = 2;
 
 #### scopeCurator
 
-[Integer](TokenNameValueTypes#Integers "TokenNameValueTypes"):
+[Integer](TokenNameValueTypes#integers-tokennamevaluetypes):
 
 ```
 scopeCurator = 0;
@@ -1523,9 +1521,9 @@ scopeCurator = 2;
 
 #### selectionFabric
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#selection...](CfgVehicles_Config_Reference#selection... "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#selection...](CfgVehicles_Config_Reference#selection-cfgvehicles-config-reference)
 
 ```
 selectionFabric = "";
@@ -1535,7 +1533,7 @@ selectionFabric = "latka";
 
 #### shadow
 
-[Boolean](TokenNameValueTypes#Boolean "TokenNameValueTypes"):
+[Boolean](TokenNameValueTypes#boolean-tokennamevaluetypes):
 
 ```
 shadow = 1;
@@ -1543,9 +1541,9 @@ shadow = 1;
 
 #### simulation
 
-[String](TokenNameValueTypes#Strings "TokenNameValueTypes"):
+[String](TokenNameValueTypes#strings-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#simulation](CfgVehicles_Config_Reference#simulation "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#simulation](CfgVehicles_Config_Reference#simulation-cfgvehicles-config-reference)
 
 ```
 simulation = "AlwaysHide";
@@ -1582,7 +1580,7 @@ simulation = "Windsock";
 
 [Array](TokenNameValueTypes "TokenNameValueTypes"):
 
-See also [CfgVehicles_Config_Reference#Sounds Various](CfgVehicles_Config_Reference#Sounds_Various "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#Sounds Various](CfgVehicles_Config_Reference#sounds-various-cfgvehicles-config-reference)
 
 ```
 singSound[] = {"A3\Sounds_F\environment\animals\birds\seagul1",0.891251,1,200};
@@ -1590,9 +1588,9 @@ singSound[] = {"A3\Sounds_F\environment\animals\birds\seagul1",0.891251,1,200};
 
 #### straightDistance
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"):
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes):
 
-See also [CfgVehicles_Config_Reference#straightDistance](CfgVehicles_Config_Reference#straightDistance "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#straightDistance](CfgVehicles_Config_Reference#straightdistance-cfgvehicles-config-reference)
 
 ```
 straightDistance = 0.5;
@@ -1605,9 +1603,9 @@ straightDistance = 50;
 
 #### turning
 
-[Float](TokenNameValueTypes#Floats "TokenNameValueTypes"): angular acceleration - relative (the higher, the more maneuvrable)
+[Float](TokenNameValueTypes#floats-tokennamevaluetypes): angular acceleration - relative (the higher, the more maneuvrable)
 
-See also [CfgVehicles_Config_Reference#turning](CfgVehicles_Config_Reference#turning "CfgVehicles Config Reference")
+See also [CfgVehicles_Config_Reference#turning](CfgVehicles_Config_Reference#turning-cfgvehicles-config-reference)
 
 ```
 turning = 1;

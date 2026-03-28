@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Control Types](offline_stub "Category:Control Types")
 
 | Control Types / MACRO (TYPE VALUE) | |
@@ -23,7 +21,7 @@ The y and z values for the [vectorDir](vectorDir "vectorDir") ([direction](#dire
   
 The control position can be defined with either 'position' property, which is an array or separate 'x', 'y' and 'z' properties, which are floats. If both are used, the former overrides the latter.
 
-* [![The head in the shown dialog is an object, though it is unknown how to set the actual face texture or additional objects.](/wikidata/images/thumb/b/b6/Arma3_player_profile.jpg/240px-Arma3_player_profile.jpg)](offline_stub "The head in the shown dialog is an object, though it is unknown how to set the actual face texture or additional objects.")
+* [![The head in the shown dialog is an object, though it is unknown how to set the actual face texture or additional objects.](_wikidata_images_thumb_b_b6_Arma3_player_profile.jpg_240px-Arma3_player_profile.jpg)](offline_stub "The head in the shown dialog is an object, though it is unknown how to set the actual face texture or additional objects.")
 
   The head in the shown dialog is an object, though it is unknown how to set the actual face texture or additional objects.
 
@@ -35,14 +33,14 @@ The control position can be defined with either 'position' property, which is an
 
 ### Related User Interface Eventhandlers
 
-* [Events: General](User_Interface_Event_Handlers#Generic_Events "User Interface Event Handlers")
-* [onObjectMoved](User_Interface_Event_Handlers#onObjectMoved "User Interface Event Handlers")
+* [Events: General](User_Interface_Event_Handlers#generic-events-user-interface-event-handlers)
+* [onObjectMoved](User_Interface_Event_Handlers#onobjectmoved-user-interface-event-handlers)
 
 ## Alphabetical Order
 
 ⓘ
 
-TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#Common_Properties "Arma: GUI Configuration").
+TokenNames common to most controls, such as x, y, w, h, text, idc... can be found [**here**](Arma__GUI_Configuration#common-properties-arma-gui-configuration).
 
 ⚠
 
@@ -556,7 +554,7 @@ zoomDuration = 1;
 
 ## Default Classes
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 **AddOns:** Classes need to be initialised first with `class SomeClass;`
 

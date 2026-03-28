@@ -1,15 +1,13 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
-
-[LALocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LALocal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Scales an [attached object](attachTo "attachTo") or a [Simple Object](Arma_3__Simple_Objects "Arma 3: Simple Objects")'s model - see [Example 3](#Example_3) for various configurations' examples.
+:   Scales an [attached object](attachTo "attachTo") or a [Simple Object](Arma_3__Simple_Objects "Arma 3: Simple Objects")'s model - see [Example 3](#example-3) for various configurations' examples.
 
 Problems:
 :   The Arma 3 [LOD](LOD "LOD") limits still apply, meaning walkable surfaces can only be (~70?)m in size, and collision in general will only work up to (?)m from object center.
@@ -34,7 +32,7 @@ Syntax:
 :   object setObjectScale scale
 
 Parameters:
-:   object: [Object](Object "Object") - must be either an [attached object](attachTo "attachTo") or [Simple Object](Arma_3__Simple_Objects "Arma 3: Simple Objects") - see [Example 3](#Example_3)
+:   object: [Object](Object "Object") - must be either an [attached object](attachTo "attachTo") or [Simple Object](Arma_3__Simple_Objects "Arma 3: Simple Objects") - see [Example 3](#example-3)
 :   scale: [Number](Number "Number") - in range 0.0001..65504, relative to the object model's normal scale
 
 Return Value:
@@ -72,7 +70,7 @@ Example 4:
     // the object is not attached to anything
     <addMissionEventHandler> [
     "EachFrame",
-    { [_thisArgs](Magic_Variables#thisArgs) <params> ["_obj", "_scale"]; _obj setObjectScale _scale; },
+    { [_thisArgs](Magic_Variables#thisargs) <params> ["_obj", "_scale"]; _obj setObjectScale _scale; },
     [_localNormalObject, 0.1]
     ];
 
@@ -83,7 +81,7 @@ Example 5:
     <private> _globalNormalObject [=](a___b) "C_Offroad_01_F" <createVehicle> <getPosATL> <player>;
     <addMissionEventHandler> [
     "EachFrame",
-    { [_thisArgs](Magic_Variables#thisArgs) <params> ["_obj", "_scale"]; _obj setObjectScale _scale; },
+    { [_thisArgs](Magic_Variables#thisargs) <params> ["_obj", "_scale"]; _obj setObjectScale _scale; },
     [_globalNormalObject, 0.1]
     ];
 

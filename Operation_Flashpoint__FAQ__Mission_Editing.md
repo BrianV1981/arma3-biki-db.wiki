@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: FAQ](offline_stub "Category:Operation Flashpoint: FAQ")[Operation Flashpoint: Missions](offline_stub "Category:Operation Flashpoint: Missions")
 
 ## I want to be a mission maker! Where do I begin?
@@ -17,21 +15,21 @@ Next, there are still many sites covering OFP mission editing. Among them are:
 
 In the "init" section of the object, you can add weapons to the object by inserting the following statement:
 
-[this](Magic_Variables#this_2) <addWeaponCargo> ["weapon", number]
+[this](Magic_Variables#this-2) <addWeaponCargo> ["weapon", number]
 
 Where this targets the init field's object , "weapon" is the reserved name of the weapon you want added and number is the quantity of that weapon to be made available in the object.
 
 For example, if you want to add 15 Mortars to a truck, you would insert the following statement:
 
-[this](Magic_Variables#this_2) <addWeaponCargo> ["Mortar", 15]
+[this](Magic_Variables#this-2) <addWeaponCargo> ["Mortar", 15]
 
 To add ammunition magazines to the object, instead of weapons, just replace the command [addWeaponCargo](addWeaponCargo "addWeaponCargo") with [addMagazineCargo](addMagazineCargo "addMagazineCargo").
 
 To remove weapons and magazine previously added to an object, use the following commands:
 
-<clearWeaponCargo> [this](Magic_Variables#this_2)
+<clearWeaponCargo> [this](Magic_Variables#this-2)
 
-<clearMagazineCargo> [this](Magic_Variables#this_2)
+<clearMagazineCargo> [this](Magic_Variables#this-2)
 
 ## What is and how do I define "user defined actions", made available in OFP V1.10?
 
@@ -85,13 +83,13 @@ Change <flag_name.jpg> in the above examples to the actual country or customised
 
 To delete a single object, place the mouse cursor over it and hit you keyboard's DELETE key. To delete several objects at once, hold down the left mouse button and drag a selection box around the objects to be removed and then press the DELETE key.
 
-After you do that, I suggest reading [this FAQ item](#Why_are_people_playing_my_mission_getting_errors_for_addons_that_I_previously_removed_from_the_mission?) as well.
+After you do that, I suggest reading [this FAQ item](#why-are-people-playing-my-mission-getting-errors-for-addons-that-i-previously-removed-from-the-mission) as well.
 
 ## I made a great mission. Where can I publish it?
 
 You could always create your own OFP mission download webpage somewhere and brag on the *forums* (dead link) about it. However, unless you're an already well known mission maker, your claims will often be ignored and few will bother downloading your missions.
 
-So, if you're really that good, here's a better idea! Several of the sites listed in [this FAQ item](#I_want_to_be_a_mission_maker!_Where_do_I_begin?) allow you to submit your mission files to the site's mission database for downloading, reviewing and ranking by OFP players worldwide. It is suggested that you submit your missions in compressed ZIP file format.
+So, if you're really that good, here's a better idea! Several of the sites listed in [this FAQ item](#i-want-to-be-a-mission-maker-where-do-i-begin) allow you to submit your mission files to the site's mission database for downloading, reviewing and ranking by OFP players worldwide. It is suggested that you submit your missions in compressed ZIP file format.
 
 ## Is an SDK available?
 
@@ -288,7 +286,7 @@ Furthermore, Kegetys notes that for players using OFP version 1.30 or below, the
 
 Based on the above, here's my advice regarding Kegetys' Object Files addon:
 
-For mission makers, there is no reason to use Kegetys' Object Files addon anymore. Use one of the [Editor Updates](#What_is_an_Editor_Update_and_should_I_install_one?) instead. Even Kegetys says so!
+For mission makers, there is no reason to use Kegetys' Object Files addon anymore. Use one of the [Editor Updates](#what-is-an-editor-update-and-should-i-install-one) instead. Even Kegetys says so!
 
 ## Why are people playing my mission getting errors for addons that I previously removed from the mission?
 

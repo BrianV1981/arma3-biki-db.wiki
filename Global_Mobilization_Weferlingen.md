@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 Category: [Global Mobilization](offline_stub "Category:Global Mobilization")
 
-[![borderless](/wikidata/images/thumb/6/6c/gm_picture_ca.png/60px-gm_picture_ca.png)](Global_Mobilization "borderless")
+[![borderless](_wikidata_images_thumb_6_6c_gm_picture_ca.png_60px-gm_picture_ca.png)](Global_Mobilization "borderless")
 
 ## Overview
 
 Located in the northern plains of Germany, Weferlingen offers the largest Arma terrain released so far: 419 square kilometers of usable area. It's modeled after a real-world location in 1983, and uses entirely new assets – providing you with a unique experience that gives Arma 3 an entirely fresh look and feel. Explore nearly 50 fully destructible settlements in both West and East Germany, prepare your ambushes from scattered wooded areas, or have tanks battle each other at great distances on farmland – with each presenting its own major challenges. It is available in both winter and summer variants.
 
-[![](/wikidata/images/thumb/3/3f/gm_weferlingen_summer_winter_mixed.jpg/600px-gm_weferlingen_summer_winter_mixed.jpg)](offline_stub)
+[![](_wikidata_images_thumb_3_3f_gm_weferlingen_summer_winter_mixed.jpg_600px-gm_weferlingen_summer_winter_mixed.jpg)](offline_stub)
 
 Weferlingen summer and winter seasons
 
@@ -17,7 +15,7 @@ Weferlingen summer and winter seasons
 A detailed and stylized representation of Weferlingen is available as 2D map with the resolution of 20480x20480px.
 [**Download High Resolution Map (97MB)**](http://global-mobilization.com/samples/gm_weferlingen_map_1983.zip)
 
-[![](/wikidata/images/thumb/1/14/gm_weferlingen_map_1983_thumbnail.jpg/300px-gm_weferlingen_map_1983_thumbnail.jpg)](offline_stub)
+[![](_wikidata_images_thumb_1_14_gm_weferlingen_map_1983_thumbnail.jpg_300px-gm_weferlingen_map_1983_thumbnail.jpg)](offline_stub)
 
 Preview of the high resolution 2D map
 

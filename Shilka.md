@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Operation Flashpoint: Vehicles](offline_stub "Category:Operation Flashpoint: Vehicles")[ArmA: Armed Assault: Vehicles](offline_stub "Category:ArmA: Armed Assault: Vehicles")[Arma 2](offline_stub "Category:Arma 2")
 
 | **Shilka** | |
@@ -8,7 +6,7 @@ Categories: [Operation Flashpoint: Vehicles](offline_stub "Category:Operation Fl
 | Crew | 3 [crew](Crew "Crew") soldiers |
 | Armor | 250 |
 | Speed | 44 |
-| Weapons | See [weapon class](#Game) |
+| Weapons | See [weapon class](#game) |
 | Vehicle classes | * Armored (OFP) * Wheeled (Armed Assault) * Wheeled [CDF] (Arma 2) * Wheeled [ChDKz] (Arma 2) * Wheeled [Takistan Army] (Arma 2:OA) |
 
 The ZSU-23-4 Shilka was introduced in 1965 and was widely exported to Eastern countries. It is a powerful air defence system against low altitude aircraft, complementing the higher altitude capabilities of SAM batteries.
@@ -51,9 +49,9 @@ Shilka (Project 1985)
 | Sides | [USA](Operation_Flashpoint__USA "Operation Flashpoint: USA") |  [Red Army](Operation_Flashpoint__Red_Army "Operation Flashpoint: Red Army") |  [FIA](Operation_Flashpoint__FIA "Operation Flashpoint: FIA") | *Civilians* |
 | Men | [Soldier](Soldier "Soldier") | [Grenadier](Grenadier "Grenadier") | *Medic* | *Machinegunner* | *LAW Soldier* | *AT Soldier |* Sniper *|* Saboteur *|* Officer *| [Crew](Crew "Crew") |* Special |
 | Car | [Jeep](Jeep "Jeep") | [5ton Truck](5t_truck "5t truck") | [UAZ](UAZ "UAZ") | [Ural](Ural "Ural") | *Skoda* | *PV3S* | *Tractor* | *Mini* | *Trabant* | *SCUD* | *Bus* | [HMMWV](HMMWV "HMMWV") |
-| Armored | [M113](M113 "M113") | [M1A1](M1A1 "M1A1") | [M60](M60__Tank_ "M60 (Tank)") | [M2A2](M2A2 "M2A2") | [BMP](Russian_BMP_series#BMP-1 "Russian BMP series") | [BRDM](BRDM "BRDM") | [T72](Russian_T-Tank_series#T-72 "Russian T-Tank series") | [T80](Russian_T-Tank_series#T-80 "Russian T-Tank series") | [T55](Russian_T-Tank_series#T-55 "Russian T-Tank series") | Shilka| *Boats* | *Static Weapons* |
+| Armored | [M113](M113 "M113") | [M1A1](M1A1 "M1A1") | [M60](M60__Tank_ "M60 (Tank)") | [M2A2](M2A2 "M2A2") | [BMP](Russian_BMP_series#bmp-1-russian-bmp-series) | [BRDM](BRDM "BRDM") | [T72](Russian_T-Tank_series#t-72-russian-t-tank-series) | [T80](Russian_T-Tank_series#t-80-russian-t-tank-series) | [T55](Russian_T-Tank_series#t-55-russian-t-tank-series) | Shilka| *Boats* | *Static Weapons* |
 | Air | [AH1](AH1 "AH1") | [AH64](AH64 "AH64") | [A10](A10 "A10") | [UH60](UH60 "UH60") | [OH58](OH58 "OH58") | [CH47D](CH47D "CH47D") | [Su25](Su25 "Su25") | [Mi24](Mi24 "Mi24") | [Mi17](Mi17 "Mi17") | [Ka50](Ka50 "Ka50") | [Cessna](Cessna "Cessna") | [Camel](Camel "Camel") |
-| Support | [5ton Truck](5ton_Truck "5ton Truck") | [Ural](Ural "Ural") | *PV3S* | [M113 Ambulance](M113 "M113") | [BMP ambulance](Russian_BMP_series#BMP-1 "Russian BMP series") | [UAZ](UAZ "UAZ") |
+| Support | [5ton Truck](5ton_Truck "5ton Truck") | [Ural](Ural "Ural") | *PV3S* | [M113 Ambulance](M113 "M113") | [BMP ambulance](Russian_BMP_series#bmp-1-russian-bmp-series) | [UAZ](UAZ "UAZ") |
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Shilka&oldid=352629>"
 

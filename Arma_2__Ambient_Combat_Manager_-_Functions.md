@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")[Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 This page describes all pre-defined functions available to manipulate the settings of an [Ambient Combat Manager](Ambient_Combat_Manager "Ambient Combat Manager") (ACM).

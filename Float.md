@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Float](index "Float"))
 
 ## Floating Point Number

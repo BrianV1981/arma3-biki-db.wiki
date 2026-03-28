@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.04") [2.04](offline_stub "Category:Introduced with Arma 3 version 2.04")
 
 Hover & click on the images for description
@@ -7,7 +5,7 @@ Hover & click on the images for description
 ### Description
 
 Description:
-:   Returns [OutsideTerrain](Arma_3__CfgWorlds_Config_Reference#class_OutsideTerrain "Arma 3: CfgWorlds Config Reference")'s current world's values.
+:   Returns [OutsideTerrain](Arma_3__CfgWorlds_Config_Reference#class-outsideterrain-arma-3-cfgworlds-config-reference)'s current world's values.
 
 Groups:
 :   [Diagnostic](offline_stub "Category:Command Group: Diagnostic")

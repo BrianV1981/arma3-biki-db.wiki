@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Interface Colors](index "Interface Colors"))  
 
 Categories: [Take On Helicopters: Editing](offline_stub "Category:Take On Helicopters: Editing")[GUI Topics](offline_stub "Category:GUI Topics")
@@ -8,7 +6,7 @@ Categories: [Take On Helicopters: Editing](offline_stub "Category:Take On Helico
 
 ## Presets
 
-[![](/wikidata/images/thumb/b/bd/UI_InterfaceColors.jpg/200px-UI_InterfaceColors.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_bd_UI_InterfaceColors.jpg_200px-UI_InterfaceColors.jpg)](offline_stub)
 
 Interface Colors menu
 

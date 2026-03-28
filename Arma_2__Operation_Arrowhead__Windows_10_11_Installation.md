@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Operation Arrowhead](offline_stub "Category:Arma 2: Operation Arrowhead")
 
 [Steam](Steam "Steam")'s Arma 2: Operation Arrowhead setup on Windows 10/11 can be quirky/troublesome; here is a step-by-step how-to:

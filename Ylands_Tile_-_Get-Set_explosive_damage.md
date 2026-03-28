@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-Set explosive damage](index "Ylands Tile - Get-Set explosive damage"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Explosive Damage(Entity, Value)
 
-[![YlandsTile-1061.png](/wikidata/images/a/a0/YlandsTile-1061.png)](offline_stub)
+[![YlandsTile-1061.png](_wikidata_images_a_a0_YlandsTile-1061.png)](offline_stub)
 
 ```
 static setDamage(target: YEntity, value: number): void;

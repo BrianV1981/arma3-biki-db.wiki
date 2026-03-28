@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Energy is port connected](index "Ylands Tile - Energy is port connected"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Is Energy Port Connected(Entity, Port)
 
-[![YlandsTile-341.png](/wikidata/images/4/49/YlandsTile-341.png)](offline_stub)
+[![YlandsTile-341.png](_wikidata_images_4_49_YlandsTile-341.png)](offline_stub)
 
 ```
 static isEnergyPortConnected(entity: YEntity, port: number): boolean;

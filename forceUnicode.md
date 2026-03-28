@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.02") [2.02](offline_stub "Category:Introduced with Arma 3 version 2.02")
 
 Hover & click on the images for description
 
@@ -24,7 +22,7 @@ Description:
     * [regexReplace](regexReplace "regexReplace")
 
     Sets the Unicode flag which forces some of the string manipulation commands to switch to [Unicode](https://en.wikipedia.org/wiki/Unicode).
-    The Unicode flag is always set right after forceUnicode command execution, but is reset depending on the command mode (see *[mode](#Syntax_1)*).
+    The Unicode flag is always set right after forceUnicode command execution, but is reset depending on the command mode (see *[mode](#syntax-1)*).
 
     When the flag is set it will also affect all scopes within the script including child scopes (see [diag_scope](diag_scope "diag scope")).
 

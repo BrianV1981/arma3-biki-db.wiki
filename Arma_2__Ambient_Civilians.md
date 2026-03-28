@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editor Modules](offline_stub "Category:Arma 2: Editor Modules")
 
 **Ambient Life In Civilian Environment (ALICE)** is a system for populating towns with civilian units and simulating their common life.
@@ -32,7 +30,7 @@ Place ALICE manager on map. No additional synchronizing needed.
 
 :   :   Example:
 
-        [this](Magic_Variables#this_2) <setVariable> ["townlist", [bis_loc_acityc_mogilevka, [<position> [this](Magic_Variables#this_2), 3000], trigger1]];
+        [this](Magic_Variables#this-2) <setVariable> ["townlist", [bis_loc_acityc_mogilevka, [<position> [this](Magic_Variables#this-2), 3000], trigger1]];
     :   Default value: Whole island.
 
 * **spawnDistance = <number>;** - distance of player(s) to town logic (in metres) in which system is starting to spawn civilians.

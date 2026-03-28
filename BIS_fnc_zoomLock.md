@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.78") [1.78](offline_stub "Category:Introduced with Arma 3 version 1.78")
-
-[LELocal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[LELocal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -23,7 +21,7 @@ Syntax:
 :   [cameraCenter] call BIS_fnc_zoomLock
 
 Parameters:
-:   cameraCenter: [Array](Array "Array") format [Position2D](Position#Introduction "Position") - (Optional, default [0, 0]) position where the camera should be placed and locked
+:   cameraCenter: [Array](Array "Array") format [Position2D](Position#introduction-position) - (Optional, default [0, 0]) position where the camera should be placed and locked
 
 Return Value:
 :   [Nothing](Nothing "Nothing")

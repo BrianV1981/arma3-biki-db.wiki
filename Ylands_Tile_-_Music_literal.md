@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Music literal](index "Ylands Tile - Music literal"))  
 
 Categories: [Enums](offline_stub "Category:Enums")[Ylands 0.12](offline_stub "Category:Ylands 0.12")

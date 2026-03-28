@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Eden Editor: Entity Attributes: Modding](index "Eden Editor: Entity Attributes: Modding"))  
 
 Category: [Eden Editor: Modding](offline_stub "Category:Eden Editor: Modding")
@@ -27,7 +25,7 @@ Attributes are configured and presented in the following structure:
 
     :   └ **Attribute** - setting itself, represented by tailored user interface.
 
-[![3den editAttributes.jpg](/wikidata/images/thumb/c/c4/3den_editAttributes.jpg/640px-3den_editAttributes.jpg)](offline_stub)
+[![3den editAttributes.jpg](_wikidata_images_thumb_c_c4_3den_editAttributes.jpg_640px-3den_editAttributes.jpg)](offline_stub)
 
 ## Configuration
 
@@ -174,7 +172,7 @@ class Cfg3DEN
 };
 ```
 
-Consider adding a link to this new section to the [Menu Bar](Eden_Editor__Modding_Menu_Bar#Scenario_Attributes "Eden Editor: Modding Menu Bar").
+Consider adding a link to this new section to the [Menu Bar](Eden_Editor__Modding_Menu_Bar#scenario-attributes-eden-editor-modding-menu-bar).
 
 Special script commands can be used to manipulate scenario attributes:
 
@@ -220,12 +218,12 @@ class ShowCompositionPlacementNotification
 
 * Expressions are automatically executed when:
   + Their value was changed and saved. E.g., pressing OK in the attribute window.
-  + [onTerrainNew](Arma_3__Event_Handlers__Eden_Editor#OnTerrainNew "Arma 3: Event Handlers: Eden Editor")
-  + [onMissionPreviewEnd](Arma_3__Event_Handlers__Eden_Editor#OnMissionPreviewEnd "Arma 3: Event Handlers: Eden Editor")
+  + [onTerrainNew](Arma_3__Event_Handlers__Eden_Editor#onterrainnew-arma-3-event-handlers-eden-editor)
+  + [onMissionPreviewEnd](Arma_3__Event_Handlers__Eden_Editor#onmissionpreviewend-arma-3-event-handlers-eden-editor)
 
 ⚠
 
-They are not executed [onMissionLoad](Arma_3__Event_Handlers__Eden_Editor#onMissionLoad "Arma 3: Event Handlers: Eden Editor") or [onMissionNew](Arma_3__Event_Handlers__Eden_Editor#onMissionNew "Arma 3: Event Handlers: Eden Editor")! If the attribute needs to be executed on those events, the expression needs to be added to these event handlers.
+They are not executed [onMissionLoad](Arma_3__Event_Handlers__Eden_Editor#onmissionload-arma-3-event-handlers-eden-editor) or [onMissionNew](Arma_3__Event_Handlers__Eden_Editor#onmissionnew-arma-3-event-handlers-eden-editor)! If the attribute needs to be executed on those events, the expression needs to be added to these event handlers.
 
 ```
 class Cfg3DEN
@@ -321,7 +319,7 @@ class ENH_MarkerShape
 };
 ```
 
-In this example, the attribute will only show for markers of type area. This filtering was not possible prior to [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22").
+In this example, the attribute will only show for markers of type area. This filtering was not possible prior to [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 2.22") [2.22](offline_stub "Category:Introduced with Arma 3 version 2.22").
 
 ### Validation
 
@@ -420,7 +418,7 @@ class Cfg3DEN
 
 ⚠
 
-When creating a custom attribute control it is important to also set up the controls via the [onLoad](User_Interface_Event_Handlers#onLoad "User Interface Event Handlers") control event handler. That way they also get correctly setup (listboxes get filled etc.) when multiple entities are edited at once. This is caused by the fact that **onAttributeLoad** is not executed if multiple entities are selected! An example configuration can be found here: configfile [>>](config_greater_greater_name) "Cfg3DEN" [>>](config_greater_greater_name) "Attributes" [>>](config_greater_greater_name) "Face" [>>](config_greater_greater_name) "Controls" [>>](config_greater_greater_name) "Value" [>>](config_greater_greater_name) "onload".
+When creating a custom attribute control it is important to also set up the controls via the [onLoad](User_Interface_Event_Handlers#onload-user-interface-event-handlers) control event handler. That way they also get correctly setup (listboxes get filled etc.) when multiple entities are edited at once. This is caused by the fact that **onAttributeLoad** is not executed if multiple entities are selected! An example configuration can be found here: configfile [>>](config_greater_greater_name) "Cfg3DEN" [>>](config_greater_greater_name) "Attributes" [>>](config_greater_greater_name) "Face" [>>](config_greater_greater_name) "Controls" [>>](config_greater_greater_name) "Value" [>>](config_greater_greater_name) "onload".
 
 ## Scripting Commands
 

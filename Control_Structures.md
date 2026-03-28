@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Syntax](offline_stub "Category:Syntax")
 
 **Control Structures** are [statements](Statement "Statement") which are used to control execution flow in the scripts. They are sequences of scripting code which help to control complex procedures. You can use control structures to define code which is only executed under certain conditions or repeated for a couple of times.
@@ -98,7 +96,7 @@ if (CONDITION) then { goto "label" }
 
 <if> (_temperature [<](a_less_b) 0) <then> { <goto> "Snow" }
 ; ... some other statements
-[#](SQS_Syntax#Label)Snow
+[#](SQS_Syntax#label)Snow
 <hint> "Snow!"
 <echo> "There is snow!"
 variable [=](a___b) <text> "Hey. Snow outside."
@@ -108,17 +106,17 @@ variable [=](a___b) <text> "Hey. Snow outside."
 <if> (_temperature [<](a_less_b) 0) <then> { <goto> "Snow" } <else> { <goto> "Sunshine" }
 ; ... some other statements
 <goto> "Continue"
-[#](SQS_Syntax#Label)Snow
+[#](SQS_Syntax#label)Snow
 <hint> "Snow!"
 <echo> "There is snow!"
 variable [=](a___b) <text> "Hey. Snow outside."
 <goto> "Continue"
-[#](SQS_Syntax#Label)Sunshine
+[#](SQS_Syntax#label)Sunshine
 <hint> "No Snow but sunshine!"
 <echo> "There is no snow!"
 variable [=](a___b) <text> "Hey. No snow outside."
 <goto> "Continue"
-[#](SQS_Syntax#Label)Continue
+[#](SQS_Syntax#label)Continue
 ; ...
 
 #### Nested [if](if "if")-Statements
@@ -143,7 +141,7 @@ Since the if-statement is itself a [statement](Statement "Statement"), you can a
 <hint> "The player is dead!";
 };
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 ### [switch](switch "switch")-Statement
 
@@ -268,7 +266,7 @@ Because the test of the while expression takes place before each execution of th
 _counter [=](a___b) _counter [+](_) 1;
 };
 
-[![Logo A1 black.png](/wikidata/images/thumb/e/ef/Logo_A1_black.png/30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
+[![Logo A1 black.png](_wikidata_images_thumb_e_ef_Logo_A1_black.png_30px-Logo_A1_black.png)](offline_stub "Category:Introduced with Armed Assault version 1.00") [1.00](offline_stub "Category:Introduced with Armed Assault version 1.00")
 
 ### [for](for "for")-Loop
 

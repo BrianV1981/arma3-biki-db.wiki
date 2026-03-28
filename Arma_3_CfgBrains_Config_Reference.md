@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 CfgBrains Config Reference](index "Arma 3 CfgBrains Config Reference"))  
 
 Categories: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")[AI](offline_stub "Category:AI")

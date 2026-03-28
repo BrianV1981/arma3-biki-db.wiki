@@ -1,7 +1,5 @@
 [Help](https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Categories)
 
-From Bohemia Interactive Community
-
 (Redirected from [CfgSoundCurves](index "CfgSoundCurves"))
 
 ## Pages in category "Arma 3: Sound"

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Official Tools](offline_stub "Category:ArmA: Armed Assault: Official Tools")
 
 This page is a list of found [Oxygen 2](Oxygen_2 "Oxygen 2") avilable commands and behaviours.
@@ -79,7 +77,7 @@ _dirs=nil;
 
 ### GetCD
 
-See [SetCD](#SetCD) below.
+See [SetCD](#setcd) below.
 
 ### SetCD
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile category - Color](index "Ylands Tile category - Color"))
 
 # Color

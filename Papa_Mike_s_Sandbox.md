@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Papa Mike](offline_stub "User:Papa Mike")(Redirected from [Papa Mike's Sandbox](index "Papa Mike's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

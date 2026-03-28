@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma Scripting Tutorials](offline_stub "Category:Arma Scripting Tutorials")
 
 ⓘ
@@ -8,10 +6,10 @@ This page is about Code Optimisation. For *conception* optimisation, see [Missio
 
 This article will try to be a general guide about improving your code **and** its performance.
 
-* The first part ([Rules](#Rules)) focuses on having a clean, readable and maintainable code.
-* The second part ([Code optimisation](#Code_optimisation)) is about **improving performance**, sometimes trading it against code readability.
-* The third part ([Equivalent commands performance](#Equivalent_commands_performance)) mentions commands that in appearance have identical effects but may differ in terms of performance according to the use you may have of them.
-* The fourth part ([Conversion from earlier versions](#Conversion_from_earlier_versions)) is a hopefully helpful, short guide about useful new commands or syntaxes to replace the old ways.
+* The first part ([Rules](#rules)) focuses on having a clean, readable and maintainable code.
+* The second part ([Code optimisation](#code-optimisation)) is about **improving performance**, sometimes trading it against code readability.
+* The third part ([Equivalent commands performance](#equivalent-commands-performance)) mentions commands that in appearance have identical effects but may differ in terms of performance according to the use you may have of them.
+* The fourth part ([Conversion from earlier versions](#conversion-from-earlier-versions)) is a hopefully helpful, short guide about useful new commands or syntaxes to replace the old ways.
 
 ## Rules
 
@@ -19,9 +17,9 @@ In the domain of development, any rule is a rule of thumb. If a rule states for 
 
 With that being said, here are the three basic rules to get yourself in the clear:
 
-1. [Make it work](#Make_It_Work)
-2. [Make it readable](#Make_It_Readable)
-3. [Optimise then](#Optimise_Then)
+1. [Make it work](#make-it-work)
+2. [Make it readable](#make-it-readable)
+3. [Optimise then](#optimise-then)
 
 ### Make It Work
 
@@ -32,7 +30,7 @@ With that being said, here are the three basic rules to get yourself in the clea
 Your first goal when coding is to make your code do what you want it does. A good way to reach this objective is to read and getting inspired by other people's code. If you understand it by reading it once, it is probably a good source of inspiration.
 
 * When starting from scratch if you know what you want but miss the specific steps to get to your point, it is a good practice to write down in your native language what you want to do. E.g *Get [all the units](allUnits "allUnits") [near](distance "distance") [the city](locationPosition "locationPosition"), and [for each](forEach "forEach") [west](side "side") soldier in them, [add 30% damage](setDamage "setDamage")*.
-* Use [-showScriptErrors](Arma_3_Startup_Parameters#Developer_Options "Arma 3 Startup Parameters") startup parameter and **make sure your code doesn't throw errors.** Not only will your code run slower but it may also *not work at all*. Be sure to read the error, isolate the issue and sort it out [thanks to this Wiki](offline_stub "Category:Scripting Commands").
+* Use [-showScriptErrors](Arma_3_Startup_Parameters#developer-options-arma-3-startup-parameters) startup parameter and **make sure your code doesn't throw errors.** Not only will your code run slower but it may also *not work at all*. Be sure to read the error, isolate the issue and sort it out [thanks to this Wiki](offline_stub "Category:Scripting Commands").
 * Read your [Arma RPT](Crash_Files "Crash Files") (report) to read more details about the error that happened in your code.
 
 ### Make It Readable
@@ -115,7 +113,7 @@ it is better for a matter of performance to put all your definitions at the top 
 
 Once you know what is what, you can understand your code better.
 
-* Use [private variables](Variables#Scopes "Variables") instead of global variables (preceded by an underscore) as much as possible.
+* Use [private variables](Variables#scopes-variables) instead of global variables (preceded by an underscore) as much as possible.
 * You were iterating multiple times on the same array?
   + You should be able to spot your issue now.
 * Are you using [execVM](execVM "execVM") on the same file, many times?
@@ -133,7 +131,7 @@ Once you know what is what, you can understand your code better.
 
 ⚠
 
-**Please note:** Tests and benchmarks were done with the latest Arma 3 version at the time [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82") with **Tank DLC**. Game engine performance may have changed since.  
+**Please note:** Tests and benchmarks were done with the latest Arma 3 version at the time [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.82") [1.82](offline_stub "Category:Introduced with Arma 3 version 1.82") with **Tank DLC**. Game engine performance may have changed since.  
 Benchmark result in milliseconds (ms) is an average for **10000** iterations.
 
 ⓘ
@@ -144,7 +142,7 @@ means the gain is little to insignificant. Going through your code for this repl
 
 ### Scheduled and Unscheduled Environment
 
-There are two code environment types, [scheduled](Scheduler#Scheduled_Environment "Scheduler") and [unscheduled](Scheduler#Unscheduled_Environment "Scheduler").
+There are two code environment types, [scheduled](Scheduler#scheduled-environment-scheduler) and [unscheduled](Scheduler#unscheduled-environment-scheduler).
 
 * A **scheduled** script has an execution time limit of **3 ms** before being suspended to the benefit of another script until its turn comes back. It is a bit slower than unscheduled, but [suspending](canSuspend "canSuspend") ([sleep](sleep "sleep"), [waitUntil](waitUntil "waitUntil")) is allowed.
 * An **unscheduled** script is not watched and will run without limitations. It is recommended for time-critical scripts, but [suspending](canSuspend "canSuspend") ([sleep](sleep "sleep"), [waitUntil](waitUntil "waitUntil")) is **not** allowed!
@@ -222,7 +220,7 @@ _array [=](a___b) [0,1,2,3]; _array <set> [<count> _array, [_x](Magic_Variables#
 
 #### Iterate Elements
 
-**If [_x](Magic_Variables#x "Magic Variables") is not required**, [for](for "for") is twice as fast as [forEach](forEach "forEach") - otherwise, use [forEach](forEach "forEach") (see results below).
+**If [_x](Magic_Variables#x-magic-variables) is not required**, [for](for "for") is twice as fast as [forEach](forEach "forEach") - otherwise, use [forEach](forEach "forEach") (see results below).
 
 <private> _array [=](a___b) <allUnits>; // 64 units 256 units
 // if the amount of loops is known
@@ -384,8 +382,8 @@ The [for](for "for")..[from](from "from")..[to](to "to")..[do](do "do") is twice
 
 ### forEach vs count vs findIf
 
-Both [forEach](forEach "forEach") and [count](count "count") commands will step through *all* the array elements and both commands will contain reference to current element with the [_x](Magic_Variables#x "Magic Variables") variable.
-However, [count](count "count") loop is a little faster than [forEach](forEach "forEach") loop, but it does not benefit from the [_forEachIndex](Magic_Variables#forEachIndex "Magic Variables") variable.  
+Both [forEach](forEach "forEach") and [count](count "count") commands will step through *all* the array elements and both commands will contain reference to current element with the [_x](Magic_Variables#x-magic-variables) variable.
+However, [count](count "count") loop is a little faster than [forEach](forEach "forEach") loop, but it does not benefit from the [_forEachIndex](Magic_Variables#foreachindex-magic-variables) variable.  
 Also, there is a limitation as the code inside [count](count "count") expects [Boolean](Boolean "Boolean") or [Nothing](Nothing "Nothing") while the command itself returns [Number](Number "Number").
 This limitation is very important if you try to replace your [forEach](forEach "forEach") by [count](count "count"). If you have to add an extra [true](true "true")/[false](false "false")/[nil](nil "nil") at the end to make [count](count "count") work, it will be slower than the [forEach](forEach "forEach") equivalent.
 
@@ -413,7 +411,7 @@ _someoneIsNear [=](a___b) {
 [findIf](findIf "findIf") stops array iteration as soon as the condition is met.
 
 [0,1,2,3,4,5,6,7,8,9] <findIf> { [_x](Magic_Variables#x) [==](a____b) 2 }; // 0.0050 ms
-{ <if> ([_x](Magic_Variables#x) [==](a____b) 2) <exitWith> { [_forEachIndex](Magic_Variables#forEachIndex); }; } <forEach> [0,1,2,3,4,5,6,7,8,9]; // 0.0078 ms
+{ <if> ([_x](Magic_Variables#x) [==](a____b) 2) <exitWith> { [_forEachIndex](Magic_Variables#foreachindex); }; } <forEach> [0,1,2,3,4,5,6,7,8,9]; // 0.0078 ms
 _quantity [=](a___b) { [_x](Magic_Variables#x) [==](a____b) 2 } <count> [0,1,2,3,4,5,6,7,8,9]; // 0.0114 ms
 
 ### format vs str
@@ -505,7 +503,7 @@ _a [=](a___b) 1; _b [=](a___b) 2; _c [=](a___b) 3; _d [=](a___b) 4;
 <isNull> <objectParent> <player>; // 0.0013 ms
 <vehicle> <player> [==](a____b) <player>; // 0.0022 ms
 
-[![](/wikidata/images/thumb/9/9b/nearEntities_vs_nearestObjects.png/150px-nearEntities_vs_nearestObjects.png)](offline_stub)
+[![](_wikidata_images_thumb_9_9b_nearEntities_vs_nearestObjects.png_150px-nearEntities_vs_nearestObjects.png)](offline_stub)
 
 nearEntities vs nearestObjects
 

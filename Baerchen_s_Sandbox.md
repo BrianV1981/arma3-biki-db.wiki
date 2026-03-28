@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Baerchen](offline_stub "User:Baerchen")(Redirected from [Baerchen's Sandbox](index "Baerchen's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

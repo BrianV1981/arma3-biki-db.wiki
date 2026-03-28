@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.16") [1.16](offline_stub "Category:Introduced with Arma 3 version 1.16")
 
 Hover & click on the images for description
@@ -21,7 +19,7 @@ Parameters:
 :   curator: [Object](Object "Object") - curator module.
 
 Return Value:
-:   [Array](Array "Array") of [arrays](Array "Array") in format: [ID, [PositionAGL](Position#PositionAGL "Position"), radius]
+:   [Array](Array "Array") of [arrays](Array "Array") in format: [ID, [PositionAGL](Position#positionagl-position), radius]
 
 ### Examples
 

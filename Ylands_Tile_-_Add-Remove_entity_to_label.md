@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Add-Remove entity to label](index "Ylands Tile - Add-Remove entity to label"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Remove Entity(Label, Entity)
 
-[![YlandsTile-93.png](/wikidata/images/f/f1/YlandsTile-93.png)](offline_stub)
+[![YlandsTile-93.png](_wikidata_images_f_f1_YlandsTile-93.png)](offline_stub)
 
 ```
 removeEntity(entity: YEntity): void;

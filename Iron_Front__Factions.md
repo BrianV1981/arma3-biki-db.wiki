@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Iron Front](offline_stub "Category:Iron Front")
 
 # Allies

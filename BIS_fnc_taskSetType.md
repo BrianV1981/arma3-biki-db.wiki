@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.58") [1.58](offline_stub "Category:Introduced with Arma 3 version 1.58")
-
-[GAGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")[GEGlobal](Multiplayer_Scripting#Locality "Multiplayer Scripting")
+[GAGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)[GEGlobal](Multiplayer_Scripting#locality-multiplayer-scripting)
 
 Hover & click on the images for description
 
@@ -28,7 +26,7 @@ Syntax:
 
 Parameters:
 :   id: [String](String "String") - task ID
-:   type: [String](String "String") - [vanilla](Arma_3__Task_Framework#Task_Icons "Arma 3: Task Framework") or [custom](Description.ext#CfgTaskTypes "Description.ext") task type; if not defined, empty (no) type is used
+:   type: [String](String "String") - [vanilla](Arma_3__Task_Framework#task-icons-arma-3-task-framework) or [custom](Description.ext#cfgtasktypes-descriptionext) task type; if not defined, empty (no) type is used
 
 Return Value:
 :   [String](String "String") - task ID.

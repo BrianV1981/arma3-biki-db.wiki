@@ -1,14 +1,12 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get-set widget text](index "Ylands Tile - Get-set widget text"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Text
 
-[![YlandsTile-671-get.png](/wikidata/images/e/e0/YlandsTile-671-get.png)](offline_stub)
+[![YlandsTile-671-get.png](_wikidata_images_e_e0_YlandsTile-671-get.png)](offline_stub)
 
-[![YlandsTile-671-set.png](/wikidata/images/8/88/YlandsTile-671-set.png)](offline_stub)
+[![YlandsTile-671-set.png](_wikidata_images_8_88_YlandsTile-671-set.png)](offline_stub)
 
 ```
 get text(): string;

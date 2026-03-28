@@ -1,10 +1,8 @@
-From Bohemia Interactive Community
-
 (Redirected from [Arma 3 MP End Game](index "Arma 3 MP End Game"))  
 
 Categories: [Arma 3: MP Modes](offline_stub "Category:Arma 3: MP Modes")[Introduced with Arma 3 version 1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.42") [1.42](offline_stub "Category:Introduced with Arma 3 version 1.42")
 
 # End Game - Scenario Guideline
 
@@ -30,14 +28,14 @@ A [sample](Arma_3__Asset_Samples "Arma 3: Asset Samples") is available in [Arma 
 When inside the Editor, navigate to **Modules (F7)** and double click on the map. The modules selection window will appear.  
  Set the *Category* to **Objectives,** and here you can see all **End Game Modules** listed.
 
-[![Arma3 EndGame 1.jpg](/wikidata/images/thumb/4/48/Arma3_EndGame_1.jpg/600px-Arma3_EndGame_1.jpg)](offline_stub)
+[![Arma3 EndGame 1.jpg](_wikidata_images_thumb_4_48_Arma3_EndGame_1.jpg_600px-Arma3_EndGame_1.jpg)](offline_stub)
 
 ### Logics
 
 When inside the Editor, navigate to **Units (F1)** and double click on the map. The unit selection window will appear.  
  Set the *side* to **Game Logic** (note this is only possible after placing a player unit) and the *class* to **Objects**. Here you will find **End Game** specific **Game Logics.**
 
-[![arma3 endgame randomizer.jpg](/wikidata/images/thumb/d/d1/arma3_endgame_randomizer.jpg/600px-arma3_endgame_randomizer.jpg)](offline_stub)
+[![arma3 endgame randomizer.jpg](_wikidata_images_thumb_d_d1_arma3_endgame_randomizer.jpg_600px-arma3_endgame_randomizer.jpg)](offline_stub)
 
 ## Objectives Instance
 
@@ -47,7 +45,7 @@ The **End Game Objectives Instance** is what controls the flow of the whole End 
 
 The **Objectives Instance** is also responsible for the stage progression / selection, and only one instance may be placed per scenario, otherwise an error will be triggered.
 
-[![Arma3 EndGame 3.jpg](/wikidata/images/thumb/3/39/Arma3_EndGame_3.jpg/600px-Arma3_EndGame_3.jpg)](offline_stub)
+[![Arma3 EndGame 3.jpg](_wikidata_images_thumb_3_39_Arma3_EndGame_3.jpg_600px-Arma3_EndGame_3.jpg)](offline_stub)
 
 ## Objective Types
 
@@ -56,20 +54,20 @@ The **Objectives Instance** is also responsible for the stage progression / sele
 The *Start Game Objective* handles the initial phase of the **End Game** by requiring players to **Establish FOB**.  
  The succeed radius tells the objective the distance from its location that no enemy is within, so the objective can succeed. So, when attacking the enemy location to establish the FOB, players are required to eliminate all the enemies within the given radius.
 
-[![Arma3 EndGame 4.jpg](/wikidata/images/thumb/6/6a/Arma3_EndGame_4.jpg/600px-Arma3_EndGame_4.jpg)](offline_stub)
+[![Arma3 EndGame 4.jpg](_wikidata_images_thumb_6_6a_Arma3_EndGame_4.jpg_600px-Arma3_EndGame_4.jpg)](offline_stub)
 
 ### Middle Game Objective
 
 The *Middle Game Objective* is part of the second phase of **End Game** and requires players to move to a location and download Intel from an electronic device.
 
-[![Arma3 EndGame 5.jpg](/wikidata/images/thumb/4/43/Arma3_EndGame_5.jpg/600px-Arma3_EndGame_5.jpg)](offline_stub)
+[![Arma3 EndGame 5.jpg](_wikidata_images_thumb_4_43_Arma3_EndGame_5.jpg_600px-Arma3_EndGame_5.jpg)](offline_stub)
 
 ### End Game Objective
 
 The *End Game Objective* handles the last phase of **End Game** by requiring players to pick up important schematics from a location and upload them to their HQ.  
  The team which is able to complete the upload will win the match.
 
-[![Arma3 EndGame 6.jpg](/wikidata/images/thumb/4/44/Arma3_EndGame_6.jpg/600px-Arma3_EndGame_6.jpg)](offline_stub)
+[![Arma3 EndGame 6.jpg](_wikidata_images_thumb_4_44_Arma3_EndGame_6.jpg_600px-Arma3_EndGame_6.jpg)](offline_stub)
 
 ## Game Logic Types
 
@@ -81,7 +79,7 @@ The objectives that are not selected, are cleared and all related objects are de
 
 In the example on the right, both **Objective 1** and **Objective 2** have a **50%** chance to be selected. The one which is not selected at mission start, will be **deleted** along with its related objects.
 
-[![Arma3 EndGame 7.jpg](/wikidata/images/thumb/e/ee/Arma3_EndGame_7.jpg/600px-Arma3_EndGame_7.jpg)](offline_stub)
+[![Arma3 EndGame 7.jpg](_wikidata_images_thumb_e_ee_Arma3_EndGame_7.jpg_600px-Arma3_EndGame_7.jpg)](offline_stub)
 
 ## Scenario Configuration
 
@@ -89,11 +87,11 @@ In the example on the right, both **Objective 1** and **Objective 2** have a **5
 
 When inside the **Editor**, enter the **Intel** properties. Here you are able to set mission parameters such as the mission **Name**, mission **Description**, the initial **Time of Day** and **Weather**.
 
-[![Arma3 EndGame 8.jpg](/wikidata/images/thumb/4/4e/Arma3_EndGame_8.jpg/600px-Arma3_EndGame_8.jpg)](offline_stub)
+[![Arma3 EndGame 8.jpg](_wikidata_images_thumb_4_4e_Arma3_EndGame_8.jpg_600px-Arma3_EndGame_8.jpg)](offline_stub)
 
 Add a mission **name** and **description**. Also, make sure **Independent** is friendly to **Nobody**. This will make the Independent side the common enemy for players.
 
-[![Arma3 EndGame 9.jpg](/wikidata/images/thumb/c/cc/Arma3_EndGame_9.jpg/600px-Arma3_EndGame_9.jpg)](offline_stub)
+[![Arma3 EndGame 9.jpg](_wikidata_images_thumb_c_cc_Arma3_EndGame_9.jpg_600px-Arma3_EndGame_9.jpg)](offline_stub)
 
 ### Revive and Respawn
 
@@ -190,14 +188,14 @@ See [Mission Parameters](Mission_Parameters "Mission Parameters") for more info.
 
 Place your playable units for both **BLUFOR** and **OPFOR**. Again, please note the current limitations, only BLUFOR and OPFOR can be player-controlled.
 
-[![Arma3 EndGame 10.jpg](/wikidata/images/thumb/6/60/Arma3_EndGame_10.jpg/600px-Arma3_EndGame_10.jpg)](offline_stub)
+[![Arma3 EndGame 10.jpg](_wikidata_images_thumb_6_60_Arma3_EndGame_10.jpg_600px-Arma3_EndGame_10.jpg)](offline_stub)
 
 ### Respawn Markers
 
 Place a **Marker** at the players' initial position that will assign the initial respawn position.
 Then make sure to call it **respawn_west** and **respawn_east** depending whether for **WEST** (BLUFOR) or **EAST** (OPFOR).
 
-[![Arma3 EndGame 11.jpg](/wikidata/images/thumb/8/80/Arma3_EndGame_11.jpg/600px-Arma3_EndGame_11.jpg)](offline_stub)
+[![Arma3 EndGame 11.jpg](_wikidata_images_thumb_8_80_Arma3_EndGame_11.jpg_600px-Arma3_EndGame_11.jpg)](offline_stub)
 
 ### Headquarters Entity
 
@@ -207,7 +205,7 @@ Make sure to place a **Headquarters Entity** by selecting **Modules (F7)** and n
 Also, **make sure to name this module**. Its name will be used later so we can reference this entity.
 For the *west* entity name it **BIS_west_speaker** and for the *east* entity name it **BIS_east_speaker**. Make sure to set the correct side of the HQ entity within the module.
 
-[![Arma3 EndGame 12.jpg](/wikidata/images/thumb/e/e9/Arma3_EndGame_12.jpg/600px-Arma3_EndGame_12.jpg)](offline_stub)
+[![Arma3 EndGame 12.jpg](_wikidata_images_thumb_e_e9_Arma3_EndGame_12.jpg_600px-Arma3_EndGame_12.jpg)](offline_stub)
 
 ### Objectives Instance
 
@@ -218,7 +216,7 @@ The module has one property, the **End Game Threshold**, which tells the system
 **End Game Threshold** - The amount of retrieve intel tasks a side must complete in order to succeed the 2nd stage and move to the 3th and final stage.  
 **Warmup Delay** - The amount of time in seconds players are locked in the warmup phase at the start of the scenario.
 
-[![Arma3 EndGame 13.jpg](/wikidata/images/thumb/9/99/Arma3_EndGame_13.jpg/600px-Arma3_EndGame_13.jpg)](offline_stub)
+[![Arma3 EndGame 13.jpg](_wikidata_images_thumb_9_99_Arma3_EndGame_13.jpg_600px-Arma3_EndGame_13.jpg)](offline_stub)
 
 ### Start Game Objectives
 
@@ -235,9 +233,9 @@ Do not forget to add at least one for each of the playable sides.
 * **Succeed Radius** - The radius in which at least one player of the side doing this objective must be and the radius in which no enemy units can be
 * **Restriction Radius** - The radius in which players are confined until they complete this objective
 
-[![Arma3 EndGame 14.jpg](/wikidata/images/thumb/e/e0/Arma3_EndGame_14.jpg/600px-Arma3_EndGame_14.jpg)](offline_stub)
+[![Arma3 EndGame 14.jpg](_wikidata_images_thumb_e_e0_Arma3_EndGame_14.jpg_600px-Arma3_EndGame_14.jpg)](offline_stub)
 
-[![Arma3 EndGame 15.jpg](/wikidata/images/thumb/1/10/Arma3_EndGame_15.jpg/600px-Arma3_EndGame_15.jpg)](offline_stub)
+[![Arma3 EndGame 15.jpg](_wikidata_images_thumb_1_10_Arma3_EndGame_15.jpg_600px-Arma3_EndGame_15.jpg)](offline_stub)
 
 ### Middle Game Objective
 
@@ -260,16 +258,16 @@ It is also good practice to lock vehicles (if used as download object) so player
 * **Task Description** - The description of this objective, for example, "Download intel from UAV"
 * **Instant Download** - Whether the download should be instant, if so, download is succeeded after interaction with object
 
-[![Arma3 EndGame 16.jpg](/wikidata/images/thumb/c/c1/Arma3_EndGame_16.jpg/600px-Arma3_EndGame_16.jpg)](offline_stub)
+[![Arma3 EndGame 16.jpg](_wikidata_images_thumb_c_c1_Arma3_EndGame_16.jpg_600px-Arma3_EndGame_16.jpg)](offline_stub)
 
-[![Arma3 EndGame 17.jpg](/wikidata/images/thumb/d/d4/Arma3_EndGame_17.jpg/600px-Arma3_EndGame_17.jpg)](offline_stub)
+[![Arma3 EndGame 17.jpg](_wikidata_images_thumb_d_d4_Arma3_EndGame_17.jpg_600px-Arma3_EndGame_17.jpg)](offline_stub)
 
 ### Randomizer Logic
 
 **Randomizer** logics can be used to randomize **Middle Game Objectives**, so if more then one objective is connected to a randomizer, one at random will be selected at **mission start**.
 The objectives not selected **will be deleted**, along with their **owned objects**.
 
-[![Arma3 EndGame 18.jpg](/wikidata/images/thumb/a/a8/Arma3_EndGame_18.jpg/600px-Arma3_EndGame_18.jpg)](offline_stub)
+[![Arma3 EndGame 18.jpg](_wikidata_images_thumb_a_a8_Arma3_EndGame_18.jpg_600px-Arma3_EndGame_18.jpg)](offline_stub)
 
 ### End Game Objective
 
@@ -290,15 +288,15 @@ One Pickup object and at least two upload objects are needed, if more are provid
 * **Upload Objects** - List of all upload objects (At least 2 are required, one per side or more)
 * **Note that the objects used as Schematics will be indestructible.**
 
-[![Arma3 EndGame 19.jpg](/wikidata/images/thumb/2/2c/Arma3_EndGame_19.jpg/600px-Arma3_EndGame_19.jpg)](offline_stub)
+[![Arma3 EndGame 19.jpg](_wikidata_images_thumb_2_2c_Arma3_EndGame_19.jpg_600px-Arma3_EndGame_19.jpg)](offline_stub)
 
-[![Arma3 EndGame 20.jpg](/wikidata/images/thumb/c/ca/Arma3_EndGame_20.jpg/600px-Arma3_EndGame_20.jpg)](offline_stub)
+[![Arma3 EndGame 20.jpg](_wikidata_images_thumb_c_ca_Arma3_EndGame_20.jpg_600px-Arma3_EndGame_20.jpg)](offline_stub)
 
 ### Resulting Layout
 
 You should get something similar to the picture on the right.
 
-[![Arma3 EndGame 21.jpg](/wikidata/images/thumb/5/51/Arma3_EndGame_21.jpg/600px-Arma3_EndGame_21.jpg)](offline_stub)
+[![Arma3 EndGame 21.jpg](_wikidata_images_thumb_5_51_Arma3_EndGame_21.jpg_600px-Arma3_EndGame_21.jpg)](offline_stub)
 
 ### Respawn Points
 
@@ -317,11 +315,11 @@ Where to find the logics?
 * **BLUFOR / OPFOR game logics** can be found under **Units (F1) > Game Logics > Sides**.
 * **Respawn Point logics** can be found under **Units (F1) > Game Logics > Positions**.
 
-[![Arma3 EndGame 22.jpg](/wikidata/images/thumb/c/c6/Arma3_EndGame_22.jpg/600px-Arma3_EndGame_22.jpg)](offline_stub)
+[![Arma3 EndGame 22.jpg](_wikidata_images_thumb_c_c6_Arma3_EndGame_22.jpg_600px-Arma3_EndGame_22.jpg)](offline_stub)
 
-[![Arma3 EndGame 23.jpg](/wikidata/images/thumb/a/aa/Arma3_EndGame_23.jpg/600px-Arma3_EndGame_23.jpg)](offline_stub)
+[![Arma3 EndGame 23.jpg](_wikidata_images_thumb_a_aa_Arma3_EndGame_23.jpg_600px-Arma3_EndGame_23.jpg)](offline_stub)
 
-[![Arma3 EndGame 24.jpg](/wikidata/images/thumb/f/f5/Arma3_EndGame_24.jpg/600px-Arma3_EndGame_24.jpg)](offline_stub)
+[![Arma3 EndGame 24.jpg](_wikidata_images_thumb_f_f5_Arma3_EndGame_24.jpg_600px-Arma3_EndGame_24.jpg)](offline_stub)
 
 ### Vehicle Respawn Modules
 

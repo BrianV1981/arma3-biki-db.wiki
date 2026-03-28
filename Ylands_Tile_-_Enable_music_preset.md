@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Enable music preset](index "Ylands Tile - Enable music preset"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Enable Music Preset(Character, Music Preset)
 
-[![YlandsTile-992.png](/wikidata/images/0/0a/YlandsTile-992.png)](offline_stub)
+[![YlandsTile-992.png](_wikidata_images_0_0a_YlandsTile-992.png)](offline_stub)
 
 ```
 static enable(player: YCharacter, musicPreset: YMusicPreset): void;

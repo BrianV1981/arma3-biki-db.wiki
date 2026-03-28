@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [CWR2](offline_stub "Category:CWR2")[ArmA: Armed Assault: Extensions](offline_stub "Category:ArmA: Armed Assault: Extensions")
 
 | CWR2 - Nogova Defence Forces | |

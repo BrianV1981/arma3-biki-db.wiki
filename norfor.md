@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [norfor](index "norfor"))  
 
 Category: [Operation Flashpoint: Community Mod Pages](offline_stub "Category:Operation Flashpoint: Community Mod Pages")

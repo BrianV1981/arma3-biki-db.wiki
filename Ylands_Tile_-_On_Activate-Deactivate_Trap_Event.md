@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Activate-Deactivate Trap Event](index "Ylands Tile - On Activate-Deactivate Trap Event"))  
 
 Categories: [Events](offline_stub "Category:Events")[Ylands 0.12](offline_stub "Category:Ylands 0.12")

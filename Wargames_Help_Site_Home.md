@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 # Welcome To The Wargames Mod Wiki Site
 
 This site should work as a general knowledge-base to learn about Wargames as well as solve any problems that may be encountered while installing or playing.

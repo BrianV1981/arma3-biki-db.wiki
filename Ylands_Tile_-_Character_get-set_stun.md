@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Character get-set stun](index "Ylands Tile - Character get-set stun"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

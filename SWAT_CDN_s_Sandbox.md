@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [SWAT CDN](offline_stub "User:SWAT CDN")(Redirected from [SWAT CDN's Sandbox](index "SWAT CDN's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

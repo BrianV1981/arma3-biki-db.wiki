@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - String replace](index "Ylands Tile - String replace"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Replace(Source, Search value, New value)
 
-[![YlandsTile-712.png](/wikidata/images/0/08/YlandsTile-712.png)](offline_stub)
+[![YlandsTile-712.png](_wikidata_images_0_08_YlandsTile-712.png)](offline_stub)
 
 ```
 replace(searchValue: any, newValue: any): string;

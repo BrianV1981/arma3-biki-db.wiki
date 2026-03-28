@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Old Bear](offline_stub "User:Old Bear")(Redirected from [Old Bear's Sandbox](index "Old Bear's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

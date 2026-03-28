@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [DayZ Unusual process exit](index "DayZ Unusual process exit"))  
 
 Categories: [Stubs](offline_stub "Category:Stubs")[DayZ: Troubleshooting](offline_stub "Category:DayZ: Troubleshooting")

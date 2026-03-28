@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
 This technology allows normal maps compressed by various means in diverse shaders among others in shaders with specular map.
@@ -7,11 +5,11 @@ Normal maps may be represented as DXT1 or swizzled DXT5, two or three components
 
 Motivation picture:
 
-[![HQNormalSpecular.jpg](/wikidata/images/1/1f/HQNormalSpecular.jpg)](offline_stub)
+[![HQNormalSpecular.jpg](_wikidata_images_1_1f_HQNormalSpecular.jpg)](offline_stub)
 
 Confrontation of HQ and non HQ normal map:
 
-[![HQvsNHQNormalMap.jpg](/wikidata/images/a/af/HQvsNHQNormalMap.jpg)](offline_stub)
+[![HQvsNHQNormalMap.jpg](_wikidata_images_a_af_HQvsNHQNormalMap.jpg)](offline_stub)
 
 ## New pixel shaders
 
@@ -167,7 +165,7 @@ c = color[x,y,blue p,1];
 
 Example of specular map:
 
-[![Specmap SM.jpg](/wikidata/images/2/2c/Specmap_SM.jpg)](offline_stub)
+[![Specmap SM.jpg](_wikidata_images_2_2c_Specmap_SM.jpg)](offline_stub)
 
 ### Optimized specular map onto bit depth
 

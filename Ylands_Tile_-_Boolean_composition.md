@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Boolean composition](index "Ylands Tile - Boolean composition"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

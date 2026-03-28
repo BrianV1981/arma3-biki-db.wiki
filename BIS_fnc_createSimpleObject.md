@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.62") [1.62](offline_stub "Category:Introduced with Arma 3 version 1.62")
 
 Hover & click on the images for description
@@ -37,7 +35,7 @@ Parameters:
         - animationName: [String](String "String") - animation name
         - animationState: [Number](Number "Number") - animation state
       + selectionsToHide: [Array](Array "Array") - (Optional, default []) all listed selections will be hidden
-:   position: [Array](Array "Array") format [PositionASL](Position#PositionASL "Position") - the object will be placed by the **model centre**'s position (see [getPosWorld](getPosWorld "getPosWorld"))
+:   position: [Array](Array "Array") format [PositionASL](Position#positionasl-position) - the object will be placed by the **model centre**'s position (see [getPosWorld](getPosWorld "getPosWorld"))
 :   direction: [Number](Number "Number") - (Optional, default 0)
 :   followTerrain: [Boolean](Boolean "Boolean") - (Optional, default [true](true "true")) [true](true "true") to follow terrain inclination, [false](false "false") to be horizontally aligned
 :   forceSuperSimpleObject: [Boolean](Boolean "Boolean") - (Optional, default [false](false "false")) [true](true "true") to create a **Super Simple Object** from p3d path (that **must** be provided)

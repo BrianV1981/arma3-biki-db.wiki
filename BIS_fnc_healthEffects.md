@@ -1,13 +1,11 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
 ### Description
 
 Description:
-:   Effects when player is hit. Parameters are sent by the [HandleDamage](Arma_3__Event_Handlers#HandleDamage "Arma 3: Event Handlers") event handler.
+:   Effects when player is hit. Parameters are sent by the [HandleDamage](Arma_3__Event_Handlers#handledamage-arma-3-event-handlers) event handler.
 
 Execution:
 :   [call](call "call")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Plant Event](index "Ylands Tile - On Plant Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

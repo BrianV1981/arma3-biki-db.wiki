@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Data Types](offline_stub "Category:Data Types")
 
 **Description:** n/a - see [Command Group: Teams](offline_stub "Category:Command Group: Teams").

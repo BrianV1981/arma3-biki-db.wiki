@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Key Actions](offline_stub "Category:Key Actions")
 
 ## List of key actions

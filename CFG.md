@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [CFG](index "CFG"))  
 
 Categories: [ArmA: Armed Assault: Addon Configuration](offline_stub "Category:ArmA: Armed Assault: Addon Configuration")[ArmA: Armed Assault: Editing](offline_stub "Category:ArmA: Armed Assault: Editing")
@@ -10,7 +8,7 @@ It is a look-up table which is processed during the binarization process, to tel
 This system is more flexible than the one previously used, because all the information is stored for the model and not for the object class in the main configuration file. This means that several object classes can use the same model and don't have to define the animations for this model separately.
 
 A goal of the system is to separate the configuration of models into a designer and an artist part.  
-This is done by the introduction of a class [AnimationSources](#AnimationSources) in the main configuration file (the designer part) and the continuing use of the class *Animations* in the model cfg (the artist part).
+This is done by the introduction of a class [AnimationSources](#animationsources) in the main configuration file (the designer part) and the continuing use of the class *Animations* in the model cfg (the artist part).
 
 Most models will be able to inherit definitions from basic definitions on higher levels in the data hierarchy. An example hierarchy is described and illustrated below.
 
@@ -21,7 +19,7 @@ Most models will be able to inherit definitions from basic definitions on higher
 * p:\ofp2\vehicles\land\wheeled\landrover\lr6x6_3 - In the model is a property config = LandRover (this feature is not implemented and may never be).
 * p:\ofp2\vehicles\land\wheeled\landrover\lr6x6_mg240 - Has a LR6x6_MG240.cfg, which inherits from class LandRover and adds definitions for a turret.
 
-[![Sample tree hierarchy](/wikidata/images/a/a8/ModelCfg1.jpg)](offline_stub "Sample tree hierarchy")
+[![Sample tree hierarchy](_wikidata_images_a_a8_ModelCfg1.jpg)](offline_stub "Sample tree hierarchy")
 
 ### Notes
 
@@ -41,10 +39,10 @@ There is some doubt whether this feature will be implemented though.
 There are model cfg files that do not relate directly to a specific model, but are used for the generic base class definitions, such as class Default.
 
 The functionality of the animations has been extended, allowing to do in scripting what was done before using RTM animations.
-In addition, animation [controllers](#Animation_sources) were introduced, which allow for the control of different animations at the same time.
+In addition, animation [controllers](#animation-sources) were introduced, which allow for the control of different animations at the same time.
 This opens up possibilities like having several turrets on a tank.
 
-The model cfg and main configuration file (where classes [cfgModels](#cfgModels), [cfgSkeletons](#cfgSkeletons) and [Animations](#Animations) were previously defined) operate together to smooth the change from the old to the new system.
+The model cfg and main configuration file (where classes [cfgModels](#cfgmodels), [cfgSkeletons](#cfgskeletons) and [Animations](#animations) were previously defined) operate together to smooth the change from the old to the new system.
 When a model cfg and the main configuration file both define the same model, the model cfg takes precedence.
 
 ### Segments
@@ -115,7 +113,7 @@ class CfgSkeletons
 
 #### Animations
 
-This segment is part of class [cfgModels](#cfgModels) and defines all animations used by the model.
+This segment is part of class [cfgModels](#cfgmodels) and defines all animations used by the model.
 
 ```
 class Animations
@@ -143,7 +141,7 @@ class Animations
 };
 ```
 
-See also [type](#Animation_types), [controller](#Animation_sources).
+See also [type](#animation-types), [controller](#animation-sources).
 
 ##### Animation sources
 
@@ -151,7 +149,7 @@ See also [type](#Animation_types), [controller](#Animation_sources).
 
 *Controller names marked by * are freely defined by vehicle turret configs. The values here show the names commonly used for Arma vehicles.*
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") brought a new way how to handle multiple muzzle animation sources for weapons:
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.60") [1.60](offline_stub "Category:Introduced with Arma 3 version 1.60") brought a new way how to handle multiple muzzle animation sources for weapons:
 
 * The following may be used with indexes ranging from -1 to (number of muzzles - 1) in format "name.x" (e.g. reload.0):
   + Weapons:
@@ -166,7 +164,7 @@ See also [type](#Animation_types), [controller](#Animation_sources).
     - isEmpty
     - zeroing
     - weaponMode
-  + Plane/Helicopter (see also [Vehicle Loadout Animation Sources](Arma_3__Vehicle_Loadouts#Animation_Sources "Arma 3: Vehicle Loadouts")):
+  + Plane/Helicopter (see also [Vehicle Loadout Animation Sources](Arma_3__Vehicle_Loadouts#animation-sources-arma-3-vehicle-loadouts)):
     - bay
     - pylonReadyPos - missile released on 1
     - pylonIsEmpty - 1 means no magazine
@@ -217,14 +215,14 @@ See also [type](#Animation_types), [controller](#Animation_sources).
 | objRandom | random value per object on spawn, constant value | Any |
 | clockHour | The current time in hours. | Any (including e.g. Weapon) |
 | clockHour24 | The current time in hours in 24h scale. | Any (including e.g. Weapon) |
-| clockMinute | The current time in minutes. Derived from [clockHour](#clockHour). | Any (including e.g. Weapon) |
-| clockSecond | The current time in seconds. Moves discreetly every second and independently from [clockHour](#clockHour). | Any (including e.g. Weapon) |
+| clockMinute | The current time in minutes. Derived from [clockHour](#clockhour). | Any (including e.g. Weapon) |
+| clockSecond | The current time in seconds. Moves discreetly every second and independently from [clockHour](#clockhour). | Any (including e.g. Weapon) |
 | damage | Current damage level (0=healthy, 1=destroyed) | Any |
 | user | User defined (script driven) animation | Any |
 | userPositionHashedInit | Randomised user defined (script driven) animation. This source is used on i.e. Tanoa gates and it is using `initPhaseArray[] = { 0.5, 0.75, 1 };` to randomise initial state | Any |
 | direct | Like user, but immediate, no smooth transition. | Any |
 | pedals | The pedals. | Bicycle |
-| damper | The suspension of the vehicle. Currently only works with type [translationY](#translationY). | Car, Tank, Aircraft, Motorcycle |
+| damper | The suspension of the vehicle. Currently only works with type [translationY](#translationy). | Car, Tank, Aircraft, Motorcycle |
 | FrontDamper | The suspension of the front wheels of the vehicle. | Car? |
 | BackDamper | The suspension of the back wheels of the vehicle. | Car? |
 | drivingWheel | The orientation of the steering wheel. Used for the steering wheel and steered wheels. | Car, Ship, Motorcycle, Tank |
@@ -308,9 +306,9 @@ See also [type](#Animation_types), [controller](#Animation_sources).
 | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") trigger | Actual animation phase of trigger finger animation | Weapon |
 | [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") collisionLights | Position lights | ? |
 | MarkerLight | used in AnimationSources class together with markerLight parameter i.e. (CollisionRed) linking to MarkerLights class. Source is 1 when light is on | Vehicle |
-| [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") pilotCameraRotX | The turning (yawing) of [pilotCamera](A3_Targeting_config_reference#class_pilotCamera "A3 Targeting config reference") | Airplane, Helicopter |
-| [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") pilotCameraRotY | The elevation (pitching) of [pilotCamera](A3_Targeting_config_reference#class_pilotCamera "A3 Targeting config reference") | Airplane, Helicopter |
-| [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") camElev | Camera elevation independent from main gun - used mainly on artillery with [elevationMode](Turret_Config_Reference#elevationMode_.3D_3 "Turret Config Reference") > 0. Affected by maxCamElev & minCamElev | Transport |
+| [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") pilotCameraRotX | The turning (yawing) of [pilotCamera](A3_Targeting_config_reference#class-pilotcamera-a3-targeting-config-reference) | Airplane, Helicopter |
+| [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") pilotCameraRotY | The elevation (pitching) of [pilotCamera](A3_Targeting_config_reference#class-pilotcamera-a3-targeting-config-reference) | Airplane, Helicopter |
+| [Arma 3 logo black.png](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00") camElev | Camera elevation independent from main gun - used mainly on artillery with [elevationMode](Turret_Config_Reference#elevationmode-3d-3-turret-config-reference) > 0. Affected by maxCamElev & minCamElev | Transport |
 | vehicleTransporting | 0 when the vehicle is not transporting any vehicle, 1 when it is. | Vehicle |
 | vehicleTransported | 0 when the vehicle is not being transported, 1 when the vehicle is being transported in another vehicle. | Vehicle |
 | slingloading | 0 when the vehicle is not transporting any vehicle, 1 when it is. Progress between 0-1 should be gradual (same as in Sling Load Assistant) | Vehicle |
@@ -359,8 +357,8 @@ Eg. If you specify a an animation type of 'rotationX' you must specify the anima
 | end | Ending point of an oriented model axis. This can be used in combination with [begin](#begin) instead of [axis](#axis). | Any |
 | memory | Optional (default is true). Axis in memory level or not? | Any |
 | animPeriod | Time in seconds for one animation cycle. Only used by *user* controllers. | Any |
-| minValue | Minimum **controller input**. If [animationPhase](animationPhase "animationPhase") is below this minimum, it gets clamped / looped / mirrored (see [sourceAddress](#sourceAddress)) | Any |
-| maxValue | Maximum **controller input**. If [animationPhase](animationPhase "animationPhase") is above this maximum, it gets clamped / looped / mirrored (see [sourceAddress](#sourceAddress)) | Any |
+| minValue | Minimum **controller input**. If [animationPhase](animationPhase "animationPhase") is below this minimum, it gets clamped / looped / mirrored (see [sourceAddress](#sourceaddress)) | Any |
+| maxValue | Maximum **controller input**. If [animationPhase](animationPhase "animationPhase") is above this maximum, it gets clamped / looped / mirrored (see [sourceAddress](#sourceaddress)) | Any |
 | phaseBeg | **Controller input** for which the motion begins. The motion gets clamped for inputs below this value. | Any |
 | phaseEnd | **Controller input** for which the motion ends. The motion gets clamped for inputs above this value. | Any |
 | sourceAddress | Does the animation loop or not? This can be any of three different values: clamp (default), loop or mirror. | Any |
@@ -398,7 +396,7 @@ class AnimationSources
 };
 ```
 
-See also [controller](#Animation_sources), [reload](#reload).
+See also [controller](#animation-sources), [reload](#reload).
 
 ```
 class AnimationSources
@@ -484,7 +482,7 @@ class CfgVehicles
 
 * How-to for the CfgModels (a working attack helicopter): [ArmA: Armed Assault: Howto Model Config](ArmA__Armed_Assault__Howto_Model_Config "ArmA: Armed Assault: Howto Model Config")
 * How-to on CfgModels & CfgSkeletons with additional description and examples: [ArmA: Armed Assault: How to animate a model](ArmA__Armed_Assault__How_to_animate_a_model "ArmA: Armed Assault: How to animate a model")
-* [Arma 3: Vehicle Loadouts - Animation Sources](Arma_3__Vehicle_Loadouts#Animation_Sources "Arma 3: Vehicle Loadouts")
+* [Arma 3: Vehicle Loadouts - Animation Sources](Arma_3__Vehicle_Loadouts#animation-sources-arma-3-vehicle-loadouts)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Model_Config&oldid=378160>"
 

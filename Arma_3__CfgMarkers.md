@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
-[![](/wikidata/images/thumb/f/f0/A3_MarkerTypes.png/500px-A3_MarkerTypes.png)](offline_stub)
+[![](_wikidata_images_thumb_f_f0_A3_MarkerTypes.png_500px-A3_MarkerTypes.png)](offline_stub)
 
 All marker icons
 
@@ -359,7 +357,7 @@ class respawn_plane : Flag
 
 ⓘ
 
-Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#Arma_3:_CfgMarkers "Biki Export Scripts") page.
+Extraction script can be found on the [Biki Export Scripts](Biki_Export_Scripts#arma-3-cfgmarkers-biki-export-scripts) page.
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Arma_3:_CfgMarkers&oldid=351555>"
 

@@ -1,6 +1,4 @@
-From Bohemia Interactive Community
-
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.00") [1.00](offline_stub "Category:Introduced with Arma 3 version 1.00")
 
 Hover & click on the images for description
 
@@ -9,8 +7,8 @@ Hover & click on the images for description
 Description:
 :   End a mission if all players are dead *and* there are no more respawn tickets (if any).
 
-    * **Standard syntax** is for when [Respawn](Description.ext#respawn "Description.ext") is "NONE", "BIRD", "GROUP" or "SIDE"
-    * **Alternative syntax** is for when [Respawn](Description.ext#respawn "Description.ext") is "INSTANT" or "BASE"
+    * **Standard syntax** is for when [Respawn](Description.ext#respawn-descriptionext) is "NONE", "BIRD", "GROUP" or "SIDE"
+    * **Alternative syntax** is for when [Respawn](Description.ext#respawn-descriptionext) is "INSTANT" or "BASE"
 
     ⚠
 

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 
 **WARNING: THIS IS AN INTERIM PUBLIC BETAVERSION. IT'S NOT A FULLY TESTED STABLE RELEASE.**
@@ -43,7 +41,7 @@ This application will update your *Armed Assault / Combat Operations* (dead link
 
 [GOL (UK)](http://www.gol-clan.net/downloads/patches/ARMA_BETAPATCH_115.zip)
 
-[ArmA-Fr.net (France)](ftp://ftp.arma-fr.net/patchs/ARMA_BETAPATCH_115.zip)
+[ArmA-Fr.net (France)](ftp___ftp.arma-fr.net_patchs_ARMA_BETAPATCH_115.zip)
 
 [ePrison.de (Europe)](http://www.eprison.de/files/139/5114)
 

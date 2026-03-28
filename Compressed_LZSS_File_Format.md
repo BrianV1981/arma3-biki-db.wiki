@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Real Virtuality File Formats](offline_stub "Category:Real Virtuality File Formats")[ArmA: Armed Assault: File Formats](offline_stub "Category:ArmA: Armed Assault: File Formats")
 
 [![bi symbol white.png](/wikidata/images/thumb/3/3c/bi_symbol_white.png/28px-bi_symbol_white.png)](Bohemia_Interactive "Bohemia Interactive")
@@ -493,7 +491,7 @@ public bool Expand(int ExpectedSize)
 
 ## See Also
 
-* [Model File Formats](BIS_File_Formats#3D_Model_File_Formats "BIS File Formats")
+* [Model File Formats](BIS_File_Formats#3d-model-file-formats-bis-file-formats)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=Compressed_LZSS_File_Format&oldid=373436>"
 

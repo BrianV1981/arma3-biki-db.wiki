@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [ArmA: Armed Assault: Patches & Updates](offline_stub "Category:ArmA: Armed Assault: Patches & Updates")
 
 **A more recent patch can be found  [here](ArmA_Beta_Patch_1.07.5157 "ArmA Beta Patch 1.07.5157").**

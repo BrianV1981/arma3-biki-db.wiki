@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [ArmA: Armed Assault: Editing Tutorials](offline_stub "Category:ArmA: Armed Assault: Editing Tutorials")[Arma 2: Tutorials](offline_stub "Category:Arma 2: Tutorials")[Arma 3: Tutorials](offline_stub "Category:Arma 3: Tutorials")
 
 ## Intention
@@ -76,7 +74,7 @@ Next create the mapping of selection name to texture name and execute the follow
 
 ⚠
 
-Only works on source models ([MLOD](BIS_File_Formats#MLOD_File_Formats "BIS File Formats") format).
+Only works on source models ([MLOD](BIS_File_Formats#mlod-file-formats-bis-file-formats) format).
 
 For convenience you can use this batch file and define multiple mappings for a model, and multiple models with their mapping to mass process multiple files in one go.
 
@@ -258,7 +256,7 @@ class CfgModels
 };
 ```
 
-See also: [ArmA: Howto Model Config - CfgModels explanations - sections](ArmA__Howto_Model_Config#sections.5B.5D_.3D_.7B.7D.3B "ArmA: Howto Model Config")
+See also: [ArmA: Howto Model Config - CfgModels explanations - sections](ArmA__Howto_Model_Config#sections5b5d-3d-7b7d3b-arma-howto-model-config)
 
 ### Config
 
@@ -276,7 +274,7 @@ class CfgWeapons // or CfgVehicles
 };
 ```
 
-See also: [CfgVehicles Config Reference - hiddenSelections](CfgVehicles_Config_Reference#hiddenSelections "CfgVehicles Config Reference")
+See also: [CfgVehicles Config Reference - hiddenSelections](CfgVehicles_Config_Reference#hiddenselections-cfgvehicles-config-reference)
 
 ⚠
 
@@ -288,7 +286,7 @@ If a model already has named selections defined, you can use this batch script t
 
 ⚠
 
-Only works on source models ([MLOD](BIS_File_Formats#MLOD_File_Formats "BIS File Formats") format).
+Only works on source models ([MLOD](BIS_File_Formats#mlod-file-formats-bis-file-formats) format).
 
 ListNamedSelectionsMapping.bat
 

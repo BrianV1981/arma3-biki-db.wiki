@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Game export](index "Ylands Game export"))  
 
 Category: [Editor: How To](offline_stub "Category:Editor: How To")

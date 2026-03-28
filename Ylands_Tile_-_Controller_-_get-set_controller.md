@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Controller - get-set controller](index "Ylands Tile - Controller - get-set controller"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Set Custom Controller(Object, Controller)
 
-[![YlandsTile-960.png](/wikidata/images/c/ca/YlandsTile-960.png)](offline_stub)
+[![YlandsTile-960.png](_wikidata_images_c_ca_YlandsTile-960.png)](offline_stub)
 
 ```
 static setController(obj: YEntity | YLogic | YGroup, customController: YController): void;

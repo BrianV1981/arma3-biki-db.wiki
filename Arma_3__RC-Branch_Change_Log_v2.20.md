@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: RC-Branch Change Logs](offline_stub "Category:Arma 3: RC-Branch Change Logs")
 
 # 14-05-2025

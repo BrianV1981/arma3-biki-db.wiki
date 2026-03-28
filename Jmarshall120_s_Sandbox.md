@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 < [Jmarshall120](offline_stub "User:Jmarshall120")(Redirected from [Jmarshall120's Sandbox](index "Jmarshall120's Sandbox"))  
 
 Category: [Sandbox](offline_stub "Category:Sandbox")

@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Get label entity count](index "Ylands Tile - Get label entity count"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
 
 ## Entity Count
 
-[![YlandsTile-268-get.png](/wikidata/images/2/28/YlandsTile-268-get.png)](offline_stub)
+[![YlandsTile-268-get.png](_wikidata_images_2_28_YlandsTile-268-get.png)](offline_stub)
 
 ```
 get entityCount(): number;

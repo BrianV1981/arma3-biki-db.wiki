@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 ## Entity Editing
 
 In basis it is a mainly about manipulation with entities, their properties and their scripts. The main windows when you work with entities are:
@@ -42,9 +40,9 @@ In selection is always one entity with focus. This entity is marked by white col
 
 ### Entity Manipulation tool
 
-[![Entities CurrentTool.jpg](/wikidata/images/4/4c/Entities_CurrentTool.jpg)](offline_stub)
+[![Entities CurrentTool.jpg](_wikidata_images_4_4c_Entities_CurrentTool.jpg)](offline_stub)
 
-[![Tool Entity.jpg](/wikidata/images/f/f7/Tool_Entity.jpg)](offline_stub) Icon of the tool.   
+[![Tool Entity.jpg](_wikidata_images_f_f7_Tool_Entity.jpg)](offline_stub) Icon of the tool.   
 There are two basic modes of manipulation:
 
 * **Ground**
@@ -118,7 +116,7 @@ Will insert the entity from entity template manager with randomized angles or wi
 
 ### Entities
 
-[![Entities Create.jpg](/wikidata/images/thumb/3/32/Entities_Create.jpg/300px-Entities_Create.jpg)](offline_stub)
+[![Entities Create.jpg](_wikidata_images_thumb_3_32_Entities_Create.jpg_300px-Entities_Create.jpg)](offline_stub)
 
 #### In Map
 
@@ -160,7 +158,7 @@ There can be more than one mission on one island and the missions are defined as
 
 ### Entity Selection
 
-[![Entities Properties.jpg](/wikidata/images/thumb/f/ff/Entities_Properties.jpg/300px-Entities_Properties.jpg)](offline_stub)
+[![Entities Properties.jpg](_wikidata_images_thumb_f_ff_Entities_Properties.jpg_300px-Entities_Properties.jpg)](offline_stub)
 
 Details of selected entity.
 

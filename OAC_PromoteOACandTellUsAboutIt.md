@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 [![Banner biki.jpg](/wikidata/images/2/25/Banner_biki.jpg)](offline_stub)
 
 # # II. Promote OAC and tell us about it
@@ -42,6 +40,6 @@ we can help with questions and gather feedback from the comments.
 
 # Back to OAC Home
 
-[The seven roads to OAC - subpage link overview](OAC_Project#Subpage_link_overview "OAC:Project")
+[The seven roads to OAC - subpage link overview](OAC_Project#subpage-link-overview-oacproject)
 
 Retrieved from "<https://community.bistudio.com/wiki?title=OAC:PromoteOACandTellUsAboutIt&oldid=350027>"

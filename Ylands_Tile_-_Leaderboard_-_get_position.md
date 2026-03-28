@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Leaderboard - get position](index "Ylands Tile - Leaderboard - get position"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

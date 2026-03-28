@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Categories: [Stubs](offline_stub "Category:Stubs")[Scripting Topics](offline_stub "Category:Scripting Topics")[2D Editor](offline_stub "Category:2D Editor")
 
 Waypoints are a group's successive destination/task indicator. They are represented as an [Array](Array "Array") in [Waypoint](Waypoint "Waypoint") format [group, index].
@@ -11,27 +9,27 @@ Since **[Arma 2](offline_stub "Category:Arma 2")** waypoints for **players** wer
 ### Condition
 
 The **Condition** is [Code](Code "Code") that determines whether the waypoint is completed.  
-Its value is evaluated **[locally](Multiplayer_Scripting#Locality "Multiplayer Scripting")** and [unscheduled](Scheduler#Unscheduled_Environment "Scheduler") on the [group owner](groupOwner "groupOwner")'s machine and must return a [Boolean](Boolean "Boolean").
+Its value is evaluated **[locally](Multiplayer_Scripting#locality-multiplayer-scripting)** and [unscheduled](Scheduler#unscheduled-environment-scheduler) on the [group owner](groupOwner "groupOwner")'s machine and must return a [Boolean](Boolean "Boolean").
 
-* [this](Magic_Variables#this_2 "Magic Variables") refers to the group leader
+* [this](Magic_Variables#this-2-magic-variables) refers to the group leader
 * [thisList](thisList "thisList") refers to the group's units
 
 ### OnActivation
 
-The **OnActivation** is [Code](Code "Code") that is executed on **Condition**'s completion. Same as [Condition](#Condition):
+The **OnActivation** is [Code](Code "Code") that is executed on **Condition**'s completion. Same as [Condition](#condition):
 
-* [this](Magic_Variables#this_2 "Magic Variables") refers to the group leader
+* [this](Magic_Variables#this-2-magic-variables) refers to the group leader
 * [thisList](thisList "thisList") refers to the group's units
 
 ⚠
 
-While **Condition** code is evaluated on the [group owner](groupOwner "groupOwner")'s machine, **OnActivation** code is executed **[globally](Multiplayer_Scripting#Locality "Multiplayer Scripting")**, a.k.a on every client!
+While **Condition** code is evaluated on the [group owner](groupOwner "groupOwner")'s machine, **OnActivation** code is executed **[globally](Multiplayer_Scripting#locality-multiplayer-scripting)**, a.k.a on every client!
 
 # Waypoint Types
 
-A [waypoint's](Eden_Editor__Waypoint "Eden Editor: Waypoint") type will define what the group is to do when the [waypoint](Eden_Editor__Waypoint "Eden Editor: Waypoint") becomes active. In [Arma 3](offline_stub "Category:Arma 3"), waypoints are categorized into [default](Waypoint_types#Default "Waypoint types") waypoints, most of which have existed since the start of the franchise, and [Advanced Waypoints](Waypoints#Advanced_Waypoints "Waypoints"), which are new for [Arma 3](offline_stub "Category:Arma 3").
+A [waypoint's](Eden_Editor__Waypoint "Eden Editor: Waypoint") type will define what the group is to do when the [waypoint](Eden_Editor__Waypoint "Eden Editor: Waypoint") becomes active. In [Arma 3](offline_stub "Category:Arma 3"), waypoints are categorized into [default](Waypoint_types#default-waypoint-types) waypoints, most of which have existed since the start of the franchise, and [Advanced Waypoints](Waypoints#advanced-waypoints-waypoints), which are new for [Arma 3](offline_stub "Category:Arma 3").
 
-[![Waypoints](/wikidata/images/thumb/6/69/A3_placed_waypoints.jpg/400px-A3_placed_waypoints.jpg)](offline_stub "Waypoints")
+[![Waypoints](_wikidata_images_thumb_6_69_A3_placed_waypoints.jpg_400px-A3_placed_waypoints.jpg)](offline_stub "Waypoints")
 
 ## Default
 
@@ -55,7 +53,7 @@ This waypoint type can be used to simulate casual off-duty behaviour. The group 
 
 In [Arma 3](offline_stub "Category:Arma 3"), this waypoint lets AI helicopters drop off vehicles that their helicopter has already sling loaded. The behaviour seems to be very inconsistent, and the AI pilots seem almost completely incapable of picking up the cargo or dropping it off (They have a tendency to circle around a few times before dropping the object they are carrying).
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 Only in [Arma 3](offline_stub "Category:Arma 3")
 
@@ -71,7 +69,7 @@ The exact effect this waypoint type has depends on whether it is placed in empty
 
 * *Spatial*
   + If the waypoint is spatial, any walking units in the group will board free space in any vehicles with that the group possesses. Note that this happens as the waypoint becomes active, rather than when it is reached. The group will not travel to the actual *Get In* waypoint's position, but carry out the boarding action and then continue on to the next waypoint.
-  + If a spatial *Get In* waypoint is [synchronized](Mission_Editor#Synchronization "Mission Editor") with a waypoint of another friendly group with unused vehicle spaces, but the original group has adequate transport, it will mount its own vehicles.
+  + If a spatial *Get In* waypoint is [synchronized](Mission_Editor#synchronization-mission-editor) with a waypoint of another friendly group with unused vehicle spaces, but the original group has adequate transport, it will mount its own vehicles.
   + If the spatial *Get In* waypoint is synchronized with a waypoint of another friendly group with unused vehicle spaces, the group will mount any available vehicle spaces of its own before boarding the other group's transport.
   + If the spatial *Get In* waypoint is synchronized with a waypoint of another friendly group with some unused vehicle spaces but not enough to allow the entire group to board, the leader will order as many units as possible to board the other group's vehicles.
   + If the spatial *Get In* waypoint is synchronized with a waypoint of another friendly group with no free vehicle spaces, the group will move to the *Get In* waypoint's position, then move on to the next waypoint.
@@ -121,13 +119,13 @@ This waypoint type will cause the group to stay at this position indefinitely. O
 
 ### Join
 
-When this waypoint type is attached to a unit, the group will move to the position of that unit, then join and follow that unit's group, irrespective of side or ranks. Note that the attached unit may have moved on, but the Join waypoint remains at the unit's location when the waypoint became active. When the Join waypoint is spatial, the group will treat it as a *Move* type waypoint. If the *Join* waypoint is [synchronized](Mission_Editor#Synchronization "Mission Editor") with another group's waypoint, when both groups are at their waypoint positions, the group that is "synchronized from" will join the group that is "synchronized to", irrespective of which group has the join waypoint itself. When synchronizing, click and hold on the waypoint of the group that is to join the other, then drag to the other group's waypoint. Note only two groups can join at a single Join waypoint.
+When this waypoint type is attached to a unit, the group will move to the position of that unit, then join and follow that unit's group, irrespective of side or ranks. Note that the attached unit may have moved on, but the Join waypoint remains at the unit's location when the waypoint became active. When the Join waypoint is spatial, the group will treat it as a *Move* type waypoint. If the *Join* waypoint is [synchronized](Mission_Editor#synchronization-mission-editor) with another group's waypoint, when both groups are at their waypoint positions, the group that is "synchronized from" will join the group that is "synchronized to", irrespective of which group has the join waypoint itself. When synchronizing, click and hold on the waypoint of the group that is to join the other, then drag to the other group's waypoint. Note only two groups can join at a single Join waypoint.
 
 ### Join & Lead
 
 This type is exactly the same as the *Join* waypoint type, except the group that leads the merged group will be opposite in each situation.
 
-[![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
+[![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.34") [1.34](offline_stub "Category:Introduced with Arma 3 version 1.34")
 
 ### Lift Cargo
 
@@ -166,7 +164,7 @@ The group will not move to the waypoint location. The group will wait until the 
 [<group leader>, <waypoint position array>, <object waypoint is attached to>, <user array element 1>, <user array element 2>, etc.].  
 Note the **On Activation** script code block can be used to execute any script at any waypoint, making this waypoint type somewhat redundant.
 
-* See also: [Advanced Waypoints](Waypoint_types#Advanced_Waypoints "Waypoint types").
+* See also: [Advanced Waypoints](Waypoint_types#advanced-waypoints-waypoint-types).
 
 ### Seek & Destroy
 
@@ -182,7 +180,7 @@ The group will move to the waypoint and hold position until the group [knows](kn
 
 A group with a current waypoint of this type will move to the waypoint's position, then wait until it can provide support for another group that requests relevant support using *"Call Support"* command menu. At this time, the waiting group will proceed to the location where support was called for, disembark from any vehicles is possesses and wait for the supported group to declare *"Support Done"* before continuing to wait to respond to any further calls for support from their new location. Only groups with a medic, ambulance, fuel, ammo or repair vehicles can respond to support requests. In the case of multiple support groups, the first placed available group will always respond first, irrespective of distance. While this is a powerful waypoint type it requires diligence on the part of any human leaders, as they must announce "Support Done" to allow the AI support group to continue being able to provide support. AI leaders also tend to request that every single appropriate support group attends them. AI will not take a support group's vulnerability into consideration when requesting support.
 
-As of [![Arma 3 logo black.png](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") this waypoint type seems to be semi-functional. If you request support through the status menu (5 key by default) for a "medic", AI groups assigned this waypoint will move to your location. However once there it would seem there is no way to announce "Support Done". The game also replies to your request for support with "Negative" in the system chat if that type of support is not available (e.g. supply or fuel truck).
+As of [![Arma 3 logo black.png](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_30px-Arma_3_logo_black.png)](offline_stub "Category:Introduced with Arma 3 version 1.36") [1.36](offline_stub "Category:Introduced with Arma 3 version 1.36") this waypoint type seems to be semi-functional. If you request support through the status menu (5 key by default) for a "medic", AI groups assigned this waypoint will move to your location. However once there it would seem there is no way to announce "Support Done". The game also replies to your request for support with "Negative" in the system chat if that type of support is not available (e.g. supply or fuel truck).
 
 ### Talk
 
@@ -239,9 +237,9 @@ Not available in [Eden Editor](offline_stub "Category:Eden Editor")
 
 ## Advanced Waypoints
 
-Advanced Waypoints can be considered a [Scripted](Waypoint_types#Scripted "Waypoint types") waypoint with the Script field pre-filled with the path to the appropriate script file.
+Advanced Waypoints can be considered a [Scripted](Waypoint_types#scripted-waypoint-types) waypoint with the Script field pre-filled with the path to the appropriate script file.
 
-[![A3 scripted waypoint.jpg](/wikidata/images/thumb/7/71/A3_scripted_waypoint.jpg/400px-A3_scripted_waypoint.jpg)](offline_stub)
+[![A3 scripted waypoint.jpg](_wikidata_images_thumb_7_71_A3_scripted_waypoint.jpg_400px-A3_scripted_waypoint.jpg)](offline_stub)
 
 ### Clear Mines
 

@@ -1,8 +1,6 @@
-From Bohemia Interactive Community
-
 Categories: [Mission Editing](offline_stub "Category:Mission Editing")[Operation Flashpoint: Editing](offline_stub "Category:Operation Flashpoint: Editing")[ArmA: Armed Assault: Mission Editing](offline_stub "Category:ArmA: Armed Assault: Mission Editing")[Arma 2: Editing](offline_stub "Category:Arma 2: Editing")
 
-[![Arma 3](/wikidata/images/thumb/8/80/Arma_3_logo_black.png/48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
+[![Arma 3](_wikidata_images_thumb_8_80_Arma_3_logo_black.png_48px-Arma_3_logo_black.png)](offline_stub "Arma 3")
 
 Overview.html is obsolete in Arma 3; instead, use [Mission Overview](Mission_Overview "Mission Overview").
 

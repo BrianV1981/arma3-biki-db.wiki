@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Eden Editor: Scenario Atttributes](index "Eden Editor: Scenario Atttributes"))  
 
 Category: [Eden Editor: Editing](offline_stub "Category:Eden Editor: Editing")

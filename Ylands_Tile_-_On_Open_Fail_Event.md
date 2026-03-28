@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - On Open Fail Event](index "Ylands Tile - On Open Fail Event"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

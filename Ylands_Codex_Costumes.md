@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Codex Costumes](index "Ylands Codex Costumes"))  
 
 Category: [Stubs](offline_stub "Category:Stubs")

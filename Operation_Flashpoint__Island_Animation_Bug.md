@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Considering the gigantic whole of Operation Flashpoint, one small oversight is impressively small.
 
 Island Anims created by BIS live inside their Anims pbo folder.

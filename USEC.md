@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multiplayer Squads")
 
 | Unity Security Force  [useclogo.jpg](offline_stub) |
@@ -17,7 +15,7 @@ Category: [Arma 3: Multiplayer Squads](offline_stub "Category:Arma 3: Multiplaye
 
 ## About USEC
 
-[![](/wikidata/images/thumb/b/be/usec_website_1.jpg/300px-usec_website_1.jpg)](offline_stub)
+[![](_wikidata_images_thumb_b_be_usec_website_1.jpg_300px-usec_website_1.jpg)](offline_stub)
 
 The USEC website is a centerpiece of the group
 
@@ -50,7 +48,7 @@ The following Units use [Arma 3](offline_stub "Category:Arma 3") as a gaming pla
 
 To enlist at USEC applicants must first submit an [application](http://www.usecforce.com/recruiting/application.asp), and then complete the Basic Recruit Exam. This exam consists of 30 questions relating to the USEC Standing Orders. This ensures new applicants are familiar with the USEC environment before joining missions. Applicants are required to register at the USEC [forums](http://www.usecforce.com/forums), where they can gain access to assistance they might need while completing the initial training. Applicants should also join USEC TeamSpeak to talk to our members. Our members are worldwide, so you can often find someone able to help you.
 
-[![](/wikidata/images/thumb/3/33/arma_usec_b1b_1.jpg/300px-arma_usec_b1b_1.jpg)](offline_stub)
+[![](_wikidata_images_thumb_3_33_arma_usec_b1b_1.jpg_300px-arma_usec_b1b_1.jpg)](offline_stub)
 
 The Offensive Weapons Specialists screen in a USEC B1B
 
@@ -68,7 +66,7 @@ Training operations are conducted every week on our dedicated server. Sessions a
 
 ## Group Compositions
 
-[![](/wikidata/images/thumb/9/9a/Aav_1_5.jpg/300px-Aav_1_5.jpg)](offline_stub)
+[![](_wikidata_images_thumb_9_9a_Aav_1_5.jpg_300px-Aav_1_5.jpg)](offline_stub)
 
 A UX501 AAV makes it way along the road during a training mission
 
@@ -78,7 +76,7 @@ The Land Force Group uses Arma 3 as its official gaming platform to simulate lan
 
 The Land Force Group consists of 2 operational squadrons, the [UX-501](http://www.usecforce.com/roster/?g=Unit&v=UX501) "Royal Lancers", [UX-505](http://www.usecforce.com/roster/?g=Unit&v=UX505) "Ghouls".
 
-[![](/wikidata/images/thumb/7/7c/arma_usec_Aav_2.jpg/300px-arma_usec_Aav_2.jpg)](offline_stub)
+[![](_wikidata_images_thumb_7_7c_arma_usec_Aav_2.jpg_300px-arma_usec_Aav_2.jpg)](offline_stub)
 
 UX501 received the AAV in January 2009
 
@@ -88,15 +86,15 @@ The Air Force Group uses Arma 3 as its official gaming platforms to simulate ope
 
 The Air Force Group consists of a single operational squadron, [UX152](http://www.usecforce.com/roster/?g=Unit&v=UX151) "Little Angels".
 
-[![](/wikidata/images/thumb/3/38/Usec_medal_unity_l.jpg/200px-Usec_medal_unity_l.jpg)](offline_stub)
+[![](_wikidata_images_thumb_3_38_Usec_medal_unity_l.jpg_200px-Usec_medal_unity_l.jpg)](offline_stub)
 
 USEC has created its own medals, loosely based on real-world equivalents
 
-[![](/wikidata/images/thumb/6/68/Usec_cavalry_l.jpg/200px-Usec_cavalry_l.jpg)](offline_stub)
+[![](_wikidata_images_thumb_6_68_Usec_cavalry_l.jpg_200px-Usec_cavalry_l.jpg)](offline_stub)
 
 USEC has also created its own qualification badges
 
-[![](/wikidata/images/thumb/d/db/usec_rank_render_1.jpg/200px-usec_rank_render_1.jpg)](offline_stub)
+[![](_wikidata_images_thumb_d_db_usec_rank_render_1.jpg_200px-usec_rank_render_1.jpg)](offline_stub)
 
 USEC has created its own ranks based on real-world equivalents
 

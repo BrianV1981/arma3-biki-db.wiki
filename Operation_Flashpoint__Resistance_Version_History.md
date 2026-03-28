@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 Category: [Operation Flashpoint](offline_stub "Category:Operation Flashpoint")
 
 For versions before v1.75 check [Operation Flashpoint: Version History](Operation_Flashpoint__Version_History "Operation Flashpoint: Version History").

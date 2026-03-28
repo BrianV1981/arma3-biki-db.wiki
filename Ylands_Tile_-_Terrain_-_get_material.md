@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Terrain - get material](index "Ylands Tile - Terrain - get material"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")

@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Client Script](index "Ylands Client Script"))  
 
 Category: [Script: How To](offline_stub "Category:Script: How To")

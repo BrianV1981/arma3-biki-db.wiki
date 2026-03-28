@@ -1,28 +1,26 @@
-From Bohemia Interactive Community
-
 Category: [2D Editor](Category_2D_Editor "Category:2D Editor")
 
-[![](/wikidata/images/9/9b/icon_map_trigger.jpg)](File_icon_map_trigger.jpg)
+[![](_wikidata_images_9_9b_icon_map_trigger.jpg)](File_icon_map_trigger.jpg)
 
 Trigger with ellipse shape
 
-A trigger is an abstract game entity that will wait until it is [condition](#Condition) block returns true, then carry out the *On Activation* string. When used effectively, they can make your mission seem much more dynamic and realistic. For example, you can use a trigger to set off a siren and call reinforcements when the player is spotted near an enemy base, or to start a convoy moving when the player gives a radio command. Triggers are represented in the mission editor by a dark blue ellipse or rectangle with a small blue flag in the centre. Triggers may be linked to an object in [Groups Mode (F2)](Mission_Editor#Groups "Mission Editor"), which generally means that only that object or group can activate the trigger. Triggers can be used in various ways, for example the location and dimensions of a trigger are not always used as part of it is conditions, and triggers do not necessarily require an *On Activation* block, instead being used to return a [list](list "list") of objects that satisfy it is conditions. Each trigger's *Condition* block will be checked approximately twice every second for the duration of the mission. To add a new trigger to your mission, double left click in some empty map space. The *Trigger Menu* will open.
+A trigger is an abstract game entity that will wait until it is [condition](#condition) block returns true, then carry out the *On Activation* string. When used effectively, they can make your mission seem much more dynamic and realistic. For example, you can use a trigger to set off a siren and call reinforcements when the player is spotted near an enemy base, or to start a convoy moving when the player gives a radio command. Triggers are represented in the mission editor by a dark blue ellipse or rectangle with a small blue flag in the centre. Triggers may be linked to an object in [Groups Mode (F2)](Mission_Editor#groups-mission-editor), which generally means that only that object or group can activate the trigger. Triggers can be used in various ways, for example the location and dimensions of a trigger are not always used as part of it is conditions, and triggers do not necessarily require an *On Activation* block, instead being used to return a [list](list "list") of objects that satisfy it is conditions. Each trigger's *Condition* block will be checked approximately twice every second for the duration of the mission. To add a new trigger to your mission, double left click in some empty map space. The *Trigger Menu* will open.
 
 ## Menu
 
-* [![Arma: Cold War Assault](/wikidata/images/thumb/3/30/OFP_editor_triggers.jpg/104px-OFP_editor_triggers.jpg)](File_OFP_editor_triggers.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](_wikidata_images_thumb_3_30_OFP_editor_triggers.jpg_104px-OFP_editor_triggers.jpg)](File_OFP_editor_triggers.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![Armed Assault](/wikidata/images/thumb/0/01/ArmA_editor_trigger.jpg/110px-ArmA_editor_trigger.jpg)](File_ArmA_editor_trigger.jpg "Armed Assault")
+* [![Armed Assault](_wikidata_images_thumb_0_01_ArmA_editor_trigger.jpg_110px-ArmA_editor_trigger.jpg)](File_ArmA_editor_trigger.jpg "Armed Assault")
 
   [Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](/wikidata/images/thumb/8/8f/Arma2_editor_trigger.jpg/120px-Arma2_editor_trigger.jpg)](File_Arma2_editor_trigger.jpg "Arma 2")
+* [![Arma 2](_wikidata_images_thumb_8_8f_Arma2_editor_trigger.jpg_120px-Arma2_editor_trigger.jpg)](File_Arma2_editor_trigger.jpg "Arma 2")
 
   [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [![Take On Helicopters](/wikidata/images/thumb/3/3d/tkoh_editor_triggers.jpg/120px-tkoh_editor_triggers.jpg)](File_tkoh_editor_triggers.jpg "Take On Helicopters")
+* [![Take On Helicopters](_wikidata_images_thumb_3_3d_tkoh_editor_triggers.jpg_120px-tkoh_editor_triggers.jpg)](File_tkoh_editor_triggers.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
-* [![Arma 3](/wikidata/images/thumb/5/5d/Arma3_editor_trigger.jpg/120px-Arma3_editor_trigger.jpg)](File_Arma3_editor_trigger.jpg "Arma 3")
+* [![Arma 3](_wikidata_images_thumb_5_5d_Arma3_editor_trigger.jpg_120px-Arma3_editor_trigger.jpg)](File_Arma3_editor_trigger.jpg "Arma 3")
 
   [Arma 3](Category_Arma_3 "Category:Arma 3")
 
@@ -40,11 +38,11 @@ Choose the shape of the trigger.
 
 ### Activation
 
-These options provide a graphical method of creating a trigger condition. The chosen *Activation* option generally combines with selected condition type from the six condition types below (*Present*, *Not Present*, *Detected by West*, etc). Some of these conditions can not be easily or efficiently recreated using script commands. Note that these options only define what value *[this](Magic_Variables#this_2 "Magic Variables")* (in the [condition](#Condition) string) will have each time the trigger is checked. Choose who or what will activate the trigger from the drop down menu. If the trigger is linked to a unit, only the relevant options will be available. You may choose :
+These options provide a graphical method of creating a trigger condition. The chosen *Activation* option generally combines with selected condition type from the six condition types below (*Present*, *Not Present*, *Detected by West*, etc). Some of these conditions can not be easily or efficiently recreated using script commands. Note that these options only define what value *[this](Magic_Variables#this-2-magic-variables)* (in the [condition](#condition) string) will have each time the trigger is checked. Choose who or what will activate the trigger from the drop down menu. If the trigger is linked to a unit, only the relevant options will be available. You may choose :
 
 * **None** - The trigger can still be activated when the *Condition* string returns true, but in this case *this* will always return false.
 * **<side>** - Which of the [sides](Side "Side") will activate the trigger when any unit of that side satisfies the currently chosen one of the six conditions below.
-* **Radio <letter>** - The trigger will be activated by a radio command available to all players leader of a group or possess a radio. Activation of radio triggers can be limited to specific players using the [setRadioMsg](setRadioMsg "setRadioMsg") command. Radio triggers do not make use of the six [type](#Type) conditions below, or wait for the [Countdown/Timeout Counters](#Countdown/Timeout_Counters)!
+* **Radio <letter>** - The trigger will be activated by a radio command available to all players leader of a group or possess a radio. Activation of radio triggers can be limited to specific players using the [setRadioMsg](setRadioMsg "setRadioMsg") command. Radio triggers do not make use of the six [type](#type) conditions below, or wait for the [Countdown/Timeout Counters](#countdowntimeout-counters)!
 * **Seized by <side>** - Will activate when the seizing side is deemed to be in control of the area. This trigger type works with the *Timeout Counter* values - a low level of dominance will activate the trigger after a period of time close to the max timeout, and visa versa. Depending on unit types, the seizing side can be completely outnumbered (4:1) and still satisfy the minimum required level of presence for the Maximum timeout counter. This trigger type can also be used with the any *Detected By <side>* option, meaning only units known to the *Detected By* side will be considered by the seized by calculation. This can easily create some interesting area domination effects. For example, a *Seized by BLUFOR* trigger using the *Detected By BLUFOR* option will activate when BLUFOR think they have seized the area, while the same trigger using *Detected by OPFOR* option will activate when OPFOR think BLUFOR have seized the area. The *Not Present* option inverts the triggers normal behaviour (ie, Not Seized by <side>).
 * **Vehicle** - This option is only available if the trigger is linked to an unit, vehicle or object. Only that entity can activate the trigger when it satisfies whichever of the six conditions below is being used.
 * **Whole Group** - This option is only available if the trigger is linked to a unit. The trigger will activate when the linked unit's entire group satisfy whichever of the six conditions below is being used.
@@ -81,9 +79,9 @@ These events will take place immediately after the *On Activation* code block is
 
 * **None** - The trigger will have no other effects other than those listed in the *On Activation* block. This is the default.
 
-* **Guarded by (side)** - The trigger's centre point will define a point to be guarded. If the trigger is group linked to an object, it will be moved to that object's initial position during mission initialization. Guarded triggers do not activate, they only define guard points. Groups who are in *Guard* waypoint induced guard mode will move to the first placed (highest priority) available unguarded guard point. If an enemy unit is detected by any unit on the guarding group's side ***anywhere*** on the map, the group that is guarding the lowest priority guard point will leave their guard point to attack. Note they react over any distance, even if they are not capable of damaging the detected object. Also the normal [*Detected by*](#Detected_By_<side>) rules do not apply - an unarmed man can detect a tank for the purposes of guarding. See the *Guard* waypoint type for more details. See also: [Waypoint:Guard](Waypoint_Guard "Waypoint:Guard").
+* **Guarded by (side)** - The trigger's centre point will define a point to be guarded. If the trigger is group linked to an object, it will be moved to that object's initial position during mission initialization. Guarded triggers do not activate, they only define guard points. Groups who are in *Guard* waypoint induced guard mode will move to the first placed (highest priority) available unguarded guard point. If an enemy unit is detected by any unit on the guarding group's side ***anywhere*** on the map, the group that is guarding the lowest priority guard point will leave their guard point to attack. Note they react over any distance, even if they are not capable of damaging the detected object. Also the normal [*Detected by*](#detected-by-side) rules do not apply - an unarmed man can detect a tank for the purposes of guarding. See the *Guard* waypoint type for more details. See also: [Waypoint:Guard](Waypoint_Guard "Waypoint:Guard").
 
-* **Switch** - A switch trigger is very useful for "breaking" a group out of a *Cycle* waypoint loop, or moving the group away from a *Hold* or *Guard* waypoint. When the trigger is [synchronized](Mission_Editor#Synchronization "Mission Editor") with a waypoint, activating the trigger will instantly change the group's current waypoint to the first waypoint after the synchronized one. Note the synchronized waypoint's *On Activation* block is not executed.
+* **Switch** - A switch trigger is very useful for "breaking" a group out of a *Cycle* waypoint loop, or moving the group away from a *Hold* or *Guard* waypoint. When the trigger is [synchronized](Mission_Editor#synchronization-mission-editor) with a waypoint, activating the trigger will instantly change the group's current waypoint to the first waypoint after the synchronized one. Note the synchronized waypoint's *On Activation* block is not executed.
 
 * **End <#>** - Will cause the mission to end once the conditions are met. There are 6 different winning endings, each with a different possible debriefing text. Different endings to a mission can also lead the player down a different "branch" of a campaign.
 
@@ -125,16 +123,16 @@ Any [expressions](Expression "Expression") in the On Dea field must return [noth
 Click on this button to open the Trigger Effects menu. It allows for the easy creation of some audio and visual effects that will be carried out immediately after the trigger's *On Activation* code block.
 More than one effect may be used at once. Note that most if not all of the effects in this menu could be created using script code in the *On Activation* block.
 
-* [![Arma: Cold War Assault](/wikidata/images/thumb/d/dd/Trigger_Effects_Window.jpg/120px-Trigger_Effects_Window.jpg)](File_Trigger_Effects_Window.jpg "Arma: Cold War Assault")
+* [![Arma: Cold War Assault](_wikidata_images_thumb_d_dd_Trigger_Effects_Window.jpg_120px-Trigger_Effects_Window.jpg)](File_Trigger_Effects_Window.jpg "Arma: Cold War Assault")
 
   [Arma: Cold War Assault](Arma__Cold_War_Assault "Arma: Cold War Assault")
-* [![Armed Assault](/wikidata/images/thumb/6/6c/ArmA_editor_trigger_effects.jpg/110px-ArmA_editor_trigger_effects.jpg)](File_ArmA_editor_trigger_effects.jpg "Armed Assault")
+* [![Armed Assault](_wikidata_images_thumb_6_6c_ArmA_editor_trigger_effects.jpg_110px-ArmA_editor_trigger_effects.jpg)](File_ArmA_editor_trigger_effects.jpg "Armed Assault")
 
   [Armed Assault](Category_ArmA__Armed_Assault "Category:ArmA: Armed Assault")
-* [![Arma 2](/wikidata/images/thumb/0/04/Arma2_editor_effects.jpg/109px-Arma2_editor_effects.jpg)](File_Arma2_editor_effects.jpg "Arma 2")
+* [![Arma 2](_wikidata_images_thumb_0_04_Arma2_editor_effects.jpg_109px-Arma2_editor_effects.jpg)](File_Arma2_editor_effects.jpg "Arma 2")
 
   [Arma 2](Category_Arma_2 "Category:Arma 2")
-* [![Take On Helicopters](/wikidata/images/thumb/9/91/tkoh_editor_effects.jpg/120px-tkoh_editor_effects.jpg)](File_tkoh_editor_effects.jpg "Take On Helicopters")
+* [![Take On Helicopters](_wikidata_images_thumb_9_91_tkoh_editor_effects.jpg_120px-tkoh_editor_effects.jpg)](File_tkoh_editor_effects.jpg "Take On Helicopters")
 
   [Take On Helicopters](Take_On_Helicopters "Take On Helicopters")
 

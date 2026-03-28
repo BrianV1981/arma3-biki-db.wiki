@@ -1,12 +1,10 @@
-From Bohemia Interactive Community
-
 Category: [Arma 3: Reference Lists](offline_stub "Category:Arma 3: Reference Lists")
 
 From [createSimpleObject](createSimpleObject "createSimpleObject")  
   
 To generate, execute in [Debug Console](Arma_3__Debug_Console "Arma 3: Debug Console"):
 
-{ <createSimpleObject> [[_x](Magic_Variables#x), <getPosASL> <player> <vectorAdd> [0, [_forEachIndex](Magic_Variables#forEachIndex), 2]] }
+{ <createSimpleObject> [[_x](Magic_Variables#x), <getPosASL> <player> <vectorAdd> [0, [_forEachIndex](Magic_Variables#foreachindex), 2]] }
 <forEach>
 [
 "a3\Structures_F_Enoch\Furniture\Bathroom\Basin_A\basin_a.p3d",

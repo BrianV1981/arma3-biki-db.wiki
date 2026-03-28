@@ -1,5 +1,3 @@
-From Bohemia Interactive Community
-
 (Redirected from [Ylands Tile - Entity position-rotation](index "Ylands Tile - Entity position-rotation"))  
 
 Category: [Instructions](offline_stub "Category:Instructions")
